@@ -813,9 +813,9 @@ window.RESEARCH_CONTENT = {
         "narrow-ritz-slow-block",
         "ritz-vanishing-spectral-support"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.29",
-      "pages": 6,
+      "pages": 11,
       "archive": true
     },
     {
@@ -859,6 +859,21 @@ window.RESEARCH_CONTENT = {
         "two-point-bb-optimal-selector",
         "alternating-bb-four-phase-sharp-bound",
         "large-spectrum-bb-switching"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 10,
+      "archive": true
+    },
+    {
+      "id": "lmsd-hilbert-explicit-convergence",
+      "zh": "Hilbert 空间上延迟 Ritz 扫掠的显式收敛界",
+      "en": "Explicit convergence bounds for delayed Ritz gradient sweeps in Hilbert space",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "ritz-minimal-face",
+        "ritz-vanishing-spectral-support"
       ],
       "version": "0.1",
       "releaseDate": "2026.11.29",
