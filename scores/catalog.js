@@ -462,5 +462,305 @@ window.SCORE_CATALOG = [
       }
     ],
     "fullScores": []
+  },
+  {
+    "title": "湘西风情",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "xiangxi-fengqing",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 31174235,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/xiangxi-fengqing-combined.pdf",
+        "pages": 2206,
+        "sha256": "d4f0fb8f2724f898910331be008434c9f0e2aea17988fea02b9a94f126349f06"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 41189764,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/xiangxi-fengqing-parts-01.zip",
+        "count": 128,
+        "sha256": "a2e599221b14e5c585d260c98a64de3f0ac976e6484f3be77283397753dd4ecd"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "梦寻长安",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "mengxun-changan",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 27923044,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/mengxun-changan-combined.pdf",
+        "pages": 1503,
+        "sha256": "a35144905bd18d996f6fd30631eb07bfd15162a25f843e40815d78fc8c4bb3c6"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 38557079,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/mengxun-changan-parts-01.zip",
+        "count": 124,
+        "sha256": "121b7eb3bb723023762891f564012200207f091736bf717482f49a6eeebc0abf"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "西北组曲",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "xibei-suite",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 38587817,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/xibei-suite-combined.pdf",
+        "pages": 3553,
+        "sha256": "f173eeafc22daaeb9ab90c060423e80c90aab65fe7b3dbb2206d4fe3099b5661"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 111575922,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/xibei-suite-parts-01.zip",
+        "count": 432,
+        "sha256": "8837b91f6179ba32c0e05bb5da2ec9b5af97f8f89b68dd7547468c5b165aa436"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "射雕英雄传",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "shediao-yingxiongzhuan",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 9881543,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/shediao-yingxiongzhuan-combined.pdf",
+        "pages": 504,
+        "sha256": "20e34dfa74258cde40236744e5065a4244df63e891194fee4d61d68222270160"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 19304460,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/shediao-yingxiongzhuan-parts-01.zip",
+        "count": 108,
+        "sha256": "2f999000e71f2c1d650b6b5fa02645bd709e967aaee9d1b77b799d686e5a4a41"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "飞天",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "feitian",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 16395406,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/feitian-combined.pdf",
+        "pages": 876,
+        "sha256": "da1822c91ab9205bbc43600cb50a28d48c22efbdd59b114ab9a092b2b19a7cbd"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 24137901,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/feitian-parts-01.zip",
+        "count": 100,
+        "sha256": "a3af90120210f66c9faae83bb99633b35ee6e5a93d08d885f86fae2e080e1504"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "春华秋实",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "chunhua-qiushi",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 13457990,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/chunhua-qiushi-combined.pdf",
+        "pages": 852,
+        "sha256": "110254a95fe543371dff36e24b5f97825adb0810c6ba24e8184381a1303f9587"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 23136141,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/chunhua-qiushi-parts-01.zip",
+        "count": 116,
+        "sha256": "362c95aa1ff16ec60c995d52f205a1e2ec3efa056c89b9ae82a6858d77fa73fa"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "大潮",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "dachao",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 31107519,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/dachao-combined.pdf",
+        "pages": 2119,
+        "sha256": "f054d402a5703deec739202797a00c8b32c6b4cc95bbcd654ec8567da1b3a78d"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 41116919,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/dachao-parts-01.zip",
+        "count": 120,
+        "sha256": "e9175353add3e4b272caa852459946cc8fb534fd8363c44420f606a4c4743497"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "印象国乐",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "yinxiang-guoyue",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 18828869,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/yinxiang-guoyue-combined.pdf",
+        "pages": 1017,
+        "sha256": "7aa1cabb6c4d49363cf82c45b99910f100f49ce41d13aa053ce8e8f9a46e1146"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 27707956,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/yinxiang-guoyue-parts-01.zip",
+        "count": 108,
+        "sha256": "fc321f8853a4c9eece3837dae576675a8433957061d6c32ff61c01651aa6a69e"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "西部歌曲联奏",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "xibu-gequ-lianzou",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 18144309,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/xibu-gequ-lianzou-combined.pdf",
+        "pages": 1028,
+        "sha256": "66fabde4bb7708d8d5c24cd8121c78fe7b1a9980c1b636fa441c46c2d54d9986"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 29193915,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/xibu-gequ-lianzou-parts-01.zip",
+        "count": 124,
+        "sha256": "a4d49c0b0d61cf22f15c6def00475c14bd14d0b9cf8fe0f7fc9e183b51964470"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "天山盛会",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "tianshan-shenghui",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 14942744,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/tianshan-shenghui-combined.pdf",
+        "pages": 942,
+        "sha256": "92210b9c9d39a296e607de3370b269a6e685ea14b5aee0b32b67a487b75baa7e"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 22020402,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/tianshan-shenghui-parts-01.zip",
+        "count": 88,
+        "sha256": "734530e20197b0c12cba06697591dd0b81e7a741de05649031a2faa715fc2784"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "北京一夜",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "beijing-yiye",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 11535652,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/beijing-yiye-combined.pdf",
+        "pages": 527,
+        "sha256": "edcfd826fe6e49720ef3b2f0a4a18f217cea570dfc00cb309c61bc146577f0fc"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 18350481,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/beijing-yiye-parts-01.zip",
+        "count": 112,
+        "sha256": "70492fa989c84cb36ebe12d210cf1fe5ce7e8acd210f6b4e8959e6338c70dea3"
+      }
+    ],
+    "fullScores": []
+  },
+  {
+    "title": "草原英雄小姐妹",
+    "version": "2026-11-29 · 国标修订对照校核版",
+    "slug": "caoyuan-yingxiong-xiaojiemei",
+    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "combined": [
+      {
+        "label": "全套简谱分谱合订本",
+        "bytes": 76033043,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/caoyuan-yingxiong-xiaojiemei-combined.pdf",
+        "pages": 4929,
+        "sha256": "0cc6b05627b8062f659addc2211bea7fde7b1414bb77c4edc759baf2e19ac284"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 124865909,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/caoyuan-yingxiong-xiaojiemei-parts-01.zip",
+        "count": 644,
+        "sha256": "17b3c69505fe5afe0e9886e9eb581ade71fd689bc36e319503b1889602c75ce4"
+      }
+    ],
+    "fullScores": []
   }
 ];
