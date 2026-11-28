@@ -67,3 +67,4 @@
 - [满秩双割线谱梯度法的持续 GLL 回溯](./gll-two-secant-persistent-backtracking/)
 - [两点谱上五步 BB 切换的首次失效界](./two-point-bb-five-word-boundary/)
 - [Hilbert 空间上延迟 Ritz 扫掠的显式收敛界](./lmsd-hilbert-explicit-convergence/)
+- [延迟 Ritz 扫掠的维数无关严格收敛界](./lmsd-hilbert-strict-rate-gap/)

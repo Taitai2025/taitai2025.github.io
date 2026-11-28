@@ -860,9 +860,9 @@ window.RESEARCH_CONTENT = {
         "alternating-bb-four-phase-sharp-bound",
         "large-spectrum-bb-switching"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.29",
-      "pages": 10,
+      "pages": 12,
       "archive": true
     },
     {
@@ -878,6 +878,22 @@ window.RESEARCH_CONTENT = {
       "version": "0.1",
       "releaseDate": "2026.11.29",
       "pages": 10,
+      "archive": true
+    },
+    {
+      "id": "lmsd-hilbert-strict-rate-gap",
+      "zh": "延迟 Ritz 扫掠的维数无关严格收敛界",
+      "en": "A dimension-independent rate gap for delayed Ritz gradient sweeps",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "lmsd-hilbert-explicit-convergence",
+        "ritz-minimal-face",
+        "ritz-vanishing-spectral-support"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 11,
       "archive": true
     }
   ],
