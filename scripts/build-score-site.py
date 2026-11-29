@@ -14,6 +14,7 @@ sys.dont_write_bytecode = True
 from build_rosters import ALIASES, observed_label, window_json
 import score_community
 import campus_community
+import score_publication
 
 BASE = 'https://taitai2025.github.io'
 TITLE = campus_community.BRAND
@@ -261,7 +262,7 @@ def instruments_page(works, families):
     intro=hero('专业谱库','按乐器找简谱分谱','按乐器找到曲目，再核对具体乐章、固定调或首调、主旋律提示和页数。这里列出已发布文件中的乐器。')
     output('/scores/instruments/','按乐器找简谱分谱',desc,intro+filtered(cards,categories.values(),scope_label='乐器类别'),active='/scores/library/',script='/scores/filters.js')
 
-def work_pages(works, parts):
+def work_pages(works, parts, publication):
     for w in works:
         route=get_details(w)
         h=hero(w['ensemble'],w['title']+'简谱分谱',w['summary'],f'<div class="hero-actions">{anchor(route+"#files","查看文件","button primary")}{anchor(route+"#voices","按声部找分谱","button")}</div>')
@@ -274,7 +275,8 @@ def work_pages(works, parts):
         assets='独立简谱分谱与合订本'+('，另附简谱指挥总谱' if w['fullScores'] else '')
         desc=f'{w["title"]} {w["ensemble"]}。{w["partCount"]} 份{assets}。查看谱面、版次、声部搜索和发布范围。'
         schema={'@context':'https://schema.org','@type':'WebPage','name':w['title']+'简谱分谱','url':BASE+route,'description':desc}
-        output(route,w['title']+'简谱分谱 '+w['ensemble'],desc,h+score_community.access_notice(w['title'],w['version'])+detail+files+roster+feedback,active='/scores/library/',script='/scores/filters.js',extra_script='/scores/part-pdf.js',schema=schema)
+        evidence = score_publication.work_evidence(sys.modules[__name__], publication.get(w['slug'], []))
+        output(route,w['title']+'简谱分谱 '+w['ensemble'],desc,h+score_community.access_notice(w['title'],w['version'])+detail+evidence+files+roster+feedback,active='/scores/library/',script='/scores/filters.js',extra_script='/scores/part-pdf.js',schema=schema)
 
 def open_metadata(w):
     music_format=w.get('format','五线谱总谱')
@@ -348,7 +350,8 @@ def source_card(w, group=''):
     return card(title,desc,w['source'],badges=(w['access'],),meta=meta,extra=version_links,attrs=filter_attr(search,group or w['access'],title=title,formats=formats,facets={'provider':[provider or '综合资源']}))
 
 def source_page(sources):
-    intro=hero('官方谱源与出版入口','民族管弦乐总谱导航','从原机构下载、申请、租借或购买。按曲名、出版社、乐团及获取方式查找。')
+    intro=hero('官方谱源与出版入口','民族管弦乐总谱导航','从原机构下载、申请、租借或购买。按曲名、出版社、乐团及获取方式查找。',
+               '<div class="hero-actions">'+anchor(score_publication.ROUTE,'查看出版及许可证据','button primary')+'</div>')
     intro+='<section class="shell"><p class="callout">教育谱与活动限定谱，请查看谱本说明。编配、出版和再分发分别按相关授权处理。</p></section>'
     output('/scores/sources/','全球民族管弦乐总谱资源导航','收录香港中乐团、新加坡华乐团、台湾国乐团、吹鼓吹小站及出版商的官方谱源，覆盖下载、申请、购买与租借。',intro+filtered([source_card(w) for w in sources],[w['access'] for w in sources],extra_filters=[('provider','来源机构',[w.get('provider') or '综合资源' for w in sources])]),script='/scores/filters.js')
 
@@ -454,10 +457,12 @@ def main():
         card('高校共建','准备试奏反馈、校谱记录或原创编配合作草稿。','/scores/tools/cooperation/'),
     ]))
     output('/scores/','高校民乐简谱与民族管弦乐总谱',desc,home,script='/scores/legacy-links.js',schema={'@context':'https://schema.org','@type':'WebSite','name':TITLE,'url':BASE+'/scores/'})
-    work_pages(works,parts)
+    edition_data, publication = score_publication.read(works)
+    work_pages(works,parts,publication)
     instruments_page(works,roster_data['families'])
     open_pages(opens)
     source_page(sources)
+    score_publication.build(sys.modules[__name__], edition_data)
     search_page(works,opens,sources)
     for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱，按曲名、乐器、编制或谱面版本筛选。',works),
                                  ('/scores/arrangements/','民乐与中西混编案例','按同一作品的不同编制比较谱件数量和交付形式。', [w for w in works if w['kind']=='编配版本'])]:
