@@ -39,7 +39,7 @@
 | 马来亚大学华乐团 | `malaya-chinese-orchestra` | [orchestra/malaya-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/malaya-chinese-orchestra) |
 | 清华大学学生艺术团民乐队 | `tsinghua-chinese-orchestra` | [orchestra/tsinghua-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/tsinghua-chinese-orchestra) |
 
-可以先用[乐团演出工作台](https://taitai2025.github.io/scores/orchestras/workbench/)读取本站的本团公开活动，填写场地、当地开演时间、节目单及公开媒体链接。下载的 `events.json` 与 `media.json` 可随修改申请提交。若本团分支已经有尚未公开的更新，请把工作台的变更合并到分支里的新版本，再提交给维护者。
+可以先打开[乐团共建工作台](https://taitai2025.github.io/scores/orchestras/workbench/)，选本团并切换「乐团介绍」或「演出与节目」。编辑简介后下载 `profile.json`；补充演出、节目和公开媒体后下载 `events.json` 与 `media.json`。下载完成后，可把实际有变更的文件随修改申请提交。若本团分支已有尚未公开的更新，请把本次变更合并到分支里的新版本。
 
 本团文件都在 `scores/orchestras/contributions/<slug>/`。维护者负责准备和更新官方投稿分支；第一次参与，请先在讨论区或联系页说明所属乐团及可公开核对的身份或资料来源，确认自己的 slug 和投稿目标分支。新乐团先与维护者确认唯一目录名，再使用 `scores/orchestras/contribution-template/` 的起始模板，不借用别团目录。
 

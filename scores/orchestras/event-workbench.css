@@ -37,8 +37,9 @@
 .workbench .community-field { min-width: 0; }
 .workbench .community-field > :is(input, select, textarea) { width: 100%; min-width: 0; }
 .workbench .workbench-short { max-width: 19rem; }
-.workbench-hint, #workbench-status, #workbench-form-feedback { color: #4f6459; }
+.workbench-hint, #workbench-status, #workbench-form-feedback, #workbench-profile-feedback { color: #4f6459; }
 .workbench-hint { font-size: .9rem; }
+.workbench-check { display: flex; align-items: baseline; gap: .55rem; }
 
 .workbench-work {
   grid-template-columns: 1.15fr 1fr 1fr max-content;
