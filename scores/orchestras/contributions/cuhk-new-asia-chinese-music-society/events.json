@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "cuhk-new-asia-chinese-music-society",
+  "events": [
+    {
+      "id": "cuhk-new-asia-chinese-music-society-2023-join-to-joy",
+      "title": "《同賞共樂》午間音樂會",
+      "date": "2023-12-20",
+      "dateLabel": "2023-12-20",
+      "time": "13:00",
+      "city": "香港",
+      "venue": "梅雲堂 · 許國浩堂",
+      "status": "completed",
+      "description": "新亚书院与新亚国乐会合办。校方公开八首曲目的节目单。",
+      "programmeStatus": "complete",
+      "programme": [
+        {
+          "title": "鸟投林",
+          "composer": "易剑泉"
+        },
+        {
+          "title": "查尔达斯",
+          "composer": "蒙蒂",
+          "note": "原公告列佚名移植"
+        },
+        {
+          "title": "彝族舞曲",
+          "composer": "王惠然"
+        },
+        {
+          "title": "送我一支玫瑰花",
+          "composer": "新疆民歌"
+        },
+        {
+          "title": "京调",
+          "composer": "顾冠仁"
+        },
+        {
+          "title": "扬鞭催马运粮忙",
+          "composer": "魏显忠"
+        },
+        {
+          "title": "花儿与少年",
+          "composer": "青海民歌"
+        },
+        {
+          "title": "江南风韵",
+          "composer": "顾冠仁"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "新亚书院完整节目单",
+          "url": "https://www.na.cuhk.edu.hk/latest-news/lunchtime-music-concert-join-to-joy/?lang=zh-hant"
+        }
+      ],
+      "mediaIds": [],
+      "utcOffset": "+08:00"
+    },
+    {
+      "id": "cuhk-new-asia-chinese-music-society-2013-golden-jubilee",
+      "title": "香港中文大学五十周年校友音乐会",
+      "date": "2013-11-22",
+      "dateLabel": "2013-11-22",
+      "time": null,
+      "city": "香港",
+      "venue": "香港文化中心音乐厅",
+      "status": "completed",
+      "description": "中大校庆回顾分别列出新亚国乐会两首曲目及与另两团合作的世界首演。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "庆典序曲",
+          "composer": "赵季平"
+        },
+        {
+          "title": "Universal Joy",
+          "composer": "关迺忠",
+          "note": "中大英文会刊使用此题名"
+        },
+        {
+          "title": "Voice of Heritage",
+          "composer": "Alfred Wong",
+          "note": "三团合作世界首演"
+        },
+        {
+          "title": "狮子山下",
+          "note": "全场联合演出，特别改编版"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "香港中文大学五十周年会刊节目分团说明",
+          "url": "https://www.50.cuhk.edu.hk/email/25/indexe.html"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "cuhk-new-asia-chinese-music-society-1976-anniversary",
+      "title": "新亚书院国乐会十五周年演奏会",
+      "date": "1976-09-30",
+      "dateLabel": "1976-09-30",
+      "time": null,
+      "city": "香港",
+      "venue": "香港大会堂剧院",
+      "status": "completed",
+      "description": "书院校史馆保留纪念特刊、筹备档案及代表性演出照片。下列曲目见校史馆解说和图注。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "春郊试马",
+          "note": "学生小组合奏"
+        },
+        {
+          "title": "鱼水情",
+          "note": "学生小组合奏"
+        },
+        {
+          "title": "送我一支玫瑰花",
+          "note": "琵琶齐奏"
+        },
+        {
+          "title": "黄河船夫歌",
+          "note": "琵琶齐奏"
+        },
+        {
+          "title": "春江花月夜",
+          "note": "前任导师和名誉会员合奏"
+        },
+        {
+          "title": "鹧鸪飞",
+          "note": "笛子独奏和国乐会同学"
+        },
+        {
+          "title": "不唱山歌心不爽",
+          "note": "团体大合奏"
+        },
+        {
+          "title": "花挑子舞曲",
+          "note": "团体大合奏"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "新亚书院校史馆特刊和曲目",
+          "url": "https://www.na.cuhk.edu.hk/new-asia-online-history-archives/exhibits-of-history-gallery/shatin-period/house-program-for-the-15th-anniversary-concert-of-chinese-music-society-of-new-asia-college/?lang=zh-hant"
+        }
+      ],
+      "mediaIds": [
+        "cuhk-new-asia-chinese-music-society-1976-history-programme"
+      ]
+    }
+  ]
+}
