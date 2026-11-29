@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "soas-silk-bamboo-ensemble",
+  "events": [
+    {
+      "id": "soas-silk-bamboo-ensemble-2026-sounds-of-spring",
+      "title": "《春之韵》· Sounds of Spring",
+      "date": "2026-03-03",
+      "dateLabel": "2026-03-03",
+      "time": "19:30",
+      "city": "伦敦",
+      "venue": "SOAS Brunei Gallery Lecture Theatre",
+      "status": "completed",
+      "description": "本团演奏江南丝竹，英国中乐团、伦敦幽兰琴社等亦参与。校方报道列举整场曲目和乐种，尚未列本团的逐首曲目。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [
+        {
+          "label": "校方演出纪实",
+          "url": "https://www.soas.ac.uk/about/news/soas-holds-sounds-spring-chinese-new-year-concert"
+        },
+        {
+          "label": "联合演出方发布的日期、场地与乐种",
+          "url": "https://www.ukchinesemusic.org/sounds-of-spring-l-lunar-new-year-concert-2026"
+        }
+      ],
+      "mediaIds": [
+        "soas-silk-bamboo-ensemble-2026-sounds-of-spring-official-gallery"
+      ],
+      "utcOffset": "+00:00"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "xmum-yanan-chinese-orchestra",
+  "events": [
+    {
+      "id": "xmum-yanan-chinese-orchestra-2025-resonance",
+      "title": "《华夏炫音·南洋续情》· Resonance",
+      "date": "2025-02-15",
+      "dateLabel": "2025-02-15",
+      "time": null,
+      "city": "雪邦",
+      "venue": "厦门大学马来西亚分校",
+      "status": "completed",
+      "description": "这是首届马中青年华乐交流营闭幕场。台上为四校及特邀乐手组成的联合阵容，曲目按清华校方公开报道中的选摘入档。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "丝绸之路"
+        },
+        {
+          "title": "春华秋实"
+        },
+        {
+          "title": "印象国乐·大曲"
+        },
+        {
+          "title": "瑶族舞曲"
+        },
+        {
+          "title": "百鸟朝凤",
+          "note": "清华民乐队队员担任唢呐协奏"
+        },
+        {
+          "title": "太阳颂"
+        },
+        {
+          "title": "花好月圆",
+          "note": "全体演奏者合奏"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "主办校闭幕演出与参与院校",
+          "url": "https://www.xmu.edu.my/general/posts/events/1st-malaysia-china-youth-chinese-orchestra-exchange-camp-concludes-xmum"
+        },
+        {
+          "label": "清华校团委曲目及合演报道",
+          "url": "https://www.tsinghua.edu.cn/info/1178/117013.htm"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "xmum-yanan-chinese-orchestra-2024-guangdong-exchange",
+      "title": "雅南华乐团与广东民族乐团交流演出",
+      "date": "2024-12-11",
+      "dateLabel": "2024-12-11",
+      "time": null,
+      "city": "雪邦",
+      "venue": "厦门大学马来西亚分校",
+      "status": "completed",
+      "description": "雅南先演两首，随后广东民族乐团演出并开展分声部指导。两团在活动结尾再次同奏《挑山》。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "挑山",
+          "note": "雅南先演，交流尾声全团合奏"
+        },
+        {
+          "title": "渔歌",
+          "note": "按学校报道标题，版本待查"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "厦大马校原报道及演出照片",
+          "url": "https://xmu.edu.my/general/posts/events/guangdong-chinese-orchestra-and-xmum-yanan-chinese-orchestra-club-engage"
+        }
+      ],
+      "mediaIds": [
+        "xmum-yanan-chinese-orchestra-2024-exchange-report-photos"
+      ]
+    }
+  ]
+}

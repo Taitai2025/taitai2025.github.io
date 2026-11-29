@@ -32,6 +32,12 @@
 | 香港大學文化聯會中樂團 | `hku-chinese-orchestra` | [orchestra/hku-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/hku-chinese-orchestra) |
 | 悉尼大学音乐学院中国音乐乐团 | `sydney-chinese-music-ensemble` | [orchestra/sydney-chinese-music-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/sydney-chinese-music-ensemble) |
 | 台大薰風國樂團 | `ntu-xunfeng-chinese-orchestra` | [orchestra/ntu-xunfeng-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ntu-xunfeng-chinese-orchestra) |
+| 剑桥大学华乐团 | `cambridge-chinese-orchestra` | [orchestra/cambridge-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/cambridge-chinese-orchestra) |
+| 伦敦大学亚非学院丝竹中乐团 | `soas-silk-bamboo-ensemble` | [orchestra/soas-silk-bamboo-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/soas-silk-bamboo-ensemble) |
+| 双威大学华乐团 | `sunway-chinese-orchestra` | [orchestra/sunway-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/sunway-chinese-orchestra) |
+| 厦门大学马来西亚分校雅南华乐团 | `xmum-yanan-chinese-orchestra` | [orchestra/xmum-yanan-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/xmum-yanan-chinese-orchestra) |
+| 马来亚大学华乐团 | `malaya-chinese-orchestra` | [orchestra/malaya-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/malaya-chinese-orchestra) |
+| 清华大学学生艺术团民乐队 | `tsinghua-chinese-orchestra` | [orchestra/tsinghua-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/tsinghua-chinese-orchestra) |
 
 可以先用[乐团演出工作台](https://taitai2025.github.io/scores/orchestras/workbench/)读取本站的本团公开活动，填写场地、当地开演时间、节目单及公开媒体链接。下载的 `events.json` 与 `media.json` 可随修改申请提交。若本团分支已经有尚未公开的更新，请把工作台的变更合并到分支里的新版本，再提交给维护者。
 

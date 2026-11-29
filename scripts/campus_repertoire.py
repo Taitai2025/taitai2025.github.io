@@ -53,7 +53,7 @@ def add_contributions(orchestras, programmes, contributions):
                 continue
             orchestras.setdefault(slug, {'name': profile['name'], 'shortName': profile['name'],
                                          'aliases': profile.get('aliases',[])})
-            year = re.match(r'^(\d{4})(?:[-年]|$)', date or event['dateLabel'])
+            year = re.match(r'^(\d{4})(?:-|\s*年|$)', date or event['dateLabel'])
             basis = '公开资料整理' if profile.get('publicationBasis') == 'public-source' else '乐团自主供稿'
             status = '演出公告 · ' if event['status'] == 'scheduled' else ''
             programmes.append({'orchestra': slug, 'event': title, 'date': date,

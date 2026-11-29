@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "sunway-chinese-orchestra",
+  "events": [
+    {
+      "id": "sunway-chinese-orchestra-2026-musical-atlas",
+      "title": "Musical Atlas: Mapping the Echoes",
+      "date": "2026-07-11",
+      "dateLabel": "2026-07-11",
+      "time": "19:00",
+      "city": "双威镇",
+      "venue": "双威大学 JC1",
+      "status": "completed",
+      "description": "第九周年音乐会，包含不同规模的合奏。校方公告未附逐首曲名。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [
+        {
+          "label": "双威大学演出公告",
+          "url": "https://sunwayuniversity.edu.my/events/sunway-university-chinese-orchestra-suco-annual-concert-2026"
+        }
+      ],
+      "mediaIds": [],
+      "utcOffset": "+08:00"
+    },
+    {
+      "id": "sunway-chinese-orchestra-2024-idyll",
+      "title": "Idyll · 七周年音乐会",
+      "date": "2024-10-20",
+      "dateLabel": "2024-10-20",
+      "time": "15:00",
+      "city": "双威镇",
+      "venue": "双威大学 Jeffery Cheah Hall 1",
+      "status": "completed",
+      "description": "这场校内演出以自然为题，双威学生组织档案记录了周年场次。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [
+        {
+          "label": "双威大学场次公告",
+          "url": "https://sunwayuniversity.edu.my/events/2024/idyll-sunway-university-chinese-orchestra-suco"
+        },
+        {
+          "label": "双威学生组织档案",
+          "url": "https://student.sunway.edu.my/campus-life/student-organisations?page=3"
+        }
+      ],
+      "mediaIds": [],
+      "utcOffset": "+08:00"
+    },
+    {
+      "id": "sunway-chinese-orchestra-2024-sunrise-swells",
+      "title": "Sunrise Swells: A Musical Odyssey",
+      "date": "2024-01-21",
+      "dateLabel": "2024-01-21",
+      "time": null,
+      "city": "吉隆坡",
+      "venue": "Temple of Fine Arts",
+      "status": "completed",
+      "description": "艺术设计和媒体专业师生制作及演出皮影，作为现场华乐演出的舞台组成部分。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [
+        {
+          "label": "双威大学演出纪实与剧照",
+          "url": "https://sunwayuniversity.edu.my/news/2024/sunrise-swells-musical-odyssey"
+        }
+      ],
+      "mediaIds": []
+    }
+  ]
+}
