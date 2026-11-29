@@ -588,8 +588,8 @@ window.RESEARCH_CONTENT = {
     },
     {
       "id": "alternating-bb-fixed-score-potential",
-      "zh": "交替 BB 固定谱分数在四点当前谱上的统一势",
-      "en": "A uniform potential for an alternating BB score on up to four current spectral points",
+      "zh": "交替 BB 固定谱分数在五点当前谱上的统一势",
+      "en": "A uniform potential for an alternating BB score on up to five current spectral points",
       "groupZh": "谱步长与 BB 方法",
       "groupEn": "Spectral steps and BB methods",
       "related": [
@@ -597,9 +597,9 @@ window.RESEARCH_CONTENT = {
         "bounded-delay-bb-sharp-rate",
         "bb-three-step-endpoint-extremizers"
       ],
-      "version": "0.3",
-      "releaseDate": "2026.11.28",
-      "pages": 21,
+      "version": "0.4",
+      "releaseDate": "2026.11.29",
+      "pages": 24,
       "archive": true
     },
     {
@@ -1085,6 +1085,35 @@ window.RESEARCH_CONTENT = {
       "version": "0.2",
       "releaseDate": "2026.11.29",
       "pages": 7,
+      "archive": true
+    },
+    {
+      "id": "alternating-bb-six-phase-sharp-bound",
+      "zh": "交替 Barzilai–Borwein 法的六相位上界与均分闭合",
+      "en": "A six-phase bound and balanced closure for alternating Barzilai–Borwein",
+      "groupZh": "谱步长与 BB 方法",
+      "groupEn": "Spectral steps and BB methods",
+      "related": [
+        "alternating-bb-four-phase-sharp-bound",
+        "alternating-bb-fixed-score-potential"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 5,
+      "archive": true
+    },
+    {
+      "id": "bb1-three-spectrum-transverse-growth",
+      "zh": "三谱匹配 BB1 端点轨道的横向增长",
+      "en": "Transverse growth near matched endpoint orbits of three-spectrum BB1",
+      "groupZh": "谱步长与 BB 方法",
+      "groupEn": "Spectral steps and BB methods",
+      "related": [
+        "bb1-three-spectrum-root-superlinear"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 4,
       "archive": true
     }
   ],
