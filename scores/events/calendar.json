@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-11-30",
-  "lastRefreshAttemptAt": "2026-11-30T00:54:47+08:00",
+  "lastRefreshAttemptAt": "2026-11-30T01:03:39+08:00",
   "events": [
     {
       "title": "民族歌剧《小二黑结婚》（音乐会版）",
@@ -20,8 +20,8 @@
       "sourceName": "沈阳音乐学院 · 艺术实践中心",
       "sourceUrl": "https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "604628d95c7097db66faf2fbd3da18345e4a6c1d5b1aaaaf6b57d60a0957d45d",
       "reviewState": "source-verified"
@@ -42,8 +42,8 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Liza---Friends-Viii.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "696281ba8c65efa1c44a69e9a4cfcf2d38ebd73ede0dbeee8bf6b5e370f80465",
       "reviewState": "source-verified"
@@ -64,8 +64,8 @@
       "sourceName": "中央民族乐团 · 演出预告",
       "sourceUrl": "https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55a4029883576b0b2d94793.shtml",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "6ad853ad3fdc226ef242d69eff31f6b580b40825283567642d750b5307c55df4",
       "reviewState": "source-verified"
@@ -87,8 +87,8 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Passing-The-Torch.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "e3ac65e61168f0b361ff5a40775160b286974513885e584c752edcd07934d0c1",
       "reviewState": "source-verified"
@@ -109,8 +109,8 @@
       "sourceName": "北京大学百周年纪念讲堂 · 音乐",
       "sourceUrl": "https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd704b4840eb99919e8f788aa5eb.htm",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "40b9c902d5769a589d742028be2764fc420984798e56e05284cb39341116bc25",
       "reviewState": "source-verified"
@@ -162,8 +162,8 @@
       "sourceName": "澳门伦敦人 · 官方演出公告",
       "sourceUrl": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "ca8324d3b01d4d969a4cfba885ed0662af6902b6c5758ba7f670639baea3b62e",
       "reviewState": "source-verified"
@@ -184,11 +184,33 @@
       "sourceName": "台北市立国乐团 · 官方演出信息",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E25D586D5E5D&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:50:43+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "b3c122cb1cea13c86c67455875992a31139ff3e7a30b5e738c910b59e9fea230",
-      "reviewState": "needs-review"
+      "sourceSha256": "e4b8b11d9ed986c57322290183e43389f16f586d0c949d4242db7746209e9825",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "【名家系列】音緣－吳大江作品音樂會",
+      "sourceTitle": "【名家系列】音緣－吳大江作品音樂會",
+      "venue": "臺北市中山堂中正廳",
+      "city": "台北",
+      "starts": [
+        "2026-12-26T19:30+08:00"
+      ],
+      "performer": "台北市立国乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-26T19:30+08:00 · 臺北市中山堂中正廳",
+      "id": "event-e0f0fcd7b8d32b",
+      "sourceId": "tco",
+      "sourceName": "台北市立国乐团 · 官方演出信息",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&sms=778856C209BCE527&s=A988E25D586D5E5D",
+      "firstVerifiedAt": "2026-11-30T01:03:39+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "9b8044c2a3b6e2ece7c7976e4c24629c9cbeeb92d537ea3aca898cd9ccafb063",
+      "reviewState": "source-verified"
     },
     {
       "title": "胡司令與掌門人",
@@ -207,8 +229,8 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Commander-Hu.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "2ae694423ee12cf814a55909f888f5ac73b6dc02a290813b6b78a11745051997",
       "reviewState": "source-verified"
@@ -229,8 +251,8 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "28fdc472ba7d46cb55cfb2b5b73de522b4ad061498940cdbd31066de487ed441",
       "reviewState": "source-verified"
@@ -251,8 +273,8 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Musics-From-The-Heart---Budding-Composers.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-11-30T00:54:47+08:00",
-      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T01:03:39+08:00",
+      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "c9dfdb722e06e18671ae4bfa8e2aadc59ff74b8714cda03e02ed5e00e975a99e",
       "reviewState": "source-verified"
