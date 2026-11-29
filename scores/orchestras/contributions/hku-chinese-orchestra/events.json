@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "hku-chinese-orchestra",
+  "events": [
+    {
+      "id": "hku-chinese-orchestra-2026-night-ferry",
+      "title": "《夜航船》· 香港大学中乐团秋季音乐会",
+      "date": "2026-11-07",
+      "dateLabel": "2026-11-07",
+      "time": "19:30",
+      "city": "香港",
+      "venue": "香港大学庄月明文化中心 303 剧场",
+      "status": "scheduled",
+      "description": "主办方公告列出了开演时间，并在节目介绍中点出部分曲目。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "春到湘江"
+        },
+        {
+          "title": "云之南"
+        },
+        {
+          "title": "知否知否"
+        },
+        {
+          "title": "红丝绒"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "主办方《夜航船》原演出页",
+          "url": "https://www.art-mate.net/doc/101505"
+        }
+      ],
+      "mediaIds": [
+        "hku-chinese-orchestra-2026-night-ferry-poster"
+      ],
+      "utcOffset": "+08:00"
+    }
+  ]
+}

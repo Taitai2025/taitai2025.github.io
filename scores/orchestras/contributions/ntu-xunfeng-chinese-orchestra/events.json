@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "ntu-xunfeng-chinese-orchestra",
+  "events": [
+    {
+      "id": "ntu-xunfeng-chinese-orchestra-2026-island-sounds-kaohsiung",
+      "title": "《嶋聲》2026 夏季巡演 · 高雄场",
+      "date": "2026-07-30",
+      "dateLabel": "2026-07-30",
+      "time": "19:30",
+      "city": "高雄",
+      "venue": "卫武营国家艺术文化中心音乐厅",
+      "status": "scheduled",
+      "description": "卫武营确认本场时间。主办方综合两场发布的曲目中，此处保留高雄场及两场共有的节目。主办方说明原公告排列并非演出曲序。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "时光下的福尔摩沙",
+          "composer": "曾翊玹"
+        },
+        {
+          "title": "夏",
+          "composer": "卢亮辉"
+        },
+        {
+          "title": "未来的希望",
+          "composer": "刘长远"
+        },
+        {
+          "title": "拉萨行",
+          "composer": "关迺忠",
+          "note": "第一乐章〈布达拉宫〉、第二乐章〈雅鲁藏布江〉"
+        },
+        {
+          "title": "如是",
+          "composer": "王丹红",
+          "note": "古筝协奏曲"
+        },
+        {
+          "title": "春风雨夜情",
+          "composer": "卢亮辉",
+          "note": "笛子协奏曲"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "卫武营高雄场演出页面",
+          "url": "https://aiap.npac-weiwuying.org/programs/69c5dd3c3383ed0008ed7fcc?lang=zh"
+        },
+        {
+          "label": "主办方巡演节目及分场说明",
+          "url": "https://www.opentix.life/event/2048577525953077249"
+        }
+      ],
+      "mediaIds": [],
+      "utcOffset": "+08:00"
+    },
+    {
+      "id": "ntu-xunfeng-chinese-orchestra-2026-summer-master-showcase",
+      "title": "《醺風》2026 夏季高手观摩",
+      "date": "2026-06-18",
+      "dateLabel": "2026-06-18",
+      "time": null,
+      "city": "台北",
+      "venue": "台湾艺术教育馆南海剧场",
+      "status": "completed",
+      "description": "场馆月刊列有本场日期，乐团正式录影确认《秋韵》。此处记已找到现场录影的曲目。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "秋韵",
+          "note": "二胡"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "场馆六月活动表",
+          "url": "https://ed.arte.gov.tw/web/Epaper/index.aspx?Page=1&Para=2250"
+        },
+        {
+          "label": "乐团发布的《秋韵》演出回放",
+          "url": "https://www.youtube.com/watch?v=3wzfcrZV8yU"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "ntu-xunfeng-chinese-orchestra-2025-journey-kaohsiung",
+      "title": "《十分之一歲月的旅途》2025 夏季巡演 · 高雄场",
+      "date": "2025-07-29",
+      "dateLabel": "2025-07-29",
+      "time": "19:30",
+      "city": "高雄",
+      "venue": "卫武营国家艺术文化中心音乐厅",
+      "status": "scheduled",
+      "description": "开演时间依主办方 7 月 28 日的较新公告。曲目按主办方公布的分场差异取高雄场和共有曲目，原公告无演出曲序。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "春华秋实",
+          "composer": "王云飞"
+        },
+        {
+          "title": "飞天",
+          "composer": "徐景新、陈大伟"
+        },
+        {
+          "title": "瑶族舞曲",
+          "composer": "刘铁山、茅沅",
+          "note": "彭修文编曲"
+        },
+        {
+          "title": "拉萨行",
+          "composer": "关迺忠",
+          "note": "第三乐章〈天葬〉、第四乐章〈打鬼〉"
+        },
+        {
+          "title": "年年",
+          "composer": "任重",
+          "note": "笛子协奏曲"
+        },
+        {
+          "title": "商铜",
+          "composer": "王辰威",
+          "note": "第一乐章〈钺：君王的战斧〉"
+        },
+        {
+          "title": "长城随想",
+          "composer": "刘文金",
+          "note": "二胡协奏曲"
+        },
+        {
+          "title": "难忘的泼水节",
+          "composer": "刘文金",
+          "note": "选段"
+        },
+        {
+          "title": "时光下的福尔摩沙",
+          "composer": "曾翊玹",
+          "note": "选段"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "主办方巡演曲目与高雄场公告",
+          "url": "https://www.opentix.life/event/1905511203856830465"
+        },
+        {
+          "label": "乐团官方回放与历年节目入口",
+          "url": "https://linktr.ee/ntuco"
+        }
+      ],
+      "mediaIds": [],
+      "utcOffset": "+08:00"
+    }
+  ]
+}

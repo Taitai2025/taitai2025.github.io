@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "ubc-chinese-music-ensemble",
+  "state": "ready",
+  "publicationBasis": "public-source",
+  "name": "不列颠哥伦比亚大学中国音乐乐团 · UBC Chinese Music Ensemble",
+  "university": "不列颠哥伦比亚大学",
+  "country": "加拿大",
+  "city": "温哥华",
+  "summary": "开设于音乐学院的中国器乐合奏课程，曲目包括江南丝竹、广东音乐和当代民乐。",
+  "intro": [
+    "参与者在一学年内选习一种中国乐器并参加合奏。课程向全校学生开放，非音乐专业学生可与指导教师确认参与条件。",
+    "音乐学院保存演出日程和春季音乐会节目，学生可从同一场合奏中接触地方传统、民歌改编与当代作品。"
+  ],
+  "sections": [
+    "笛",
+    "笙",
+    "二胡",
+    "中胡",
+    "扬琴",
+    "琵琶",
+    "中阮",
+    "大阮",
+    "筝",
+    "三弦与打击"
+  ],
+  "sourceLinks": [
+    {
+      "label": "UBC 音乐学院乐团介绍与校方演出回放",
+      "url": "https://music.ubc.ca/about/student-ensembles/chinese-music-ensemble/"
+    },
+    {
+      "label": "UBC 音乐学院中国音乐活动档案",
+      "url": "https://music.ubc.ca/events/category/featured-chinese-music/"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "UBC 音乐学院学生乐团",
+      "url": "https://music.ubc.ca/about/student-ensembles/chinese-music-ensemble/"
+    }
+  ],
+  "aliases": [
+    "英属哥伦比亚大学",
+    "卑诗大学",
+    "UBC",
+    "Chinese Music Ensemble"
+  ],
+  "credit": "国乐同台据学校、乐团与演出主办方公开档案整理",
+  "updatedOn": "2026-11-30"
+}
