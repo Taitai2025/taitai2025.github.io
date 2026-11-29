@@ -149,7 +149,8 @@ def validate_one(tree,slug,paths):
     require(isinstance(media['media'],list) and len(media['media'])<=200,'单团媒体最多200项')
     event_map={};media_map={};local_media=set();total=0
     for event in events['events']:
-        fields(event,('id','title','date','dateLabel','time','city','venue','status','description','programmeStatus','programme','sourceLinks','mediaIds'),('id','title','date','dateLabel','time','city','venue','status','description','programmeStatus','programme','sourceLinks','mediaIds'),'活动记录')
+        required = ('id','title','date','dateLabel','time','city','venue','status','description','programmeStatus','programme','sourceLinks','mediaIds')
+        fields(event,(*required,'utcOffset'),required,'活动记录')
         require(event['id'].startswith(slug+'-') and SLUG.fullmatch(event['id']) and event['id'] not in event_map,'活动ID需以本团slug开头且不重复')
         event_map[event['id']]=event
         for key in ('title','dateLabel','city','venue'):text(event[key],key,240)
@@ -157,6 +158,10 @@ def validate_one(tree,slug,paths):
         require(event['status'] in {'scheduled','completed','cancelled','postponed'},'活动状态无效')
         if event['date'] is not None:date.fromisoformat(event['date'])
         require(event['time'] is None or bool(re.fullmatch(r'(?:[01][0-9]|2[0-3]):[0-5][0-9]',event['time'])),'时间应为HH:MM或null')
+        offset = event.get('utcOffset')
+        if offset is not None:
+            valid = isinstance(offset,str) and offset != '-00:00' and re.fullmatch(r'[+-](?:(?:0[0-9]|1[0-3]):[0-5][0-9]|14:00)',offset)
+            require(valid and event['date'] and event['time'],'utcOffset须填写活动当地UTC偏移（如+08:00），需要确切日期与时间')
         require(event['programmeStatus'] in {'not-announced','selection','complete'},'programmeStatus无效')
         require(isinstance(event['programme'],list) and len(event['programme'])<=100,'节目单无效')
         require(event['programmeStatus']!='not-announced' or not event['programme'],'未公布节目单不能填写猜测曲目')
@@ -233,10 +238,20 @@ def e(value):return escape(str(value),quote=True)
 def source_html(rows):return '<ul class="contribution-sources">'+''.join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(x["label"])}</a></li>' for x in rows)+'</ul>'
 def media_url(slug,item):return '/'+DIRECTORY+'/'+slug+'/'+item['url'] if item['url'].startswith('media/') else item['url']
 
+def event_time_html(event):
+    label = event['date'] or event['dateLabel']
+    if event['time']:
+        label += ' ' + event['time']
+    if offset := event.get('utcOffset'):
+        timestamp = event['date'] + 'T' + event['time'] + offset
+        return f'<time datetime="{e(timestamp)}">{e(label)}（UTC{e(offset)}）</time>'
+    if event['date']:
+        return f'<time datetime="{e(event["date"])}">{e(label)}</time>'
+    return e(label)
+
 def event_html(record,event):
     slug=record['profile']['orchestraSlug'];media={m['id']:m for m in record['media']}
     status={'scheduled':'演出公告','completed':'活动记录','cancelled':'已取消','postponed':'已延期'}[event['status']]
-    when=event['date'] or event['dateLabel'];when+=(' '+event['time']) if event['time'] else ''
     programme=''
     if event['programme']:
         label={'selection':'已公布部分曲目','complete':'完整节目单'}[event['programmeStatus']]
@@ -248,7 +263,7 @@ def event_html(record,event):
         if item['publicDisplayApproved'] and item['kind'] in {'photo','poster'} and not urlsplit(url).path.lower().endswith('.pdf'):
             image=f'<a href="{e(url)}"><img src="{e(url)}" alt="{e(item["caption"])}" loading="lazy" decoding="async"></a>'
         pictures+=f'<figure>{image}<figcaption><a href="{e(url)}">{e(item["caption"])}</a> · {e(item["credit"])} · <a href="{e(item["sourceUrl"])}">原始出处</a><p>{e(item["rights"])}</p></figcaption></figure>'
-    return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {e(when)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_html(event["sourceLinks"])}</article>'
+    return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {event_time_html(event)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_html(event["sourceLinks"])}</article>'
 
 def detail_section(record):
     if not record or record['profile']['state']!='ready':return ''
@@ -263,7 +278,8 @@ def build(api,records=None,known_slugs=()):
     for slug,record in ready.items():
         if slug not in known_slugs:
             p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record),active='/scores/orchestras/',styles=(asset_url(),))
-    intro=api.hero('乐团自主投稿','各校演出与自主更新','来自各团公开投稿的简介、演出时间、场地和节目资料。与全国主要乐团演出日历分开整理；具体安排请核对本团原始公告。')
+    actions = '<div class="hero-actions">'+api.anchor('/scores/orchestras/submit/','提交本团资料','button primary')+api.anchor('/scores/en/#join','English submissions','button')+'</div>'
+    intro=api.hero('乐团自主投稿','各校演出与自主更新','由各校乐团提交简介、演出时间、场地和节目资料。演出按原始公告的当地日期与时间显示，从对应乐团页面查看出处。',actions)
     intro+='<section class="shell"><p><a href="/scores/orchestras/contribution-guide.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
     intro+=''.join('<h2><a href="/scores/orchestras/'+slug+'/#member-contribution">'+e(r['profile']['name'])+'</a></h2>'+''.join(event_html(r,x) for x in r['events']) for slug,r in ready.items())
     if not ready:intro+='<p>目前尚无经本团确认、进入正式站点的自主维护记录。已收录乐团可以从各自目录开始填写，核对后通过投稿分支提交。</p>'

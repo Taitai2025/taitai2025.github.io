@@ -58,7 +58,8 @@ JSON 使用英文双引号；相邻项目以英文逗号分隔，最后一项后
 | --- | --- |
 | `id` | 稳定小写 ID，以本团 slug 加 `-` 开头；同一活动后续更正继续用原 ID。 |
 | `title`、`description` | 真实名称和简要说明，不从照片猜活动。 |
-| `date`、`dateLabel`、`time` | 确知日期用 `YYYY-MM-DD`；不确定则 `date: null`，在 dateLabel 保留已知精度。时间用 `HH:MM` 或 `null`，说明当地时间语境。报道发表日不能代替演出日。 |
+| `date`、`dateLabel`、`time` | 确知日期用 `YYYY-MM-DD`。日期不确定时填 `date: null`，在 dateLabel 保留已知精度。时间用当地 `HH:MM` 或 `null`。公告发表日与演出日分别记录。 |
+| `utcOffset` | 选填，写演出当日当地时间相对 UTC 的偏移，例如 `+08:00`、`-05:00`。当地实行夏令时的，请按演出日期核对偏移。只有精确日期和时间时才填，不确定可省略。 |
 | `city`、`venue` | 公告中的城市与场地。 |
 | `status` | `scheduled`（公告）、`completed`（已举办）、`cancelled`（取消）、`postponed`（延期）。有变化及时改原记录。 |
 | `programmeStatus`、`programme` | `not-announced` 对应空列表；`selection` 为部分曲目；`complete` 为有原始依据的完整节目单。每首至少写 title，可加 composer、note。 |
