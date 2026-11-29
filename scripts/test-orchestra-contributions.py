@@ -68,7 +68,8 @@ class ContributionTests(unittest.TestCase):
         output=[];api=SimpleNamespace(output=lambda *a,**k:output.append((a,k)),hero=lambda *a:'<h1>'+a[1]+'</h1>',anchor=lambda url,label,cls:f'<a href="{url}">{label}</a>')
         c.build(api,c.load_all(root));self.assertEqual([a[0] for a,k in output],['/scores/campus-events/'])
         p['state']='ready';self.write(base,p,e,m);output.clear();c.build(api,c.load_all(root))
-        self.assertEqual([a[0] for a,k in output],['/scores/orchestras/test-orchestra/','/scores/campus-events/'])
+        self.assertEqual([a[0] for a,k in output],['/scores/orchestras/test-orchestra/','/scores/orchestras/workbench/','/scores/campus-events/'])
+        self.assertIn('测试夹具乐团',output[1][0][3])
         self.assertIn('测试场地',output[0][0][3]);self.assertNotIn('/scores/events/',[a[0] for a,k in output])
     def test_member_can_choose_an_approved_directory_photo(self):
         root=self.folder();base,p,e,m=self.fixture(root);mid='test-orchestra-cover'

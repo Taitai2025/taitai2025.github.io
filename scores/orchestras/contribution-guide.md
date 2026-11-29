@@ -33,6 +33,8 @@
 | 悉尼大学音乐学院中国音乐乐团 | `sydney-chinese-music-ensemble` | [orchestra/sydney-chinese-music-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/sydney-chinese-music-ensemble) |
 | 台大薰風國樂團 | `ntu-xunfeng-chinese-orchestra` | [orchestra/ntu-xunfeng-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ntu-xunfeng-chinese-orchestra) |
 
+可以先用[乐团演出工作台](https://taitai2025.github.io/scores/orchestras/workbench/)读取本站的本团公开活动，填写场地、当地开演时间、节目单及公开媒体链接。下载的 `events.json` 与 `media.json` 可随修改申请提交。若本团分支已经有尚未公开的更新，请把工作台的变更合并到分支里的新版本，再提交给维护者。
+
 本团文件都在 `scores/orchestras/contributions/<slug>/`。维护者负责准备和更新官方投稿分支；第一次参与，请先在讨论区或联系页说明所属乐团及可公开核对的身份或资料来源，确认自己的 slug 和投稿目标分支。新乐团先与维护者确认唯一目录名，再使用 `scores/orchestras/contribution-template/` 的起始模板，不借用别团目录。
 
 不需要获得整个仓库的写权限。成员在自己的 **fork** 中使用同名 `orchestra/<slug>` 分支，通过 Pull Request（PR，修改申请）提交。分支命名和本地校验不等于 GitHub 已开启分支保护；正式合并与发布仍由维护者核对，不能把投稿分支合并成功当作网站已经上线。
