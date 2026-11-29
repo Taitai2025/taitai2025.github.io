@@ -1141,9 +1141,9 @@ window.RESEARCH_CONTENT = {
         "exact-isospectral-query-recovery",
         "finite-seed-isospectral-query"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.30",
-      "pages": 5,
+      "pages": 11,
       "archive": true
     },
     {
