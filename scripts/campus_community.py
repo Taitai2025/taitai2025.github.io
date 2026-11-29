@@ -1,0 +1,105 @@
+"""A public community front door, with real outbound discussions and draft intake."""
+from hashlib import sha256
+from html import escape
+import json
+from pathlib import Path
+import score_community
+
+ROOT = Path(__file__).resolve().parent.parent
+DISCUSSIONS = 'https://github.com/Taitai2025/taitai2025.github.io/discussions'
+NEW_TOPIC = DISCUSSIONS + '/new'
+
+def e(value):
+    return escape(str(value), quote=True)
+
+def asset_url(name):
+    path = ROOT / 'scores/community' / name
+    return '/scores/community/' + name + '?v=' + sha256(path.read_bytes()).hexdigest()[:12]
+
+def a(url, text, cls=''):
+    return f'<a href="{e(url)}"'+(f' class="{e(cls)}"' if cls else '')+f'>{e(text)}</a>'
+
+def heading(kicker, title, more=''):
+    return f'<div class="campus-section-heading"><h2>{e(title)}</h2>{more}</div>'
+
+def topic_cards():
+    items = [
+        ('01','选曲与编制','介绍曲目难度、声部与排练时间，一起寻找适合这支乐团的作品。','选曲与编制','q-a'),
+        ('02','排练与教学','分享一次声部分工、排练安排或新团员教学中奏效的做法。','排练与教学','show-and-tell'),
+        ('03','谱源与勘误','带上原站链接，或写清版本、声部、小节和问题，方便他人核对。','谱源与勘误','q-a'),
+        ('04','校园与舞台','讲讲乐团日常、音乐会与交流经历，也欢迎提出社区的新想法。','校园与舞台','general'),
+    ]
+    return '<div class="campus-topics">'+''.join(f'<article><h3>{e(title)}</h3><p>{e(copy)}</p>{a(NEW_TOPIC+"?category="+category,"发起"+label+"话题 ↗","text-link")}</article>' for n,title,copy,label,category in items)+'</div>'
+
+def hub():
+    body = '''<div class="campus-page"><section class="campus-banner"><div class="shell"><h1>交流与共建</h1><p class="campus-lede">交流选曲、编制与排练问题，分享公开资源、演出和校园故事。</p><div class="actions">'''
+    body += a(DISCUSSIONS,'进入社区讨论 ↗','button primary')+a('/scores/community/share/','分享资源与演出','button')
+    body += '''</div></div></section><section class="shell">'''+heading('', '讨论方向')+topic_cards()+'''<p class="campus-note">讨论在 GitHub Discussions 中进行。登录 GitHub 后可发起和回复话题；也可以先阅读，或通过邮件分享资料。</p><div class="campus-discussion-links">'''+a(DISCUSSIONS+'/categories/q-a','阅读问答 ↗')+a(DISCUSSIONS+'/categories/show-and-tell','阅读资源与经验分享 ↗')+a(DISCUSSIONS+'/categories/ideas','为社区提建议 ↗')+'''</div></section>'''
+    body += '<section class="campus-tinted"><div class="shell">'+heading('', '分享与投稿')+'''<div class="campus-three">
+    <article><h3>曲谱与资源</h3><p>分享公开谱源、教程、演出录像或工具，写下适用场景和资料出处。</p>'''+a('/scores/community/share/?type=resource#share-draft','整理资源分享 →')+'''</article>
+    <article><h3>演出信息</h3><p>提供学校、乐团或主办方的公开公告，补齐城市、时间、地点和官方观演入口。</p>'''+a('/scores/events/#submit','补充演出线索 →')+'''</article>
+    <article><h3>乐团介绍</h3><p>介绍你们的声部、排练和校园故事，配上有图注、可展示的真实照片。</p>'''+a('/scores/orchestras/submit/','提交乐团介绍 →')+'''</article></div></div></section>'''
+    body += '<section class="shell"><div class="campus-callout"><div><h2>如何参与</h2><p>写清上下文、保留出处，用友善而具体的回复帮助彼此。</p></div><div class="actions">'+a('/scores/community/participate/','阅读参与指南','button')+a(NEW_TOPIC,'发起一个话题 ↗','button primary')+'</div></div></section></div>'
+    return body
+
+def share():
+    f = score_community.field
+    recipient = score_community.config()['email']
+    fields = '<label class="community-field"><span>分享类型</span><select name="分享类型" data-share-type><option>公开资源</option><option>演出线索</option><option>排练经验</option><option>谱件勘误</option><option>社区建议</option></select></label>'
+    fields += f('标题或作品名称','作品名称',required=True,maximum=160,placeholder='用一句话说明你想分享的内容')
+    fields += f('公开来源链接','公开来源链接',required=True,rows=2,maximum=1600,placeholder='原站、学校、乐团或主办方的公开页面；多个链接可分行填写')
+    fields += f('内容简介与适用场景','内容简介',required=True,rows=4,maximum=2400,placeholder='它能帮助谁？演出请补充城市、时间、场地及官方观演入口；勘误请写版本、声部和小节。')
+    fields += f('来源、署名与分享范围','来源与分享范围',required=True,rows=3,maximum=1200,placeholder='注明作者或机构、资料类型与使用说明。分享原站链接即可；自有资料请说明可公开范围。')
+    fields += f('回复方式（仅发送给维护者，可选）','回复方式',maximum=240,placeholder='邮箱或其他方便联系你的方式')
+    fields += '<label class="community-confirm"><input type="checkbox" name="来源确认" value="已确认公开来源与分享范围" required><span>我已说明资料出处与分享范围，确认所填链接可以公开访问。</span></label>'
+    template = '分享类型：\n标题：\n公开来源链接：\n内容简介与适用场景：\n来源、署名与分享范围：\n回复方式（可选）：\n'
+    mail = score_community.mailto('国乐谱汇 · 资源分享与交流',template)
+    return '''<div class="campus-page"><section class="campus-banner compact"><div class="shell"><h1>曲谱资料与投稿</h1><p class="campus-lede">公开谱源、教学方法、校园演出，或一个有据可查的小修正。保留原作者与原站，让其他人能够继续核对。</p><div class="actions">'''+a(NEW_TOPIC+'?category=show-and-tell','直接到 GitHub 发起分享 ↗','button primary')+a(mail,'直接用邮件投稿','button')+'''</div></div></section><section class="shell campus-share-grid"><div>
+    <form id="share-draft" class="community-form" data-community-draft="资源分享与交流" data-recipient="'''+e(recipient)+'''" action="#share-draft"><fieldset disabled><legend>先整理一份分享草稿</legend><p>内容只在当前页面整理。核对后可复制到公开讨论，或打开邮件应用发送给维护者。</p>'''+fields+'''<button hidden class="button primary" type="submit" data-draft-submit>整理分享草稿</button></fieldset>'''+score_community.draft_output()+'''</form><noscript><p>可直接使用上方邮件入口，或下载下方模板填写后发送。</p></noscript>
+    </div><aside class="campus-share-aside"><h2>分享前，带上这些信息</h2><ol><li>让标题清楚、具体。</li><li>优先使用作者、学校、乐团与出版机构的原始入口。</li><li>说明是完整资料、节选、预告还是经验记录。</li><li>演出安排以主办方最新公告为准。</li></ol><p>公开讨论中使用昵称即可。私人联系方式、非公开谱件与打开密码，请通过原约定的私下渠道沟通。</p>'''+a('/scores/community/share-template.txt','下载 TXT 分享模板','button')+'''<p class="campus-note">'''+a('/scores/contact/','邮箱、微信与 QQ')+''' · '''+a('/scores/community/participate/','了解整理与收录')+'''</p></aside></section><section class="shell"><div class="campus-callout"><div><h2>希望大家一起讨论？</h2><p>整理草稿后，复制到 GitHub Discussions。其他人可以在同一话题下继续补充，维护者再核对适合收录的内容。</p></div>'''+a(NEW_TOPIC,'打开新话题 ↗','button primary')+'''</div></section></div>'''
+
+def participate():
+    return '''<div class="campus-page"><section class="campus-banner compact"><div class="shell"><h1>参与指南</h1><p class="campus-lede">演奏者、指挥、老师、编配者和刚加入乐团的同学，都可以带着自己的经验加入。</p></div></section><section class="shell campus-guide"><article><h2>投稿与收录流程</h2><ol class="campus-steps"><li><strong>找到合适的入口</strong><p>想听听大家的意见，发起公开讨论；分享资料，可使用分享草稿；乐团介绍进入专门投稿页。</p></li><li><strong>把事实和经验说清楚</strong><p>资料写明作者、版本和原站；排练经验注明编制与使用场景；图片标明活动、日期精度与图注。</p></li><li><strong>让讨论可以继续</strong><p>对具体问题补充具体信息。资料需要修正时，在原话题说明更新，便于后来的人找到完整上下文。</p></li><li><strong>核对后进入目录</strong><p>公开讨论中的建议不会自动变成站点事实。维护者核对来源、适用范围和重复条目后，更新相应曲目、活动或乐团页面。</p></li></ol></article><aside><h2>讨论约定</h2><ul><li>讨论作品与做法，尊重不同水平和编制的乐团。</li><li>引用别人的内容时保留署名与出处。</li><li>演出信息写明主办方，资源分享说明使用范围。</li><li>需要更正或移除内容，可联系维护者并附页面链接。</li></ul><div class="actions">'''+a(NEW_TOPIC,'发起讨论 ↗','button primary')+a('/scores/community/share/','分享资源','button')+'''</div><p class="campus-note">GitHub 登录后可发帖和回复。不使用 GitHub，也可以通过邮件、微信或 QQ 投稿。</p>'''+a('/scores/contact/','查看联系方式 →')+'''</aside></section></div>'''
+
+def home(api):
+    catalogue = json.loads((api.SCORES/'collection-index.json').read_text())['records']
+    orchestras = json.loads((api.SCORES/'orchestras/data.json').read_text())['orchestras']
+    works = json.loads((api.SCORES/'data/works.json').read_text())
+    version_count = sum(x['kind']=='已发布简谱' for x in catalogue)
+    open_count = sum(x['kind']=='原站开放谱本' for x in catalogue)
+    picture = orchestras[0]['cover']
+    photo = f'<figure class="campus-hero-photo"><img src="{e(picture["src"])}" alt="{e(picture["alt"])}" width="{picture["width"]}" height="{picture["height"]}" fetchpriority="high" decoding="async"><figcaption>{e(picture["caption"])} · {e(picture["dateLabel"])} · {a(picture["sourceUrl"],"图片出处")}</figcaption></figure>'
+    body = '''<div class="campus-page"><section class="campus-home"><div class="frame campus-home-grid"><div><h1>高校国乐社区</h1><p class="campus-lede">找曲谱、看演出、认识乐团，<br>一起交流选曲与排练中的经验。</p><form class="home-search" method="get" action="/scores/search/"><label class="sr-only" for="home-q">搜索曲名、作曲家、乐器、谱式或机构</label><input id="home-q" name="q" type="search" maxlength="180" placeholder="曲名、作曲家、乐器或机构"><button class="button primary" type="submit">找谱</button></form><div class="quick-search"><span>试试</span>'''
+    from urllib.parse import urlencode
+    body += ''.join(a('/scores/search/?'+urlencode({'q':q}),q,'quick-link') for q in ['秦兵马俑','高音笙 首调','拉德茨基'])
+    body += '</div><div class="actions campus-hero-actions">'+a('/scores/repertoire-index/','浏览曲目索引','button')+a(DISCUSSIONS,'进入讨论区 ↗','button')+'</div></div>'+photo+'</div></section>'
+    body += '<section class="shell"><div class="campus-four">'
+    for url,title,copy in [('/scores/repertoire-index/','选曲与用谱','查作品、版次、声部和原站来源。'),('/scores/events/','演出日历','按城市和日期，查看公开演出安排。'),('/scores/orchestras/','乐团风采','认识不同校园的乐团与活动。'),('/scores/community/','交流共建','分享资源、请教问题、交流排练。')]:
+        body += f'<article><h2>{a(url,title)}</h2><p>{e(copy)}</p></article>'
+    body += '</div></section><section class="shell">'+heading('', '常用曲谱与工具',a('/scores/library/','全部已发布简谱 →','text-link'))
+    body += '<div class="cards campus-editions">'
+    for work in sorted(works,key=lambda w:w['priority'])[:3]:
+        body += api.card(work['title'],work['summary'],'/scores/work/'+work['slug']+'/',meta=work['version']+' · '+str(work['partCount'])+' 份分谱')
+    body += f'</div><p class="campus-note">现有 {version_count} 个已发布简谱版本、{open_count} 份原站开放谱本；具体来源与查阅方式见对应条目。</p><div class="campus-resource-links">'
+    for url,title,copy in [('/scores/library/','专业谱库','版本、声部与查阅方式'),('/scores/open/','免费谱库','按具体原谱与许可取用'),('/scores/sources/','官方总谱来源','出版、乐团与馆藏入口'),('/scores/arrangements/','编配案例','不同编制与谱式'),('/scores/tools/','排练工具','编制与MusicXML试配'),('/scores/guides/','排练指南','校谱与版本交接')]:
+        body += f'<a href="{url}"><h3>{e(title)}</h3><p>{e(copy)}</p><span aria-hidden="true">↗</span></a>'
+    body += '</div></section>'
+    tiles=[]
+    for orchestra in orchestras[:2]:
+        image=orchestra.get('hero') or orchestra['cover']
+        route='/scores/orchestras/'+orchestra['slug']+'/'
+        tiles.append(f'<article class="campus-orchestra-card"><a class="campus-orchestra-photo" href="{route}"><img src="{e(image["src"])}" alt="{e(image["alt"])}" width="{image["width"]}" height="{image["height"]}" loading="lazy" decoding="async"></a><div><h3>{a(route,orchestra["name"])}</h3><p>{e(orchestra["summary"])}</p>{a(route,"查看乐团介绍 →")}</div></article>')
+    body += '<section class="campus-tinted"><div class="shell">'+heading('', '认识校园里的乐团',a('/scores/orchestras/','全部乐团 →','text-link'))+'<div class="campus-orchestra-grid">'+''.join(tiles)+'</div></div></section>'
+    body += '<section class="shell"><div class="campus-callout"><div><h2>分享资源与排练经验</h2><p>提供原始出处与具体场景，方便其他乐团参考。也欢迎补充演出线索、乐团介绍和勘误。</p></div><div class="actions">'+a('/scores/community/share/','整理分享资料','button primary')+a(NEW_TOPIC+'?category=show-and-tell','公开发帖 ↗','button')+'</div></div></section></div>'
+    return body
+
+def build(api):
+    for route,title,description,body in [
+        ('/scores/community/','高校民乐交流与共建','国乐谱汇社区大厅：围绕选曲、编制、排练、谱源和校园演出开展真实交流，前往GitHub Discussions发起话题或分享资料。',hub()),
+        ('/scores/community/share/','分享资源、演出与排练经验','为国乐谱汇补充公开谱源、教程、演出线索与排练经验。保留来源，整理本机草稿后通过公开讨论或邮件发送。',share()),
+        ('/scores/community/participate/','社区参与指南','了解如何参与国乐谱汇社区讨论、分享公开资源、提交高校乐团资料与反馈勘误，以及来源核对和收录的实际流程。',participate()),
+    ]:
+        api.output(route,title,description,body,active='/scores/community/',script=score_community.asset_url('community.js'),schema={'@context':'https://schema.org','@type':'WebPage','name':title,'url':api.BASE+route,'inLanguage':'zh-CN'})
+    template='国乐谱汇 · 资源分享与交流\n\n分享类型：\n标题：\n公开来源链接：\n内容简介与适用场景：\n来源、署名与分享范围：\n回复方式（可选）：\n\n请将草稿粘贴到 GitHub Discussions，或发送至 '+score_community.config()['email']+'。\n公开讨论中请勿附私人联系方式、非公开资料或打开密码。\n'
+    (api.SCORES/'community/share-template.txt').write_text(template,encoding='utf-8',newline='\n')
+    api.output('/scores/','高校民乐交流、曲目与演出社区','国乐谱汇连接校园国乐参与者：查找曲目与谱源、浏览演出日历、认识高校乐团、交流排练经验并分享公开资源。',home(api),script='/scores/legacy-links.js',schema={'@context':'https://schema.org','@type':'WebSite','name':'国乐谱汇','url':api.BASE+'/scores/','inLanguage':'zh-CN'})

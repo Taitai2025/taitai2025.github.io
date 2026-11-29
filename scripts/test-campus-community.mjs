@@ -1,0 +1,86 @@
+// Real generated pages; all interaction tests are offline and block networking.
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import test from 'node:test';
+import {JSDOM} from 'jsdom';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const origin='https://taitai2025.github.io';
+const discussion='https://github.com/Taitai2025/taitai2025.github.io/discussions';
+const routes=['/scores/','/scores/community/','/scores/community/share/','/scores/community/participate/'];
+const source=fs.readFileSync(path.join(root,'scores/community/community.js'),'utf8');
+function page(route){return new JSDOM(fs.readFileSync(path.join(root,route,'index.html'),'utf8'),{url:origin+route,runScripts:'outside-only'});}
+test('community front door retains working search, catalogue, planner and actual discussions',()=>{
+  const dom=page('/scores/');try{
+    const d=dom.window.document;
+    assert.equal(d.querySelector('h1').textContent,'高校国乐社区');
+    const form=d.querySelector('form[action="/scores/search/"]');
+    assert.ok(form);assert.equal(form.method,'get');assert.ok(form.querySelector('input[name=q]'));
+    for(const href of ['/scores/library/','/scores/open/','/scores/sources/','/scores/repertoire-index/','/scores/events/','/scores/orchestras/','/scores/community/','/scores/tools/','/scores/planner/'])assert.ok(d.querySelector(`a[href="${href}"]`),href);
+    assert.ok(d.querySelector(`a[href="${discussion}"]`));
+    assert.equal(d.querySelectorAll('.campus-frontdesk').length,0);
+    assert.equal(d.querySelectorAll('.campus-four').length,1);
+    assert.ok(d.querySelectorAll('.campus-editions a[href^="/scores/work/"]').length>=3);
+    assert.ok(d.querySelector('.campus-hero-photo img[width][height][alt]'));
+  }finally{dom.window.close();}
+});
+test('all new pages have real links, unique IDs and native keyboard navigation',()=>{
+  for(const route of routes){
+    const dom=page(route);try{
+      const d=dom.window.document;
+      assert.equal(d.querySelectorAll('h1').length,1,route);
+      assert.equal(d.querySelector('link[rel=canonical]').href,origin+route);
+      const ids=[...d.querySelectorAll('[id]')].map(x=>x.id);assert.equal(ids.length,new Set(ids).size,route);
+      assert.ok(d.querySelector('details.campus-nav-more>summary'));
+      for(const a of d.querySelectorAll('a[href]')){
+        const u=new URL(a.href);
+        if(u.origin!==origin)continue;
+        const file=path.join(root,u.pathname,u.pathname.endsWith('/')?'index.html':'');
+        assert.ok(fs.existsSync(file),`${route}: ${u.pathname}`);
+        if(u.hash){const target=new JSDOM(fs.readFileSync(file,'utf8'));try{assert.ok(target.window.document.getElementById(decodeURIComponent(u.hash.slice(1))),`${route}: ${u.pathname}${u.hash}`);}finally{target.window.close();}}
+      }
+    }finally{dom.window.close();}
+  }
+});
+test('sharing works without JavaScript and does not imply an upload endpoint',()=>{
+  const dom=page('/scores/community/share/');try{
+    const d=dom.window.document;
+    assert.ok(d.querySelector('a[href^="mailto:"]'));
+    assert.ok(d.querySelector(`a[href="${discussion}/new?category=show-and-tell"]`));
+    assert.equal(d.querySelector('fieldset').disabled,true);
+    assert.equal(d.querySelector('[data-draft-submit]').hidden,true);
+    assert.equal(d.querySelectorAll('input[type=file]').length,0);
+    assert.ok(d.querySelector('a[href="/scores/community/share-template.txt"]'));
+    assert.match(d.body.textContent,/登录|GitHub/);
+  }finally{dom.window.close();}
+});
+test('event drafts prefill and remain local; edits invalidate the old draft',()=>{
+  const dom=page('/scores/community/share/');try{
+    const w=dom.window,d=w.document;w.history.replaceState({},'', '?type=event#share-draft');
+    const outbound=[];w.fetch=(...a)=>{outbound.push(a);throw Error('No network');};w.XMLHttpRequest.prototype.open=function(...a){outbound.push(a);throw Error('No network');};
+    w.Storage.prototype.setItem=function(...a){outbound.push(a);};
+    w.eval(source);
+    const form=d.querySelector('[data-community-draft]');assert.equal(form.querySelector('fieldset').disabled,false);
+    assert.equal(form.elements.namedItem('分享类型').value,'演出线索');
+    for(const [name,value] of Object.entries({'作品名称':'测试音乐会','公开来源链接':'https://example.edu/concert','内容简介':'学校公开演出，时间地点见原公告。','来源与分享范围':'学校主办方公开公告'}))form.elements.namedItem(name).value=value;
+    form.elements.namedItem('来源确认').checked=true;
+    const event=new w.Event('submit',{bubbles:true,cancelable:true});form.dispatchEvent(event);assert.ok(event.defaultPrevented);
+    assert.equal(form.querySelector('[data-draft-result]').hidden,false);
+    assert.match(form.querySelector('[data-draft-text]').value,/演出线索/);
+    assert.ok(form.querySelector('[data-draft-mail]').href.startsWith('mailto:'));
+    assert.match(form.querySelector('[data-draft-status]').textContent,/尚未发送/);
+    form.elements.namedItem('作品名称').dispatchEvent(new w.Event('input',{bubbles:true}));
+    assert.equal(form.querySelector('[data-draft-result]').hidden,true);
+    assert.equal(form.querySelector('[data-draft-mail]').hasAttribute('href'),false);
+    assert.equal(outbound.length,0);
+  }finally{dom.window.close();}
+});
+test('native nav closes with Escape and restores focus without remote calls',()=>{
+  const dom=page('/scores/');try{
+    const w=dom.window,d=w.document;w.eval(fs.readFileSync(path.join(root,'scores/community/campus-nav.js'),'utf8'));
+    const menu=d.querySelector('.campus-nav-more');menu.open=true;
+    d.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+    assert.equal(menu.open,false);assert.equal(d.activeElement,menu.querySelector('summary'));
+  }finally{dom.window.close();}
+});

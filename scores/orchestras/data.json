@@ -98,24 +98,50 @@
         }
       ],
       "hero": {
-        "src": "/assets/images/music/qingfeng-2025-curtain-call.webp",
-        "alt": "青风抚乐专场结束后，NMOU 团员持乐器在舞台上合影",
-        "caption": "“青风抚乐”专场 · 谢幕合影",
-        "dateLabel": "2025.06.15",
-        "width": 1600,
-        "height": 1067,
-        "sourceUrl": "/#activity-nmou-2025-qingfeng"
+        "src": "/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp",
+        "alt": "2023“贺廿迎春”：乐团在合肥大剧院的合奏舞台。",
+        "caption": "2023“贺廿迎春”：乐团在合肥大剧院的合奏舞台。",
+        "dateLabel": "2023 年 4 月 2 日",
+        "width": 1800,
+        "height": 1201,
+        "sourceUrl": "https://news.ustc.edu.cn/info/1047/82386.htm",
+        "sourceLabel": "中国科大新闻网",
+        "objectPosition": "50% 62%"
       },
       "cover": {
-        "src": "/assets/images/music/nmou-orchestra-concert.webp",
-        "alt": "NMOU 民族管弦乐团在舞台上演奏，指挥面对各乐器声部",
-        "caption": "NMOU 民族管弦乐演出",
-        "dateLabel": "原图未标注日期",
-        "width": 1269,
-        "height": 846,
-        "sourceUrl": "/#resume"
+        "src": "/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp",
+        "alt": "2023“贺廿迎春”：乐团在合肥大剧院的合奏舞台。",
+        "caption": "2023“贺廿迎春”：乐团在合肥大剧院的合奏舞台。",
+        "dateLabel": "2023 年 4 月 2 日",
+        "width": 1800,
+        "height": 1201,
+        "sourceUrl": "https://news.ustc.edu.cn/info/1047/82386.htm",
+        "sourceLabel": "中国科大新闻网",
+        "objectPosition": "50% 62%"
       },
       "gallery": [
+        {
+          "src": "/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp",
+          "alt": "2023“贺廿迎春”：乐团在合肥大剧院的合奏舞台。",
+          "caption": "2023“贺廿迎春”：乐团在合肥大剧院的合奏舞台。",
+          "dateLabel": "2023 年 4 月 2 日",
+          "width": 1800,
+          "height": 1201,
+          "sourceUrl": "https://news.ustc.edu.cn/info/1047/82386.htm",
+          "sourceLabel": "中国科大新闻网",
+          "objectPosition": "50% 62%"
+        },
+        {
+          "src": "/assets/images/music/nmou-archive-p-ustc-2023-heyinian-04.webp",
+          "alt": "2023“贺廿迎春”：弹拨声部的舞台片段。",
+          "caption": "2023“贺廿迎春”：弹拨声部的舞台片段。",
+          "dateLabel": "2023 年 4 月 2 日",
+          "width": 1010,
+          "height": 673,
+          "sourceUrl": "https://news.ustc.edu.cn/info/1047/82386.htm",
+          "sourceLabel": "中国科大新闻网",
+          "objectPosition": "50% 42%"
+        },
         {
           "src": "/assets/images/music/qingfeng-2025-curtain-call.webp",
           "alt": "青风抚乐专场结束后，NMOU 团员持乐器在舞台上合影",
@@ -196,6 +222,17 @@
           "width": 1269,
           "height": 846,
           "sourceUrl": "/#resume"
+        },
+        {
+          "src": "/assets/images/music/nmou-archive-p-ustc-2023-heyinian-05.webp",
+          "alt": "2023“贺廿迎春”：指挥与拉弦声部。",
+          "caption": "2023“贺廿迎春”：指挥与拉弦声部。",
+          "dateLabel": "2023 年 4 月 2 日",
+          "width": 1011,
+          "height": 674,
+          "sourceUrl": "https://news.ustc.edu.cn/info/1047/82386.htm",
+          "sourceLabel": "中国科大新闻网",
+          "objectPosition": "50% 42%"
         }
       ],
       "videos": [
@@ -290,7 +327,7 @@
         "note": "乐团基本介绍依据站主提供的微信公众号原稿整理，原稿编辑为杨书泰，公众号于 2026 年 4 月 26 日发表原文。活动档案结合年审答辩、年度总结、新生介绍、公开奖学金答辩与个人实践材料、学校及机构新闻和参与者公开活动记录整理；照片逐张保留对应活动与出处，日期按证据能够支持的精度记录。原介绍的“70 余位正式演奏员”“23 届专场音乐会”及其他材料中的人数、届数均属于各自文稿时点，不代表当前人数或累计届数。",
         "outlook": "乐团以“传承经典、创新未来”为方向，在校学生社团管理指导委员会指导下持续开展活动。招新、排练时间与当前组织信息，请以乐团官方渠道的最新发布为准。"
       },
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-11-30",
       "documents": {
         "annualReport": {
           "title": "2025—2026 学年工作总结",
@@ -361,7 +398,13 @@
           "document": "anhuiArtsAward"
         }
       ],
-      "galleryTitle": "让照片说说小乐的日常"
+      "galleryTitle": "让照片说说小乐的日常",
+      "heroSequence": [
+        "/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp",
+        "/assets/images/music/nmou-archive-p-ustc-2023-heyinian-04.webp",
+        "/assets/images/music/weekly-rehearsal-spring-ensemble.webp"
+      ],
+      "galleryNote": "2023“贺廿迎春”的三张照片来自中国科大新闻网既有公开报道；其余图注与日期沿用原有活动记录。全部照片保留各自出处，未标拍摄日的照片不推定日期。可横向浏览并打开单张图片。"
     },
     {
       "slug": "npu-folk-orchestra",
@@ -462,17 +505,19 @@
         "width": 1090,
         "height": 614,
         "sourceUrl": "#sources",
-        "sourceLabel": "投稿与图注说明"
+        "sourceLabel": "投稿与图注说明",
+        "fit": "contain"
       },
       "cover": {
-        "src": "/assets/images/music/npu-2026-new-year-performance.webp",
-        "alt": "指挥带领西工大民乐队演出，舞台上可见弹拨、弦乐、管乐和打击乐",
-        "caption": "2026 新年音乐会 · 合奏现场",
+        "src": "/assets/images/music/npu-2026-new-year-group.webp",
+        "alt": "西工大民乐队成员与指挥在紫色幕布前合影，前排身着红色礼服",
+        "caption": "2026 新年音乐会 · 舞台合影",
         "dateLabel": "2025.12.25",
         "width": 1090,
-        "height": 727,
+        "height": 614,
         "sourceUrl": "#sources",
-        "sourceLabel": "投稿与图注说明"
+        "sourceLabel": "投稿与图注说明",
+        "fit": "contain"
       },
       "gallery": [
         {
@@ -483,7 +528,8 @@
           "width": 1090,
           "height": 614,
           "sourceUrl": "#sources",
-          "sourceLabel": "投稿与图注说明"
+          "sourceLabel": "投稿与图注说明",
+          "fit": "contain"
         },
         {
           "src": "/assets/images/music/npu-2026-new-year-performance.webp",
@@ -493,7 +539,19 @@
           "width": 1090,
           "height": 727,
           "sourceUrl": "#sources",
-          "sourceLabel": "投稿与图注说明"
+          "sourceLabel": "投稿与图注说明",
+          "fit": "contain"
+        },
+        {
+          "src": "/assets/images/music/npu-2026-lawn-concert.webp",
+          "alt": "身着传统服饰的乐队成员在草坪与柳树旁相聚合影",
+          "caption": "研究生毕业草坪音乐会 · 校园合影",
+          "dateLabel": "2026.03",
+          "width": 1090,
+          "height": 730,
+          "sourceUrl": "#sources",
+          "sourceLabel": "投稿与图注说明",
+          "fit": "contain"
         },
         {
           "src": "/assets/images/music/npu-2025-new-year-group.webp",
@@ -522,16 +580,6 @@
           "dateLabel": "2026 新年音乐会 · 原图未另标拍摄日",
           "width": 1090,
           "height": 728,
-          "sourceUrl": "#sources",
-          "sourceLabel": "投稿与图注说明"
-        },
-        {
-          "src": "/assets/images/music/npu-2026-lawn-concert.webp",
-          "alt": "身着传统服饰的乐队成员在草坪与柳树旁相聚合影",
-          "caption": "研究生毕业草坪音乐会 · 校园合影",
-          "dateLabel": "2026.03",
-          "width": 1090,
-          "height": 730,
           "sourceUrl": "#sources",
           "sourceLabel": "投稿与图注说明"
         },
@@ -613,7 +661,12 @@
         "outlook": "这份档案从乐队提供的文字、照片与视频开始，配合学校公开报道整理。了解学校艺术活动可访问艺术教育中心；乐队独立的官方主页或账号尚未提供，招新与活动安排请以学校后续发布为准。",
         "note": "本页以 2026 年 11 月提供的收录资料为主要来源。资料将成立年份口述为 2005 年，并说明暂无可核对团史，因此不将其作为已核实成立日期。英文名称、独立官方账号与逐张摄影者未提供。照片图注按原资料保留；2026 陕西省大艺展仅记录现场参演，未据此填写奖项。新年音乐会标题年份与实际日期分开展示。"
       },
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-29",
+      "heroSequence": [
+        "/assets/images/music/npu-2026-new-year-group.webp",
+        "/assets/images/music/npu-2026-new-year-performance.webp",
+        "/assets/images/music/npu-2026-lawn-concert.webp"
+      ]
     }
   ]
 }

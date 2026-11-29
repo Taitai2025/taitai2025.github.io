@@ -36,6 +36,12 @@
         if (input && !input.value) input.value = (params.get(param) || '').replace(/[\u0000-\u001f]/g, ' ').slice(0, input.maxLength);
       }
     }
+    if (title === '资源分享与交流') {
+      const types = {event: '演出线索', resource: '公开资源', rehearsal: '排练经验', correction: '谱件勘误', idea: '社区建议'};
+      const select = form.querySelector('[data-share-type]');
+      const value = types[new URLSearchParams(location.search).get('type')];
+      if (select && value) select.value = value;
+    }
     function clearDraft() {
       if (!draft) return;
       draft = '';

@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "lastRefreshAttemptAt": "2026-11-30T00:54:47+08:00",
+  "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
+  "events": [
+    {
+      "title": "民族歌剧《小二黑结婚》（音乐会版）",
+      "sourceTitle": "民族歌剧《小二黑结婚》（音乐会版）",
+      "venue": "沈阳盛京大剧院·音乐厅",
+      "city": "沈阳",
+      "starts": [
+        "2026-12-04T19:00+08:00",
+        "2026-12-05T19:00+08:00"
+      ],
+      "performer": "沈阳音乐学院师生、北方民族乐团",
+      "kind": "国乐舞台与跨界",
+      "evidence": "2026-12-04T19:00+08:00 / 2026-12-05T19:00+08:00 · 沈阳盛京大剧院·音乐厅",
+      "id": "event-2ca4f9a6e323d8",
+      "sourceId": "sycm",
+      "sourceName": "沈阳音乐学院 · 艺术实践中心",
+      "sourceUrl": "https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "604628d95c7097db66faf2fbd3da18345e4a6c1d5b1aaaaf6b57d60a0957d45d",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "Liza & Friends摯友樂聚VIII 香港中樂團籌款晚會",
+      "sourceTitle": "Liza & Friends摯友樂聚VIII 香港中樂團籌款晚會",
+      "venue": "香港文化中心音樂廳",
+      "city": "香港",
+      "starts": [
+        "2026-12-05T19:30+08:00"
+      ],
+      "performer": "香港中乐团",
+      "kind": "国乐舞台与跨界",
+      "evidence": "2026-12-05T19:30+08:00 · 香港文化中心音樂廳",
+      "id": "event-46dcd78bb06d85",
+      "sourceId": "hkco",
+      "sourceName": "香港中乐团 · 音乐会一览",
+      "sourceUrl": "https://www.hkco.org/tc/Concerts/Liza---Friends-Viii.html",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "696281ba8c65efa1c44a69e9a4cfcf2d38ebd73ede0dbeee8bf6b5e370f80465",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "《长乐未央》李心草与中央民族乐团新年音乐会",
+      "sourceTitle": "【开票】李心草X中央民族乐团｜12月11日《长乐未央》新年音乐会国家大剧院如约再起帷",
+      "venue": "国家大剧院·音乐厅",
+      "city": "北京",
+      "starts": [
+        "2026-12-11T19:30+08:00"
+      ],
+      "performer": "中央民族乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-11T19:30+08:00 · 国家大剧院·音乐厅",
+      "id": "event-c9ef568d08deaf",
+      "sourceId": "cnto",
+      "sourceName": "中央民族乐团 · 演出预告",
+      "sourceUrl": "https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55a4029883576b0b2d94793.shtml",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "6ad853ad3fdc226ef242d69eff31f6b580b40825283567642d750b5307c55df4",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "HKCO4U — 薪火相傳",
+      "sourceTitle": "HKCO4U — 薪火相傳",
+      "venue": "香港文化中心劇場",
+      "city": "香港",
+      "starts": [
+        "2026-12-18T20:00+08:00",
+        "2026-12-19T17:00+08:00"
+      ],
+      "performer": "香港中乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-18T20:00+08:00 / 2026-12-19T17:00+08:00 · 香港文化中心劇場",
+      "id": "event-812ebd31bc8140",
+      "sourceId": "hkco",
+      "sourceName": "香港中乐团 · 音乐会一览",
+      "sourceUrl": "https://www.hkco.org/tc/Concerts/Passing-The-Torch.html",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "e3ac65e61168f0b361ff5a40775160b286974513885e584c752edcd07934d0c1",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "北京大学2027民族交响新年音乐会",
+      "sourceTitle": "北京大学2027民族交响新年音乐会",
+      "venue": "北京大学百周年纪念讲堂·讲堂观众厅",
+      "city": "北京",
+      "starts": [
+        "2026-12-19T19:00+08:00"
+      ],
+      "performer": "苏州民族管弦乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-19T19:00+08:00 · 北京大学百周年纪念讲堂·讲堂观众厅",
+      "id": "event-d24e1f825e1553",
+      "sourceId": "pku",
+      "sourceName": "北京大学百周年纪念讲堂 · 音乐",
+      "sourceUrl": "https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd704b4840eb99919e8f788aa5eb.htm",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "40b9c902d5769a589d742028be2764fc420984798e56e05284cb39341116bc25",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "周末音乐会“红旗漫卷·赓续征途”民族音乐会",
+      "sourceTitle": "周末音乐会“红旗漫卷·赓续征途”民族音乐会",
+      "venue": "南京江苏大剧院·音乐厅",
+      "city": "南京",
+      "starts": [
+        "2026-12-20T14:30+08:00"
+      ],
+      "performer": "",
+      "kind": "民族音乐会",
+      "evidence": "2026-12-20T14:30+08:00 · 南京江苏大剧院·音乐厅",
+      "id": "event-743c5d89ed3cd6",
+      "sourceId": "jscpa",
+      "sourceName": "江苏大剧院 · 官方微博公开公告",
+      "sourceUrl": "https://m.weibo.cn/2/detail/5364505309611275",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:50:43+08:00",
+      "lastAttemptAt": "2026-11-30T00:50:43+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "2780b393f466cd05051b99eab1ca398193cc06735c7a34408ba4219fe7fdf28d",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会",
+      "sourceTitle": "张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会",
+      "venue": "澳门伦敦人综艺馆",
+      "city": "澳门",
+      "starts": [
+        "2026-12-24T21:30+08:00",
+        "2026-12-25T20:00+08:00",
+        "2026-12-26T20:00+08:00",
+        "2026-12-27T20:00+08:00",
+        "2026-12-31T21:30+08:00",
+        "2027-01-01T20:00+08:00",
+        "2027-01-02T20:00+08:00",
+        "2027-01-03T20:00+08:00",
+        "2027-01-09T20:00+08:00",
+        "2027-01-10T20:00+08:00"
+      ],
+      "performer": "张敬轩、澳门中乐团",
+      "kind": "国乐舞台与跨界",
+      "evidence": "2026-12-24T21:30+08:00 / 2026-12-25T20:00+08:00 / 2026-12-26T20:00+08:00 / 2026-12-27T20:00+08:00 / 2026-12-31T21:30+08:00 / 2027-01-01T20:00+08:00 / 2027-01-02T20:00+08:00 / 2027-01-03T20:00+08:00 / 2027-01-09T20:00+08:00 / 2027-01-10T20:00+08:00 · 澳门伦敦人综艺馆",
+      "id": "event-9a478699012cf6",
+      "sourceId": "londoner",
+      "sourceName": "澳门伦敦人 · 官方演出公告",
+      "sourceUrl": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "ca8324d3b01d4d969a4cfba885ed0662af6902b6c5758ba7f670639baea3b62e",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "【名家系列】音緣－吳大江作品音樂會",
+      "sourceTitle": "【名家系列】音緣－吳大江作品音樂會",
+      "venue": "臺北市中山堂中正廳",
+      "city": "台北",
+      "starts": [
+        "2026-12-26T19:30+08:00"
+      ],
+      "performer": "台北市立国乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-26T19:30+08:00 · 臺北市中山堂中正廳",
+      "id": "event-8a543d07f239dd",
+      "sourceId": "tco",
+      "sourceName": "台北市立国乐团 · 官方演出信息",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E25D586D5E5D&sms=778856C209BCE527",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:50:43+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "b3c122cb1cea13c86c67455875992a31139ff3e7a30b5e738c910b59e9fea230",
+      "reviewState": "needs-review"
+    },
+    {
+      "title": "胡司令與掌門人",
+      "sourceTitle": "胡司令與掌門人",
+      "venue": "香港大會堂音樂廳",
+      "city": "香港",
+      "starts": [
+        "2027-01-15T20:00+08:00",
+        "2027-01-16T17:00+08:00"
+      ],
+      "performer": "香港中乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-15T20:00+08:00 / 2027-01-16T17:00+08:00 · 香港大會堂音樂廳",
+      "id": "event-4a198f7233069d",
+      "sourceId": "hkco",
+      "sourceName": "香港中乐团 · 音乐会一览",
+      "sourceUrl": "https://www.hkco.org/tc/Concerts/Commander-Hu.html",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "2ae694423ee12cf814a55909f888f5ac73b6dc02a290813b6b78a11745051997",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前⾳樂會",
+      "sourceTitle": "周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前⾳樂會",
+      "venue": "香港大會堂音樂廳",
+      "city": "香港",
+      "starts": [
+        "2027-01-23T20:00+08:00"
+      ],
+      "performer": "香港中乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-23T20:00+08:00 · 香港大會堂音樂廳",
+      "id": "event-02db1a408260d4",
+      "sourceId": "hkco",
+      "sourceName": "香港中乐团 · 音乐会一览",
+      "sourceUrl": "https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html",
+      "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "28fdc472ba7d46cb55cfb2b5b73de522b4ad061498940cdbd31066de487ed441",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "心樂集 — 青蔥篇",
+      "sourceTitle": "心樂集 — 青蔥篇",
+      "venue": "香港中樂團演奏廳",
+      "city": "香港",
+      "starts": [
+        "2027-02-27T17:00+08:00"
+      ],
+      "performer": "香港中乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2027-02-27T17:00+08:00 · 香港中樂團演奏廳",
+      "id": "event-3e0af73d326f70",
+      "sourceId": "hkco",
+      "sourceName": "香港中乐团 · 音乐会一览",
+      "sourceUrl": "https://www.hkco.org/tc/Concerts/Musics-From-The-Heart---Budding-Composers.html",
+      "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
+      "verifiedAt": "2026-11-30T00:54:47+08:00",
+      "lastAttemptAt": "2026-11-30T00:54:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "c9dfdb722e06e18671ae4bfa8e2aadc59ff74b8714cda03e02ed5e00e975a99e",
+      "reviewState": "source-verified"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cnto",
+      "url": "https://www.cnto.net.cn/ccno/ycyg/yanchuzixun_list.shtml",
+      "mode": "discover",
+      "checkedAt": "2026-11-30T00:54:47+08:00",
+      "eventsVerified": 1,
+      "errors": [
+        {
+          "url": "https://www.cnto.net.cn/ccno/ycyg/202609/f45f7c698dab4035967216cccb12f351.shtml",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.cnto.net.cn/ccno/ycyg/202608/553ea74bd71d489186be7a44f2403400.shtml",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.cnto.net.cn/ccno/ycyg/202606/4c55dfbb75de4f23ae2c2c4d89d4e2de.shtml",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.cnto.net.cn/ccno/ycyg/202606/8344c7a8d51f4838a946c96f731bd807.shtml",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.cnto.net.cn/ccno/ycyg/202603/cb6ba15549424ec190bd40a7fa02ecb2.shtml",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        }
+      ],
+      "detailCount": 8,
+      "state": "ok"
+    },
+    {
+      "id": "pku",
+      "url": "https://hall.pku.edu.cn/hdgp/zxyc/l/index.htm",
+      "mode": "discover",
+      "checkedAt": "2026-11-30T00:54:47+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "detailCount": 1,
+      "state": "ok"
+    },
+    {
+      "id": "hkco",
+      "url": "https://www.hkco.org/tc/Concerts/Events.html",
+      "mode": "discover",
+      "checkedAt": "2026-11-30T00:54:47+08:00",
+      "eventsVerified": 5,
+      "errors": [
+        {
+          "url": "https://www.hkco.org/tc/Concerts/The-Grand-Chinese-New-Year-Concert-In-The-Year-Of-The-Goat-Brussels.html",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.hkco.org/tc/Concerts/The-Grand-Chinese-New-Year-Concert-In-The-Year-Of-The-Goat--Paris.html",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.hkco.org/tc/Concerts/The-Grand-Chinese-New-Year-Concert-In-The-Year-Of-The-Goat--Bordeaux.html",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.hkco.org/tc/Concerts/The-Grand-Chinese-New-Year-Concert-In-The-Year-Of-The-Goat--Aix-En-Provence.html",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.hkco.org/tc/Concerts/The-Grand-Chinese-New-Year-Concert-In-The-Year-Of-The-Goat--Stuttgart.html",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.hkco.org/tc/Concerts/The-Grand-Chinese-New-Year-Concert-In-The-Year-Of-The-Goat--Hamburg.html",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        },
+        {
+          "url": "https://www.hkco.org/tc/Concerts/The-Grand-Chinese-New-Year-Concert-In-The-Year-Of-The-Goat--Dusseldorf.html",
+          "reason": "No unambiguous title, full start date/time, domestic venue record; needs review"
+        }
+      ],
+      "detailCount": 12,
+      "state": "ok"
+    },
+    {
+      "id": "tco",
+      "url": "https://www.tco.gov.taipei/",
+      "mode": "discover",
+      "checkedAt": "2026-11-30T00:54:47+08:00",
+      "eventsVerified": 0,
+      "errors": [
+        {
+          "url": "https://www.tco.gov.taipei/",
+          "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+        }
+      ],
+      "state": "unavailable"
+    },
+    {
+      "id": "londoner",
+      "url": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
+      "mode": "verify",
+      "checkedAt": "2026-11-30T00:54:47+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "detailCount": 1,
+      "state": "ok"
+    },
+    {
+      "id": "sycm",
+      "url": "https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1",
+      "mode": "verify",
+      "checkedAt": "2026-11-30T00:54:47+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "detailCount": 1,
+      "state": "ok"
+    },
+    {
+      "id": "jscpa",
+      "url": "https://m.weibo.cn/2/detail/5364505309611275",
+      "mode": "manual",
+      "checkedAt": "2026-11-30T00:54:47+08:00",
+      "eventsVerified": 0,
+      "errors": [],
+      "state": "manual-only"
+    }
+  ]
+}
