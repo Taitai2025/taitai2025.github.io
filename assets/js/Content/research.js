@@ -588,8 +588,8 @@ window.RESEARCH_CONTENT = {
     },
     {
       "id": "alternating-bb-fixed-score-potential",
-      "zh": "交替 BB 固定谱分数的有限支撑前缀界",
-      "en": "Finite-support prefix bounds for a fixed alternating BB score",
+      "zh": "交替 BB 固定谱分数的统一前缀界与势",
+      "en": "Uniform prefix bounds and a potential for a fixed alternating BB score",
       "groupZh": "谱步长与 BB 方法",
       "groupEn": "Spectral steps and BB methods",
       "related": [
@@ -597,9 +597,9 @@ window.RESEARCH_CONTENT = {
         "bounded-delay-bb-sharp-rate",
         "bb-three-step-endpoint-extremizers"
       ],
-      "version": "0.5",
+      "version": "0.6",
       "releaseDate": "2026.11.29",
-      "pages": 26,
+      "pages": 32,
       "archive": true
     },
     {
@@ -1126,9 +1126,9 @@ window.RESEARCH_CONTENT = {
         "bb-armijo-attracting-cycle",
         "gll-bb1-persistent-backtracking"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.29",
-      "pages": 6,
+      "pages": 8,
       "archive": true
     }
   ],
