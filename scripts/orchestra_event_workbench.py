@@ -1,4 +1,4 @@
-"""Render the browser-only event editor for the per-orchestra contribution schema."""
+"""Render the browser-only editor for each orchestra's public contributions."""
 from hashlib import sha256
 from html import escape
 from pathlib import Path
@@ -17,15 +17,54 @@ def build(api,records):
                     f'{escape(r["profile"]["name"])}</option>' for slug,r in records.items())
     if not options:
         return
-    intro='填写时间、场地和当地时区，整理节目单及海报链接。浏览器生成可交到本团分支的文件。'
-    heading=api.hero('高校乐团共建','乐团演出工作台',intro)
+    intro='维护本团介绍、演出和节目资料，在浏览器生成可交到本团分支的投稿文件。'
+    heading=api.hero('高校乐团共建','乐团共建工作台',intro)
     body='''<section class="shell workbench" id="workbench">
   <div class="workbench-start">
-    <div><h2>选择乐团</h2><p>已有活动可直接选来补充。新活动先选本团，再填写演出信息。</p></div>
+    <div><h2>选择乐团</h2><p>先选本团，再补充乐团介绍或演出。</p></div>
     <label class="community-field"><span>乐团</span><select id="edit-orchestra"><option value="">选择一支乐团</option>'''+options+'''</select></label>
-    <label class="community-field" id="edit-existing-label" hidden><span>活动</span><select id="edit-existing"><option value="">新增一场活动</option></select></label>
+    <label class="community-field" id="edit-mode-label" hidden><span>编辑内容</span><select id="edit-mode"><option value="events">演出与节目</option><option value="profile">乐团介绍</option></select></label>
   </div>
   <p id="workbench-status" role="status" aria-live="polite"></p>
+  <form id="profile-form" hidden>
+    <fieldset>
+      <legend>公开介绍</legend>
+      <div class="workbench-fields">
+        <label class="community-field"><span>乐团全称</span><input name="name" maxlength="240" required></label>
+        <label class="community-field"><span>所属高校</span><input name="university" maxlength="240" required></label>
+        <label class="community-field"><span>国家或地区</span><input name="country" maxlength="240" required></label>
+        <label class="community-field"><span>所在城市</span><input name="city" maxlength="240" required></label>
+      </div>
+      <label class="community-field"><span>简介摘要</span><textarea name="summary" maxlength="600" rows="2" required></textarea></label>
+      <label class="community-field"><span>详细介绍（段落之间空一行）</span><textarea name="intro" maxlength="28900" rows="6" required></textarea></label>
+      <div class="workbench-fields">
+        <label class="community-field"><span>声部（每行一个）</span><textarea name="sections" maxlength="975" rows="3"></textarea></label>
+        <label class="community-field"><span>公开别名（每行一个）</span><textarea name="aliases" maxlength="1455" rows="3"></textarea></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>资料来源与公开入口</legend>
+      <label class="community-field"><span>资料署名</span><input name="credit" maxlength="240" required></label>
+      <div class="workbench-fields">
+        <label class="community-field"><span>主要来源名称</span><input name="sourceLabel" maxlength="200" required></label>
+        <label class="community-field"><span>主要来源 HTTPS 链接</span><input name="sourceUrl" type="url" maxlength="2000" required></label>
+        <label class="community-field"><span>官方入口名称（可选）</span><input name="officialLabel" maxlength="200"></label>
+        <label class="community-field"><span>官方入口 HTTPS 链接（可选）</span><input name="officialUrl" type="url" maxlength="2000"></label>
+      </div>
+      <p class="workbench-hint" id="workbench-profile-sources"></p>
+      <label class="workbench-check"><input name="ready" type="checkbox"> 提交审核后申请展示这份介绍</label>
+    </fieldset>
+    <button class="button primary" type="submit">生成本团介绍文件</button>
+    <p id="workbench-profile-feedback" role="status" aria-live="polite"></p>
+  </form>
+  <section id="workbench-profile-result" class="workbench-result" hidden aria-labelledby="workbench-profile-title">
+    <h2 id="workbench-profile-title" tabindex="-1">本团介绍文件已生成</h2>
+    <p id="workbench-profile-label"></p>
+    <p>把下载的文件交给本团维护者或随修改申请提交。</p>
+    <div class="actions"><a id="workbench-profile-download" class="button primary" download="profile.json">下载 profile.json</a><a class="button" id="workbench-profile-branch">打开本团分支</a></div>
+    <details><summary>查看生成的乐团介绍</summary><pre id="workbench-profile-preview"></pre></details>
+  </section>
+  <label class="community-field workbench-short" id="edit-existing-label" hidden><span>活动</span><select id="edit-existing"><option value="">新增一场活动</option></select></label>
   <form id="event-form" hidden>
     <fieldset>
       <legend>时间与场地</legend>
@@ -84,5 +123,5 @@ def build(api,records):
     <button class="button" type="button" data-remove-work>移除此曲</button>
   </div>
 </template>'''
-    api.output(ROUTE,'乐团演出工作台',intro,heading+body,active='/scores/orchestras/',
+    api.output(ROUTE,'乐团共建工作台',intro,heading+body,active='/scores/orchestras/',
                script=asset('event-workbench.js'),styles=(asset('event-workbench.css'),))

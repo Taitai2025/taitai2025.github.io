@@ -4,15 +4,21 @@
 
   const element = (id) => document.getElementById(id);
   const byOrchestra = element('edit-orchestra');
+  const mode = element('edit-mode');
   const existing = element('edit-existing');
   const form = element('event-form');
+  const profileForm = element('profile-form');
   const result = element('workbench-result');
+  const profileResult = element('workbench-profile-result');
   const works = element('workbench-programme-rows');
   const status = element('workbench-status');
   const feedback = element('workbench-form-feedback');
+  const profileFeedback = element('workbench-profile-feedback');
   const fields = form.elements;
   const drafts = new Map();
   const links = [element('workbench-events-download'), element('workbench-media-download')];
+  const profileDownload = element('workbench-profile-download');
+  const identityFields = {name:'乐团全称',university:'所属高校',country:'国家或地区',city:'所在城市',credit:'资料署名'};
   const privateKeys = new Set(['token','access_token','password','secret','signature','sig','auth','authorization','ticket','key','api_key','x-amz-signature','x-amz-credential','x-goog-signature']);
   const secretPattern = /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|Score-[A-Za-z0-9_-]{20,})\b/;
   let loadRequest;
@@ -42,13 +48,40 @@
     return value;
   }
 
-  function hideResult() {
-    result.hidden = true;
-    for (const link of links) {
+  function hideResult(panel = result, downloads = links) {
+    panel.hidden = true;
+    for (const link of downloads) {
       const url = link.getAttribute('href');
       if (url) URL.revokeObjectURL(url);
       link.removeAttribute('href');
     }
+  }
+
+  function fillProfile(profile) {
+    const values = profileForm.elements;
+    profileForm.reset();
+    hideResult(profileResult,[profileDownload]);
+    profileFeedback.textContent = '';
+    for (const name of [...Object.keys(identityFields),'summary']) values[name].value = profile[name];
+    values.intro.value = profile.intro.join('\n\n');
+    values.sections.value = profile.sections.join('\n');
+    values.aliases.value = (profile.aliases ?? []).join('\n');
+    values.ready.checked = profile.state === 'ready';
+    for (const [prefix,records] of [['source',profile.sourceLinks],['official',profile.officialLinks]]) {
+      values[`${prefix}Label`].value = records[0]?.label ?? '';
+      values[`${prefix}Url`].value = records[0]?.url ?? '';
+    }
+    element('workbench-profile-sources').textContent = `已保存 ${profile.sourceLinks.length} 条资料来源和 ${profile.officialLinks.length} 个官方入口。填入新地址会保留原记录。`;
+  }
+
+  function showMode() {
+    const archive = drafts.get(byOrchestra.value);
+    const profile = mode.value === 'profile';
+    form.hidden = profile || !archive;
+    profileForm.hidden = !profile || !archive;
+    element('edit-existing-label').hidden = form.hidden;
+    hideResult();
+    hideResult(profileResult,[profileDownload]);
   }
 
   function addWork(song = {}) {
@@ -85,7 +118,7 @@
       fields.sourceUrl.value = event.sourceLinks[0].url;
       for (const song of event.programme) addWork(song);
     } else {
-      fields.city.value = byOrchestra.selectedOptions[0]?.dataset.city ?? '';
+      fields.city.value = drafts.get(byOrchestra.value)?.profile.city ?? byOrchestra.selectedOptions[0]?.dataset.city ?? '';
     }
     const count = event?.mediaIds.length ?? 0;
     element('workbench-media-note').textContent = count
@@ -99,8 +132,11 @@
     loadRequest?.abort();
     const slug = byOrchestra.value;
     form.hidden = true;
+    profileForm.hidden = true;
+    element('edit-mode-label').hidden = true;
     element('edit-existing-label').hidden = true;
     hideResult();
+    hideResult(profileResult,[profileDownload]);
     status.textContent = '';
     if (!slug) return;
     const controller = new AbortController();
@@ -114,22 +150,60 @@
             {cache:'no-store', signal:controller.signal});
           require(response.ok, '暂时无法读取本团档案。请稍后重试，或使用维护指南中的分支入口。');
           const data = await response.json();
-          require(data.schemaVersion === 1 && data.orchestraSlug === slug && Array.isArray(data[name]), '档案格式已发生变化，请从本团分支打开最新档案。');
+          const arrays = name === 'profile' ? ['intro','sections','sourceLinks','officialLinks'] : [name];
+          require(data.schemaVersion === 1 && data.orchestraSlug === slug && arrays.every((key) => Array.isArray(data[key])),
+            '档案格式已发生变化，请从本团分支打开最新档案。');
           return data;
         };
-        const [events, media] = await Promise.all([load('events'),load('media')]);
+        const [events, media, profile] = await Promise.all([load('events'),load('media'),load('profile')]);
         if (controller.signal.aborted) return;
-        archive = {events,media};
+        archive = {events,media,profile};
         drafts.set(slug,archive);
       }
       fillSelector(archive.events);
       fillForm();
-      element('edit-existing-label').hidden = false;
-      form.hidden = false;
-      status.textContent = `已读取 ${archive.events.events.length} 条活动，可以新增或补充。`;
+      fillProfile(archive.profile);
+      element('edit-mode-label').hidden = false;
+      showMode();
+      status.textContent = `已读取本团介绍和 ${archive.events.events.length} 条活动。`;
     } catch (error) {
       if (!controller.signal.aborted) status.textContent = error.message;
     }
+  }
+
+  function existingLinks(records, url, label) {
+    const same = records.find((record) => record.url === url);
+    const updated = [{...same,label,url},...records.filter((record) => record !== same)];
+    require(updated.length <= 30, '该类链接已有 30 条，请在本团分支内整理后再提交。');
+    return updated;
+  }
+
+  function readProfile(prior) {
+    const values = profileForm.elements;
+    const draft = {...prior};
+    for (const [field,label] of Object.entries(identityFields)) draft[field] = inputText(values[field].value,label,240);
+    draft.summary = inputText(values.summary.value,'简介摘要',600);
+    const collect = (field, separator, label, limit, required=false) => {
+      const entries = values[field].value.split(separator).map((entry) => entry.trim()).filter(Boolean);
+      require(entries.length <= 12 && (!required || entries.length), `${label}须填写${required ? ' 1 至 12 项' : '至多 12 项'}。`);
+      return entries.map((entry) => inputText(entry,label,limit));
+    };
+    draft.intro = collect('intro',/\r?\n[^\S\r\n]*\r?\n+/,'简介正文',2400,true);
+    draft.sections = collect('sections',/\r?\n/,'声部',80);
+    if (prior.aliases || values.aliases.value.trim()) draft.aliases = collect('aliases',/\r?\n/,'公开别名',120);
+    draft.sourceLinks = existingLinks(prior.sourceLinks,publicLink(values.sourceUrl.value,'主要资料来源'),
+      inputText(values.sourceLabel.value,'主要来源名称',200));
+    if (values.officialLabel.value.trim() || values.officialUrl.value.trim()) {
+      draft.officialLinks = existingLinks(prior.officialLinks,publicLink(values.officialUrl.value,'官方入口'),
+        inputText(values.officialLabel.value,'官方入口名称',200));
+    }
+    draft.state = values.ready.checked ? 'ready' : 'draft';
+    if (JSON.stringify(draft) !== JSON.stringify(prior)) {
+      const day = new Date();
+      draft.updatedOn = `${day.getFullYear()}-${String(day.getMonth()+1).padStart(2,'0')}-${String(day.getDate()).padStart(2,'0')}`;
+    }
+    require(new TextEncoder().encode(`${JSON.stringify(draft,null,2)}\n`).length <= 128*1024,'生成的介绍超过可提交大小，请适当缩短后重试。');
+    return draft;
   }
 
   function readProgramme() {
@@ -166,10 +240,7 @@
 
     const url = publicLink(fields.sourceUrl.value,'原始公告链接');
     const oldLinks = prior?.sourceLinks ?? [];
-    const linked = oldLinks.find((source) => source.url === url);
-    const first = {...linked,label:named('sourceLabel','主要来源名称',200),url};
-    const sourceLinks = [first,...oldLinks.filter((source) => source.url !== url)];
-    require(sourceLinks.length <= 30, '活动已有 30 条来源，请在本团目录内整理来源后再提交。');
+    const sourceLinks = existingLinks(oldLinks,url,named('sourceLabel','主要来源名称',200));
     const programme = readProgramme();
     const event = {id:prior?.id ?? nextId(`${slug}-${date ?? 'undated'}`,all),
       title:named('title','活动名称',240),date,dateLabel,time,city:named('city','举办城市',240),venue:named('venue','演出场地',240),
@@ -204,13 +275,41 @@
     link.href = URL.createObjectURL(new Blob([`${JSON.stringify(payload,null,2)}\n`],{type:'application/json;charset=utf-8'}));
   }
 
+  function branch(slug) {
+    const name = encodeURIComponent(slug);
+    return `https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/${name}/scores/orchestras/contributions/${name}`;
+  }
+
   byOrchestra.addEventListener('change',loadOrchestra);
+  mode.addEventListener('change',showMode);
   existing.addEventListener('change',() => {
     const archive = drafts.get(byOrchestra.value);
     fillForm(archive.events.events.find((event) => event.id === existing.value));
   });
   fields.programmeStatus.addEventListener('change',showWorks);
   form.addEventListener('input',() => { hideResult(); feedback.textContent = ''; });
+  profileForm.addEventListener('input',() => { hideResult(profileResult,[profileDownload]); profileFeedback.textContent = ''; });
+  profileForm.addEventListener('submit',(submission) => {
+    submission.preventDefault();
+    hideResult(profileResult,[profileDownload]);
+    const slug = byOrchestra.value;
+    const archive = drafts.get(slug);
+    if (!archive) return;
+    profileFeedback.textContent = '';
+    try {
+      const profile = readProfile(archive.profile);
+      drafts.set(slug,{...archive,profile});
+      fillProfile(profile);
+      element('workbench-profile-label').textContent = `${profile.name} · ${profile.state === 'ready' ? '申请展示' : '保留为草稿'}`;
+      element('workbench-profile-preview').textContent = JSON.stringify(profile,null,2);
+      element('workbench-profile-branch').href = branch(slug);
+      download(profileDownload,profile);
+      profileResult.hidden = false;
+      element('workbench-profile-title').focus();
+    } catch (error) {
+      profileFeedback.textContent = error.message;
+    }
+  });
   element('add-work').addEventListener('click',() => {
     try {
       addWork().querySelector('input').focus();
@@ -238,7 +337,7 @@
       require(prior || events.length < 100, '本团活动目录已有 100 项，请联系维护者归档。');
       const event = readEvent(slug,prior,events);
       const media = readMedia(slug,event,archive.media.media);
-      const updated = {events:{...archive.events,events:prior ? events.map((original) => original === prior ? event : original) : [...events,event]},
+      const updated = {...archive,events:{...archive.events,events:prior ? events.map((original) => original === prior ? event : original) : [...events,event]},
         media:{...archive.media,media}};
       require(new TextEncoder().encode(JSON.stringify(updated.events,null,2)).length < 512*1024
         && new TextEncoder().encode(JSON.stringify(updated.media,null,2)).length < 128*1024,'生成的目录超过可提交大小，请联系维护者归档。');
@@ -247,7 +346,7 @@
       fillForm(event);
       element('workbench-result-label').textContent = `${event.title} · ${event.dateLabel} · 共 ${updated.events.events.length} 条本团活动`;
       element('workbench-preview').textContent = JSON.stringify(event,null,2);
-      element('workbench-branch').href = `https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/${encodeURIComponent(slug)}/scores/orchestras/contributions/${encodeURIComponent(slug)}`;
+      element('workbench-branch').href = branch(slug);
       download(links[0],updated.events);
       download(links[1],updated.media);
       result.hidden = false;
@@ -256,7 +355,9 @@
       feedback.textContent = error.message;
     }
   });
-  const requested = new URL(location.href).searchParams.get('orchestra');
+  const params = new URL(location.href).searchParams;
+  const requested = params.get('orchestra');
+  if (params.get('mode') === 'profile') mode.value = 'profile';
   if ([...byOrchestra.options].some((option) => option.value === requested)) byOrchestra.value = requested;
   if (byOrchestra.value) loadOrchestra();
 })();

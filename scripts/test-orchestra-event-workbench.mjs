@@ -12,8 +12,8 @@ const turn = () => new Promise((resolve) => setImmediate(resolve));
 const ubc = 'ubc-chinese-music-ensemble';
 const ucas = 'ucas-ethnic-orchestra';
 
-function setup(slug = '', delay) {
-  const {window} = new JSDOM(html,{url:`https://taitai2025.github.io/scores/orchestras/workbench/?orchestra=${slug}`,runScripts:'outside-only'});
+function setup(slug = '', delay, mode = 'events') {
+  const {window} = new JSDOM(html,{url:`https://taitai2025.github.io/scores/orchestras/workbench/?orchestra=${slug}&mode=${mode}`,runScripts:'outside-only'});
   const saves = new Map();
   let id = 0;
   window.TextEncoder = TextEncoder;
@@ -25,7 +25,7 @@ function setup(slug = '', delay) {
   };
   window.URL.revokeObjectURL = (key) => saves.delete(key);
   window.fetch = async (url,options) => {
-    const parsed = url.match(/^\/scores\/orchestras\/contributions\/([a-z-]+)\/(events|media)\.json$/);
+    const parsed = url.match(/^\/scores\/orchestras\/contributions\/([a-z-]+)\/(events|media|profile)\.json$/);
     assert.ok(parsed,'the editor fetches only its public archive');
     assert.equal(options.cache,'no-store');
     await delay?.(parsed[1],options.signal);
@@ -49,6 +49,7 @@ test('edited events keep original sources and related records, and link added me
     const archive = read(ubc,'events');
     const original = archive.events.find((event) => event.id === `${ubc}-2026-spring`);
     change(find('edit-existing'),original.id);
+    assert.equal(find('edit-existing').value,original.id);
     assert.equal(fields.utcOffset.value,'-07:00');
     assert.equal(find('workbench-programme-rows').children.length,11);
     fields.sourceLabel.value = '校方補充公告';
@@ -58,7 +59,7 @@ test('edited events keep original sources and related records, and link added me
     fields.mediaCredit.value = '学校艺术中心';
     fields.mediaKind.value = 'programme';
     submit();
-    assert.equal(find('workbench-result').hidden,false);
+    assert.equal(find('workbench-result').hidden,false,find('workbench-form-feedback').textContent);
     assert.equal(find('workbench-branch').href,
       `https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/${ubc}/scores/orchestras/contributions/${ubc}`);
     const events = await exported('events');
@@ -134,5 +135,70 @@ test('existing flagship teams can open their own workshop even before their firs
     assert.equal(form.hidden,false);
     assert.equal(fields.city.value,'合肥');
     assert.ok([...find('edit-orchestra').options].some((option) => option.value === 'npu-folk-orchestra'));
+  } finally {window.close();}
+});
+
+test('profile export preserves sources, published provenance, identity of the team and existing documents', async () => {
+  const {window,find,form,change,exported} = setup(ubc,undefined,'profile');
+  try {
+    await turn();
+    const profile = find('profile-form');
+    const original = read(ubc,'profile');
+    assert.equal(profile.hidden,false);
+    assert.equal(form.hidden,true);
+    assert.equal(profile.elements.name.value,original.name);
+    const submit = () => profile.dispatchEvent(new window.Event('submit',{cancelable:true}));
+    submit();
+    assert.deepEqual(await exported('profile'),original);
+
+    profile.elements.summary.value = '面向全校同学的中国器乐合奏课程。';
+    profile.elements.sourceLabel.value = '补充来源';
+    profile.elements.sourceUrl.value = 'https://www.example.edu/ensemble?sig=temporary';
+    submit();
+    assert.match(find('workbench-profile-feedback').textContent,/临时授权/);
+    assert.equal(find('workbench-profile-download').hasAttribute('href'),false);
+
+    profile.elements.sourceUrl.value = 'https://www.example.edu/ensemble';
+    profile.elements.intro.value = '第一段乐团简介。\n \n第二段乐团简介。';
+    submit();
+    const drafted = await exported('profile');
+    assert.equal(drafted.orchestraSlug,ubc);
+    assert.equal(drafted.credit,original.credit);
+    assert.equal(drafted.publicationBasis,'public-source');
+    assert.equal(drafted.state,original.state);
+    assert.deepEqual(drafted.intro,['第一段乐团简介。','第二段乐团简介。']);
+    assert.deepEqual(drafted.sections,original.sections);
+    assert.deepEqual(drafted.aliases,original.aliases);
+    assert.deepEqual(drafted.sourceLinks.slice(1),original.sourceLinks);
+    assert.deepEqual(drafted.officialLinks,original.officialLinks);
+    assert.match(drafted.updatedOn,/^\d{4}-\d{2}-\d{2}$/);
+    assert.match(find('workbench-profile-branch').href,new RegExp(`/orchestra/${ubc}/`));
+    assert.ok(!find('workbench-events-download').hasAttribute('href'));
+    change(find('edit-mode'),'events');
+    assert.equal(form.hidden,false);
+    assert.equal(profile.hidden,true);
+    assert.equal(find('workbench-profile-download').hasAttribute('href'),false);
+    change(find('edit-existing'),`${ubc}-2026-spring`);
+    assert.equal(form.elements.utcOffset.value,'-07:00');
+  } finally {window.close();}
+});
+
+test('changing the orchestra clears the previous profile file and loads the new team’s draft state', async () => {
+  const {window,find,change,exported} = setup(ubc,undefined,'profile');
+  try {
+    const profile = find('profile-form');
+    const submit = () => profile.dispatchEvent(new window.Event('submit',{cancelable:true}));
+    await turn();
+    submit();
+    assert.equal((await exported('profile')).orchestraSlug,ubc);
+    change(find('edit-orchestra'),'ustc-nmou');
+    assert.equal(find('workbench-profile-download').hasAttribute('href'),false);
+    await turn();
+    assert.equal(profile.elements.city.value,'合肥');
+    assert.equal(profile.elements.ready.checked,false);
+    profile.elements.ready.checked = true;
+    submit();
+    assert.equal((await exported('profile')).state,'ready');
+    assert.equal((await exported('profile')).orchestraSlug,'ustc-nmou');
   } finally {window.close();}
 });
