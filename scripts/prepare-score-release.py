@@ -30,8 +30,10 @@ EXACT_PATHS = {
     'scripts/test-arrange-comparison.mjs', 'scripts/test-arrange-project.mjs',
     'scripts/test-catalogue.py', 'scripts/test-experience.mjs',
     'scripts/build-orchestra-showcase.py', 'scripts/orchestra_showcase.py',
+    'scripts/orchestra_archive.py',
     'scripts/test-orchestra-showcase.mjs', 'scripts/score_community.py',
     'scores/orchestras/intake-template.txt',
+    'assets/documents/honors/nmou-archive-source-excerpts-20261129.pdf',
 }
 MUSIC_IMAGE_EXTENSIONS = {'.jpg', '.jpeg', '.png', '.webp', '.avif'}
 PUBLIC_EXTENSIONS = {

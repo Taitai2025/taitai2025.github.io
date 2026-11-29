@@ -5,6 +5,9 @@ on:
     paths:
       - 'scores/**'
       - 'scripts/*score*'
+      - 'scripts/*orchestra*'
+      - 'assets/images/music/**'
+      - 'assets/documents/honors/nmou-archive-source-excerpts-20261129.pdf'
       - 'scripts/score_experience.py'
       - 'scripts/test-arrange-*.mjs'
       - 'scripts/test-catalogue.py'
@@ -20,6 +23,9 @@ on:
     paths:
       - 'scores/**'
       - 'scripts/*score*'
+      - 'scripts/*orchestra*'
+      - 'assets/images/music/**'
+      - 'assets/documents/honors/nmou-archive-source-excerpts-20261129.pdf'
       - 'scripts/score_experience.py'
       - 'scripts/test-arrange-*.mjs'
       - 'scripts/test-catalogue.py'
@@ -53,6 +59,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install source-document validator
+        run: python -m pip install pypdf==6.21.4
       - name: Validate committed pages and data
         run: npm run check:scores
       - name: Confirm generated score pages are current
@@ -77,3 +85,7 @@ jobs:
               if path.suffix in {'.js', '.mjs'}:
                   subprocess.run(['node', '--check', str(path)], check=True)
           PY
+      - name: Install orchestra interaction test dependencies
+        run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Check orchestra archives and interactions
+        run: npm run check:scores:orchestras
