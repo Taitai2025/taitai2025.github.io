@@ -59,7 +59,7 @@ def head_links(active):
     def selected(path):
         return active == path or (path != '/scores/' and active.startswith(path))
     links = ''.join(f'<a href="{path}"{" aria-current=page" if selected(path) else ""}>{label}</a>' for path,label in NAV)
-    legacy = [('/scores/library/','专业谱库'),('/scores/open/','免费谱库'),('/scores/sources/','官方总谱来源'),('/scores/instruments/','乐器与分谱'),('/scores/arrangements/','编配案例'),('/scores/guides/','排练指南'),('/scores/updates/','版本动态')]
+    legacy = [('/scores/library/','专业谱库'),('/scores/open/','免费谱库'),('/scores/sources/','官方总谱来源'),('/scores/instruments/','乐器与分谱'),('/scores/arrangements/','编配案例'),('/scores/guides/','排练指南'),('/scores/campus-events/','各校演出'),('/scores/updates/','版本动态')]
     more = '<details class="campus-nav-more"><summary>谱库与指南</summary><div class="campus-nav-menu">'+''.join(f'<a href="{p}"{" aria-current=page" if selected(p) else ""}>{label}</a>' for p,label in legacy)+'</div></details>'
     brand = f'<a class="brand" href="/scores/"><span class="brand-seal" aria-hidden="true">谱</span><span>{TITLE}</span></a>'
     planner = '<a class="header-action" href="/scores/planner/">我的选曲单</a>'

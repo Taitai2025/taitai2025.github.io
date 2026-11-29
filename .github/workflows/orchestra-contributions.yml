@@ -1,0 +1,48 @@
+name: Review orchestra contribution scope
+
+on:
+  pull_request_target:
+    branches: [main, 'orchestra/**']
+    types: [opened, reopened, synchronize, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: ${{ startsWith(github.base_ref, 'orchestra/') || startsWith(github.head_ref, 'orchestra/') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      # This job executes only the already-reviewed base validator. It never
+      # checks out, imports, or executes code from a submitted head commit.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pypdf==6.21.4
+      - name: Validate submitted orchestra data and media as Git objects
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_BRANCH: ${{ github.base_ref }}
+          HEAD_BRANCH: ${{ github.head_ref }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ ]]
+          [[ "$BASE_SHA" =~ ^[a-f0-9]{40}$ && "$HEAD_SHA" =~ ^[a-f0-9]{40}$ ]]
+          if [[ "$BASE_BRANCH" == orchestra/* ]]; then
+            TARGET="$BASE_BRANCH"
+          else
+            TARGET="$HEAD_BRANCH"
+          fi
+          [[ "$TARGET" =~ ^orchestra/[a-z0-9]+(-[a-z0-9]+)*$ ]]
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          [[ "$(git rev-parse FETCH_HEAD)" == "$HEAD_SHA" ]]
+          python scripts/validate-orchestra-contribution.py --base "$BASE_SHA" --head "$HEAD_SHA" --target-branch "$TARGET"

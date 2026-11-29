@@ -21,6 +21,7 @@ on:
       - 'robots.txt'
       - 'sitemap.xml'
       - '.github/DISCUSSION_TEMPLATE/**'
+      - '.github/workflows/orchestra-contributions.yml'
       - '.github/workflows/performance-calendar.yml'
       - '.github/workflows/score-validation.yml'
   push:
@@ -44,6 +45,7 @@ on:
       - 'robots.txt'
       - 'sitemap.xml'
       - '.github/DISCUSSION_TEMPLATE/**'
+      - '.github/workflows/orchestra-contributions.yml'
       - '.github/workflows/performance-calendar.yml'
       - '.github/workflows/score-validation.yml'
   workflow_dispatch:
@@ -103,3 +105,5 @@ jobs:
         run: npm run check:scores:community
       - name: Check calendar extraction and iCal export
         run: python3 scripts/test-performance-calendar.py
+      - name: Check scoped campus orchestra contributions
+        run: python3 scripts/test-orchestra-contributions.py

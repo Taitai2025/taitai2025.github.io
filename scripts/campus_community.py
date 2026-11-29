@@ -37,7 +37,7 @@ def hub():
     body += '''</div></div></section><section class="shell">'''+heading('', '讨论方向')+topic_cards()+'''<p class="campus-note">讨论在 GitHub Discussions 中进行。登录 GitHub 后可发起和回复话题；也可以先阅读，或通过邮件分享资料。</p><div class="campus-discussion-links">'''+a(DISCUSSIONS+'/categories/q-a','阅读问答 ↗')+a(DISCUSSIONS+'/categories/show-and-tell','阅读资源与经验分享 ↗')+a(DISCUSSIONS+'/categories/ideas','为社区提建议 ↗')+'''</div></section>'''
     body += '<section class="campus-tinted"><div class="shell">'+heading('', '分享与投稿')+'''<div class="campus-three">
     <article><h3>曲谱与资源</h3><p>分享公开谱源、教程、演出录像或工具，写下适用场景和资料出处。</p>'''+a('/scores/community/share/?type=resource#share-draft','整理资源分享 →')+'''</article>
-    <article><h3>演出信息</h3><p>提供学校、乐团或主办方的公开公告，补齐城市、时间、地点和官方观演入口。</p>'''+a('/scores/events/#submit','补充演出线索 →')+'''</article>
+    <article><h3>演出信息</h3><p>各团可维护自己的日期、场地、节目与海报；全国主要乐团演出另列日历。</p>'''+a('/scores/campus-events/','各校演出与自主更新 →')+'<p>'+a('/scores/events/#submit','全国演出日历与线索 →')+'''</p></article>
     <article><h3>乐团介绍</h3><p>介绍你们的声部、排练和校园故事，配上有图注、可展示的真实照片。</p>'''+a('/scores/orchestras/submit/','提交乐团介绍 →')+'''</article></div></div></section>'''
     body += '<section class="shell"><div class="campus-callout"><div><h2>如何参与</h2><p>写清上下文、保留出处，用友善而具体的回复帮助彼此。</p></div><div class="actions">'+a('/scores/community/participate/','阅读参与指南','button')+a(NEW_TOPIC,'发起一个话题 ↗','button primary')+'</div></div></section></div>'
     return body
@@ -78,7 +78,8 @@ def home(api):
         body += f'<article><h2>{a(url,title)}</h2><p>{e(copy)}</p></article>'
     body += '</div></section><section class="shell">'+heading('', '常用曲谱与工具',a('/scores/library/','全部已发布简谱 →','text-link'))
     body += '<div class="cards campus-editions">'
-    for work in sorted(works,key=lambda w:w['priority'])[:3]:
+    featured_order = {slug: index for index, slug in enumerate(('molihua', 'qin-bingmayong', 'shediao-yingxiongzhuan'))}
+    for work in sorted(works, key=lambda item: (featured_order.get(item['slug'], len(featured_order)), item['priority']))[:3]:
         body += api.card(work['title'],work['summary'],'/scores/work/'+work['slug']+'/',meta=work['version']+' · '+str(work['partCount'])+' 份分谱')
     body += f'</div><p class="campus-note">现有 {version_count} 个已发布简谱版本、{open_count} 份原站开放谱本；具体来源与查阅方式见对应条目。</p><div class="campus-resource-links">'
     for url,title,copy in [('/scores/library/','专业谱库','版本、声部与查阅方式'),('/scores/open/','免费谱库','按具体原谱与许可取用'),('/scores/sources/','官方总谱来源','出版、乐团与馆藏入口'),('/scores/arrangements/','编配案例','不同编制与谱式'),('/scores/tools/','排练工具','编制与MusicXML试配'),('/scores/guides/','排练指南','校谱与版本交接')]:
