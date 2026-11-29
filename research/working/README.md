@@ -90,3 +90,4 @@
 - [四点延迟 Ritz 的三扫锐常数与全局速率上界](./narrow-ritz-sharp-three-sweep/)
 - [四点延迟 Ritz 的局部驻留首项与相邻概率比](./narrow-ritz-local-residence-ratio/)
 - [四点延迟 Ritz 的三扫极值历史与六扫上界](./narrow-ritz-six-sweep-bound/)
+- [两次含噪梯度观测下的暖启动降幅](./noisy-warm-start-objective-drop/)

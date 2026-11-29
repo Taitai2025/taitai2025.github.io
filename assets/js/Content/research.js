@@ -1208,6 +1208,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 9,
       "archive": true
+    },
+    {
+      "id": "noisy-warm-start-objective-drop",
+      "zh": "两次含噪梯度观测下的暖启动降幅",
+      "en": "Objective decrease in a warm start with two noisy gradient observations",
+      "groupZh": "曲率信息与步长",
+      "groupEn": "Curvature information and stepsizes",
+      "related": [
+        "accepted-chord-stopping-certificates",
+        "curvature-query-budget",
+        "noisy-missing-curvature"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 4,
+      "archive": true
     }
   ],
   "papers": [
