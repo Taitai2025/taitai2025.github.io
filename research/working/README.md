@@ -45,7 +45,7 @@
 - [两点谱固定轨道的尖锐对数衰减](./two-spectrum-fixed-orbit-envelope/)
 - [两点谱无界滞后的迭代对数收敛界](./nested-log-delay-envelope/)
 - [连续谱滞后梯度法及两点谱的尖锐年龄常数](./continuous-spectrum-sublinear-delay/)
-- [交替 BB 固定谱分数在五点当前谱上的统一势](./alternating-bb-fixed-score-potential/)
+- [交替 BB 固定谱分数的有限支撑前缀界](./alternating-bb-fixed-score-potential/)
 - [四点谱延迟 Ritz 迭代的慢块概率与局部驻留](./narrow-ritz-slow-block/)
 - [高阶谱步长的可变复用与端点渐近](./variable-reuse-spectral-gradient/)
 - [已接受梯度步内的停止证书](./accepted-chord-stopping-certificates/)
@@ -82,3 +82,4 @@
 - [三步 BB112 的全局最优初始化尺度](./bb112-fixed-scale-certificates/)
 - [交替 Barzilai–Borwein 法的六相位上界与均分闭合](./alternating-bb-six-phase-sharp-bound/)
 - [三谱匹配 BB1 端点轨道的横向增长](./bb1-three-spectrum-transverse-growth/)
+- [BB1 单调回溯的尖锐谱比阈值](./bb1-armijo-sharp-spectral-threshold/)

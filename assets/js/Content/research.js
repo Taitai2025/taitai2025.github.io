@@ -588,8 +588,8 @@ window.RESEARCH_CONTENT = {
     },
     {
       "id": "alternating-bb-fixed-score-potential",
-      "zh": "交替 BB 固定谱分数在五点当前谱上的统一势",
-      "en": "A uniform potential for an alternating BB score on up to five current spectral points",
+      "zh": "交替 BB 固定谱分数的有限支撑前缀界",
+      "en": "Finite-support prefix bounds for a fixed alternating BB score",
       "groupZh": "谱步长与 BB 方法",
       "groupEn": "Spectral steps and BB methods",
       "related": [
@@ -597,9 +597,9 @@ window.RESEARCH_CONTENT = {
         "bounded-delay-bb-sharp-rate",
         "bb-three-step-endpoint-extremizers"
       ],
-      "version": "0.4",
+      "version": "0.5",
       "releaseDate": "2026.11.29",
-      "pages": 24,
+      "pages": 26,
       "archive": true
     },
     {
@@ -1114,6 +1114,21 @@ window.RESEARCH_CONTENT = {
       "version": "0.1",
       "releaseDate": "2026.11.29",
       "pages": 4,
+      "archive": true
+    },
+    {
+      "id": "bb1-armijo-sharp-spectral-threshold",
+      "zh": "BB1 单调回溯的尖锐谱比阈值",
+      "en": "The sharp spectral-ratio threshold for monotone BB1 backtracking",
+      "groupZh": "谱步长与 BB 方法",
+      "groupEn": "Spectral steps and BB methods",
+      "related": [
+        "bb-armijo-attracting-cycle",
+        "gll-bb1-persistent-backtracking"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 6,
       "archive": true
     }
   ],
