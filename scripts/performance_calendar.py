@@ -33,9 +33,10 @@ CITY_VENUES = {
     '国家大剧院': '北京', '北京大学': '北京', '讲堂观众厅': '北京', '北京艺术中心': '北京',
     '香港': '香港', '荃灣': '香港', '荃湾': '香港', '臺北': '台北', '台北': '台北',
     '澳门': '澳门', '澳門': '澳门', '伦敦人': '澳门', '盛京': '沈阳',
-    '江苏大剧院': '南京', '上海': '上海', '苏州': '苏州', '蘇州': '苏州',
+    '江苏大剧院': '南京', '上海': '上海', '海心剧院': '上海', '苏州': '苏州', '蘇州': '苏州',
     '广州': '广州', '深圳': '深圳', '成都': '成都', '重庆': '重庆', '天津': '天津',
     '杭州': '杭州', '武汉': '武汉', '西安': '西安', '宁波': '宁波', '长沙': '长沙',
+    '乌鲁木齐': '乌鲁木齐', '新疆艺术剧院剧场': '乌鲁木齐', '伊犁大剧院': '伊宁',
 }
 
 def read_json(path):
@@ -285,17 +286,21 @@ class OfficialFetcher:
             time.sleep(wait)
         result=self._get(url,host);self.cache[url]=result;return result
 
-def record_id(url):
-    return 'event-'+sha256(url.encode()).hexdigest()[:14]
+def record_id(url, entry=''):
+    key = url + '#' + entry if entry else url
+    return 'event-'+sha256(key.encode()).hexdigest()[:14]
 
 def source_key(url):
     parsed = urlparse(url)
     query = tuple(sorted(parse_qsl(parsed.query, keep_blank_values=True), key=lambda item: item[0]))
     return parsed.scheme.lower(), parsed.netloc.lower(), parsed.path, query
 
+def event_source_key(row):
+    return source_key(row['sourceUrl']), row.get('sourceEntry', '')
+
 def update_records(previous, sources, fetch, now):
     """Keep last good facts on errors; never promote a failed read to fresh."""
-    old={source_key(r['sourceUrl']):r.copy() for r in previous.get('events',[])}
+    old={event_source_key(row):row.copy() for row in previous.get('events',[])}
     records=dict(old); report=[]; checked_urls=set()
     for source in sources:
         source_report={'id':source['id'],'url':source['url'],'mode':source['mode'],'checkedAt':now,'eventsVerified':0,'errors':[]}
@@ -308,7 +313,8 @@ def update_records(previous, sources, fetch, now):
             urls+= [r['sourceUrl'] for r in old.values() if r['sourceId']==source['id'] and any(s[:10]>=now[:10] for s in r['starts'])]
             by_source={source_key(url):url for url in urls}
             source_report['detailCount']=len(by_source)
-            for key,url in list(by_source.items())[:source.get('maxDetails',8)+8]:
+            for url in list(by_source.values())[:source.get('maxDetails',8)+8]:
+                key=(source_key(url),'')
                 if key in checked_urls:
                     continue
                 checked_urls.add(key)
@@ -355,7 +361,11 @@ def validate(data, sources):
         assert urlparse(row['sourceUrl']).hostname==urlparse(source['url']).hostname,'source host mismatch'
         assert (re.search(source['detailPattern'],row['sourceUrl']) if source['mode']=='discover' else row['sourceUrl']==source['url']),'source path outside the configured official scope'
         assert row['sourceUrl'].startswith('https://')
-        key=source_key(row['sourceUrl'])
+        entry=row.get('sourceEntry','')
+        if source.get('entries') or entry:
+            assert source['mode']=='manual' and entry in source.get('entries',[]),'unknown program on a shared source'
+            assert row['verificationMethod']=='official-poster-manual','shared program needs organizer poster verification'
+        key=event_source_key(row)
         assert key not in seen_sources,'duplicate official event source';seen_sources.add(key)
         assert row['reviewState'] in ('source-verified','needs-review')
         assert row['title'] and row['venue'] and row['city'] and row['starts']

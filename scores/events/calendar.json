@@ -1,8 +1,32 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-11-30",
-  "lastRefreshAttemptAt": "2026-11-30T01:03:39+08:00",
+  "lastRefreshAttemptAt": "2026-11-30T03:17:05+08:00",
   "events": [
+    {
+      "id": "event-b7246b1dc3a7a1",
+      "sourceId": "xinjiang-silk-road-2026",
+      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
+      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
+      "title": "河南民族乐团原创音乐会《浩浩中原》",
+      "sourceTitle": "河南民族乐团原创音乐会《浩浩中原》",
+      "performer": "河南民族乐团",
+      "venue": "乌鲁木齐音乐厅",
+      "city": "乌鲁木齐",
+      "starts": [
+        "2026-12-03T21:00+08:00",
+        "2026-12-04T21:00+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-03T21:00+08:00 / 2026-12-04T21:00+08:00 · 乌鲁木齐音乐厅",
+      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
+      "verifiedAt": "2026-11-30T03:13:41+08:00",
+      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
+      "reviewState": "source-verified",
+      "sourceEntry": "hao-hao-zhong-yuan"
+    },
     {
       "title": "民族歌剧《小二黑结婚》（音乐会版）",
       "sourceTitle": "民族歌剧《小二黑结婚》（音乐会版）",
@@ -71,6 +95,100 @@
       "reviewState": "source-verified"
     },
     {
+      "id": "event-c0543f196bc239",
+      "sourceId": "xinjiang-silk-road-2026",
+      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
+      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
+      "title": "民族管弦乐《山西印象》",
+      "sourceTitle": "民族管弦乐《山西印象》",
+      "performer": "山西省歌舞剧院民族乐团",
+      "venue": "乌鲁木齐音乐厅",
+      "city": "乌鲁木齐",
+      "starts": [
+        "2026-12-11T21:00+08:00",
+        "2026-12-12T21:00+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-11T21:00+08:00 / 2026-12-12T21:00+08:00 · 乌鲁木齐音乐厅",
+      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
+      "verifiedAt": "2026-11-30T03:13:41+08:00",
+      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
+      "reviewState": "source-verified",
+      "sourceEntry": "shan-xi-yin-xiang"
+    },
+    {
+      "id": "event-dd287823246565",
+      "sourceId": "xinjiang-silk-road-2026",
+      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
+      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
+      "title": "《伊州乐》民族管弦音乐会",
+      "sourceTitle": "《伊州乐》民族管弦音乐会",
+      "performer": "新疆艺术剧院民族乐团",
+      "venue": "新疆艺术剧院剧场",
+      "city": "乌鲁木齐",
+      "starts": [
+        "2026-12-11T21:00+08:00",
+        "2026-12-12T21:00+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-11T21:00+08:00 / 2026-12-12T21:00+08:00 · 新疆艺术剧院剧场",
+      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
+      "verifiedAt": "2026-11-30T03:13:41+08:00",
+      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
+      "reviewState": "source-verified",
+      "sourceEntry": "yi-zhou-yue"
+    },
+    {
+      "id": "event-ce340d61869938",
+      "sourceId": "xinjiang-silk-road-2026",
+      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
+      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
+      "title": "《牧歌与诗》民族交响融合音乐会",
+      "sourceTitle": "《牧歌与诗》民族交响融合音乐会",
+      "performer": "伊犁州歌舞剧院民族乐团",
+      "venue": "伊犁大剧院",
+      "city": "伊宁",
+      "starts": [
+        "2026-12-11T21:00+08:00",
+        "2026-12-12T21:00+08:00"
+      ],
+      "kind": "国乐舞台与跨界",
+      "evidence": "2026-12-11T21:00+08:00 / 2026-12-12T21:00+08:00 · 伊犁大剧院",
+      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
+      "verifiedAt": "2026-11-30T03:13:41+08:00",
+      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
+      "reviewState": "source-verified",
+      "sourceEntry": "mu-ge-yu-shi"
+    },
+    {
+      "id": "event-4ab272bd7d1b5b",
+      "sourceId": "jscpa-new-year-2027",
+      "sourceName": "江苏大剧院 ·《华彩绽放》开票公告",
+      "sourceUrl": "https://m.weibo.cn/2/detail/5363830126282264",
+      "title": "江苏省演艺集团民族乐团《华彩绽放》2027新年音乐会",
+      "sourceTitle": "江苏省演艺集团民族乐团《华彩绽放》2027新年音乐会",
+      "performer": "江苏省演艺集团民族乐团",
+      "venue": "江苏大剧院·音乐厅",
+      "city": "南京",
+      "starts": [
+        "2026-12-18T19:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-18T19:30+08:00 · 江苏大剧院·音乐厅",
+      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
+      "verifiedAt": "2026-11-30T03:13:41+08:00",
+      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
+    },
+    {
       "title": "HKCO4U — 薪火相傳",
       "sourceTitle": "HKCO4U — 薪火相傳",
       "venue": "香港文化中心劇場",
@@ -94,6 +212,29 @@
       "reviewState": "source-verified"
     },
     {
+      "id": "event-a3ba3f8ca5e4e7",
+      "sourceId": "xinjiang-silk-road-2026",
+      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
+      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
+      "title": "《南风雅乐——湾区花正红》",
+      "sourceTitle": "《南风雅乐——湾区花正红》",
+      "performer": "广东民族乐团",
+      "venue": "乌鲁木齐音乐厅",
+      "city": "乌鲁木齐",
+      "starts": [
+        "2026-12-18T21:00+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-18T21:00+08:00 · 乌鲁木齐音乐厅",
+      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
+      "verifiedAt": "2026-11-30T03:13:41+08:00",
+      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
+      "reviewState": "source-verified",
+      "sourceEntry": "wan-qu-hua-zheng-hong"
+    },
+    {
       "title": "北京大学2027民族交响新年音乐会",
       "sourceTitle": "北京大学2027民族交响新年音乐会",
       "venue": "北京大学百周年纪念讲堂·讲堂观众厅",
@@ -114,6 +255,29 @@
       "verificationMethod": "official-page-parser",
       "sourceSha256": "40b9c902d5769a589d742028be2764fc420984798e56e05284cb39341116bc25",
       "reviewState": "source-verified"
+    },
+    {
+      "id": "event-ae6db32a4a15e1",
+      "sourceId": "xinjiang-silk-road-2026",
+      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
+      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
+      "title": "《南风雅乐——其命维新》",
+      "sourceTitle": "《南风雅乐——其命维新》",
+      "performer": "广东民族乐团",
+      "venue": "乌鲁木齐音乐厅",
+      "city": "乌鲁木齐",
+      "starts": [
+        "2026-12-19T21:00+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-19T21:00+08:00 · 乌鲁木齐音乐厅",
+      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
+      "verifiedAt": "2026-11-30T03:13:41+08:00",
+      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
+      "reviewState": "source-verified",
+      "sourceEntry": "qi-ming-wei-xin"
     },
     {
       "title": "周末音乐会“红旗漫卷·赓续征途”民族音乐会",
@@ -188,6 +352,28 @@
       "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "e4b8b11d9ed986c57322290183e43389f16f586d0c949d4242db7746209e9825",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "谭盾《太空·贝多芬》2027新年音乐会",
+      "sourceTitle": "谭盾《太空·贝多芬》2027新年音乐会",
+      "venue": "海心剧院",
+      "city": "上海",
+      "starts": [
+        "2027-01-01T19:30+08:00"
+      ],
+      "performer": "谭盾、王贝贝、上海歌剧院交响乐团与合唱团",
+      "kind": "国乐舞台与跨界",
+      "evidence": "2027-01-01T19:30+08:00 · 海心剧院",
+      "id": "event-50643e61247482",
+      "sourceId": "shanghai-putuo-tan-dun",
+      "sourceName": "上海普陀文旅 · 海心剧院演出公告",
+      "sourceUrl": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
+      "firstVerifiedAt": "2026-11-30T03:17:05+08:00",
+      "verifiedAt": "2026-11-30T03:17:05+08:00",
+      "lastAttemptAt": "2026-11-30T03:17:05+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
       "reviewState": "source-verified"
     },
     {
