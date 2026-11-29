@@ -1071,6 +1071,21 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.29",
       "pages": 7,
       "archive": true
+    },
+    {
+      "id": "bb112-fixed-scale-certificates",
+      "zh": "三步 BB112 的全局最优初始化尺度",
+      "en": "The optimal fixed initialization scale for the three-step BB112 prefix",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "bb112-initialization-scale",
+        "bb112-large-spectrum-support"
+      ],
+      "version": "0.2",
+      "releaseDate": "2026.11.29",
+      "pages": 7,
+      "archive": true
     }
   ],
   "papers": [

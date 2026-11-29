@@ -79,3 +79,4 @@
 - [三步 BB112 的大谱宽支撑与锐渐近常数](./bb112-large-spectrum-support/)
 - [含超临界指数的混合复用与端点平衡](./mixed-exponent-spectral-reuse/)
 - [三步 BB112 的初始化尺度与锐渐近系数](./bb112-initialization-scale/)
+- [三步 BB112 的全局最优初始化尺度](./bb112-fixed-scale-certificates/)
