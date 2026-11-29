@@ -120,6 +120,10 @@ def safe_url(value, label, *, external=False):
             f'{label}: temporary or credential-bearing query string is not public metadata')
     if external:
         require(parts.scheme == 'https' and bool(parts.netloc), f'{label}: expected HTTPS source URL')
+    elif parts.scheme == 'webcal':
+        require(parts.netloc == urlsplit(ORIGIN).netloc and not parts.query and not parts.fragment
+                and re.fullmatch(r'/scores/campus-events/(?:calendar|ics/[a-z0-9]+(?:-[a-z0-9]+)*)\.ics', parts.path),
+                f'{label}: unsupported calendar subscription URL')
     elif parts.scheme:
         require(parts.scheme in {'https', 'mailto', 'tel', 'data'}, f'{label}: unsupported URL scheme')
     else:

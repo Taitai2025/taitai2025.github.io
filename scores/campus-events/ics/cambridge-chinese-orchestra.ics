@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:剑桥大学华乐团 · Cambridge University Chinese Orchestr
+ a Society
+BEGIN:VEVENT
+UID:cambridge-chinese-orchestra-2025-chants-of-nature@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20250309T193000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《万壑有声》· Chants of Nature
+LOCATION:剑桥 · West Road Concert Hall
+DESCRIPTION:演出信息以原公告为准。\n节目：Mountain Whisper: F
+ antasy、Studio Ghibli Medley、Dance of the Golden Snake、Enchanted Fore
+ st、Phantom Phoenix、印象国乐\n乐团：剑桥大学华乐团 · Cam
+ bridge University Chinese Orchestra Society\n原公告：https://www.westr
+ oad.org/whats-on/chants-of-nature-250309\n乐团档案：https://taitai202
+ 5.github.io/scores/orchestras/cambridge-chinese-orchestra/#cambridge-chine
+ se-orchestra-2025-chants-of-nature
+URL:https://taitai2025.github.io/scores/orchestras/cambridge-chinese-orches
+ tra/#cambridge-chinese-orchestra-2025-chants-of-nature
+END:VEVENT
+BEGIN:VEVENT
+UID:cambridge-chinese-orchestra-2025-chinese-and-gamelan@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART:20251206T193000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Chinese Orchestral Music and Javanese Gamelan
+LOCATION:剑桥 · West Road Concert Hall
+DESCRIPTION:演出信息以原公告为准。\n节目：Mountain Whispers: 
+ Fantasy、花好月圆、太阳颂、金蛇狂舞、印象国乐·大曲\n
+ 乐团：剑桥大学华乐团 · Cambridge University Chinese Orchestra S
+ ociety\n原公告：https://www.admin.cam.ac.uk/whatson/detail.shtml?uid=d
+ 93f1f45-b0a1-4542-aff6-721e83024a26\n乐团档案：https://taitai2025.git
+ hub.io/scores/orchestras/cambridge-chinese-orchestra/#cambridge-chinese-or
+ chestra-2025-chinese-and-gamelan
+URL:https://taitai2025.github.io/scores/orchestras/cambridge-chinese-orches
+ tra/#cambridge-chinese-orchestra-2025-chinese-and-gamelan
+END:VEVENT
+BEGIN:VEVENT
+UID:cambridge-chinese-orchestra-2026-towards-spring-light@taitai2025.github
+ .io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260308
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Towards the Spring Light · 2026 年度音乐会
+LOCATION:剑桥 · Downing Place United Reformed Church
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：剑桥大学华乐团 · Cambridge University Chinese Orchestra S
+ ociety\n原公告：https://www.joychenmusic.com/cucosconcert\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/cambridge-chinese-orc
+ hestra/#cambridge-chinese-orchestra-2026-towards-spring-light
+URL:https://taitai2025.github.io/scores/orchestras/cambridge-chinese-orches
+ tra/#cambridge-chinese-orchestra-2026-towards-spring-light
+END:VEVENT
+END:VCALENDAR

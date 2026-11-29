@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:伦敦大学亚非学院丝竹中乐团 · SOAS Chinese Music 
+ Ensemble
+BEGIN:VEVENT
+UID:soas-silk-bamboo-ensemble-2026-sounds-of-spring@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260303T193000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《春之韵》· Sounds of Spring
+LOCATION:伦敦 · SOAS Brunei Gallery Lecture Theatre
+DESCRIPTION:演出信息以原公告为准。\n乐团：伦敦大学亚非
+ 学院丝竹中乐团 · SOAS Chinese Music Ensemble\n原公告：https://
+ www.soas.ac.uk/about/news/soas-holds-sounds-spring-chinese-new-year-concer
+ t\n乐团档案：https://taitai2025.github.io/scores/orchestras/soas-silk
+ -bamboo-ensemble/#soas-silk-bamboo-ensemble-2026-sounds-of-spring
+URL:https://taitai2025.github.io/scores/orchestras/soas-silk-bamboo-ensembl
+ e/#soas-silk-bamboo-ensemble-2026-sounds-of-spring
+END:VEVENT
+END:VCALENDAR

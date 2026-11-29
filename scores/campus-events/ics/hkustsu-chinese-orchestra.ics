@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:香港科技大學學生會中樂團 · Chinese Orchestra\, HK
+ USTSU
+BEGIN:VEVENT
+UID:hkustsu-chinese-orchestra-2026-annual-performance@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260424T120000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:2026 年度音乐会
+LOCATION:香港 · 场地待核
+DESCRIPTION:演出信息以原公告为准。\n乐团：香港科技大學
+ 學生會中樂團 · Chinese Orchestra\, HKUSTSU\n原公告：https://hku
+ stsu.hkust.edu.hk/societies/activities/7\n乐团档案：https://taitai202
+ 5.github.io/scores/orchestras/hkustsu-chinese-orchestra/#hkustsu-chinese-o
+ rchestra-2026-annual-performance
+URL:https://taitai2025.github.io/scores/orchestras/hkustsu-chinese-orchestr
+ a/#hkustsu-chinese-orchestra-2026-annual-performance
+END:VEVENT
+BEGIN:VEVENT
+UID:hkustsu-chinese-orchestra-2026-shaw-gala@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260902T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:逸夫演藝中心五週年慶典匯演
+LOCATION:香港 · 香港科技大学逸夫演艺中心主厅
+DESCRIPTION:演出信息以原公告为准。\n节目：天龙八部组曲
+ 、男儿当自强、旱天雷、龙腾虎跃\n乐团：香港科技大學
+ 學生會中樂團 · Chinese Orchestra\, HKUSTSU\n原公告：https://cal
+ endar.hkust.edu.hk/events/shaw-auditorium-5th-anniversary-celebration-gala
+ -yifuyanyizhongxinwuzhounianqingdianhuiyan\n乐团档案：https://taitai2
+ 025.github.io/scores/orchestras/hkustsu-chinese-orchestra/#hkustsu-chinese
+ -orchestra-2026-shaw-gala
+URL:https://taitai2025.github.io/scores/orchestras/hkustsu-chinese-orchestr
+ a/#hkustsu-chinese-orchestra-2026-shaw-gala
+END:VEVENT
+END:VCALENDAR

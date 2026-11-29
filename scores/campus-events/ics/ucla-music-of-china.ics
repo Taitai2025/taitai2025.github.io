@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:UCLA 中国音乐乐团 · Music of China Ensemble
+BEGIN:VEVENT
+UID:ucla-music-of-china-2026-winter-concert@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260307T010000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Music of China · 2026冬季音乐会
+LOCATION:洛杉矶 · Schoenberg Hall
+DESCRIPTION:演出信息以原公告为准。\n节目：玉楼春晓、广
+ 陵散、凤翔歌、飞花点翠、山丹丹开花红艳艳、牛斗虎
+ 、鸿雁、May All Things Go as You Wish、长生殿·惊变·献宴、
+ 学而时习之、青花瓷、燈如明月在中天、銀花玉鑑逐人
+ 來、江月琴声、赛马\n乐团：UCLA 中国音乐乐团 · Music of 
+ China Ensemble\n原公告：https://schoolofmusic.ucla.edu/app/uploads/202
+ 6/03/2026-3-6-Winter-Concert-Program-v4-BW.pdf\n乐团档案：https://tai
+ tai2025.github.io/scores/orchestras/ucla-music-of-china/#ucla-music-of-chi
+ na-2026-winter-concert
+URL:https://taitai2025.github.io/scores/orchestras/ucla-music-of-china/#ucl
+ a-music-of-china-2026-winter-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:ucla-music-of-china-2026-world-music-festival@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Music of Turkey and China · 世界音乐节
+LOCATION:洛杉矶 · Schoenberg Hall
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：UCLA 中国音乐乐团 · Music of China Ensemble\n原公告：h
+ ttps://schoolofmusic.ucla.edu/event/music-of-turkey-and-china/\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/ucla-music-of-china/#
+ ucla-music-of-china-2026-world-music-festival
+URL:https://taitai2025.github.io/scores/orchestras/ucla-music-of-china/#ucl
+ a-music-of-china-2026-world-music-festival
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:中国科学院大学民族管弦乐团
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2015-new-year@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20151230
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:过程所新年专场音乐会
+LOCATION:北京 · 过程大厦五层多功能厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：青花瓷、这般可喜娘曾罕见、英姿飒爽犹酣战、
+ 晚来一阵风兼雨、途穷反遭俗眼白、流光飞舞、奔驰在
+ 千里草原、长相思、扬鞭催马运粮忙、渔舟唱晚、金韵
+ 十月秋、十面埋伏、阳关三叠\n乐团：中国科学院大学民
+ 族管弦乐团\n原公告：https://news.ucas.ac.cn/xydt/58fc1fdce4954714
+ bc5de7497c795111.htm\n乐团档案：https://taitai2025.github.io/scores/o
+ rchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2015-new-year
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2015-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2019-new-year@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20191228
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:国科大民族管弦乐团2020新年音乐会
+LOCATION:北京 · 中国科学院大学玉泉路校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：云南音诗·火把节、对花、金蛇狂舞、永远同在、
+ G大调小夜曲、清平乐·禁庭春昼、印象国乐·大曲、在灿
+ 烂阳光下、喜洋洋\n乐团：中国科学院大学民族管弦乐团
+ \n原公告：https://news.ucas.ac.cn/xydt/871b63a33ad74844930fc6992639f80
+ 4.htm\n乐团档案：https://taitai2025.github.io/scores/orchestras/ucas-
+ ethnic-orchestra/#ucas-ethnic-orchestra-2019-new-year
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2019-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2023-zhongxia@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20230618
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·似是故人来
+LOCATION:北京 · 中国科学院大学玉泉路校区
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：中国科学院大学民族管弦乐团\n原公告：https://news
+ .ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm\n乐团档案：http
+ s://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-eth
+ nic-orchestra-2023-zhongxia
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2023-zhongxia
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2024-new-year@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20240107T103000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:国科大民族管弦乐团2024新年音乐会
+LOCATION:北京 · 中国科学院大学玉泉路校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n节目：牛斗虎、彩云
+ 追月、山语幻、梦长安、自由探戈、g小调双大提琴协奏
+ 曲、降A大调圆舞曲、蓝天梦想进行曲、浪漫曲、冬、印
+ 象国乐·大曲、胤禛美人图、春华秋实、世间始终你好\n
+ 乐团：中国科学院大学民族管弦乐团\n原公告：https://news
+ .ucas.ac.cn/xydt/5fb4516057744b398e265d65364052dc.htm\n乐团档案：http
+ s://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-eth
+ nic-orchestra-2024-new-year
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2024-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2025-shaohua@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20250615
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·韶华绘梦
+LOCATION:北京 · 中国科学院大学雁栖湖校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：乔家大院、大鱼海棠、人生的旋转木马、寄少年
+ 、春华秋实\n乐团：中国科学院大学民族管弦乐团\n原公
+ 告：https://youth.ucas.ac.cn/index.php/en/banner/3919-20250702-2\n乐团
+ 档案：https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orches
+ tra/#ucas-ethnic-orchestra-2025-shaohua
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2025-shaohua
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2026-anniversary@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260913
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:山河仰止·廿载长歌
+LOCATION:北京 · 中国科学院大学雁栖湖校区东区礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：北京喜讯到边寨、青青思念、写意山水、酒歌、
+ 丝绸之路、云南音诗·火把节、庆典序曲、印象国乐·大
+ 曲\n乐团：中国科学院大学民族管弦乐团\n原公告：https:/
+ /youth.ucas.ac.cn/index.php/zh-cn/xxwh/4087-2026-09-09-2\n乐团档案：h
+ ttps://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-
+ ethnic-orchestra-2026-anniversary
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2026-anniversary
+END:VEVENT
+END:VCALENDAR

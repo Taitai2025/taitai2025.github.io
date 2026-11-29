@@ -1,0 +1,785 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:国乐同台 · 各校演出
+BEGIN:VEVENT
+UID:cuhk-new-asia-chinese-music-society-1976-anniversary@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:19760930
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:新亚书院国乐会十五周年演奏会
+LOCATION:香港 · 香港大会堂剧院
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：春郊试马、鱼水情、送我一支玫瑰花、黄河船夫
+ 歌、春江花月夜、鹧鸪飞、不唱山歌心不爽、花挑子舞
+ 曲\n乐团：香港中文大學新亞國樂會 · New Asia College Chines
+ e Music Society\n原公告：https://www.na.cuhk.edu.hk/new-asia-online-hi
+ story-archives/exhibits-of-history-gallery/shatin-period/house-program-for
+ -the-15th-anniversary-concert-of-chinese-music-society-of-new-asia-college
+ /?lang=zh-hant\n乐团档案：https://taitai2025.github.io/scores/orchest
+ ras/cuhk-new-asia-chinese-music-society/#cuhk-new-asia-chinese-music-socie
+ ty-1976-anniversary
+URL:https://taitai2025.github.io/scores/orchestras/cuhk-new-asia-chinese-mu
+ sic-society/#cuhk-new-asia-chinese-music-society-1976-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:cuhk-new-asia-chinese-music-society-2013-golden-jubilee@taitai2025.gith
+ ub.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20131122
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:香港中文大学五十周年校友音乐会
+LOCATION:香港 · 香港文化中心音乐厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：庆典序曲、Universal Joy、Voice of Heritage、狮子山下\n
+ 乐团：香港中文大學新亞國樂會 · New Asia College Chinese Mus
+ ic Society\n原公告：https://www.50.cuhk.edu.hk/email/25/indexe.html\n
+ 乐团档案：https://taitai2025.github.io/scores/orchestras/cuhk-new-asi
+ a-chinese-music-society/#cuhk-new-asia-chinese-music-society-2013-golden-j
+ ubilee
+URL:https://taitai2025.github.io/scores/orchestras/cuhk-new-asia-chinese-mu
+ sic-society/#cuhk-new-asia-chinese-music-society-2013-golden-jubilee
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2015-new-year@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20151230
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:过程所新年专场音乐会
+LOCATION:北京 · 过程大厦五层多功能厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：青花瓷、这般可喜娘曾罕见、英姿飒爽犹酣战、
+ 晚来一阵风兼雨、途穷反遭俗眼白、流光飞舞、奔驰在
+ 千里草原、长相思、扬鞭催马运粮忙、渔舟唱晚、金韵
+ 十月秋、十面埋伏、阳关三叠\n乐团：中国科学院大学民
+ 族管弦乐团\n原公告：https://news.ucas.ac.cn/xydt/58fc1fdce4954714
+ bc5de7497c795111.htm\n乐团档案：https://taitai2025.github.io/scores/o
+ rchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2015-new-year
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2015-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2019-new-year@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20191228
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:国科大民族管弦乐团2020新年音乐会
+LOCATION:北京 · 中国科学院大学玉泉路校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：云南音诗·火把节、对花、金蛇狂舞、永远同在、
+ G大调小夜曲、清平乐·禁庭春昼、印象国乐·大曲、在灿
+ 烂阳光下、喜洋洋\n乐团：中国科学院大学民族管弦乐团
+ \n原公告：https://news.ucas.ac.cn/xydt/871b63a33ad74844930fc6992639f80
+ 4.htm\n乐团档案：https://taitai2025.github.io/scores/orchestras/ucas-
+ ethnic-orchestra/#ucas-ethnic-orchestra-2019-new-year
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2019-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2023-zhongxia@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20230618
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·似是故人来
+LOCATION:北京 · 中国科学院大学玉泉路校区
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：中国科学院大学民族管弦乐团\n原公告：https://news
+ .ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm\n乐团档案：http
+ s://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-eth
+ nic-orchestra-2023-zhongxia
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2023-zhongxia
+END:VEVENT
+BEGIN:VEVENT
+UID:cuhk-new-asia-chinese-music-society-2023-join-to-joy@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART:20231220T050000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《同賞共樂》午間音樂會
+LOCATION:香港 · 梅雲堂 · 許國浩堂
+DESCRIPTION:演出信息以原公告为准。\n节目：鸟投林、查尔
+ 达斯、彝族舞曲、送我一支玫瑰花、京调、扬鞭催马运
+ 粮忙、花儿与少年、江南风韵\n乐团：香港中文大學新亞
+ 國樂會 · New Asia College Chinese Music Society\n原公告：https://w
+ ww.na.cuhk.edu.hk/latest-news/lunchtime-music-concert-join-to-joy/?lang=zh
+ -hant\n乐团档案：https://taitai2025.github.io/scores/orchestras/cuhk-
+ new-asia-chinese-music-society/#cuhk-new-asia-chinese-music-society-2023-j
+ oin-to-joy
+URL:https://taitai2025.github.io/scores/orchestras/cuhk-new-asia-chinese-mu
+ sic-society/#cuhk-new-asia-chinese-music-society-2023-join-to-joy
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2024-new-year@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20240107T103000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:国科大民族管弦乐团2024新年音乐会
+LOCATION:北京 · 中国科学院大学玉泉路校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n节目：牛斗虎、彩云
+ 追月、山语幻、梦长安、自由探戈、g小调双大提琴协奏
+ 曲、降A大调圆舞曲、蓝天梦想进行曲、浪漫曲、冬、印
+ 象国乐·大曲、胤禛美人图、春华秋实、世间始终你好\n
+ 乐团：中国科学院大学民族管弦乐团\n原公告：https://news
+ .ucas.ac.cn/xydt/5fb4516057744b398e265d65364052dc.htm\n乐团档案：http
+ s://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-eth
+ nic-orchestra-2024-new-year
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2024-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:sunway-chinese-orchestra-2024-sunrise-swells@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20240121
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Sunrise Swells: A Musical Odyssey
+LOCATION:吉隆坡 · Temple of Fine Arts
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：双威大学华乐团 · Sunway University Chinese Orchestra\n原
+ 公告：https://sunwayuniversity.edu.my/news/2024/sunrise-swells-musical-
+ odyssey\n乐团档案：https://taitai2025.github.io/scores/orchestras/sun
+ way-chinese-orchestra/#sunway-chinese-orchestra-2024-sunrise-swells
+URL:https://taitai2025.github.io/scores/orchestras/sunway-chinese-orchestra
+ /#sunway-chinese-orchestra-2024-sunrise-swells
+END:VEVENT
+BEGIN:VEVENT
+UID:oxford-chinese-orchestra-2024-bodleian-spring-festival@taitai2025.githu
+ b.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20240217
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:博德利图书馆龙年春节活动
+LOCATION:牛津 · Weston Library · Blackwell Hall
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：牛津大学中乐团 · Oxford Chinese Orchestra\n原公告：ht
+ tps://visit.bodleian.ox.ac.uk/learning/special-projects/spring-festival\n
+ 乐团档案：https://taitai2025.github.io/scores/orchestras/oxford-chine
+ se-orchestra/#oxford-chinese-orchestra-2024-bodleian-spring-festival
+URL:https://taitai2025.github.io/scores/orchestras/oxford-chinese-orchestra
+ /#oxford-chinese-orchestra-2024-bodleian-spring-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-baipu-chinese-music-ensemble-2024-dance-of-spring@taitai2025.g
+ ithub.io
+DTSTAMP:20261130T000000Z
+DTSTART:20240505T023000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Dance of Spring · 2024 春季联合音乐会
+LOCATION:斯坦福 · Dinkelspiel Auditorium
+DESCRIPTION:演出信息以原公告为准。\n节目：春之歌、瑶族
+ 舞曲\n乐团：斯坦福白朴中乐团 · Stanford Baipu Chinese Music 
+ Ensemble\n原公告：https://music.stanford.edu/events/baipu-chinese-musi
+ c-guzheng-ensembles-dance-spring\n乐团档案：https://taitai2025.github
+ .io/scores/orchestras/stanford-baipu-chinese-music-ensemble/#stanford-baip
+ u-chinese-music-ensemble-2024-dance-of-spring
+URL:https://taitai2025.github.io/scores/orchestras/stanford-baipu-chinese-m
+ usic-ensemble/#stanford-baipu-chinese-music-ensemble-2024-dance-of-spring
+END:VEVENT
+BEGIN:VEVENT
+UID:sunway-chinese-orchestra-2024-idyll@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20241020T070000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Idyll · 七周年音乐会
+LOCATION:双威镇 · 双威大学 Jeffery Cheah Hall 1
+DESCRIPTION:演出信息以原公告为准。\n乐团：双威大学华乐
+ 团 · Sunway University Chinese Orchestra\n原公告：https://sunwayuniv
+ ersity.edu.my/events/2024/idyll-sunway-university-chinese-orchestra-suco\n
+ 乐团档案：https://taitai2025.github.io/scores/orchestras/sunway-chine
+ se-orchestra/#sunway-chinese-orchestra-2024-idyll
+URL:https://taitai2025.github.io/scores/orchestras/sunway-chinese-orchestra
+ /#sunway-chinese-orchestra-2024-idyll
+END:VEVENT
+BEGIN:VEVENT
+UID:cityuhk-chinese-orchestra-2024-c-power@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20241116T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《國樂新世代》· 四校聯合音樂會
+LOCATION:香港 · 香港城市大学黄翔罗许月伉俪讲堂
+DESCRIPTION:演出信息以原公告为准。\n乐团：香港城市大學
+ 中樂團 · CityUHK Chinese Orchestra\n原公告：https://www.cityu.edu.
+ hk/ctspc/af24chinesemusic.shtml\n乐团档案：https://taitai2025.github.
+ io/scores/orchestras/cityuhk-chinese-orchestra/#cityuhk-chinese-orchestra-
+ 2024-c-power
+URL:https://taitai2025.github.io/scores/orchestras/cityuhk-chinese-orchestr
+ a/#cityuhk-chinese-orchestra-2024-c-power
+END:VEVENT
+BEGIN:VEVENT
+UID:xmum-yanan-chinese-orchestra-2024-guangdong-exchange@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20241211
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:雅南华乐团与广东民族乐团交流演出
+LOCATION:雪邦 · 厦门大学马来西亚分校
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：挑山、渔歌\n乐团：厦门大学马来西亚分校雅南华
+ 乐团 · XMUM Yanan Chinese Orchestra\n原公告：https://xmu.edu.my/gen
+ eral/posts/events/guangdong-chinese-orchestra-and-xmum-yanan-chinese-orche
+ stra-club-engage\n乐团档案：https://taitai2025.github.io/scores/orche
+ stras/xmum-yanan-chinese-orchestra/#xmum-yanan-chinese-orchestra-2024-guan
+ gdong-exchange
+URL:https://taitai2025.github.io/scores/orchestras/xmum-yanan-chinese-orche
+ stra/#xmum-yanan-chinese-orchestra-2024-guangdong-exchange
+END:VEVENT
+BEGIN:VEVENT
+UID:xmum-yanan-chinese-orchestra-2025-resonance@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20250215
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《华夏炫音·南洋续情》· Resonance
+LOCATION:雪邦 · 厦门大学马来西亚分校
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：丝绸之路、春华秋实、印象国乐·大曲、瑶族舞曲
+ 、百鸟朝凤、太阳颂、花好月圆\n乐团：厦门大学马来西
+ 亚分校雅南华乐团 · XMUM Yanan Chinese Orchestra\n原公告：http
+ s://www.xmu.edu.my/general/posts/events/1st-malaysia-china-youth-chinese-o
+ rchestra-exchange-camp-concludes-xmum\n乐团档案：https://taitai2025.g
+ ithub.io/scores/orchestras/xmum-yanan-chinese-orchestra/#xmum-yanan-chines
+ e-orchestra-2025-resonance
+URL:https://taitai2025.github.io/scores/orchestras/xmum-yanan-chinese-orche
+ stra/#xmum-yanan-chinese-orchestra-2025-resonance
+END:VEVENT
+BEGIN:VEVENT
+UID:cambridge-chinese-orchestra-2025-chants-of-nature@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20250309T193000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《万壑有声》· Chants of Nature
+LOCATION:剑桥 · West Road Concert Hall
+DESCRIPTION:演出信息以原公告为准。\n节目：Mountain Whisper: F
+ antasy、Studio Ghibli Medley、Dance of the Golden Snake、Enchanted Fore
+ st、Phantom Phoenix、印象国乐\n乐团：剑桥大学华乐团 · Cam
+ bridge University Chinese Orchestra Society\n原公告：https://www.westr
+ oad.org/whats-on/chants-of-nature-250309\n乐团档案：https://taitai202
+ 5.github.io/scores/orchestras/cambridge-chinese-orchestra/#cambridge-chine
+ se-orchestra-2025-chants-of-nature
+URL:https://taitai2025.github.io/scores/orchestras/cambridge-chinese-orches
+ tra/#cambridge-chinese-orchestra-2025-chants-of-nature
+END:VEVENT
+BEGIN:VEVENT
+UID:ubc-chinese-music-ensemble-2025-spring@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20250401T190000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:UBC Chinese Music Ensemble · 2025 春季音乐会
+LOCATION:温哥华 · Roy Barnett Recital Hall
+DESCRIPTION:演出信息以原公告为准。\n乐团：不列颠哥伦比
+ 亚大学中国音乐乐团 · UBC Chinese Music Ensemble\n原公告：htt
+ ps://music.ubc.ca/events/event/ubc-chinese-music/\n乐团档案：https://
+ taitai2025.github.io/scores/orchestras/ubc-chinese-music-ensemble/#ubc-chi
+ nese-music-ensemble-2025-spring
+URL:https://taitai2025.github.io/scores/orchestras/ubc-chinese-music-ensemb
+ le/#ubc-chinese-music-ensemble-2025-spring
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-baipu-chinese-music-ensemble-2025-spring-serenade@taitai2025.g
+ ithub.io
+DTSTAMP:20261130T000000Z
+DTSTART:20250519T023000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Spring Serenade · 2025 春季音乐会
+LOCATION:斯坦福 · Dinkelspiel Auditorium
+DESCRIPTION:演出信息以原公告为准。\n节目：茉莉花、金蛇
+ 狂舞、九儿、雪山春晓、春江花月夜、冬虫夏草、哎呦
+ ，妈妈、在银色的月光下、人生的旋转木马、侠盗之歌
+ 、褶影\n乐团：斯坦福白朴中乐团 · Stanford Baipu Chinese Mus
+ ic Ensemble\n原公告：https://music.stanford.edu/events/stanford-guzhen
+ g-chinese-music-ensembles\n乐团档案：https://taitai2025.github.io/sco
+ res/orchestras/stanford-baipu-chinese-music-ensemble/#stanford-baipu-chine
+ se-music-ensemble-2025-spring-serenade
+URL:https://taitai2025.github.io/scores/orchestras/stanford-baipu-chinese-m
+ usic-ensemble/#stanford-baipu-chinese-music-ensemble-2025-spring-serenade
+END:VEVENT
+BEGIN:VEVENT
+UID:malaya-chinese-orchestra-2025-illumination@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20250525T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《光烁》· Illumination
+LOCATION:吉隆坡 · Choong Wen Function Hall
+DESCRIPTION:演出信息以原公告为准。\n节目：沉魅、楚颂、
+ 桃花过渡、茉莉芬芳、男儿当自强、沧海一声笑、骏马
+ 奔驰、童年的回忆、春风夜雨情、太阳颂\n乐团：马来亚
+ 大学华乐团 · Universiti Malaya Chinese Orchestra\n原公告：https:
+ //cdnc.heyzine.com/files/uploaded/67d6ed14adbffaebb76deaa81472e4b1115e9887
+ .pdf\n乐团档案：https://taitai2025.github.io/scores/orchestras/malaya
+ -chinese-orchestra/#malaya-chinese-orchestra-2025-illumination
+URL:https://taitai2025.github.io/scores/orchestras/malaya-chinese-orchestra
+ /#malaya-chinese-orchestra-2025-illumination
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2025-shaohua@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20250615
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·韶华绘梦
+LOCATION:北京 · 中国科学院大学雁栖湖校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：乔家大院、大鱼海棠、人生的旋转木马、寄少年
+ 、春华秋实\n乐团：中国科学院大学民族管弦乐团\n原公
+ 告：https://youth.ucas.ac.cn/index.php/en/banner/3919-20250702-2\n乐团
+ 档案：https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orches
+ tra/#ucas-ethnic-orchestra-2025-shaohua
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2025-shaohua
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-xunfeng-chinese-orchestra-2025-journey-kaohsiung@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART:20250729T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《十分之一歲月的旅途》2025 夏季巡演 · 高雄场
+LOCATION:高雄 · 卫武营国家艺术文化中心音乐厅
+DESCRIPTION:演出信息以原公告为准。\n节目：春华秋实、飞
+ 天、瑶族舞曲、拉萨行、年年、商铜、长城随想、难忘
+ 的泼水节、时光下的福尔摩沙\n乐团：台大薰風國樂團 ·
+  NTU Chinese Orchestra\n原公告：https://www.opentix.life/event/1905511
+ 203856830465\n乐团档案：https://taitai2025.github.io/scores/orchestra
+ s/ntu-xunfeng-chinese-orchestra/#ntu-xunfeng-chinese-orchestra-2025-journe
+ y-kaohsiung
+URL:https://taitai2025.github.io/scores/orchestras/ntu-xunfeng-chinese-orch
+ estra/#ntu-xunfeng-chinese-orchestra-2025-journey-kaohsiung
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-chinese-music-ensemble-2025-second-semester-concert@taitai2025.g
+ ithub.io
+DTSTAMP:20261130T000000Z
+DTSTART:20251030T083000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:SCM Chinese Music Ensemble · 2025 第二学期音乐会
+LOCATION:悉尼 · Sydney Conservatorium of Music · Verbrugghen Hall
+DESCRIPTION:演出信息以原公告为准。\n乐团：悉尼大学音乐
+ 学院中国音乐乐团 · SCM Chinese Music Ensemble\n原公告：https:
+ //www.sydney.edu.au/music/news-and-events/news/2025/08/07/whats-on-at-the-
+ con-semester-2-2025.html\n乐团档案：https://taitai2025.github.io/scor
+ es/orchestras/sydney-chinese-music-ensemble/#sydney-chinese-music-ensemble
+ -2025-second-semester-concert
+URL:https://taitai2025.github.io/scores/orchestras/sydney-chinese-music-ens
+ emble/#sydney-chinese-music-ensemble-2025-second-semester-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:nus-chinese-orchestra-2025-blooming-in-harmony@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20251102T090000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:和鸣绽放 · Blooming in Harmony
+LOCATION:新加坡 · University Cultural Centre · Ho Bee Auditorium
+DESCRIPTION:演出信息以原公告为准。\n节目：无畏、庄稼、
+ 瑶族舞曲、太阳颂、印象国乐\n乐团：新加坡国立大学华
+ 乐团 · NUS Chinese Orchestra\n原公告：https://www.ystmusic.nus.edu.
+ sg/event/nus-chinese-orchestra-blooming-in-harmony/\n乐团档案：https:
+ //taitai2025.github.io/scores/orchestras/nus-chinese-orchestra/#nus-chines
+ e-orchestra-2025-blooming-in-harmony
+URL:https://taitai2025.github.io/scores/orchestras/nus-chinese-orchestra/#n
+ us-chinese-orchestra-2025-blooming-in-harmony
+END:VEVENT
+BEGIN:VEVENT
+UID:cityuhk-chinese-orchestra-2025-cantonese-opera@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20251106T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《粵樂傳新》· 城大學生藝術節
+LOCATION:香港 · 香港城市大学黄翔罗许月伉俪讲堂
+DESCRIPTION:演出信息以原公告为准。\n乐团：香港城市大學
+ 中樂團 · CityUHK Chinese Orchestra\n原公告：https://www.cityu.edu.
+ hk/ctspc/af25chinesemusic.shtml\n乐团档案：https://taitai2025.github.
+ io/scores/orchestras/cityuhk-chinese-orchestra/#cityuhk-chinese-orchestra-
+ 2025-cantonese-opera
+URL:https://taitai2025.github.io/scores/orchestras/cityuhk-chinese-orchestr
+ a/#cityuhk-chinese-orchestra-2025-cantonese-opera
+END:VEVENT
+BEGIN:VEVENT
+UID:cambridge-chinese-orchestra-2025-chinese-and-gamelan@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART:20251206T193000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Chinese Orchestral Music and Javanese Gamelan
+LOCATION:剑桥 · West Road Concert Hall
+DESCRIPTION:演出信息以原公告为准。\n节目：Mountain Whispers: 
+ Fantasy、花好月圆、太阳颂、金蛇狂舞、印象国乐·大曲\n
+ 乐团：剑桥大学华乐团 · Cambridge University Chinese Orchestra S
+ ociety\n原公告：https://www.admin.cam.ac.uk/whatson/detail.shtml?uid=d
+ 93f1f45-b0a1-4542-aff6-721e83024a26\n乐团档案：https://taitai2025.git
+ hub.io/scores/orchestras/cambridge-chinese-orchestra/#cambridge-chinese-or
+ chestra-2025-chinese-and-gamelan
+URL:https://taitai2025.github.io/scores/orchestras/cambridge-chinese-orches
+ tra/#cambridge-chinese-orchestra-2025-chinese-and-gamelan
+END:VEVENT
+BEGIN:VEVENT
+UID:oxford-chinese-orchestra-2026-year-of-the-horse@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260218
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:牛津大学中国中心马年新春活动
+LOCATION:牛津 · Woodsworth Tea Room
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：牛津大学中乐团 · Oxford Chinese Orchestra\n原公告：ht
+ tps://www.chinacentre.ox.ac.uk/sitefiles/china-centre-newsletter-10-ht26.p
+ df\n乐团档案：https://taitai2025.github.io/scores/orchestras/oxford-c
+ hinese-orchestra/#oxford-chinese-orchestra-2026-year-of-the-horse
+URL:https://taitai2025.github.io/scores/orchestras/oxford-chinese-orchestra
+ /#oxford-chinese-orchestra-2026-year-of-the-horse
+END:VEVENT
+BEGIN:VEVENT
+UID:soas-silk-bamboo-ensemble-2026-sounds-of-spring@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260303T193000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《春之韵》· Sounds of Spring
+LOCATION:伦敦 · SOAS Brunei Gallery Lecture Theatre
+DESCRIPTION:演出信息以原公告为准。\n乐团：伦敦大学亚非
+ 学院丝竹中乐团 · SOAS Chinese Music Ensemble\n原公告：https://
+ www.soas.ac.uk/about/news/soas-holds-sounds-spring-chinese-new-year-concer
+ t\n乐团档案：https://taitai2025.github.io/scores/orchestras/soas-silk
+ -bamboo-ensemble/#soas-silk-bamboo-ensemble-2026-sounds-of-spring
+URL:https://taitai2025.github.io/scores/orchestras/soas-silk-bamboo-ensembl
+ e/#soas-silk-bamboo-ensemble-2026-sounds-of-spring
+END:VEVENT
+BEGIN:VEVENT
+UID:ucla-music-of-china-2026-winter-concert@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260307T010000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Music of China · 2026冬季音乐会
+LOCATION:洛杉矶 · Schoenberg Hall
+DESCRIPTION:演出信息以原公告为准。\n节目：玉楼春晓、广
+ 陵散、凤翔歌、飞花点翠、山丹丹开花红艳艳、牛斗虎
+ 、鸿雁、May All Things Go as You Wish、长生殿·惊变·献宴、
+ 学而时习之、青花瓷、燈如明月在中天、銀花玉鑑逐人
+ 來、江月琴声、赛马\n乐团：UCLA 中国音乐乐团 · Music of 
+ China Ensemble\n原公告：https://schoolofmusic.ucla.edu/app/uploads/202
+ 6/03/2026-3-6-Winter-Concert-Program-v4-BW.pdf\n乐团档案：https://tai
+ tai2025.github.io/scores/orchestras/ucla-music-of-china/#ucla-music-of-chi
+ na-2026-winter-concert
+URL:https://taitai2025.github.io/scores/orchestras/ucla-music-of-china/#ucl
+ a-music-of-china-2026-winter-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:cambridge-chinese-orchestra-2026-towards-spring-light@taitai2025.github
+ .io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260308
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Towards the Spring Light · 2026 年度音乐会
+LOCATION:剑桥 · Downing Place United Reformed Church
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：剑桥大学华乐团 · Cambridge University Chinese Orchestra S
+ ociety\n原公告：https://www.joychenmusic.com/cucosconcert\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/cambridge-chinese-orc
+ hestra/#cambridge-chinese-orchestra-2026-towards-spring-light
+URL:https://taitai2025.github.io/scores/orchestras/cambridge-chinese-orches
+ tra/#cambridge-chinese-orchestra-2026-towards-spring-light
+END:VEVENT
+BEGIN:VEVENT
+UID:ubc-chinese-music-ensemble-2026-spring@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260330T190000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Annual Spring Concert · 2026 春季音乐会
+LOCATION:温哥华 · Roy Barnett Recital Hall
+DESCRIPTION:演出信息以原公告为准。\n节目：喜洋洋、茉莉
+ 花茶 · Jasmine Flower、瑶族舞曲、天路、春郊试马、老花
+ 六板、清江春变奏、渔舟唱晚、良宵、玛依拉、花鼓调\n
+ 乐团：不列颠哥伦比亚大学中国音乐乐团 · UBC Chinese Musi
+ c Ensemble\n原公告：https://music.ubc.ca/events/event/ubc-chinese-musi
+ c-ensemble-mar30/\n乐团档案：https://taitai2025.github.io/scores/orch
+ estras/ubc-chinese-music-ensemble/#ubc-chinese-music-ensemble-2026-spring
+URL:https://taitai2025.github.io/scores/orchestras/ubc-chinese-music-ensemb
+ le/#ubc-chinese-music-ensemble-2026-spring
+END:VEVENT
+BEGIN:VEVENT
+UID:umich-qingyun-2026-from-silk-to-symphony@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260412T230000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:歌诗属怀·丝竹华章 · From Silk to Symphony
+LOCATION:安娜堡 · Rackham Auditorium
+DESCRIPTION:演出信息以原公告为准。\n节目：战马奔腾、浮
+ 光、望春风、战台风、雪意断桥、山语·幻、卡农、良宵
+ 引、酒狂、中国花鼓、楚颂、象王行、瑶族舞曲、拉德
+ 茨基在东北\n乐团：清韵民乐社 · Qingyun Chinese Music Ensembl
+ e\n原公告：https://smtd.umich.edu/event/12-april-2026-13/\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/umich-qingyun/#umich-
+ qingyun-2026-from-silk-to-symphony
+URL:https://taitai2025.github.io/scores/orchestras/umich-qingyun/#umich-qin
+ gyun-2026-from-silk-to-symphony
+END:VEVENT
+BEGIN:VEVENT
+UID:hkustsu-chinese-orchestra-2026-annual-performance@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260424T120000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:2026 年度音乐会
+LOCATION:香港 · 场地待核
+DESCRIPTION:演出信息以原公告为准。\n乐团：香港科技大學
+ 學生會中樂團 · Chinese Orchestra\, HKUSTSU\n原公告：https://hku
+ stsu.hkust.edu.hk/societies/activities/7\n乐团档案：https://taitai202
+ 5.github.io/scores/orchestras/hkustsu-chinese-orchestra/#hkustsu-chinese-o
+ rchestra-2026-annual-performance
+URL:https://taitai2025.github.io/scores/orchestras/hkustsu-chinese-orchestr
+ a/#hkustsu-chinese-orchestra-2026-annual-performance
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-baipu-chinese-music-ensemble-2026-landscape-in-resonance@taita
+ i2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260518T020000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Landscape in Resonance · 2026 中乐专场
+LOCATION:斯坦福 · Dinkelspiel Auditorium
+DESCRIPTION:演出信息以原公告为准。\n节目：蜀川入逍然、
+ 蝴蝶与蓝、映山红主题随想曲、行者、拉德茨基进行曲\n
+ 乐团：斯坦福白朴中乐团 · Stanford Baipu Chinese Music Ensemble
+ \n原公告：https://music.stanford.edu/events/stanford-baipu-chinese-mus
+ ic-ensemble\n乐团档案：https://taitai2025.github.io/scores/orchestras
+ /stanford-baipu-chinese-music-ensemble/#stanford-baipu-chinese-music-ensem
+ ble-2026-landscape-in-resonance
+URL:https://taitai2025.github.io/scores/orchestras/stanford-baipu-chinese-m
+ usic-ensemble/#stanford-baipu-chinese-music-ensemble-2026-landscape-in-res
+ onance
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-chinese-music-ensemble-2026-tenth-anniversary@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART:20260526T090000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:山海与万物 · SCM 中国音乐乐团十周年音乐会
+LOCATION:悉尼 · Sydney Conservatorium of Music · Verbrugghen Hall
+DESCRIPTION:演出信息以原公告为准。\n乐团：悉尼大学音乐
+ 学院中国音乐乐团 · SCM Chinese Music Ensemble\n原公告：https:
+ //www.sydney.edu.au/music/news-and-events/news/2026/03/06/whats-on-at-the-
+ con-semester-1-2026.html\n乐团档案：https://taitai2025.github.io/scor
+ es/orchestras/sydney-chinese-music-ensemble/#sydney-chinese-music-ensemble
+ -2026-tenth-anniversary
+URL:https://taitai2025.github.io/scores/orchestras/sydney-chinese-music-ens
+ emble/#sydney-chinese-music-ensemble-2026-tenth-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:ucla-music-of-china-2026-world-music-festival@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260529
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Music of Turkey and China · 世界音乐节
+LOCATION:洛杉矶 · Schoenberg Hall
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：UCLA 中国音乐乐团 · Music of China Ensemble\n原公告：h
+ ttps://schoolofmusic.ucla.edu/event/music-of-turkey-and-china/\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/ucla-music-of-china/#
+ ucla-music-of-china-2026-world-music-festival
+URL:https://taitai2025.github.io/scores/orchestras/ucla-music-of-china/#ucl
+ a-music-of-china-2026-world-music-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-xunfeng-chinese-orchestra-2026-summer-master-showcase@taitai2025.gi
+ thub.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260618
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《醺風》2026 夏季高手观摩
+LOCATION:台北 · 台湾艺术教育馆南海剧场
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：秋韵\n乐团：台大薰風國樂團 · NTU Chinese Orchestra\n
+ 原公告：https://ed.arte.gov.tw/web/Epaper/index.aspx?Page=1&Para=2250\
+ n乐团档案：https://taitai2025.github.io/scores/orchestras/ntu-xunfeng
+ -chinese-orchestra/#ntu-xunfeng-chinese-orchestra-2026-summer-master-showc
+ ase
+URL:https://taitai2025.github.io/scores/orchestras/ntu-xunfeng-chinese-orch
+ estra/#ntu-xunfeng-chinese-orchestra-2026-summer-master-showcase
+END:VEVENT
+BEGIN:VEVENT
+UID:sunway-chinese-orchestra-2026-musical-atlas@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260711T110000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Musical Atlas: Mapping the Echoes
+LOCATION:双威镇 · 双威大学 JC1
+DESCRIPTION:演出信息以原公告为准。\n乐团：双威大学华乐
+ 团 · Sunway University Chinese Orchestra\n原公告：https://sunwayuniv
+ ersity.edu.my/events/sunway-university-chinese-orchestra-suco-annual-conce
+ rt-2026\n乐团档案：https://taitai2025.github.io/scores/orchestras/sun
+ way-chinese-orchestra/#sunway-chinese-orchestra-2026-musical-atlas
+URL:https://taitai2025.github.io/scores/orchestras/sunway-chinese-orchestra
+ /#sunway-chinese-orchestra-2026-musical-atlas
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-xunfeng-chinese-orchestra-2026-island-sounds-kaohsiung@taitai2025.g
+ ithub.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260730T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《嶋聲》2026 夏季巡演 · 高雄场
+LOCATION:高雄 · 卫武营国家艺术文化中心音乐厅
+DESCRIPTION:演出信息以原公告为准。\n节目：时光下的福尔
+ 摩沙、夏、未来的希望、拉萨行、如是、春风雨夜情\n乐
+ 团：台大薰風國樂團 · NTU Chinese Orchestra\n原公告：https://
+ aiap.npac-weiwuying.org/programs/69c5dd3c3383ed0008ed7fcc?lang=zh\n乐团
+ 档案：https://taitai2025.github.io/scores/orchestras/ntu-xunfeng-chines
+ e-orchestra/#ntu-xunfeng-chinese-orchestra-2026-island-sounds-kaohsiung
+URL:https://taitai2025.github.io/scores/orchestras/ntu-xunfeng-chinese-orch
+ estra/#ntu-xunfeng-chinese-orchestra-2026-island-sounds-kaohsiung
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-chinese-orchestra-2026-kuching-closing@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260822
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:2026 马来西亚中国青年文化艺术节收官音乐会
+LOCATION:古晋 · 场馆待核
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：童年的回忆、无畏、婆罗洲民族素描、写意山水
+ 、神游浯洲醉金城\n乐团：清华大学学生艺术团民乐队 ·
+  Tsinghua University Chinese Orchestra\n原公告：https://www.tsinghua.e
+ du.cn/info/1660/127897.htm\n乐团档案：https://taitai2025.github.io/sc
+ ores/orchestras/tsinghua-chinese-orchestra/#tsinghua-chinese-orchestra-202
+ 6-kuching-closing
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-chinese-orchest
+ ra/#tsinghua-chinese-orchestra-2026-kuching-closing
+END:VEVENT
+BEGIN:VEVENT
+UID:hkustsu-chinese-orchestra-2026-shaw-gala@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260902T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:逸夫演藝中心五週年慶典匯演
+LOCATION:香港 · 香港科技大学逸夫演艺中心主厅
+DESCRIPTION:演出信息以原公告为准。\n节目：天龙八部组曲
+ 、男儿当自强、旱天雷、龙腾虎跃\n乐团：香港科技大學
+ 學生會中樂團 · Chinese Orchestra\, HKUSTSU\n原公告：https://cal
+ endar.hkust.edu.hk/events/shaw-auditorium-5th-anniversary-celebration-gala
+ -yifuyanyizhongxinwuzhounianqingdianhuiyan\n乐团档案：https://taitai2
+ 025.github.io/scores/orchestras/hkustsu-chinese-orchestra/#hkustsu-chinese
+ -orchestra-2026-shaw-gala
+URL:https://taitai2025.github.io/scores/orchestras/hkustsu-chinese-orchestr
+ a/#hkustsu-chinese-orchestra-2026-shaw-gala
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2026-anniversary@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260913
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:山河仰止·廿载长歌
+LOCATION:北京 · 中国科学院大学雁栖湖校区东区礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：北京喜讯到边寨、青青思念、写意山水、酒歌、
+ 丝绸之路、云南音诗·火把节、庆典序曲、印象国乐·大
+ 曲\n乐团：中国科学院大学民族管弦乐团\n原公告：https:/
+ /youth.ucas.ac.cn/index.php/zh-cn/xxwh/4087-2026-09-09-2\n乐团档案：h
+ ttps://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-
+ ethnic-orchestra-2026-anniversary
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2026-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:nus-chinese-orchestra-2026-november-concert@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20261101T110000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:NUS Chinese Orchestra 演出
+LOCATION:新加坡 · University Cultural Centre
+DESCRIPTION:演出信息以原公告为准。\n乐团：新加坡国立大
+ 学华乐团 · NUS Chinese Orchestra\n原公告：https://www.ystmusic.nu
+ s.edu.sg/event/nus-chinese-orchestra-261101/\n乐团档案：https://taita
+ i2025.github.io/scores/orchestras/nus-chinese-orchestra/#nus-chinese-orche
+ stra-2026-november-concert
+URL:https://taitai2025.github.io/scores/orchestras/nus-chinese-orchestra/#n
+ us-chinese-orchestra-2026-november-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:hku-chinese-orchestra-2026-night-ferry@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20261107T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《夜航船》· 香港大学中乐团秋季音乐会
+LOCATION:香港 · 香港大学庄月明文化中心 303 剧场
+DESCRIPTION:演出信息以原公告为准。\n节目：春到湘江、云
+ 之南、知否知否、红丝绒\n乐团：香港大學文化聯會中樂
+ 團 · HKU Chinese Orchestra\n原公告：https://www.art-mate.net/doc/101
+ 505\n乐团档案：https://taitai2025.github.io/scores/orchestras/hku-chi
+ nese-orchestra/#hku-chinese-orchestra-2026-night-ferry
+URL:https://taitai2025.github.io/scores/orchestras/hku-chinese-orchestra/#h
+ ku-chinese-orchestra-2026-night-ferry
+END:VEVENT
+BEGIN:VEVENT
+UID:cityuhk-chinese-orchestra-2026-bravery-with-elegance@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART:20261121T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《劍膽琴心》· 城大學生藝術節
+LOCATION:香港 · 香港城市大学赛马会健康一体化大楼四楼
+ 演奏厅
+DESCRIPTION:演出信息以原公告为准。\n乐团：香港城市大學
+ 中樂團 · CityUHK Chinese Orchestra\n原公告：https://www.cityu.edu.
+ hk/ctspc/af26chinesemusic.shtml\n乐团档案：https://taitai2025.github.
+ io/scores/orchestras/cityuhk-chinese-orchestra/#cityuhk-chinese-orchestra-
+ 2026-bravery-with-elegance
+URL:https://taitai2025.github.io/scores/orchestras/cityuhk-chinese-orchestr
+ a/#cityuhk-chinese-orchestra-2026-bravery-with-elegance
+END:VEVENT
+BEGIN:VEVENT
+UID:ubc-chinese-music-ensemble-2027-spring@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20270406T190000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:UBC Chinese Music Ensemble · 2027 春季音乐会
+LOCATION:温哥华 · Roy Barnett Recital Hall
+DESCRIPTION:演出信息以原公告为准。\n乐团：不列颠哥伦比
+ 亚大学中国音乐乐团 · UBC Chinese Music Ensemble\n原公告：htt
+ ps://music.ubc.ca/events/event/ubc-chinese-music-ensemble-apr-2027/\n乐
+ 团档案：https://taitai2025.github.io/scores/orchestras/ubc-chinese-mus
+ ic-ensemble/#ubc-chinese-music-ensemble-2027-spring
+URL:https://taitai2025.github.io/scores/orchestras/ubc-chinese-music-ensemb
+ le/#ubc-chinese-music-ensemble-2027-spring
+END:VEVENT
+END:VCALENDAR

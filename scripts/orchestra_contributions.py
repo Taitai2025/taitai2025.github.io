@@ -11,6 +11,8 @@ import struct
 import subprocess
 from urllib.parse import parse_qsl, urlsplit
 
+import campus_events
+
 ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY = 'scores/orchestras/contributions'
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*\Z')
@@ -292,7 +294,8 @@ def detail_section(record, *, include_summary=True):
     summary=f'<p>{e(p["summary"])}</p>' if include_summary else ''
     editor=f'/scores/orchestras/workbench/?orchestra={e(p["orchestraSlug"])}'
     edit=f'<p><a href="{editor}&amp;mode=profile">补充本团介绍</a> · <a href="{editor}">补充本团演出</a></p>'
-    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{official}{edit}'+('<h2>本团演出与节目</h2>'+events if events else '')+'</section>'
+    campus=f'<p><a href="{campus_events.ROUTE}?orchestra={e(p["orchestraSlug"])}#announced-campus-events">查看本团近期公告及订阅日历</a></p>' if any(event['date'] for event in record['events']) else ''
+    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{official}{edit}'+('<h2>本团演出与节目</h2>'+campus+events if events else '')+'</section>'
 
 def build(api,records=None,known_slugs=()):
     records=records if records is not None else load_all();ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
@@ -304,12 +307,15 @@ def build(api,records=None,known_slugs=()):
     orchestra_event_workbench.build(api,editable)
     actions = '<div class="hero-actions">'+api.anchor(orchestra_event_workbench.ROUTE,'打开乐团共建工作台','button primary')+api.anchor('/scores/orchestras/submit/','提交本团资料','button')+api.anchor('/scores/en/#join','English submissions','button')+'</div>'
     intro=api.hero('高校乐团档案','各校演出与自主更新','查找各校公布的日期、场地和曲目。乐团自主投稿与本站根据公开来源整理的记录均标明出处，演出时间以举办地当地时间显示。',actions)
-    intro+='<section class="shell"><p><a href="/scores/orchestras/contribution-guide.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
+    intro+=campus_events.announced(ready,event_time_html)
+    intro+='<section class="shell" id="campus-archive"><h2>各团活动档案</h2><p><a href="/scores/orchestras/contribution-guide.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
     for slug, record in ready.items():
         profile=record['profile']
         basis='公开资料整理' if profile.get('publicationBasis')=='public-source' else '乐团自主维护'
         intro+='<h2><a href="/scores/orchestras/'+slug+'/#member-contribution">'+e(profile['name'])+'</a></h2>'
         intro+='<p class="meta">'+basis+'</p>'+''.join(event_html(record,x) for x in record['events'])
     if not ready:intro+='<p>目前尚无经本团确认、进入正式站点的自主维护记录。已收录乐团可以从各自目录开始填写，核对后通过投稿分支提交。</p>'
-    api.output('/scores/campus-events/','各校演出与自主更新','查看各高校民族乐团的演出时间与场地、节目单和获准展示的海报，保留原始公告与资料署名。',intro+'</section>',active='/scores/orchestras/',styles=(asset_url(),))
+    if hasattr(api,'REPO'):
+        campus_events.write_feeds(api.REPO,ready)
+    api.output(campus_events.ROUTE,'各校演出与自主更新','查找各高校民族乐团的演出时间、场地与曲目，按团订阅并查看原始公告。',intro+'</section>',active='/scores/orchestras/',styles=(asset_url(),),extra_script=campus_events.asset_url(ROOT))
     return ready

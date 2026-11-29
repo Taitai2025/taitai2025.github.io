@@ -4,3 +4,13 @@
   border-inline-start: .25rem solid #789388;
 }
 .orchestra-contribution p.meta time { white-space: nowrap; }
+.campus-event-finder {border-bottom:1px solid var(--line);padding-bottom:2rem}
+.campus-event-filter {display:flex;flex-wrap:wrap;align-items:end;gap:.8rem 1.5rem;margin-bottom:1rem}
+.campus-event-filter label:first-child {display:grid;gap:.3rem;min-width:0;max-width:100%}
+.campus-event-filter select {max-width:100%;min-height:2.75rem;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:.45rem;padding:.5rem}
+.campus-event-expand {min-height:2.75rem;display:flex;align-items:center;gap:.5rem}
+.campus-event-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.85rem}
+.campus-event-card {min-width:0;background:var(--surface);border:1px solid var(--line);border-top:.2rem solid #789388;border-radius:.6rem;padding:1rem 1.1rem}
+.campus-event-card h3 {font-size:1.1rem;margin-block:.45rem;overflow-wrap:anywhere}
+.campus-event-card p {margin-block:.4rem}
+.campus-event-finder [hidden] {display:none}
