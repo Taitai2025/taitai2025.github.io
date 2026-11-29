@@ -698,7 +698,7 @@ window.RESEARCH_CONTENT = {
         "bb112-large-spectrum-support",
         "bb-arbitrary-spectrum-prefix"
       ],
-      "version": "0.4",
+      "version": "0.5",
       "releaseDate": "2026.11.29",
       "pages": 10,
       "archive": true
