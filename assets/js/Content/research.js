@@ -1220,9 +1220,9 @@ window.RESEARCH_CONTENT = {
         "curvature-query-budget",
         "noisy-missing-curvature"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.30",
-      "pages": 4,
+      "pages": 5,
       "archive": true
     }
   ],
