@@ -234,23 +234,25 @@
   },
   {
     "title": "草原狂想",
-    "version": "2026-11-27 表达修订与紧凑排版终审版",
+    "version": "2026-11-29 国标校核与紧凑排版修订版",
     "slug": "caoyuan-kuangxiang",
-    "note": "",
+    "note": "按GB/T 46845—2025、GB/T 46846—2025适用条款校核，两组独立复审已关闭制作问题。原谱未标震音尾音、未定长短倚音及特殊击法按源保留，详见谱内说明。主旋律提示为编辑摘录；本曲无独立乐章。",
     "combined": [
       {
         "label": "整曲合订本",
-        "bytes": 8681042,
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261127/caoyuan-kuangxiang-combined.pdf",
-        "pages": 283
+        "bytes": 9013932,
+        "pages": 267,
+        "sha256": "88b3d276517be18b08f95bc876a5d36ec2917c3e62d3bce3e4ff691827373684",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-grassland-20261129-v8/caoyuan-kuangxiang-combined.pdf"
       }
     ],
     "parts": [
       {
         "label": "独立分谱 ZIP · 第 1 包",
-        "bytes": 18062442,
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261127/caoyuan-kuangxiang-parts-01.zip",
-        "count": 88
+        "bytes": 22723212,
+        "count": 88,
+        "sha256": "fe21799a4b4ebf1db3229268a0fe8916fd3d4f0ade78aa7a84f6aa005eff4b70",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-grassland-20261129-v8/caoyuan-kuangxiang-parts-01.zip"
       }
     ],
     "fullScores": [],
@@ -263,8 +265,8 @@
       "首调",
       "固定调"
     ],
-    "summary": "可查四种简谱的独立分谱与现行合订本。检索原谱时须另核原版与简化版。",
-    "quality": "定版文件已核对",
+    "summary": "22个乐器声部，每部含固定调、首调和带／不带主旋律提示四版，共88份；整曲分谱合订本267页。",
+    "quality": "已完成独立内容与版式复审",
     "rights": "本站制谱版本权利由负责人确认",
     "rightsBasis": "2026-11-28 负责人确认持有本人翻谱版本的版权",
     "partCount": 88,
