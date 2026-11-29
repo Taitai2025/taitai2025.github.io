@@ -110,6 +110,22 @@ assert all('ZIP' in build.open_download_label(w) for w in zip_scores)
 assert all('Space' not in w['details'] for w in open_scores)
 assert all('总谱' not in Article(build.work_card(w)).attrs['data-formats'].split('|') for w in works if not w['fullScores'])
 assert all(w['access'] != '原机构查阅' for w in sources['sources'])
+
+# A complete delivery ZIP adds an explicit download without being mistaken
+# for a conductor score or counted a second time as independent parts.
+delivery_fixture = dict(next(w for w in works if w['slug'] == 'ganjiang-moye'))
+delivery_fixture['complete'] = [{
+    'label': '完整交付 ZIP（含合订本与审查资料）',
+    'url': 'https://example.invalid/complete-delivery.zip',
+    'bytes': 1024, 'count': delivery_fixture['partCount'] + 2,
+}]
+delivery_html = build.file_section(delivery_fixture)
+assert '完整交付包' in delivery_html and 'complete-delivery.zip' in delivery_html
+assert '602 份 PDF' in delivery_html
+assert '这一版本未登记独立指挥总谱' not in delivery_html
+assert delivery_fixture['parts'][0]['url'] in delivery_html
+assert delivery_fixture['partCount'] == 600
+
 wish_editions = [w for w in sources['sources'] if w['source'] in {'https://www.hkco.org/sc/Others/Scores-Wish.html', 'https://www.hkco.org/sc/Others/Scores-Wish2.html'}]
 assert len(wish_editions) == 2
 assert all('如愿（曾叶发）' in build.source_card(w) for w in wish_editions)
