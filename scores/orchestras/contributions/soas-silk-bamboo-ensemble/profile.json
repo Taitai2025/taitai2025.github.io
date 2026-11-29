@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "soas-silk-bamboo-ensemble",
+  "state": "ready",
+  "publicationBasis": "public-source",
+  "name": "伦敦大学亚非学院丝竹中乐团 · SOAS Chinese Music Ensemble",
+  "university": "伦敦大学亚非学院",
+  "country": "英国",
+  "city": "伦敦",
+  "summary": "以江南丝竹为主要曲目的校内合奏，也组织讲习、打击乐排练和跨团演出。",
+  "intro": [
+    "学生会将其列为中国音乐社团和合奏组，团员在学期中排练，并在校园活动及伦敦博物馆等场合演出。",
+    "校方 2026 年《春之韵》报道记录了本团与专业乐团和古琴团体同台的元宵演出。"
+  ],
+  "sections": [
+    "江南丝竹",
+    "十番锣鼓"
+  ],
+  "sourceLinks": [
+    {
+      "label": "SOAS 学生会乐团介绍",
+      "url": "https://soasunion.org/organisation/6330/"
+    },
+    {
+      "label": "SOAS 春之韵校方报道",
+      "url": "https://www.soas.ac.uk/about/news/soas-holds-sounds-spring-chinese-new-year-concert"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "SOAS Students’ Union 乐团页",
+      "url": "https://soasunion.org/organisation/6330/"
+    }
+  ],
+  "aliases": [
+    "SOAS Silk & Bamboo",
+    "SOAS Silk and Bamboo Ensemble",
+    "亚非学院丝竹乐团"
+  ],
+  "credit": "国乐同台据学校、乐团与演出主办方公开档案整理",
+  "updatedOn": "2026-11-30"
+}

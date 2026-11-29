@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "malaya-chinese-orchestra",
+  "state": "ready",
+  "publicationBasis": "public-source",
+  "name": "马来亚大学华乐团 · Universiti Malaya Chinese Orchestra",
+  "university": "马来亚大学",
+  "country": "马来西亚",
+  "city": "吉隆坡",
+  "summary": "1981 年正式成立的学生华乐团，举办年度专场、新生合奏与音乐营。",
+  "intro": [
+    "团方节目册记载，乐团前身是 1967 年隶属校内华文学会的华乐小组。正式建团后曾由校文化中心管理。",
+    "2025 年专场涵盖声部重奏、初学者合奏、独奏协奏和大编制民族管弦乐。"
+  ],
+  "sections": [],
+  "sourceLinks": [
+    {
+      "label": "《光烁》团方双语节目册及乐团沿革",
+      "url": "https://cdnc.heyzine.com/files/uploaded/67d6ed14adbffaebb76deaa81472e4b1115e9887.pdf"
+    },
+    {
+      "label": "乐团在票务平台发布的开演时间",
+      "url": "https://www.ticket2u.com.my/event/42876"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "团方公开节目册",
+      "url": "https://cdnc.heyzine.com/files/uploaded/67d6ed14adbffaebb76deaa81472e4b1115e9887.pdf"
+    }
+  ],
+  "aliases": [
+    "马大华乐团",
+    "UMCO",
+    "University of Malaya Chinese Orchestra"
+  ],
+  "credit": "国乐同台据学校、乐团与演出主办方公开档案整理",
+  "updatedOn": "2026-11-30"
+}

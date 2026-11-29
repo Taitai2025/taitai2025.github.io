@@ -51,3 +51,25 @@ test('keyword, orchestra and year compose, keep programme context and support re
     assert.equal(doc.activeElement, keyword);
   } finally { window.close(); }
 });
+
+test('source-backed international programmes preserve the performed selections and find-score links', () => {
+  const params = new URLSearchParams({q: '太阳颂', orchestra: 'cambridge-chinese-orchestra', year: '2025'});
+  const window = openPage(`?${params}`);
+  try {
+    window.eval(code);
+    const doc = window.document;
+    const visible = [...doc.querySelectorAll('[data-repertoire-card]:not([hidden])')];
+    assert.equal(visible.length, 1);
+    assert.match(visible[0].querySelector('summary strong').textContent, /Javanese Gamelan/);
+    assert.match(visible[0].querySelector('.repertoire-match').textContent, /太阳颂.*第四乐章/s);
+    const link = new URL(visible[0].querySelector('.repertoire-match a').href);
+    assert.equal(link.searchParams.get('q'), '太阳颂');
+    const programmes = [...doc.querySelectorAll('[data-repertoire-card]')];
+    const camp = programmes.filter(card => card.textContent.includes('华夏炫音·南洋续情'));
+    assert.equal(camp.length, 1);
+    assert.equal(camp[0].dataset.orchestra, 'xmum-yanan-chinese-orchestra');
+    const malaya = programmes.find(card => card.dataset.orchestra === 'malaya-chinese-orchestra' && card.dataset.year === '2024');
+    assert.ok(malaya.querySelector('[data-repertoire-song*="古槐寻根"]'));
+    assert.match(malaya.querySelector('summary small').textContent, /2024 年$/);
+  } finally { window.close(); }
+});
