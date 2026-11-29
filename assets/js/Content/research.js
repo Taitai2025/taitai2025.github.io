@@ -911,6 +911,68 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.29",
       "pages": 13,
       "archive": true
+    },
+    {
+      "id": "spectral-gradient-query-crossings",
+      "zh": "历史查询跨越权重与谱梯度的尖锐收敛界",
+      "en": "Crossing weights of historical queries and sharp convergence of spectral gradient methods",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "continuous-spectrum-sublinear-delay",
+        "bounded-delay-bb-sharp-rate",
+        "two-spectrum-fixed-orbit-envelope"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 11,
+      "archive": true
+    },
+    {
+      "id": "two-step-bb-warm-ratios",
+      "zh": "任意谱区间的两步延迟 BB 尖锐比",
+      "en": "Sharp two-step gradient ratios for delayed Barzilai–Borwein methods",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "bb-three-step-endpoint-extremizers",
+        "bb-arbitrary-spectrum-prefix"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 6,
+      "archive": true
+    },
+    {
+      "id": "variable-reuse-norm-prefactors",
+      "zh": "变复用谱步长的梯度范数前因子",
+      "en": "Gradient norm prefactors under variable step reuse",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "variable-reuse-spectral-gradient",
+        "continuous-spectrum-sublinear-delay",
+        "spectral-gradient-query-crossings"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 11,
+      "archive": true
+    },
+    {
+      "id": "projected-bb-two-update-stability",
+      "zh": "投影 BB 的两步欧氏收缩与纯 BB2 扩张例",
+      "en": "Finite-step stability of projected Barzilai–Borwein methods on convex cones",
+      "groupZh": "重启、投影与线搜索",
+      "groupEn": "Restart, projection and line search",
+      "related": [
+        "projected-bb-critical-cone",
+        "projected-bb-sharp-two-step"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 9,
+      "archive": true
     }
   ],
   "papers": [

@@ -69,3 +69,7 @@
 - [Hilbert 空间上延迟 Ritz 扫掠的显式收敛界](./lmsd-hilbert-explicit-convergence/)
 - [延迟 Ritz 扫掠的维数无关严格收敛界](./lmsd-hilbert-strict-rate-gap/)
 - [四点谱上延迟 Ritz 扫掠的四周期排除](./four-sweep-ritz-energy-cycles/)
+- [历史查询跨越权重与谱梯度的尖锐收敛界](./spectral-gradient-query-crossings/)
+- [任意谱区间的两步延迟 BB 尖锐比](./two-step-bb-warm-ratios/)
+- [变复用谱步长的梯度范数前因子](./variable-reuse-norm-prefactors/)
+- [投影 BB 的两步欧氏收缩与纯 BB2 扩张例](./projected-bb-two-update-stability/)
