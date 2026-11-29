@@ -1204,9 +1204,9 @@ window.RESEARCH_CONTENT = {
         "narrow-ritz-local-residence-ratio",
         "four-node-ritz-residence-law"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.30",
-      "pages": 6,
+      "pages": 9,
       "archive": true
     }
   ],
