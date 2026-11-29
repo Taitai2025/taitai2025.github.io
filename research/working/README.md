@@ -76,3 +76,4 @@
 - [有限随机种子下的等谱矩阵查询](./finite-seed-isospectral-query/)
 - [变复用谱步长在零与临界指数之间的收敛](./variable-reuse-zero-critical/)
 - [投影 BB1 的两步锐阈值与三步收缩](./projected-bb1-sharp-threshold/)
+- [三步 BB112 的大谱宽支撑与锐渐近常数](./bb112-large-spectrum-support/)

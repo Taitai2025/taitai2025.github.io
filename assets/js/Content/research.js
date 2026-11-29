@@ -691,15 +691,16 @@ window.RESEARCH_CONTENT = {
       "id": "bb-three-step-endpoint-extremizers",
       "zh": "三步 BB 谱前缀的端点极值",
       "en": "Endpoint extremizers for a three-step Barzilai–Borwein prefix",
-      "groupZh": "谱步长与 BB 方法",
-      "groupEn": "Spectral steps and BB methods",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
       "related": [
         "two-step-bb-warm-ratios",
+        "bb112-large-spectrum-support",
         "bb-arbitrary-spectrum-prefix"
       ],
-      "version": "0.3",
+      "version": "0.4",
       "releaseDate": "2026.11.29",
-      "pages": 9,
+      "pages": 10,
       "archive": true
     },
     {
@@ -1003,9 +1004,9 @@ window.RESEARCH_CONTENT = {
         "variable-reuse-spectral-gradient",
         "continuous-spectrum-sublinear-delay"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.29",
-      "pages": 9,
+      "pages": 12,
       "archive": true
     },
     {
@@ -1022,6 +1023,22 @@ window.RESEARCH_CONTENT = {
       "version": "0.1",
       "releaseDate": "2026.11.29",
       "pages": 10,
+      "archive": true
+    },
+    {
+      "id": "bb112-large-spectrum-support",
+      "zh": "三步 BB112 的大谱宽支撑与锐渐近常数",
+      "en": "Worst-case spectral support and the sharp large-condition limit for a BB112 prefix",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "bb-three-step-endpoint-extremizers",
+        "bb-arbitrary-spectrum-prefix",
+        "two-step-bb-warm-ratios"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 6,
       "archive": true
     }
   ],
