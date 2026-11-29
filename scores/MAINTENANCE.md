@@ -14,6 +14,7 @@
 | 公共页面模板 | `scripts/build-score-site.py`、`scripts/score_experience.py` | 静态 HTML、公开检索索引和地图 |
 | 整曲、分段试配 | `scores/tools/arrange/` | 浏览器内 MusicXML/MXL 导入、席位与换页分析 |
 | 高校乐团风采 | `scores/orchestras/data.json`、`scripts/orchestra_showcase.py` | 乐团目录、带出处的介绍与图集；增加资料前核对来源与展示授权 |
+| NMOU 活动、节目与逐张图注 | `scores/orchestras/ustc-nmou/archive.json`、`scripts/orchestra_archive.py` | 历年时间线、可筛选活动档案、节目记录、活动相册及独立活动页面 |
 | 投稿、联系与自愿支持 | `scores/community/config.json`、`scripts/score_community.py`、`scores/community/community.js` | 专用乐团投稿页、查阅联系页、支持页；公开联系方式集中配置 |
 | 谱件版本动态 | `scores/data/version-watch.json` | 只描述已有发布证据或明确的修订状态，不据文件上传时间替换正式版本 |
 | 独立检查 | `scripts/verify-score-site.py`、`scripts/check-score-discovery.py`、`scripts/test-score-turn-scope.mjs` | 离线一致性及可选上线检查 |
@@ -22,11 +23,12 @@
 
 ## 构建与检查
 
-运行环境为 Python 3.10+、Node.js 22+。谱库构建与检查只用标准库，无须安装 Python 包，也不联系外部源站。个人主页构建需要 `package.json` 已声明的 jsdom。
+运行环境为 Python 3.10+、Node.js 22+。乐团来源校验使用 `pypdf==6.21.4` 检查本地 PDF 的真实页数和页码链接；其余谱库检查不需要额外 Python 包。构建与检查不会请求外部资料源站。个人主页构建及交互检查使用 `package.json` 已声明的 jsdom。
 
 ```sh
 # 首次构建个人主页时安装其现有依赖
 npm install
+python3 -m pip install pypdf==6.21.4
 
 # 完整构建：个人主页先生成，谱库后生成并合并地图
 npm run build
@@ -80,6 +82,12 @@ npm run check:scores:orchestras
 ### 乐团材料的筛选
 
 新增乐团使用独立稳定 slug，按资料分别设置介绍、照片、来源、音乐会与可选栏目。原文没有给出的成立时间、英文正式名称、当前人数和官方账号应留空；不要沿用另一支乐团的信息。原文、照片说明和官方材料不一致时保留具体日期与出处，不能把旧人数、累计届数或历史教学计划当成当前事实。只发布与乐团介绍相关的整理内容，不把年审内部名册、财务、私人联系方式或未审阅的原始资料包自动上传。
+
+NMOU 的详细档案以 `archive.json` 为共同内容源；完整字段与维护步骤见 `scores/orchestras/README.md`。一次活动只保留一个稳定 ID；照片和活动双向关联，节目中的单曲可以引用独立来源。活动日期只写已知精度，文章发稿日不能代替演出日。年度或学年材料不能据此拆成未确认的具体日期。只有确认完整且有顺序依据的节目单才能标为完整、有序。
+
+新增来源 PDF 时先审阅计划公开的实际页面，再核对页数、页码、照片及文字；新增照片记录原材料名称、具体页码或报道、日期精度和图注，不按相似背景猜活动。个人综测与奖学金资料仅提取相关活动线索，明确个人参与和团体活动的范围。未读到正文的公众号链接不作为新增事实依据，不保存后台令牌或会话链接。
+
+完成更新后运行 `npm run build:scores` 和 `npm run check:scores:orchestras`。该检查同时覆盖数据来源、PDF 页码、图片双向关系、静态完整正文、关键词与年份筛选、URL 恢复、键盘焦点、节目证据及每个活动页的 canonical。真实浏览器检查另行记录，离线通过不能代替桌面与手机视觉验收。
 
 ## 隔离开发与发布
 

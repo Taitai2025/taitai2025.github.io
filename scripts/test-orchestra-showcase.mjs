@@ -6,6 +6,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
 import {createHash} from 'node:crypto';
+import {setImmediate as yieldToEventLoop} from 'node:timers/promises';
 
 const require = createRequire(import.meta.url);
 const {JSDOM, VirtualConsole} = require('jsdom');
@@ -22,13 +23,29 @@ const detail = `${directory}ustc-nmou/`;
 const routes = [directory, ...data.orchestras.map(entry => `${directory}${entry.slug}/`)];
 const entryFor = route => data.orchestras.find(entry => route === `${directory}${entry.slug}/`);
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+// Static page inspections never evaluate scripts, so a single inert window
+// can parse each complete document without retaining a realm per page.
+let staticDom;
 
 function surface(route = directory, {query = '', run = true, reduced = false} = {}) {
   const source = fs.readFileSync(path.join(root, route, 'index.html'), 'utf8');
   const errors = [];
   const console = new VirtualConsole();
   console.on('jsdomError', error => errors.push(error.message));
-  const dom = new JSDOM(source, {url: `https://taitai2025.github.io${route}${query}`, runScripts: 'outside-only', virtualConsole: console});
+  // Static assertions need the full document, but not another V8 execution
+  // realm. Keep isolated script realms only for the interaction fixtures.
+  const url = `https://taitai2025.github.io${route}${query}`;
+  let dom;
+  if (run) {
+    dom = new JSDOM(source, {url, runScripts: 'outside-only', virtualConsole: console});
+  } else {
+    staticDom ||= new JSDOM('');
+    dom = staticDom;
+    dom.reconfigure({url});
+    dom.window.document.open();
+    dom.window.document.write(source);
+    dom.window.document.close();
+  }
   const w = dom.window;
   const doc = w.document;
   const q = selector => doc.querySelector(selector);
@@ -36,10 +53,12 @@ function surface(route = directory, {query = '', run = true, reduced = false} = 
   const scrolls = [];
   let reduce = reduced;
   let fetches = 0;
-  w.matchMedia = () => ({matches: reduce});
-  w.fetch = async () => { fetches += 1; throw new Error('Offline by test design'); };
+  if (run) {
+    w.matchMedia = () => ({matches: reduce});
+    w.fetch = async () => { fetches += 1; throw new Error('Offline by test design'); };
+  }
   const track = q('[data-gallery-track]');
-  if (track) {
+  if (run && track) {
     const slides = all('[data-gallery-slide]');
     track.getBoundingClientRect = () => ({left: 100, right: 1100, width: 1000, top: 0, bottom: 500, height: 500});
     slides.forEach((slide, index) => {
@@ -66,16 +85,37 @@ function surface(route = directory, {query = '', run = true, reduced = false} = 
     node.dispatchEvent(event);
     return event;
   };
-  return {w, doc, q, all, type, key, scrolls, errors, setReduced(value) { reduce = value; }, get fetches() { return fetches; }, close() { dom.window.close(); }};
+  return {w, doc, q, all, type, key, scrolls, errors, setReduced(value) { reduce = value; }, get fetches() { return fetches; }, async close() {
+    if (run) dom.window.close();
+    else {
+      doc.open();
+      doc.write('<!doctype html><html><head></head><body></body></html>');
+      doc.close();
+    }
+    // Drain pending document work before the next complete-page fixture.
+    await yieldToEventLoop();
+  }};
 }
 
 const results = [];
 async function check(name, task) {
-  try { await task(); results.push({name, passed: true}); }
-  catch (error) { results.push({name, passed: false, error: error.stack || error.message}); }
+  try {
+    await task();
+    results.push({name, passed: true});
+    console.log(`PASS ${name}`);
+  } catch (error) {
+    const failure = error.stack || error.message;
+    results.push({name, passed: false, error: failure});
+    console.log(`FAIL ${name}`);
+    console.error(failure);
+  }
+  // Let references in the completed callback leave the active task before
+  // constructing the next full-page fixture. Also report progress promptly
+  // so an external interruption cannot hide which checks completed.
+  await yieldToEventLoop();
 }
 
-await check('static pages remain useful without JavaScript or a data fetch', () => {
+await check('static pages remain useful without JavaScript or a data fetch', async () => {
   for (const route of routes) {
     const s = surface(route, {run: false});
     try {
@@ -91,18 +131,18 @@ await check('static pages remain useful without JavaScript or a data fetch', () 
           assert.match(s.q('#story').textContent, /2002 年 12 月/);
           assert.match(s.q('#story').textContent, /中华音韵/);
           assert.match(s.q('#sources').textContent, /不代表当前人数或累计届数/);
-          assert.match(s.q('#sources').textContent, /原文发布日期尚未确认/);
+          assert.match(s.q('#sources').textContent, /原文发布日期\s*2026-04-26/);
           assert.doesNotMatch(s.q('.orchestra-detail-hero').textContent, /70\s*余|23\s*届/);
         }
       } else {
         assert.equal(s.all('.orchestra-directory-card').length, data.orchestras.length);
         assert.ok(s.q('.orchestra-collection-note').textContent.includes(`当前收录 ${data.orchestras.length} 支乐团`));
       }
-    } finally { s.close(); }
+    } finally { await s.close(); }
   }
 });
 
-await check('SEO describes real entries and uses real local photographs', () => {
+await check('SEO describes real entries and uses real local photographs', async () => {
   for (const route of routes) {
     const s = surface(route, {run: false});
     try {
@@ -144,11 +184,11 @@ await check('SEO describes real entries and uses real local photographs', () => 
         const fingerprint = createHash('sha256').update(fs.readFileSync(path.join(root, asset))).digest('hex').slice(0, 12);
         assert.equal(url.searchParams.get('v'), fingerprint, `Cache fingerprint for ${asset}`);
       }
-    } finally { s.close(); }
+    } finally { await s.close(); }
   }
 });
 
-await check('every source, internal jump and downloaded intake template resolves', () => {
+await check('every source, internal jump and downloaded intake template resolves', async () => {
   for (const route of routes) {
     const s = surface(route, {run: false});
     try {
@@ -161,7 +201,10 @@ await check('every source, internal jump and downloaded intake template resolves
           const url = new URL(href, s.w.location.href);
           const target = path.join(root, url.pathname, url.pathname.endsWith('/') ? 'index.html' : '');
           assert.ok(fs.existsSync(target), `Missing local file ${target}`);
-          if (url.hash) assert.ok(fs.readFileSync(target, 'utf8').includes(`id="${url.hash.slice(1)}"`), `Missing source anchor ${url.href}`);
+          if (url.hash && url.pathname.endsWith('.pdf')) {
+            assert.match(url.hash, /^#page=[1-9][0-9]*$/, 'PDF source link keeps a page selector');
+            assert.equal(fs.readFileSync(target).subarray(0, 5).toString(), '%PDF-', 'Source page targets an actual PDF');
+          } else if (url.hash) assert.ok(fs.readFileSync(target, 'utf8').includes(`id="${url.hash.slice(1)}"`), `Missing source anchor ${url.href}`);
         } else if (href.startsWith('mailto:')) {
           assert.equal(new URL(href).pathname, 'yangshutai26@mails.ucas.ac.cn');
           assert.ok(new URL(href).searchParams.get('subject'), 'Submission email has a useful subject');
@@ -175,11 +218,11 @@ await check('every source, internal jump and downloaded intake template resolves
       assert.ok(s.q('#contribute a[href="/scores/orchestras/submit/"]'), 'The orchestra call to action opens its dedicated intake');
       assert.equal(s.q('#contribute a[href="/scores/tools/cooperation/#cooperation"]'), null);
       assert.match(s.q('#contribute').textContent, /点击或下载不会自动提交资料/);
-    } finally { s.close(); }
+    } finally { await s.close(); }
   }
 });
 
-await check('Chinese aliases, case and fullwidth multi-word searches match the real orchestra', () => {
+await check('Chinese aliases, case and fullwidth multi-word searches match the real orchestra', async () => {
   const s = surface();
   try {
     for (const value of ['中科大', '中国科大', '小乐', '合肥', 'ＮＭＯＵ USTC', 'nationalities music']) {
@@ -188,10 +231,10 @@ await check('Chinese aliases, case and fullwidth multi-word searches match the r
     }
     assert.equal(s.fetches, 0);
     assert.deepEqual(s.errors, []);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
-await check('empty results explain the next step; reset restores results and focuses the search', () => {
+await check('empty results explain the next step; reset restores results and focuses the search', async () => {
   const s = surface(directory, {query: '?from=homepage#orchestra-list'});
   try {
     s.type('[data-showcase-search]', '尚未收录的另一所学校');
@@ -205,10 +248,10 @@ await check('empty results explain the next step; reset restores results and foc
     assert.equal(s.q('[data-showcase-empty]').hidden, true);
     assert.equal(s.doc.activeElement, s.q('[data-showcase-search]'));
     assert.equal(new URL(s.w.location.href).searchParams.get('q'), null);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
-await check('shareable search URLs and back navigation restore filters without HTML injection', () => {
+await check('shareable search URLs and back navigation restore filters without HTML injection', async () => {
   const s = surface(directory, {query: '?q=NMOU&country=CN'});
   try {
     assert.equal(s.q('[data-showcase-search]').value, 'NMOU');
@@ -227,10 +270,10 @@ await check('shareable search URLs and back navigation restore filters without H
     const submit = new s.w.Event('submit', {bubbles: true, cancelable: true});
     s.q('[data-showcase-form]').dispatchEvent(submit);
     assert.ok(submit.defaultPrevented);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
-await check('performance title and year filters compose and retain the full static archive', () => {
+await check('performance title and year filters compose and retain the full static archive', async () => {
   const s = surface(detail, {query: '?year=2025'});
   try {
     assert.equal(s.all('.orchestra-video:not([hidden])').length, nmou.videos.filter(video => video.year === 2025).length);
@@ -245,7 +288,7 @@ await check('performance title and year filters compose and retain the full stat
     assert.equal(s.all('.orchestra-video:not([hidden])').length, videoCount);
     assert.equal(s.q('[data-showcase-empty]').hidden, true);
     assert.equal(s.fetches, 0);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
 await check('every listed orchestra opens its own static detail, gallery and performance filters', async () => {
@@ -275,14 +318,14 @@ await check('every listed orchestra opens its own static detail, gallery and per
         assert.equal(s.all('.orchestra-video:not([hidden])').length, entry.videos.length);
         assert.deepEqual(s.errors, []);
         assert.equal(s.fetches, 0);
-      } finally { s.close(); }
+      } finally { await s.close(); }
     }
     listing.q('[data-showcase-reset]').click();
     assert.equal(listing.all('[data-showcase-entry]:not([hidden])').length, data.orchestras.length);
-  } finally { listing.close(); }
+  } finally { await listing.close(); }
 });
 
-await check('NPU submission keeps its provenance, uncertain founding date and event-label years separate from NMOU facts', () => {
+await check('NPU submission keeps its provenance, uncertain founding date and event-label years separate from NMOU facts', async () => {
   const entry = data.orchestras.find(orchestra => orchestra.slug === 'npu-folk-orchestra');
   assert.ok(entry, 'The user-supplied NPU orchestra is included');
   const s = surface(`${directory}${entry.slug}/`, {run: false});
@@ -311,7 +354,7 @@ await check('NPU submission keeps its provenance, uncertain founding date and ev
       assert.equal(url.search, '');
     }
     for (const link of s.all('a[href]')) assert.doesNotMatch(link.getAttribute('href'), /\.docx?(?:$|\?)/i, 'The original editable submission is not a public download');
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
 await check('gallery controls stop at either boundary and reveal the selected photo number', async () => {
@@ -333,10 +376,10 @@ await check('gallery controls stop at either boundary and reveal the selected ph
     assert.equal(s.q('[data-gallery-prev]').disabled, true);
     assert.equal(s.all('[data-gallery-to][aria-current=true]').length, 1);
     assert.deepEqual(s.errors, []);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
-await check('keyboard navigation works on the gallery without stealing keys from image links', () => {
+await check('keyboard navigation works on the gallery without stealing keys from image links', async () => {
   const s = surface(detail);
   try {
     const track = s.q('[data-gallery-track]');
@@ -352,7 +395,7 @@ await check('keyboard navigation works on the gallery without stealing keys from
     assert.equal(s.key(s.q('.orchestra-gallery-image'), 'ArrowRight').defaultPrevented, false);
     assert.equal(s.key(track, 'ArrowRight', {ctrlKey: true}).defaultPrevented, false);
     assert.equal(s.scrolls.length, before);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
 await check('touch or scrollbar movement updates controls after scrolling stops', async () => {
@@ -365,10 +408,10 @@ await check('touch or scrollbar movement updates controls after scrolling stops'
     assert.match(s.q('[data-gallery-status]').textContent, galleryStatus(4));
     assert.equal(s.q('[data-gallery-to="3"]').getAttribute('aria-current'), 'true');
     assert.equal(s.q('[data-gallery-prev]').disabled, false);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
-await check('reduced motion is honoured when the preference changes during the visit', () => {
+await check('reduced motion is honoured when the preference changes during the visit', async () => {
   const s = surface(detail);
   try {
     s.q('[data-gallery-next]').click();
@@ -377,10 +420,10 @@ await check('reduced motion is honoured when the preference changes during the v
     s.q('[data-gallery-next]').click();
     assert.equal(s.scrolls.at(-1).behavior, 'auto');
     assert.match(css, /@media\(prefers-reduced-motion:reduce\)/);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
-await check('failed images retain their captions and explain the failure without hiding the archive', () => {
+await check('failed images retain their captions and explain the failure without hiding the archive', async () => {
   const s = surface(detail);
   try {
     const slide = s.q('[data-gallery-slide]');
@@ -394,7 +437,7 @@ await check('failed images retain their captions and explain the failure without
     assert.equal(slide.querySelector('[data-image-error]').hidden, true);
     assert.equal(s.fetches, 0);
     assert.deepEqual(s.errors, []);
-  } finally { s.close(); }
+  } finally { await s.close(); }
 });
 
 await check('print stylesheet expands the complete photo gallery and filtered performance archive', () => {
@@ -405,9 +448,7 @@ await check('print stylesheet expands the complete photo gallery and filtered pe
   assert.match(print, /content:attr\(href\)/);
 });
 
-for (const result of results) {
-  console.log(`${result.passed ? 'PASS' : 'FAIL'} ${result.name}`);
-  if (!result.passed) console.error(result.error);
-}
 console.log(`${results.filter(result => result.passed).length}/${results.length} showcase checks passed.`);
 if (results.some(result => !result.passed)) process.exitCode = 1;
+staticDom?.window.close();
+await yieldToEventLoop();

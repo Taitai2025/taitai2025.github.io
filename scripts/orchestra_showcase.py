@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 import re
 from urllib.parse import quote, urlparse
+import orchestra_archive
 
 ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY = '/scores/orchestras/'
@@ -71,7 +72,7 @@ def checked_url(value, *, image=False):
     if value == '#sources':
         return value
     parsed = urlparse(value)
-    require(parsed.scheme == 'https' and parsed.hostname in {'www.bilibili.com', 'space.bilibili.com', 'mp.weixin.qq.com', 'taitai2025.github.io', 'www.nwpu.edu.cn', 'ysjyzx.nwpu.edu.cn'}, f'Unexpected source URL: {value}')
+    require(parsed.scheme == 'https' and (parsed.hostname in {'www.bilibili.com', 'space.bilibili.com', 'mp.weixin.qq.com', 'taitai2025.github.io', 'www.nwpu.edu.cn', 'ysjyzx.nwpu.edu.cn', 'www.ustcif.org.cn'} or (parsed.hostname or '').endswith('.ustc.edu.cn')), f'Unexpected source URL: {value}')
     require(not parsed.username and not parsed.password and not parsed.port, f'Unexpected URL authority: {value}')
     if parsed.hostname == 'taitai2025.github.io':
         require(bool(re.fullmatch(r'/assets/documents/(?:honors/)?[a-z0-9-]+\.pdf', parsed.path)), f'Unexpected public document: {value}')
@@ -152,6 +153,9 @@ def load_data(path=DATA, *, check_assets=True):
         require(sources.get('note') and sources.get('outlook'), f'{slug}: incomplete source notes')
         if 'updatedAt' in entry:
             require(bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}', entry['updatedAt'])), f'{slug}: invalid update date')
+        archive = orchestra_archive.load_archive(slug, check_assets=check_assets)
+        if archive:
+            entry['_archive'] = archive
     return entries
 
 
@@ -194,7 +198,18 @@ def emit(api, route, title, description, body, schema, photo):
     style_version = sha256((ROOT / STYLE.lstrip('/')).read_bytes()).hexdigest()[:12]
     api.output(route, title, description, body, active=DIRECTORY, script=f'{SCRIPT}?v={script_version}', schema=schema)
     path = api.REPO / route.strip('/') / 'index.html'
-    head = f'<link rel="stylesheet" href="{STYLE}?v={style_version}"><meta property="og:image" content="{e(api.BASE + photo["src"])}"><meta property="og:image:alt" content="{e(photo["alt"])}"><meta property="og:image:width" content="{photo["width"]}"><meta property="og:image:height" content="{photo["height"]}"><meta name="twitter:card" content="summary_large_image">'
+    head = f'<link rel="stylesheet" href="{STYLE}?v={style_version}">'
+    if photo:
+        head += f'<meta property="og:image" content="{e(api.BASE + photo["src"])}"><meta property="og:image:alt" content="{e(photo["alt"])}"><meta property="og:image:width" content="{photo["width"]}"><meta property="og:image:height" content="{photo["height"]}"><meta name="twitter:card" content="summary_large_image">'
+    else:
+        head += '<meta name="twitter:card" content="summary">'
+    if route.startswith(DIRECTORY + 'ustc-nmou/'):
+        for filename in ('archive.css', 'archive.js'):
+            asset = '/scores/orchestras/' + filename
+            file = ROOT / asset.lstrip('/')
+            if file.exists():
+                version = sha256(file.read_bytes()).hexdigest()[:12]
+                head += f'<link rel="stylesheet" href="{asset}?v={version}">' if filename.endswith('.css') else f'<script src="{asset}?v={version}" defer></script>'
     html = path.read_text(encoding='utf-8').replace('</head>', head + '</head>', 1)
     path.write_text(html, encoding='utf-8')
 
@@ -343,6 +358,7 @@ def source_section_html(item):
 
 def detail_body(item):
     source = item['sources']
+    archive = item.get('_archive')
     display_name = e(item['name'])
     if item['name'].startswith(item['university']):
         display_name = e(item['university']) + '<br>' + e(item['name'][len(item['university']):])
@@ -351,6 +367,15 @@ def detail_body(item):
     for record in item['timeline']:
         url, label = record_source(item, record['source'])
         timeline.append(f'<li><span class="orchestra-timeline-date">{e(record["date"])}</span><h3>{e(record["title"])}</h3><p>{e(record["copy"])}</p>{link(url, label, "orchestra-source-link", external=url.startswith("https://"))}</li>')
+    if archive:
+        timeline = []
+        for record in archive['history']:
+            if record['year'] not in {2002, 2003, 2018, 2023, 2025, 2026}:
+                continue
+            event_id = next(iter(record.get('eventIds', [])), None)
+            url = orchestra_archive.route(item['slug'], event_id) if event_id else '#history'
+            timeline.append(f'<li><span class="orchestra-timeline-date">{record["year"]}</span><h3>{e(record["title"])}</h3>{link(url, "查看这一年的记录", "orchestra-source-link")}</li>')
+        timeline.append('<li><a class="orchestra-inline-link" href="#history">展开历年专场时间线</a></li>')
     sections = ''.join(f'<li><strong>{e(section["name"])}</strong><span>{e(section["line"])}</span></li>' for section in item['sections'])
     life = ''.join(f'<article><span class="orchestra-life-number">0{index}</span><p class="eyebrow">{e(record["label"])}</p><h3>{e(record["title"])}</h3><p>{e(record["copy"])}</p></article>' for index, record in enumerate(item['life'], 1))
     english = f'<p class="orchestra-detail-english" lang="en">{e(item["englishName"])}</p>' if item.get('englishName') else ''
@@ -359,21 +384,24 @@ def detail_body(item):
     history_title = item.get('historyTitle') or (f'从 {item["founded"][:4]} 年开始' if item.get('founded') else '一些留下来的时刻')
     official = source.get('officialBilibili')
     official_button = external_button(official['url'], official['label']) if official else '<a class="button" href="#sources">了解资料出处</a>'
+    archive_intro = (orchestra_archive.history_html(archive) + orchestra_archive.activities_html(archive) + orchestra_archive.programmes_html(archive) + '\n    ') if archive else ''
+    archive_sources = (orchestra_archive.sources_html(archive) + '\n    ') if archive else ''
     return f'''<div class="orchestra-showcase">
     <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs([('高校乐团风采', DIRECTORY), (item['shortName'], '')])}
     <div class="orchestra-detail-title"><div><p class="eyebrow">{e(item['country'])} · {e(item['province'])} · {e(item['city'])}</p><h1>{display_name}</h1>{english}</div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(item['shortName'])}"><span>{e(item['shortName'])}</span><p>{e(monogram_note)}</p></div></div>
     <p class="orchestra-detail-lede">{e(item.get('heroLine', '从一次合奏，到一段共同的大学时光。'))}</p><div class="actions"><a class="button orchestra-hero-button" href="#performances">听一场音乐会 <span aria-hidden="true">↓</span></a>{official_button}</div>
     <figure class="orchestra-hero-photo">{photo_html(item['hero'], eager=True)}<figcaption><span>{e(item['hero']['caption'])}</span><span>{e(item['hero']['dateLabel'])}</span></figcaption></figure></div></section>
-    <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">影像记录</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
+    <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{'<a href="#history">历年专场</a><a href="#activities">活动档案</a><a href="#programmes">曲目记录</a><a href="#albums">活动相册</a>' if archive else ''}{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">影像记录</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
     <section class="shell orchestra-section" id="story" aria-labelledby="story-title"><div class="orchestra-story-grid"><article class="orchestra-story-copy"><p class="eyebrow">认识 {e(item['shortName'])}</p><h2 id="story-title">因为国乐，<br>我们在这里相遇。</h2>{story}<p class="orchestra-story-source">{link('#sources', '查看介绍与照片的资料出处', 'orchestra-inline-link')}</p><ul class="orchestra-voices" style="--voice-count:{len(item['sections'])}" aria-label="乐团声部">{sections}</ul></article><aside class="orchestra-history" aria-labelledby="history-title"><p class="eyebrow">一些留下来的时刻</p><h2 id="history-title">{e(history_title)}</h2><ol>{''.join(timeline)}</ol></aside></div>
     <div class="orchestra-life-grid">{life}</div></section>
-    {yearbook_html(item)}{gallery_html(item)}{videos_html(item)}
-    {source_section_html(item)}
+    {archive_intro}{yearbook_html(item)}{gallery_html(item)}{orchestra_archive.albums_html(archive) if archive else ''}{videos_html(item)}
+    {archive_sources}{source_section_html(item)}
     {contribution_panel(compact=True)}</div>'''
 
 
 def build_showcase(api):
     entries = load_data()
+    archive_routes = []
     base = api.BASE
     directory_description = f'走进高校民族乐团的舞台与日常，浏览真实活动照片、音乐会回看与资料出处。当前收录 {len(entries)} 支乐团，面向全球高校持续征集。'
     directory_schema = {
@@ -408,7 +436,12 @@ def build_showcase(api):
         }
         founding = f'{item["foundedLabel"]}成立，' if item.get('founded') else ''
         description = f'认识{item["name"]}：{founding}了解乐团故事与校园活动，浏览 {len(item["gallery"])} 张真实活动照片和 {len(item["videos"])} 个演出回看入口。'
+        if item.get('_archive'):
+            archive = item['_archive']
+            description = f'认识{item["name"]}：从2002年起的乐团故事，{len(archive["events"])}项有来源的活动、{len(archive["photos"])}幅照片与海报，以及音乐会曲目和视频回看。'
         emit(api, route, item['name'] + ' ' + item['shortName'] + ' · 乐团故事与音乐会回看', description, detail_body(item), schema, item['hero'])
+        if item.get('_archive'):
+            archive_routes.extend(orchestra_archive.build_event_pages(api, item, item['_archive'], emit))
     target = api.REPO / 'scores/orchestras/intake-template.txt'
     target.write_text(INTAKE_TEMPLATE, encoding='utf-8')
-    return [DIRECTORY, *(DIRECTORY + item['slug'] + '/' for item in entries)]
+    return [DIRECTORY, *(DIRECTORY + item['slug'] + '/' for item in entries), *archive_routes]
