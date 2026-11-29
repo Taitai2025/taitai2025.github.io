@@ -3,3 +3,4 @@
   grid-template-columns: minmax(0, 1fr);
   border-inline-start: .25rem solid #789388;
 }
+.orchestra-contribution p.meta time { white-space: nowrap; }

@@ -24,6 +24,10 @@
 | --- | --- | --- |
 | 中国科学技术大学学生民族乐团（NMOU） | `ustc-nmou` | [orchestra/ustc-nmou](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ustc-nmou) |
 | 西北工业大学大学生艺术团民乐队 | `npu-folk-orchestra` | [orchestra/npu-folk-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/npu-folk-orchestra) |
+| 中国科学院大学民族管弦乐团 | `ucas-ethnic-orchestra` | [orchestra/ucas-ethnic-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ucas-ethnic-orchestra) |
+| 新加坡国立大学华乐团 | `nus-chinese-orchestra` | [orchestra/nus-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/nus-chinese-orchestra) |
+| 密歇根大学清韵民乐社 | `umich-qingyun` | [orchestra/umich-qingyun](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/umich-qingyun) |
+| UCLA 中国音乐乐团 | `ucla-music-of-china` | [orchestra/ucla-music-of-china](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ucla-music-of-china) |
 
 本团文件都在 `scores/orchestras/contributions/<slug>/`。维护者负责准备和更新官方投稿分支；第一次参与，请先在讨论区或联系页说明所属乐团及可公开核对的身份或资料来源，确认自己的 slug 和投稿目标分支。新乐团先与维护者确认唯一目录名，再使用 `scores/orchestras/contribution-template/` 的起始模板，不借用别团目录。
 
@@ -31,7 +35,7 @@
 
 ## 第一次投稿，按这六步操作
 
-1. 注册或登录 GitHub，打开仓库 <https://github.com/Taitai2025/taitai2025.github.io>，点击 **Fork**，建立自己的副本。
+1. 注册或登录 GitHub，打开仓库 <https://github.com/Taitai2025/taitai2025.github.io>，点击 **Fork**。首次建立副本时，取消 **Copy the main branch only**，以保留各团的分支。
 2. 在自己的副本里建立 `orchestra/<slug>` 分支，以维护者提供的最新官方分支为起点。已经开始编辑时，先保存自己的修改，再同步上游；不要覆盖别人的更新。
 3. 打开本团目录，只编辑这里的 `profile.json`、`events.json`、`media.json`，或上传已获准公开的 `media/` 文件。GitHub 网页的铅笔按钮即可编辑文字；不要直接改 `index.html`、生成页面、脚本或其他团的数据。
 4. 检查文字、日期、来源、署名和媒体权限。初始 `state: "draft"` 是待本团核对的公开起始稿；确认资料可公开、希望展示后改为 `"ready"`。注意：即使是 draft，提交到公共仓库的文件本身仍然公开。
@@ -52,11 +56,11 @@ JSON 使用英文双引号；相邻项目以英文逗号分隔，最后一项后
 
 初次收录的乐团可在 `coverMediaId` 填写已登记、获准公开展示的代表性照片 ID。优先选能看清本团编制和所在舞台的横向实拍照。没有适合的照片时，此项可填 `null`，目录会展示团名、学校、城市和介绍。
 
-起始稿仅来自本站已有公开资料，不代表乐团已经确认或有新的机构合作。核对时请检查人数、届数、负责人和排练时间等会变化的内容，并注明相应时点；不知道的信息可以不写，不沿用过期数字冒充当前情况。
+页面标明“公开资料与演出记录”时，内容来自学校或乐团公开发布的资料。乐团希望改用本团供稿时，可以先在投稿中说明公开身份与资料出处，由维护者核对并更新页面署名。人数、届数、负责人和排练时间等会变化的信息，请注明对应的时间。
 
 ### `events.json`：演出与节目
 
-`events` 初始为空。可参考 `scores/orchestras/contribution-template/event-template.json` 的结构，将替换为真实信息的一项对象放进 events 列表；模板不是实际演出，不能原样提交。每场实际活动填写这些字段：
+在 `events` 列表里追加新活动，或找到原记录补充日期、节目和出处。新项目可参照 `scores/orchestras/contribution-template/event-template.json`，用真实资料替换示例内容。每场活动使用下列字段。
 
 | 字段 | 填写方式 |
 | --- | --- |
@@ -70,7 +74,7 @@ JSON 使用英文双引号；相邻项目以英文逗号分隔，最后一项后
 | `sourceLinks` | 原始公告或正式记录，包含 label、url，可补 publishedOn；不只引用搜索摘要。 |
 | `mediaIds` | 本场所用海报／节目单在 media.json 中的 ID；没有就用空列表。 |
 
-正式发布后，公告中已公布的曲目会进入「演出曲目」索引。演出预告带有标识，取消和延期的活动保留在本团页面供查询。已经整理过的同团、同日、同名节目会补充来源，保留原有节目记录和回看链接。
+正式发布后，公告中已公布的曲目会进入「演出曲目」索引。演出公告带有标识，取消和延期的活动保留在本团页面供查询。已经整理过的同团、同日、同名节目会补充来源，原有节目记录和回看链接仍可查阅。
 
 不要把预告自动写成已举办，也不要补猜未公布曲目。只有本团能够确认、具备公开出处的活动才进入正式记录；不把格式示例提交成演出。
 

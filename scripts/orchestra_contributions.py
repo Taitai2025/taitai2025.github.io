@@ -282,20 +282,21 @@ def event_html(record,event):
         pictures+=f'<figure>{image}<figcaption><a href="{e(url)}">{e(item["caption"])}</a> · {e(item["credit"])} · <a href="{e(item["sourceUrl"])}">原始出处</a><p>{e(item["rights"])}</p></figcaption></figure>'
     return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {event_time_html(event)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_html(event["sourceLinks"])}</article>'
 
-def detail_section(record):
+def detail_section(record, *, include_summary=True):
     if not record or record['profile']['state']!='ready':return ''
     p=record['profile'];intro=''.join('<p>'+e(t)+'</p>' for t in p['intro'])
     events=''.join(event_html(record,x) for x in sorted(record['events'],key=lambda x:x['date'] or '',reverse=True))
     sections='<p>声部：'+e('、'.join(p['sections']))+'</p>' if p['sections'] else ''
     official='<h3>本团公开入口</h3>'+source_html(p['officialLinks']) if p['officialLinks'] else ''
     title='公开资料与演出记录' if p.get('publicationBasis')=='public-source' else '乐团自主维护资料'
-    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p><p>{e(p["summary"])}</p>{intro}{sections}{source_html(p["sourceLinks"])}{official}'+('<h2>本团演出与节目</h2>'+events if events else '')+'</section>'
+    summary=f'<p>{e(p["summary"])}</p>' if include_summary else ''
+    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{official}'+('<h2>本团演出与节目</h2>'+events if events else '')+'</section>'
 
 def build(api,records=None,known_slugs=()):
     records=records if records is not None else load_all();ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
     for slug,record in ready.items():
         if slug not in known_slugs:
-            p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record),active='/scores/orchestras/',styles=(asset_url(),))
+            p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record,include_summary=False),active='/scores/orchestras/',styles=(asset_url(),))
     actions = '<div class="hero-actions">'+api.anchor('/scores/orchestras/submit/','提交本团资料','button primary')+api.anchor('/scores/en/#join','English submissions','button')+'</div>'
     intro=api.hero('高校乐团档案','各校演出与自主更新','查找各校公布的日期、场地和曲目。乐团自主投稿与本站根据公开来源整理的记录均标明出处，演出时间以举办地当地时间显示。',actions)
     intro+='<section class="shell"><p><a href="/scores/orchestras/contribution-guide.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
