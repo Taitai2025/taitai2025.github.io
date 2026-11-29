@@ -42,6 +42,8 @@ test('English welcome has its own language and contribution paths',()=>{
 test('score publication, availability and permission have distinct sourced labels',()=>{
   const catalogue=page('/scores/sources/publication/');
   const published=page('/scores/work/guhuai-xungen/');
+  const seasons=page('/scores/work/siji-zuqu/');
+  const grasslands=page('/scores/work/caoyuan-kuangxiang/');
   const unverified=page('/scores/work/dongbei-mixed/');
   try {
     const d=catalogue.window.document;
@@ -50,11 +52,30 @@ test('score publication, availability and permission have distinct sourced label
     assert.ok(d.querySelector('#hkco a[href^="https://www.hkco.org/"]'));
     assert.ok(d.querySelector('a[href^="https://www.schott-music.com/"]'));
     assert.match(d.querySelector('#hkco').textContent,/仅限教育及音乐推广/);
+    assert.equal(d.querySelectorAll('#sco [data-entry]').length,6);
+    assert.equal(new Set([...d.querySelectorAll('#sco [data-entry] h3 a')].map(link=>link.href)).size,6);
+    for (const card of d.querySelectorAll('#sco [data-entry]')) {
+      assert.match(card.dataset.scope,/可公开检索.*已出版.*新加坡华乐团/);
+      assert.match(card.textContent,/ISMN/);
+      assert.ok(card.querySelector('a[href^="https://sco.com.sg/wp-content/"]'));
+    }
+    assert.match(grasslands.window.document.querySelector('a[href*="03-06013A"]').textContent,/33 页/);
+    assert.match(grasslands.window.document.body.textContent,/已出版.*06\/013A/s);
+    assert.match(seasons.window.document.querySelector('a[href*="DF12AA92E53F8A58"]').textContent,/出版目录/);
+    const search = d.querySelector('[data-filters] input');
+    const scope = d.querySelector('[data-filters] select[name=scope]');
+    catalogue.window.eval(fs.readFileSync(path.join(root,'scores/filters.js'),'utf8'));
+    scope.value='已出版';
+    search.value='草原狂想';
+    search.dispatchEvent(new catalogue.window.Event('input',{bubbles:true}));
+    assert.deepEqual([...d.querySelectorAll('[data-entry]:not([hidden]) h3')].map(node=>node.textContent),['草原狂想']);
     assert.match(published.window.document.body.textContent,/已出版.*音乐作品选集/s);
     assert.match(unverified.window.document.body.textContent,/出版记录与公开获取方式待核/);
   } finally {
     catalogue.window.close();
     published.window.close();
+    seasons.window.close();
+    grasslands.window.close();
     unverified.window.close();
   }
 });

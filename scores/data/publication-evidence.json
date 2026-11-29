@@ -15,18 +15,76 @@
       "kind": "publicScore",
       "url": "https://www.hkco.org/sc/Others/Full-Moon-And-Blossoming-Flower.html",
       "source": "香港中乐团",
-      "edition": "黄贻钧曲、彭修文编。原站经典版总谱 12 页，本站简谱所用底本与该 PDF 的逐页对应待核。",
+      "edition": "黄贻钧曲、彭修文编。原站经典版总谱 12 页，末小节标为 53；本站既有简谱底本至第 50 小节。排演时请按各自底本配套。",
       "terms": "该公开版本注明只供香港国际青年中乐节活动使用，公开售票演奏或其他用途须处理版权。",
       "slug": "huahaoyueyuan"
     },
     {
       "title": "草原狂想",
-      "kind": "listedScore",
-      "url": "https://sco.com.sg/zh/resources/music-scores/",
-      "source": "新加坡华乐团 · 官方谱库",
-      "edition": "罗伟伦、陈家荣作曲，罗伟伦改编。官方列出约六分钟的简化版，本站简谱与该版本的对应关系待核。",
-      "terms": "目录注明免费提供总谱，验收时 PDF 入口未成功打开。使用与分谱申请按原机构要求核实。",
+      "kind": "publicScore",
+      "additionalKinds": ["published"],
+      "collection": "新加坡华乐团",
+      "url": "https://sco.com.sg/wp-content/uploads/2025/04/03-06013A-Grassland-Fantasia-Full-Score.pdf",
+      "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
+      "source": "新加坡华乐团 · 总谱 PDF（33 页）",
+      "edition": "罗伟伦、陈家荣作曲，罗伟伦改编。教育简化版 06/013A，2025 年首版，ISMN 979-0-9025004-7-0。本站既有简谱与该版的对应关系待核。",
+      "terms": "原谱物理第 4 页载教育及复制条件。演奏分谱请向原机构申请。",
       "slug": "caoyuan-kuangxiang"
+    },
+    {
+      "title": "海上第一人—郑和：海路",
+      "kind": "publicScore",
+      "additionalKinds": ["published"],
+      "collection": "新加坡华乐团",
+      "url": "https://sco.com.sg/wp-content/uploads/2025/04/01-06174A-Admiral-Of-Seven-Seas-Full-Score.pdf",
+      "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
+      "source": "新加坡华乐团 · 总谱 PDF（41 页）",
+      "edition": "罗伟伦作曲。教育简化版 06/174A，2025 年首版，ISMN 979-0-9025003-2-6。",
+      "terms": "原谱物理第 4 页载教育及复制条件。演奏分谱请向原机构申请。"
+    },
+    {
+      "title": "同乐会",
+      "kind": "publicScore",
+      "additionalKinds": ["published"],
+      "collection": "新加坡华乐团",
+      "url": "https://sco.com.sg/wp-content/uploads/2025/04/02-14024B-The-Ceilidh-Full-Score.pdf",
+      "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
+      "source": "新加坡华乐团 · 总谱 PDF（41 页）",
+      "edition": "埃里克·沃森作曲。教育简化版 14/024B，2025 年首版，ISMN 979-0-9025003-5-7。",
+      "terms": "原谱物理第 4 页载教育及复制条件。演奏分谱请向原机构申请。"
+    },
+    {
+      "title": "青年序曲",
+      "kind": "publicScore",
+      "additionalKinds": ["published"],
+      "collection": "新加坡华乐团",
+      "url": "https://sco.com.sg/wp-content/uploads/2025/04/04-04065A-Overture-Full-Score.pdf",
+      "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
+      "source": "新加坡华乐团 · 总谱 PDF（53 页）",
+      "edition": "罗伟伦作曲。教育简化版 04/065A，2025 年首版，ISMN 979-0-9025004-4-9。",
+      "terms": "原谱物理第 4 页载教育及复制条件。演奏分谱请向原机构申请。"
+    },
+    {
+      "title": "王子与狮子",
+      "kind": "publicScore",
+      "additionalKinds": ["published"],
+      "collection": "新加坡华乐团",
+      "url": "https://sco.com.sg/wp-content/uploads/2026/07/03153A-%E7%8E%8B%E5%AD%90%E4%B8%8E%E7%8B%AE%E5%AD%90-00-%E6%80%BB%E8%B0%B1-Score_0529.pdf",
+      "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
+      "source": "新加坡华乐团 · 总谱 PDF（34 页）",
+      "edition": "罗伟伦作曲。教育简化版 03/153A，2025 年首版，ISMN 979-0-9025004-1-8。",
+      "terms": "原谱物理第 4 页载教育及复制条件。演奏分谱请向原机构申请。"
+    },
+    {
+      "title": "芬芳的交响",
+      "kind": "publicScore",
+      "additionalKinds": ["published"],
+      "collection": "新加坡华乐团",
+      "url": "https://sco.com.sg/wp-content/uploads/2025/04/06-18057B-Symphonic-Floras-Full-Score.pdf",
+      "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
+      "source": "新加坡华乐团 · 总谱 PDF（30 页）",
+      "edition": "冯国峻作曲。教育简化版 18/057B，2025 年首版，ISMN 979-0-9025003-8-8。",
+      "terms": "原谱物理第 4 页载教育及复制条件。演奏分谱请向原机构申请。"
     },
     {
       "title": "古槐寻根",
@@ -63,6 +121,32 @@
       "edition": "中国广播民族乐团演出公告列王丹红作曲及第二、第四乐章。",
       "terms": "当前依据为演出资料；整套乐谱的出版与公开获取待核。",
       "slug": "taiyang-song"
+    },
+    {
+      "title": "四季组曲",
+      "kind": "published",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=BB40E237A2400090&s=DF12AA92E53F8A58",
+      "source": "台北市立国乐团 · 出版目录",
+      "edition": "卢亮辉曲。台北市立国乐团 2016 年以电子方式出版《四季》套谱，含《春》《夏》《秋》《冬》的总、分谱。",
+      "terms": "出版社提供购谱说明。各演奏谱和数字改编的分享范围请查版次及权利方说明。",
+      "slug": "siji-zuqu"
+    },
+    {
+      "title": "茉莉花",
+      "kind": "programme",
+      "url": "https://www.mct.gov.cn/whzx/bnsj/yss/201406/t20140627_752878.html",
+      "source": "文化和旅游部 · 纪念刘文金专场报道",
+      "edition": "2014 年中央民族乐团的刘文金纪念专场列有民族管弦乐《茉莉花》。",
+      "terms": "此出处可核演出和曲名。原五线谱出版目录及对应版次的数字分发条件待核。",
+      "slug": "molihua"
+    },
+    {
+      "title": "我的祖国",
+      "kind": "programme",
+      "url": "https://www.youtube.com/watch?v=IQ3_thuwG3M",
+      "source": "苏州民族管弦乐团 · 音乐会回放及节目",
+      "edition": "节目列刘炽作曲、刘文金改编，取材于同名电影歌曲和民间乐曲《淘金令》。本条指民族管弦乐版。",
+      "terms": "可通过原发布方查看演出。该编曲的正式谱本出版目录及数字分发条件待核。"
     },
     {
       "title": "《宫商角徵羽》之《羽调》",
