@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Offline regression checks for actual calendar failure modes; no network."""
+import copy
+from datetime import datetime, timedelta
+import importlib.util
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import performance_calendar as pc
+
+class CalendarTests(unittest.TestCase):
+    def test_hk_midnight_and_multiple_sessions(self):
+        self.assertEqual(pc.parse_dates('2026年12月18日(五) 晚上8:00pm 2026年12月19日(六) 下午5:00pm'),['2026-12-18T20:00+08:00','2026-12-19T17:00+08:00'])
+        self.assertEqual(pc.parse_dates('2027/1/1 上午12:00am'),['2027-01-01T00:00+08:00'])
+        self.assertEqual(pc.parse_dates('12月11日 19:30'),[])
+        self.assertEqual(pc.parse_dates('2026年12月4日、5日，每晚19:00'),['2026-12-04T19:00+08:00','2026-12-05T19:00+08:00'])
+
+    def test_schedule_not_ticket_opening_and_title_not_header(self):
+        source={'adapter':'pinned','anchors':['音乐会','剧院'],'title':'音乐会','venue':'南京江苏大剧院','dateSection':r'演出时间[:：]\s*(.*?)\s*演出地点'}
+        row=pc.parse_official('<p>音乐会 开票时间：2026年11月13日15:00 演出时间：2026年12月20日14:30 演出地点：剧院</p>',source)
+        self.assertEqual(row['starts'],['2026-12-20T14:30+08:00'])
+        html='<h1 class="Raleway-light">50樂季</h1><div id="ctitle"><h1 class="Raleway-light">真正演出标题</h1></div><div class="concerts-detail-blk"><div class="cd-field">日期/時間</div><div class="cd-detail">2026年12月5日 晚上7:30pm</div></div><div class="concerts-detail-blk"><div class="cd-field">地點</div><div class="cd-detail">香港文化中心音樂廳</div></div>'
+        self.assertEqual(pc.parse_official(html,{'adapter':'hkco'})['title'],'真正演出标题')
+
+    def test_failed_official_read_keeps_good_date_and_facts(self):
+        source={'id':'test','url':'https://example.org/official','mode':'verify','adapter':'pinned','maxDetails':1}
+        original={'id':'event-test','sourceId':'test','sourceUrl':source['url'],'verifiedAt':'2026-11-20T12:00:00+08:00','title':'Original','city':'北京','starts':['2026-12-20T19:30+08:00']}
+        def failed(url): raise OSError('unavailable')
+        result=pc.update_records({'events':[original]},[source],failed,'2026-11-30T12:00:00+08:00')
+        self.assertEqual(result['events'][0]['verifiedAt'],original['verifiedAt'])
+        self.assertEqual(result['events'][0]['title'],'Original')
+        self.assertEqual(result['events'][0]['reviewState'],'needs-review')
+        self.assertEqual(result['sources'][0]['state'],'unavailable')
+
+    def test_empty_body_is_not_fresh_and_export_does_not_invent_duration(self):
+        data=pc.read_json(pc.AREA/'data.json');event=copy.deepcopy(data['events'][0]);event['starts']=['2026-12-11T19:30+08:00']
+        source=next(s for s in pc.read_json(pc.AREA/'sources.json')['sources'] if s['id']==event['sourceId'])
+        if source['mode']=='discover':
+            source={**source,'mode':'verify','url':event['sourceUrl']}
+        def empty(url):return '<html><title>error</title><body>OK</body></html>','0'*64
+        result=pc.update_records({'events':[event]},[source],empty,'2026-12-01T12:00:00+08:00')
+        self.assertEqual(result['events'][0]['verifiedAt'],event['verifiedAt'])
+        self.assertEqual(result['events'][0]['reviewState'],'needs-review')
+        event['reviewState']='source-verified'
+        text=pc.ical([event],'2026-11-30')
+        self.assertIn('DTSTART:20261211T113000Z',text)
+        self.assertNotIn('DTEND:',text)
+        self.assertTrue(all(len(line.encode())<=75 for line in text.split('\r\n')))
+        self.assertNotIn('BEGIN:VEVENT',pc.ical([event],'2026-12-12'))
+
+    def test_committed_data_and_deterministic_snapshot(self):
+        data=pc.read_json(pc.AREA/'data.json');pc.validate(data,pc.read_json(pc.AREA/'sources.json')['sources'])
+        self.assertGreater(len(data['events']),2)
+        class Api:
+            @staticmethod
+            def hero(*args):return ''
+            @staticmethod
+            def output(*args,**kwargs):Api.page=(args,kwargs)
+        with tempfile.TemporaryDirectory() as tmp:
+            original=pc.AREA;pc.AREA=Path(tmp)
+            try:
+                for filename in ('data.json','sources.json'):
+                    (pc.AREA/filename).write_bytes((original/filename).read_bytes())
+                pc.build(Api);first=Api.page
+                files={p.relative_to(pc.AREA).as_posix():p.read_bytes() for p in pc.AREA.rglob('*') if p.is_file()}
+                class WrongClock:
+                    @staticmethod
+                    def now(*args):raise AssertionError('Normal build must not consult the wall clock')
+                    fromisoformat=staticmethod(pc.datetime.fromisoformat)
+                clock=pc.datetime;pc.datetime=WrongClock
+                try:
+                    # The generated clock remains the committed snapshot, even
+                    # when the wall-clock provider is unavailable/different.
+                    pc.build(Api)
+                finally:pc.datetime=clock
+                self.assertEqual(first,Api.page)
+                self.assertEqual(files,{p.relative_to(pc.AREA).as_posix():p.read_bytes() for p in pc.AREA.rglob('*') if p.is_file()})
+                self.assertEqual(pc.read_json(pc.AREA/'calendar.json')['asOf'],data['lastRefreshAttemptAt'][:10])
+            finally:pc.AREA=original
+
+if __name__=='__main__':unittest.main()

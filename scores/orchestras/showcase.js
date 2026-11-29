@@ -136,6 +136,159 @@
     controls.hidden = false;
   }
 
+  function enhancePhotoStory(root) {
+    const stack = root.querySelector('[data-photo-stack]');
+    const frames = [...root.querySelectorAll('[data-photo-frame]')];
+    const controls = root.querySelector('[data-photo-controls]');
+    const toggle = root.querySelector('[data-photo-toggle]');
+    const previous = root.querySelector('[data-photo-prev]');
+    const next = root.querySelector('[data-photo-next]');
+    const count = root.querySelector('[data-photo-count]');
+    const announcement = root.querySelector('[data-photo-announcement]');
+    if (!stack || frames.length < 2 || !controls || !toggle || !previous || !next || !count || !announcement) return;
+    const motion = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    const reduced = () => motion?.matches ?? true;
+    const interval = Math.max(9000, Math.min(20000, Number(root.dataset.photoInterval) || 10000));
+    let current = 0;
+    let paused = false;
+    let hovered = false;
+    let inView = true;
+    let changing = false;
+    let pointerToggleAction = null;
+    let timer;
+    let finishTransition;
+    const unavailable = new Set();
+
+    function stop() { window.clearTimeout(timer); }
+    function mayPlay() { return !paused && !hovered && inView && !document.hidden && !reduced(); }
+    function schedule() {
+      stop();
+      if (mayPlay() && !changing) timer = window.setTimeout(() => go(current + 1, false), interval);
+    }
+    function playbackState() {
+      toggle.disabled = reduced();
+      toggle.textContent = reduced() ? '自动切换已关闭' : paused ? '播放自动切换' : '暂停自动切换';
+      root.dataset.photoPlayback = reduced() || paused ? 'paused' : 'playing';
+      schedule();
+    }
+    function expose(index) {
+      frames.forEach((frame, n) => {
+        frame.classList.toggle('is-current', n === index);
+        frame.classList.remove('is-entering');
+        frame.setAttribute('aria-hidden', n === index ? 'false' : 'true');
+        frame.toggleAttribute('inert', n !== index);
+        frame.querySelectorAll('a,button').forEach(node => {
+          if (n === index) node.removeAttribute('tabindex');
+          else node.setAttribute('tabindex', '-1');
+        });
+      });
+      current = index;
+      count.textContent = `${index + 1} / ${frames.length}`;
+    }
+    async function ready(image) {
+      if (!image) throw new Error('Missing image');
+      image.loading = 'eager';
+      if (typeof image.decode === 'function') {
+        let decodeTimeout;
+        try {
+          await Promise.race([image.decode(), new Promise((resolve, reject) => {
+            decodeTimeout = window.setTimeout(() => reject(new Error('Image unavailable')), 8000);
+          })]);
+        } finally { window.clearTimeout(decodeTimeout); }
+        if (image.naturalWidth > 0) return;
+        throw new Error('Image unavailable');
+      }
+      if (image.complete) {
+        if (image.naturalWidth > 0) return;
+        throw new Error('Image unavailable');
+      }
+      await new Promise((resolve, reject) => {
+        const timeout = window.setTimeout(() => done(false), 8000);
+        const loaded = () => done(image.naturalWidth > 0);
+        const failed = () => done(false);
+        function done(ok) {
+          window.clearTimeout(timeout);
+          image.removeEventListener('load', loaded);
+          image.removeEventListener('error', failed);
+          if (ok) resolve(); else reject(new Error('Image unavailable'));
+        }
+        image.addEventListener('load', loaded, {once: true});
+        image.addEventListener('error', failed, {once: true});
+      });
+    }
+    async function go(index, manual = true) {
+      if (manual) { paused = true; playbackState(); }
+      if (changing) return;
+      const target = (index + frames.length) % frames.length;
+      if (target === current) return;
+      if (!manual && unavailable.has(target)) { paused = true; playbackState(); return; }
+      changing = true;
+      stop();
+      try {
+        await ready(frames[target].querySelector('img'));
+      } catch {
+        unavailable.add(target);
+        changing = false;
+        paused = true;
+        if (manual) announcement.textContent = '这张图片暂时无法加载，保留当前照片。仍可阅读影像记录中的图注和出处。';
+        playbackState();
+        return;
+      }
+      if (!manual && !mayPlay()) { changing = false; schedule(); return; }
+      function finish() {
+        if (!changing) return;
+        window.clearTimeout(finishTransition);
+        expose(target);
+        changing = false;
+        if (manual) announcement.textContent = `第 ${target + 1} 张，共 ${frames.length} 张：${frames[target].querySelector('[data-photo-caption]')?.textContent || ''}`;
+        schedule();
+      }
+      if (reduced() || document.hidden) finish();
+      else {
+        // Keep the old photograph opaque behind the incoming one. Captions
+        // switch only after the dissolve, so their text never overlaps.
+        frames[target].classList.add('is-entering');
+        finishTransition = window.setTimeout(finish, 1850);
+      }
+    }
+    root.classList.add('is-enhanced');
+    frames.forEach(frame => { frame.hidden = false; });
+    expose(0);
+    previous.addEventListener('click', () => go(current - 1));
+    next.addEventListener('click', () => go(current + 1));
+    toggle.addEventListener('pointerdown', () => { pointerToggleAction = !paused; });
+    toggle.addEventListener('click', event => {
+      paused = event.detail > 0 && pointerToggleAction !== null ? pointerToggleAction : !paused;
+      pointerToggleAction = null;
+      announcement.textContent = paused ? '自动切换已暂停。' : '自动切换已开始。';
+      playbackState();
+    });
+    // Keyboard focus stops rotation until the reader explicitly starts it.
+    root.addEventListener('focusin', () => { paused = true; playbackState(); });
+    root.addEventListener('pointerenter', () => { hovered = true; stop(); });
+    root.addEventListener('pointerleave', () => { hovered = false; schedule(); });
+    stack.addEventListener('keydown', event => {
+      if (event.target !== stack || event.altKey || event.ctrlKey || event.metaKey) return;
+      const destination = {ArrowLeft: current - 1, ArrowRight: current + 1, Home: 0, End: frames.length - 1}[event.key];
+      if (destination === undefined) return;
+      event.preventDefault();
+      go(destination);
+    });
+    document.addEventListener('visibilitychange', schedule);
+    if (motion?.addEventListener) motion.addEventListener('change', playbackState);
+    else motion?.addListener?.(playbackState);
+    if (typeof window.IntersectionObserver === 'function') {
+      const observer = new window.IntersectionObserver(entries => {
+        inView = entries.some(entry => entry.isIntersecting);
+        schedule();
+      }, {threshold: .1});
+      observer.observe(root);
+    }
+    controls.hidden = false;
+    playbackState();
+  }
+
   document.querySelectorAll('[data-showcase-filter]').forEach(enhanceFilter);
   document.querySelectorAll('[data-orchestra-gallery]').forEach(enhanceGallery);
+  document.querySelectorAll('[data-photo-story]').forEach(enhancePhotoStory);
 })();

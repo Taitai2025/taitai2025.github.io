@@ -13,14 +13,14 @@ sys.path.insert(0, str(SCORES / 'tools'))
 sys.dont_write_bytecode = True
 from build_rosters import ALIASES, observed_label, window_json
 import score_community
+import campus_community
 
 BASE = 'https://taitai2025.github.io'
 TITLE = '国乐谱汇'
 NAV = [
-    ('/scores/', '首页'), ('/scores/library/', '专业谱库'), ('/scores/open/', '免费谱库'),
-    ('/scores/arrangements/', '编配案例'), ('/scores/sources/', '总谱导航'),
-    ('/scores/guides/', '排练指南'), ('/scores/tools/', '编制工具'),
-    ('/scores/orchestras/', '乐团风采'),
+    ('/scores/', '社区首页'), ('/scores/repertoire-index/', '选曲与用谱'),
+    ('/scores/events/', '演出日历'), ('/scores/orchestras/', '乐团风采'),
+    ('/scores/community/', '交流共建'), ('/scores/tools/', '排练工具'),
 ]
 GENERATED_PAGES = set()
 SEARCH_ALIASES = ('高笙', '中笙', '低笙', '高唢', '中唢', '次中音唢', '低唢', '低革胡', '筝', '贝司', '吊钹')
@@ -56,12 +56,19 @@ def hero(eyebrow, title, copy, more='', sidebar=''):
     return f'<section class="hero"><div class="frame{cls}">{inner}{sidebar}</div></section>'
 
 def head_links(active):
-    links = ''.join(f'<a href="{path}"{" aria-current=page" if path == active else ""}>{label}</a>' for path,label in NAV)
+    def selected(path):
+        return active == path or (path != '/scores/' and active.startswith(path))
+    links = ''.join(f'<a href="{path}"{" aria-current=page" if selected(path) else ""}>{label}</a>' for path,label in NAV)
+    legacy = [('/scores/library/','专业谱库'),('/scores/open/','免费谱库'),('/scores/sources/','官方总谱来源'),('/scores/instruments/','乐器与分谱'),('/scores/arrangements/','编配案例'),('/scores/guides/','排练指南'),('/scores/updates/','版本动态')]
+    more = '<details class="campus-nav-more"><summary>谱库与指南</summary><div class="campus-nav-menu">'+''.join(f'<a href="{p}"{" aria-current=page" if selected(p) else ""}>{label}</a>' for p,label in legacy)+'</div></details>'
     brand = f'<a class="brand" href="/scores/"><span class="brand-seal" aria-hidden="true">谱</span><span>{TITLE}</span></a>'
     planner = '<a class="header-action" href="/scores/planner/">我的选曲单</a>'
-    return f'<header class="site-header"><div class="frame">{brand}<nav class="nav" aria-label="主导航">{links}</nav>{planner}</div></header>'
+    return f'<header class="site-header"><div class="frame">{brand}<nav class="nav" aria-label="主导航">{links}{more}</nav>{planner}</div></header>'
 
-def output(route, title, desc, body, *, active='', script='', extra_script='', schema=None, index=True):
+def footer_links():
+    return f'<footer class="site-footer"><div class="frame"><span>{TITLE} · 高校民乐交流与资源社区</span><nav class="actions" aria-label="页脚"><a href="/scores/community/share/">分享资源</a><a href="/scores/community/participate/">参与指南</a><a href="https://github.com/Taitai2025/taitai2025.github.io/discussions">社区讨论 ↗</a><a href="/scores/about/">使用说明</a><a href="/scores/contact/">联系与查阅</a><a href="/scores/updates/">版本动态</a><a href="/scores/support/">支持本站</a><a href="/#resume">个人主页</a></nav></div></footer>'
+
+def output(route, title, desc, body, *, active='', script='', extra_script='', schema=None, index=True, styles=()):
     assert route.startswith('/scores/') and route.endswith('/')
     if index:
         GENERATED_PAGES.add(route)
@@ -69,17 +76,20 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
     js = ''.join(f'<script src="{path}" defer></script>' for path in (script, extra_script) if path)
     robots = '' if index else '<meta name="robots" content="noindex, follow">'
     data = f'<script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace("<",chr(92)+"u003c")}</script>' if schema else ''
+    assert isinstance(styles, (tuple, list))
+    assert all(urlparse(p).scheme == '' and urlparse(p).netloc == '' and p.startswith('/scores/') and '..' not in urlparse(p).path.split('/') and urlparse(p).path.endswith('.css') for p in styles)
+    page_styles = ''.join(f'<link rel="stylesheet" href="{escape(p,quote=True)}">' for p in styles)
     final_title=title+'｜'+TITLE
     metadata = f'<meta property="og:type" content="website"><meta property="og:site_name" content="{TITLE}"><meta property="og:title" content="{escape(final_title,quote=True)}"><meta property="og:description" content="{escape(desc,quote=True)}"><meta property="og:url" content="{canonical}">'
     html = f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(final_title)}</title>
-<meta name="description" content="{escape(desc,quote=True)}"><link rel="canonical" href="{canonical}">{metadata}{robots}<link rel="icon" href="/scores/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/scores/style.css"><link rel="stylesheet" href="/scores/experience.css"><link rel="stylesheet" href="{score_community.asset_url('community.css')}">{data}{js}<script src="/scores/experience.js" defer></script></head>
+<meta name="description" content="{escape(desc,quote=True)}"><link rel="canonical" href="{canonical}">{metadata}{robots}<link rel="icon" href="/scores/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/scores/style.css"><link rel="stylesheet" href="/scores/experience.css"><link rel="stylesheet" href="{score_community.asset_url('community.css')}"><link rel="stylesheet" href="{campus_community.asset_url('campus.css')}">{page_styles}{data}{js}<script src="/scores/experience.js" defer></script><script src="{campus_community.asset_url('campus-nav.js')}" defer></script></head>
 <body><a class="skip" href="#main">跳到正文</a>{head_links(active or route)}<main id="main">{body}</main>
-<footer class="site-footer"><div class="frame"><span>{TITLE} · 高校民乐团资源目录</span><nav class="actions" aria-label="页脚"><a href="/scores/about/">使用说明</a><a href="/scores/contact/">联系与查阅</a><a href="/scores/orchestras/submit/">乐团投稿</a><a href="/scores/updates/">版本动态</a><a href="/scores/support/">支持本站</a><a href="/#resume">个人主页</a></nav></div></footer></body></html>
+{footer_links()}</body></html>
 """
     path = REPO / route.strip('/') / 'index.html'
     path.parent.mkdir(parents=True,exist_ok=True)
-    path.write_text(html,encoding='utf-8')
+    path.write_text(html,encoding='utf-8',newline='\n')
 
 def card(title, copy, url, *, badges=(), meta='', attrs='', extra=''):
     shown = ''.join(badge(x) for x in badges)
@@ -364,6 +374,26 @@ def write_sitemap():
     assert 'Disallow: /scores' not in robots
     assert all(f'Sitemap: {BASE}{route}' in robots.splitlines() for route in ('/sitemap.xml','/scores/sitemap.xml'))
 
+def refresh_shared_shell():
+    """Use one public navigation on authored helpers as well as generated pages."""
+    css = f'<link rel="stylesheet" href="{campus_community.asset_url("campus.css")}">'
+    script = f'<script src="{campus_community.asset_url("campus-nav.js")}" defer></script>'
+    for path in sorted(SCORES.rglob('index.html')):
+        route = '/' + path.parent.relative_to(REPO).as_posix() + '/'
+        text = path.read_text(encoding='utf-8')
+        if f'<link rel="canonical" href="{BASE}{route}"' not in text or '<header class="site-header">' not in text:
+            continue
+        active = route
+        if route.startswith(('/scores/work/','/scores/edition/')):
+            active = '/scores/library/'
+        text = re.sub(r'<header class="site-header">.*?</header>', lambda match:head_links(active), text, count=1, flags=re.S)
+        text = re.sub(r'<footer class="site-footer">.*?</footer>', lambda match:footer_links(), text, count=1, flags=re.S)
+        css_pattern = r'<link\b[^>]*href="/scores/community/campus\.css(?:\?[^\"]*)?"[^>]*>'
+        script_pattern = r'<script\b[^>]*src="/scores/community/campus-nav\.js(?:\?[^\"]*)?"[^>]*></script>'
+        text = re.sub(css_pattern, lambda match:css, text, count=1) if re.search(css_pattern,text) else text.replace('</head>',css+'</head>',1)
+        text = re.sub(script_pattern, lambda match:script, text, count=1) if re.search(script_pattern,text) else text.replace('</head>',script+'</head>',1)
+        path.write_text(text,encoding='utf-8',newline='\n')
+
 def prepare_works(works, roster_data, parts):
     """Derive public search metadata from the same observed file and roster index."""
     rosters={w['slug']:w for w in roster_data['works']}
@@ -428,6 +458,12 @@ def main():
     score_community.build_community(sys.modules[__name__])
     import score_experience
     score_experience.build_experience(sys.modules[__name__],works,opens,sources)
+    import campus_repertoire
+    import performance_calendar
+    campus_repertoire.build(sys.modules[__name__])
+    performance_calendar.build(sys.modules[__name__])
+    campus_community.build(sys.modules[__name__])
+    refresh_shared_shell()
     write_sitemap()
     print(f'{len(works)} protected works, {len(opens)} open editions, {len(sources)} catalogue entries, {len(GENERATED_PAGES)} indexable pages')
 if __name__=='__main__':

@@ -428,10 +428,12 @@ await check('failed images retain their captions and explain the failure without
   try {
     const slide = s.q('[data-gallery-slide]');
     const img = slide.querySelector('img');
+    const caption = slide.querySelector('h3').textContent;
+    assert.ok(caption.trim());
     img.dispatchEvent(new s.w.Event('error'));
     assert.equal(slide.querySelector('[data-image-error]').hidden, false);
     assert.ok(img.classList.contains('is-unavailable'));
-    assert.match(slide.querySelector('h3').textContent, /青风抚乐/);
+    assert.equal(slide.querySelector('h3').textContent, caption);
     assert.equal(s.all('.orchestra-video:not([hidden])').length, videoCount);
     img.dispatchEvent(new s.w.Event('load'));
     assert.equal(slide.querySelector('[data-image-error]').hidden, true);

@@ -194,6 +194,42 @@ section.orchestra-section{padding-block:4rem}
 .orchestra-contribute .button.primary{background:var(--orch-gold);border-color:var(--orch-gold);color:#234332}
 .orchestra-contribute .button.primary:hover{background:#efddb0}
 .orchestra-contribute .orchestra-fine{color:#c2d5c7;font-size:.72rem}
+/* A quiet photographic lead: the previous image remains fully visible while
+   the next dissolves over it, avoiding a flash through the background. */
+.orchestra-photo-story{color:#e8eee5;min-width:0}
+.orchestra-photo-stack{display:grid;outline-offset:-5px;isolation:isolate}
+.orchestra-photo-stack:focus-visible{outline:3px solid var(--orch-gold)}
+.orchestra-feature-frame{grid-area:1/1;margin:0;min-width:0}
+.orchestra-photo-story .orchestra-feature-frame>img{width:100%;height:auto;aspect-ratio:16/10;object-fit:var(--orch-photo-fit,cover);object-position:var(--orch-photo-position,50% 55%);border-radius:0;background:#173f36}
+.orchestra-photo-story.orchestra-hero-photo .orchestra-feature-frame>img{aspect-ratio:16/9;border-radius:.75rem}
+.orchestra-photo-story .orchestra-feature-frame figcaption{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1rem 1.15rem;min-height:6.2rem;font-size:.8rem;color:#e8eee5}
+.orchestra-feature-frame figcaption>div{display:grid;gap:.25rem;min-width:0}
+.orchestra-feature-owner{font-size:.72rem;color:var(--orch-gold)}
+.orchestra-feature-owner a{color:inherit;text-decoration:none}
+.orchestra-feature-caption{line-height:1.55}
+.orchestra-feature-date{font-size:.72rem;color:#c1d3c6;line-height:1.5}
+.orchestra-feature-source{color:#dce8d9;font-size:.72rem;white-space:nowrap;text-underline-offset:.25em;padding:.2rem 0}
+.orchestra-photo-story.is-enhanced .orchestra-feature-frame{z-index:0;pointer-events:none}
+.orchestra-photo-story.is-enhanced .orchestra-feature-frame>img{opacity:0;transition:opacity 1800ms ease-in-out}
+.orchestra-photo-story.is-enhanced .orchestra-feature-frame figcaption{visibility:hidden}
+.orchestra-photo-story.is-enhanced .orchestra-feature-frame.is-current{z-index:1;pointer-events:auto}
+.orchestra-photo-story.is-enhanced .orchestra-feature-frame.is-current>img,
+.orchestra-photo-story.is-enhanced .orchestra-feature-frame.is-entering>img{opacity:1}
+.orchestra-photo-story.is-enhanced .orchestra-feature-frame.is-current figcaption{visibility:visible}
+.orchestra-photo-story.is-enhanced .orchestra-feature-frame.is-entering{z-index:2}
+.orchestra-photo-controls{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:0 1.15rem 1rem}
+.orchestra-photo-controls[hidden]{display:none}
+.orchestra-photo-controls button{font:inherit;font-size:.78rem;min-height:2.8rem;padding:.5rem .8rem;border:1px solid #8eaa9a;background:transparent;color:#f0f3e9;border-radius:.3rem;cursor:pointer}
+.orchestra-photo-controls button:hover{background:#315549;border-color:#d1dfc9}
+.orchestra-photo-controls button:focus-visible,.orchestra-photo-story a:focus-visible{outline:3px solid var(--orch-gold);outline-offset:3px}
+.orchestra-photo-controls button:disabled{cursor:default;opacity:.7}
+.orchestra-photo-nav{display:flex;align-items:center;gap:.4rem}
+.orchestra-photo-nav button{min-width:2.8rem;padding:.4rem;font-size:1rem}
+.orchestra-photo-count{font-size:.78rem;font-variant-numeric:tabular-nums;min-width:3rem;text-align:center}
+.orchestra-hero-photo .orchestra-photo-controls{padding-inline:0;padding-bottom:0}
+.orchestra-hero-photo .orchestra-feature-frame figcaption{padding-inline:0}
+.orchestra-directory-card .orchestra-card-image{min-height:0;aspect-ratio:3/2;align-self:center}
+.orchestra-directory-card .orchestra-card-image img{object-fit:contain;object-position:center}
 @media(min-width:90rem){.orchestra-directory-intro{gap:4.5rem}}
 @media(max-width:62rem){
   .orchestra-directory-intro{gap:2rem}.orchestra-directory-photo img{aspect-ratio:1.05}
@@ -203,6 +239,12 @@ section.orchestra-section{padding-block:4rem}
   .orchestra-gallery-status{max-width:12rem}.orchestra-gallery-dots{gap:0}.orchestra-gallery-dots button{min-width:2.6rem}
 }
 @media(max-width:47rem){
+  .orchestra-photo-story .orchestra-feature-frame>img{aspect-ratio:16/11}
+  .orchestra-photo-story.orchestra-hero-photo .orchestra-feature-frame>img{aspect-ratio:3/2}
+  .orchestra-photo-story .orchestra-feature-frame figcaption{min-height:7rem;padding:.8rem .9rem;gap:.6rem}
+  .orchestra-feature-source{font-size:.7rem}.orchestra-photo-controls{padding:0 .9rem .9rem}
+  .orchestra-photo-controls button{font-size:.75rem;padding-inline:.65rem}
+  .orchestra-hero-photo .orchestra-feature-frame figcaption{padding-inline:0}
   .orchestra-yearbook-grid,.orchestra-archive-grid{grid-template-columns:1fr}.orchestra-yearbook-card{padding:1.3rem}.orchestra-archive-grid{gap:1.2rem;margin-top:1.5rem}.orchestra-honor{padding:1.3rem}.orchestra-reading{padding:.5rem 0}
   .orchestra-directory-intro{grid-template-columns:1fr;gap:2rem;padding-block:1.5rem 2.5rem}.orchestra-directory-photo img{aspect-ratio:1.7;object-position:50% 63%}
   .orchestra-directory-intro h1{font-size:1.1rem}.orchestra-hero-line{font-size:clamp(2rem,6.7vw,3.1rem)}
@@ -241,6 +283,11 @@ section.orchestra-section{padding-block:4rem}
   .orchestra-card-image:hover img{transform:none}
 }
 @media print{
+  .orchestra-photo-controls{display:none!important}.orchestra-photo-stack{display:block}
+  .orchestra-photo-story .orchestra-feature-frame{display:none!important}
+  .orchestra-photo-story .orchestra-feature-frame:first-child{display:block!important}
+  .orchestra-photo-story .orchestra-feature-frame>img{opacity:1!important;aspect-ratio:auto!important;max-height:20rem;object-fit:contain}
+  .orchestra-photo-story .orchestra-feature-frame figcaption{visibility:visible!important;min-height:0;color:#111;padding:.5rem 0}
   .orchestra-yearbook-grid{grid-template-columns:1fr 1fr}.orchestra-yearbook-card,.orchestra-honor,.orchestra-reading li{break-inside:avoid}.orchestra-yearbook-card,.orchestra-honor{padding:.7rem;background:#fff;border:1px solid #ccc}.orchestra-archive-grid{gap:1rem;margin-top:1rem}.orchestra-reading li a{padding:.6rem}
   .orchestra-showcase{color:#111;background:#fff;font-size:10pt}
   .orchestra-showcase .shell{width:100%}.orchestra-showcase section{padding-block:1.1rem!important;scroll-margin:0}

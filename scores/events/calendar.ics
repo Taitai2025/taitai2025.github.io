@@ -1,0 +1,284 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-2ca4f9a6e323d8-202612041900@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261204T110000Z
+SUMMARY:民族歌剧《小二黑结婚》（音乐会版）
+LOCATION:沈阳 · 沈阳盛京大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n沈阳音乐学
+ 院 · 艺术实践中心：https://www.sycm.edu.cn/display_son.aspx?DWid=
+ 60&Nid=34476&Vid=-1
+URL:https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1
+END:VEVENT
+BEGIN:VEVENT
+UID:event-2ca4f9a6e323d8-202612051900@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261205T110000Z
+SUMMARY:民族歌剧《小二黑结婚》（音乐会版）
+LOCATION:沈阳 · 沈阳盛京大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n沈阳音乐学
+ 院 · 艺术实践中心：https://www.sycm.edu.cn/display_son.aspx?DWid=
+ 60&Nid=34476&Vid=-1
+URL:https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1
+END:VEVENT
+BEGIN:VEVENT
+UID:event-46dcd78bb06d85-202612051930@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261205T113000Z
+SUMMARY:Liza & Friends摯友樂聚VIII 香港中樂團籌款晚會
+LOCATION:香港 · 香港文化中心音樂廳
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Liza---Friends-Viii
+ .html
+URL:https://www.hkco.org/tc/Concerts/Liza---Friends-Viii.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-c9ef568d08deaf-202612111930@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261211T113000Z
+SUMMARY:《长乐未央》李心草与中央民族乐团新年音乐会
+LOCATION:北京 · 国家大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中央民族乐
+ 团 · 演出预告：https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55
+ a4029883576b0b2d94793.shtml
+URL:https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55a4029883576b0b2d947
+ 93.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:event-812ebd31bc8140-202612182000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261218T120000Z
+SUMMARY:HKCO4U — 薪火相傳
+LOCATION:香港 · 香港文化中心劇場
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Passing-The-Torch.h
+ tml
+URL:https://www.hkco.org/tc/Concerts/Passing-The-Torch.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-812ebd31bc8140-202612191700@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261219T090000Z
+SUMMARY:HKCO4U — 薪火相傳
+LOCATION:香港 · 香港文化中心劇場
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Passing-The-Torch.h
+ tml
+URL:https://www.hkco.org/tc/Concerts/Passing-The-Torch.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-d24e1f825e1553-202612191900@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261219T110000Z
+SUMMARY:北京大学2027民族交响新年音乐会
+LOCATION:北京 · 北京大学百周年纪念讲堂·讲堂观众厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n北京大学百
+ 周年纪念讲堂 · 音乐：https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd7
+ 04b4840eb99919e8f788aa5eb.htm
+URL:https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd704b4840eb99919e8f788aa5eb.ht
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:event-743c5d89ed3cd6-202612201430@taitai2025.github.io
+DTSTAMP:20261129T165043Z
+DTSTART:20261220T063000Z
+SUMMARY:周末音乐会“红旗漫卷·赓续征途”民族音乐会
+LOCATION:南京 · 南京江苏大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
+  · 官方微博公开公告：https://m.weibo.cn/2/detail/536450530961127
+ 5
+URL:https://m.weibo.cn/2/detail/5364505309611275
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202612242130@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261224T133000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202612252000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261225T120000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202612262000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261226T120000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202612272000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261227T120000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202612312130@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20261231T133000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202701012000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270101T120000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202701022000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270102T120000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202701032000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270103T120000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202701092000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270109T120000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9a478699012cf6-202701102000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270110T120000Z
+SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
+LOCATION:澳门 · 澳门伦敦人综艺馆
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
+  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
+ shows/hinscheung-2026.html
+URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
+ html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-4a198f7233069d-202701152000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270115T120000Z
+SUMMARY:胡司令與掌門人
+LOCATION:香港 · 香港大會堂音樂廳
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Commander-Hu.html
+URL:https://www.hkco.org/tc/Concerts/Commander-Hu.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-4a198f7233069d-202701161700@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270116T090000Z
+SUMMARY:胡司令與掌門人
+LOCATION:香港 · 香港大會堂音樂廳
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Commander-Hu.html
+URL:https://www.hkco.org/tc/Concerts/Commander-Hu.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-02db1a408260d4-202701232000@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270123T120000Z
+SUMMARY:周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前
+ ⾳樂會
+LOCATION:香港 · 香港大會堂音樂廳
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tan
+ g.html
+URL:https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-3e0af73d326f70-202702271700@taitai2025.github.io
+DTSTAMP:20261129T165447Z
+DTSTART:20270227T090000Z
+SUMMARY:心樂集 — 青蔥篇
+LOCATION:香港 · 香港中樂團演奏廳
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Musics-From-The-Hea
+ rt---Budding-Composers.html
+URL:https://www.hkco.org/tc/Concerts/Musics-From-The-Heart---Budding-Compos
+ ers.html
+END:VEVENT
+END:VCALENDAR

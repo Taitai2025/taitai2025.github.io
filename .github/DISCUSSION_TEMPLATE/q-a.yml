@@ -1,0 +1,36 @@
+title: "[请教] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎把问题讲具体：一支怎样的乐团、哪一份版本、遇到了什么困难。其他人可以在公开回复中补充做法与出处。
+        请使用昵称交流；谱件查阅和私下联系方式可走站内联系页。
+  - type: dropdown
+    id: question-type
+    attributes:
+      label: 问题方向
+      options:
+        - 选曲与编制
+        - 排练与教学
+        - 谱源、版本或勘误
+        - 工具使用
+        - 其他问题
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 想请教的问题
+      description: 写清你希望解决什么，以及已经尝试过的做法。
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 必要的乐团与排练背景
+      description: 可说明编制、水平、排练时间、场地和目标；无需填写真实姓名或个人联系方式。
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 相关公开来源、版本或小节（选填）
+      description: 提供能帮助复核的原站入口；勘误请带曲名、版本、声部及小节。不要附受限谱件或密码。

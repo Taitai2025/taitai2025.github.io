@@ -1,0 +1,461 @@
+#!/usr/bin/env python3
+"""Build and conservatively refresh the official-source performance calendar.
+
+Network is opt-in (--refresh). Only configured HTTPS hosts and bounded, one-level
+listing links are read. A successful HTTP request alone never renews verification.
+"""
+from __future__ import annotations
+import argparse
+from datetime import date, datetime, timedelta, timezone
+from hashlib import sha256
+from html import escape
+from html.parser import HTMLParser
+import importlib.util
+import json
+from pathlib import Path
+import re
+import sys
+import time
+from urllib.error import HTTPError, URLError
+from urllib.parse import urljoin, urlparse
+from urllib.request import Request, build_opener, HTTPRedirectHandler
+from urllib.robotparser import RobotFileParser
+
+ROOT = Path(__file__).resolve().parent.parent
+AREA = ROOT / 'scores/events'
+ROUTE = '/scores/events/'
+TZ = timezone(timedelta(hours=8))
+AGENT = 'GuoyueCalendar'
+UA = AGENT + '/1.0 (+https://taitai2025.github.io/scores/events/; weekly official metadata)'
+VOID = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+KEYWORDS = re.compile(r'民[族乐樂]|國樂|国乐|中樂|中乐|管弦|絲竹|丝竹|二胡|古箏|古筝|琵琶|唢呐|嗩吶|胡琴')
+CITY_VENUES = {
+    '国家大剧院': '北京', '北京大学': '北京', '讲堂观众厅': '北京', '北京艺术中心': '北京',
+    '香港': '香港', '荃灣': '香港', '荃湾': '香港', '臺北': '台北', '台北': '台北',
+    '澳门': '澳门', '澳門': '澳门', '伦敦人': '澳门', '盛京': '沈阳',
+    '江苏大剧院': '南京', '上海': '上海', '苏州': '苏州', '蘇州': '苏州',
+    '广州': '广州', '深圳': '深圳', '成都': '成都', '重庆': '重庆', '天津': '天津',
+    '杭州': '杭州', '武汉': '武汉', '西安': '西安', '宁波': '宁波', '长沙': '长沙',
+}
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding='utf-8'))
+
+def write_json(path, data):
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+def clean(value):
+    return re.sub(r'\s+', ' ', value).strip()
+
+class Node:
+    def __init__(self, tag='', attrs=()):
+        self.tag, self.attrs, self.children = tag, dict(attrs), []
+    def has(self, name):
+        return name in self.attrs.get('class','').split()
+    def walk(self):
+        yield self
+        for child in self.children:
+            if isinstance(child, Node):
+                yield from child.walk()
+    def find(self, pred):
+        return next((n for n in self.walk() if pred(n)), None)
+    def text(self):
+        if self.tag in {'script','style','noscript'}:
+            return ''
+        return clean(' '.join(c.text() if isinstance(c, Node) else c for c in self.children))
+
+class Document(HTMLParser):
+    def __init__(self, html):
+        super().__init__(convert_charrefs=True)
+        self.root = Node(); self.stack = [self.root]; self.feed(html)
+    def handle_starttag(self, tag, attrs):
+        n = Node(tag,attrs); self.stack[-1].children.append(n)
+        if tag not in VOID:
+            self.stack.append(n)
+    def handle_startendtag(self, tag, attrs):
+        self.stack[-1].children.append(Node(tag,attrs))
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack)-1,0,-1):
+            if self.stack[i].tag == tag:
+                self.stack = self.stack[:i]; return
+    def handle_data(self, value):
+        self.stack[-1].children.append(value)
+
+def text_of(root, cls=None, tag=None):
+    n = root.find(lambda n: (not cls or n.has(cls)) and (not tag or n.tag == tag))
+    return n.text() if n else ''
+
+def parse_dates(value):
+    """Only complete, explicit Gregorian dates with start times; never infer a year.
+
+    Handles the official Chinese formats, including HKCO's 12-hour suffix and
+    explicitly written same-month day lists (e.g. 12月4日、5日，每晚19:00).
+    Does not expand an ambiguous date range or infer an end time.
+    """
+    value = value.replace('：', ':')
+    day_list = re.compile(r'(20\d{2})年(\d{1,2})月(\d{1,2})日((?:\s*[、,，]\s*\d{1,2}日)+)[，,\s]*每晚(\d{1,2}):(\d{2})')
+    found = []
+    for m in day_list.finditer(value):
+        days = [int(m[3]), *(int(x) for x in re.findall(r'(\d{1,2})日',m[4]))]
+        for d in days:
+            found.append(datetime(int(m[1]),int(m[2]),d,int(m[5]),int(m[6]),tzinfo=TZ).isoformat(timespec='minutes'))
+    pattern = re.compile(r'(20\d{2})\s*[年/.-]\s*(\d{1,2})\s*[月/.-]\s*(\d{1,2})\s*日?\s*(?:[（(][^）)]{0,14}[）)])?\s*(上午|中午|下午|晚上|晚間|晚间)?\s*(\d{1,2})\s*:\s*(\d{2})\s*(am|pm)?',re.I)
+    for m in pattern.finditer(value):
+        hour = int(m[5]); marker = (m[4] or '') + (m[7] or '').lower()
+        if ('pm' in marker or marker.startswith(('下午','晚上','晚間','晚间'))) and hour < 12:
+            hour += 12
+        if ('am' in marker or marker == '上午') and hour == 12:
+            hour = 0
+        try:
+            found.append(datetime(int(m[1]),int(m[2]),int(m[3]),hour,int(m[6]),tzinfo=TZ).isoformat(timespec='minutes'))
+        except ValueError:
+            continue
+    return sorted(set(found))
+
+def city_for(venue):
+    return next((city for token,city in CITY_VENUES.items() if token in venue), '')
+
+def parse_official(html, source):
+    """Extract a small factual record from a supported official detail template."""
+    root = Document(html).root
+    adapter = source['adapter']; title = source_title = venue = body = ''; starts = []
+    performer=source.get('performer','');kind=source.get('kind','民族管弦乐')
+    if adapter == 'hkco':
+        title_node=root.find(lambda n:n.attrs.get('id')=='ctitle')
+        title = text_of(title_node,tag='h1') if title_node else ''
+        fields = {}
+        for n in root.walk():
+            if n.has('concerts-detail-blk'):
+                fields[text_of(n,'cd-field')] = text_of(n,'cd-detail')
+        date_text = fields.get('日期/時間','')
+        venue = fields.get('地點','')
+        starts = parse_dates(date_text)
+        body = title + ' ' + date_text + ' ' + venue
+        if '重奏' in fields.get('備註','') or '重奏' in fields.get('备注',''):
+            kind='民族室内乐'
+        if '籌款晚會' in title:
+            kind='国乐舞台与跨界'
+        if not city_for(venue):  # This calendar is national, not an overseas-tour feed.
+            return None
+    elif adapter == 'cnto':
+        title = text_of(root,'dabiaoti')
+        source_title=title
+        n = root.find(lambda n:n.has('article')); body = n.text() if n else ''
+        concise=re.search(r'曲目单\s*([^。]{2,90}音乐会)\s*时间[:：]',body)
+        if concise:
+            title=concise[1]
+        venues = [re.sub(r'^演出地点[:：]\s*','',n.text()) for n in root.walk() if n.has('dd')]
+        venues = list(dict.fromkeys(v for v in venues if v))
+        if len(venues) != 1:
+            return None
+        venue = venues[0]
+        # Full explicit schedule after 时间; old biographical dates are excluded.
+        schedules = re.findall(r'时间[:：]\s*(.{1,100})',body)
+        starts = sorted(set(s for value in schedules for s in parse_dates(value)))
+    elif adapter == 'pku':
+        n = root.find(lambda n:'data-activitydate' in n.attrs)
+        if not n:
+            return None
+        title = n.text(); starts = parse_dates(n.attrs['data-activitydate'])
+        summary = text_of(root,'sumBox'); body = summary
+        m = re.search(r'地点[:：]\s*(.*?)(?=\s+(?:校内|校外|票价|购票)|$)',summary)
+        venue = '北京大学百周年纪念讲堂·' + m[1].strip() if m else ''
+        performers=[n.text() for n in root.walk() if n.tag=='p' and re.fullmatch(r'演出[:：]\s*[^。]{2,45}',n.text())]
+        if performers:
+            performer=re.sub(r'^演出[:：]\s*','',performers[0])
+        if not KEYWORDS.search(title):
+            return None
+    elif adapter == 'tco':
+        n = root.find(lambda n:n.has('page-content'))
+        if not n:
+            return None
+        title = text_of(n,'title'); body = text_of(n,'essay')
+        title = re.sub(r'^\d{8}(?:-\d{1,2})?','',title)
+        if re.search(r'少年|青少|市民國樂團|招生|研習',title):
+            return None
+        starts = parse_dates(body.split('票價')[0])
+        m = re.search(r'(臺北[^。]{1,35}(?:廳|院)|台北[^。]{1,35}(?:厅|院))\s*票價',body)
+        venue = m[1] if m else ''
+    elif adapter == 'pinned':
+        body = root.text()
+        # Pinned public posts must keep the exact title/venue/date anchors.
+        if not all(clean(t) in body for t in source['anchors']):
+            return None
+        title, venue = source['title'], source['venue']
+        if source.get('dateSection'):
+            m = re.search(source['dateSection'],body)
+            if not m:
+                return None
+            starts = parse_dates(m[1])
+        else:
+            starts = parse_dates(body)
+    else:
+        raise ValueError('Unknown official adapter: ' + adapter)
+    if not title or not venue or not starts or not city_for(venue) or re.search(r'取消|延期|暫停|暂停|改期',title):
+        return None
+    if len(title)>200 or len(venue)>100 or len(starts)>30:
+        raise ValueError('Unexpected record dimensions; review the official template')
+    return {'title':title, 'sourceTitle':source_title or title, 'venue':venue, 'city':city_for(venue), 'starts':starts,
+            'performer':performer, 'kind':kind,
+            'evidence':clean((' / '.join(starts)) + ' · ' + venue)[:700]}
+
+def discover(html, source):
+    """One listing page only, exact configured paths, capped detail reads."""
+    root = Document(html).root; result = []
+    for n in root.walk():
+        if n.tag != 'a' or not n.attrs.get('href'):
+            continue
+        url = urljoin(source['url'],n.attrs['href']).split('#')[0]
+        if urlparse(url).hostname != urlparse(source['url']).hostname:
+            continue
+        if not re.search(source['detailPattern'],url):
+            continue
+        label = n.text()
+        if source['adapter']=='pku':
+            # On this template the booking button has no title; its parent listing
+            # container is parsed separately below instead of scanning the body.
+            continue
+        if source['adapter']=='tco' and (not KEYWORDS.search(label) or re.search(r'少年|青少|市民|招生',label)):
+            continue
+        if url not in result:
+            result.append(url)
+    if source['adapter']=='pku':
+        for n in root.walk():
+            if n.has('infoBox') and KEYWORDS.search(text_of(n,'title')):
+                a=n.find(lambda x:x.tag=='a' and bool(x.attrs.get('href')))
+                if a:
+                    url=urljoin(source['url'],a.attrs['href'])
+                    if re.search(source['detailPattern'],url) and url not in result:
+                        result.append(url)
+    return result[:source.get('maxDetails',8)]
+
+class CalendarRedirects(HTTPRedirectHandler):
+    def __init__(self, host):
+        self.host=host
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        p=urlparse(newurl)
+        if p.scheme!='https' or p.hostname!=self.host or p.username or p.password:
+            raise ValueError('Redirect outside the configured official host')
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+
+class OfficialFetcher:
+    def __init__(self):
+        self.robots={}; self.last_request={}; self.cache={}; self.requests=0
+    def _get(self,url,host):
+        if self.requests>=80:
+            raise ValueError('Request budget reached')
+        wait=1.1-(time.monotonic()-self.last_request.get(host,0))
+        if wait>0:
+            time.sleep(wait)
+        self.requests+=1; self.last_request[host]=time.monotonic()
+        with build_opener(CalendarRedirects(host)).open(Request(url,headers={'User-Agent':UA,'Accept':'text/html,text/plain;q=0.9'}),timeout=15) as response:
+            raw=response.read(2_000_001)
+            if len(raw)>2_000_000:
+                raise ValueError('Official response exceeds 2 MB budget')
+            kind=response.headers.get_content_type()
+            if kind not in ('text/html','text/plain','application/xhtml+xml'):
+                raise ValueError('Unexpected official response type: '+kind)
+            encoding=response.headers.get_content_charset() or 'utf-8'
+            return raw.decode(encoding,errors='replace'),sha256(raw).hexdigest()
+    def get(self,url):
+        if url in self.cache:
+            return self.cache[url]
+        p=urlparse(url); host=p.hostname
+        if p.scheme!='https' or not host or p.username or p.password:
+            raise ValueError('Only configured public HTTPS sources are permitted')
+        if host not in self.robots:
+            robots_url=f'https://{host}/robots.txt'
+            try:
+                body,_=self._get(robots_url,host)
+                rp=RobotFileParser();rp.parse(body.splitlines())
+            except HTTPError as e:
+                if e.code not in (404,410):
+                    raise ValueError(f'Cannot confirm robots policy ({e.code}); deferred') from e
+                rp=RobotFileParser();rp.parse([])
+            self.robots[host]=rp
+        rp=self.robots[host]
+        if not rp.can_fetch(AGENT,url):
+            raise ValueError('robots.txt does not permit this fetch')
+        delay=rp.crawl_delay(AGENT) or rp.crawl_delay('*') or 1
+        if delay>10:
+            raise ValueError('robots crawl delay exceeds this small job budget; manual review')
+        wait=delay-(time.monotonic()-self.last_request.get(host,0))
+        if wait>0:
+            time.sleep(wait)
+        result=self._get(url,host);self.cache[url]=result;return result
+
+def record_id(url):
+    return 'event-'+sha256(url.encode()).hexdigest()[:14]
+
+def update_records(previous, sources, fetch, now):
+    """Keep last good facts on errors; never promote a failed read to fresh."""
+    old={r['sourceUrl']:r.copy() for r in previous.get('events',[])}
+    records=dict(old); report=[]; checked_urls=set()
+    for source in sources:
+        source_report={'id':source['id'],'url':source['url'],'mode':source['mode'],'checkedAt':now,'eventsVerified':0,'errors':[]}
+        if source['mode']=='manual':
+            source_report['state']='manual-only';report.append(source_report);continue
+        try:
+            html,_=fetch(source['url'])
+            urls=discover(html,source) if source['mode']=='discover' else [source['url']]
+            # Recheck earlier retained detail URLs even if they leave the first page.
+            urls+= [r['sourceUrl'] for r in old.values() if r['sourceId']==source['id'] and r['sourceUrl'] not in urls and any(s[:10]>=now[:10] for s in r['starts'])]
+            source_report['detailCount']=len(urls)
+            for url in urls[:source.get('maxDetails',8)+8]:
+                if url in checked_urls:
+                    continue
+                checked_urls.add(url)
+                try:
+                    html,digest=fetch(url)
+                    parsed=parse_official(html,source)
+                    if not parsed:
+                        raise ValueError('No unambiguous title, full start date/time, domestic venue record; needs review')
+                    if url not in old and not any(s[:10]>=now[:10] for s in parsed['starts']):
+                        continue
+                    if url not in old and all(s[:10]>(datetime.fromisoformat(now)+timedelta(days=180)).date().isoformat() for s in parsed['starts']):
+                        continue
+                    before=old.get(url,{})
+                    item={**parsed,'id':before.get('id',record_id(url)),'sourceId':source['id'],'sourceName':source['name'],'sourceUrl':url,
+                          'firstVerifiedAt':before.get('firstVerifiedAt',now),'verifiedAt':now,'lastAttemptAt':now,
+                          'verificationMethod':'official-page-parser','sourceSha256':digest,'reviewState':'source-verified'}
+                    # Curated summaries can become inaccurate after a schedule or
+                    # title change. Only retain them while these source facts agree.
+                    if before.get('summary') and all(before.get(k)==item.get(k) for k in ('title','venue','starts')):
+                        item['summary']=before['summary']
+                    records[url]=item;source_report['eventsVerified']+=1
+                except Exception as e:
+                    source_report['errors'].append({'url':url,'reason':str(e)[:250]})
+                    if url in records:
+                        records[url]['lastAttemptAt']=now
+                        records[url]['reviewState']='needs-review'
+            source_report['state']='ok' if source_report['eventsVerified'] else 'no-verified-upcoming-record'
+        except Exception as e:
+            source_report['state']='unavailable';source_report['errors'].append({'url':source['url'],'reason':str(e)[:250]})
+            for r in records.values():
+                if r['sourceId']==source['id']:
+                    r['lastAttemptAt']=now;r['reviewState']='needs-review'
+        report.append(source_report)
+    # Archive old records in data, while generated pages/exports show future dates.
+    result={**previous,'schemaVersion':1,'lastRefreshAttemptAt':now,'events':sorted(records.values(),key=lambda r:(r['starts'][0],r['city'],r['id'])),'sources':report}
+    return result
+
+def validate(data, sources):
+    descriptors={s['id']:s for s in sources};seen=set()
+    for row in data['events']:
+        assert row['id'] not in seen,'duplicate event ID';seen.add(row['id'])
+        assert row['sourceId'] in descriptors,'unknown source'
+        source=descriptors[row['sourceId']]
+        assert urlparse(row['sourceUrl']).hostname==urlparse(source['url']).hostname,'source host mismatch'
+        assert (re.search(source['detailPattern'],row['sourceUrl']) if source['mode']=='discover' else row['sourceUrl']==source['url']),'source path outside the configured official scope'
+        assert row['sourceUrl'].startswith('https://')
+        assert row['reviewState'] in ('source-verified','needs-review')
+        assert row['title'] and row['venue'] and row['city'] and row['starts']
+        assert len(row['starts'])==len(set(row['starts']))
+        assert re.fullmatch(r'[0-9a-f]{64}',row['sourceSha256']) or row['verificationMethod']=='official-page-manual'
+        datetime.fromisoformat(row['verifiedAt'])
+        for start in row['starts']:
+            assert datetime.fromisoformat(start).utcoffset()==timedelta(hours=8)
+
+def ical_escape(value):
+    return value.replace('\\','\\\\').replace('\n','\\n').replace(';','\\;').replace(',','\\,')
+
+def fold_ical(line):
+    chunks=[];current=''
+    for char in line:
+        if len((current+char).encode('utf-8'))>75:
+            chunks.append(current);current=' '+char
+        else:
+            current+=char
+    chunks.append(current);return '\r\n'.join(chunks)
+
+def ical(events, as_of, selected=None):
+    lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Guoyue//Official Performance Calendar//ZH','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:国乐演出日历','X-WR-TIMEZONE:Asia/Shanghai']
+    for item in events:
+        if item['reviewState']!='source-verified':
+            continue
+        for start in item['starts']:
+            if start[:10]<as_of or (selected is not None and (item['id'],start) not in selected):
+                continue
+            stamp=datetime.fromisoformat(item['verifiedAt']).astimezone(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+            utc=datetime.fromisoformat(start).astimezone(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+            uid=item['id']+'-'+re.sub(r'\D','',start[:16])+'@taitai2025.github.io'
+            desc='官方信息最后核验：'+item['verifiedAt'][:10]+'。仅记录开场时间，结束时间未填。以主办方最新通知为准。\n'+item['sourceName']+'：'+item['sourceUrl']
+            lines+=['BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+stamp,'DTSTART:'+utc,'SUMMARY:'+ical_escape(item['title']),'LOCATION:'+ical_escape(item['city']+' · '+item['venue']),'DESCRIPTION:'+ical_escape(desc),'URL:'+item['sourceUrl'],'END:VEVENT']
+    return '\r\n'.join(fold_ical(x) for x in [*lines,'END:VCALENDAR'])+'\r\n'
+
+def build(api, as_of=None):
+    data=read_json(AREA/'data.json');sources=read_json(AREA/'sources.json')['sources'];validate(data,sources)
+    # Committed snapshots must rebuild byte-for-byte on a different day. Only a
+    # successful refresh job changes the snapshot clock; JS uses actual local time.
+    as_of=as_of or data['lastRefreshAttemptAt'][:10]
+    date.fromisoformat(as_of)
+    visible=[r for r in data['events'] if any(t[:10]>=as_of for t in r['starts'])]
+    cities=sorted(set(r['city'] for r in visible));count=sum(sum(t[:10]>=as_of for t in r['starts']) for r in visible)
+    e=lambda x:escape(str(x),quote=True)
+    intro=api.hero('去现场听中国声音','全国国乐演出日历','从官方乐团、场馆与主办方的公开公告中，精选民族管弦乐、国乐名家与跨界舞台。按城市和日期，安排下一次现场聆听。',
+        '<div class="hero-actions"><a class="button primary" href="#calendar">查演出</a><a class="button" href="calendar.ics" download>下载全部 iCal</a><a class="button" href="#sources">查看来源与周更</a></div>')
+    intro+=f'<section class="shell"><div class="calendar-overview"><p><strong>{len(visible)} 台演出 · {count} 场 · {len(cities)} 个城市</strong><br>本次快照收录：{e("、".join(cities) or "等待官方公告")}。这是精选目录，持续补充全国各地场次。</p><p class="meta">最后一次更新尝试：<time datetime="{e(data.get("lastRefreshAttemptAt",""))}">{e(data.get("lastRefreshAttemptAt","")[:10])}</time>。逐条核验日期见卡片；读取失败会保留上次核验日期。</p></div><p class="callout">演出时间均为当地时间（UTC+8）。票价、余票、入场及变更请以官方页面为准；本站只整理观演信息，不代售门票。</p></section>'
+    filters='<form hidden id="event-filters" class="calendar-filters" aria-label="筛选演出"><label>关键词<input name="q" type="search" placeholder="演出、乐团、场馆或乐器" maxlength="120"></label><label>城市<select name="city"><option value="">全国 · 全部城市</option>'+''.join(f'<option>{e(c)}</option>' for c in cities)+'</select></label><label>时间<select name="period"><option value="upcoming">即将上演</option><option value="7">未来 7 天</option><option value="30">未来 30 天</option><option value="month">本月</option><option value="next">下月</option><option value="custom">自选日期</option></select></label><label>从<input name="from" type="date"></label><label>至<input name="to" type="date"></label><label>形式<select name="kind"><option value="">全部形式</option>'+''.join(f'<option>{e(k)}</option>' for k in sorted(set(r['kind'] for r in visible)))+'</select></label><label>核验<select name="freshness"><option value="">全部记录</option><option value="fresh">14 天内已核验</option><option value="review">需再次核对</option></select></label><div class="calendar-filter-actions"><button type="reset" class="button">清除筛选</button><button type="button" class="button" id="export-filtered">导出筛选结果 iCal</button></div></form>'
+    cards=[]
+    for r in visible:
+        starts=[s for s in r['starts'] if s[:10]>=as_of];first=starts[0]
+        stale=(date.fromisoformat(as_of)-date.fromisoformat(r['verifiedAt'][:10])).days>14
+        label='待再次核对' if stale or r['reviewState']=='needs-review' else '官方来源已核验'
+        sessions=''.join(f'<li><time datetime="{e(s)}">{e(s[:10])} · {e(s[11:16])}</time></li>' for s in starts)
+        attrs=f'data-event="{e(r["id"])}" data-city="{e(r["city"])}" data-kind="{e(r["kind"])}" data-verified="{e(r["verifiedAt"][:10])}" data-review="{e(r["reviewState"])}" data-starts="{e(json.dumps(starts))}" data-search="{e(" ".join([r["title"],r["city"],r["venue"],r["performer"],r["kind"]]))}"'
+        stamp=f'<div class="calendar-date"><span>{e(first[5:7])}月</span><strong>{e(first[8:10])}</strong><small>{e(r["city"])}</small></div>'
+        details=f'<p class="meta">{e(r["venue"])}</p>'+(f'<p>{e(r["performer"])}</p>' if r['performer'] else '')+(f'<p>{e(r["summary"])}</p>' if r.get('summary') else '')
+        schedule=f'<ul class="calendar-sessions">{sessions}</ul>' if len(starts)<3 else f'<details><summary>查看 {len(starts)} 个场次</summary><ul class="calendar-sessions">{sessions}</ul></details>'
+        export_link=f'<a class="button" href="ics/{e(r["id"])}.ics" download>加入日历</a>' if r['reviewState']=='source-verified' else '<span class="meta">时间待复核，暂不导出</span>'
+        cards.append(f'<article class="calendar-card" {attrs}>{stamp}<div class="calendar-card-body"><div class="tags"><span class="pill">{e(r["kind"])}</span><span class="pill calendar-check">{label}</span></div><h2><a href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{e(r["title"])}</a></h2>{details}{schedule}<p class="meta">{e(r["sourceName"])} · 核验 {e(r["verifiedAt"][:10])}</p><div class="actions"><a class="button" href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">查看官方详情 <span aria-hidden="true">↗</span></a>{export_link}</div></div></article>')
+    body=intro+f'<section class="shell" id="calendar"><h2 class="calendar-heading">近期现场</h2>{filters}<p id="event-status" role="status" aria-live="polite">共 {len(visible)} 台演出，{count} 场。</p><div id="event-list" class="calendar-list">'+''.join(cards)+'</div><p id="event-empty" class="callout" hidden>这个范围暂未收录场次。试试其他日期，或推荐一条官方演出线索。</p><noscript><p class="callout">当前展示已生成页面中的场次。启用 JavaScript 可按城市、日期筛选并自动隐藏过期日期；也可直接查看各卡片的官方链接。</p></noscript></section>'
+    rows=[]
+    attempts={r['id']:r for r in data.get('sources',[])}
+    for s in sources:
+        run=attempts.get(s['id'],{});state=run.get('state','not-run')
+        mode={'discover':'每周读取官方列表与详情','verify':'每周复核已收录官方页','manual':'人工核验公开官方公告'}[s['mode']]
+        status={'ok':'本次取得可核验场次','manual-only':'人工补充','no-verified-upcoming-record':'本次未取得明确的未来场次','unavailable':'本次未能读取；保留旧核验日期','not-run':'尚未运行'}.get(state,state)
+        rows.append(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["name"])}</a><span>{mode} · {status}</span></li>')
+    body+='<section class="shell" id="sources"><h2>从哪里来，怎样更新</h2><p>只收录有明确日期、时间、场馆和官方出处的公告。优先大型专业民族乐团、院校国乐专场及国乐名家演出；跨界节目单独标明。每周一北京时间 09:20 尝试读取下列来源，新场次与变更进入审核后发布。站点未标示完整覆盖全国所有场次。</p><ul class="calendar-sources">'+''.join(rows)+'</ul><p>14 天未成功复核的条目会提示再次核对；原站无法读取、抓取规则不允许或时间含糊时，不会刷新核验日期。页面筛选会自动隐藏已过期的场次。iCal 文件只记录已核验条目的开场时间，未知结束时间不推算；下载文件是一次性副本，不会自动同步后续变更。</p><p class="meta">来源页面的文字、海报和演出录像归相关权利人所有。本站仅整理事实性演出元数据、提供官方链接，不转载海报或整篇介绍。</p></section>'
+    body+='<section class="shell" id="submit"><h2>推荐一场值得听的国乐现场</h2><p>提供官方演出链接、城市、场馆及开演时间即可。收到线索后，会对照主办方或场馆公告核实。</p><p class="actions"><a class="button primary" href="/scores/community/share/?type=event#share-draft">推荐演出线索</a></p></section>'
+    # The shared output helper keeps canonical/navigation/sitemap consistent.
+    api.output(ROUTE,'全国国乐演出日历','按城市、日期查找有官方来源的民族管弦乐、国乐名家与跨界演出，查看核验日期并下载 iCal。',body,active=ROUTE,script='/scores/events/calendar.js',styles=('/scores/events/calendar.css',))
+    AREA.mkdir(parents=True,exist_ok=True)
+    (AREA/'calendar.ics').write_bytes(ical(visible,as_of).encode('utf-8'))
+    (AREA/'ics').mkdir(exist_ok=True)
+    expected={f'{r["id"]}.ics' for r in visible}
+    # Only remove obsolete generated ICS in the exact calendar directory; never
+    # recursively remove directories or touch unrelated authored files.
+    for old in (AREA/'ics').glob('event-*.ics'):
+        if old.name not in expected:
+            old.unlink()
+    for r in visible:
+        (AREA/'ics'/f'{r["id"]}.ics').write_bytes(ical([r],as_of).encode('utf-8'))
+    # Safe JSON is a public metadata download and supports client-side export.
+    write_json(AREA/'calendar.json',{'schemaVersion':1,'asOf':as_of,'lastRefreshAttemptAt':data.get('lastRefreshAttemptAt'),'events':visible})
+    return [ROUTE]
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--refresh',action='store_true',help='Opt in to reading configured public official sources')
+    parser.add_argument('--build',action='store_true',help='Build the calendar page with the shared site output helper')
+    parser.add_argument('--report',type=Path)
+    args=parser.parse_args()
+    sources=read_json(AREA/'sources.json')['sources'];data=read_json(AREA/'data.json')
+    if args.refresh:
+        now=datetime.now(TZ).isoformat(timespec='seconds')
+        fetcher=OfficialFetcher();data=update_records(data,sources,fetcher.get,now);validate(data,sources);write_json(AREA/'data.json',data)
+        if args.report:
+            write_json(args.report,{'attemptedAt':now,'httpRequests':fetcher.requests,'sources':data['sources'],'totalEvents':len(data['events'])})
+        print(f'Official refresh: {len(data["events"])} retained productions; {fetcher.requests} bounded HTTP reads. See per-source report.')
+    if args.build:
+        sys.path.insert(0,str(ROOT/'scripts'))
+        spec=importlib.util.spec_from_file_location('score_site',ROOT/'scripts/build-score-site.py')
+        api=importlib.util.module_from_spec(spec);spec.loader.exec_module(api)
+        build(api)
+    if not args.refresh and not args.build:
+        validate(data,sources);print(f'Calendar data valid: {len(data["events"])} productions (offline; no verification dates changed).')
+
+if __name__=='__main__':
+    main()

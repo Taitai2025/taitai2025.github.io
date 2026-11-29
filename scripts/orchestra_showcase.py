@@ -113,6 +113,14 @@ def load_data(path=DATA, *, check_assets=True):
             if photo['sourceUrl'] == '#sources':
                 require(entry.get('sources', {}).get('submission'), f'{slug}: submitted image needs provenance')
         require(len({photo['src'] for photo in entry['gallery']}) == len(entry['gallery']), f'{slug}: duplicate gallery image')
+        sequence = entry.get('heroSequence', [entry['hero']['src']])
+        photo_sources = {photo['src'] for photo in [entry['hero'], entry['cover'], *entry['gallery']]}
+        require(isinstance(sequence, list) and 1 <= len(sequence) <= 4 and len(set(sequence)) == len(sequence), f'{slug}: invalid hero photo sequence')
+        require(all(src in photo_sources for src in sequence) and sequence[0] == entry['hero']['src'], f'{slug}: hero sequence must use documented photos and start with the hero')
+        for photo in [entry['hero'], entry['cover'], *entry['gallery']]:
+            require(photo.get('fit', 'cover') in {'cover', 'contain'}, f'{slug}: invalid photo fit')
+            if photo.get('objectPosition'):
+                require(bool(re.fullmatch(r'(?:100|[0-9]{1,2})% (?:100|[0-9]{1,2})%', photo['objectPosition'])), f'{slug}: invalid photo focal position')
         urls = set()
         for video in entry.get('videos', []):
             checked_url(video['url'])
@@ -171,7 +179,39 @@ def link(url, label, cls='', *, external=False):
 
 def photo_html(photo, *, eager=False, extra_class=''):
     load = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
-    return f'<img class="{e(extra_class)}" src="{e(photo["src"])}" width="{photo["width"]}" height="{photo["height"]}" alt="{e(photo["alt"])}" {load} decoding="async">'
+    presentation = []
+    if photo.get('objectPosition'):
+        presentation.append('--orch-photo-position:' + photo['objectPosition'])
+    if photo.get('fit'):
+        presentation.append('--orch-photo-fit:' + photo['fit'])
+    position = f' style="{e(";".join(presentation))}"' if presentation else ''
+    return f'<img class="{e(extra_class)}" src="{e(photo["src"])}" width="{photo["width"]}" height="{photo["height"]}" alt="{e(photo["alt"])}"{position} {load} decoding="async">'
+
+
+def hero_photos(item):
+    photos = {photo['src']: photo for photo in [*item['gallery'], item['cover'], item['hero']]}
+    return [photos[src] for src in item.get('heroSequence', [item['hero']['src']])]
+
+
+def photo_story_html(selections, *, identifier, label, extra_class=''):
+    """A static first photograph, enhanced into a slow, fully controlled dissolve.
+
+    Each selection retains the original caption/date/source. Further photos are
+    already available in each orchestra's ordinary gallery without JavaScript.
+    """
+    frames = []
+    count = len(selections)
+    for index, (item, photo) in enumerate(selections):
+        route = DIRECTORY + item['slug'] + '/'
+        source = route + '#sources' if photo['sourceUrl'] == '#sources' else photo['sourceUrl']
+        hidden = '' if index == 0 else ' hidden aria-hidden="true" inert'
+        frames.append(f'''<figure class="orchestra-feature-frame{' is-current' if index == 0 else ''}" data-photo-frame role="group" aria-roledescription="幻灯片" aria-label="第 {index + 1} 张，共 {count} 张"{hidden}>
+        {photo_html(photo, eager=index == 0)}<figcaption><div><span class="orchestra-feature-owner">{link(route, item['shortName'])}</span><span class="orchestra-feature-caption" data-photo-caption>{e(photo['caption'])}</span><span class="orchestra-feature-date">{e(photo['dateLabel'])}</span></div>{link(source, photo.get('sourceLabel', '图像出处'), 'orchestra-feature-source')}</figcaption></figure>''')
+    return f'''<div class="orchestra-photo-story {e(extra_class)}" data-photo-story data-photo-interval="10000" role="region" aria-roledescription="图片轮播" aria-label="{e(label)}">
+    <p class="sr-only" id="{identifier}-help">照片缓慢淡入切换。可暂停或手动选择；键盘聚焦图片区域后可按左右方向键、Home、End。键盘操作后自动切换暂停；减少动态效果时仅手动切换。</p>
+    <div class="orchestra-photo-stack" id="{identifier}" data-photo-stack tabindex="0" aria-describedby="{identifier}-help">{''.join(frames)}</div>
+    <div class="orchestra-photo-controls" data-photo-controls hidden><button type="button" data-photo-toggle aria-controls="{identifier}">暂停自动切换</button><div class="orchestra-photo-nav"><button type="button" data-photo-prev aria-controls="{identifier}" aria-label="上一张照片">←</button><span class="orchestra-photo-count" data-photo-count aria-live="off">1 / {count}</span><button type="button" data-photo-next aria-controls="{identifier}" aria-label="下一张照片">→</button></div></div>
+    <p class="sr-only" data-photo-announcement role="status" aria-live="polite" aria-atomic="true"></p></div>'''
 
 
 def external_button(url, text, *, primary=False):
@@ -228,7 +268,6 @@ def contribution_panel(*, compact=False):
 
 
 def directory_body(entries):
-    featured = entries[0]
     total = len(entries)
     countries = sorted({(item['countryCode'], item['country']) for item in entries})
     options = ''.join(f'<option value="{e(code)}">{e(name)}</option>' for code, name in countries)
@@ -246,7 +285,7 @@ def directory_body(entries):
     <section class="orchestra-directory-hero"><div class="shell orchestra-directory-intro"><div>
     {breadcrumbs([('高校乐团风采', '')])}<p class="eyebrow">UNIVERSITY CHINESE ORCHESTRAS</p><h1>高校乐团风采</h1><p class="orchestra-hero-line">在世界的校园里，<br>听见中国乐器。</p><p class="orchestra-lede">走进一支乐团，听它的舞台，也看它的日常。这里收集高校民族乐团的故事、实景照片与音乐会回看，让校园里的热爱彼此相见。</p>
     <div class="actions"><a href="#orchestra-list" class="button primary">探索已收录乐团 <span aria-hidden="true">↓</span></a><a href="#contribute" class="orchestra-inline-link">分享你们的乐团</a></div><p class="orchestra-collection-note">面向全球高校持续征集 · 当前收录 {total} 支乐团</p></div>
-    <figure class="orchestra-directory-photo">{photo_html(featured['cover'], eager=True)}<figcaption><span>{e(featured['cover']['caption'])}</span><span>{e(featured['shortName'])} · {e(featured['city'])}</span></figcaption></figure></div></section>
+    {photo_story_html([(item, item['cover']) for item in entries], identifier='directory-photographs', label='高校乐团舞台精选', extra_class='orchestra-directory-photo')}</div></section>
     <section class="shell orchestra-section" id="orchestra-list" aria-labelledby="orchestra-list-title" data-showcase-filter data-query-key="q" data-facet-key="country" data-unit="支乐团">
     <div class="orchestra-section-heading"><div><p class="eyebrow">从真实的校园故事开始</p><h2 id="orchestra-list-title">遇见一支乐团</h2></div><p>每一份介绍都有可追溯的出处。<br>从一座校园走向另一座校园，留下各自的声音。</p></div>
     <form class="orchestra-filter" hidden data-showcase-form role="search" aria-label="筛选高校乐团"><label class="orchestra-search">搜索乐团或学校<input type="search" maxlength="180" name="q" data-showcase-search placeholder="乐团、学校、简称或城市"></label><label>国家或地区<select name="country" data-showcase-select><option value="">全部已收录地区</option>{options}</select></label><button type="reset" class="button">清除筛选</button></form>
@@ -390,7 +429,7 @@ def detail_body(item):
     <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs([('高校乐团风采', DIRECTORY), (item['shortName'], '')])}
     <div class="orchestra-detail-title"><div><p class="eyebrow">{e(item['country'])} · {e(item['province'])} · {e(item['city'])}</p><h1>{display_name}</h1>{english}</div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(item['shortName'])}"><span>{e(item['shortName'])}</span><p>{e(monogram_note)}</p></div></div>
     <p class="orchestra-detail-lede">{e(item.get('heroLine', '从一次合奏，到一段共同的大学时光。'))}</p><div class="actions"><a class="button orchestra-hero-button" href="#performances">听一场音乐会 <span aria-hidden="true">↓</span></a>{official_button}</div>
-    <figure class="orchestra-hero-photo">{photo_html(item['hero'], eager=True)}<figcaption><span>{e(item['hero']['caption'])}</span><span>{e(item['hero']['dateLabel'])}</span></figcaption></figure></div></section>
+    {photo_story_html([(item, photo) for photo in hero_photos(item)], identifier=item['slug'] + '-hero-photographs', label=item['shortName'] + ' 舞台与日常精选', extra_class='orchestra-hero-photo')}</div></section>
     <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{'<a href="#history">历年专场</a><a href="#activities">活动档案</a><a href="#programmes">曲目记录</a><a href="#albums">活动相册</a>' if archive else ''}{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">影像记录</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
     <section class="shell orchestra-section" id="story" aria-labelledby="story-title"><div class="orchestra-story-grid"><article class="orchestra-story-copy"><p class="eyebrow">认识 {e(item['shortName'])}</p><h2 id="story-title">因为国乐，<br>我们在这里相遇。</h2>{story}<p class="orchestra-story-source">{link('#sources', '查看介绍与照片的资料出处', 'orchestra-inline-link')}</p><ul class="orchestra-voices" style="--voice-count:{len(item['sections'])}" aria-label="乐团声部">{sections}</ul></article><aside class="orchestra-history" aria-labelledby="history-title"><p class="eyebrow">一些留下来的时刻</p><h2 id="history-title">{e(history_title)}</h2><ol>{''.join(timeline)}</ol></aside></div>
     <div class="orchestra-life-grid">{life}</div></section>

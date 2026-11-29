@@ -6,6 +6,9 @@ on:
       - 'scores/**'
       - 'scripts/*score*'
       - 'scripts/*orchestra*'
+      - 'scripts/*campus*'
+      - 'scripts/*performance-calendar*'
+      - 'scripts/performance_calendar.py'
       - 'assets/images/music/**'
       - 'assets/documents/honors/nmou-archive-source-excerpts-20261129.pdf'
       - 'scripts/score_experience.py'
@@ -17,6 +20,8 @@ on:
       - 'index.html'
       - 'robots.txt'
       - 'sitemap.xml'
+      - '.github/DISCUSSION_TEMPLATE/**'
+      - '.github/workflows/performance-calendar.yml'
       - '.github/workflows/score-validation.yml'
   push:
     branches: [main]
@@ -24,6 +29,9 @@ on:
       - 'scores/**'
       - 'scripts/*score*'
       - 'scripts/*orchestra*'
+      - 'scripts/*campus*'
+      - 'scripts/*performance-calendar*'
+      - 'scripts/performance_calendar.py'
       - 'assets/images/music/**'
       - 'assets/documents/honors/nmou-archive-source-excerpts-20261129.pdf'
       - 'scripts/score_experience.py'
@@ -35,6 +43,8 @@ on:
       - 'index.html'
       - 'robots.txt'
       - 'sitemap.xml'
+      - '.github/DISCUSSION_TEMPLATE/**'
+      - '.github/workflows/performance-calendar.yml'
       - '.github/workflows/score-validation.yml'
   workflow_dispatch:
 
@@ -89,3 +99,7 @@ jobs:
         run: npm install --ignore-scripts --no-audit --no-fund
       - name: Check orchestra archives and interactions
         run: npm run check:scores:orchestras
+      - name: Check community and repertoire interactions
+        run: npm run check:scores:community
+      - name: Check calendar extraction and iCal export
+        run: python3 scripts/test-performance-calendar.py
