@@ -138,3 +138,33 @@ test('native nav closes with Escape and restores focus without remote calls',()=
     assert.equal(menu.open,false);assert.equal(d.activeElement,menu.querySelector('summary'));
   }finally{dom.window.close();}
 });
+test('campus concert filters expose one ensemble calendar and keep past announcements available',()=>{
+  const dom=page('/scores/campus-events/');
+  try {
+    const w=dom.window,d=w.document;
+    const calendar='/scores/campus-events/ics/ubc-chinese-music-ensemble.ics';
+    w.history.replaceState({},'', '?orchestra=ubc-chinese-music-ensemble');
+    const DateConstructor=w.Date;
+    w.Date=class extends DateConstructor {
+      constructor(...args){super(...(args.length ? args : ['2026-11-30T08:00:00Z']));}
+    };
+    const form=d.querySelector('[data-campus-filter]');
+    assert.ok(form.hidden);
+    assert.ok(d.querySelector('#campus-archive a[href*=ubc-chinese-music-ensemble]'));
+    w.eval(fs.readFileSync(path.join(root,'scores/campus-events/campus-events.js'),'utf8'));
+    const visible=()=>[...d.querySelectorAll('[data-campus-event]:not([hidden])')].map(card=>card.querySelector('h3').textContent);
+    assert.match(visible()[0],/2027 春季音乐会/);
+    assert.equal(visible().length,1);
+    assert.equal(d.querySelector('[data-campus-download]').href,origin+calendar);
+    assert.equal(d.querySelector('[data-campus-subscribe]').href,'webcal://taitai2025.github.io'+calendar);
+    assert.match(fs.readFileSync(path.join(root,calendar),'utf8'),/DTSTART:20270406T190000Z/);
+    form.elements.namedItem('archive').checked=true;
+    form.elements.namedItem('archive').dispatchEvent(new w.Event('change',{bubbles:true}));
+    assert.equal(w.location.search,'?orchestra=ubc-chinese-music-ensemble&archive=1');
+    assert.ok(visible().some(title=>title.includes('2026 春季音乐会')));
+    form.elements.namedItem('orchestra').value='oxford-chinese-orchestra';
+    form.elements.namedItem('orchestra').dispatchEvent(new w.Event('change',{bubbles:true}));
+    assert.equal(visible().length,0);
+    assert.match(d.querySelector('[data-campus-status]').textContent,/暂无/);
+  } finally { dom.window.close(); }
+});

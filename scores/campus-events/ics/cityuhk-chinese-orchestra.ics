@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:香港城市大學中樂團 · CityUHK Chinese Orchestra
+BEGIN:VEVENT
+UID:cityuhk-chinese-orchestra-2024-c-power@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20241116T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《國樂新世代》· 四校聯合音樂會
+LOCATION:香港 · 香港城市大学黄翔罗许月伉俪讲堂
+DESCRIPTION:演出信息以原公告为准。\n乐团：香港城市大學
+ 中樂團 · CityUHK Chinese Orchestra\n原公告：https://www.cityu.edu.
+ hk/ctspc/af24chinesemusic.shtml\n乐团档案：https://taitai2025.github.
+ io/scores/orchestras/cityuhk-chinese-orchestra/#cityuhk-chinese-orchestra-
+ 2024-c-power
+URL:https://taitai2025.github.io/scores/orchestras/cityuhk-chinese-orchestr
+ a/#cityuhk-chinese-orchestra-2024-c-power
+END:VEVENT
+BEGIN:VEVENT
+UID:cityuhk-chinese-orchestra-2025-cantonese-opera@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20251106T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《粵樂傳新》· 城大學生藝術節
+LOCATION:香港 · 香港城市大学黄翔罗许月伉俪讲堂
+DESCRIPTION:演出信息以原公告为准。\n乐团：香港城市大學
+ 中樂團 · CityUHK Chinese Orchestra\n原公告：https://www.cityu.edu.
+ hk/ctspc/af25chinesemusic.shtml\n乐团档案：https://taitai2025.github.
+ io/scores/orchestras/cityuhk-chinese-orchestra/#cityuhk-chinese-orchestra-
+ 2025-cantonese-opera
+URL:https://taitai2025.github.io/scores/orchestras/cityuhk-chinese-orchestr
+ a/#cityuhk-chinese-orchestra-2025-cantonese-opera
+END:VEVENT
+BEGIN:VEVENT
+UID:cityuhk-chinese-orchestra-2026-bravery-with-elegance@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART:20261121T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《劍膽琴心》· 城大學生藝術節
+LOCATION:香港 · 香港城市大学赛马会健康一体化大楼四楼
+ 演奏厅
+DESCRIPTION:演出信息以原公告为准。\n乐团：香港城市大學
+ 中樂團 · CityUHK Chinese Orchestra\n原公告：https://www.cityu.edu.
+ hk/ctspc/af26chinesemusic.shtml\n乐团档案：https://taitai2025.github.
+ io/scores/orchestras/cityuhk-chinese-orchestra/#cityuhk-chinese-orchestra-
+ 2026-bravery-with-elegance
+URL:https://taitai2025.github.io/scores/orchestras/cityuhk-chinese-orchestr
+ a/#cityuhk-chinese-orchestra-2026-bravery-with-elegance
+END:VEVENT
+END:VCALENDAR

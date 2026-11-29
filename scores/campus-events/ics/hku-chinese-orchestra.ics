@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:香港大學文化聯會中樂團 · HKU Chinese Orchestra
+BEGIN:VEVENT
+UID:hku-chinese-orchestra-2026-night-ferry@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20261107T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《夜航船》· 香港大学中乐团秋季音乐会
+LOCATION:香港 · 香港大学庄月明文化中心 303 剧场
+DESCRIPTION:演出信息以原公告为准。\n节目：春到湘江、云
+ 之南、知否知否、红丝绒\n乐团：香港大學文化聯會中樂
+ 團 · HKU Chinese Orchestra\n原公告：https://www.art-mate.net/doc/101
+ 505\n乐团档案：https://taitai2025.github.io/scores/orchestras/hku-chi
+ nese-orchestra/#hku-chinese-orchestra-2026-night-ferry
+URL:https://taitai2025.github.io/scores/orchestras/hku-chinese-orchestra/#h
+ ku-chinese-orchestra-2026-night-ferry
+END:VEVENT
+END:VCALENDAR

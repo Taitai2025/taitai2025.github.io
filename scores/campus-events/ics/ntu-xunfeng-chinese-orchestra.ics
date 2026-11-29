@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:台大薰風國樂團 · NTU Chinese Orchestra
+BEGIN:VEVENT
+UID:ntu-xunfeng-chinese-orchestra-2025-journey-kaohsiung@taitai2025.github.
+ io
+DTSTAMP:20261130T000000Z
+DTSTART:20250729T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《十分之一歲月的旅途》2025 夏季巡演 · 高雄场
+LOCATION:高雄 · 卫武营国家艺术文化中心音乐厅
+DESCRIPTION:演出信息以原公告为准。\n节目：春华秋实、飞
+ 天、瑶族舞曲、拉萨行、年年、商铜、长城随想、难忘
+ 的泼水节、时光下的福尔摩沙\n乐团：台大薰風國樂團 ·
+  NTU Chinese Orchestra\n原公告：https://www.opentix.life/event/1905511
+ 203856830465\n乐团档案：https://taitai2025.github.io/scores/orchestra
+ s/ntu-xunfeng-chinese-orchestra/#ntu-xunfeng-chinese-orchestra-2025-journe
+ y-kaohsiung
+URL:https://taitai2025.github.io/scores/orchestras/ntu-xunfeng-chinese-orch
+ estra/#ntu-xunfeng-chinese-orchestra-2025-journey-kaohsiung
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-xunfeng-chinese-orchestra-2026-summer-master-showcase@taitai2025.gi
+ thub.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260618
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《醺風》2026 夏季高手观摩
+LOCATION:台北 · 台湾艺术教育馆南海剧场
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：秋韵\n乐团：台大薰風國樂團 · NTU Chinese Orchestra\n
+ 原公告：https://ed.arte.gov.tw/web/Epaper/index.aspx?Page=1&Para=2250\
+ n乐团档案：https://taitai2025.github.io/scores/orchestras/ntu-xunfeng
+ -chinese-orchestra/#ntu-xunfeng-chinese-orchestra-2026-summer-master-showc
+ ase
+URL:https://taitai2025.github.io/scores/orchestras/ntu-xunfeng-chinese-orch
+ estra/#ntu-xunfeng-chinese-orchestra-2026-summer-master-showcase
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-xunfeng-chinese-orchestra-2026-island-sounds-kaohsiung@taitai2025.g
+ ithub.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260730T113000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:《嶋聲》2026 夏季巡演 · 高雄场
+LOCATION:高雄 · 卫武营国家艺术文化中心音乐厅
+DESCRIPTION:演出信息以原公告为准。\n节目：时光下的福尔
+ 摩沙、夏、未来的希望、拉萨行、如是、春风雨夜情\n乐
+ 团：台大薰風國樂團 · NTU Chinese Orchestra\n原公告：https://
+ aiap.npac-weiwuying.org/programs/69c5dd3c3383ed0008ed7fcc?lang=zh\n乐团
+ 档案：https://taitai2025.github.io/scores/orchestras/ntu-xunfeng-chines
+ e-orchestra/#ntu-xunfeng-chinese-orchestra-2026-island-sounds-kaohsiung
+URL:https://taitai2025.github.io/scores/orchestras/ntu-xunfeng-chinese-orch
+ estra/#ntu-xunfeng-chinese-orchestra-2026-island-sounds-kaohsiung
+END:VEVENT
+END:VCALENDAR

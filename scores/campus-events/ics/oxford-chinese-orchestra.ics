@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:牛津大学中乐团 · Oxford Chinese Orchestra
+BEGIN:VEVENT
+UID:oxford-chinese-orchestra-2024-bodleian-spring-festival@taitai2025.githu
+ b.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20240217
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:博德利图书馆龙年春节活动
+LOCATION:牛津 · Weston Library · Blackwell Hall
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：牛津大学中乐团 · Oxford Chinese Orchestra\n原公告：ht
+ tps://visit.bodleian.ox.ac.uk/learning/special-projects/spring-festival\n
+ 乐团档案：https://taitai2025.github.io/scores/orchestras/oxford-chine
+ se-orchestra/#oxford-chinese-orchestra-2024-bodleian-spring-festival
+URL:https://taitai2025.github.io/scores/orchestras/oxford-chinese-orchestra
+ /#oxford-chinese-orchestra-2024-bodleian-spring-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:oxford-chinese-orchestra-2026-year-of-the-horse@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20260218
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:牛津大学中国中心马年新春活动
+LOCATION:牛津 · Woodsworth Tea Room
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 乐团：牛津大学中乐团 · Oxford Chinese Orchestra\n原公告：ht
+ tps://www.chinacentre.ox.ac.uk/sitefiles/china-centre-newsletter-10-ht26.p
+ df\n乐团档案：https://taitai2025.github.io/scores/orchestras/oxford-c
+ hinese-orchestra/#oxford-chinese-orchestra-2026-year-of-the-horse
+URL:https://taitai2025.github.io/scores/orchestras/oxford-chinese-orchestra
+ /#oxford-chinese-orchestra-2026-year-of-the-horse
+END:VEVENT
+END:VCALENDAR

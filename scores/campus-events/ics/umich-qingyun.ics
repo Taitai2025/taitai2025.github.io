@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:清韵民乐社 · Qingyun Chinese Music Ensemble
+BEGIN:VEVENT
+UID:umich-qingyun-2026-from-silk-to-symphony@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260412T230000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:歌诗属怀·丝竹华章 · From Silk to Symphony
+LOCATION:安娜堡 · Rackham Auditorium
+DESCRIPTION:演出信息以原公告为准。\n节目：战马奔腾、浮
+ 光、望春风、战台风、雪意断桥、山语·幻、卡农、良宵
+ 引、酒狂、中国花鼓、楚颂、象王行、瑶族舞曲、拉德
+ 茨基在东北\n乐团：清韵民乐社 · Qingyun Chinese Music Ensembl
+ e\n原公告：https://smtd.umich.edu/event/12-april-2026-13/\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/umich-qingyun/#umich-
+ qingyun-2026-from-silk-to-symphony
+URL:https://taitai2025.github.io/scores/orchestras/umich-qingyun/#umich-qin
+ gyun-2026-from-silk-to-symphony
+END:VEVENT
+END:VCALENDAR

@@ -14,6 +14,7 @@ sys.dont_write_bytecode=True
 import orchestra_contributions as c
 import campus_repertoire as repertoire
 import orchestra_showcase as showcase
+import campus_events
 
 class ContributionTests(unittest.TestCase):
     def folder(self):
@@ -104,6 +105,31 @@ class ContributionTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'utcOffset'):c.load_all(root)
         row['utcOffset']='-04:00';row['date']=None;self.write(base,p,e,m)
         with self.assertRaisesRegex(ValueError,'utcOffset'):c.load_all(root)
+
+    def test_campus_feeds_use_local_dates_and_stable_uids(self):
+        root=self.folder();base,p,e,m=self.fixture(root,event=True)
+        timed=e['events'][0];timed['utcOffset']='-08:00'
+        uncertain=copy.deepcopy(timed);uncertain.update(id='test-orchestra-date-only',date='2026-12-02',time=None,utcOffset=None)
+        withdrawn=copy.deepcopy(timed);withdrawn.update(id='test-orchestra-postponed',date='2026-12-03',status='postponed')
+        unknown=copy.deepcopy(timed);unknown.update(id='test-orchestra-no-date',date=None,time=None,utcOffset=None)
+        e['events']=[timed,uncertain,withdrawn,unknown]
+        self.write(base,p,e,m)
+        ready=c.load_all(root)
+        files=campus_events.write_feeds(root,ready)
+        self.assertEqual(set(files),{campus_events.CALENDAR,campus_events.ensemble_feed('test-orchestra')})
+        payload=(root/campus_events.CALENDAR.lstrip('/')).read_bytes()
+        self.assertTrue(all(len(line)<=75 for line in payload.split(b'\r\n')))
+        calendar=payload.decode().replace('\r\n ', '')
+        self.assertEqual(calendar.count('BEGIN:VEVENT'),3)
+        self.assertIn('DTSTART:20261201T030000Z',calendar)
+        self.assertIn('DTSTART;VALUE=DATE:20261202',calendar)
+        self.assertIn('STATUS:CANCELLED',calendar)
+        self.assertIn('UID:test-orchestra-fixture@taitai2025.github.io',calendar)
+        self.assertNotIn('test-orchestra-no-date',calendar)
+        html=campus_events.announced(ready,c.event_time_html)
+        self.assertIn('data-campus-date="2026-11-30T19:00-08:00"',html)
+        self.assertIn('data-campus-date=""',html)
+        self.assertNotIn('#test-orchestra-postponed',html)
     def test_ready_programmes_are_indexed_and_keep_primary_sources(self):
         root=self.folder();base,p,e,m=self.fixture(root,event=True)
         row=e['events'][0]
