@@ -12,6 +12,8 @@ from types import SimpleNamespace
 import zlib
 sys.dont_write_bytecode=True
 import orchestra_contributions as c
+import campus_repertoire as repertoire
+import orchestra_showcase as showcase
 
 class ContributionTests(unittest.TestCase):
     def folder(self):
@@ -68,6 +70,25 @@ class ContributionTests(unittest.TestCase):
         p['state']='ready';self.write(base,p,e,m);output.clear();c.build(api,c.load_all(root))
         self.assertEqual([a[0] for a,k in output],['/scores/orchestras/test-orchestra/','/scores/campus-events/'])
         self.assertIn('测试场地',output[0][0][3]);self.assertNotIn('/scores/events/',[a[0] for a,k in output])
+    def test_member_can_choose_an_approved_directory_photo(self):
+        root=self.folder();base,p,e,m=self.fixture(root);mid='test-orchestra-cover'
+        p['country']='测试地区';p['coverMediaId']=mid
+        m['media']=[{'id':mid,'kind':'photo','url':'https://example.edu/stage.webp','caption':'离线测试图片说明',
+                     'credit':'测试夹具','sourceUrl':'https://example.edu/credits','rights':'测试记录',
+                     'publicDisplayApproved':False,'eventIds':[]}]
+        self.write(base,p,e,m)
+        with self.assertRaisesRegex(ValueError,'封面需登记'):
+            c.load_all(root)
+        m['media'][0]['publicDisplayApproved']=True;self.write(base,p,e,m)
+        group=c.load_all(root)['test-orchestra']
+        card=showcase.contribution_card('test-orchestra',group,{})
+        self.assertIn('data-country="测试地区"',card)
+        self.assertIn('src="https://example.edu/stage.webp"',card)
+        self.assertIn('alt="离线测试图片说明"',card)
+        p['coverMediaId']=None;self.write(base,p,e,m)
+        card=showcase.contribution_card('test-orchestra',c.load_all(root)['test-orchestra'],{})
+        self.assertIn('orchestra-directory-card-text',card)
+        self.assertNotIn('<img',card)
     def test_campus_concert_offset_and_legacy_time(self):
         root=self.folder();base,p,e,m=self.fixture(root,event=True)
         row=e['events'][0]
@@ -82,6 +103,39 @@ class ContributionTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'utcOffset'):c.load_all(root)
         row['utcOffset']='-04:00';row['date']=None;self.write(base,p,e,m)
         with self.assertRaisesRegex(ValueError,'utcOffset'):c.load_all(root)
+    def test_ready_programmes_are_indexed_and_keep_primary_sources(self):
+        root=self.folder();base,p,e,m=self.fixture(root,event=True)
+        row=e['events'][0]
+        unpublished=copy.deepcopy(row);unpublished['id']+='-cancelled';unpublished['status']='cancelled'
+        e['events'].append(unpublished)
+        self.write(base,p,e,m)
+        groups,programmes={},[]
+        repertoire.add_contributions(groups,programmes,c.load_all(root))
+        self.assertEqual(len(programmes),1)
+        card=programmes[0]
+        self.assertEqual(card['source'],'/scores/orchestras/test-orchestra/#test-orchestra-fixture')
+        self.assertEqual(card['additionalSources'],row['sourceLinks'])
+        self.assertEqual(card['items'][0]['composer'],'测试作者')
+        self.assertEqual(card['year'],2026)
+        self.assertIn('演出公告',card['label'])
+        p['state']='draft';self.write(base,p,e,m)
+        groups,programmes={},[]
+        repertoire.add_contributions(groups,programmes,c.load_all(root))
+        self.assertFalse(programmes)
+    def test_existing_archived_programme_merges_matching_reviewed_update(self):
+        root=self.folder();base,p,e,m=self.fixture(root,event=True)
+        row=e['events'][0];row['status']='completed';row['programme'].append({'title':'新增曲目'})
+        self.write(base,p,e,m)
+        saved={'orchestra':'test-orchestra','date':row['date'],'event':'「不发布的测试活动」',
+               'items':[{'title':'测试曲目','note':'已有注释','url':'https://example.edu/replay'}],
+               'source':'/scores/orchestras/test-orchestra/events/known/#programme'}
+        programmes=[saved]
+        repertoire.add_contributions({},programmes,c.load_all(root))
+        self.assertEqual(len(programmes),1)
+        self.assertEqual(saved['source'],'/scores/orchestras/test-orchestra/events/known/#programme')
+        self.assertEqual(saved['items'],[{'title':'测试曲目','note':'已有注释','url':'https://example.edu/replay'},
+                                         {'title':'新增曲目'}])
+        self.assertEqual(saved['additionalSources'][-1]['url'],'https://example.edu/concert')
     def test_programme_pdf_actual_pages_and_encryption(self):
         from pypdf import PdfWriter
         root=self.folder();base,p,e,m=self.fixture(root,event=True);(base/'media').mkdir();mid='test-orchestra-programme';eid=e['events'][0]['id']

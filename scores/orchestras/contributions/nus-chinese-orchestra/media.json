@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "nus-chinese-orchestra",
+  "media": [
+    {
+      "id": "nus-chinese-orchestra-bloom-stage",
+      "kind": "photo",
+      "url": "https://news.nus.edu.sg/arts-for-all-enriches-arts-community-within-and-beyond-nus/",
+      "caption": "查看国大华乐团与学生联合演出的原站照片",
+      "credit": "新加坡国立大学新闻",
+      "sourceUrl": "https://news.nus.edu.sg/arts-for-all-enriches-arts-community-within-and-beyond-nus/",
+      "rights": "链接至原机构公开页面，图片和节目单由原机构发布。",
+      "publicDisplayApproved": false,
+      "eventIds": [
+        "nus-chinese-orchestra-2025-blooming-in-harmony"
+      ]
+    }
+  ]
+}

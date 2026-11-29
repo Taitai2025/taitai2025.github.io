@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "ucas-ethnic-orchestra",
+  "media": [
+    {
+      "id": "ucas-ethnic-orchestra-2026-stage-gallery",
+      "kind": "photo",
+      "url": "https://news.ucas.ac.cn/gygkd/ef3f7913c62a46d888b880b89f29ea30.htm",
+      "caption": "查看“飒沓古今”原站完整现场相册",
+      "credit": "中国科学院大学原站",
+      "sourceUrl": "https://news.ucas.ac.cn/gygkd/ef3f7913c62a46d888b880b89f29ea30.htm",
+      "rights": "链接至原机构公开页面，图片和节目单由原机构发布。",
+      "publicDisplayApproved": false,
+      "eventIds": [
+        "ucas-ethnic-orchestra-2026-sata-gujin"
+      ]
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2024-stage",
+      "kind": "photo",
+      "url": "https://news.ucas.ac.cn/xydt/5fb4516057744b398e265d65364052dc.htm",
+      "caption": "查看2024年新年音乐会全团合奏和返场照片",
+      "credit": "中国科学院大学原站",
+      "sourceUrl": "https://news.ucas.ac.cn/xydt/5fb4516057744b398e265d65364052dc.htm",
+      "rights": "链接至原机构公开页面，图片和节目单由原机构发布。",
+      "publicDisplayApproved": false,
+      "eventIds": [
+        "ucas-ethnic-orchestra-2024-new-year"
+      ]
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2023-stage",
+      "kind": "photo",
+      "url": "https://news.ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm",
+      "caption": "查看“似是故人来”官方活动照片",
+      "credit": "中国科学院大学原站",
+      "sourceUrl": "https://news.ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm",
+      "rights": "链接至原机构公开页面，图片和节目单由原机构发布。",
+      "publicDisplayApproved": false,
+      "eventIds": [
+        "ucas-ethnic-orchestra-2023-zhongxia"
+      ]
+    }
+  ]
+}

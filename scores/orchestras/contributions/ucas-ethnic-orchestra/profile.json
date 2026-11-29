@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "ucas-ethnic-orchestra",
+  "state": "ready",
+  "publicationBasis": "public-source",
+  "name": "中国科学院大学民族管弦乐团",
+  "university": "中国科学院大学",
+  "aliases": ["国科大", "国科大民族管弦乐团", "UCAS"],
+  "country": "中国",
+  "city": "北京",
+  "summary": "成立于2006年9月，兼有民族、西洋和电声乐器的学生乐团。",
+  "intro": [
+    "乐团在中国科学院大学校团委指导下开展排练和演出，编制包含胡琴、提琴、民族与西洋管乐、弹拨、低音、键盘及打击。",
+    "公开记录涵盖“仲夏清韵”、新年音乐会与北京大学生音乐节等活动。部分节目混用中国民族乐器与西洋管弦，也保留小组重奏和室内乐。"
+  ],
+  "sections": [
+    "胡琴",
+    "提琴",
+    "民族管乐",
+    "西洋管乐",
+    "弹拨",
+    "低音",
+    "键盘",
+    "打击"
+  ],
+  "sourceLinks": [
+    {
+      "label": "国科大团委 · 二十周年与乐团介绍",
+      "url": "https://youth.ucas.ac.cn/index.php/zh-cn/xxwh/4087-2026-09-09-2"
+    },
+    {
+      "label": "2024北京大学生音乐节与跨编制说明",
+      "url": "https://youth.ucas.ac.cn/index.php/zh-cn/banner/3890-2024-2"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "中国科学院大学校团委",
+      "url": "https://youth.ucas.ac.cn/index.php/zh-cn/"
+    }
+  ],
+  "credit": "国乐同台据学校与乐团公开档案整理",
+  "updatedOn": "2026-11-30"
+}

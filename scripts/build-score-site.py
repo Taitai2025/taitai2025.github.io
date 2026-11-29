@@ -470,13 +470,15 @@ def main():
         output(key,title,copy+' 包含固定调和首调分谱、合订本及实际登记的指挥简谱总谱。',hero('曲目与版本',title,copy,link)+score_community.access_notice()+
             filtered([work_card(w) for w in subset],[w['kind'] for w in subset],[w['ensemble'] for w in subset],extra_filters=[('format','谱面版本',[v for w in subset for v in w['variants']]+(['简谱指挥总谱'] if any(w['fullScores'] for w in subset) else []))]),script='/scores/filters.js')
     import orchestra_showcase
-    orchestra_showcase.build_showcase(sys.modules[__name__])
+    import orchestra_contributions
+    contributions = orchestra_contributions.load_all(REPO)
+    orchestra_showcase.build_showcase(sys.modules[__name__], contributions)
     score_community.build_community(sys.modules[__name__])
     import score_experience
     score_experience.build_experience(sys.modules[__name__],works,opens,sources)
     import campus_repertoire
     import performance_calendar
-    campus_repertoire.build(sys.modules[__name__])
+    campus_repertoire.build(sys.modules[__name__], contributions)
     performance_calendar.build(sys.modules[__name__])
     campus_community.build(sys.modules[__name__])
     refresh_shared_shell()
