@@ -1272,6 +1272,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 3,
       "archive": true
+    },
+    {
+      "id": "terminal-half-firsthit-cost",
+      "zh": "终止半步的首次达标与查询次数",
+      "en": "First hitting and query counts for terminal half-steps",
+      "groupZh": "步长设计与停止条件",
+      "groupEn": "Stepsizes and stopping criteria",
+      "related": [
+        "midpoint-stopping-information",
+        "midpoint-jet-recovery",
+        "trial-firsthit"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 5,
+      "archive": true
     }
   ],
   "papers": [

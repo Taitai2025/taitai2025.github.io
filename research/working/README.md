@@ -94,3 +94,4 @@
 - [给定梯度历史的两步末步风险](./two-step-terminal-risk/)
 - [两端完整观测下的中点导数最优恢复](./midpoint-jet-recovery/)
 - [中点梯度阈值的有限查询判定](./midpoint-stopping-information/)
+- [终止半步的首次达标与查询次数](./terminal-half-firsthit-cost/)
