@@ -597,9 +597,9 @@ window.RESEARCH_CONTENT = {
         "bounded-delay-bb-sharp-rate",
         "bb-three-step-endpoint-extremizers"
       ],
-      "version": "0.9",
+      "version": "0.10",
       "releaseDate": "2026.11.30",
-      "pages": 41,
+      "pages": 46,
       "archive": true
     },
     {
