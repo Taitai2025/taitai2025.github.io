@@ -68,3 +68,4 @@
 - [两点谱上五步 BB 切换的首次失效界](./two-point-bb-five-word-boundary/)
 - [Hilbert 空间上延迟 Ritz 扫掠的显式收敛界](./lmsd-hilbert-explicit-convergence/)
 - [延迟 Ritz 扫掠的维数无关严格收敛界](./lmsd-hilbert-strict-rate-gap/)
+- [四点谱上延迟 Ritz 扫掠的四周期排除](./four-sweep-ritz-energy-cycles/)

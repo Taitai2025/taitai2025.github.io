@@ -813,9 +813,9 @@ window.RESEARCH_CONTENT = {
         "narrow-ritz-slow-block",
         "ritz-vanishing-spectral-support"
       ],
-      "version": "0.2",
+      "version": "0.3",
       "releaseDate": "2026.11.29",
-      "pages": 11,
+      "pages": 13,
       "archive": true
     },
     {
@@ -860,9 +860,9 @@ window.RESEARCH_CONTENT = {
         "alternating-bb-four-phase-sharp-bound",
         "large-spectrum-bb-switching"
       ],
-      "version": "0.2",
+      "version": "0.3",
       "releaseDate": "2026.11.29",
-      "pages": 12,
+      "pages": 13,
       "archive": true
     },
     {
@@ -894,6 +894,22 @@ window.RESEARCH_CONTENT = {
       "version": "0.1",
       "releaseDate": "2026.11.29",
       "pages": 11,
+      "archive": true
+    },
+    {
+      "id": "four-sweep-ritz-energy-cycles",
+      "zh": "四点谱上延迟 Ritz 扫掠的四周期排除",
+      "en": "Four-sweep energy cycles on four-point spectra for delayed Ritz gradient descent",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "lmsd-hilbert-strict-rate-gap",
+        "ritz-finite-width-residence",
+        "ritz-minimal-face"
+      ],
+      "version": "0.3",
+      "releaseDate": "2026.11.29",
+      "pages": 13,
       "archive": true
     }
   ],
