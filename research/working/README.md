@@ -92,3 +92,5 @@
 - [四点延迟 Ritz 的三扫极值历史与六扫上界](./narrow-ritz-six-sweep-bound/)
 - [两次含噪梯度观测下的暖启动降幅](./noisy-warm-start-objective-drop/)
 - [给定梯度历史的两步末步风险](./two-step-terminal-risk/)
+- [两端完整观测下的中点导数最优恢复](./midpoint-jet-recovery/)
+- [中点梯度阈值的有限查询判定](./midpoint-stopping-information/)

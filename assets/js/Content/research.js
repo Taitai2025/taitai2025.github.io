@@ -1240,6 +1240,38 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 6,
       "archive": true
+    },
+    {
+      "id": "midpoint-stopping-information",
+      "zh": "中点梯度阈值的有限查询判定",
+      "en": "Finite-query decisions for a midpoint gradient threshold",
+      "groupZh": "步长设计与停止条件",
+      "groupEn": "Stepsizes and stopping criteria",
+      "related": [
+        "accepted-chord-stopping-certificates",
+        "midpoint-jet-recovery",
+        "trial-firsthit"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 6,
+      "archive": true
+    },
+    {
+      "id": "midpoint-jet-recovery",
+      "zh": "两端完整观测下的中点导数最优恢复",
+      "en": "Optimal midpoint derivative recovery from two complete endpoint observations",
+      "groupZh": "曲率信息与步长",
+      "groupEn": "Curvature information and stepsizes",
+      "related": [
+        "midpoint-stopping-information",
+        "certified-chord",
+        "curvature-query-budget"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 3,
+      "archive": true
     }
   ],
   "papers": [
