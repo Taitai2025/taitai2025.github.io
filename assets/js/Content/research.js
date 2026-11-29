@@ -597,9 +597,9 @@ window.RESEARCH_CONTENT = {
         "bounded-delay-bb-sharp-rate",
         "bb-three-step-endpoint-extremizers"
       ],
-      "version": "0.7",
+      "version": "0.9",
       "releaseDate": "2026.11.30",
-      "pages": 35,
+      "pages": 41,
       "archive": true
     },
     {
@@ -650,8 +650,8 @@ window.RESEARCH_CONTENT = {
       "id": "exact-isospectral-query-recovery",
       "zh": "已知谱时实对称矩阵的精确查询恢复",
       "en": "Exact recovery of symmetric matrices from queries with a known spectrum",
-      "groupZh": "曲率信息与步长",
-      "groupEn": "Curvature information and stepsizes",
+      "groupZh": "查询复杂度与谱方法",
+      "groupEn": "Query complexity and spectral methods",
       "related": [
         "curvature-query-budget"
       ],
@@ -982,8 +982,8 @@ window.RESEARCH_CONTENT = {
       "id": "finite-seed-isospectral-query",
       "zh": "有限随机种子下的等谱矩阵查询",
       "en": "Isospectral matrix–vector queries with finite random seeds",
-      "groupZh": "曲率信息与步长",
-      "groupEn": "Curvature information and stepsizes",
+      "groupZh": "查询复杂度与谱方法",
+      "groupEn": "Query complexity and spectral methods",
       "related": [
         "curvature-query-budget",
         "exact-isospectral-query-recovery"
@@ -1129,6 +1129,36 @@ window.RESEARCH_CONTENT = {
       "version": "0.2",
       "releaseDate": "2026.11.29",
       "pages": 8,
+      "archive": true
+    },
+    {
+      "id": "four-spectrum-minimum-random-branches",
+      "zh": "四维等谱随机查询的最少路径数",
+      "en": "The minimum random support for a four-dimensional isospectral query",
+      "groupZh": "查询复杂度与谱方法",
+      "groupEn": "Query complexity and spectral methods",
+      "related": [
+        "exact-isospectral-query-recovery",
+        "finite-seed-isospectral-query"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 5,
+      "archive": true
+    },
+    {
+      "id": "seven-node-spectral-product-certificates",
+      "zh": "两类七点谱的乘积极小极大值",
+      "en": "Product minimax values on two seven-node spectra",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "ritz-minimal-face",
+        "ritz-vanishing-spectral-support"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 4,
       "archive": true
     }
   ],

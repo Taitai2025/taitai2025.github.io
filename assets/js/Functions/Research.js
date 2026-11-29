@@ -28,6 +28,8 @@
      groups:['LMSD 与 Ritz 重用','谱梯度与 Ritz','LMSD 与 Ritz 方法','延迟记忆与 Ritz']},
     {id:'stepsizes', zh:'曲率、线搜索与停止', en:'Curvature, line search, and stopping',
      groups:['曲率信息与步长','重启、投影与线搜索','步长设计与停止条件']},
+    {id:'query', zh:'等谱查询与复杂度', en:'Isospectral queries and complexity',
+     groups:['查询复杂度与谱方法']},
     {id:'low-rank', zh:'矩阵分解与 ADMM', en:'Matrix decomposition and ADMM',
      groups:['低秩分解','ADMM 与参数选择','分裂法与矩阵分解']},
     {id:'numerical-range', zh:'数值域与共形映射', en:'Numerical ranges and conformal maps',

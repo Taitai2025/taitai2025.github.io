@@ -83,3 +83,5 @@
 - [交替 Barzilai–Borwein 法的六相位上界与均分闭合](./alternating-bb-six-phase-sharp-bound/)
 - [三谱匹配 BB1 端点轨道的横向增长](./bb1-three-spectrum-transverse-growth/)
 - [BB1 单调回溯的尖锐谱比阈值](./bb1-armijo-sharp-spectral-threshold/)
+- [四维等谱随机查询的最少路径数](./four-spectrum-minimum-random-branches/)
+- [两类七点谱的乘积极小极大值](./seven-node-spectral-product-certificates/)
