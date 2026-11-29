@@ -17,7 +17,7 @@ import re
 import sys
 import time
 from urllib.error import HTTPError, URLError
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qsl, urljoin, urlparse
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.robotparser import RobotFileParser
 
@@ -288,9 +288,14 @@ class OfficialFetcher:
 def record_id(url):
     return 'event-'+sha256(url.encode()).hexdigest()[:14]
 
+def source_key(url):
+    parsed = urlparse(url)
+    query = tuple(sorted(parse_qsl(parsed.query, keep_blank_values=True), key=lambda item: item[0]))
+    return parsed.scheme.lower(), parsed.netloc.lower(), parsed.path, query
+
 def update_records(previous, sources, fetch, now):
     """Keep last good facts on errors; never promote a failed read to fresh."""
-    old={r['sourceUrl']:r.copy() for r in previous.get('events',[])}
+    old={source_key(r['sourceUrl']):r.copy() for r in previous.get('events',[])}
     records=dict(old); report=[]; checked_urls=set()
     for source in sources:
         source_report={'id':source['id'],'url':source['url'],'mode':source['mode'],'checkedAt':now,'eventsVerified':0,'errors':[]}
@@ -300,35 +305,36 @@ def update_records(previous, sources, fetch, now):
             html,_=fetch(source['url'])
             urls=discover(html,source) if source['mode']=='discover' else [source['url']]
             # Recheck earlier retained detail URLs even if they leave the first page.
-            urls+= [r['sourceUrl'] for r in old.values() if r['sourceId']==source['id'] and r['sourceUrl'] not in urls and any(s[:10]>=now[:10] for s in r['starts'])]
-            source_report['detailCount']=len(urls)
-            for url in urls[:source.get('maxDetails',8)+8]:
-                if url in checked_urls:
+            urls+= [r['sourceUrl'] for r in old.values() if r['sourceId']==source['id'] and any(s[:10]>=now[:10] for s in r['starts'])]
+            by_source={source_key(url):url for url in urls}
+            source_report['detailCount']=len(by_source)
+            for key,url in list(by_source.items())[:source.get('maxDetails',8)+8]:
+                if key in checked_urls:
                     continue
-                checked_urls.add(url)
+                checked_urls.add(key)
                 try:
                     html,digest=fetch(url)
                     parsed=parse_official(html,source)
                     if not parsed:
                         raise ValueError('No unambiguous title, full start date/time, domestic venue record; needs review')
-                    if url not in old and not any(s[:10]>=now[:10] for s in parsed['starts']):
+                    if key not in old and not any(s[:10]>=now[:10] for s in parsed['starts']):
                         continue
-                    if url not in old and all(s[:10]>(datetime.fromisoformat(now)+timedelta(days=180)).date().isoformat() for s in parsed['starts']):
+                    if key not in old and all(s[:10]>(datetime.fromisoformat(now)+timedelta(days=180)).date().isoformat() for s in parsed['starts']):
                         continue
-                    before=old.get(url,{})
-                    item={**parsed,'id':before.get('id',record_id(url)),'sourceId':source['id'],'sourceName':source['name'],'sourceUrl':url,
+                    before=old.get(key,{})
+                    item={**parsed,'id':before.get('id',record_id(url)),'sourceId':source['id'],'sourceName':source['name'],'sourceUrl':before.get('sourceUrl',url),
                           'firstVerifiedAt':before.get('firstVerifiedAt',now),'verifiedAt':now,'lastAttemptAt':now,
                           'verificationMethod':'official-page-parser','sourceSha256':digest,'reviewState':'source-verified'}
                     # Curated summaries can become inaccurate after a schedule or
                     # title change. Only retain them while these source facts agree.
                     if before.get('summary') and all(before.get(k)==item.get(k) for k in ('title','venue','starts')):
                         item['summary']=before['summary']
-                    records[url]=item;source_report['eventsVerified']+=1
+                    records[key]=item;source_report['eventsVerified']+=1
                 except Exception as e:
                     source_report['errors'].append({'url':url,'reason':str(e)[:250]})
-                    if url in records:
-                        records[url]['lastAttemptAt']=now
-                        records[url]['reviewState']='needs-review'
+                    if key in records:
+                        records[key]['lastAttemptAt']=now
+                        records[key]['reviewState']='needs-review'
             source_report['state']='ok' if source_report['eventsVerified'] else 'no-verified-upcoming-record'
         except Exception as e:
             source_report['state']='unavailable';source_report['errors'].append({'url':source['url'],'reason':str(e)[:250]})
@@ -341,7 +347,7 @@ def update_records(previous, sources, fetch, now):
     return result
 
 def validate(data, sources):
-    descriptors={s['id']:s for s in sources};seen=set()
+    descriptors={s['id']:s for s in sources};seen=set();seen_sources=set()
     for row in data['events']:
         assert row['id'] not in seen,'duplicate event ID';seen.add(row['id'])
         assert row['sourceId'] in descriptors,'unknown source'
@@ -349,6 +355,8 @@ def validate(data, sources):
         assert urlparse(row['sourceUrl']).hostname==urlparse(source['url']).hostname,'source host mismatch'
         assert (re.search(source['detailPattern'],row['sourceUrl']) if source['mode']=='discover' else row['sourceUrl']==source['url']),'source path outside the configured official scope'
         assert row['sourceUrl'].startswith('https://')
+        key=source_key(row['sourceUrl'])
+        assert key not in seen_sources,'duplicate official event source';seen_sources.add(key)
         assert row['reviewState'] in ('source-verified','needs-review')
         assert row['title'] and row['venue'] and row['city'] and row['starts']
         assert len(row['starts'])==len(set(row['starts']))
