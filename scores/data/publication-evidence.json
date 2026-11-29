@@ -1,0 +1,599 @@
+{
+  "checkedAt": "2026-11-30",
+  "evidence": [
+    {
+      "title": "秦·兵马俑",
+      "kind": "publicScore",
+      "url": "https://www.hkco.org/sc/Community/Free-Score.html",
+      "source": "香港中乐团 · 经典下载版",
+      "edition": "彭修文曲。经典版总谱 74 页，已比对历史原始资料中的 27 份分谱。另有郭健明、胡栢端初级和中级改编。",
+      "terms": "已比对分谱印有音乐节活动限定。票务、转发原谱、对外发布改编或商业使用请核对相应授权。",
+      "slug": "qin-bingmayong"
+    },
+    {
+      "title": "花好月圆",
+      "kind": "publicScore",
+      "url": "https://www.hkco.org/sc/Others/Full-Moon-And-Blossoming-Flower.html",
+      "source": "香港中乐团",
+      "edition": "黄贻钧曲、彭修文编。原站经典版总谱 12 页，本站简谱所用底本与该 PDF 的逐页对应待核。",
+      "terms": "该公开版本注明只供香港国际青年中乐节活动使用，公开售票演奏或其他用途须处理版权。",
+      "slug": "huahaoyueyuan"
+    },
+    {
+      "title": "草原狂想",
+      "kind": "listedScore",
+      "url": "https://sco.com.sg/zh/resources/music-scores/",
+      "source": "新加坡华乐团 · 官方谱库",
+      "edition": "罗伟伦、陈家荣作曲，罗伟伦改编。官方列出约六分钟的简化版，本站简谱与该版本的对应关系待核。",
+      "terms": "目录注明免费提供总谱，验收时 PDF 入口未成功打开。使用与分谱申请按原机构要求核实。",
+      "slug": "caoyuan-kuangxiang"
+    },
+    {
+      "title": "古槐寻根",
+      "kind": "published",
+      "url": "https://tsg.xacom.edu.cn/info/1097/1448.htm",
+      "source": "西安音乐学院图书馆",
+      "edition": "赵季平曲。2021 年《赵季平音乐作品选集》首发，馆藏记录的民族管弦乐部分列明《古槐寻根》。",
+      "terms": "出版版有馆藏证据；本站简谱与该版逐页对应及数字分发权待核。",
+      "slug": "guhuai-xungen"
+    },
+    {
+      "title": "干将·莫邪幻想曲",
+      "kind": "rental",
+      "url": "https://www.schott-music.com/de/gan-jiang-and-mo-ye-fantasy-no305197.html",
+      "source": "Schott Music",
+      "edition": "张朝曲，民族管弦乐演出谱，目录号 LS 5480-01。出租版与本站简谱底本的逐页对应待核。",
+      "terms": "出版机构列作演出材料，按 Schott Music 的租借及使用说明办理。",
+      "slug": "ganjiang-moye"
+    },
+    {
+      "title": "La La Land: Choral Highlights",
+      "kind": "published",
+      "url": "https://www.halleonard.com/product/275234/la-la-land",
+      "source": "Hal Leonard",
+      "edition": "Mark Brymer 编 SATB《La La Land: Choral Highlights》，编号 00275234。原谱第一页版权信息与出版目录所列编号一致。",
+      "terms": "出版方提供购买入口，采购册数、复制及改编使用按出版方对应条款核实。",
+      "slug": "la-la-land"
+    },
+    {
+      "title": "太阳颂",
+      "kind": "programme",
+      "url": "https://www.lcsd.gov.hk/CE/CulturalService/Programme/sc/music/programs_1559.html",
+      "source": "香港康乐及文化事务署",
+      "edition": "中国广播民族乐团演出公告列王丹红作曲及第二、第四乐章。",
+      "terms": "当前依据为演出资料；整套乐谱的出版与公开获取待核。",
+      "slug": "taiyang-song"
+    },
+    {
+      "title": "《宫商角徵羽》之《羽调》",
+      "kind": "published",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=BB40E237A2400090&s=07A3A320A13B1CDE&sms=F8145F0F09396E39",
+      "source": "台北市立国乐团",
+      "edition": "2026 年 7 月发行《卢亮辉创作精选（合奏曲篇）》，目录含卢亮辉《宫商角徵羽》之《羽调》。本站五声组曲底本与该版的身份待核。",
+      "terms": "已核范围仅为卢亮辉作品的《羽调》，其余乐章另行核实。",
+      "slug": "wusheng-zuqu"
+    },
+    {
+      "title": "酒歌",
+      "kind": "published",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=BB40E237A2400090&s=07A3A320A13B1CDE&sms=F8145F0F09396E39",
+      "source": "台北市立国乐团",
+      "edition": "2026 年 7 月发行《卢亮辉创作精选（合奏曲篇）》，出版目录列《酒歌》，含乐团总分谱介质。",
+      "terms": "该出版记录只适用于卢亮辉版本。请在分享和排演前查看出版方使用条件。"
+    },
+    {
+      "title": "阿曼尼莎",
+      "kind": "published",
+      "url": "https://press.ccom.edu.cn/__local/0/52/6C/071CC730757BF01CE93638BA9AA_3927312E_26E16CD.pdf",
+      "source": "中央音乐学院出版社 · 目录第 389 项",
+      "edition": "王丹红二胡协奏曲，2018 年出版，ISBN 978-7-81096-948-2。",
+      "terms": "具体包内谱种和乐队分谱获取方式请向出版方核对。"
+    },
+    {
+      "title": "丝绸之路",
+      "kind": "publicParts",
+      "url": "https://www.barduschinamusic.org/spring-river",
+      "source": "巴德音乐学院美中音乐研习院",
+      "edition": "姜莹曲。机构提供原五线个别分谱，已核新笛 G 与 254 小节的五线总谱版 2010.10 标注及结尾对齐。",
+      "terms": "查阅公开的个别分谱请以原站为准；总谱、其他版次与再分发权限另核。"
+    },
+    {
+      "title": "丰年祭",
+      "kind": "publicScore",
+      "url": "https://www.hkco.org/sc/Community/Free-Score.html",
+      "source": "香港中乐团 · 中级版",
+      "edition": "关迺忠曲，原站中级总谱 PDF 24 页。另有页数不同的底本，使用前请核对编制和乐段。",
+      "terms": "该公开版按谱本提示用于教育及音乐推广，其他用途条件以原站及权利方为准。"
+    },
+    {
+      "title": "黄梅调随想",
+      "kind": "published",
+      "url": "https://press.ccom.edu.cn/__local/0/52/6C/071CC730757BF01CE93638BA9AA_3927312E_26E16CD.pdf",
+      "source": "中央音乐学院出版社 · 目录第 41 项",
+      "edition": "王直编曲，原五线总谱见《中国民族乐队合奏曲选集》第四册，起页 167。出版社载该册 2007 年出版，ISBN 978-7-81096-091-5。",
+      "terms": "原总谱以出版谱本查阅。民间另有简谱抄件，版次及分享权限分别核对。"
+    }
+  ],
+  "hkco": [
+    {
+      "title": "将军令",
+      "edition": "初级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "顾冠仁",
+      "arranger": "谭逸昇",
+      "detail": "https://www.hkco.org/sc/Others/Song-Of-The-General-S-Scores-Beginner.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/6952586be62e51.pdf",
+          "pages": 8
+        }
+      ],
+      "parts": 6,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "将军令",
+      "edition": "中级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "顾冠仁",
+      "arranger": "谭逸昇",
+      "detail": "https://www.hkco.org/en/Others/Song-Of-The-General-S-Scores-Intermediate.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/695258c7ce5ae1.pdf",
+          "pages": 19
+        }
+      ],
+      "parts": 22,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "三寸金莲",
+      "edition": "初级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "陈能济",
+      "arranger": "陈能济",
+      "detail": "https://www.hkco.org/sc/Others/Three-Inch-Golden-Lilies-Scores-Beginner.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/59bb88c11b57e1.pdf",
+          "pages": 18
+        }
+      ],
+      "parts": 19,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "三寸金莲",
+      "edition": "中级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "陈能济",
+      "arranger": "陈能济",
+      "detail": "https://www.hkco.org/sc/Others/Three-Inch-Golden-Lilies-Scores-Intermediate.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/59bb8dd22a5791.pdf",
+          "pages": 18
+        }
+      ],
+      "parts": 20,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "庆典序曲",
+      "edition": "初级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "赵季平",
+      "arranger": "郭健明、胡栢端",
+      "detail": "https://www.hkco.org/sc/Others/Celebration-Overture-Scores-Beginner.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/599ea4a8efa2a1.pdf",
+          "pages": 24
+        }
+      ],
+      "parts": 22,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "庆典序曲",
+      "edition": "中级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "赵季平",
+      "arranger": "郭健明、胡栢端",
+      "detail": "https://www.hkco.org/sc/Others/Celebration-Overture-Scores-Intermediate.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/59a666a69cab71.pdf",
+          "pages": 32
+        }
+      ],
+      "parts": 24,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "八仙过海主题曲",
+      "edition": "初级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "黄学扬",
+      "arranger": "黄学扬",
+      "detail": "https://www.hkco.org/sc/Others/The-Eight-Immortals--Adventures-Scores-Beginner.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/59913d1e596d01.pdf",
+          "pages": 19
+        }
+      ],
+      "parts": 16,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "八仙过海 – 序奏及主题曲",
+      "edition": "中级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "黄学扬",
+      "arranger": "黄学扬",
+      "detail": "https://www.hkco.org/sc/Others/The-Eight-Immortals--Adventures-Scores-Intermediate.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/599a7eaad2db91.pdf",
+          "pages": 29
+        }
+      ],
+      "parts": 23,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "如愿",
+      "edition": "初级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "曾叶发",
+      "arranger": "黄学扬",
+      "detail": "https://www.hkco.org/sc/Others/Scores-Wish.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5970116cad2931.pdf",
+          "pages": 21
+        }
+      ],
+      "parts": 20,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "如愿",
+      "edition": "中级",
+      "group": "香港国际青年中乐节精选乐谱",
+      "composer": "曾叶发",
+      "arranger": "黄学扬",
+      "detail": "https://www.hkco.org/sc/Others/Scores-Wish2.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/598988b46f6511.pdf",
+          "pages": 24
+        }
+      ],
+      "parts": 32,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "《春天》组曲第二乐章　骏马奔驰",
+      "edition": "中级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "顾冠仁",
+      "arranger": "郭健明、胡栢端",
+      "detail": "https://www.hkco.org/sc/Others/The-Spring-Suite---2nd-Movement---The-Galloping-Horses-Intermediate.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5abc5688a69441.pdf",
+          "pages": 25
+        }
+      ],
+      "parts": 26,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "《春天》组曲第二乐章　骏马奔驰",
+      "edition": "初级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "顾冠仁",
+      "arranger": "郭健明、胡栢端",
+      "detail": "https://www.hkco.org/sc/Others/The-Spring-Suite---2nd-Movement---The-Galloping-Horses-Beginner.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5abc5841e6c5a1.pdf",
+          "pages": 24
+        }
+      ],
+      "parts": 22,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "丰年祭",
+      "edition": "中级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "关廼忠",
+      "arranger": "关廼忠",
+      "detail": "https://www.hkco.org/sc/Others/Scores.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5b738454e514a1.pdf",
+          "pages": 24
+        }
+      ],
+      "parts": 25,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "幻想曲《秦·兵马俑》",
+      "edition": "中级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "彭修文",
+      "arranger": "郭健明、胡栢端",
+      "detail": "https://www.hkco.org/sc/Others/Simplified-Scores-Medium.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5fed745a6b3de1.pdf",
+          "pages": 29
+        }
+      ],
+      "parts": 26,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "幻想曲《秦·兵马俑》",
+      "edition": "初级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "彭修文",
+      "arranger": "郭健明、胡栢端",
+      "detail": "https://www.hkco.org/sc/Others/Simplified-Codes--Foundation.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5afa580c308fe1.pdf",
+          "pages": 31
+        }
+      ],
+      "parts": 23,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "十面埋伏",
+      "edition": "中级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "古曲",
+      "arranger": "刘文金、赵咏山编；谭逸昇改编",
+      "detail": "https://www.hkco.org/sc/Others/Cm360-Ambush-From-All-Sides-Intermediate.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5f20df7a1db211.pdf",
+          "pages": 40
+        }
+      ],
+      "parts": 28,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "十面埋伏",
+      "edition": "初级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "古曲",
+      "arranger": "刘文金、赵咏山编；谭逸昇改编",
+      "detail": "https://www.hkco.org/sc/Others/Cm360-Ambush-From-All-Sides-Beginner.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5f1ffc51374531.pdf",
+          "pages": 28
+        }
+      ],
+      "parts": 21,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "太平山下不夜城",
+      "edition": "中级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "彭修文",
+      "arranger": "谭逸昇",
+      "detail": "https://www.hkco.org/sc/Others/Cm360-Tai-Ping-Shan-Intermediate.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5fed71d4ae2061.pdf",
+          "pages": 25
+        }
+      ],
+      "parts": 26,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "太平山下不夜城",
+      "edition": "初级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "彭修文",
+      "arranger": "谭逸昇",
+      "detail": "https://www.hkco.org/sc/Others/Cm360-Tai-Ping-Shan-Beginner.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5f20f133d1e2d1.pdf",
+          "pages": 18
+        }
+      ],
+      "parts": 21,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "唐响",
+      "edition": "中级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "伍卓贤",
+      "arranger": "伍卓贤",
+      "detail": "https://www.hkco.org/sc/Others/Cm360--Tang-Song-Intermediate.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5f213bad10b741.pdf",
+          "pages": 62
+        }
+      ],
+      "parts": 28,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "唐响",
+      "edition": "初级",
+      "group": "赛马会中国音乐教育及推广计划普及版乐谱系列",
+      "composer": "伍卓贤",
+      "arranger": "伍卓贤",
+      "detail": "https://www.hkco.org/sc/Others/Cm360--Tang-Song-Beginner.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5f21368f07a591.pdf",
+          "pages": 16
+        }
+      ],
+      "parts": 23,
+      "terms": "仅限教育及音乐推广"
+    },
+    {
+      "title": "幻想曲《秦·兵马俑》",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "彭修文",
+      "arranger": "",
+      "detail": "https://www.hkco.org/sc/Others/The-Terra-Cotta-Warriors.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5d0746e6766001.pdf",
+          "pages": 74
+        }
+      ],
+      "parts": 28,
+      "terms": "所核分谱标节庆限定；总谱封面另见原件"
+    },
+    {
+      "title": "春江花月夜",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "琵琶古曲",
+      "arranger": "秦鹏章、罗忠镕",
+      "detail": "https://www.hkco.org/sc/Others/Moonlight-On-The-Spring-River.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5a8b86737a51e1.pdf",
+          "pages": 35
+        }
+      ],
+      "parts": 12,
+      "terms": "仅供香港国际青年中乐节活动；售票演奏或其他用途须处理版权"
+    },
+    {
+      "title": "十面埋伏",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "古曲",
+      "arranger": "刘文金、赵咏山",
+      "detail": "https://www.hkco.org/sc/Others/Ambush-From-All-Sides.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/69525757ed63a1.pdf",
+          "pages": 63
+        }
+      ],
+      "parts": 31,
+      "terms": "仅供香港国际青年中乐节活动；售票演奏或其他用途须处理版权"
+    },
+    {
+      "title": "月儿高",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "古曲",
+      "arranger": "彭修文",
+      "detail": "https://www.hkco.org/sc/Others/As-The-Moon-Rises.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5e69aea5b0aa91.pdf",
+          "pages": 42
+        }
+      ],
+      "parts": 17,
+      "terms": "仅供香港国际青年中乐节活动；售票演奏或其他用途须处理版权"
+    },
+    {
+      "title": "维港夜曲",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "黄学扬",
+      "arranger": "",
+      "detail": "https://www.hkco.org/sc/Others/Nocturne-To-The-Victoria-Harbour.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5a65609a7817b1.pdf",
+          "pages": 18
+        }
+      ],
+      "parts": 25,
+      "terms": "仅供香港国际青年中乐节活动；售票演奏或其他用途须处理版权"
+    },
+    {
+      "title": "唐响",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "伍卓贤",
+      "arranger": "",
+      "detail": "https://www.hkco.org/sc/Others/Tang-Resonating.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5a6564a2790b71.pdf",
+          "pages": 52
+        }
+      ],
+      "parts": 30,
+      "terms": "仅供香港国际青年中乐节活动；售票演奏或其他用途须处理版权"
+    },
+    {
+      "title": "步步高",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "吕文成",
+      "arranger": "彭修文",
+      "detail": "https://www.hkco.org/sc/Others/Stepping-High.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5a8b8f30d7d7a1.pdf",
+          "pages": 13
+        }
+      ],
+      "parts": 23,
+      "terms": "仅供香港国际青年中乐节活动；售票演奏或其他用途须处理版权"
+    },
+    {
+      "title": "花好月圆",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "黄贻钧",
+      "arranger": "彭修文",
+      "detail": "https://www.hkco.org/sc/Others/Full-Moon-And-Blossoming-Flower.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/6909719e706bf1.pdf",
+          "pages": 12
+        }
+      ],
+      "parts": 20,
+      "terms": "仅供香港国际青年中乐节活动；售票演奏或其他用途须处理版权"
+    },
+    {
+      "title": "大宅门写意—芦沟晓月",
+      "edition": "经典下载版",
+      "group": "其他经典乐谱下载",
+      "composer": "赵季平",
+      "arranger": "",
+      "detail": "https://www.hkco.org/sc/Others/The-Family-Legend---The-Moon-At-Dawn-Over-Lugou-Bridge.html",
+      "scores": [
+        {
+          "url": "https://www.hkco.org/uploads/docs/5bff5e21f241d1.pdf",
+          "pages": 28
+        }
+      ],
+      "parts": 24,
+      "terms": "仅供香港国际青年中乐节活动；售票演奏或其他用途须处理版权"
+    }
+  ]
+}

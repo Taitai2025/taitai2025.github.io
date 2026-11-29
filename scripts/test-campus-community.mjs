@@ -39,6 +39,25 @@ test('English welcome has its own language and contribution paths',()=>{
     assert.match(d.querySelector('#join a[href^="mailto:"]').href,/time%20zone|time\+zone/);
   }finally{dom.window.close();}
 });
+test('score publication, availability and permission have distinct sourced labels',()=>{
+  const catalogue=page('/scores/sources/publication/');
+  const published=page('/scores/work/guhuai-xungen/');
+  const unverified=page('/scores/work/dongbei-mixed/');
+  try {
+    const d=catalogue.window.document;
+    assert.equal(d.querySelectorAll('#hkco [data-entry]').length,30);
+    assert.equal(d.querySelectorAll('#hkco a[href$=".pdf"]').length,30);
+    assert.ok(d.querySelector('#hkco a[href^="https://www.hkco.org/"]'));
+    assert.ok(d.querySelector('a[href^="https://www.schott-music.com/"]'));
+    assert.match(d.querySelector('#hkco').textContent,/仅限教育及音乐推广/);
+    assert.match(published.window.document.body.textContent,/已出版.*音乐作品选集/s);
+    assert.match(unverified.window.document.body.textContent,/出版记录与公开获取方式待核/);
+  } finally {
+    catalogue.window.close();
+    published.window.close();
+    unverified.window.close();
+  }
+});
 test('all new pages have real links, unique IDs and native keyboard navigation',()=>{
   for(const route of routes){
     const dom=page(route);try{

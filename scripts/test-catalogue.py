@@ -118,7 +118,8 @@ captured = {}
 original_output = build.output
 build.output = lambda route, title, desc, body, **kwargs: captured.update({route: {'desc': desc, 'body': body}})
 try:
-    build.work_pages(works, parts)
+    _, publication = build.score_publication.read(works)
+    build.work_pages(works, parts, publication)
 finally:
     build.output = original_output
 assert '署名待补录' in captured['/scores/work/wusheng-zuqu/']['body']
