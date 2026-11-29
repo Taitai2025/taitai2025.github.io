@@ -50,6 +50,23 @@ class CalendarTests(unittest.TestCase):
         self.assertTrue(all(len(line.encode())<=75 for line in text.split('\r\n')))
         self.assertNotIn('BEGIN:VEVENT',pc.ical([event],'2026-12-12'))
 
+    def test_reordered_official_query_preserves_one_event_and_its_existing_id(self):
+        listing_link='https://example.org/event?mode=concert&id=2026'
+        original_link='https://example.org/event?id=2026&mode=concert'
+        now='2026-11-30T12:00:00+08:00'
+        source={'id':'test','name':'剧院','url':listing_link,'mode':'verify','adapter':'pinned',
+                'anchors':['音乐会','剧院'],'title':'音乐会','venue':'南京江苏大剧院',
+                'dateSection':r'演出时间[:：]\s*(.*?)\s*演出地点'}
+        original={'id':'event-original','sourceId':'test','sourceUrl':original_link,'title':'音乐会',
+                  'verifiedAt':now,'starts':['2026-12-20T14:30+08:00']}
+        def fetch(url):
+            return '<p>音乐会 演出时间：2026年12月20日14:30 演出地点：剧院</p>','0'*64
+        updated=pc.update_records({'events':[original]},[source],fetch,now)
+        self.assertEqual(len(updated['events']),1)
+        self.assertEqual(updated['events'][0]['id'],'event-original')
+        self.assertEqual(updated['events'][0]['sourceUrl'],original_link)
+        self.assertEqual(updated['sources'][0]['eventsVerified'],1)
+
     def test_committed_data_and_deterministic_snapshot(self):
         data=pc.read_json(pc.AREA/'data.json');pc.validate(data,pc.read_json(pc.AREA/'sources.json')['sources'])
         self.assertGreater(len(data['events']),2)

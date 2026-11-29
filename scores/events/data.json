@@ -191,28 +191,6 @@
       "reviewState": "source-verified"
     },
     {
-      "title": "【名家系列】音緣－吳大江作品音樂會",
-      "sourceTitle": "【名家系列】音緣－吳大江作品音樂會",
-      "venue": "臺北市中山堂中正廳",
-      "city": "台北",
-      "starts": [
-        "2026-12-26T19:30+08:00"
-      ],
-      "performer": "台北市立国乐团",
-      "kind": "民族管弦乐",
-      "evidence": "2026-12-26T19:30+08:00 · 臺北市中山堂中正廳",
-      "id": "event-e0f0fcd7b8d32b",
-      "sourceId": "tco",
-      "sourceName": "台北市立国乐团 · 官方演出信息",
-      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&sms=778856C209BCE527&s=A988E25D586D5E5D",
-      "firstVerifiedAt": "2026-11-30T01:03:39+08:00",
-      "verifiedAt": "2026-11-30T01:03:39+08:00",
-      "lastAttemptAt": "2026-11-30T01:03:39+08:00",
-      "verificationMethod": "official-page-parser",
-      "sourceSha256": "9b8044c2a3b6e2ece7c7976e4c24629c9cbeeb92d537ea3aca898cd9ccafb063",
-      "reviewState": "source-verified"
-    },
-    {
       "title": "胡司令與掌門人",
       "sourceTitle": "胡司令與掌門人",
       "venue": "香港大會堂音樂廳",
@@ -366,7 +344,7 @@
       "url": "https://www.tco.gov.taipei/",
       "mode": "discover",
       "checkedAt": "2026-11-30T01:03:39+08:00",
-      "eventsVerified": 2,
+      "eventsVerified": 1,
       "errors": [],
       "detailCount": 2,
       "state": "ok"
