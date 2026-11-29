@@ -695,12 +695,11 @@ window.RESEARCH_CONTENT = {
       "groupEn": "Spectral steps and BB methods",
       "related": [
         "two-step-bb-warm-ratios",
-        "bb-arbitrary-spectrum-prefix",
-        "alternating-bb-fixed-score-potential"
+        "bb-arbitrary-spectrum-prefix"
       ],
-      "version": "0.2",
+      "version": "0.3",
       "releaseDate": "2026.11.29",
-      "pages": 8,
+      "pages": 9,
       "archive": true
     },
     {
@@ -864,7 +863,7 @@ window.RESEARCH_CONTENT = {
         "alternating-bb-four-phase-sharp-bound",
         "large-spectrum-bb-switching"
       ],
-      "version": "0.4",
+      "version": "0.5",
       "releaseDate": "2026.11.29",
       "pages": 16,
       "archive": true
@@ -976,6 +975,21 @@ window.RESEARCH_CONTENT = {
       "version": "0.1",
       "releaseDate": "2026.11.29",
       "pages": 9,
+      "archive": true
+    },
+    {
+      "id": "finite-seed-isospectral-query",
+      "zh": "有限随机种子下的等谱矩阵查询",
+      "en": "Isospectral matrix–vector queries with finite random seeds",
+      "groupZh": "曲率信息与步长",
+      "groupEn": "Curvature information and stepsizes",
+      "related": [
+        "curvature-query-budget",
+        "exact-isospectral-query-recovery"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 7,
       "archive": true
     }
   ],
