@@ -1056,6 +1056,21 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.29",
       "pages": 6,
       "archive": true
+    },
+    {
+      "id": "bb112-initialization-scale",
+      "zh": "三步 BB112 的初始化尺度与锐渐近系数",
+      "en": "The effect of the initial step on the worst-case three-step BB prefix",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "bb112-large-spectrum-support",
+        "bb-three-step-endpoint-extremizers"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 7,
+      "archive": true
     }
   ],
   "papers": [
