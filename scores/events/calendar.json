@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-11-30",
-  "lastRefreshAttemptAt": "2026-11-30T05:15:45+08:00",
+  "lastRefreshAttemptAt": "2026-11-30T07:41:58+08:00",
   "events": [
     {
       "id": "event-b7246b1dc3a7a1",
@@ -190,6 +190,29 @@
       "sourceEntry": "mu-ge-yu-shi"
     },
     {
+      "id": "event-dcfc23a75ecc34",
+      "sourceId": "ncpa-beijing-arts-weekend-2026-27",
+      "sourceName": "国家大剧院 · 北京艺术中心河畔时光",
+      "sourceUrl": "https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/",
+      "title": "国韵流芳——中央民族大学音乐学院民乐专场音乐会",
+      "sourceTitle": "国韵流芳——中央民族大学音乐学院民乐专场音乐会",
+      "performer": "中央民族大学音乐学院民族管弦乐团",
+      "venue": "北京艺术中心·音乐厅",
+      "city": "北京",
+      "starts": [
+        "2026-12-13T14:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-13T14:30+08:00 · 北京艺术中心·音乐厅",
+      "firstVerifiedAt": "2026-11-30T07:41:58+08:00",
+      "verifiedAt": "2026-11-30T07:41:58+08:00",
+      "lastAttemptAt": "2026-11-30T07:41:58+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "b00d9257b23dade5ca5a4f9819b1ffebce156ab1a3976684e2b84db9e75d351a",
+      "reviewState": "source-verified",
+      "sourceEntry": "minzu-university"
+    },
+    {
       "id": "event-afcacc3c26e5f0",
       "sourceId": "ncpa-beijing-orchestra-dec-2026",
       "sourceName": "国家大剧院智慧管家 · 开票公告",
@@ -300,7 +323,16 @@
       "lastAttemptAt": "2026-11-30T01:03:39+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "40b9c902d5769a589d742028be2764fc420984798e56e05284cb39341116bc25",
-      "reviewState": "source-verified"
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "春节序曲",
+        "逐梦",
+        "茉莉花",
+        "梁山伯与祝英台",
+        "炎黄风情·江南雨丝",
+        "二泉映月",
+        "丝竹交响"
+      ]
     },
     {
       "id": "event-ae6db32a4a15e1",
@@ -401,6 +433,38 @@
       "reviewState": "source-verified"
     },
     {
+      "id": "event-b67ed6a34918b7",
+      "sourceId": "chongqing-orchestra-new-year-2027",
+      "sourceName": "重庆大剧院场次 · 秀动售票页",
+      "sourceUrl": "https://www.showstart.com/event/316547",
+      "title": "重庆民族乐团2027新年音乐会",
+      "sourceTitle": "重庆民族乐团2027新年音乐会",
+      "performer": "重庆民族乐团",
+      "venue": "重庆大剧院·大剧场",
+      "city": "重庆",
+      "starts": [
+        "2026-12-27T19:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-27T19:30+08:00 · 重庆大剧院·大剧场",
+      "firstVerifiedAt": "2026-11-30T07:41:58+08:00",
+      "verifiedAt": "2026-11-30T07:41:58+08:00",
+      "lastAttemptAt": "2026-11-30T07:41:58+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "eee6a83b562a2596c22cfb81118e7c2c36d47564c576e0f1fecaf9818291359c",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "龙跃东方",
+        "云南音诗 IV · 火把节",
+        "梦逐山城",
+        "楚颂",
+        "印象三峡",
+        "如是",
+        "太阳颂"
+      ],
+      "summary": "节目依售票页公布，包括竹笛协奏《楚颂》、古筝协奏《如是》与《太阳颂》。"
+    },
+    {
       "title": "谭盾《太空·贝多芬》2027新年音乐会",
       "sourceTitle": "谭盾《太空·贝多芬》2027新年音乐会",
       "venue": "海心剧院",
@@ -473,6 +537,29 @@
       "verificationMethod": "official-page-parser",
       "sourceSha256": "2ae694423ee12cf814a55909f888f5ac73b6dc02a290813b6b78a11745051997",
       "reviewState": "source-verified"
+    },
+    {
+      "id": "event-9fb33e86f5caa8",
+      "sourceId": "ncpa-beijing-arts-weekend-2026-27",
+      "sourceName": "国家大剧院 · 北京艺术中心河畔时光",
+      "sourceUrl": "https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/",
+      "title": "“岁暖弦歌迎新春”——中国广播民族乐团音乐会",
+      "sourceTitle": "“岁暖弦歌迎新春”——中国广播民族乐团音乐会",
+      "performer": "中国广播民族乐团",
+      "venue": "北京艺术中心·音乐厅",
+      "city": "北京",
+      "starts": [
+        "2027-01-17T14:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-17T14:30+08:00 · 北京艺术中心·音乐厅",
+      "firstVerifiedAt": "2026-11-30T07:41:58+08:00",
+      "verifiedAt": "2026-11-30T07:41:58+08:00",
+      "lastAttemptAt": "2026-11-30T07:41:58+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "b00d9257b23dade5ca5a4f9819b1ffebce156ab1a3976684e2b84db9e75d351a",
+      "reviewState": "source-verified",
+      "sourceEntry": "broadcast-orchestra"
     },
     {
       "title": "周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前⾳樂會",
