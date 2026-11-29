@@ -1224,6 +1224,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 5,
       "archive": true
+    },
+    {
+      "id": "two-step-terminal-risk",
+      "zh": "给定梯度历史的两步末步风险",
+      "en": "Two-step terminal risk after a fixed gradient history",
+      "groupZh": "步长设计与停止条件",
+      "groupEn": "Stepsizes and stopping criteria",
+      "related": [
+        "trial-firsthit",
+        "accepted-chord-stopping-certificates",
+        "certified-chord"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 6,
+      "archive": true
     }
   ],
   "papers": [
