@@ -1,8 +1,10 @@
-# 国乐谱汇｜高校乐团自主维护指南
+# 国乐同台｜高校乐团共建指南
 
-各位同学，欢迎把自己乐团的介绍、演出与节目资料整理到国乐谱汇。我们采用“一团一目录、一团一投稿分支”的方式：大家维护本团资料，保留原始出处，经过核对后发布到正式网站。
+各位同学，欢迎把自己乐团的介绍、演出与节目资料带到国乐同台。无论你们在国内还是海外，做民族管弦乐、民乐重奏，或者使用民族与西洋乐器混编，都欢迎一起建设。大家通过本团专属目录和投稿分支维护资料，审核通过后发布到网站。
 
-- [国乐谱汇](https://taitai2025.github.io/scores/)
+- [国乐同台](https://taitai2025.github.io/scores/)
+- [English welcome and submission](https://taitai2025.github.io/scores/en/)
+- [国乐谱汇曲谱资料库](https://taitai2025.github.io/scores/library/)
 - [高校乐团风采](https://taitai2025.github.io/scores/orchestras/)
 - [各校演出与自主更新](https://taitai2025.github.io/scores/campus-events/)
 - [公开讨论](https://github.com/Taitai2025/taitai2025.github.io/discussions)

@@ -16,7 +16,7 @@ import score_community
 import campus_community
 
 BASE = 'https://taitai2025.github.io'
-TITLE = '国乐谱汇'
+TITLE = campus_community.BRAND
 NAV = [
     ('/scores/', '社区首页'), ('/scores/repertoire-index/', '选曲与用谱'),
     ('/scores/events/', '演出日历'), ('/scores/orchestras/', '乐团风采'),
@@ -55,20 +55,24 @@ def hero(eyebrow, title, copy, more='', sidebar=''):
     cls = ' hero-layout' if sidebar else ''
     return f'<section class="hero"><div class="frame{cls}">{inner}{sidebar}</div></section>'
 
-def head_links(active):
+def head_links(active, lang='zh-CN'):
+    if lang == 'en':
+        return f'''<header class="site-header"><div class="frame"><a class="brand" href="/scores/en/"><span class="brand-seal" aria-hidden="true">同</span><span>{campus_community.ENGLISH_BRAND}</span></a><nav class="nav" aria-label="Main menu"><a href="/scores/en/" aria-current="page">Community</a><a href="#join">Contribute</a><details class="campus-nav-more"><summary>Browse in Chinese</summary><div class="campus-nav-menu"><a href="/scores/orchestras/" lang="zh-CN">乐团风采</a><a href="/scores/campus-events/" lang="zh-CN">各校演出</a><a href="/scores/library/" lang="zh-CN">国乐谱汇</a></div></details></nav><a class="header-action" href="/scores/" lang="zh-CN" hreflang="zh-CN">中文</a></div></header>'''
     def selected(path):
         return active == path or (path != '/scores/' and active.startswith(path))
     links = ''.join(f'<a href="{path}"{" aria-current=page" if selected(path) else ""}>{label}</a>' for path,label in NAV)
-    legacy = [('/scores/library/','专业谱库'),('/scores/open/','免费谱库'),('/scores/sources/','官方总谱来源'),('/scores/instruments/','乐器与分谱'),('/scores/arrangements/','编配案例'),('/scores/guides/','排练指南'),('/scores/campus-events/','各校演出'),('/scores/updates/','版本动态')]
+    legacy = [('/scores/library/','国乐谱汇 · 专业谱库'),('/scores/open/','免费谱库'),('/scores/sources/','官方总谱来源'),('/scores/instruments/','乐器与分谱'),('/scores/arrangements/','编配案例'),('/scores/guides/','排练指南'),('/scores/campus-events/','各校演出'),('/scores/updates/','版本动态')]
     more = '<details class="campus-nav-more"><summary>谱库与指南</summary><div class="campus-nav-menu">'+''.join(f'<a href="{p}"{" aria-current=page" if selected(p) else ""}>{label}</a>' for p,label in legacy)+'</div></details>'
-    brand = f'<a class="brand" href="/scores/"><span class="brand-seal" aria-hidden="true">谱</span><span>{TITLE}</span></a>'
+    brand = f'<a class="brand" href="/scores/"><span class="brand-seal" aria-hidden="true">同</span><span>{TITLE}</span></a>'
     planner = '<a class="header-action" href="/scores/planner/">我的选曲单</a>'
     return f'<header class="site-header"><div class="frame">{brand}<nav class="nav" aria-label="主导航">{links}{more}</nav>{planner}</div></header>'
 
-def footer_links():
-    return f'<footer class="site-footer"><div class="frame"><span>{TITLE} · 高校民乐交流与资源社区</span><nav class="actions" aria-label="页脚"><a href="/scores/community/share/">分享资源</a><a href="/scores/community/participate/">参与指南</a><a href="https://github.com/Taitai2025/taitai2025.github.io/discussions">社区讨论 ↗</a><a href="/scores/about/">使用说明</a><a href="/scores/contact/">联系与查阅</a><a href="/scores/updates/">版本动态</a><a href="/scores/support/">支持本站</a><a href="/#resume">个人主页</a></nav></div></footer>'
+def footer_links(lang='zh-CN'):
+    if lang == 'en':
+        return f'''<footer class="site-footer"><div class="frame"><span>{campus_community.ENGLISH_BRAND}</span><nav class="actions" aria-label="Footer"><a href="/scores/" lang="zh-CN" hreflang="zh-CN">中文首页</a><a href="#join">Contribute</a><a href="{campus_community.DISCUSSIONS}">Discussions ↗</a></nav></div></footer>'''
+    return f'<footer class="site-footer"><div class="frame"><span>{TITLE} · 全球高校民族乐团共建平台</span><nav class="actions" aria-label="页脚"><a href="/scores/community/share/">分享资源</a><a href="/scores/community/participate/">参与指南</a><a href="https://github.com/Taitai2025/taitai2025.github.io/discussions">社区讨论 ↗</a><a href="/scores/about/">使用说明</a><a href="/scores/contact/">联系与查阅</a><a href="/scores/updates/">版本动态</a><a href="/scores/support/">支持本站</a><a href="/#resume">个人主页</a><a href="/scores/en/" lang="en" hreflang="en">English</a></nav></div></footer>'
 
-def output(route, title, desc, body, *, active='', script='', extra_script='', schema=None, index=True, styles=()):
+def output(route, title, desc, body, *, active='', script='', extra_script='', schema=None, index=True, styles=(), lang='zh-CN'):
     assert route.startswith('/scores/') and route.endswith('/')
     if index:
         GENERATED_PAGES.add(route)
@@ -79,13 +83,19 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
     assert isinstance(styles, (tuple, list))
     assert all(urlparse(p).scheme == '' and urlparse(p).netloc == '' and p.startswith('/scores/') and '..' not in urlparse(p).path.split('/') and urlparse(p).path.endswith('.css') for p in styles)
     page_styles = ''.join(f'<link rel="stylesheet" href="{escape(p,quote=True)}">' for p in styles)
-    final_title=title+'｜'+TITLE
-    metadata = f'<meta property="og:type" content="website"><meta property="og:site_name" content="{TITLE}"><meta property="og:title" content="{escape(final_title,quote=True)}"><meta property="og:description" content="{escape(desc,quote=True)}"><meta property="og:url" content="{canonical}">'
+    site_name = campus_community.ENGLISH_BRAND if lang == 'en' else TITLE
+    final_title = f'{title} | {site_name}' if lang == 'en' else f'{title}｜{site_name}'
+    metadata = f'<meta property="og:type" content="website"><meta property="og:site_name" content="{site_name}"><meta property="og:title" content="{escape(final_title,quote=True)}"><meta property="og:description" content="{escape(desc,quote=True)}"><meta property="og:url" content="{canonical}">'
+    alternates = ''
+    if route in ('/scores/', '/scores/en/'):
+        for code, path in (('zh-CN', '/scores/'), ('en', '/scores/en/'), ('x-default', '/scores/')):
+            alternates += f'<link rel="alternate" hreflang="{code}" href="{BASE}{path}">'
+    skip_text = 'Skip to content' if lang == 'en' else '跳到正文'
     html = f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(final_title)}</title>
-<meta name="description" content="{escape(desc,quote=True)}"><link rel="canonical" href="{canonical}">{metadata}{robots}<link rel="icon" href="/scores/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/scores/style.css"><link rel="stylesheet" href="/scores/experience.css"><link rel="stylesheet" href="{score_community.asset_url('community.css')}"><link rel="stylesheet" href="{campus_community.asset_url('campus.css')}">{page_styles}{data}{js}<script src="/scores/experience.js" defer></script><script src="{campus_community.asset_url('campus-nav.js')}" defer></script></head>
-<body><a class="skip" href="#main">跳到正文</a>{head_links(active or route)}<main id="main">{body}</main>
-{footer_links()}</body></html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(final_title)}</title>
+<meta name="description" content="{escape(desc,quote=True)}"><link rel="canonical" href="{canonical}">{alternates}{metadata}{robots}<link rel="icon" href="/scores/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/scores/style.css"><link rel="stylesheet" href="/scores/experience.css"><link rel="stylesheet" href="{score_community.asset_url('community.css')}"><link rel="stylesheet" href="{campus_community.asset_url('campus.css')}">{page_styles}{data}{js}<script src="/scores/experience.js" defer></script><script src="{campus_community.asset_url('campus-nav.js')}" defer></script></head>
+<body><a class="skip" href="#main">{skip_text}</a>{head_links(active or route, lang)}<main id="main">{body}</main>
+{footer_links(lang)}</body></html>
 """
     path = REPO / route.strip('/') / 'index.html'
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -384,10 +394,11 @@ def refresh_shared_shell():
         if f'<link rel="canonical" href="{BASE}{route}"' not in text or '<header class="site-header">' not in text:
             continue
         active = route
+        lang = 'en' if route == '/scores/en/' else 'zh-CN'
         if route.startswith(('/scores/work/','/scores/edition/')):
             active = '/scores/library/'
-        text = re.sub(r'<header class="site-header">.*?</header>', lambda match:head_links(active), text, count=1, flags=re.S)
-        text = re.sub(r'<footer class="site-footer">.*?</footer>', lambda match:footer_links(), text, count=1, flags=re.S)
+        text = re.sub(r'<header class="site-header">.*?</header>', lambda match:head_links(active, lang), text, count=1, flags=re.S)
+        text = re.sub(r'<footer class="site-footer">.*?</footer>', lambda match:footer_links(lang), text, count=1, flags=re.S)
         css_pattern = r'<link\b[^>]*href="/scores/community/campus\.css(?:\?[^\"]*)?"[^>]*>'
         script_pattern = r'<script\b[^>]*src="/scores/community/campus-nav\.js(?:\?[^\"]*)?"[^>]*></script>'
         text = re.sub(css_pattern, lambda match:css, text, count=1) if re.search(css_pattern,text) else text.replace('</head>',css+'</head>',1)

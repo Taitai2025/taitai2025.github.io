@@ -8,13 +8,16 @@ import {JSDOM} from 'jsdom';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const origin='https://taitai2025.github.io';
 const discussion='https://github.com/Taitai2025/taitai2025.github.io/discussions';
-const routes=['/scores/','/scores/community/','/scores/community/share/','/scores/community/participate/'];
+const routes=['/scores/','/scores/en/','/scores/community/','/scores/community/share/','/scores/community/participate/'];
 const source=fs.readFileSync(path.join(root,'scores/community/community.js'),'utf8');
 function page(route){return new JSDOM(fs.readFileSync(path.join(root,route,'index.html'),'utf8'),{url:origin+route,runScripts:'outside-only'});}
 test('community front door retains working search, catalogue, planner and actual discussions',()=>{
   const dom=page('/scores/');try{
     const d=dom.window.document;
-    assert.equal(d.querySelector('h1').textContent,'高校国乐社区');
+    assert.equal(d.querySelector('h1').textContent,'国乐同台');
+    assert.match(d.querySelector('.campus-platform').textContent,/全球高校民族乐团共建/);
+    assert.ok(d.querySelector('a[href="/scores/orchestras/submit/"]'));
+    assert.ok(d.querySelector('a[href="/scores/en/"][hreflang=en]'));
     const form=d.querySelector('form[action="/scores/search/"]');
     assert.ok(form);assert.equal(form.method,'get');assert.ok(form.querySelector('input[name=q]'));
     for(const href of ['/scores/library/','/scores/open/','/scores/sources/','/scores/repertoire-index/','/scores/events/','/scores/orchestras/','/scores/community/','/scores/tools/','/scores/planner/'])assert.ok(d.querySelector(`a[href="${href}"]`),href);
@@ -23,6 +26,17 @@ test('community front door retains working search, catalogue, planner and actual
     assert.equal(d.querySelectorAll('.campus-four').length,1);
     assert.ok(d.querySelectorAll('.campus-editions a[href^="/scores/work/"]').length>=3);
     assert.ok(d.querySelector('.campus-hero-photo img[width][height][alt]'));
+    assert.ok(d.querySelectorAll('.campus-hero-photo [data-photo-frame]').length >= 2);
+    assert.ok(d.querySelector('.campus-hero-photo [data-photo-controls][hidden]'));
+  }finally{dom.window.close();}
+});
+test('English welcome has its own language and contribution paths',()=>{
+  const dom=page('/scores/en/');try{
+    const d=dom.window.document;
+    assert.equal(d.documentElement.lang,'en');
+    assert.equal(d.querySelector('h1').textContent,'Guoyue Together');
+    assert.equal(d.querySelector('link[hreflang=zh-CN]').href,origin+'/scores/');
+    assert.match(d.querySelector('#join a[href^="mailto:"]').href,/time%20zone|time\+zone/);
   }finally{dom.window.close();}
 });
 test('all new pages have real links, unique IDs and native keyboard navigation',()=>{
