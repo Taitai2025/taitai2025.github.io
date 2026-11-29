@@ -74,3 +74,5 @@
 - [变复用谱步长的梯度范数前因子](./variable-reuse-norm-prefactors/)
 - [投影 BB 的两步欧氏收缩与纯 BB2 扩张例](./projected-bb-two-update-stability/)
 - [有限随机种子下的等谱矩阵查询](./finite-seed-isospectral-query/)
+- [变复用谱步长在零与临界指数之间的收敛](./variable-reuse-zero-critical/)
+- [投影 BB1 的两步锐阈值与三步收缩](./projected-bb1-sharp-threshold/)

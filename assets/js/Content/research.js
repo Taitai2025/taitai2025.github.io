@@ -941,9 +941,9 @@ window.RESEARCH_CONTENT = {
         "bb-three-step-endpoint-extremizers",
         "bb-arbitrary-spectrum-prefix"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.29",
-      "pages": 6,
+      "pages": 11,
       "archive": true
     },
     {
@@ -990,6 +990,38 @@ window.RESEARCH_CONTENT = {
       "version": "0.1",
       "releaseDate": "2026.11.29",
       "pages": 7,
+      "archive": true
+    },
+    {
+      "id": "variable-reuse-zero-critical",
+      "zh": "变复用谱步长在零与临界指数之间的收敛",
+      "en": "Spectral convergence under variable step reuse between zero and the critical exponent",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "variable-reuse-norm-prefactors",
+        "variable-reuse-spectral-gradient",
+        "continuous-spectrum-sublinear-delay"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 9,
+      "archive": true
+    },
+    {
+      "id": "projected-bb1-sharp-threshold",
+      "zh": "投影 BB1 的两步锐阈值与三步收缩",
+      "en": "Sharp two-update contraction and an explicit three-update bound for projected Barzilai–Borwein steps",
+      "groupZh": "重启、投影与线搜索",
+      "groupEn": "Restart, projection and line search",
+      "related": [
+        "projected-bb-two-update-stability",
+        "projected-bb-critical-cone",
+        "projected-bb-sharp-two-step"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 10,
       "archive": true
     }
   ],
