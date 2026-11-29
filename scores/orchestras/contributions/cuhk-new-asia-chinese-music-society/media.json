@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "cuhk-new-asia-chinese-music-society",
+  "media": [
+    {
+      "id": "cuhk-new-asia-chinese-music-society-1976-history-programme",
+      "kind": "programme",
+      "url": "https://www.na.cuhk.edu.hk/new-asia-online-history-archives/exhibits-of-history-gallery/shatin-period/house-program-for-the-15th-anniversary-concert-of-chinese-music-society-of-new-asia-college/?lang=zh-hant",
+      "caption": "查看新亚国乐会十五周年原特刊、节目与演出照片",
+      "credit": "香港中文大学新亚书院校史馆",
+      "sourceUrl": "https://www.na.cuhk.edu.hk/new-asia-online-history-archives/exhibits-of-history-gallery/shatin-period/house-program-for-the-15th-anniversary-concert-of-chinese-music-society-of-new-asia-college/?lang=zh-hant",
+      "rights": "仅提供原发布渠道，照片、海报和节目单由原发布方展示。",
+      "publicDisplayApproved": false,
+      "eventIds": [
+        "cuhk-new-asia-chinese-music-society-1976-anniversary"
+      ]
+    }
+  ]
+}

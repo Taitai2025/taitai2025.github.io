@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "hkustsu-chinese-orchestra",
+  "events": [
+    {
+      "id": "hkustsu-chinese-orchestra-2026-shaw-gala",
+      "title": "逸夫演藝中心五週年慶典匯演",
+      "date": "2026-09-02",
+      "dateLabel": "2026-09-02",
+      "time": "19:30",
+      "city": "香港",
+      "venue": "香港科技大学逸夫演艺中心主厅",
+      "status": "completed",
+      "description": "校方将《天龙八部》列为两团联奏，并另列中乐团独立演奏的三首曲目。下列是中乐团参与的节目。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "天龙八部组曲",
+          "note": "与学生会管弦乐团联奏《俩忘烟水里》《万水千山纵横》"
+        },
+        {
+          "title": "男儿当自强"
+        },
+        {
+          "title": "旱天雷"
+        },
+        {
+          "title": "龙腾虎跃"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "香港科大原始节目分团名单",
+          "url": "https://calendar.hkust.edu.hk/events/shaw-auditorium-5th-anniversary-celebration-gala-yifuyanyizhongxinwuzhounianqingdianhuiyan"
+        },
+        {
+          "label": "香港科大校方演出回顾与现场组图",
+          "url": "https://hkust.edu.hk/zh-hans/boundless/article/canvas-campus-talent-shaw-auditorium-celebrates-five-years-creativity"
+        }
+      ],
+      "mediaIds": [
+        "hkustsu-chinese-orchestra-2026-gala-official-photos"
+      ],
+      "utcOffset": "+08:00"
+    },
+    {
+      "id": "hkustsu-chinese-orchestra-2026-annual-performance",
+      "title": "2026 年度音乐会",
+      "date": "2026-04-24",
+      "dateLabel": "2026-04-24",
+      "time": "20:00",
+      "city": "香港",
+      "venue": "场地待核",
+      "status": "completed",
+      "description": "学生会活动档案给出的本团年度演出日期和当地时间。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [
+        {
+          "label": "香港科大学生会中乐团年度活动",
+          "url": "https://hkustsu.hkust.edu.hk/societies/activities/7"
+        }
+      ],
+      "mediaIds": [],
+      "utcOffset": "+08:00"
+    }
+  ]
+}

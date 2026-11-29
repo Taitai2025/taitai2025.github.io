@@ -73,3 +73,22 @@ test('source-backed international programmes preserve the performed selections a
     assert.match(malaya.querySelector('summary small').textContent, /2024 年$/);
   } finally { window.close(); }
 });
+
+test('archived repertoire distinguishes documented team performances from other acts at the same event', () => {
+  const query = new URLSearchParams({q:'春江花月夜',orchestra:'stanford-baipu-chinese-music-ensemble',year:'2025'});
+  const window = openPage(`?${query}`);
+  try {
+    window.eval(code);
+    const doc = window.document;
+    const stanford = [...doc.querySelectorAll('[data-repertoire-card]:not([hidden])')];
+    assert.equal(stanford.length,1);
+    assert.match(stanford[0].querySelector('summary strong').textContent,/Spring Serenade/);
+    assert.ok(stanford[0].querySelector('a[href^="https://web.stanford.edu/"]'));
+    const gala = doc.querySelector('[data-repertoire-card][data-orchestra="hkustsu-chinese-orchestra"]');
+    assert.equal(gala.querySelectorAll('[data-repertoire-song]').length,4);
+    assert.match(gala.textContent,/天龙八部组曲.*联奏/s);
+    assert.doesNotMatch(gala.textContent,/拉德茨基/);
+    const historical = doc.querySelector('[data-repertoire-card][data-orchestra="cuhk-new-asia-chinese-music-society"][data-year="1976"]');
+    assert.match(historical.querySelector('[data-repertoire-song*="春江花月夜"]').textContent,/前任导师和名誉会员/);
+  } finally { window.close(); }
+});

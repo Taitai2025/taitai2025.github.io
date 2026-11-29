@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "cityuhk-chinese-orchestra",
+  "state": "ready",
+  "publicationBasis": "public-source",
+  "name": "香港城市大學中樂團 · CityUHK Chinese Orchestra",
+  "university": "香港城市大学",
+  "country": "中国",
+  "city": "香港",
+  "summary": "参加城大学生艺术节的校园中乐团，主办过高校联合演出，并与粤剧和胡琴演奏者合作。",
+  "intro": [
+    "城大年报记载该团参与艺术节十周年开幕音乐会。同届四校联合的闭幕演出由城大学生发展处主办。",
+    "后续艺术节中，乐团与粤剧演员合作呈现《粵樂傳新》，也参与融合中乐与武术的《劍膽琴心》。"
+  ],
+  "sections": [],
+  "sourceLinks": [
+    {
+      "label": "城大艺术节资料",
+      "url": "https://www.cityu.edu.hk/ctspc/af24.shtml"
+    },
+    {
+      "label": "城大年报校园演出合照及说明",
+      "url": "https://www.cityu.edu.hk/annual-report/2024-25/assets/pdf/2025_EC02_30A.pdf"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "香港城市大学学生艺术节",
+      "url": "https://www.cityu.edu.hk/ctspc/af26.shtml"
+    }
+  ],
+  "aliases": [
+    "CityU CO",
+    "城大中乐团",
+    "香港城大中乐团"
+  ],
+  "credit": "国乐同台据学校、乐团与演出主办方公开档案整理",
+  "updatedOn": "2026-11-30"
+}

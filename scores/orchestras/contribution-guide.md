@@ -38,6 +38,11 @@
 | 厦门大学马来西亚分校雅南华乐团 | `xmum-yanan-chinese-orchestra` | [orchestra/xmum-yanan-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/xmum-yanan-chinese-orchestra) |
 | 马来亚大学华乐团 | `malaya-chinese-orchestra` | [orchestra/malaya-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/malaya-chinese-orchestra) |
 | 清华大学学生艺术团民乐队 | `tsinghua-chinese-orchestra` | [orchestra/tsinghua-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/tsinghua-chinese-orchestra) |
+| 斯坦福白朴中乐团 | `stanford-baipu-chinese-music-ensemble` | [orchestra/stanford-baipu-chinese-music-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/stanford-baipu-chinese-music-ensemble) |
+| 牛津大学中乐团 | `oxford-chinese-orchestra` | [orchestra/oxford-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/oxford-chinese-orchestra) |
+| 香港科技大學學生會中樂團 | `hkustsu-chinese-orchestra` | [orchestra/hkustsu-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/hkustsu-chinese-orchestra) |
+| 香港城市大學中樂團 | `cityuhk-chinese-orchestra` | [orchestra/cityuhk-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/cityuhk-chinese-orchestra) |
+| 香港中文大學新亞國樂會 | `cuhk-new-asia-chinese-music-society` | [orchestra/cuhk-new-asia-chinese-music-society](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/cuhk-new-asia-chinese-music-society) |
 
 可以先打开[乐团共建工作台](https://taitai2025.github.io/scores/orchestras/workbench/)，选本团并切换「乐团介绍」或「演出与节目」。编辑简介后下载 `profile.json`；补充演出、节目和公开媒体后下载 `events.json` 与 `media.json`。下载完成后，可把实际有变更的文件随修改申请提交。若本团分支已有尚未公开的更新，请把本次变更合并到分支里的新版本。
 
