@@ -264,7 +264,7 @@ def contribution_panel(*, compact=False):
     </ol>'''
     return f'''<section class="orchestra-contribute" id="contribute" aria-labelledby="contribute-title"><div class="shell">
     <div class="orchestra-section-heading"><div><p class="eyebrow">一起留下校园里的中国声音</p><h2 id="contribute-title">下一站，是你的校园。</h2></div><p>{intro}</p></div>{requirements}
-    <div class="actions"><a class="button primary" href="{CONTACT}">提交乐团资料</a><a class="button" href="{e(INTAKE_MAILTO)}">通过邮箱投稿</a><a class="button" href="{DIRECTORY}intake-template.txt" download>下载资料模板</a><a class="button" href="{DIRECTORY}高校乐团自主维护指南.md">本团自主维护指南</a><a class="button" href="/scores/campus-events/">各校演出与自主更新</a></div>
+    <div class="actions"><a class="button primary" href="{CONTACT}">提交乐团资料</a><a class="button" href="{e(INTAKE_MAILTO)}">通过邮箱投稿</a><a class="button" href="{DIRECTORY}intake-template.txt" download>下载资料模板</a><a class="button" href="{DIRECTORY}contribution-guide.md">本团自主维护指南</a><a class="button" href="/scores/campus-events/">各校演出与自主更新</a></div>
     <p class="orchestra-fine">专属收录页面提供资料清单、邮件草稿与微信 / QQ 联系方式。也可直接将介绍与照片发至 <a href="{e(INTAKE_MAILTO)}">{e(INTAKE_EMAIL)}</a>，由维护者核对后收录。点击或下载不会自动提交资料。</p></div></section>'''
 
 

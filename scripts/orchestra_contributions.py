@@ -264,7 +264,7 @@ def build(api,records=None,known_slugs=()):
         if slug not in known_slugs:
             p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record),active='/scores/orchestras/',styles=(asset_url(),))
     intro=api.hero('乐团自主投稿','各校演出与自主更新','来自各团公开投稿的简介、演出时间、场地和节目资料。与全国主要乐团演出日历分开整理；具体安排请核对本团原始公告。')
-    intro+='<section class="shell"><p><a href="/scores/orchestras/高校乐团自主维护指南.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
+    intro+='<section class="shell"><p><a href="/scores/orchestras/contribution-guide.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
     intro+=''.join('<h2><a href="/scores/orchestras/'+slug+'/#member-contribution">'+e(r['profile']['name'])+'</a></h2>'+''.join(event_html(r,x) for x in r['events']) for slug,r in ready.items())
     if not ready:intro+='<p>目前尚无经本团确认、进入正式站点的自主维护记录。已收录乐团可以从各自目录开始填写，核对后通过投稿分支提交。</p>'
     api.output('/scores/campus-events/','各校演出与自主更新','查看各高校民族乐团自主提交的公开介绍、演出时间与场地、节目单和获准展示的海报，保留原始公告与资料署名。',intro+'</section>',active='/scores/orchestras/',styles=(asset_url(),))
