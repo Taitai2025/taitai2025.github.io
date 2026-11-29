@@ -28,7 +28,7 @@ MIB = 1024 ** 2
 BATCH_LIMIT = 420 * MIB
 PUSH_MAX = 450 * MIB
 MAX_PDF = 100 * MIB
-TAG = r"minyue-jianpu-\d{8}(?:-twelve)?"
+TAG = r"minyue-jianpu-(?:\d{8}(?:-twelve)?|gb2025-[a-z]+(?:-[a-z]+)*-\d{8}-v[1-9]\d*)"
 HEX_DIGEST = re.compile(r"[a-f0-9]{64}")
 USER_AGENT = "Taitai2025 score catalogue publication"
 
