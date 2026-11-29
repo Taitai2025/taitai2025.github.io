@@ -15,7 +15,7 @@
 - [滞后乘法更新与实验设计](https://taitai2025.github.io/research/#working-delayed-design)
 - [周期 Ritz 步长的光滑非二次实现](https://taitai2025.github.io/research/#working-smooth-ritz)
 - [一次曲率查询如何决定坐标步长](https://taitai2025.github.io/research/#working-coordinate-query)
-- [固定方向的曲率查询预算](https://taitai2025.github.io/research/#working-curvature-query-budget)
+- [固定方向的曲率查询预算](./curvature-query-budget/)
 - [用两个梯度样本判定弦点可停止](https://taitai2025.github.io/research/#working-certified-chord)
 - [下一步梯度更小，ABBmin1 为何反而晚停](https://taitai2025.github.io/research/#working-cold-window)
 

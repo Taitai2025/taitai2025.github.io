@@ -165,16 +165,18 @@ window.RESEARCH_CONTENT = {
     },
     {
       "id": "curvature-query-budget",
-      "version": "0.1",
-      "releaseDate": "2026.11.26",
       "zh": "固定方向的曲率查询预算",
       "en": "Query budgets for directional curvature",
       "groupZh": "曲率信息与步长",
       "groupEn": "Curvature information and stepsizes",
       "related": [
-        "coordinate-query"
+        "coordinate-query",
+        "noisy-missing-curvature"
       ],
-      "pages": 7
+      "version": "0.2",
+      "releaseDate": "2026.11.29",
+      "pages": 12,
+      "archive": true
     },
     {
       "id": "certified-chord",
@@ -692,11 +694,13 @@ window.RESEARCH_CONTENT = {
       "groupZh": "谱步长与 BB 方法",
       "groupEn": "Spectral steps and BB methods",
       "related": [
+        "two-step-bb-warm-ratios",
+        "bb-arbitrary-spectrum-prefix",
         "alternating-bb-fixed-score-potential"
       ],
-      "version": "0.1",
-      "releaseDate": "2026.11.28",
-      "pages": 6,
+      "version": "0.2",
+      "releaseDate": "2026.11.29",
+      "pages": 8,
       "archive": true
     },
     {
@@ -860,9 +864,9 @@ window.RESEARCH_CONTENT = {
         "alternating-bb-four-phase-sharp-bound",
         "large-spectrum-bb-switching"
       ],
-      "version": "0.3",
+      "version": "0.4",
       "releaseDate": "2026.11.29",
-      "pages": 13,
+      "pages": 16,
       "archive": true
     },
     {
