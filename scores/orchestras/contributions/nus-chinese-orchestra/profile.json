@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "nus-chinese-orchestra",
+  "state": "ready",
+  "publicationBasis": "public-source",
+  "name": "新加坡国立大学华乐团 · NUS Chinese Orchestra",
+  "university": "新加坡国立大学",
+  "aliases": ["国大华乐团", "NUSCO", "National University of Singapore"],
+  "country": "新加坡",
+  "city": "新加坡",
+  "summary": "创立于1973年的高校华乐团，与新加坡其他学校的学生共同排练和演出。",
+  "intro": [
+    "新加坡国立大学把华乐团纳入 Arts for All 的表演实践体系，学生可以在专业之外参与合奏训练。",
+    "“和鸣绽放”项目中，参加的初级学院学生与国大学生共同排练，并在校内的 Ho Bee Auditorium 演出。"
+  ],
+  "sections": [],
+  "sourceLinks": [
+    {
+      "label": "新加坡国立大学学生社团目录",
+      "url": "https://nusync.nus.edu.sg/club_signup?club_url=NCAS&view=all"
+    },
+    {
+      "label": "新加坡国立大学联合演出报道",
+      "url": "https://news.nus.edu.sg/arts-for-all-enriches-arts-community-within-and-beyond-nus/"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "杨秀桃音乐学院演出页",
+      "url": "https://www.ystmusic.nus.edu.sg/event/nus-chinese-orchestra-261101/"
+    }
+  ],
+  "credit": "国乐同台据学校与乐团公开档案整理",
+  "updatedOn": "2026-11-30"
+}

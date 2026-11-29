@@ -21,6 +21,13 @@ const galleryStatus = (current, total = photoCount) => new RegExp(`^${current} /
 const directory = '/scores/orchestras/';
 const detail = `${directory}ustc-nmou/`;
 const routes = [directory, ...data.orchestras.map(entry => `${directory}${entry.slug}/`)];
+const contributionDir = path.join(root, directory, 'contributions');
+const newGroups = fs.readdirSync(contributionDir, { withFileTypes: true })
+  .filter(entry => entry.isDirectory() && !data.orchestras.some(group => group.slug === entry.name))
+  .sort((left, right) => left.name.localeCompare(right.name))
+  .map(entry => JSON.parse(fs.readFileSync(path.join(contributionDir, entry.name, 'profile.json'), 'utf8')))
+  .filter(profile => profile.state === 'ready');
+const groupSlugs = [...data.orchestras.map(entry => entry.slug), ...newGroups.map(profile => profile.orchestraSlug)];
 const entryFor = route => data.orchestras.find(entry => route === `${directory}${entry.slug}/`);
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 // Static page inspections never evaluate scripts, so a single inert window
@@ -135,8 +142,8 @@ await check('static pages remain useful without JavaScript or a data fetch', asy
           assert.doesNotMatch(s.q('.orchestra-detail-hero').textContent, /70\s*余|23\s*届/);
         }
       } else {
-        assert.equal(s.all('.orchestra-directory-card').length, data.orchestras.length);
-        assert.ok(s.q('.orchestra-collection-note').textContent.includes(`当前收录 ${data.orchestras.length} 支乐团`));
+        assert.equal(s.all('.orchestra-directory-card').length, groupSlugs.length);
+        assert.ok(s.q('.orchestra-collection-note').textContent.includes(`当前收录 ${groupSlugs.length} 支乐团`));
       }
     } finally { await s.close(); }
   }
@@ -166,13 +173,18 @@ await check('SEO describes real entries and uses real local photographs', async 
         assert.ok(!JSON.stringify(schema).includes('numberOfEmployees'));
       } else {
         const collection = schema['@graph'].find(node => node['@type'] === 'CollectionPage');
-        assert.equal(collection.mainEntity.numberOfItems, data.orchestras.length);
-        assert.deepEqual(collection.mainEntity.itemListElement.map(item => item.url), data.orchestras.map(entry => `https://taitai2025.github.io${directory}${entry.slug}/`));
+        assert.equal(collection.mainEntity.numberOfItems, groupSlugs.length);
+        assert.deepEqual(collection.mainEntity.itemListElement.map(item => item.url), groupSlugs.map(slug => `https://taitai2025.github.io${directory}${slug}/`));
       }
       for (const img of s.all('img')) {
-        assert.ok(img.alt.length > 10);
-        assert.ok(Number(img.width) > 0 && Number(img.height) > 0);
-        assert.ok(fs.existsSync(path.join(root, img.getAttribute('src'))));
+        const src = img.getAttribute('src');
+        assert.ok(img.alt.trim());
+        if (src.startsWith('/')) {
+          assert.ok(Number(img.width) > 0 && Number(img.height) > 0);
+          assert.ok(fs.existsSync(path.join(root, src)));
+        } else {
+          assert.equal(new URL(src).protocol, 'https:');
+        }
       }
       for (const [selector, attribute, asset] of [
         ['link[rel=stylesheet]', 'href', '/scores/orchestras/showcase.css'],
@@ -240,14 +252,37 @@ await check('empty results explain the next step; reset restores results and foc
     s.type('[data-showcase-search]', '尚未收录的另一所学校');
     assert.equal(s.all('[data-showcase-entry]:not([hidden])').length, 0);
     assert.equal(s.q('[data-showcase-empty]').hidden, false);
-    assert.ok(s.q('[data-showcase-status]').textContent.includes(`0 / ${data.orchestras.length}`));
+    assert.ok(s.q('[data-showcase-status]').textContent.includes(`0 / ${groupSlugs.length}`));
     assert.equal(new URL(s.w.location.href).searchParams.get('from'), 'homepage');
     assert.equal(s.w.location.hash, '#orchestra-list');
     s.q('[data-showcase-reset]').click();
-    assert.equal(s.all('[data-showcase-entry]:not([hidden])').length, data.orchestras.length);
+    assert.equal(s.all('[data-showcase-entry]:not([hidden])').length, groupSlugs.length);
     assert.equal(s.q('[data-showcase-empty]').hidden, true);
     assert.equal(s.doc.activeElement, s.q('[data-showcase-search]'));
     assert.equal(new URL(s.w.location.href).searchParams.get('q'), null);
+  } finally { await s.close(); }
+});
+
+await check('public-source entries are discoverable and link to the original programmes and photographs', async () => {
+  const s = surface();
+  try {
+    for (const profile of newGroups.filter(group => group.publicationBasis === 'public-source')) {
+      const route = `${directory}${profile.orchestraSlug}/`;
+      const expected = s.all('[data-showcase-entry]').find(card => card.querySelector(`h3 a[href="${route}"]`));
+      assert.ok(expected, `Missing directory card for ${profile.orchestraSlug}`);
+      const label = profile.aliases?.[0] || profile.name;
+      s.type('[data-showcase-search]', label);
+      assert.equal(expected.hidden,false,label);
+      const page = surface(route,{run:false});
+      try {
+        assert.equal(page.q('link[rel=canonical]').href,`https://taitai2025.github.io${route}`);
+        assert.equal(page.q('#member-contribution h2').textContent,'公开资料与演出记录');
+        assert.ok(page.q('#member-contribution .contribution-sources a[href^="https://"]'));
+        for (const media of page.all('#member-contribution figure img')) {
+          assert.ok(media.alt.trim());
+        }
+      } finally { await page.close(); }
+    }
   } finally { await s.close(); }
 });
 
@@ -321,7 +356,7 @@ await check('every listed orchestra opens its own static detail, gallery and per
       } finally { await s.close(); }
     }
     listing.q('[data-showcase-reset]').click();
-    assert.equal(listing.all('[data-showcase-entry]:not([hidden])').length, data.orchestras.length);
+    assert.equal(listing.all('[data-showcase-entry]:not([hidden])').length, groupSlugs.length);
   } finally { await listing.close(); }
 });
 

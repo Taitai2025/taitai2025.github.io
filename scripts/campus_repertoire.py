@@ -2,7 +2,8 @@
 from hashlib import sha256
 from html import escape
 import json
-from pathlib import Path
+import re
+import unicodedata
 from urllib.parse import urlencode
 
 import orchestra_archive
@@ -16,7 +17,53 @@ def read_json(path):
     return json.loads(path.read_text(encoding='utf-8'))
 
 
-def collect(root):
+def event_key(slug, date, title):
+    if not date:
+        return None
+    normalized = unicodedata.normalize('NFKC', title).casefold()
+    return slug, date, ''.join(char for char in normalized if char.isalnum())
+
+
+def add_contributions(orchestras, programmes, contributions):
+    existing = {}
+    for row in programmes:
+        key = event_key(row['orchestra'], row['date'], row['event'])
+        if key:
+            existing.setdefault(key, []).append(row)
+    for slug, record in contributions.items():
+        profile = record['profile']
+        if profile['state'] != 'ready':
+            continue
+        for event in record['events']:
+            if event['status'] in {'cancelled', 'postponed'} or not event['programme']:
+                continue
+            title, date = event['title'], event['date'] or ''
+            detail = f'/scores/orchestras/{slug}/#{event["id"]}'
+            found = existing.get(event_key(slug, date, title), [])
+            official = [{'url': detail, 'label': '乐团自主更新'}, *event['sourceLinks']]
+            if len(found) == 1:
+                saved = found[0]
+                saved.setdefault('additionalSources', []).extend(official)
+                # An update adds track information without losing the archive's
+                # order, attribution, performances and source-backed tracks.
+                previous = {event_key(slug, date, song['title']) for song in saved['items']}
+                if event['status']=='completed':
+                    saved['items'].extend(song for song in event['programme']
+                                          if event_key(slug, date, song['title']) not in previous)
+                continue
+            orchestras.setdefault(slug, {'name': profile['name'], 'shortName': profile['name'],
+                                         'aliases': profile.get('aliases',[])})
+            year = re.match(r'^(\d{4})(?:[-年]|$)', date or event['dateLabel'])
+            basis = '公开资料整理' if profile.get('publicationBasis') == 'public-source' else '乐团自主供稿'
+            status = '演出公告 · ' if event['status'] == 'scheduled' else ''
+            programmes.append({'orchestra': slug, 'event': title, 'date': date,
+                'dateLabel': event['dateLabel'], 'year': int(year[1]) if year else None,
+                'status': event['programmeStatus'], 'label': status + basis,
+                'ordered': event['programmeStatus']=='complete', 'source': detail, 'sourceLabel': '本团演出与节目',
+                'additionalSources': event['sourceLinks'], 'items': event['programme']})
+
+
+def collect(root, contributions=None):
     directory = root / 'scores/orchestras'
     orchestras = {entry['slug']: entry for entry in read_json(directory / 'data.json')['orchestras']}
     programmes = []
@@ -40,6 +87,8 @@ def collect(root):
         if entry['orchestra'] not in orchestras or not entry['items'] or not entry['source'].startswith('https://'):
             raise ValueError(f'Programme requires a known orchestra, a source and recorded works: {entry["event"]}')
         programmes.append({**entry, 'status': 'selection'})
+    if contributions:
+        add_contributions(orchestras, programmes, contributions)
     programmes.sort(key=lambda row: (row['year'] or 0, row['date'], row['event']), reverse=True)
     return orchestras, programmes
 
@@ -53,7 +102,7 @@ def programme_card(api, orchestra, entry):
     title = entry['event']
     track_rows = []
     for song in entry['items']:
-        tags = ' · '.join(song.get(key, '') for key in ('form', 'note') if song.get(key))
+        tags = ' · '.join(song[key] for key in ('form', 'composer', 'note') if song.get(key))
         song_search = f'{song["title"]} {tags}'
         query = urlencode({'q': song['title']})
         score = api.anchor('/scores/search/?' + query, '找谱')
@@ -65,9 +114,11 @@ def programme_card(api, orchestra, entry):
     scope = LABELS[entry['status']]
     note = f'<p>{escape(entry["note"])}</p>' if entry.get('note') else ''
     evidence = api.anchor(entry['source'], entry['sourceLabel'])
+    evidence += ''.join(api.anchor(row['url'], row['label']) for row in entry.get('additionalSources', []))
     group = api.anchor('/scores/orchestras/' + entry['orchestra'] + '/', orchestra['shortName'])
     list_tag = 'ol' if entry.get('ordered') else 'ul'
-    search = ' '.join((title, orchestra['name'], orchestra['shortName'], entry['dateLabel'], entry['label']))
+    search = ' '.join((title, orchestra['name'], orchestra['shortName'], entry['dateLabel'], entry['label'],
+                       *orchestra.get('aliases', [])))
     return f'''<details class="repertoire-card" data-repertoire-card
  data-orchestra="{escape(entry['orchestra'], quote=True)}" data-year="{entry['year'] or ''}"
  data-search="{escape(search, quote=True)}">
@@ -79,8 +130,8 @@ def programme_card(api, orchestra, entry):
 </details>'''
 
 
-def build(api):
-    orchestras, programmes = collect(api.REPO)
+def build(api, contributions=None):
+    orchestras, programmes = collect(api.REPO, contributions)
     slugs = {entry['orchestra'] for entry in programmes}
     years = sorted({entry['year'] for entry in programmes if entry['year']}, reverse=True)
     group_options = ''.join(f'<option value="{escape(slug, quote=True)}">{escape(group["name"])}</option>'
@@ -90,8 +141,8 @@ def build(api):
     tracks = sum(len(entry['items']) for entry in programmes)
     body = f'''<div class="repertoire-page" data-campus-repertoire>
   <section class="repertoire-hero"><div class="frame">
-    <nav aria-label="面包屑"><a href="/scores/">国乐谱汇</a><span aria-hidden="true">/</span>演出曲目</nav>
-    <h1>演出曲目</h1><p>沿着历年节目单看各校选曲，按乐团、年份或曲名查找。每份记录附有节目出处。</p>
+    <nav aria-label="面包屑"><a href="/scores/">国乐同台</a><span aria-hidden="true">/</span>演出曲目</nav>
+    <h1>演出曲目</h1><p>查各校的历年节目单和已公布的演出曲目，可按乐团、年份或曲名筛选。每份记录附有节目出处。</p>
     <dl><div><dt>乐团</dt><dd>{len(slugs)}</dd></div><div><dt>节目记录</dt><dd>{len(programmes)}</dd></div>
     <div><dt>曲目出现次数</dt><dd>{tracks}</dd></div></dl>
   </div></section>
@@ -108,6 +159,6 @@ def build(api):
     <div class="repertoire-list">{cards}</div>
   </section>
 </div>'''
-    api.output(ROUTE, '演出曲目', '查询高校乐团历年节目单、曲目、演出视频和已核实的稿源。',
+    api.output(ROUTE, '演出曲目', '查询高校乐团节目单、曲目、回看视频和可核实的出处。',
                body, active=ROUTE, script=asset(api.REPO, 'repertoire.js'),
                styles=(asset(api.REPO, 'repertoire.css'),))

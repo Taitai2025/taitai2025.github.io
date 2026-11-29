@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "umich-qingyun",
+  "media": [
+    {
+      "id": "umich-qingyun-2026-poster",
+      "kind": "poster",
+      "url": "https://qingyunumich.org/archive",
+      "caption": "查看年度音乐会海报及影像档案",
+      "credit": "清韵民乐社",
+      "sourceUrl": "https://qingyunumich.org/archive",
+      "rights": "链接至原机构公开页面，图片和节目单由原机构发布。",
+      "publicDisplayApproved": false,
+      "eventIds": [
+        "umich-qingyun-2026-from-silk-to-symphony"
+      ]
+    }
+  ]
+}

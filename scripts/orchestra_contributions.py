@@ -131,13 +131,18 @@ def validate_one(tree,slug,paths):
         require(name in LIMITS or bool(re.fullmatch(r'media/[a-z0-9]+(?:[-_][a-z0-9]+)*\.(?:jpg|jpeg|png|webp|pdf)',name)),'目录内有未允许文件: '+name)
     require({'profile.json','events.json','media.json'}<=set(names),'每团需有profile.json、events.json、media.json')
     profile=tree.json(base+'profile.json',LIMITS['profile.json']);events=tree.json(base+'events.json',LIMITS['events.json']);media=tree.json(base+'media.json',LIMITS['media.json'])
-    fields(profile,('schemaVersion','orchestraSlug','state','name','university','country','city','summary','intro','sections','sourceLinks','officialLinks','credit','updatedOn'),('schemaVersion','orchestraSlug','state','name','university','country','city','summary','intro','sections','sourceLinks','officialLinks','credit','updatedOn'),'简介')
+    profile_required=('schemaVersion','orchestraSlug','state','name','university','country','city','summary','intro','sections','sourceLinks','officialLinks','credit','updatedOn')
+    fields(profile,(*profile_required,'coverMediaId','publicationBasis','aliases'),profile_required,'简介')
     fields(events,('schemaVersion','orchestraSlug','events'),('schemaVersion','orchestraSlug','events'),'活动')
     fields(media,('schemaVersion','orchestraSlug','media'),('schemaVersion','orchestraSlug','media'),'媒体')
     for obj in (profile,events,media):require(type(obj['schemaVersion']) is int and obj['schemaVersion']==1 and obj['orchestraSlug']==slug,'文件slug必须与本团目录完全一致')
     require(profile['state'] in {'draft','ready'},'state只允许draft或ready')
+    require(profile.get('publicationBasis','member') in {'member','public-source'},'publicationBasis无效')
     date.fromisoformat(profile['updatedOn'])
     for key in ('name','university','country','city','credit'):text(profile[key],key,240)
+    aliases=profile.get('aliases',[])
+    require(isinstance(aliases,list) and len(aliases)<=12,'aliases应为不超过12个公开别名')
+    for alias in aliases:text(alias,'公开别名',120)
     text(profile['summary'],'简介摘要',600)
     require(isinstance(profile['intro'],list) and 1<=len(profile['intro'])<=12,'intro应为1–12段文字')
     for value in profile['intro']:text(value,'简介正文',2400)
@@ -197,6 +202,13 @@ def validate_one(tree,slug,paths):
                 size=image_size(raw,ext);require(all(type(item.get(k)) is int and 0<item[k]<=10000 for k in ('width','height')),'图片需填写真实尺寸，最长边不超过10000')
                 require(size==(item['width'],item['height']),'图片尺寸与文件不符')
         else:public_url(item['url'])
+    if profile.get('coverMediaId') is not None:
+        cover_id=profile['coverMediaId']
+        text(cover_id,'封面照片 ID',200)
+        cover=media_map.get(cover_id)
+        require(cover and cover['kind']=='photo' and cover['publicDisplayApproved'] and
+                Path(urlsplit(cover['url']).path).suffix.lower() in {'.jpg','.jpeg','.png','.webp'},
+                '封面需登记为获准公开展示的照片，并提供可直接加载的图片地址')
     require(total<=50*1024**2,'每团上传媒体总量不能超过50MiB')
     require(local_media=={n for n in names if n.startswith('media/')},'存在未登记或无许可说明的媒体文件')
     for event in event_map.values():
@@ -230,6 +242,11 @@ def scoped_changes(repo,base,head,slug=None):
         if profile in old:
             a=before.json(profile,LIMITS['profile.json']);b=tree.json(profile,LIMITS['profile.json'])
             require(a['name']==b['name'] and a['university']==b['university'],'团名或学校身份更改请由维护者单独核对，不在普通投稿PR中改归属')
+            require(a.get('publicationBasis','member')==b.get('publicationBasis','member'),
+                    '公开来源整理转为本人投稿须由维护者确认')
+        else:
+            b=tree.json(profile,LIMITS['profile.json'])
+            require(b.get('publicationBasis','member')=='member','公开来源整理须由站点维护者审核')
     records=load_all(repo,head);require(chosen in records,'不能删除整团投稿目录')
     return chosen,len(paths),records[chosen]
 
@@ -271,7 +288,8 @@ def detail_section(record):
     events=''.join(event_html(record,x) for x in sorted(record['events'],key=lambda x:x['date'] or '',reverse=True))
     sections='<p>声部：'+e('、'.join(p['sections']))+'</p>' if p['sections'] else ''
     official='<h3>本团公开入口</h3>'+source_html(p['officialLinks']) if p['officialLinks'] else ''
-    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>乐团自主维护资料</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p><p>{e(p["summary"])}</p>{intro}{sections}{source_html(p["sourceLinks"])}{official}'+('<h2>本团演出与节目</h2>'+events if events else '')+'</section>'
+    title='公开资料与演出记录' if p.get('publicationBasis')=='public-source' else '乐团自主维护资料'
+    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p><p>{e(p["summary"])}</p>{intro}{sections}{source_html(p["sourceLinks"])}{official}'+('<h2>本团演出与节目</h2>'+events if events else '')+'</section>'
 
 def build(api,records=None,known_slugs=()):
     records=records if records is not None else load_all();ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
@@ -279,9 +297,13 @@ def build(api,records=None,known_slugs=()):
         if slug not in known_slugs:
             p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record),active='/scores/orchestras/',styles=(asset_url(),))
     actions = '<div class="hero-actions">'+api.anchor('/scores/orchestras/submit/','提交本团资料','button primary')+api.anchor('/scores/en/#join','English submissions','button')+'</div>'
-    intro=api.hero('乐团自主投稿','各校演出与自主更新','由各校乐团提交简介、演出时间、场地和节目资料。演出按原始公告的当地日期与时间显示，从对应乐团页面查看出处。',actions)
+    intro=api.hero('高校乐团档案','各校演出与自主更新','查找各校公布的日期、场地和曲目。乐团自主投稿与本站根据公开来源整理的记录均标明出处，演出时间以举办地当地时间显示。',actions)
     intro+='<section class="shell"><p><a href="/scores/orchestras/contribution-guide.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
-    intro+=''.join('<h2><a href="/scores/orchestras/'+slug+'/#member-contribution">'+e(r['profile']['name'])+'</a></h2>'+''.join(event_html(r,x) for x in r['events']) for slug,r in ready.items())
+    for slug, record in ready.items():
+        profile=record['profile']
+        basis='公开资料整理' if profile.get('publicationBasis')=='public-source' else '乐团自主维护'
+        intro+='<h2><a href="/scores/orchestras/'+slug+'/#member-contribution">'+e(profile['name'])+'</a></h2>'
+        intro+='<p class="meta">'+basis+'</p>'+''.join(event_html(record,x) for x in record['events'])
     if not ready:intro+='<p>目前尚无经本团确认、进入正式站点的自主维护记录。已收录乐团可以从各自目录开始填写，核对后通过投稿分支提交。</p>'
-    api.output('/scores/campus-events/','各校演出与自主更新','查看各高校民族乐团自主提交的公开介绍、演出时间与场地、节目单和获准展示的海报，保留原始公告与资料署名。',intro+'</section>',active='/scores/orchestras/',styles=(asset_url(),))
+    api.output('/scores/campus-events/','各校演出与自主更新','查看各高校民族乐团的演出时间与场地、节目单和获准展示的海报，保留原始公告与资料署名。',intro+'</section>',active='/scores/orchestras/',styles=(asset_url(),))
     return ready

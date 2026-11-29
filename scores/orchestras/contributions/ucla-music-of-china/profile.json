@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "ucla-music-of-china",
+  "state": "ready",
+  "publicationBasis": "public-source",
+  "name": "UCLA 中国音乐乐团 · Music of China Ensemble",
+  "university": "加州大学洛杉矶分校",
+  "aliases": ["Chinese Music Ensemble at UCLA", "University of California, Los Angeles"],
+  "country": "美国",
+  "city": "洛杉矶",
+  "summary": "UCLA民族音乐学系的课程乐团，学习与演奏江南丝竹、古琴、古筝、昆曲和中国器乐合奏。",
+  "intro": [
+    "乐团由 Chi Li 指导，通过课程与音乐会实践开展民族器乐教学。院方介绍列有二胡、古筝、笛、扬琴、琵琶和阮等项目。",
+    "音乐会包含传统合奏、曲艺和当代改编，学校网站提供多场节目单供查阅。"
+  ],
+  "sections": [
+    "拉弦",
+    "弹拨",
+    "吹管",
+    "打击"
+  ],
+  "sourceLinks": [
+    {
+      "label": "UCLA音乐学院课程乐团资料",
+      "url": "https://schoolofmusic.ucla.edu/ensembles/music-of-china-ensemble/"
+    },
+    {
+      "label": "UCLA 60周年资料",
+      "url": "https://schoolofmusic.ucla.edu/music-of-china-ensemble-celebrates-its-60th-anniversary-with-fundraiser-to-provide-all-students-the-opportunity-to-learn-and-perform-traditional-chinese-music/"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "UCLA Music of China Ensemble",
+      "url": "https://schoolofmusic.ucla.edu/ensembles/music-of-china-ensemble/"
+    }
+  ],
+  "credit": "国乐同台据学校与乐团公开档案整理",
+  "updatedOn": "2026-11-30"
+}

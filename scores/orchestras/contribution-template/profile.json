@@ -4,8 +4,10 @@
   "state": "draft",
   "name": "请填写乐团正式名称",
   "university": "请填写所属高校",
+  "aliases": [],
   "country": "请填写国家或地区",
   "city": "请填写城市",
+  "coverMediaId": null,
   "summary": "请填写可以公开的简短介绍",
   "intro": [
     "请填写本团介绍，保留资料出处。"
