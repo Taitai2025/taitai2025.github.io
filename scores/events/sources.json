@@ -63,6 +63,16 @@
       "entries": ["hao-hao-zhong-yuan", "shan-xi-yin-xiang", "yi-zhou-yue", "wan-qu-hua-zheng-hong", "qi-ming-wei-xin", "mu-ge-yu-shi"]
     },
     {
+      "id": "ncpa-beijing-orchestra-dec-2026", "name": "国家大剧院智慧管家 · 开票公告", "mode": "manual", "adapter": "pinned",
+      "url": "https://www.bjnews.com.cn/detail/1794910566019093.html",
+      "entries": ["yan-yi-jing-dian", "dong-yun-jing-hua"],
+      "entryEvidence": "official-page-manual"
+    },
+    {
+      "id": "szculture-huayuesuyun-2027", "name": "苏州文投 · 2027新年音乐会开票公告", "mode": "manual", "adapter": "pinned",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34452121"
+    },
+    {
       "id": "shanghai-putuo-tan-dun", "name": "上海普陀文旅 · 海心剧院演出公告", "mode": "verify", "adapter": "pinned",
       "url": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
       "anchors": ["《太空·贝多芬》", "海心剧院", "上海歌剧院交响乐团", "《太空流水》"],

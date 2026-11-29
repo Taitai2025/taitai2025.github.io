@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-11-30",
-  "lastRefreshAttemptAt": "2026-11-30T03:17:05+08:00",
+  "lastRefreshAttemptAt": "2026-11-30T05:15:45+08:00",
   "events": [
     {
       "id": "event-b7246b1dc3a7a1",
@@ -71,6 +71,29 @@
       "verificationMethod": "official-page-parser",
       "sourceSha256": "696281ba8c65efa1c44a69e9a4cfcf2d38ebd73ede0dbeee8bf6b5e370f80465",
       "reviewState": "source-verified"
+    },
+    {
+      "id": "event-f0e0c736ed959b",
+      "sourceId": "ncpa-beijing-orchestra-dec-2026",
+      "sourceName": "国家大剧院智慧管家 · 开票公告",
+      "sourceUrl": "https://www.bjnews.com.cn/detail/1794910566019093.html",
+      "title": "《演绎经典》北京民族乐团音乐会",
+      "sourceTitle": "《演绎经典》北京民族乐团音乐会",
+      "performer": "北京民族乐团",
+      "venue": "国家大剧院·音乐厅",
+      "city": "北京",
+      "starts": [
+        "2026-12-09T19:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-09T19:30+08:00 · 国家大剧院·音乐厅",
+      "firstVerifiedAt": "2026-11-30T05:15:45+08:00",
+      "verifiedAt": "2026-11-30T05:15:45+08:00",
+      "lastAttemptAt": "2026-11-30T05:15:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "9bb17d366be69ae732c56e76c8f28a29a531a444928eb9764864b30a036398be",
+      "reviewState": "source-verified",
+      "sourceEntry": "yan-yi-jing-dian"
     },
     {
       "title": "《长乐未央》李心草与中央民族乐团新年音乐会",
@@ -165,6 +188,29 @@
       "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
       "reviewState": "source-verified",
       "sourceEntry": "mu-ge-yu-shi"
+    },
+    {
+      "id": "event-afcacc3c26e5f0",
+      "sourceId": "ncpa-beijing-orchestra-dec-2026",
+      "sourceName": "国家大剧院智慧管家 · 开票公告",
+      "sourceUrl": "https://www.bjnews.com.cn/detail/1794910566019093.html",
+      "title": "《中华四季·冬韵京华》北京民族乐团2026乐季闭幕音乐会",
+      "sourceTitle": "《中华四季·冬韵京华》北京民族乐团2026乐季闭幕音乐会",
+      "performer": "北京民族乐团",
+      "venue": "国家大剧院·音乐厅",
+      "city": "北京",
+      "starts": [
+        "2026-12-18T19:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-18T19:30+08:00 · 国家大剧院·音乐厅",
+      "firstVerifiedAt": "2026-11-30T05:15:45+08:00",
+      "verifiedAt": "2026-11-30T05:15:45+08:00",
+      "lastAttemptAt": "2026-11-30T05:15:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "9bb17d366be69ae732c56e76c8f28a29a531a444928eb9764864b30a036398be",
+      "reviewState": "source-verified",
+      "sourceEntry": "dong-yun-jing-hua"
     },
     {
       "id": "event-4ab272bd7d1b5b",
@@ -375,6 +421,35 @@
       "verificationMethod": "official-page-parser",
       "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
       "reviewState": "source-verified"
+    },
+    {
+      "id": "event-2d9ccf50ed5bdb",
+      "sourceId": "szculture-huayuesuyun-2027",
+      "sourceName": "苏州文投 · 2027新年音乐会开票公告",
+      "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34452121",
+      "title": "《华乐苏韵》民族交响新年音乐会",
+      "sourceTitle": "《华乐苏韵》民族交响新年音乐会",
+      "performer": "苏州民族管弦乐团",
+      "venue": "苏州文化艺术中心大剧院",
+      "city": "苏州",
+      "starts": [
+        "2027-01-01T19:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-01T19:30+08:00 · 苏州文化艺术中心大剧院",
+      "firstVerifiedAt": "2026-11-30T05:15:45+08:00",
+      "verifiedAt": "2026-11-30T05:15:45+08:00",
+      "lastAttemptAt": "2026-11-30T05:15:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "09c685f60022a0774ff768ffa205923b8f0fdba72159821c06966705c745e603",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "我的祖国",
+        "江苏民歌联奏",
+        "牡丹亭·游园",
+        "丝绸之路",
+        "龙舞"
+      ]
     },
     {
       "title": "胡司令與掌門人",
