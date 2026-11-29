@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 from urllib.parse import quote, urlparse
 import orchestra_archive
+import orchestra_contributions
 
 ROOT = Path(__file__).resolve().parent.parent
 DIRECTORY = '/scores/orchestras/'
@@ -236,7 +237,7 @@ def breadcrumb_schema(base, items):
 def emit(api, route, title, description, body, schema, photo):
     script_version = sha256((ROOT / SCRIPT.lstrip('/')).read_bytes()).hexdigest()[:12]
     style_version = sha256((ROOT / STYLE.lstrip('/')).read_bytes()).hexdigest()[:12]
-    api.output(route, title, description, body, active=DIRECTORY, script=f'{SCRIPT}?v={script_version}', schema=schema)
+    api.output(route, title, description, body, active=DIRECTORY, script=f'{SCRIPT}?v={script_version}', schema=schema,styles=(orchestra_contributions.asset_url(),) if route.count('/')<=4 else ())
     path = api.REPO / route.strip('/') / 'index.html'
     head = f'<link rel="stylesheet" href="{STYLE}?v={style_version}">'
     if photo:
@@ -251,7 +252,7 @@ def emit(api, route, title, description, body, schema, photo):
                 version = sha256(file.read_bytes()).hexdigest()[:12]
                 head += f'<link rel="stylesheet" href="{asset}?v={version}">' if filename.endswith('.css') else f'<script src="{asset}?v={version}" defer></script>'
     html = path.read_text(encoding='utf-8').replace('</head>', head + '</head>', 1)
-    path.write_text(html, encoding='utf-8')
+    path.write_text(html, encoding='utf-8',newline='\n')
 
 
 def contribution_panel(*, compact=False):
@@ -263,7 +264,7 @@ def contribution_panel(*, compact=False):
     </ol>'''
     return f'''<section class="orchestra-contribute" id="contribute" aria-labelledby="contribute-title"><div class="shell">
     <div class="orchestra-section-heading"><div><p class="eyebrow">一起留下校园里的中国声音</p><h2 id="contribute-title">下一站，是你的校园。</h2></div><p>{intro}</p></div>{requirements}
-    <div class="actions"><a class="button primary" href="{CONTACT}">提交乐团资料</a><a class="button" href="{e(INTAKE_MAILTO)}">通过邮箱投稿</a><a class="button" href="{DIRECTORY}intake-template.txt" download>下载资料模板</a></div>
+    <div class="actions"><a class="button primary" href="{CONTACT}">提交乐团资料</a><a class="button" href="{e(INTAKE_MAILTO)}">通过邮箱投稿</a><a class="button" href="{DIRECTORY}intake-template.txt" download>下载资料模板</a><a class="button" href="{DIRECTORY}高校乐团自主维护指南.md">本团自主维护指南</a><a class="button" href="/scores/campus-events/">各校演出与自主更新</a></div>
     <p class="orchestra-fine">专属收录页面提供资料清单、邮件草稿与微信 / QQ 联系方式。也可直接将介绍与照片发至 <a href="{e(INTAKE_MAILTO)}">{e(INTAKE_EMAIL)}</a>，由维护者核对后收录。点击或下载不会自动提交资料。</p></div></section>'''
 
 
@@ -402,6 +403,7 @@ def detail_body(item):
     if item['name'].startswith(item['university']):
         display_name = e(item['university']) + '<br>' + e(item['name'][len(item['university']):])
     story = ''.join(f'<p>{e(paragraph)}</p>' for paragraph in item['intro'])
+    contribution_nav = '<a href="#member-contribution">本团更新</a>' if item.get('_contribution') and item['_contribution']['profile']['state']=='ready' else ''
     timeline = []
     for record in item['timeline']:
         url, label = record_source(item, record['source'])
@@ -430,9 +432,10 @@ def detail_body(item):
     <div class="orchestra-detail-title"><div><p class="eyebrow">{e(item['country'])} · {e(item['province'])} · {e(item['city'])}</p><h1>{display_name}</h1>{english}</div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(item['shortName'])}"><span>{e(item['shortName'])}</span><p>{e(monogram_note)}</p></div></div>
     <p class="orchestra-detail-lede">{e(item.get('heroLine', '从一次合奏，到一段共同的大学时光。'))}</p><div class="actions"><a class="button orchestra-hero-button" href="#performances">听一场音乐会 <span aria-hidden="true">↓</span></a>{official_button}</div>
     {photo_story_html([(item, photo) for photo in hero_photos(item)], identifier=item['slug'] + '-hero-photographs', label=item['shortName'] + ' 舞台与日常精选', extra_class='orchestra-hero-photo')}</div></section>
-    <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{'<a href="#history">历年专场</a><a href="#activities">活动档案</a><a href="#programmes">曲目记录</a><a href="#albums">活动相册</a>' if archive else ''}{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">影像记录</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
+    <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{contribution_nav}{'<a href="#history">历年专场</a><a href="#activities">活动档案</a><a href="#programmes">曲目记录</a><a href="#albums">活动相册</a>' if archive else ''}{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">影像记录</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
     <section class="shell orchestra-section" id="story" aria-labelledby="story-title"><div class="orchestra-story-grid"><article class="orchestra-story-copy"><p class="eyebrow">认识 {e(item['shortName'])}</p><h2 id="story-title">因为国乐，<br>我们在这里相遇。</h2>{story}<p class="orchestra-story-source">{link('#sources', '查看介绍与照片的资料出处', 'orchestra-inline-link')}</p><ul class="orchestra-voices" style="--voice-count:{len(item['sections'])}" aria-label="乐团声部">{sections}</ul></article><aside class="orchestra-history" aria-labelledby="history-title"><p class="eyebrow">一些留下来的时刻</p><h2 id="history-title">{e(history_title)}</h2><ol>{''.join(timeline)}</ol></aside></div>
     <div class="orchestra-life-grid">{life}</div></section>
+    {orchestra_contributions.detail_section(item.get('_contribution'))}
     {archive_intro}{yearbook_html(item)}{gallery_html(item)}{orchestra_archive.albums_html(archive) if archive else ''}{videos_html(item)}
     {archive_sources}{source_section_html(item)}
     {contribution_panel(compact=True)}</div>'''
@@ -440,6 +443,12 @@ def detail_body(item):
 
 def build_showcase(api):
     entries = load_data()
+    contributions = orchestra_contributions.load_all()
+    for item in entries:
+        record = contributions.get(item['slug'])
+        if record:
+            require(record['profile']['name']==item['name'] and record['profile']['university']==item['university'],'投稿简介与既有乐团身份不一致：'+item['slug'])
+        item['_contribution'] = record
     archive_routes = []
     base = api.BASE
     directory_description = f'走进高校民族乐团的舞台与日常，浏览真实活动照片、音乐会回看与资料出处。当前收录 {len(entries)} 支乐团，面向全球高校持续征集。'
@@ -483,4 +492,5 @@ def build_showcase(api):
             archive_routes.extend(orchestra_archive.build_event_pages(api, item, item['_archive'], emit))
     target = api.REPO / 'scores/orchestras/intake-template.txt'
     target.write_text(INTAKE_TEMPLATE, encoding='utf-8')
+    orchestra_contributions.build(api,contributions,known_slugs=[item['slug'] for item in entries])
     return [DIRECTORY, *(DIRECTORY + item['slug'] + '/' for item in entries), *archive_routes]

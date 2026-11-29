@@ -1,0 +1,271 @@
+"""Validate public per-orchestra data and render it without running submitted code."""
+from datetime import date
+from hashlib import sha256
+from html import escape
+import io
+import ipaddress
+import json
+from pathlib import Path
+import re
+import struct
+import subprocess
+from urllib.parse import parse_qsl, urlsplit
+
+ROOT = Path(__file__).resolve().parent.parent
+DIRECTORY = 'scores/orchestras/contributions'
+SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*\Z')
+LIMITS = {'profile.json':128*1024,'events.json':512*1024,'media.json':128*1024,'README.md':64*1024}
+SECRET = re.compile(r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|Score-[A-Za-z0-9_-]{20,})\b')
+PRIVATE_QUERY = {'token','access_token','password','secret','signature','sig','auth','authorization','ticket','key','api_key','x-amz-signature','x-amz-credential','x-goog-signature'}
+
+def require(ok, message):
+    if not ok: raise ValueError(message)
+
+def fields(obj, allowed, required, label):
+    require(isinstance(obj,dict),label+': 应为JSON对象')
+    require(not(set(obj)-set(allowed)),label+': 存在未允许字段 '+', '.join(sorted(set(obj)-set(allowed))))
+    require(set(required)<=set(obj),label+': 缺少必要字段')
+
+def text(value, label, maximum=3000, empty=False):
+    require(isinstance(value,str) and (empty or value.strip()) and len(value)<=maximum,label+': 文字为空或过长')
+    require(not any(ord(c)<32 and c not in '\n\r\t' for c in value),label+': 含控制字符')
+    require(not SECRET.search(value),label+': 含疑似非公开凭据或谱件口令')
+    return value
+
+def public_url(value):
+    text(value,'公开链接',2000)
+    u=urlsplit(value)
+    require(u.scheme=='https' and u.hostname and not u.username and not u.password and not u.port,'来源必须是无凭据的HTTPS公开链接')
+    host=u.hostname.lower()
+    require(host not in {'localhost','127.0.0.1','::1'} and '.' in host and not host.endswith(('.local','.internal','.localhost')),'不能使用本机或内部链接')
+    try:ipaddress.ip_address(host)
+    except ValueError:pass
+    else:raise ValueError('公开来源请使用机构域名')
+    require(not({k.lower() for k,v in parse_qsl(u.query)} & PRIVATE_QUERY),'不能提交临时授权、密码或会话链接')
+    require(not (host=='mp.weixin.qq.com' and u.path not in {'/s'} and not u.path.startswith('/s/')),'公众号仅收公开文章链接')
+    require('\\' not in value,'链接不能含反斜杠')
+    return value
+
+def links(rows,label):
+    require(isinstance(rows,list) and len(rows)<=30,label+': 链接数无效')
+    seen=set()
+    for row in rows:
+        fields(row,('label','url','publishedOn'),('label','url'),label)
+        text(row['label'],label,200);public_url(row['url'])
+        require(row['url'] not in seen,label+': 重复链接');seen.add(row['url'])
+        if row.get('publishedOn'):date.fromisoformat(row['publishedOn'])
+
+def unique_pairs(pairs):
+    result={}
+    for k,v in pairs:
+        require(k not in result,'JSON含重复字段: '+k);result[k]=v
+    return result
+
+class PublicTree:
+    def __init__(self,repo=ROOT,ref=None):self.repo=Path(repo).resolve();self.ref=ref
+    def git(self,*args):
+        result=subprocess.run(['git','--no-optional-locks','--no-replace-objects','-c','protocol.allow=never','-c','core.fsmonitor=false','-C',str(self.repo),*args],stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=40)
+        require(result.returncode==0,'本地Git只读查询失败');return result.stdout
+    def files(self):
+        if self.ref:
+            raw=self.git('ls-tree','-r','-z','--full-tree',self.ref,'--',DIRECTORY)
+            result=[]
+            for line in raw.split(b'\0'):
+                if not line:continue
+                meta,path=line.split(b'\t',1)
+                require(meta.split()[0]==b'100644' and meta.split()[1]==b'blob','投稿目录不能含可执行文件、符号链接或子模块')
+                result.append(path.decode('utf-8'))
+            return result
+        base=self.repo/DIRECTORY
+        if not base.exists():return []
+        result=[]
+        for p in base.rglob('*'):
+            require(not p.is_symlink(),'投稿目录不能含符号链接')
+            if p.is_file():result.append(p.relative_to(self.repo).as_posix())
+        return result
+    def read(self,path,maximum):
+        require(path.startswith(DIRECTORY+'/') and '..' not in path.split('/') and '\\' not in path,'投稿路径越界')
+        if self.ref:
+            size=int(self.git('cat-file','-s',self.ref+':'+path))
+            require(size<=maximum,'投稿文件过大: '+path)
+            return self.git('cat-file','blob',self.ref+':'+path)
+        p=self.repo/path
+        require(p.resolve().is_relative_to((self.repo/DIRECTORY).resolve()) and not p.is_symlink(),'投稿路径越界')
+        require(p.stat().st_size<=maximum,'投稿文件过大: '+path)
+        return p.read_bytes()
+    def json(self,path,maximum):
+        raw=self.read(path,maximum);text(raw.decode('utf-8'),'公开JSON',maximum)
+        return json.loads(raw,object_pairs_hook=unique_pairs)
+
+def image_size(raw,extension):
+    if extension=='.png':
+        require(raw.startswith(b'\x89PNG\r\n\x1a\n') and raw[12:16]==b'IHDR' and len(raw)>=24,'PNG格式与扩展名不符')
+        return struct.unpack('>II',raw[16:24])
+    if extension=='.webp':
+        require(raw[:4]==b'RIFF' and raw[8:12]==b'WEBP' and len(raw)>=30,'WebP格式与扩展名不符')
+        kind=raw[12:16]
+        if kind==b'VP8X':return int.from_bytes(raw[24:27],'little')+1,int.from_bytes(raw[27:30],'little')+1
+        if kind==b'VP8L':
+            require(raw[20]==47,'WebP编码无效');v=int.from_bytes(raw[21:25],'little');return (v&16383)+1,((v>>14)&16383)+1
+        require(kind==b'VP8 ' and raw[23:26]==b'\x9d\x01\x2a','WebP编码无效')
+        return struct.unpack('<H',raw[26:28])[0]&16383,struct.unpack('<H',raw[28:30])[0]&16383
+    require(extension in {'.jpg','.jpeg'} and raw[:2]==b'\xff\xd8','JPEG格式与扩展名不符')
+    i=2
+    while i+4<len(raw):
+        if raw[i]!=255:i+=1;continue
+        while i<len(raw) and raw[i]==255:i+=1
+        marker=raw[i];i+=1
+        if marker in {0,1,216,217,*range(208,216)}:continue
+        length=int.from_bytes(raw[i:i+2],'big');require(length>=2,'JPEG段无效')
+        if marker in {192,193,194,195,197,198,199,201,202,203,205,206,207}:
+            return int.from_bytes(raw[i+5:i+7],'big'),int.from_bytes(raw[i+3:i+5],'big')
+        i+=length
+    raise ValueError('JPEG缺少尺寸信息')
+
+def validate_one(tree,slug,paths):
+    require(bool(SLUG.fullmatch(slug)),'乐团slug格式无效')
+    base=DIRECTORY+'/'+slug+'/'
+    names=[p[len(base):] for p in paths]
+    require(len(names)<=204,'每团文件数不能超过204')
+    for name in names:
+        require(name in LIMITS or bool(re.fullmatch(r'media/[a-z0-9]+(?:[-_][a-z0-9]+)*\.(?:jpg|jpeg|png|webp|pdf)',name)),'目录内有未允许文件: '+name)
+    require({'profile.json','events.json','media.json'}<=set(names),'每团需有profile.json、events.json、media.json')
+    profile=tree.json(base+'profile.json',LIMITS['profile.json']);events=tree.json(base+'events.json',LIMITS['events.json']);media=tree.json(base+'media.json',LIMITS['media.json'])
+    fields(profile,('schemaVersion','orchestraSlug','state','name','university','country','city','summary','intro','sections','sourceLinks','officialLinks','credit','updatedOn'),('schemaVersion','orchestraSlug','state','name','university','country','city','summary','intro','sections','sourceLinks','officialLinks','credit','updatedOn'),'简介')
+    fields(events,('schemaVersion','orchestraSlug','events'),('schemaVersion','orchestraSlug','events'),'活动')
+    fields(media,('schemaVersion','orchestraSlug','media'),('schemaVersion','orchestraSlug','media'),'媒体')
+    for obj in (profile,events,media):require(type(obj['schemaVersion']) is int and obj['schemaVersion']==1 and obj['orchestraSlug']==slug,'文件slug必须与本团目录完全一致')
+    require(profile['state'] in {'draft','ready'},'state只允许draft或ready')
+    date.fromisoformat(profile['updatedOn'])
+    for key in ('name','university','country','city','credit'):text(profile[key],key,240)
+    text(profile['summary'],'简介摘要',600)
+    require(isinstance(profile['intro'],list) and 1<=len(profile['intro'])<=12,'intro应为1–12段文字')
+    for value in profile['intro']:text(value,'简介正文',2400)
+    require(isinstance(profile['sections'],list) and len(profile['sections'])<=12,'sections应为声部名称列表')
+    for value in profile['sections']:text(value,'声部',80)
+    links(profile['sourceLinks'],'资料来源');links(profile['officialLinks'],'公开官方入口')
+    require(profile['sourceLinks'],'简介至少提供一项公开来源')
+    require(isinstance(events['events'],list) and len(events['events'])<=100,'单团活动记录最多100项')
+    require(isinstance(media['media'],list) and len(media['media'])<=200,'单团媒体最多200项')
+    event_map={};media_map={};local_media=set();total=0
+    for event in events['events']:
+        fields(event,('id','title','date','dateLabel','time','city','venue','status','description','programmeStatus','programme','sourceLinks','mediaIds'),('id','title','date','dateLabel','time','city','venue','status','description','programmeStatus','programme','sourceLinks','mediaIds'),'活动记录')
+        require(event['id'].startswith(slug+'-') and SLUG.fullmatch(event['id']) and event['id'] not in event_map,'活动ID需以本团slug开头且不重复')
+        event_map[event['id']]=event
+        for key in ('title','dateLabel','city','venue'):text(event[key],key,240)
+        text(event['description'],'活动说明',3000)
+        require(event['status'] in {'scheduled','completed','cancelled','postponed'},'活动状态无效')
+        if event['date'] is not None:date.fromisoformat(event['date'])
+        require(event['time'] is None or bool(re.fullmatch(r'(?:[01][0-9]|2[0-3]):[0-5][0-9]',event['time'])),'时间应为HH:MM或null')
+        require(event['programmeStatus'] in {'not-announced','selection','complete'},'programmeStatus无效')
+        require(isinstance(event['programme'],list) and len(event['programme'])<=100,'节目单无效')
+        require(event['programmeStatus']!='not-announced' or not event['programme'],'未公布节目单不能填写猜测曲目')
+        require(event['programmeStatus']=='not-announced' or bool(event['programme']),'已公布节目单应填写实际曲目')
+        for work in event['programme']:
+            fields(work,('title','composer','note'),('title',),'节目曲目');text(work['title'],'曲名',200)
+            for key in ('composer','note'):
+                if key in work:text(work[key],key,500,empty=True)
+        links(event['sourceLinks'],'活动原始公告');require(event['sourceLinks'],'活动需提供公开公告或原始依据')
+        require(isinstance(event['mediaIds'],list) and len(set(event['mediaIds']))==len(event['mediaIds']),'活动媒体引用重复')
+    for item in media['media']:
+        fields(item,('id','kind','url','caption','credit','sourceUrl','rights','publicDisplayApproved','eventIds','width','height','pages'),('id','kind','url','caption','credit','sourceUrl','rights','publicDisplayApproved','eventIds'),'媒体记录')
+        require(SLUG.fullmatch(item['id']) and item['id'].startswith(slug+'-') and item['id'] not in media_map,'媒体ID需以本团slug开头且不重复')
+        media_map[item['id']]=item
+        require(item['kind'] in {'photo','poster','programme'},'媒体仅收照片、海报、节目单')
+        for key in ('caption','credit','rights'):text(item[key],key,1000)
+        public_url(item['sourceUrl']);require(type(item['publicDisplayApproved']) is bool,'公开展示许可需为true或false')
+        require(isinstance(item['eventIds'],list) and len(item['eventIds'])==len(set(item['eventIds'])) and all(i in event_map for i in item['eventIds']),'媒体不能关联他团、重复或不存在活动')
+        if item['url'].startswith('media/'):
+            require(item['publicDisplayApproved'],'未确认可公开的原件不能上传；可只提交公开原站链接')
+            name=item['url'];require(base+name in paths,'媒体文件不存在或越界')
+            require(name not in local_media,'同一媒体文件重复登记');local_media.add(name)
+            ext=Path(name).suffix.lower();maximum=20*1024**2 if ext=='.pdf' else 12*1024**2
+            raw=tree.read(base+name,maximum);total+=len(raw)
+            if ext=='.pdf':
+                require(item['kind'] in {'programme','poster'} and raw.startswith(b'%PDF-'),'PDF仅收海报/节目单')
+                from pypdf import PdfReader
+                pdf=PdfReader(io.BytesIO(raw));require(not pdf.is_encrypted,'不收加密PDF或谱件口令')
+                require(type(item.get('pages')) is int and 1<=item['pages']==len(pdf.pages)<=20,'PDF页数需与实际一致，且不超过20页')
+                catalog=pdf.trailer['/Root'];require(not any(k in catalog for k in ('/OpenAction','/AA')),'PDF不能附带自动执行动作')
+                require(not any(k in catalog.get('/Names',{}) for k in ('/JavaScript','/EmbeddedFiles')),'PDF不能含脚本或嵌入文件')
+            else:
+                size=image_size(raw,ext);require(all(type(item.get(k)) is int and 0<item[k]<=10000 for k in ('width','height')),'图片需填写真实尺寸，最长边不超过10000')
+                require(size==(item['width'],item['height']),'图片尺寸与文件不符')
+        else:public_url(item['url'])
+    require(total<=50*1024**2,'每团上传媒体总量不能超过50MiB')
+    require(local_media=={n for n in names if n.startswith('media/')},'存在未登记或无许可说明的媒体文件')
+    for event in event_map.values():
+        require(all(i in media_map and event['id'] in media_map[i]['eventIds'] for i in event['mediaIds']),'活动媒体归属必须双向对应')
+    for item in media_map.values():
+        require(all(item['id'] in event_map[i]['mediaIds'] for i in item['eventIds']),'媒体活动归属必须双向对应')
+    for name in names:
+        if name in LIMITS and name.endswith('.md'):text(tree.read(base+name,LIMITS[name]).decode('utf-8'),'公开说明',LIMITS[name])
+    return {'profile':profile,'events':events['events'],'media':media['media']}
+
+def load_all(repo=ROOT,ref=None):
+    tree=PublicTree(repo,ref);groups={}
+    for path in tree.files():
+        parts=path.split('/');require(len(parts)>=5,'投稿文件需放入本团目录')
+        slug=parts[3];groups.setdefault(slug,[]).append(path)
+    return {slug:validate_one(tree,slug,paths) for slug,paths in sorted(groups.items())}
+
+def scoped_changes(repo,base,head,slug=None):
+    require(re.fullmatch(r'[0-9a-f]{40}',base) and re.fullmatch(r'[0-9a-f]{40}',head),'base/head需为完整提交SHA')
+    tree=PublicTree(repo,head)
+    paths=[p.decode('utf-8') for p in tree.git('diff','--no-ext-diff','--no-textconv','--no-renames','--name-only','-z',base,head,'--').split(b'\0') if p]
+    require(paths,'PR没有变更')
+    slugs=set()
+    for path in paths:
+        require(path.startswith(DIRECTORY+'/'),'投稿PR只能修改本团contributions目录；不修改生成页或脚本')
+        pieces=path.split('/');require(len(pieces)>=5 and SLUG.fullmatch(pieces[3]),'投稿路径格式无效');slugs.add(pieces[3])
+    require(len(slugs)==1,'一个投稿PR只允许一个乐团，不可跨团修改')
+    chosen=next(iter(slugs));require(slug is None or chosen==slug,'变更目录与指定乐团不一致')
+    if base!=head:
+        before=PublicTree(repo,base);old=before.files();profile=DIRECTORY+'/'+chosen+'/profile.json'
+        if profile in old:
+            a=before.json(profile,LIMITS['profile.json']);b=tree.json(profile,LIMITS['profile.json'])
+            require(a['name']==b['name'] and a['university']==b['university'],'团名或学校身份更改请由维护者单独核对，不在普通投稿PR中改归属')
+    records=load_all(repo,head);require(chosen in records,'不能删除整团投稿目录')
+    return chosen,len(paths),records[chosen]
+
+def asset_url():return '/scores/orchestras/contributions.css?v='+sha256((ROOT/'scores/orchestras/contributions.css').read_bytes()).hexdigest()[:12]
+def e(value):return escape(str(value),quote=True)
+def source_html(rows):return '<ul class="contribution-sources">'+''.join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(x["label"])}</a></li>' for x in rows)+'</ul>'
+def media_url(slug,item):return '/'+DIRECTORY+'/'+slug+'/'+item['url'] if item['url'].startswith('media/') else item['url']
+
+def event_html(record,event):
+    slug=record['profile']['orchestraSlug'];media={m['id']:m for m in record['media']}
+    status={'scheduled':'演出公告','completed':'活动记录','cancelled':'已取消','postponed':'已延期'}[event['status']]
+    when=event['date'] or event['dateLabel'];when+=(' '+event['time']) if event['time'] else ''
+    programme=''
+    if event['programme']:
+        label={'selection':'已公布部分曲目','complete':'完整节目单'}[event['programmeStatus']]
+        programme='<h4>'+label+'</h4><ol>'+''.join('<li>'+e(w['title'])+(' · '+e(w['composer']) if w.get('composer') else '')+(' <small>'+e(w['note'])+'</small>' if w.get('note') else '')+'</li>' for w in event['programme'])+'</ol>'
+    pictures=''
+    for mid in event['mediaIds']:
+        item=media[mid];url=media_url(slug,item)
+        image=''
+        if item['publicDisplayApproved'] and item['kind'] in {'photo','poster'} and not urlsplit(url).path.lower().endswith('.pdf'):
+            image=f'<a href="{e(url)}"><img src="{e(url)}" alt="{e(item["caption"])}" loading="lazy" decoding="async"></a>'
+        pictures+=f'<figure>{image}<figcaption><a href="{e(url)}">{e(item["caption"])}</a> · {e(item["credit"])} · <a href="{e(item["sourceUrl"])}">原始出处</a><p>{e(item["rights"])}</p></figcaption></figure>'
+    return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {e(when)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_html(event["sourceLinks"])}</article>'
+
+def detail_section(record):
+    if not record or record['profile']['state']!='ready':return ''
+    p=record['profile'];intro=''.join('<p>'+e(t)+'</p>' for t in p['intro'])
+    events=''.join(event_html(record,x) for x in sorted(record['events'],key=lambda x:x['date'] or '',reverse=True))
+    sections='<p>声部：'+e('、'.join(p['sections']))+'</p>' if p['sections'] else ''
+    official='<h3>本团公开入口</h3>'+source_html(p['officialLinks']) if p['officialLinks'] else ''
+    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>乐团自主维护资料</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p><p>{e(p["summary"])}</p>{intro}{sections}{source_html(p["sourceLinks"])}{official}'+('<h2>本团演出与节目</h2>'+events if events else '')+'</section>'
+
+def build(api,records=None,known_slugs=()):
+    records=records if records is not None else load_all();ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
+    for slug,record in ready.items():
+        if slug not in known_slugs:
+            p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record),active='/scores/orchestras/',styles=(asset_url(),))
+    intro=api.hero('乐团自主投稿','各校演出与自主更新','来自各团公开投稿的简介、演出时间、场地和节目资料。与全国主要乐团演出日历分开整理；具体安排请核对本团原始公告。')
+    intro+='<section class="shell"><p><a href="/scores/orchestras/高校乐团自主维护指南.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
+    intro+=''.join('<h2><a href="/scores/orchestras/'+slug+'/#member-contribution">'+e(r['profile']['name'])+'</a></h2>'+''.join(event_html(r,x) for x in r['events']) for slug,r in ready.items())
+    if not ready:intro+='<p>目前尚无经本团确认、进入正式站点的自主维护记录。已收录乐团可以从各自目录开始填写，核对后通过投稿分支提交。</p>'
+    api.output('/scores/campus-events/','各校演出与自主更新','查看各高校民族乐团自主提交的公开介绍、演出时间与场地、节目单和获准展示的海报，保留原始公告与资料署名。',intro+'</section>',active='/scores/orchestras/',styles=(asset_url(),))
+    return ready

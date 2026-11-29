@@ -37,7 +37,7 @@ def hub():
     body += '''</div></div></section><section class="shell">'''+heading('', '讨论方向')+topic_cards()+'''<p class="campus-note">讨论在 GitHub Discussions 中进行。登录 GitHub 后可发起和回复话题；也可以先阅读，或通过邮件分享资料。</p><div class="campus-discussion-links">'''+a(DISCUSSIONS+'/categories/q-a','阅读问答 ↗')+a(DISCUSSIONS+'/categories/show-and-tell','阅读资源与经验分享 ↗')+a(DISCUSSIONS+'/categories/ideas','为社区提建议 ↗')+'''</div></section>'''
     body += '<section class="campus-tinted"><div class="shell">'+heading('', '分享与投稿')+'''<div class="campus-three">
     <article><h3>曲谱与资源</h3><p>分享公开谱源、教程、演出录像或工具，写下适用场景和资料出处。</p>'''+a('/scores/community/share/?type=resource#share-draft','整理资源分享 →')+'''</article>
-    <article><h3>演出信息</h3><p>提供学校、乐团或主办方的公开公告，补齐城市、时间、地点和官方观演入口。</p>'''+a('/scores/events/#submit','补充演出线索 →')+'''</article>
+    <article><h3>演出信息</h3><p>各团可维护自己的日期、场地、节目与海报；全国主要乐团演出另列日历。</p>'''+a('/scores/campus-events/','各校演出与自主更新 →')+'<p>'+a('/scores/events/#submit','全国演出日历与线索 →')+'''</p></article>
     <article><h3>乐团介绍</h3><p>介绍你们的声部、排练和校园故事，配上有图注、可展示的真实照片。</p>'''+a('/scores/orchestras/submit/','提交乐团介绍 →')+'''</article></div></div></section>'''
     body += '<section class="shell"><div class="campus-callout"><div><h2>如何参与</h2><p>写清上下文、保留出处，用友善而具体的回复帮助彼此。</p></div><div class="actions">'+a('/scores/community/participate/','阅读参与指南','button')+a(NEW_TOPIC,'发起一个话题 ↗','button primary')+'</div></div></section></div>'
     return body

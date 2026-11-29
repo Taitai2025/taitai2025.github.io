@@ -1,0 +1,13 @@
+{
+  "id": "your-orchestra-replace-with-real-media-id",
+  "kind": "poster",
+  "url": "https://example.edu/poster.jpg",
+  "caption": "请填写真实海报图注",
+  "credit": "请填写制作者或摄影署名",
+  "sourceUrl": "https://example.edu/concert",
+  "rights": "仅提供公开原站链接；如需上传，先确认并写明展示许可。",
+  "publicDisplayApproved": false,
+  "eventIds": [
+    "your-orchestra-replace-with-real-event-id"
+  ]
+}
