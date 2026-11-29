@@ -305,6 +305,12 @@ def update_records(previous, sources, fetch, now):
     for source in sources:
         source_report={'id':source['id'],'url':source['url'],'mode':source['mode'],'checkedAt':now,'eventsVerified':0,'errors':[]}
         if source['mode']=='manual':
+            manually_verified=[row for row in old.values() if row['sourceId']==source['id']]
+            if manually_verified:
+                source_report['checkedAt']=max(row['verifiedAt'] for row in manually_verified)
+                source_report['eventsVerified']=sum(row['reviewState']=='source-verified' for row in manually_verified)
+            else:
+                source_report.pop('checkedAt')
             source_report['state']='manual-only';report.append(source_report);continue
         try:
             html,_=fetch(source['url'])
@@ -333,8 +339,10 @@ def update_records(previous, sources, fetch, now):
                           'verificationMethod':'official-page-parser','sourceSha256':digest,'reviewState':'source-verified'}
                     # Curated summaries can become inaccurate after a schedule or
                     # title change. Only retain them while these source facts agree.
-                    if before.get('summary') and all(before.get(k)==item.get(k) for k in ('title','venue','starts')):
-                        item['summary']=before['summary']
+                    if all(before.get(k)==item.get(k) for k in ('title','venue','starts')):
+                        for field in ('summary','programmeHighlights'):
+                            if before.get(field):
+                                item[field]=before[field]
                     records[key]=item;source_report['eventsVerified']+=1
                 except Exception as e:
                     source_report['errors'].append({'url':url,'reason':str(e)[:250]})
@@ -364,11 +372,16 @@ def validate(data, sources):
         entry=row.get('sourceEntry','')
         if source.get('entries') or entry:
             assert source['mode']=='manual' and entry in source.get('entries',[]),'unknown program on a shared source'
-            assert row['verificationMethod']=='official-poster-manual','shared program needs organizer poster verification'
+            method=source.get('entryEvidence','official-poster-manual')
+            assert method in ('official-poster-manual','official-page-manual'),'unsupported evidence for a shared source'
+            assert row['verificationMethod']==method and re.fullmatch(r'[0-9a-f]{64}',row['sourceSha256']),'shared program needs a verified organizer announcement'
         key=event_source_key(row)
         assert key not in seen_sources,'duplicate official event source';seen_sources.add(key)
         assert row['reviewState'] in ('source-verified','needs-review')
         assert row['title'] and row['venue'] and row['city'] and row['starts']
+        highlights=row.get('programmeHighlights',[])
+        assert isinstance(highlights,list) and len(highlights)<=12 and all(isinstance(work,str) and 0<len(work.strip())<=80 for work in highlights),'invalid programme highlights'
+        assert len(set(highlights))==len(highlights),'duplicate programme highlight'
         assert len(row['starts'])==len(set(row['starts']))
         assert re.fullmatch(r'[0-9a-f]{64}',row['sourceSha256']) or row['verificationMethod']=='official-page-manual'
         datetime.fromisoformat(row['verifiedAt'])
@@ -399,6 +412,8 @@ def ical(events, as_of, selected=None):
             utc=datetime.fromisoformat(start).astimezone(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
             uid=item['id']+'-'+re.sub(r'\D','',start[:16])+'@taitai2025.github.io'
             desc='官方信息最后核验：'+item['verifiedAt'][:10]+'。仅记录开场时间，结束时间未填。以主办方最新通知为准。\n'+item['sourceName']+'：'+item['sourceUrl']
+            if item.get('programmeHighlights'):
+                desc+='\n节目选摘：'+'、'.join(item['programmeHighlights'])
             lines+=['BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+stamp,'DTSTART:'+utc,'SUMMARY:'+ical_escape(item['title']),'LOCATION:'+ical_escape(item['city']+' · '+item['venue']),'DESCRIPTION:'+ical_escape(desc),'URL:'+item['sourceUrl'],'END:VEVENT']
     return '\r\n'.join(fold_ical(x) for x in [*lines,'END:VCALENDAR'])+'\r\n'
 
@@ -414,16 +429,20 @@ def build(api, as_of=None):
     intro=api.hero('去现场听中国声音','全国国乐演出日历','从官方乐团、场馆与主办方的公开公告中，精选民族管弦乐、国乐名家与跨界舞台。按城市和日期，安排下一次现场聆听。',
         '<div class="hero-actions"><a class="button primary" href="#calendar">查演出</a><a class="button" href="calendar.ics" download>下载全部 iCal</a><a class="button" href="#sources">查看来源与周更</a></div>')
     intro+=f'<section class="shell"><div class="calendar-overview"><p><strong>{len(visible)} 台演出 · {count} 场 · {len(cities)} 个城市</strong><br>本次快照收录：{e("、".join(cities) or "等待官方公告")}。这是精选目录，持续补充全国各地场次。</p><p class="meta">最后一次更新尝试：<time datetime="{e(data.get("lastRefreshAttemptAt",""))}">{e(data.get("lastRefreshAttemptAt","")[:10])}</time>。逐条核验日期见卡片；读取失败会保留上次核验日期。</p></div><p class="callout">演出时间均为当地时间（UTC+8）。票价、余票、入场及变更请以官方页面为准；本站只整理观演信息，不代售门票。</p></section>'
-    filters='<form hidden id="event-filters" class="calendar-filters" aria-label="筛选演出"><label>关键词<input name="q" type="search" placeholder="演出、乐团、场馆或乐器" maxlength="120"></label><label>城市<select name="city"><option value="">全国 · 全部城市</option>'+''.join(f'<option>{e(c)}</option>' for c in cities)+'</select></label><label>时间<select name="period"><option value="upcoming">即将上演</option><option value="7">未来 7 天</option><option value="30">未来 30 天</option><option value="month">本月</option><option value="next">下月</option><option value="custom">自选日期</option></select></label><label>从<input name="from" type="date"></label><label>至<input name="to" type="date"></label><label>形式<select name="kind"><option value="">全部形式</option>'+''.join(f'<option>{e(k)}</option>' for k in sorted(set(r['kind'] for r in visible)))+'</select></label><label>核验<select name="freshness"><option value="">全部记录</option><option value="fresh">14 天内已核验</option><option value="review">需再次核对</option></select></label><div class="calendar-filter-actions"><button type="reset" class="button">清除筛选</button><button type="button" class="button" id="export-filtered">导出筛选结果 iCal</button></div></form>'
+    filters='<form hidden id="event-filters" class="calendar-filters" aria-label="筛选演出"><label>关键词<input name="q" type="search" placeholder="演出、曲目、乐团或场馆" maxlength="120"></label><label>城市<select name="city"><option value="">全国 · 全部城市</option>'+''.join(f'<option>{e(c)}</option>' for c in cities)+'</select></label><label>时间<select name="period"><option value="upcoming">即将上演</option><option value="7">未来 7 天</option><option value="30">未来 30 天</option><option value="month">本月</option><option value="next">下月</option><option value="custom">自选日期</option></select></label><label>从<input name="from" type="date"></label><label>至<input name="to" type="date"></label><label>形式<select name="kind"><option value="">全部形式</option>'+''.join(f'<option>{e(k)}</option>' for k in sorted(set(r['kind'] for r in visible)))+'</select></label><label>核验<select name="freshness"><option value="">全部记录</option><option value="fresh">14 天内已核验</option><option value="review">需再次核对</option></select></label><div class="calendar-filter-actions"><button type="reset" class="button">清除筛选</button><button type="button" class="button" id="export-filtered">导出筛选结果 iCal</button></div></form>'
     cards=[]
     for r in visible:
         starts=[s for s in r['starts'] if s[:10]>=as_of];first=starts[0]
         stale=(date.fromisoformat(as_of)-date.fromisoformat(r['verifiedAt'][:10])).days>14
         label='待再次核对' if stale or r['reviewState']=='needs-review' else '官方来源已核验'
         sessions=''.join(f'<li><time datetime="{e(s)}">{e(s[:10])} · {e(s[11:16])}</time></li>' for s in starts)
-        attrs=f'data-event="{e(r["id"])}" data-city="{e(r["city"])}" data-kind="{e(r["kind"])}" data-verified="{e(r["verifiedAt"][:10])}" data-review="{e(r["reviewState"])}" data-starts="{e(json.dumps(starts))}" data-search="{e(" ".join([r["title"],r["city"],r["venue"],r["performer"],r["kind"]]))}"'
+        highlights=r.get('programmeHighlights',[])
+        search=' '.join([r['title'],r['city'],r['venue'],r['performer'],r['kind'],*highlights])
+        attrs=f'data-event="{e(r["id"])}" data-city="{e(r["city"])}" data-kind="{e(r["kind"])}" data-verified="{e(r["verifiedAt"][:10])}" data-review="{e(r["reviewState"])}" data-starts="{e(json.dumps(starts))}" data-search="{e(search)}"'
         stamp=f'<div class="calendar-date"><span>{e(first[5:7])}月</span><strong>{e(first[8:10])}</strong><small>{e(r["city"])}</small></div>'
         details=f'<p class="meta">{e(r["venue"])}</p>'+(f'<p>{e(r["performer"])}</p>' if r['performer'] else '')+(f'<p>{e(r["summary"])}</p>' if r.get('summary') else '')
+        if highlights:
+            details+=f'<p class="meta">节目选摘 · {e("、".join(highlights))}</p>'
         schedule=f'<ul class="calendar-sessions">{sessions}</ul>' if len(starts)<3 else f'<details><summary>查看 {len(starts)} 个场次</summary><ul class="calendar-sessions">{sessions}</ul></details>'
         export_link=f'<a class="button" href="ics/{e(r["id"])}.ics" download>加入日历</a>' if r['reviewState']=='source-verified' else '<span class="meta">时间待复核，暂不导出</span>'
         cards.append(f'<article class="calendar-card" {attrs}>{stamp}<div class="calendar-card-body"><div class="tags"><span class="pill">{e(r["kind"])}</span><span class="pill calendar-check">{label}</span></div><h2><a href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{e(r["title"])}</a></h2>{details}{schedule}<p class="meta">{e(r["sourceName"])} · 核验 {e(r["verifiedAt"][:10])}</p><div class="actions"><a class="button" href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">查看官方详情 <span aria-hidden="true">↗</span></a>{export_link}</div></div></article>')

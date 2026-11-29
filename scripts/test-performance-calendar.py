@@ -83,9 +83,22 @@ class CalendarTests(unittest.TestCase):
         rows=[program('first'),program('second')]
         refreshed=pc.update_records({'events':rows},[source],unexpected_fetch,'2026-12-01T12:00:00+08:00')
         self.assertEqual({row['id'] for row in refreshed['events']},{row['id'] for row in rows})
+        self.assertEqual(refreshed['sources'][0]['checkedAt'],now)
+        self.assertEqual(refreshed['sources'][0]['eventsVerified'],2)
         pc.validate(refreshed,[source])
         with self.assertRaisesRegex(AssertionError,'unknown program'):
             pc.validate({'events':[program('unknown')]},[source])
+
+    def test_official_announcement_has_distinct_concerts_and_searchable_works(self):
+        data=pc.read_json(pc.AREA/'data.json')
+        beijing=[row for row in data['events'] if row['sourceId']=='ncpa-beijing-orchestra-dec-2026']
+        self.assertEqual({row['starts'][0] for row in beijing},{'2026-12-09T19:30+08:00','2026-12-18T19:30+08:00'})
+        self.assertEqual(len({row['id'] for row in beijing}),2)
+        suzhou=next(row for row in data['events'] if row['sourceId']=='szculture-huayuesuyun-2027')
+        self.assertEqual(suzhou['starts'],['2027-01-01T19:30+08:00'])
+        folded=pc.ical([suzhou],'2026-11-30').replace('\r\n ','')
+        self.assertIn('DTSTART:20270101T113000Z',folded)
+        self.assertIn('节目选摘：我的祖国、江苏民歌联奏、牡丹亭·游园、丝绸之路、龙舞',folded)
 
     def test_committed_data_and_deterministic_snapshot(self):
         data=pc.read_json(pc.AREA/'data.json');pc.validate(data,pc.read_json(pc.AREA/'sources.json')['sources'])

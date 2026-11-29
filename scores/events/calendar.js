@@ -63,7 +63,9 @@
       if (event.reviewState !== 'source-verified') continue;
       for (const start of matches.get(event.id) || []) {
         count++;
-        lines.push('BEGIN:VEVENT', `UID:${event.id}-${start.slice(0, 16).replace(/\D/g, '')}@taitai2025.github.io`, `DTSTAMP:${stamp(event.verifiedAt)}`, `DTSTART:${stamp(start)}`, `SUMMARY:${escapeIcs(event.title)}`, `LOCATION:${escapeIcs(`${event.city} · ${event.venue}`)}`, `DESCRIPTION:${escapeIcs(`官方信息核验：${event.verifiedAt.slice(0, 10)}。仅记录开场时间。以主办方最新公告为准。\n${event.sourceName}：${event.sourceUrl}`)}`, `URL:${event.sourceUrl}`, 'END:VEVENT');
+        const highlights = event.programmeHighlights?.length ? `\n节目选摘：${event.programmeHighlights.join('、')}` : '';
+        const description = `官方信息核验：${event.verifiedAt.slice(0, 10)}。仅记录开场时间。以主办方最新公告为准。\n${event.sourceName}：${event.sourceUrl}${highlights}`;
+        lines.push('BEGIN:VEVENT', `UID:${event.id}-${start.slice(0, 16).replace(/\D/g, '')}@taitai2025.github.io`, `DTSTAMP:${stamp(event.verifiedAt)}`, `DTSTART:${stamp(start)}`, `SUMMARY:${escapeIcs(event.title)}`, `LOCATION:${escapeIcs(`${event.city} · ${event.venue}`)}`, `DESCRIPTION:${escapeIcs(description)}`, `URL:${event.sourceUrl}`, 'END:VEVENT');
       }
     }
     if (!count) { status.textContent = '筛选结果均待复核，暂不导出。请先查看官方详情。'; return; }
