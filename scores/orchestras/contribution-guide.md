@@ -28,6 +28,10 @@
 | 新加坡国立大学华乐团 | `nus-chinese-orchestra` | [orchestra/nus-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/nus-chinese-orchestra) |
 | 密歇根大学清韵民乐社 | `umich-qingyun` | [orchestra/umich-qingyun](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/umich-qingyun) |
 | UCLA 中国音乐乐团 | `ucla-music-of-china` | [orchestra/ucla-music-of-china](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ucla-music-of-china) |
+| 不列颠哥伦比亚大学中国音乐乐团 | `ubc-chinese-music-ensemble` | [orchestra/ubc-chinese-music-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ubc-chinese-music-ensemble) |
+| 香港大學文化聯會中樂團 | `hku-chinese-orchestra` | [orchestra/hku-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/hku-chinese-orchestra) |
+| 悉尼大学音乐学院中国音乐乐团 | `sydney-chinese-music-ensemble` | [orchestra/sydney-chinese-music-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/sydney-chinese-music-ensemble) |
+| 台大薰風國樂團 | `ntu-xunfeng-chinese-orchestra` | [orchestra/ntu-xunfeng-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ntu-xunfeng-chinese-orchestra) |
 
 本团文件都在 `scores/orchestras/contributions/<slug>/`。维护者负责准备和更新官方投稿分支；第一次参与，请先在讨论区或联系页说明所属乐团及可公开核对的身份或资料来源，确认自己的 slug 和投稿目标分支。新乐团先与维护者确认唯一目录名，再使用 `scores/orchestras/contribution-template/` 的起始模板，不借用别团目录。
 
