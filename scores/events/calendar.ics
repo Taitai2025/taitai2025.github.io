@@ -6,6 +6,30 @@ METHOD:PUBLISH
 X-WR-CALNAME:国乐演出日历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
+UID:event-b7246b1dc3a7a1-202612032100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261203T130000Z
+SUMMARY:河南民族乐团原创音乐会《浩浩中原》
+LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-b7246b1dc3a7a1-202612042100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261204T130000Z
+SUMMARY:河南民族乐团原创音乐会《浩浩中原》
+LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
 UID:event-2ca4f9a6e323d8-202612041900@taitai2025.github.io
 DTSTAMP:20261129T170339Z
 DTSTART:20261204T110000Z
@@ -55,6 +79,91 @@ URL:https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55a4029883576b0b2d947
  93.shtml
 END:VEVENT
 BEGIN:VEVENT
+UID:event-c0543f196bc239-202612112100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261211T130000Z
+SUMMARY:民族管弦乐《山西印象》
+LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-c0543f196bc239-202612122100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261212T130000Z
+SUMMARY:民族管弦乐《山西印象》
+LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-dd287823246565-202612112100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261211T130000Z
+SUMMARY:《伊州乐》民族管弦音乐会
+LOCATION:乌鲁木齐 · 新疆艺术剧院剧场
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-dd287823246565-202612122100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261212T130000Z
+SUMMARY:《伊州乐》民族管弦音乐会
+LOCATION:乌鲁木齐 · 新疆艺术剧院剧场
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-ce340d61869938-202612112100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261211T130000Z
+SUMMARY:《牧歌与诗》民族交响融合音乐会
+LOCATION:伊宁 · 伊犁大剧院
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-ce340d61869938-202612122100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261212T130000Z
+SUMMARY:《牧歌与诗》民族交响融合音乐会
+LOCATION:伊宁 · 伊犁大剧院
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-4ab272bd7d1b5b-202612181930@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261218T113000Z
+SUMMARY:江苏省演艺集团民族乐团《华彩绽放》2027新年音乐
+ 会
+LOCATION:南京 · 江苏大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
+  ·《华彩绽放》开票公告：https://m.weibo.cn/2/detail/5363830126
+ 282264
+URL:https://m.weibo.cn/2/detail/5363830126282264
+END:VEVENT
+BEGIN:VEVENT
 UID:event-812ebd31bc8140-202612182000@taitai2025.github.io
 DTSTAMP:20261129T170339Z
 DTSTART:20261218T120000Z
@@ -79,6 +188,18 @@ DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
 URL:https://www.hkco.org/tc/Concerts/Passing-The-Torch.html
 END:VEVENT
 BEGIN:VEVENT
+UID:event-a3ba3f8ca5e4e7-202612182100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261218T130000Z
+SUMMARY:《南风雅乐——湾区花正红》
+LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
 UID:event-d24e1f825e1553-202612191900@taitai2025.github.io
 DTSTAMP:20261129T170339Z
 DTSTART:20261219T110000Z
@@ -90,6 +211,18 @@ DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
  04b4840eb99919e8f788aa5eb.htm
 URL:https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd704b4840eb99919e8f788aa5eb.ht
  m
+END:VEVENT
+BEGIN:VEVENT
+UID:event-ae6db32a4a15e1-202612192100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261219T130000Z
+SUMMARY:《南风雅乐——其命维新》
+LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-743c5d89ed3cd6-202612201430@taitai2025.github.io
@@ -245,6 +378,18 @@ DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
  x?n=0D9B6F778A90E631&s=A988E25D586D5E5D&sms=778856C209BCE527
 URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E
  25D586D5E5D&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
+UID:event-50643e61247482-202701011930@taitai2025.github.io
+DTSTAMP:20261129T191705Z
+DTSTART:20270101T113000Z
+SUMMARY:谭盾《太空·贝多芬》2027新年音乐会
+LOCATION:上海 · 海心剧院
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n上海普陀文
+ 旅 · 海心剧院演出公告：https://www.shpt.gov.cn/wlj-zfbm/xwdt-wl
+ j/20261126/974767.html
+URL:https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-4a198f7233069d-202701152000@taitai2025.github.io

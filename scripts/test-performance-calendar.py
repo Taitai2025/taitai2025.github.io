@@ -35,7 +35,9 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(result['sources'][0]['state'],'unavailable')
 
     def test_empty_body_is_not_fresh_and_export_does_not_invent_duration(self):
-        data=pc.read_json(pc.AREA/'data.json');event=copy.deepcopy(data['events'][0]);event['starts']=['2026-12-11T19:30+08:00']
+        data=pc.read_json(pc.AREA/'data.json')
+        event=copy.deepcopy(next(row for row in data['events'] if row['verificationMethod']=='official-page-parser'))
+        event['starts']=['2026-12-11T19:30+08:00']
         source=next(s for s in pc.read_json(pc.AREA/'sources.json')['sources'] if s['id']==event['sourceId'])
         if source['mode']=='discover':
             source={**source,'mode':'verify','url':event['sourceUrl']}
@@ -66,6 +68,24 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(updated['events'][0]['id'],'event-original')
         self.assertEqual(updated['events'][0]['sourceUrl'],original_link)
         self.assertEqual(updated['sources'][0]['eventsVerified'],1)
+
+    def test_distinct_poster_programs_survive_weekly_refresh(self):
+        url='https://example.org/festival'
+        now='2026-11-30T12:00:00+08:00'
+        source={'id':'festival','name':'Festival','url':url,'mode':'manual','entries':['first','second']}
+        def program(entry):
+            return {'id':pc.record_id(url,entry),'sourceId':'festival','sourceUrl':url,'sourceEntry':entry,
+                    'sourceSha256':'0'*64,'verificationMethod':'official-poster-manual','title':entry,
+                    'city':'乌鲁木齐','venue':'乌鲁木齐音乐厅','starts':['2026-12-11T21:00+08:00'],
+                    'reviewState':'source-verified','verifiedAt':now}
+        def unexpected_fetch(url):
+            self.fail('Manual poster sources should not be fetched by the weekly verifier')
+        rows=[program('first'),program('second')]
+        refreshed=pc.update_records({'events':rows},[source],unexpected_fetch,'2026-12-01T12:00:00+08:00')
+        self.assertEqual({row['id'] for row in refreshed['events']},{row['id'] for row in rows})
+        pc.validate(refreshed,[source])
+        with self.assertRaisesRegex(AssertionError,'unknown program'):
+            pc.validate({'events':[program('unknown')]},[source])
 
     def test_committed_data_and_deterministic_snapshot(self):
         data=pc.read_json(pc.AREA/'data.json');pc.validate(data,pc.read_json(pc.AREA/'sources.json')['sources'])

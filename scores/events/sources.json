@@ -48,6 +48,27 @@
       "dateSection": "演出时间[:：]\\s*(.*?)\\s*演出地点",
       "title": "周末音乐会“红旗漫卷·赓续征途”民族音乐会", "venue": "南京江苏大剧院·音乐厅",
       "performer": "", "kind": "民族音乐会", "maxDetails": 1
+    },
+    {
+      "id": "jscpa-new-year-2027", "name": "江苏大剧院 ·《华彩绽放》开票公告", "mode": "manual", "adapter": "pinned",
+      "url": "https://m.weibo.cn/2/detail/5363830126282264",
+      "anchors": ["江苏大剧院JSCPA", "华彩绽放", "江苏省演艺集团民族乐团", "江苏大剧院·音乐厅"],
+      "dateSection": "演出时间[:：]\\s*(.*?)\\s*演出地点",
+      "title": "江苏省演艺集团民族乐团《华彩绽放》2027新年音乐会", "venue": "江苏大剧院·音乐厅",
+      "performer": "江苏省演艺集团民族乐团", "kind": "民族管弦乐", "maxDetails": 1
+    },
+    {
+      "id": "xinjiang-silk-road-2026", "name": "中国新疆丝绸之路音乐季 · 主办方排期海报", "mode": "manual", "adapter": "pinned",
+      "url": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
+      "entries": ["hao-hao-zhong-yuan", "shan-xi-yin-xiang", "yi-zhou-yue", "wan-qu-hua-zheng-hong", "qi-ming-wei-xin", "mu-ge-yu-shi"]
+    },
+    {
+      "id": "shanghai-putuo-tan-dun", "name": "上海普陀文旅 · 海心剧院演出公告", "mode": "verify", "adapter": "pinned",
+      "url": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
+      "anchors": ["《太空·贝多芬》", "海心剧院", "上海歌剧院交响乐团", "《太空流水》"],
+      "dateSection": "[｜|]演出时间[｜|]\\s*(.*?)\\s*[｜|]演出地点[｜|]",
+      "title": "谭盾《太空·贝多芬》2027新年音乐会", "venue": "海心剧院",
+      "performer": "谭盾、王贝贝、上海歌剧院交响乐团与合唱团", "kind": "国乐舞台与跨界", "maxDetails": 1
     }
   ]
 }
