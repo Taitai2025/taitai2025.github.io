@@ -1040,6 +1040,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.29",
       "pages": 6,
       "archive": true
+    },
+    {
+      "id": "mixed-exponent-spectral-reuse",
+      "zh": "含超临界指数的混合复用与端点平衡",
+      "en": "Local convergence of mixed-exponent spectral reweighting",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "variable-reuse-zero-critical",
+        "variable-reuse-norm-prefactors",
+        "variable-reuse-spectral-gradient"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.29",
+      "pages": 6,
+      "archive": true
     }
   ],
   "papers": [
