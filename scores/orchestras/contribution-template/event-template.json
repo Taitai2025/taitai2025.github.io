@@ -4,6 +4,7 @@
   "date": null,
   "dateLabel": "请填写实际已知日期精度",
   "time": null,
+  "utcOffset": null,
   "city": "请填写公开城市",
   "venue": "请填写公开场地",
   "status": "scheduled",

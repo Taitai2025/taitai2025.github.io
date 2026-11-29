@@ -63,11 +63,25 @@ class ContributionTests(unittest.TestCase):
         rendered=c.detail_section(c.load_all(root)['test-orchestra']);self.assertNotIn('<img',rendered);self.assertIn('https://example.edu/poster.jpg',rendered)
     def test_new_group_page_only_when_ready_and_campus_calendar_is_separate(self):
         root=self.folder();base,p,e,m=self.fixture(root,state='draft',event=True)
-        output=[];api=SimpleNamespace(output=lambda *a,**k:output.append((a,k)),hero=lambda *a:'<h1>'+a[1]+'</h1>')
+        output=[];api=SimpleNamespace(output=lambda *a,**k:output.append((a,k)),hero=lambda *a:'<h1>'+a[1]+'</h1>',anchor=lambda url,label,cls:f'<a href="{url}">{label}</a>')
         c.build(api,c.load_all(root));self.assertEqual([a[0] for a,k in output],['/scores/campus-events/'])
         p['state']='ready';self.write(base,p,e,m);output.clear();c.build(api,c.load_all(root))
         self.assertEqual([a[0] for a,k in output],['/scores/orchestras/test-orchestra/','/scores/campus-events/'])
         self.assertIn('测试场地',output[0][0][3]);self.assertNotIn('/scores/events/',[a[0] for a,k in output])
+    def test_campus_concert_offset_and_legacy_time(self):
+        root=self.folder();base,p,e,m=self.fixture(root,event=True)
+        row=e['events'][0]
+        baseline=c.detail_section(c.load_all(root)['test-orchestra'])
+        self.assertIn('<time datetime="2026-11-30">2026-11-30 19:00</time>',baseline)
+        row['utcOffset']='+05:30';self.write(base,p,e,m)
+        rendered=c.detail_section(c.load_all(root)['test-orchestra'])
+        self.assertIn('datetime="2026-11-30T19:00+05:30"',rendered)
+        self.assertIn('UTC+05:30',rendered)
+        for bad in ('+14:01','-00:00','UTC+08:00','+8:00',8):
+            row['utcOffset']=bad;self.write(base,p,e,m)
+            with self.assertRaisesRegex(ValueError,'utcOffset'):c.load_all(root)
+        row['utcOffset']='-04:00';row['date']=None;self.write(base,p,e,m)
+        with self.assertRaisesRegex(ValueError,'utcOffset'):c.load_all(root)
     def test_programme_pdf_actual_pages_and_encryption(self):
         from pypdf import PdfWriter
         root=self.folder();base,p,e,m=self.fixture(root,event=True);(base/'media').mkdir();mid='test-orchestra-programme';eid=e['events'][0]['id']
