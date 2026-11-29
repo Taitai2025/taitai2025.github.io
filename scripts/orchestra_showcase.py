@@ -435,7 +435,7 @@ def detail_body(item):
     <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{contribution_nav}{'<a href="#history">历年专场</a><a href="#activities">活动档案</a><a href="#programmes">曲目记录</a><a href="#albums">活动相册</a>' if archive else ''}{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">影像记录</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
     <section class="shell orchestra-section" id="story" aria-labelledby="story-title"><div class="orchestra-story-grid"><article class="orchestra-story-copy"><p class="eyebrow">认识 {e(item['shortName'])}</p><h2 id="story-title">因为国乐，<br>我们在这里相遇。</h2>{story}<p class="orchestra-story-source">{link('#sources', '查看介绍与照片的资料出处', 'orchestra-inline-link')}</p><ul class="orchestra-voices" style="--voice-count:{len(item['sections'])}" aria-label="乐团声部">{sections}</ul></article><aside class="orchestra-history" aria-labelledby="history-title"><p class="eyebrow">一些留下来的时刻</p><h2 id="history-title">{e(history_title)}</h2><ol>{''.join(timeline)}</ol></aside></div>
     <div class="orchestra-life-grid">{life}</div></section>
-    {orchestra_contributions.detail_section(item.get('_contribution'))}
+{orchestra_contributions.detail_section(item.get('_contribution'))}
     {archive_intro}{yearbook_html(item)}{gallery_html(item)}{orchestra_archive.albums_html(archive) if archive else ''}{videos_html(item)}
     {archive_sources}{source_section_html(item)}
     {contribution_panel(compact=True)}</div>'''
