@@ -1192,6 +1192,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 6,
       "archive": true
+    },
+    {
+      "id": "narrow-ritz-six-sweep-bound",
+      "zh": "四点延迟 Ritz 的三扫极值历史与六扫上界",
+      "en": "Sharp three-sweep histories and a six-sweep upper bound for four-node delayed Ritz",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "narrow-ritz-sharp-three-sweep",
+        "narrow-ritz-local-residence-ratio",
+        "four-node-ritz-residence-law"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 6,
+      "archive": true
     }
   ],
   "papers": [

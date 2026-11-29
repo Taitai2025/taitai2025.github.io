@@ -89,3 +89,4 @@
 ## 2026 年 11 月 30 日续研
 - [四点延迟 Ritz 的三扫锐常数与全局速率上界](./narrow-ritz-sharp-three-sweep/)
 - [四点延迟 Ritz 的局部驻留首项与相邻概率比](./narrow-ritz-local-residence-ratio/)
+- [四点延迟 Ritz 的三扫极值历史与六扫上界](./narrow-ritz-six-sweep-bound/)
