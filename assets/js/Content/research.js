@@ -1160,6 +1160,38 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 4,
       "archive": true
+    },
+    {
+      "id": "narrow-ritz-local-residence-ratio",
+      "zh": "四点延迟 Ritz 的局部驻留首项与相邻概率比",
+      "en": "Exact local residence asymptotics and probability ratios for four-node delayed Ritz sweeps",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "four-node-ritz-residence-law",
+        "ritz-finite-width-residence",
+        "narrow-ritz-slow-block"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 5,
+      "archive": true
+    },
+    {
+      "id": "narrow-ritz-sharp-three-sweep",
+      "zh": "四点延迟 Ritz 的三扫锐常数与全局速率上界",
+      "en": "Sharp three-sweep constants and a uniform rate bound for four-node delayed Ritz sweeps",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "narrow-ritz-slow-block",
+        "ritz-vanishing-spectral-support",
+        "narrow-ritz-local-residence-ratio"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 6,
+      "archive": true
     }
   ],
   "papers": [

@@ -85,3 +85,7 @@
 - [BB1 单调回溯的尖锐谱比阈值](./bb1-armijo-sharp-spectral-threshold/)
 - [四维等谱随机查询的最少路径数](./four-spectrum-minimum-random-branches/)
 - [两类七点谱的乘积极小极大值](./seven-node-spectral-product-certificates/)
+
+## 2026 年 11 月 30 日续研
+- [四点延迟 Ritz 的三扫锐常数与全局速率上界](./narrow-ritz-sharp-three-sweep/)
+- [四点延迟 Ritz 的局部驻留首项与相邻概率比](./narrow-ritz-local-residence-ratio/)
