@@ -1,6 +1,6 @@
 # 国乐同台｜高校乐团共建指南
 
-各位同学，欢迎把自己乐团的介绍、演出与节目资料带到国乐同台。无论你们在国内还是海外，做民族管弦乐、民乐重奏，或者使用民族与西洋乐器混编，都欢迎一起建设。大家通过本团专属目录和投稿分支维护资料，审核通过后发布到网站。
+国乐同台面向各地高校民族乐团、民乐重奏及混编乐团。首批共建乐团是中国科学技术大学学生民族乐团、西北工业大学大学生艺术团民乐队和中国科学院大学民族管弦乐团。三团成员可维护介绍、演出、曲目、海报和节目单，公开讨论继续开放。
 
 - [国乐同台](https://taitai2025.github.io/scores/)
 - [English welcome and submission](https://taitai2025.github.io/scores/en/)
@@ -25,28 +25,10 @@
 | 中国科学技术大学学生民族乐团（NMOU） | `ustc-nmou` | [orchestra/ustc-nmou](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ustc-nmou) |
 | 西北工业大学大学生艺术团民乐队 | `npu-folk-orchestra` | [orchestra/npu-folk-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/npu-folk-orchestra) |
 | 中国科学院大学民族管弦乐团 | `ucas-ethnic-orchestra` | [orchestra/ucas-ethnic-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ucas-ethnic-orchestra) |
-| 新加坡国立大学华乐团 | `nus-chinese-orchestra` | [orchestra/nus-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/nus-chinese-orchestra) |
-| 密歇根大学清韵民乐社 | `umich-qingyun` | [orchestra/umich-qingyun](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/umich-qingyun) |
-| UCLA 中国音乐乐团 | `ucla-music-of-china` | [orchestra/ucla-music-of-china](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ucla-music-of-china) |
-| 不列颠哥伦比亚大学中国音乐乐团 | `ubc-chinese-music-ensemble` | [orchestra/ubc-chinese-music-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ubc-chinese-music-ensemble) |
-| 香港大學文化聯會中樂團 | `hku-chinese-orchestra` | [orchestra/hku-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/hku-chinese-orchestra) |
-| 悉尼大学音乐学院中国音乐乐团 | `sydney-chinese-music-ensemble` | [orchestra/sydney-chinese-music-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/sydney-chinese-music-ensemble) |
-| 台大薰風國樂團 | `ntu-xunfeng-chinese-orchestra` | [orchestra/ntu-xunfeng-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/ntu-xunfeng-chinese-orchestra) |
-| 剑桥大学华乐团 | `cambridge-chinese-orchestra` | [orchestra/cambridge-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/cambridge-chinese-orchestra) |
-| 伦敦大学亚非学院丝竹中乐团 | `soas-silk-bamboo-ensemble` | [orchestra/soas-silk-bamboo-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/soas-silk-bamboo-ensemble) |
-| 双威大学华乐团 | `sunway-chinese-orchestra` | [orchestra/sunway-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/sunway-chinese-orchestra) |
-| 厦门大学马来西亚分校雅南华乐团 | `xmum-yanan-chinese-orchestra` | [orchestra/xmum-yanan-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/xmum-yanan-chinese-orchestra) |
-| 马来亚大学华乐团 | `malaya-chinese-orchestra` | [orchestra/malaya-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/malaya-chinese-orchestra) |
-| 清华大学学生艺术团民乐队 | `tsinghua-chinese-orchestra` | [orchestra/tsinghua-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/tsinghua-chinese-orchestra) |
-| 斯坦福白朴中乐团 | `stanford-baipu-chinese-music-ensemble` | [orchestra/stanford-baipu-chinese-music-ensemble](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/stanford-baipu-chinese-music-ensemble) |
-| 牛津大学中乐团 | `oxford-chinese-orchestra` | [orchestra/oxford-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/oxford-chinese-orchestra) |
-| 香港科技大學學生會中樂團 | `hkustsu-chinese-orchestra` | [orchestra/hkustsu-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/hkustsu-chinese-orchestra) |
-| 香港城市大學中樂團 | `cityuhk-chinese-orchestra` | [orchestra/cityuhk-chinese-orchestra](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/cityuhk-chinese-orchestra) |
-| 香港中文大學新亞國樂會 | `cuhk-new-asia-chinese-music-society` | [orchestra/cuhk-new-asia-chinese-music-society](https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/cuhk-new-asia-chinese-music-society) |
 
 可以先打开[乐团共建工作台](https://taitai2025.github.io/scores/orchestras/workbench/)，选本团并切换「乐团介绍」或「演出与节目」。编辑简介后下载 `profile.json`；补充演出、节目和公开媒体后下载 `events.json` 与 `media.json`。下载完成后，可把实际有变更的文件随修改申请提交。若本团分支已有尚未公开的更新，请把本次变更合并到分支里的新版本。
 
-本团文件都在 `scores/orchestras/contributions/<slug>/`。维护者负责准备和更新官方投稿分支；第一次参与，请先在讨论区或联系页说明所属乐团及可公开核对的身份或资料来源，确认自己的 slug 和投稿目标分支。新乐团先与维护者确认唯一目录名，再使用 `scores/orchestras/contribution-template/` 的起始模板，不借用别团目录。
+本团文件都在 `scores/orchestras/contributions/<slug>/`。维护者负责准备和更新官方投稿分支。第一次参与，请先在讨论区或联系页说明所属乐团及可公开核对的身份或资料来源，确认自己的目录标识和投稿目标分支。试运行阶段，表中三团可在各自分支维护资料。
 
 不需要获得整个仓库的写权限。成员在自己的 **fork** 中使用同名 `orchestra/<slug>` 分支，通过 Pull Request（PR，修改申请）提交。分支命名和本地校验不等于 GitHub 已开启分支保护；正式合并与发布仍由维护者核对，不能把投稿分支合并成功当作网站已经上线。
 

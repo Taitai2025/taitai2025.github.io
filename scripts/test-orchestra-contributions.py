@@ -133,8 +133,11 @@ class ContributionTests(unittest.TestCase):
     def test_ready_programmes_are_indexed_and_keep_primary_sources(self):
         root=self.folder();base,p,e,m=self.fixture(root,event=True)
         row=e['events'][0]
+        row['status']='completed'
         unpublished=copy.deepcopy(row);unpublished['id']+='-cancelled';unpublished['status']='cancelled'
-        e['events'].append(unpublished)
+        planned=copy.deepcopy(row);planned['id']+='-planned';planned['status']='scheduled'
+        entries=copy.deepcopy(row);entries['id']+='-entries';entries['programmeIsSinglePerformance']=False
+        e['events'].extend((unpublished,planned,entries))
         self.write(base,p,e,m)
         groups,programmes={},[]
         repertoire.add_contributions(groups,programmes,c.load_all(root))
@@ -144,7 +147,7 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual(card['additionalSources'],row['sourceLinks'])
         self.assertEqual(card['items'][0]['composer'],'测试作者')
         self.assertEqual(card['year'],2026)
-        self.assertIn('演出公告',card['label'])
+        self.assertEqual('乐团自主供稿',card['label'])
         p['state']='draft';self.write(base,p,e,m)
         groups,programmes={},[]
         repertoire.add_contributions(groups,programmes,c.load_all(root))
