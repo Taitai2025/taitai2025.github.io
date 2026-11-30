@@ -75,7 +75,7 @@ def footer_links(lang='zh-CN'):
         return f'''<footer class="site-footer"><div class="frame"><span>{campus_community.ENGLISH_BRAND}</span><nav class="actions" aria-label="Footer"><a href="/scores/" lang="zh-CN" hreflang="zh-CN">中文首页</a><a href="#join">Contribute</a><a href="{campus_community.DISCUSSIONS}">Discussions ↗</a></nav></div></footer>'''
     return f'<footer class="site-footer"><div class="frame"><span>{TITLE} · 全球高校民族乐团共建平台</span><nav class="actions" aria-label="页脚"><a href="/scores/community/share/">分享资源</a><a href="/scores/community/participate/">参与指南</a><a href="https://github.com/Taitai2025/taitai2025.github.io/discussions">社区讨论 ↗</a><a href="/scores/about/">使用说明</a><a href="/scores/contact/">联系与查阅</a><a href="/scores/updates/">版本动态</a><a href="/scores/support/">支持本站</a><a href="/#resume">个人主页</a><a href="/scores/en/" lang="en" hreflang="en">English</a></nav></div></footer>'
 
-def output(route, title, desc, body, *, active='', script='', extra_script='', schema=None, index=True, styles=(), lang='zh-CN'):
+def output(route, title, desc, body, *, active='', script='', extra_script='', schema=None, index=True, styles=(), lang='zh-CN', social_image=None):
     assert route.startswith('/scores/') and route.endswith('/')
     if index:
         GENERATED_PAGES.add(route)
@@ -89,6 +89,12 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
     site_name = campus_community.ENGLISH_BRAND if lang == 'en' else TITLE
     final_title = f'{title} | {site_name}' if lang == 'en' else f'{title}｜{site_name}'
     metadata = f'<meta property="og:type" content="website"><meta property="og:site_name" content="{site_name}"><meta property="og:title" content="{escape(final_title,quote=True)}"><meta property="og:description" content="{escape(desc,quote=True)}"><meta property="og:url" content="{canonical}">'
+    if social_image:
+        source, alt, width, height = social_image
+        assert source.startswith('/assets/') and '..' not in urlparse(source).path.split('/')
+        props = {'image': BASE + source, 'image:alt': alt, 'image:width': width, 'image:height': height}
+        metadata += ''.join(f'<meta property="og:{key}" content="{escape(str(value), quote=True)}">' for key, value in props.items())
+        metadata += '<meta name="twitter:card" content="summary_large_image">'
     alternates = ''
     if route in ('/scores/', '/scores/en/'):
         for code, path in (('zh-CN', '/scores/'), ('en', '/scores/en/'), ('x-default', '/scores/')):
