@@ -1,5 +1,5 @@
 .forum-story{background:#173e34;color:#f4f0df;border-radius:1.15rem;padding:clamp(1.5rem,4vw,3rem);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem;align-items:end;margin-block:2.5rem}
-.forum-story h2{color:inherit;font-family:var(--serif);font-size:clamp(1.8rem,4vw,3.2rem);margin:.1em 0 .45em}
+.forum-story h2{color:inherit;font-family:var(--display-font,serif);font-size:clamp(1.8rem,4vw,3.2rem);margin:.1em 0 .45em}
 .forum-story p{max-width:36rem;margin:.6rem 0}
 .forum-story a{color:#ffe8b9}.forum-story .button.primary{background:#f0d798;color:#203c30;border-color:#f0d798}
 .forum-story .actions{align-items:center}.forum-section{padding-block:0 2.1rem}
