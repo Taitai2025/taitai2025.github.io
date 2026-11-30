@@ -97,3 +97,4 @@
 - [终止半步的首次达标与查询次数](./terminal-half-firsthit-cost/)
 - [拒绝试探值的曲率信息与首停反例](./rejected-trial-curvature/)
 - [双点梯度选择可能推迟首次达标](./twin-gradient-firsthit/)
+- [投影 BB 的短周期与共同 Hessian](./projected-bb-short-cycles/)

@@ -1320,6 +1320,21 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 5,
       "archive": true
+    },
+    {
+      "id": "projected-bb-short-cycles",
+      "zh": "投影 BB 的短周期与共同 Hessian",
+      "en": "Short cycles and a common Hessian for projected BB",
+      "groupZh": "重启、投影与线搜索",
+      "groupEn": "Restarts, projection, and line searches",
+      "related": [
+        "projected-bb-two-update-stability",
+        "projected-bb1-sharp-threshold"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 6,
+      "archive": true
     }
   ],
   "papers": [
