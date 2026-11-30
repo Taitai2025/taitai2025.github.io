@@ -98,3 +98,4 @@
 - [拒绝试探值的曲率信息与首停反例](./rejected-trial-curvature/)
 - [双点梯度选择可能推迟首次达标](./twin-gradient-firsthit/)
 - [投影 BB 的短周期与共同 Hessian](./projected-bb-short-cycles/)
+- [固定谱点上的延迟 BB 前缀重放](./bb-fixed-spectrum-replay/)

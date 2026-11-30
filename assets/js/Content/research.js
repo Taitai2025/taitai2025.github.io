@@ -1335,6 +1335,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 6,
       "archive": true
+    },
+    {
+      "id": "bb-fixed-spectrum-replay",
+      "zh": "固定谱点上的延迟 BB 前缀重放",
+      "en": "Exact replay of delayed BB prefixes on a fixed spectrum",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "bb-arbitrary-spectrum-prefix",
+        "bb112-large-spectrum-support",
+        "two-step-bb-warm-ratios"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 6,
+      "archive": true
     }
   ],
   "papers": [
