@@ -1351,6 +1351,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 6,
       "archive": true
+    },
+    {
+      "id": "bb-moving-spectrum-dimension",
+      "zh": "可移动谱上延迟 BB 前缀的维数判据",
+      "en": "Minimal dimensions for delayed BB replay on a movable spectrum",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "bb-fixed-spectrum-replay",
+        "bb-arbitrary-spectrum-prefix",
+        "bb112-large-spectrum-support"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 8,
+      "archive": true
     }
   ],
   "papers": [
