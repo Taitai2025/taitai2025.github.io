@@ -71,7 +71,11 @@ test('score publication, availability and permission have distinct sourced label
     search.dispatchEvent(new catalogue.window.Event('input',{bubbles:true}));
     assert.deepEqual([...d.querySelectorAll('[data-entry]:not([hidden]) h3')].map(node=>node.textContent),['草原狂想']);
     assert.match(published.window.document.body.textContent,/已出版.*音乐作品选集/s);
-    assert.match(unverified.window.document.body.textContent,/出版记录与公开获取方式待核/);
+    const unverifiedEvidence = [...unverified.window.document.querySelectorAll('main section')]
+      .find(section => section.querySelector('h2')?.textContent === '原谱出处与许可');
+    assert.ok(unverifiedEvidence);
+    assert.match(unverifiedEvidence.textContent,/出版情况\s*待核：尚未登记可对应的出版版次/);
+    assert.match(unverifiedEvidence.textContent,/转载／查阅范围.*商业使用范围待核/s);
   } finally {
     catalogue.window.close();
     published.window.close();

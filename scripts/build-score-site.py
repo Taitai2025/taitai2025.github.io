@@ -324,6 +324,7 @@ def open_pages(opens):
             links+=anchor(w['download'],open_download_label(w),'button')
         links+='</div>'
         d=hero('免费谱库 · 原谱',w['title'],w['details'],links)
+        d+=score_publication.free_work_evidence(sys.modules[__name__],w)
         d+=f'<section class="shell"><div class="cards two"><article class="card"><h2>版本与编制</h2>{fact_list([("作曲",w["composer"] or "署名待补录"),("版本",w["edition"]),("谱种",music_format),("编制与乐器","、".join(w.get("instruments",[]))),("来源",w["provider"]),("收录范围",str(w["pages"])+" 页")])}</article><article class="card"><h2>许可依据</h2><p>{escape(w["license"])}</p><p class="meta">按此谱本的标注及适用地区核对后使用。衍生谱、演出录音与现代改编需另看对应条款。</p>'
         if w.get('licenseUrl'): d+=anchor(w['licenseUrl'],'查看公版或许可说明')
         d+='</article></div></section>'

@@ -5,6 +5,7 @@ from hashlib import sha256
 from html import escape
 import json
 from pathlib import Path
+import score_publication
 
 
 ROUTE='/scores/arrangements/licensed/'
@@ -100,6 +101,7 @@ def build_march(api):
     edition,actions,scores=single_voice_downloads(api,MARCH,63,('fixed','movable'))
     intro='麥文泰（Mun-Thye Mak）作曲，作品号 17/09-18。全曲 63 小节，提供固定调和首调两种简谱。'
     detail=api.hero('非商业授权独奏','凯旋曲',intro,actions)
+    detail+=score_publication.free_work_evidence(api,edition,composer_source=True)
     detail+=api.block('全曲简谱','<ul data-march-parts>'+scores+'</ul><p>首调版从 1=G 开始，第 34 小节换为 1=C。按提示左开印刷，两页可并排。</p>')
     terms='原作 © 2017–2026 Mun-Thye Mak。国乐同台将五线谱转写为简谱，按署名—非商业性使用 4.0 国际许可提供。转载或改编时请保留原作署名、许可与改动说明。'
     detail+=single_voice_rights(api,MARCH,edition,terms)
@@ -110,6 +112,7 @@ def build_summer(api):
     edition,actions,scores=single_voice_downloads(api,SUMMER,42,('fixed-chords','movable-chords','fixed','movable'))
     intro='麥文泰（Mun-Thye Mak）作曲，作品号 16/05-10。42 小节，提供附原谱和弦及旋律单行两种读法。'
     detail=api.hero('非商业授权旋律谱','暑假',intro,actions)
+    detail+=score_publication.free_work_evidence(api,edition,composer_source=True)
     detail+=api.block('全曲简谱','<ul data-summer-parts>'+scores+'</ul><p>按左页起印可两页并排。谱面保留两房、D.S. 及 Coda，和弦按原谱保留字母与转位。</p>')
     terms='原作 © 2016–2026 Mun-Thye Mak。国乐同台将原五线旋律及和弦谱转写为简谱，按署名—非商业性使用 4.0 国际许可提供。转载或改编时请保留原作署名、许可与改动说明。'
     detail+=single_voice_rights(api,SUMMER,edition,terms)
@@ -133,6 +136,7 @@ def build(api):
     zipped=api.anchor(WORK+'dream-space-jianpu.zip',f'下载 {edition["parts_count"]} 份分谱 ZIP','button')
     source=api.anchor(edition['original_score'],'查看作曲者总谱','button')
     detail=api.hero('非商业授权四重奏','梦空间',copy,'<div class="hero-actions">'+book+zipped+source+'</div>')
+    detail+=score_publication.free_work_evidence(api,edition,composer_source=True)
     grouped=defaultdict(list)
     for row in edition['full_parts']:
         version=row['mode'].replace(' · ','，')
