@@ -1399,6 +1399,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 9,
       "archive": true
+    },
+    {
+      "id": "ritz-compatible-stable-graph",
+      "zh": "六周期调和 Ritz 返回的相容扰动与稳定流形",
+      "en": "Compatible perturbations and the stable manifold of a six-sweep harmonic Ritz return",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "narrow-ritz-six-sweep-bound",
+        "narrow-ritz-sharp-three-sweep",
+        "four-sweep-ritz-energy-cycles"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 5,
+      "archive": true
     }
   ],
   "papers": [
