@@ -356,10 +356,11 @@ def source_page(sources):
     intro+='<section class="shell"><p class="callout">教育谱与活动限定谱，请查看谱本说明。编配、出版和再分发分别按相关授权处理。</p></section>'
     output('/scores/sources/','全球民族管弦乐总谱资源导航','收录香港中乐团、新加坡华乐团、台湾国乐团、吹鼓吹小站及出版商的官方谱源，覆盖下载、申请、购买与租借。',intro+filtered([source_card(w) for w in sources],[w['access'] for w in sources],extra_filters=[('provider','来源机构',[w.get('provider') or '综合资源' for w in sources])]),script='/scores/filters.js')
 
-def search_page(works, opens, sources):
-    groups=('已发布简谱','开放谱本','官方及出版谱源',licensed_arrangements.ACCESS)
+def search_page(works, opens, sources, edition_data):
+    groups=('已发布简谱','开放谱本','官方及出版谱源',licensed_arrangements.ACCESS,'出版与版次记录')
     cards=[*(work_card(w,group=groups[0]) for w in works),*(open_card(w,group=groups[1]) for w in opens),
-           *(source_card(w,group=groups[2]) for w in sources),licensed_arrangements.search_card(sys.modules[__name__])]
+           *(source_card(w,group=groups[2]) for w in sources),licensed_arrangements.search_card(sys.modules[__name__]),
+           *score_publication.search_cards(sys.modules[__name__],edition_data,groups[4])]
     desc='同时查找曲名、乐器和出版谱源，再按资源类型筛选搜索结果。'
     intro=hero(TITLE,'搜索谱库',desc)
     output('/scores/search/','搜索谱库',desc,intro+filtered(cards,groups,scope_label='资源类型'),script='/scores/filters.js',index=False)
@@ -466,7 +467,7 @@ def main():
     licensed_arrangements.build(sys.modules[__name__])
     source_page(sources)
     score_publication.build(sys.modules[__name__], edition_data)
-    search_page(works,opens,sources)
+    search_page(works,opens,sources,edition_data)
     for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱，按曲名、乐器、编制或谱面版本筛选。',works),
                                  ('/scores/arrangements/','民乐与中西混编案例','按同一作品的不同编制比较谱件数量和交付形式。', [w for w in works if w['kind']=='编配版本'])]:
         link=f'<div class="hero-actions">{anchor("/scores/instruments/","按乐器找分谱","button")}</div>' if key=='/scores/library/' else ''

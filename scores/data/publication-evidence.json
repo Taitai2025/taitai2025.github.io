@@ -174,6 +174,93 @@
       "terms": "具体包内谱种和乐队分谱获取方式请向出版方核对。"
     },
     {
+      "title": "阿曼尼莎 · 2024 小金钟赛事版",
+      "kind": "publicReduction",
+      "additionalKinds": ["publicParts"],
+      "url": "https://chnmusic.org.cn/tzgg/202403/W020240314372779569471.pdf",
+      "sourceUrl": "https://chnmusic.org.cn/tzgg/202403/t20240314_1302163.html",
+      "source": "中国音乐家协会 · 二胡与钢琴谱 PDF（25 页）",
+      "edition": "王丹红曲。另有二胡独奏分谱 PDF 7 页，可从赛事公告进入。两份均为 2024 中国音乐小金钟专业组规定用删减谱。",
+      "terms": "公开入口面向展演选手。2024 缩编谱与 2018 年出版版分别登记。"
+    },
+    {
+      "title": "楚颂 · 民族管弦乐队总谱",
+      "kind": "published",
+      "url": "https://www.sanmin.com.tw/product/index/006477770",
+      "sourceUrl": "https://www.ccom.edu.cn/info/2601/21651.htm",
+      "source": "出版信息与书目 · 长江文艺出版社（2017）",
+      "edition": "李博禅曲，ISBN 978-7-5354-9130-5。书目列双胡琴与乐队、二胡与乐队、两种钢琴伴奏，以及两种独奏简谱。中央音乐学院记录作品入选中国经典协奏曲珍藏系列。",
+      "terms": "租借、演奏与数字分发以所取得版本的许可为准。"
+    },
+    {
+      "title": "楚颂 · 2024 小金钟八分钟版",
+      "kind": "publicReduction",
+      "url": "https://chnmusic.org.cn/tzgg/202403/W020240314372779561480.pdf",
+      "sourceUrl": "https://chnmusic.org.cn/tzgg/202403/t20240314_1302163.html",
+      "source": "中国音乐家协会 · 二胡与钢琴谱 PDF（14 页）",
+      "edition": "李博禅曲，二胡与钢琴八分钟删减版，Op.32-No.3。",
+      "terms": "与同作者的民族管弦乐队出版总谱分列，比赛下载按公告说明使用。"
+    },
+    {
+      "title": "拉萨行",
+      "kind": "published",
+      "url": "https://press.ccom.edu.cn/__local/0/52/6C/071CC730757BF01CE93638BA9AA_3927312E_26E16CD.pdf",
+      "sourceUrl": "https://www.hkco.org/uploads/docs/5cf5e7b0d561a1.pdf",
+      "source": "中央音乐学院出版社 · 图书目录第 295 项",
+      "edition": "关迺忠曲，出版社所列《关迺忠音乐作品集》第一、第二集的内容简介均提到《拉萨行》。两集 ISBN 分别为 978-7-81096-778-5、978-7-81096-844-7。香港中乐团演出资料列举布达拉宫、雅鲁藏布江、天葬、打鬼。",
+      "terms": "出版与演出资料可以查阅。购买或借用时请核对各章的总、分谱范围。"
+    },
+    {
+      "title": "卧虎藏龙 · 大提琴与室内乐队",
+      "kind": "rental",
+      "url": "https://www.wisemusicclassical.com/work/33553/",
+      "source": "G. Schirmer / Wise Music Classical",
+      "edition": "谭盾 Crouching Tiger Concerto，2000 年大提琴协奏曲六段版。",
+      "terms": "目录明示可租，有演出限制，请按出版机构回复办理。"
+    },
+    {
+      "title": "卧虎藏龙 · 二胡与室内乐队",
+      "kind": "rental",
+      "url": "https://www.wisemusicclassical.com/work/24857/",
+      "source": "G. Schirmer / Wise Music Classical",
+      "edition": "谭盾 Crouching Tiger Concerto for Erhu and Chamber Orchestra。出版机构另列二胡独奏版本，说明乐队部分沿用大提琴版，并有原站乐谱预览。",
+      "terms": "演出及材料获取按出版机构对应版本办理。"
+    },
+    {
+      "title": "红楼梦组曲 · 王立平八段版",
+      "kind": "programme",
+      "url": "https://www.hkco.org/sc/Concerts/Legendary-Heroines---Hua-Mulan-And-Mu-Guiying.html",
+      "sourceUrl": "https://www.hkco.org/sc/Concerts/The-Dream-Of-The-Red-Chamber.html",
+      "source": "香港中乐团 · 演出节目",
+      "edition": "王立平以 1987 年版配乐改编的八段组曲。香港中乐团另列其大提琴与乐队改编和小提琴与乐队改编。",
+      "terms": "本条提供演出版本证据。对应总谱的出版状态及取得方式有待核对。"
+    },
+    {
+      "title": "梅边四梦",
+      "kind": "programme",
+      "url": "https://zhuanti.ccom.edu.cn/211minyue/info/1004/1002.htm",
+      "sourceUrl": "https://zhuanti.ccom.edu.cn/211minyue/info/1005/1006.htm",
+      "source": "中央音乐学院 · 民族器乐精品创作节目单",
+      "edition": "王丹红作曲。2011 年节目单标为九重奏，入选重奏组。",
+      "terms": "官方活动资料可查。此九重奏谱本的出版或下载未由同一来源证实。"
+    },
+    {
+      "title": "独克宗",
+      "kind": "programme",
+      "url": "https://www.ccom.edu.cn/info/2601/21651.htm",
+      "source": "中央音乐学院 · 5.23 艺术节节目",
+      "edition": "李博禅作曲，中央音乐学院节目列民族室内乐《独克宗》。",
+      "terms": "公告可核对原作和演出版本。选谱时需进一步查询出版和演出材料。"
+    },
+    {
+      "title": "滇西土风三首 · 阿佤山",
+      "kind": "programme",
+      "url": "https://www.sco.com.sg/images/PDFs/2024/Shao_En_Hse_Programme.pdf",
+      "source": "新加坡华乐团 · 节目册",
+      "edition": "郭文景作曲。原节目册列第一首《阿佤山》、第二首《基诺舞》、第三首《祭祀·火把·烈酒》。",
+      "terms": "原机构节目册可供查阅。总谱及分谱请查出版机构或权利人。"
+    },
+    {
       "title": "丝绸之路",
       "kind": "publicParts",
       "url": "https://www.barduschinamusic.org/spring-river",
