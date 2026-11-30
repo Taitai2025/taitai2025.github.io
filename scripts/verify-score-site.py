@@ -41,7 +41,7 @@ SECRET_SIGNATURES = [
 WORK_FIELDS = {
     'title', 'version', 'slug', 'note', 'combined', 'parts', 'fullScores', 'kind',
     'composer', 'ensemble', 'tags', 'summary', 'quality', 'rights', 'rightsBasis',
-    'partCount', 'priority', 'creditSource', 'movements',
+    'partCount', 'priority', 'creditSource', 'movements', 'contentReview',
 }
 OPEN_FIELDS = {
     'slug', 'title', 'composer', 'composerEn', 'provider', 'source', 'download',
@@ -240,6 +240,10 @@ def verify_catalogue():
         fields(work, WORK_FIELDS, label)
         for key in ('title', 'version', 'ensemble', 'quality', 'rights', 'rightsBasis'):
             require(nonempty(work.get(key)), f'{label}: missing {key}; use an explicit pending status when unverified')
+        # Public review summary already rendered by the work-page template;
+        # private review records and credentials remain excluded.
+        if 'contentReview' in work:
+            require(nonempty(work['contentReview']), f'{label}: contentReview must be a public text summary')
         require(isinstance(work.get('composer'), str), f'{label}: composer must be a string; an unknown attribution may remain empty')
         require(positive(work.get('partCount')), f'{label}: invalid partCount')
         require(type(work.get('priority')) is int and 0 <= work['priority'] <= 999, f'{label}: invalid priority')

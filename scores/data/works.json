@@ -1230,5 +1230,72 @@
       "第四乐章·党的关怀记心间",
       "第五乐章·千万朵红花遍地开"
     ]
+  },
+  {
+    "title": "七彩之和",
+    "version": "2026-11-30 · 国标修订与独立复核版",
+    "slug": "qicai-zhihe",
+    "note": "七乐章与全曲连续版，共33个乐器分册、1,056份简谱。固定调与首调各有带主旋律参照及不带新增参照两版。原分谱提示均保留；原谱未能唯一确定的记号见谱内及使用说明。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "bytes": 242535121,
+        "pages": 10175,
+        "sha256": "f06f482f8b0db55bd63622abb863a7c8b8c025d19c0fcd9f9f628d2bc47f2cb2",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qicai-20261130-v13/qicai-zhihe-combined.pdf"
+      },
+      {
+        "label": "使用与审查说明",
+        "bytes": 245569,
+        "pages": 9,
+        "sha256": "fc6db2181de11568b32b1e8db0718117e136b1404dcae08fd01bd936d2b59eca",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qicai-20261130-v13/qicai-zhihe-usage.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "bytes": 364136360,
+        "count": 1056,
+        "sha256": "3da296963472e3b5327cb13f6fc3128c8ee06117c18eda2ffcdc81309ae2578a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qicai-20261130-v13/qicai-zhihe-parts-01.zip"
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "张朝",
+    "ensemble": "大型民族管弦乐",
+    "tags": [
+      "民族管弦乐组曲",
+      "七个乐章",
+      "固定调",
+      "首调",
+      "带主旋律",
+      "全曲连续版",
+      "绿·风之歌",
+      "蓝·水之歌",
+      "黄·山之歌",
+      "青·月亮歌",
+      "赤·火之歌",
+      "紫·天之歌",
+      "橙·太阳歌"
+    ],
+    "summary": "七个乐章与全曲连续分谱，四种简谱版本齐全。合订本有可点击目录、分层书签和双面打印留白。",
+    "quality": "本轮独立内容与版面复核完成；原谱疑点按源明示",
+    "contentReview": "1,056份最终分谱均有实际内容读回记录；修订后另经新独立内容与版面组复核，已发现的问题均有处置记录。原谱歧义保留校注。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "2026-11-30负责人明确要求按既有密码方式发布本次翻谱文件；本记录不扩张原作授权范围",
+    "partCount": 1056,
+    "priority": 8,
+    "creditSource": "用户提供的全曲总谱扉页及各章正文署名",
+    "movements": [
+      "绿·风之歌",
+      "蓝·水之歌",
+      "黄·山之歌",
+      "青·月亮歌",
+      "赤·火之歌",
+      "紫·天之歌",
+      "橙·太阳歌"
+    ]
   }
 ]

@@ -764,5 +764,37 @@ window.SCORE_CATALOG = [
       }
     ],
     "fullScores": []
+  },
+  {
+    "title": "七彩之和",
+    "version": "2026-11-30 · 国标修订与独立复核版",
+    "slug": "qicai-zhihe",
+    "note": "七乐章与全曲连续版，共33个乐器分册、1,056份简谱。固定调与首调各有带主旋律参照及不带新增参照两版。原分谱提示均保留；原谱未能唯一确定的记号见谱内及使用说明。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "bytes": 242535121,
+        "pages": 10175,
+        "sha256": "f06f482f8b0db55bd63622abb863a7c8b8c025d19c0fcd9f9f628d2bc47f2cb2",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qicai-20261130-v13/qicai-zhihe-combined.pdf"
+      },
+      {
+        "label": "使用与审查说明",
+        "bytes": 245569,
+        "pages": 9,
+        "sha256": "fc6db2181de11568b32b1e8db0718117e136b1404dcae08fd01bd936d2b59eca",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qicai-20261130-v13/qicai-zhihe-usage.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "bytes": 364136360,
+        "count": 1056,
+        "sha256": "3da296963472e3b5327cb13f6fc3128c8ee06117c18eda2ffcdc81309ae2578a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qicai-20261130-v13/qicai-zhihe-parts-01.zip"
+      }
+    ],
+    "fullScores": []
   }
 ];
