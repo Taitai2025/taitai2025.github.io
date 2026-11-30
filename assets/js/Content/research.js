@@ -1367,6 +1367,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 8,
       "archive": true
+    },
+    {
+      "id": "bb-terminal-replay-dimension",
+      "zh": "延迟 BB 前缀的末端量与最小谱维数",
+      "en": "Minimal spectral dimensions for terminal observables of delayed BB",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "bb-fixed-spectrum-replay",
+        "bb-moving-spectrum-dimension",
+        "two-step-bb-warm-ratios"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 7,
+      "archive": true
     }
   ],
   "papers": [
