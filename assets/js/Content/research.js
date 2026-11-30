@@ -1300,9 +1300,9 @@ window.RESEARCH_CONTENT = {
         "midpoint-jet-recovery",
         "trial-firsthit"
       ],
-      "version": "0.1",
+      "version": "0.2",
       "releaseDate": "2026.11.30",
-      "pages": 6,
+      "pages": 8,
       "archive": true
     }
   ],
