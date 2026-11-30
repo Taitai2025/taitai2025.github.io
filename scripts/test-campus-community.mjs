@@ -26,7 +26,8 @@ test('community front door retains working search, catalogue, planner and actual
     assert.equal(d.querySelectorAll('.campus-four').length,1);
     assert.ok(d.querySelectorAll('.campus-editions a[href^="/scores/work/"]').length>=3);
     assert.ok(d.querySelector('.campus-hero-photo img[width][height][alt]'));
-    assert.ok(d.querySelectorAll('.campus-hero-photo [data-photo-frame]').length >= 2);
+    assert.equal(d.querySelectorAll('.campus-hero-photo [data-photo-frame]').length,3);
+    assert.ok(d.querySelector('.campus-hero-photo [data-photo-frame]:nth-child(3) a[href="/scores/orchestras/ucas-ethnic-orchestra/"]'));
     assert.ok(d.querySelector('.campus-hero-photo [data-photo-controls][hidden]'));
   }finally{dom.window.close();}
 });
@@ -155,4 +156,36 @@ test('the campus pilot links the three archives and offers the campus subscripti
     assert.ok(fs.existsSync(path.join(root,'scores/campus-events/calendar.ics')));
     assert.ok(fs.existsSync(path.join(root,'scores/campus-events/ics/ucas-ethnic-orchestra.ics')));
   } finally { dom.window.close(); }
+});
+
+test('forum has real board links, safely filters discussion titles and remembers a local signature',async()=>{
+  const dom=page('/scores/community/');const {window:w}=dom;const d=w.document;
+  try{
+    assert.match(d.querySelector('#stories h2').textContent,/分享我的民乐故事/);
+    assert.match(d.querySelector('#stories').textContent,/作者同意.*整理成册/);
+    assert.equal(d.querySelectorAll('.forum-board').length,5);
+    assert.ok(d.querySelector('#recent-topics a[href$="/discussions/35"]'));
+    assert.ok(d.querySelector('a[href="/scores/guides/study/"]'));
+    assert.ok(d.querySelector('#stories a[href*="/new?category="]'));
+    const threads=[{number:35,title:'<img src=x> 我的民乐故事',category:'分享我的民乐故事',author:'Taitai2025',updated:'2026-11-30T02:35:00Z',replies:0}];
+    w.AbortSignal=globalThis.AbortSignal;
+    w.fetch=async url=>({ok:url.endsWith('/forum-snapshot.json'),json:async()=>({version:1,threads})});
+    w.history.replaceState(null,'','?section=stories&q=故事');
+    w.eval(fs.readFileSync(path.join(root,'scores/community/forum.js'),'utf8'));
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(d.querySelector('[data-forum-filter]').hidden,false);
+    assert.match(d.querySelector('[data-forum-list] li').textContent,/<img src=x>/);
+    assert.equal(d.querySelector('[data-forum-list] img'),null);
+    const selector=d.querySelector('[data-forum-filter] select');
+    selector.value='concerts';selector.dispatchEvent(new w.Event('input',{bubbles:true}));
+    assert.equal(d.querySelectorAll('[data-forum-list] li').length,0);
+    assert.match(w.location.search,/section=concerts/);
+    const signature=d.querySelector('[data-signature-form]');
+    for(const [key,value] of Object.entries({school:'国科大',instrument:'高音笙',nickname:'泰泰'}))signature.elements.namedItem(key).value=value;
+    signature.dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
+    assert.equal(signature.querySelector('output').textContent,'国科大-高音笙-泰泰');
+    assert.deepEqual(JSON.parse(w.localStorage.getItem('guoyue-forum-signature-v1')),['国科大','高音笙','泰泰']);
+    signature.reset();
+    assert.equal(w.localStorage.getItem('guoyue-forum-signature-v1'),null);
+  }finally{dom.window.close();}
 });

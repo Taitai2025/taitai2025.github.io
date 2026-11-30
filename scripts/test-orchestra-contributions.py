@@ -83,12 +83,13 @@ class ContributionTests(unittest.TestCase):
             c.load_all(root)
         m['media'][0]['publicDisplayApproved']=True;self.write(base,p,e,m)
         group=c.load_all(root)['test-orchestra']
-        card=showcase.contribution_card('test-orchestra',group,{})
+        card=showcase.contribution_card('test-orchestra',group,{},3)
         self.assertIn('data-country="测试地区"',card)
         self.assertIn('src="https://example.edu/stage.webp"',card)
         self.assertIn('alt="离线测试图片说明"',card)
+        self.assertIn('class="orchestra-number">03</span>',card)
         p['coverMediaId']=None;self.write(base,p,e,m)
-        card=showcase.contribution_card('test-orchestra',c.load_all(root)['test-orchestra'],{})
+        card=showcase.contribution_card('test-orchestra',c.load_all(root)['test-orchestra'],{},3)
         self.assertIn('orchestra-directory-card-text',card)
         self.assertNotIn('<img',card)
     def test_campus_concert_offset_and_legacy_time(self):

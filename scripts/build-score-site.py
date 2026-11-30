@@ -486,7 +486,9 @@ def main():
     import performance_calendar
     campus_repertoire.build(sys.modules[__name__], contributions)
     performance_calendar.build(sys.modules[__name__])
-    campus_community.build(sys.modules[__name__])
+    campus_community.build(sys.modules[__name__], contributions)
+    import study_resources
+    study_resources.build(sys.modules[__name__])
     refresh_shared_shell()
     write_sitemap()
     print(f'{len(works)} protected works, {len(opens)} open editions, {len(sources)} catalogue entries, {len(GENERATED_PAGES)} indexable pages')
