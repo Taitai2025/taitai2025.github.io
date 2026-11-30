@@ -15,6 +15,7 @@ from build_rosters import ALIASES, observed_label, window_json
 import score_community
 import campus_community
 import score_publication
+import licensed_arrangements
 
 BASE = 'https://taitai2025.github.io'
 TITLE = campus_community.BRAND
@@ -328,7 +329,7 @@ def open_pages(opens):
         output(route,w['title']+' '+music_format,desc,d,active='/scores/open/')
     desc='筛选公版或开放许可的古典总谱与历史谱本，逐谱提供版次、原谱出处、下载与许可说明。'
     extra_filters=[('notation','记谱方式',[n for w in opens for n in open_metadata(w)['notations']]),('instrument','编制与乐器',[n for w in opens for n in w.get('instruments',[])])]
-    output('/scores/open/','免费总谱和开放乐谱',desc,hero('开放曲谱和公版来源','免费谱库','用于选曲、研究与配器的原版谱本。先按记谱方式和乐器筛选，再核对版次、许可与原站下载。')+filtered([open_card(w) for w in opens],[w['rightsStatus'] for w in opens],scope_label='许可',extra_filters=extra_filters),script='/scores/filters.js')
+    output('/scores/open/','免费总谱和开放乐谱',desc,hero('开放曲谱和公版来源','免费谱库','用于选曲、研究与配器的原版谱本。先按记谱方式和乐器筛选，再核对版次、许可与原站下载。',licensed_arrangements.directory_link(sys.modules[__name__]))+filtered([open_card(w) for w in opens],[w['rightsStatus'] for w in opens],scope_label='许可',extra_filters=extra_filters),script='/scores/filters.js')
 
 def source_card(w, group=''):
     provider=w.get('provider','')
@@ -356,8 +357,9 @@ def source_page(sources):
     output('/scores/sources/','全球民族管弦乐总谱资源导航','收录香港中乐团、新加坡华乐团、台湾国乐团、吹鼓吹小站及出版商的官方谱源，覆盖下载、申请、购买与租借。',intro+filtered([source_card(w) for w in sources],[w['access'] for w in sources],extra_filters=[('provider','来源机构',[w.get('provider') or '综合资源' for w in sources])]),script='/scores/filters.js')
 
 def search_page(works, opens, sources):
-    groups=('已发布简谱','开放谱本','官方及出版谱源')
-    cards=[*(work_card(w,group=groups[0]) for w in works),*(open_card(w,group=groups[1]) for w in opens),*(source_card(w,group=groups[2]) for w in sources)]
+    groups=('已发布简谱','开放谱本','官方及出版谱源',licensed_arrangements.ACCESS)
+    cards=[*(work_card(w,group=groups[0]) for w in works),*(open_card(w,group=groups[1]) for w in opens),
+           *(source_card(w,group=groups[2]) for w in sources),licensed_arrangements.search_card(sys.modules[__name__])]
     desc='同时查找曲名、乐器和出版谱源，再按资源类型筛选搜索结果。'
     intro=hero(TITLE,'搜索谱库',desc)
     output('/scores/search/','搜索谱库',desc,intro+filtered(cards,groups,scope_label='资源类型'),script='/scores/filters.js',index=False)
@@ -461,6 +463,7 @@ def main():
     work_pages(works,parts,publication)
     instruments_page(works,roster_data['families'])
     open_pages(opens)
+    licensed_arrangements.build(sys.modules[__name__])
     source_page(sources)
     score_publication.build(sys.modules[__name__], edition_data)
     search_page(works,opens,sources)

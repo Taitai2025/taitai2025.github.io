@@ -100,7 +100,7 @@ def build(api, data):
         grouped[row['group']].append(f'<article class="card"{attrs}><h3>{escape(row["title"])}</h3><p>{escape(editions)}</p><p>{sources} · {link}</p><p class="meta">{escape(row["terms"])}</p></article>')
     body = api.hero('曲谱资料库', '出版与公开谱源', '核对具体乐谱版本的出版、原机构查阅入口与使用条件。',
                     '<div class="hero-actions">' + api.anchor(ROUTE+'#hkco','香港中乐团原谱目录','button') +
-                    api.anchor(ROUTE+'#sco','新加坡华乐团教育总谱','button') + api.anchor('/scores/sources/','回到总谱导航','button') + '</div>')
+                    api.anchor(ROUTE+'#sco','新加坡华乐团教育总谱','button') + api.anchor('/scores/arrangements/licensed/','非商业授权简谱','button') + api.anchor('/scores/sources/','回到总谱导航','button') + '</div>')
     body += '<section class="shell"><p class="callout">出版记录、免费查阅与使用权限分开记录。转发整套谱、制作改编、演出使用和售卖，请核对对应版本的授权。相近标题或同作者的不同编配，分别看版次。</p><h2>已对照的作品</h2>'
     body += api.fields_search(scopes,scope_label='证据')
     body += api.grid(evidence['']) + '</section>'
