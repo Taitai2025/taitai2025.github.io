@@ -100,6 +100,20 @@ class CalendarTests(unittest.TestCase):
         self.assertIn('DTSTART:20270101T113000Z',folded)
         self.assertIn('节目选摘：我的祖国、江苏民歌联奏、牡丹亭·游园、丝绸之路、龙舞',folded)
 
+    def test_snapshot_ical_uses_start_time_and_fourteen_day_cutoff(self):
+        event = copy.deepcopy(pc.read_json(pc.AREA/'data.json')['events'][0])
+        event.update(verifiedAt='2026-11-30T10:00+08:00', sourceChannel='ticketing',
+                     starts=['2026-12-03T19:30+08:00','2026-12-03T21:30+08:00'])
+        text = pc.ical([event], '2026-12-03T19:30+08:00')
+        self.assertNotIn('DTSTART:20261203T113000Z', text)
+        self.assertIn('DTSTART:20261203T133000Z', text)
+        self.assertIn('DESCRIPTION:售票方公告最后核验', text)
+        event['starts'] = ['2026-12-20T14:30+08:00']
+        self.assertIn('BEGIN:VEVENT', pc.ical([event], '2026-12-14T15:59:59Z'))
+        self.assertNotIn('BEGIN:VEVENT', pc.ical([event], '2026-12-14T16:00:00Z'))
+        event['reviewState'] = 'needs-review'
+        self.assertNotIn('BEGIN:VEVENT', pc.ical([event], '2026-12-01T08:00+08:00'))
+
     def test_committed_data_and_deterministic_snapshot(self):
         data=pc.read_json(pc.AREA/'data.json');pc.validate(data,pc.read_json(pc.AREA/'sources.json')['sources'])
         self.assertGreater(len(data['events']),2)

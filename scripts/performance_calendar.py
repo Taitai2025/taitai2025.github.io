@@ -44,7 +44,7 @@ def read_json(path):
 
 def write_json(path, data):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
-    Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
 
 def clean(value):
     return re.sub(r'\s+', ' ', value).strip()
@@ -401,13 +401,22 @@ def fold_ical(line):
             current+=char
     chunks.append(current);return '\r\n'.join(chunks)
 
+def snapshot_time(as_of):
+    instant = datetime.fromisoformat(as_of)
+    return instant.astimezone(TZ) if instant.tzinfo else instant.replace(tzinfo=TZ)
+
+def needs_review(event, day):
+    verified_day = datetime.fromisoformat(event['verifiedAt']).astimezone(TZ).date()
+    return event['reviewState'] != 'source-verified' or (day - verified_day).days > 14
+
 def ical(events, as_of, selected=None):
+    cutoff = snapshot_time(as_of)
     lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Guoyue//Official Performance Calendar//ZH','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:国乐演出日历','X-WR-TIMEZONE:Asia/Shanghai']
     for item in events:
-        if item['reviewState']!='source-verified':
+        if needs_review(item, cutoff.date()):
             continue
         for start in item['starts']:
-            if start[:10]<as_of or (selected is not None and (item['id'],start) not in selected):
+            if datetime.fromisoformat(start) <= cutoff or (selected is not None and (item['id'],start) not in selected):
                 continue
             stamp=datetime.fromisoformat(item['verifiedAt']).astimezone(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
             utc=datetime.fromisoformat(start).astimezone(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
@@ -423,10 +432,16 @@ def build(api, as_of=None):
     data=read_json(AREA/'data.json');sources=read_json(AREA/'sources.json')['sources'];validate(data,sources)
     # Committed snapshots must rebuild byte-for-byte on a different day. Only a
     # successful refresh job changes the snapshot clock; JS uses actual local time.
-    as_of=as_of or data['lastRefreshAttemptAt'][:10]
-    date.fromisoformat(as_of)
-    visible=[r for r in data['events'] if any(t[:10]>=as_of for t in r['starts'])]
-    cities=sorted(set(r['city'] for r in visible));count=sum(sum(t[:10]>=as_of for t in r['starts']) for r in visible)
+    snapshot = as_of or data['lastRefreshAttemptAt']
+    cutoff = snapshot_time(snapshot)
+    as_of = cutoff.date().isoformat()
+    visible = []
+    for event in data['events']:
+        starts = [start for start in event['starts'] if datetime.fromisoformat(start) > cutoff]
+        if starts:
+            visible.append({**event, 'starts': starts})
+    cities = sorted(set(row['city'] for row in visible))
+    count = sum(len(row['starts']) for row in visible)
     e=lambda x:escape(str(x),quote=True)
     intro=api.hero('去现场听中国声音','全国国乐演出日历','从乐团、场馆、主办方及售票方的公开公告中，精选民族管弦乐、国乐名家与跨界舞台。按城市和日期，安排下一次现场聆听。',
         '<div class="hero-actions"><a class="button primary" href="#calendar">查演出</a><a class="button" data-national-subscribe href="webcal://taitai2025.github.io/scores/events/calendar.ics">订阅更新</a><a class="button" href="calendar.ics" download>下载全部 iCal</a><a class="button" href="#sources">查看来源与周更</a></div>')
@@ -434,36 +449,41 @@ def build(api, as_of=None):
     filters='<form hidden id="event-filters" class="calendar-filters" aria-label="筛选演出"><label>关键词<input name="q" type="search" placeholder="演出、曲目、乐团或场馆" maxlength="120"></label><label>城市<select name="city"><option value="">全国 · 全部城市</option>'+''.join(f'<option>{e(c)}</option>' for c in cities)+'</select></label><label>时间<select name="period"><option value="upcoming">即将上演</option><option value="7">未来 7 天</option><option value="30">未来 30 天</option><option value="month">本月</option><option value="next">下月</option><option value="custom">自选日期</option></select></label><label>从<input name="from" type="date"></label><label>至<input name="to" type="date"></label><label>形式<select name="kind"><option value="">全部形式</option>'+''.join(f'<option>{e(k)}</option>' for k in sorted(set(r['kind'] for r in visible)))+'</select></label><label>核验<select name="freshness"><option value="">全部记录</option><option value="fresh">14 天内已核验</option><option value="review">需再次核对</option></select></label><div class="calendar-filter-actions"><button type="reset" class="button">清除筛选</button><button type="button" class="button" id="export-filtered">导出筛选结果 iCal</button></div></form>'
     cards=[]
     for r in visible:
-        starts=[s for s in r['starts'] if s[:10]>=as_of];first=starts[0]
-        stale=(date.fromisoformat(as_of)-date.fromisoformat(r['verifiedAt'][:10])).days>14
-        current_label='售票方公告已核验' if r.get('sourceChannel')=='ticketing' else '官方来源已核验'
-        label='待再次核对' if stale or r['reviewState']=='needs-review' else current_label
+        starts = r['starts']
+        first = starts[0]
+        stale = needs_review(r, cutoff.date())
+        source_channel = r.get('sourceChannel', 'organizer')
+        current_label = '售票方公告已核验' if source_channel == 'ticketing' else '官方来源已核验'
+        label = '待再次核对' if stale else current_label
         sessions=''.join(f'<li><time datetime="{e(s)}">{e(s[:10])} · {e(s[11:16])}</time></li>' for s in starts)
         highlights=r.get('programmeHighlights',[])
         search=' '.join([r['title'],r['city'],r['venue'],r['performer'],r['kind'],*highlights])
-        attrs=f'data-event="{e(r["id"])}" data-city="{e(r["city"])}" data-kind="{e(r["kind"])}" data-verified="{e(r["verifiedAt"][:10])}" data-review="{e(r["reviewState"])}" data-starts="{e(json.dumps(starts))}" data-search="{e(search)}"'
+        attrs=f'data-event="{e(r["id"])}" data-city="{e(r["city"])}" data-kind="{e(r["kind"])}" data-verified="{e(r["verifiedAt"][:10])}" data-review="{e(r["reviewState"])}" data-source-channel="{e(source_channel)}" data-starts="{e(json.dumps(starts))}" data-search="{e(search)}"'
         stamp=f'<div class="calendar-date"><span>{e(first[5:7])}月</span><strong>{e(first[8:10])}</strong><small>{e(r["city"])}</small></div>'
         details=f'<p class="meta">{e(r["venue"])}</p>'+(f'<p>{e(r["performer"])}</p>' if r['performer'] else '')+(f'<p>{e(r["summary"])}</p>' if r.get('summary') else '')
         if highlights:
             details+=f'<p class="meta">节目选摘 · {e("、".join(highlights))}</p>'
         schedule=f'<ul class="calendar-sessions">{sessions}</ul>' if len(starts)<3 else f'<details><summary>查看 {len(starts)} 个场次</summary><ul class="calendar-sessions">{sessions}</ul></details>'
-        export_link=f'<a class="button" href="ics/{e(r["id"])}.ics" download>加入日历</a>' if r['reviewState']=='source-verified' else '<span class="meta">时间待复核，暂不导出</span>'
-        details_label='查看售票方公告' if r.get('sourceChannel')=='ticketing' else '查看官方详情'
+        review_note = f'<span class="meta" data-calendar-review{"" if stale else " hidden"}>待再次核验，暂不导出</span>'
+        export_link = review_note
+        if not stale:
+            export_link = f'<a class="button" href="ics/{e(r["id"])}.ics" data-calendar-download download>下载本节目全部场次</a>' + review_note
+        details_label = '查看售票方公告' if source_channel == 'ticketing' else '查看官方详情'
         cards.append(f'<article class="calendar-card" {attrs}>{stamp}<div class="calendar-card-body"><div class="tags"><span class="pill">{e(r["kind"])}</span><span class="pill calendar-check">{label}</span></div><h2><a href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{e(r["title"])}</a></h2>{details}{schedule}<p class="meta">{e(r["sourceName"])} · 核验 {e(r["verifiedAt"][:10])}</p><div class="actions"><a class="button" href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{details_label} <span aria-hidden="true">↗</span></a>{export_link}</div></div></article>')
-    body=intro+f'<section class="shell" id="calendar"><h2 class="calendar-heading">近期现场</h2>{filters}<p id="event-status" role="status" aria-live="polite">共 {len(visible)} 台演出，{count} 场。</p><div id="event-list" class="calendar-list">'+''.join(cards)+'</div><p id="event-empty" class="callout" hidden>这个范围暂未收录场次。试试其他日期，或推荐一条官方演出线索。</p><noscript><p class="callout">当前展示已生成页面中的场次。启用 JavaScript 可按城市、日期筛选并自动隐藏过期日期；也可直接查看各卡片的官方链接。</p></noscript></section>'
+    body=intro+f'<section class="shell" id="calendar"><h2 class="calendar-heading">近期现场</h2>{filters}<p id="event-status" role="status" aria-live="polite">共 {len(visible)} 台演出，{count} 场。</p><div id="event-list" class="calendar-list">'+''.join(cards)+'</div><p id="event-empty" class="callout" hidden>这个范围暂未收录场次。试试其他日期，或推荐一条官方演出线索。</p><noscript><p class="callout">当前展示已生成页面中的场次。启用 JavaScript 可按城市、日期筛选并自动隐藏过期日期；也可直接查看各卡片的原始公告。</p></noscript></section>'
     rows=[]
     attempts={r['id']:r for r in data.get('sources',[])}
     for s in sources:
         run=attempts.get(s['id'],{});state=run.get('state','not-run')
-        mode={'discover':'每周读取官方列表与详情','verify':'每周复核已收录官方页','manual':'人工核验公开官方公告'}[s['mode']]
+        mode={'discover':'每周读取官方列表与详情','verify':'每周复核已收录官方页','manual':'人工核验公开公告'}[s['mode']]
         status={'ok':'本次取得可核验场次','manual-only':'人工补充','no-verified-upcoming-record':'本次未取得明确的未来场次','unavailable':'本次未能读取；保留旧核验日期','not-run':'尚未运行'}.get(state,state)
         rows.append(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["name"])}</a><span>{mode} · {status}</span></li>')
-    body+='<section class="shell" id="sources"><h2>从哪里来，怎样更新</h2><p>收录有明确日期、时间、场馆及公开出处的公告，优先大型专业民族乐团、院校国乐专场和国乐名家演出。跨界节目及售票方来源均有标注。每周一北京时间 09:20 尝试读取设为周更的来源，新场次与变更经审核后发布。</p><ul class="calendar-sources">'+''.join(rows)+'</ul><p>14 天未成功复核的条目会提示再次核对。页面筛选会自动隐藏已过期的场次。日历记录通过核验的开场时间。选择“订阅更新”后，日历应用会按其刷新频率读取最新快照。下载 iCal 可用于一次性导入。</p><p class="meta">来源页面的文字、海报和演出录像归相关权利人所有。本站整理演出事实、提供原公告链接。</p></section>'
+    body+='<section class="shell" id="sources"><h2>从哪里来，怎样更新</h2><p>收录有明确日期、时间、场馆及公开出处的公告，优先大型专业民族乐团、院校国乐专场和国乐名家演出。跨界节目及售票方来源均有标注。每周一北京时间 09:20 尝试读取设为周更的来源，新场次与变更经审核后发布。</p><ul class="calendar-sources">'+''.join(rows)+'</ul><p>页面按当前日期提示超过 14 天未成功复核的条目，暂停这些条目的节目卡片下载与筛选导出，并隐藏已经开场的场次。节目卡片下载包含该节目在最近发布快照里的全部场次；筛选导出只包含当前范围内尚未开场、且已核验的场次。“订阅更新”和“下载全部 iCal”使用最近发布的静态快照，不会随网页时钟自动变化；只有重新核验、生成并发布后，订阅内容才会更新。待核验场次可能在后续发布的快照中暂时移除。日历应用按自身刷新频率读取已发布快照。</p><p class="meta">来源页面的文字、海报和演出录像归相关权利人所有。本站整理演出事实、提供原公告链接。</p></section>'
     body+='<section class="shell" id="submit"><h2>推荐一场值得听的国乐现场</h2><p>提供官方演出链接、城市、场馆及开演时间即可。收到线索后，会对照主办方或场馆公告核实。</p><p class="actions"><a class="button primary" href="/scores/community/share/?type=event#share-draft">推荐演出线索</a></p></section>'
     # The shared output helper keeps canonical/navigation/sitemap consistent.
     api.output(ROUTE,'全国国乐演出日历','按城市、日期查找有官方来源的民族管弦乐、国乐名家与跨界演出，查看核验日期并下载 iCal。',body,active=ROUTE,script='/scores/events/calendar.js',styles=('/scores/events/calendar.css',))
     AREA.mkdir(parents=True,exist_ok=True)
-    (AREA/'calendar.ics').write_bytes(ical(visible,as_of).encode('utf-8'))
+    (AREA/'calendar.ics').write_bytes(ical(visible,snapshot).encode('utf-8'))
     (AREA/'ics').mkdir(exist_ok=True)
     expected={f'{r["id"]}.ics' for r in visible}
     # Only remove obsolete generated ICS in the exact calendar directory; never
@@ -472,7 +492,7 @@ def build(api, as_of=None):
         if old.name not in expected:
             old.unlink()
     for r in visible:
-        (AREA/'ics'/f'{r["id"]}.ics').write_bytes(ical([r],as_of).encode('utf-8'))
+        (AREA/'ics'/f'{r["id"]}.ics').write_bytes(ical([r],snapshot).encode('utf-8'))
     # Safe JSON is a public metadata download and supports client-side export.
     write_json(AREA/'calendar.json',{'schemaVersion':1,'asOf':as_of,'lastRefreshAttemptAt':data.get('lastRefreshAttemptAt'),'events':visible})
     return [ROUTE]
