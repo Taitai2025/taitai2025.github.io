@@ -13,6 +13,7 @@ LABELS = {
     'published': '已出版',
     'publicScore': '可公开检索 · 总谱',
     'publicParts': '可公开检索 · 部分分谱',
+    'publicReduction': '可公开检索 · 缩编谱',
     'listedScore': '官网列有总谱',
     'rental': '出版机构提供租谱',
     'programme': '演出资料可查',
@@ -74,8 +75,15 @@ def work_evidence(api, works):
 def source_links(api,row):
     links=[api.anchor(row['url'],row['source'])]
     if row.get('sourceUrl'):
-        links.append(api.anchor(row['sourceUrl'],'原机构目录及获取条件'))
+        label='原机构目录及获取条件' if row.get('collection')==SCO else '相关出处与说明'
+        links.append(api.anchor(row['sourceUrl'],label))
     return '<p>'+' · '.join(links)+'</p>'
+
+
+def search_cards(api,data,scope):
+    return [api.card(row['title'],row['edition'],row['url'],badges=labels(row),meta=row['terms'],
+                     attrs=api.filter_attr(' '.join([row['title'],row['edition'],row['source']]),scope,title=row['title']),
+                     extra=source_links(api,row)) for row in data['evidence']]
 
 
 def build(api, data):
