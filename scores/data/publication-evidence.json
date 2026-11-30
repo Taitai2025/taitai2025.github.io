@@ -4,11 +4,12 @@
     {
       "title": "秦·兵马俑",
       "kind": "publicScore",
-      "url": "https://www.hkco.org/sc/Community/Free-Score.html",
-      "source": "香港中乐团 · 经典下载版",
-      "edition": "彭修文曲。经典版总谱 74 页，已比对历史原始资料中的 27 份分谱。另有郭健明、胡栢端初级和中级改编。",
-      "terms": "已比对分谱印有音乐节活动限定。票务、转发原谱、对外发布改编或商业使用请核对相应授权。",
-      "slug": "qin-bingmayong"
+      "url": "https://www.hkco.org/sc/Others/The-Terra-Cotta-Warriors.html",
+      "source": "香港中乐团 · 经典下载版（活动谱）",
+      "edition": "彭修文曲。经典版总谱 74 页，已比对历史原始资料中的 27 份分谱。另有郭健明、胡栢端初级和中级改编。 原站列 28 个分谱入口；所核筝分谱第 3 页注明取消第 289 小节，并保留 389a、389b 的编号。该活动谱与 2019 年作品集出版版分别登记，尚未确认逐页相同。",
+      "terms": "已比对分谱印有音乐节活动限定。票务、转发原谱、对外发布改编或商业使用请核对相应授权。 筝分谱明确限定香港国际青年中乐节活动用途；网页文字的开放许可不能据此扩大为谱本许可。",
+      "slug": "qin-bingmayong",
+      "sourceUrl": "https://www.hkco.org/uploads/docs/5d0778c7c15f81.pdf"
     },
     {
       "title": "花好月圆",
@@ -22,7 +23,9 @@
     {
       "title": "草原狂想",
       "kind": "publicScore",
-      "additionalKinds": ["published"],
+      "additionalKinds": [
+        "published"
+      ],
       "collection": "新加坡华乐团",
       "url": "https://sco.com.sg/wp-content/uploads/2025/04/03-06013A-Grassland-Fantasia-Full-Score.pdf",
       "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
@@ -34,7 +37,9 @@
     {
       "title": "海上第一人—郑和：海路",
       "kind": "publicScore",
-      "additionalKinds": ["published"],
+      "additionalKinds": [
+        "published"
+      ],
       "collection": "新加坡华乐团",
       "url": "https://sco.com.sg/wp-content/uploads/2025/04/01-06174A-Admiral-Of-Seven-Seas-Full-Score.pdf",
       "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
@@ -45,7 +50,9 @@
     {
       "title": "同乐会",
       "kind": "publicScore",
-      "additionalKinds": ["published"],
+      "additionalKinds": [
+        "published"
+      ],
       "collection": "新加坡华乐团",
       "url": "https://sco.com.sg/wp-content/uploads/2025/04/02-14024B-The-Ceilidh-Full-Score.pdf",
       "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
@@ -56,7 +63,9 @@
     {
       "title": "青年序曲",
       "kind": "publicScore",
-      "additionalKinds": ["published"],
+      "additionalKinds": [
+        "published"
+      ],
       "collection": "新加坡华乐团",
       "url": "https://sco.com.sg/wp-content/uploads/2025/04/04-04065A-Overture-Full-Score.pdf",
       "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
@@ -67,7 +76,9 @@
     {
       "title": "王子与狮子",
       "kind": "publicScore",
-      "additionalKinds": ["published"],
+      "additionalKinds": [
+        "published"
+      ],
       "collection": "新加坡华乐团",
       "url": "https://sco.com.sg/wp-content/uploads/2026/07/03153A-%E7%8E%8B%E5%AD%90%E4%B8%8E%E7%8B%AE%E5%AD%90-00-%E6%80%BB%E8%B0%B1-Score_0529.pdf",
       "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
@@ -78,7 +89,9 @@
     {
       "title": "芬芳的交响",
       "kind": "publicScore",
-      "additionalKinds": ["published"],
+      "additionalKinds": [
+        "published"
+      ],
       "collection": "新加坡华乐团",
       "url": "https://sco.com.sg/wp-content/uploads/2025/04/06-18057B-Symphonic-Floras-Full-Score.pdf",
       "sourceUrl": "https://sco.com.sg/zh/resources/music-scores/",
@@ -118,9 +131,10 @@
       "kind": "programme",
       "url": "https://www.lcsd.gov.hk/CE/CulturalService/Programme/sc/music/programs_1559.html",
       "source": "香港康乐及文化事务署",
-      "edition": "中国广播民族乐团演出公告列王丹红作曲及第二、第四乐章。",
-      "terms": "当前依据为演出资料；整套乐谱的出版与公开获取待核。",
-      "slug": "taiyang-song"
+      "edition": "中国广播民族乐团演出公告列王丹红作曲及第二、第四乐章。 香港中乐团完整演出节目另列四乐章：踏江、挑山、思念、太阳颂；苏州民族管弦乐团官方全曲回放亦列相同顺序，与现有 494 页总分谱合订底本的四个总谱标题相合。",
+      "terms": "当前依据为演出资料；整套乐谱的出版与公开获取待核。 乐章与作者已能交叉核对，现有底本仍未绑定到正式版次或 ISBN，亦未核得整套数字再分发许可。",
+      "slug": "taiyang-song",
+      "sourceUrl": "https://www.hkco.org/sc/Concerts/Liu-Sha-Hkco.html"
     },
     {
       "title": "四季组曲",
@@ -145,25 +159,28 @@
       "kind": "programme",
       "url": "https://www.youtube.com/watch?v=IQ3_thuwG3M",
       "source": "苏州民族管弦乐团 · 音乐会回放及节目",
-      "edition": "节目列刘炽作曲、刘文金改编，取材于同名电影歌曲和民间乐曲《淘金令》。本条指民族管弦乐版。",
-      "terms": "可通过原发布方查看演出。该编曲的正式谱本出版目录及数字分发条件待核。"
+      "edition": "节目列刘炽作曲、刘文金改编，取材于同名电影歌曲和民间乐曲《淘金令》。本条指民族管弦乐版。 国家大剧院的作品导聆同样说明刘文金采用上述两种素材。现有 123 页总分谱合订底本署刘文金编曲，题注为献给国庆六十周年，指挥总谱为第 1—35 页、全曲 188 小节；该文件尚未绑定具体出版版次。",
+      "terms": "可通过原发布方查看演出。该编曲的正式谱本出版目录及数字分发条件待核。 其他作编者的同名作品及其 ISBN 不作为这份刘文金底本的出版凭据。",
+      "sourceUrl": "https://www.chncpa.org/zwzt/spzt/jdysjtzt/videos/ztyyh/202301/t20230120_246828.shtml"
     },
     {
       "title": "《宫商角徵羽》之《羽调》",
       "kind": "published",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=BB40E237A2400090&s=07A3A320A13B1CDE&sms=F8145F0F09396E39",
       "source": "台北市立国乐团",
-      "edition": "2026 年 7 月发行《卢亮辉创作精选（合奏曲篇）》，目录含卢亮辉《宫商角徵羽》之《羽调》。本站五声组曲底本与该版的身份待核。",
-      "terms": "已核范围仅为卢亮辉作品的《羽调》，其余乐章另行核实。",
-      "slug": "wusheng-zuqu"
+      "edition": "2026 年 7 月发行《卢亮辉创作精选（合奏曲篇）》，目录含卢亮辉《宫商角徵羽》之《羽调》。本站五声组曲底本与该版的身份待核。 GPI 政府出版品记录载整套 ISBN 9786264101530、GPN 1011500603，2026 年 7 月初版一刷，一套六册并附乐团总分谱 USB。",
+      "terms": "已核范围仅为卢亮辉作品的《羽调》，其余乐章另行核实。 GPI 列台北市立国乐团为著作财产权管理机关，授权联系见原页；附赠数字谱介质不等于开放再分发。",
+      "slug": "wusheng-zuqu",
+      "sourceUrl": "https://gpi.culture.tw/books/1011500603"
     },
     {
       "title": "酒歌",
       "kind": "published",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=BB40E237A2400090&s=07A3A320A13B1CDE&sms=F8145F0F09396E39",
       "source": "台北市立国乐团",
-      "edition": "2026 年 7 月发行《卢亮辉创作精选（合奏曲篇）》，出版目录列《酒歌》，含乐团总分谱介质。",
-      "terms": "该出版记录只适用于卢亮辉版本。请在分享和排演前查看出版方使用条件。"
+      "edition": "2026 年 7 月发行《卢亮辉创作精选（合奏曲篇）》，出版目录列《酒歌》，含乐团总分谱介质。 GPI 政府出版品记录载整套 ISBN 9786264101530、GPN 1011500603，2026 年 7 月初版一刷，一套六册并附乐团总分谱 USB。",
+      "terms": "该出版记录只适用于卢亮辉版本。请在分享和排演前查看出版方使用条件。 GPI 列台北市立国乐团为著作财产权管理机关，授权联系见原页；附赠数字谱介质不等于开放再分发。",
+      "sourceUrl": "https://gpi.culture.tw/books/1011500603"
     },
     {
       "title": "阿曼尼莎",
@@ -176,7 +193,9 @@
     {
       "title": "阿曼尼莎 · 2024 小金钟赛事版",
       "kind": "publicReduction",
-      "additionalKinds": ["publicParts"],
+      "additionalKinds": [
+        "publicParts"
+      ],
       "url": "https://chnmusic.org.cn/tzgg/202403/W020240314372779569471.pdf",
       "sourceUrl": "https://chnmusic.org.cn/tzgg/202403/t20240314_1302163.html",
       "source": "中国音乐家协会 · 二胡与钢琴谱 PDF（25 页）",
@@ -206,9 +225,9 @@
       "kind": "published",
       "url": "https://press.ccom.edu.cn/__local/0/52/6C/071CC730757BF01CE93638BA9AA_3927312E_26E16CD.pdf",
       "sourceUrl": "https://www.hkco.org/uploads/docs/5cf5e7b0d561a1.pdf",
-      "source": "中央音乐学院出版社 · 图书目录第 295 项",
-      "edition": "关迺忠曲，出版社所列《关迺忠音乐作品集》第一、第二集的内容简介均提到《拉萨行》。两集 ISBN 分别为 978-7-81096-778-5、978-7-81096-844-7。香港中乐团演出资料列举布达拉宫、雅鲁藏布江、天葬、打鬼。",
-      "terms": "出版与演出资料可以查阅。购买或借用时请核对各章的总、分谱范围。"
+      "source": "中央音乐学院出版社 · 图书目录第 295、325 项",
+      "edition": "关迺忠曲，出版社所列《关迺忠音乐作品集》第一、第二集的内容简介均提到《拉萨行》。两集 ISBN 分别为 978-7-81096-778-5、978-7-81096-844-7。香港中乐团演出资料列举布达拉宫、雅鲁藏布江、天葬、打鬼。 两项分别记 2016 年、2017 年出版；上述曲名见内容简介，并非已查到逐章目录或各章谱面。",
+      "terms": "出版与演出资料可以查阅。购买或借用时请核对各章的总、分谱范围。 两集简介都提及同一作品，不能据此推定两集都含完整四章，或与香港中乐团演出版完全相同。"
     },
     {
       "title": "卧虎藏龙 · 大提琴与室内乐队",
@@ -271,10 +290,11 @@
     {
       "title": "丰年祭",
       "kind": "publicScore",
-      "url": "https://www.hkco.org/sc/Community/Free-Score.html",
+      "url": "https://www.hkco.org/sc/Others/Scores.html",
       "source": "香港中乐团 · 中级版",
-      "edition": "关迺忠曲，原站中级总谱 PDF 24 页。另有页数不同的底本，使用前请核对编制和乐段。",
-      "terms": "该公开版按谱本提示用于教育及音乐推广，其他用途条件以原站及权利方为准。"
+      "edition": "关迺忠曲，原站中级总谱 PDF 24 页。另有页数不同的底本，使用前请核对编制和乐段。 本条仅指香港中乐团中级公开版；《关迺忠音乐作品集》的出版记录另列，不能据此视为同一编配。",
+      "terms": "该公开版按谱本提示用于教育及音乐推广，其他用途条件以原站及权利方为准。",
+      "sourceUrl": "https://www.hkco.org/uploads/docs/5b738454e514a1.pdf"
     },
     {
       "title": "黄梅调随想",
@@ -283,6 +303,24 @@
       "source": "中央音乐学院出版社 · 目录第 41 项",
       "edition": "王直编曲，原五线总谱见《中国民族乐队合奏曲选集》第四册，起页 167。出版社载该册 2007 年出版，ISBN 978-7-81096-091-5。",
       "terms": "原总谱以出版谱本查阅。民间另有简谱抄件，版次及分享权限分别核对。"
+    },
+    {
+      "title": "秦·兵马俑 · 2019 年作品集出版版",
+      "kind": "published",
+      "url": "https://feng.ifeng.com/c/7t17rThbwVU",
+      "sourceUrl": "https://library.ccom.edu.cn/info/1131/3301.htm",
+      "source": "现代出版社 · 出版说明及中央音乐学院馆藏",
+      "edition": "彭修文著、彭弘编《彭修文作品集》，现代出版社 2019 年出版，全套 10 卷，ISBN 978-7-5143-6143-8。出版社书单明确列幻想曲《秦·兵马俑》，图书馆说明作品集含五线谱总谱；该 ISBN 对应整套作品集。",
+      "terms": "本条确认作品的正式出版与馆藏，不等同于香港中乐团活动谱的出版版次。未核得该套总谱或其改编分谱的开放数字再分发许可。",
+      "slug": "qin-bingmayong"
+    },
+    {
+      "title": "丰年祭 · 关迺忠作品集出版记录",
+      "kind": "published",
+      "url": "https://press.ccom.edu.cn/__local/0/52/6C/071CC730757BF01CE93638BA9AA_3927312E_26E16CD.pdf",
+      "source": "中央音乐学院出版社 · 图书目录第 295、325 项",
+      "edition": "关迺忠曲。出版社目录的《关迺忠音乐作品集》第一集（2016 年，ISBN 978-7-81096-778-5）、第二集（2017 年，ISBN 978-7-81096-844-7）内容简介均提到《丰年祭》。该证据为作品集出版书目，尚未逐页确定本曲所在分册、页码及所含分谱。",
+      "terms": "与香港中乐团 24 页中级公开总谱分别登记。出版记录不说明两者编配相同，也不构成公开再分发或商业使用许可。"
     }
   ],
   "hkco": [
