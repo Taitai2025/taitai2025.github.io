@@ -77,6 +77,7 @@
             data-cursor="precise_select"
             data-cursor-fallback="pointer"
           >Notes</a>
+          <a class="top-nav-link" href="/scores/" lang="zh-CN" aria-label="国乐同台 · Guoyue Together">国乐同台</a>
         </div>
 
         <div class="top-nav-right">
