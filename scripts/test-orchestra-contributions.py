@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from types import SimpleNamespace
+from unittest.mock import patch
 import zlib
 sys.dont_write_bytecode=True
 import orchestra_contributions as c
@@ -64,14 +65,43 @@ class ContributionTests(unittest.TestCase):
         root=self.folder();base,p,e,m=self.fixture(root,event=True);eid=e['events'][0]['id'];mid='test-orchestra-linked-poster'
         e['events'][0]['mediaIds']=[mid];m['media']=[{'id':mid,'kind':'poster','url':'https://example.edu/poster.jpg','caption':'只链接原站','credit':'原站','sourceUrl':'https://example.edu/concert','rights':'仅引用原始公开入口，未申请转载。','publicDisplayApproved':False,'eventIds':[eid]}];self.write(base,p,e,m)
         rendered=c.detail_section(c.load_all(root)['test-orchestra']);self.assertNotIn('<img',rendered);self.assertIn('https://example.edu/poster.jpg',rendered)
-    def test_new_group_page_only_when_ready_and_campus_calendar_is_separate(self):
+    def test_workbench_only_lists_ready_groups_and_campus_calendar_is_separate(self):
         root=self.folder();base,p,e,m=self.fixture(root,state='draft',event=True)
         output=[];api=SimpleNamespace(output=lambda *a,**k:output.append((a,k)),hero=lambda *a:'<h1>'+a[1]+'</h1>',anchor=lambda url,label,cls:f'<a href="{url}">{label}</a>')
         c.build(api,c.load_all(root));self.assertEqual([a[0] for a,k in output],['/scores/campus-events/'])
         p['state']='ready';self.write(base,p,e,m);output.clear();c.build(api,c.load_all(root))
-        self.assertEqual([a[0] for a,k in output],['/scores/orchestras/test-orchestra/','/scores/orchestras/workbench/','/scores/campus-events/'])
-        self.assertIn('测试夹具乐团',output[1][0][3])
-        self.assertIn('测试场地',output[0][0][3]);self.assertNotIn('/scores/events/',[a[0] for a,k in output])
+        self.assertEqual([a[0] for a,k in output],['/scores/orchestras/workbench/','/scores/campus-events/'])
+        self.assertIn('测试夹具乐团',output[0][0][3])
+        self.assertNotIn('/scores/events/',[a[0] for a,k in output])
+
+    def test_new_group_showcase_has_cover_and_valid_chapter_links(self):
+        root=self.folder()
+        base,p,e,m=self.fixture(root,event=True)
+        cover_id='test-orchestra-cover'
+        eid=e['events'][0]['id']
+        p.update(aliases=['测试乐团'],coverMediaId=cover_id)
+        e['events'][0]['mediaIds']=[cover_id]
+        m['media']=[{'id':cover_id,'kind':'photo','url':'https://example.edu/stage.webp',
+                    'caption':'演出现场', 'credit':'测试来源',
+                    'sourceUrl':'https://example.edu/concert','rights':'仅限测试',
+                    'publicDisplayApproved':True,'eventIds':[eid],'width':1200,'height':800}]
+        self.write(base,p,e,m)
+        record=c.load_all(root)['test-orchestra']
+        api=SimpleNamespace(BASE='https://example.edu')
+        with patch.object(showcase,'emit') as emit:
+            showcase.emit_contribution_detail(api,'test-orchestra',record)
+        _, route, _, _, html, _, hero = emit.call_args.args
+        self.assertEqual(route,'/scores/orchestras/test-orchestra/')
+        self.assertEqual(hero['src'],'https://example.edu/stage.webp')
+        self.assertIn('class="orchestra-detail-hero"',html)
+        self.assertIn('class="orchestra-photo-story orchestra-hero-photo"',html)
+        self.assertIn('aria-label="本页章节"',html)
+        for anchor in ('member-contribution','performances','sources'):
+            self.assertEqual(html.count(f'id="{anchor}"'),1)
+            self.assertIn(f'href="#{anchor}"',html)
+        self.assertIn(f'id="{eid}"',html)
+        self.assertIn('测试场地',html)
+
     def test_member_can_choose_an_approved_directory_photo(self):
         root=self.folder();base,p,e,m=self.fixture(root);mid='test-orchestra-cover'
         p['country']='测试地区';p['coverMediaId']=mid
@@ -87,6 +117,8 @@ class ContributionTests(unittest.TestCase):
         self.assertIn('data-country="测试地区"',card)
         self.assertIn('src="https://example.edu/stage.webp"',card)
         self.assertIn('alt="离线测试图片说明"',card)
+        self.assertIn('class="orchestra-image-label"',card)
+        self.assertIn('aria-label="走进测试夹具乐团"',card)
         self.assertIn('class="orchestra-number">03</span>',card)
         p['coverMediaId']=None;self.write(base,p,e,m)
         card=showcase.contribution_card('test-orchestra',c.load_all(root)['test-orchestra'],{},3)
