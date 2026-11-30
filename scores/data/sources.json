@@ -2187,6 +2187,47 @@
       "access": "原站下载",
       "notes": "按指法、琵琶、三弦、胡琴、筝与工尺骨谱分卷。曲目在各卷的保存范围以原刊为准。",
       "accessDetail": "馆藏原件查阅"
+    },
+    {
+      "title": "三一颂变奏曲 · G 梆笛与钢琴总谱",
+      "source": "https://thelaptop.info/music/music/23_10-30/23_10-30.pdf",
+      "composer": "Esther Wong、Louis Bourgeois、麥文泰（原谱署名）",
+      "provider": "麥文泰（Mun-Thye Mak）作者网站",
+      "edition": "作者原版 23/10-30",
+      "access": "原站下载",
+      "accessDetail": "CC BY-NC 4.0 · 非商业",
+      "license": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "rightsStatus": "作者公开授权（非商业）",
+      "notes": "CC BY-NC 4.0。非商业分享或改编须署名、附许可链接并注明改动。商业使用须另获授权。",
+      "evidence": "作者作品目录及两份 PDF 首页均标示 CC BY-NC 4.0。只提供原作者文件链接。",
+      "pages": 5,
+      "format": "五线谱总谱",
+      "instruments": [
+        "梆笛",
+        "钢琴"
+      ],
+      "category": "笛子与钢琴"
+    },
+    {
+      "title": "三一颂变奏曲 · G 梆笛分谱",
+      "source": "https://thelaptop.info/music/music/23_10-30/23_10-30-dizi.pdf",
+      "composer": "Esther Wong、Louis Bourgeois、麥文泰（原谱署名）",
+      "provider": "麥文泰（Mun-Thye Mak）作者网站",
+      "edition": "作者原版 23/10-30",
+      "access": "原站下载",
+      "accessDetail": "CC BY-NC 4.0 · 非商业",
+      "license": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "rightsStatus": "作者公开授权（非商业）",
+      "notes": "CC BY-NC 4.0。非商业分享或改编须署名、附许可链接并注明改动。商业使用须另获授权。",
+      "evidence": "作者作品目录及两份 PDF 首页均标示 CC BY-NC 4.0。只提供原作者文件链接。",
+      "pages": 1,
+      "format": "五线谱分谱",
+      "instruments": [
+        "梆笛"
+      ],
+      "category": "笛子分谱"
     }
   ]
 }
