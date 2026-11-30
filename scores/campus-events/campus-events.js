@@ -9,6 +9,7 @@
   const status = finder.querySelector('[data-campus-status]');
   const feeds = finder.querySelector('[data-campus-feed]');
   const feedNote = finder.querySelector('[data-campus-feed-note]');
+  if (!cards.length && !feeds) return;
 
   function dayInLocalTime(now) {
     const twoDigits = number => String(number).padStart(2, '0');

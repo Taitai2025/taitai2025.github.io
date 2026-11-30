@@ -16,9 +16,9 @@ DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
  晚来一阵风兼雨、途穷反遭俗眼白、流光飞舞、奔驰在
  千里草原、长相思、扬鞭催马运粮忙、渔舟唱晚、金韵
  十月秋、十面埋伏、阳关三叠\n乐团：中国科学院大学民
- 族管弦乐团\n原公告：https://news.ucas.ac.cn/xydt/58fc1fdce4954714
- bc5de7497c795111.htm\n乐团档案：https://taitai2025.github.io/scores/o
- rchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2015-new-year
+ 族管弦乐团\n公开来源：https://news.ucas.ac.cn/xydt/58fc1fdce4954
+ 714bc5de7497c795111.htm\n乐团档案：https://taitai2025.github.io/score
+ s/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2015-new-year
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2015-new-year
 END:VEVENT
@@ -34,9 +34,9 @@ DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
  节目：云南音诗·火把节、对花、金蛇狂舞、永远同在、
  G大调小夜曲、清平乐·禁庭春昼、印象国乐·大曲、在灿
  烂阳光下、喜洋洋\n乐团：中国科学院大学民族管弦乐团
- \n原公告：https://news.ucas.ac.cn/xydt/871b63a33ad74844930fc6992639f80
- 4.htm\n乐团档案：https://taitai2025.github.io/scores/orchestras/ucas-
- ethnic-orchestra/#ucas-ethnic-orchestra-2019-new-year
+ \n公开来源：https://news.ucas.ac.cn/xydt/871b63a33ad74844930fc6992639
+ f804.htm\n乐团档案：https://taitai2025.github.io/scores/orchestras/uc
+ as-ethnic-orchestra/#ucas-ethnic-orchestra-2019-new-year
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2019-new-year
 END:VEVENT
@@ -49,10 +49,10 @@ STATUS:CONFIRMED
 SUMMARY:仲夏清韵·似是故人来
 LOCATION:北京 · 中国科学院大学玉泉路校区
 DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
- 乐团：中国科学院大学民族管弦乐团\n原公告：https://news
- .ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm\n乐团档案：http
- s://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-eth
- nic-orchestra-2023-zhongxia
+ 乐团：中国科学院大学民族管弦乐团\n公开来源：https://n
+ ews.ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm\n乐团档案：h
+ ttps://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-
+ ethnic-orchestra-2023-zhongxia
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2023-zhongxia
 END:VEVENT
@@ -68,10 +68,10 @@ DESCRIPTION:演出信息以原公告为准。\n节目：牛斗虎、彩云
  追月、山语幻、梦长安、自由探戈、g小调双大提琴协奏
  曲、降A大调圆舞曲、蓝天梦想进行曲、浪漫曲、冬、印
  象国乐·大曲、胤禛美人图、春华秋实、世间始终你好\n
- 乐团：中国科学院大学民族管弦乐团\n原公告：https://news
- .ucas.ac.cn/xydt/5fb4516057744b398e265d65364052dc.htm\n乐团档案：http
- s://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-eth
- nic-orchestra-2024-new-year
+ 乐团：中国科学院大学民族管弦乐团\n公开来源：https://n
+ ews.ucas.ac.cn/xydt/5fb4516057744b398e265d65364052dc.htm\n乐团档案：h
+ ttps://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-
+ ethnic-orchestra-2024-new-year
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2024-new-year
 END:VEVENT
@@ -85,12 +85,70 @@ SUMMARY:仲夏清韵·韶华绘梦
 LOCATION:北京 · 中国科学院大学雁栖湖校区礼堂
 DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
  节目：乔家大院、大鱼海棠、人生的旋转木马、寄少年
- 、春华秋实\n乐团：中国科学院大学民族管弦乐团\n原公
- 告：https://youth.ucas.ac.cn/index.php/en/banner/3919-20250702-2\n乐团
- 档案：https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orches
- tra/#ucas-ethnic-orchestra-2025-shaohua
+ 、春华秋实\n乐团：中国科学院大学民族管弦乐团\n公开
+ 来源：https://youth.ucas.ac.cn/index.php/en/banner/3919-20250702-2\n乐
+ 团档案：https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orc
+ hestra/#ucas-ethnic-orchestra-2025-shaohua
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2025-shaohua
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2025-drawn-by-melody@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20251018
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:闻声而来 · 2025迎新音乐会
+LOCATION:北京 · 中国科学院大学雁栖湖校区中丹大楼报告
+ 厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：山语·幻、行云、梦长安、幽灵公主组曲、花冠、
+ 蝙蝠序曲、费加罗的婚礼序曲\n乐团：中国科学院大学民
+ 族管弦乐团\n日期、场地与七首曲目据乐团供稿《“闻声
+ 而来”2025迎新音乐会精彩谢幕》核对。\n乐团档案：https
+ ://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethn
+ ic-orchestra-2025-drawn-by-melody
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2025-drawn-by-melody
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2026-sata-gujin@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260111T110000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:飒沓古今 · 2026新年音乐会
+LOCATION:北京 · 中国科学院大学玉泉路校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n节目：Brainiac Maniac、
+ 山语·幻、摇滚卡农、梦长安、龙舌兰、卡门组曲、第七
+ 交响曲第三乐章、第二号丹颂舞曲、丝绸之路、庆典序
+ 曲、寄少年、印象国乐·大曲\n乐团：中国科学院大学民
+ 族管弦乐团\n公开来源：https://news.ucas.ac.cn/gygkd/ef3f7913c62a
+ 46d888b880b89f29ea30.htm\n演出时间与节目据乐团供稿《2026“
+ 飒沓古今”新年音乐会精彩收官》核对。校方相册发布
+ 于1月12日。\n乐团档案：https://taitai2025.github.io/scores/orches
+ tras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2026-sata-gujin
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2026-sata-gujin
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2026-zhongxia-anniversary@taitai2025.github.io
+DTSTAMP:20261130T000000Z
+DTSTART:20260628T110000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·廿念不忘
+LOCATION:北京 · 中国科学院大学玉泉路校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n节目：阿尔维玛序曲
+ 、G大调弦乐小夜曲、波西米亚舞曲、千里、丹颂第二号
+ 舞曲、丝绸之路、北京喜讯到边寨、写意山水、云南音
+ 诗·火把节\n乐团：中国科学院大学民族管弦乐团\n演出
+ 日期和九首曲目据乐团供稿《2026“仲夏清韵·廿念不忘
+ ”专场音乐会圆满落幕》核对。\n乐团档案：https://taitai2
+ 025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchest
+ ra-2026-zhongxia-anniversary
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2026-zhongxia-anniversary
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2026-anniversary@taitai2025.github.io
@@ -103,10 +161,10 @@ LOCATION:北京 · 中国科学院大学雁栖湖校区东区礼堂
 DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
  节目：北京喜讯到边寨、青青思念、写意山水、酒歌、
  丝绸之路、云南音诗·火把节、庆典序曲、印象国乐·大
- 曲\n乐团：中国科学院大学民族管弦乐团\n原公告：https:/
- /youth.ucas.ac.cn/index.php/zh-cn/xxwh/4087-2026-09-09-2\n乐团档案：h
- ttps://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-
- ethnic-orchestra-2026-anniversary
+ 曲\n乐团：中国科学院大学民族管弦乐团\n公开来源：http
+ s://youth.ucas.ac.cn/index.php/zh-cn/xxwh/4087-2026-09-09-2\n乐团档案
+ ：https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2026-anniversary
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2026-anniversary
 END:VEVENT

@@ -67,13 +67,17 @@ def participate():
 
 def home(api):
     catalogue = json.loads((api.SCORES/'collection-index.json').read_text())['records']
-    orchestras = json.loads((api.SCORES/'orchestras/data.json').read_text())['orchestras']
+    showcase = json.loads((api.SCORES/'orchestras/data.json').read_text(encoding='utf-8'))
+    orchestras = showcase['orchestras']
+    lede = ('中科大、西工大和国科大率先共建。可以查询曲谱与演出节目，也可以在讨论区交流编制和排练。'
+            if showcase.get('pilotOnly') else '欢迎各地高校的民族乐团、民乐重奏团与民族、管弦混编乐团。一起分享曲谱和排练经验，发布自己的演出与节目单。')
+    invitation = '补充本团资料' if showcase.get('pilotOnly') else '让你的乐团加入'
     works = json.loads((api.SCORES/'data/works.json').read_text())
     version_count = sum(x['kind']=='已发布简谱' for x in catalogue)
     open_count = sum(x['kind']=='原站开放谱本' for x in catalogue)
     selections = [(item, item['hero']) for item in orchestras]
     photo = orchestra_showcase.photo_story_html(selections, identifier='campus-home-photos', label='高校乐团演出照片', extra_class='orchestra-directory-photo campus-hero-photo')
-    body = f'''<div class="campus-page"><section class="campus-home"><div class="frame campus-home-grid"><div><h1>{BRAND}</h1><p class="campus-platform">全球高校民族乐团共建平台</p><p class="campus-lede">欢迎各地高校的民族乐团、民乐重奏团与民族、管弦混编乐团。一起分享曲谱和排练经验，发布自己的演出与节目单。</p><div class="actions campus-hero-actions">{a('/scores/orchestras/submit/','让你的乐团加入','button primary')}{a(DISCUSSIONS,'进入讨论区 ↗','button')}<a href="/scores/en/" class="text-link" lang="en" hreflang="en">English</a></div><form class="home-search" method="get" action="/scores/search/"><label class="sr-only" for="home-q">搜索曲名、作曲家、乐器、谱式或机构</label><input id="home-q" name="q" type="search" maxlength="180" placeholder="曲名、作曲家、乐器或机构"><button class="button primary" type="submit">找谱</button></form><div class="quick-search"><span>试试</span>'''
+    body = f'''<div class="campus-page"><section class="campus-home"><div class="frame campus-home-grid"><div><h1>{BRAND}</h1><p class="campus-platform">全球高校民族乐团共建平台</p><p class="campus-lede">{e(lede)}</p><div class="actions campus-hero-actions">{a('/scores/orchestras/submit/',invitation,'button primary')}{a(DISCUSSIONS,'进入讨论区 ↗','button')}<a href="/scores/en/" class="text-link" lang="en" hreflang="en">English</a></div><form class="home-search" method="get" action="/scores/search/"><label class="sr-only" for="home-q">搜索曲名、作曲家、乐器、谱式或机构</label><input id="home-q" name="q" type="search" maxlength="180" placeholder="曲名、作曲家、乐器或机构"><button class="button primary" type="submit">找谱</button></form><div class="quick-search"><span>试试</span>'''
     body += ''.join(a('/scores/search/?'+urlencode({'q':q}),q,'quick-link') for q in ['秦兵马俑','高音笙 首调','拉德茨基'])
     body += '</div></div>'+photo+'</div></section>'
     body += '<section class="shell"><div class="campus-four">'

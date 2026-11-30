@@ -256,14 +256,16 @@ def emit(api, route, title, description, body, schema, photo):
 
 
 def contribution_panel(*, compact=False):
-    intro = '欢迎世界各地的高校民族乐团分享自己的故事。资料经核对后逐步收录；本栏目收录不代表机构合作或推荐。'
+    pilot=bool(json.loads(DATA.read_text(encoding='utf-8')).get('pilotOnly'))
+    title='补充本团资料' if pilot else '分享你们的乐团'
+    intro='中科大、西工大和国科大的乐团成员可在工作台补充本团介绍、演出和节目资料。' if pilot else '欢迎世界各地的高校民族乐团分享自己的故事，提交的资料经核对后收录。'
     requirements = '' if compact else '''<ol class="orchestra-intake-list">
     <li><span>01</span><div><h3>一份有出处的介绍</h3><p>正式名称、所属高校、城市、成立时间与日常活动；易变化的数据请注明统计时点。</p></div></li>
     <li><span>02</span><div><h3>几张真实的乐团照片</h3><p>演出、排练或校园生活均可。说明图注、时间、出处及可公开展示的范围。</p></div></li>
     <li><span>03</span><div><h3>可以继续了解的入口</h3><p>乐团官方页面与音乐会视频，帮助读者找到后续活动与公开联系渠道。</p></div></li>
     </ol>'''
     return f'''<section class="orchestra-contribute" id="contribute" aria-labelledby="contribute-title"><div class="shell">
-    <div class="orchestra-section-heading"><div><p class="eyebrow">一起留下校园里的中国声音</p><h2 id="contribute-title">下一站，是你的校园。</h2></div><p>{intro}</p></div>{requirements}
+    <div class="orchestra-section-heading"><div><h2 id="contribute-title">{title}</h2></div><p>{intro}</p></div>{requirements}
     <div class="actions"><a class="button primary" href="{CONTACT}">提交乐团资料</a><a class="button" href="{e(INTAKE_MAILTO)}">通过邮箱投稿</a><a class="button" href="{DIRECTORY}intake-template.txt" download>下载资料模板</a><a class="button" href="{DIRECTORY}contribution-guide.md">本团自主维护指南</a><a class="button" href="/scores/campus-events/">各校演出与自主更新</a></div>
     <p class="orchestra-fine">专属收录页面提供资料清单、邮件草稿与微信 / QQ 联系方式。也可直接将介绍与照片发至 <a href="{e(INTAKE_MAILTO)}">{e(INTAKE_EMAIL)}</a>，由维护者核对后收录。点击或下载不会自动提交资料。</p></div></section>'''
 
@@ -290,9 +292,11 @@ def contribution_card(slug, record, country_codes):
         <a href="{route}" class="orchestra-story-link">查看本团资料<span aria-hidden="true">→</span></a></div></article>'''
 
 
-def directory_body(entries, additions=None):
+def directory_body(entries, additions=None, *, pilot=False):
     additions = additions or {}
     total = len(entries) + len(additions)
+    enrollment=f'试运行 · 当前收录 {total} 支乐团' if pilot else f'面向全球高校持续征集 · 当前收录 {total} 支乐团'
+    empty_hint='试试学校简称、城市或英文缩写。' if pilot else '试试学校简称、城市或英文缩写，也欢迎补充尚未收录的高校乐团。'
     country_codes = {item['country']: item['countryCode'] for item in entries}
     for record in additions.values():
         country = record['profile']['country']
@@ -313,13 +317,13 @@ def directory_body(entries, additions=None):
     return f'''<div class="orchestra-showcase">
     <section class="orchestra-directory-hero"><div class="shell orchestra-directory-intro"><div>
     {breadcrumbs([('高校乐团风采', '')])}<p class="eyebrow">UNIVERSITY CHINESE ORCHESTRAS</p><h1>高校乐团风采</h1><p class="orchestra-hero-line">在世界的校园里，<br>听见中国乐器。</p><p class="orchestra-lede">走进一支乐团，听它的舞台，也看它的日常。这里收集高校民族乐团的故事、实景照片与音乐会回看，让校园里的热爱彼此相见。</p>
-    <div class="actions"><a href="#orchestra-list" class="button primary">探索已收录乐团 <span aria-hidden="true">↓</span></a><a href="#contribute" class="orchestra-inline-link">分享你们的乐团</a></div><p class="orchestra-collection-note">面向全球高校持续征集 · 当前收录 {total} 支乐团</p></div>
+    <div class="actions"><a href="#orchestra-list" class="button primary">浏览乐团档案 <span aria-hidden="true">↓</span></a><a href="#contribute" class="orchestra-inline-link">参与本团共建</a></div><p class="orchestra-collection-note">{enrollment}</p></div>
     {photo_story_html([(item, item['cover']) for item in entries], identifier='directory-photographs', label='高校乐团舞台精选', extra_class='orchestra-directory-photo')}</div></section>
     <section class="shell orchestra-section" id="orchestra-list" aria-labelledby="orchestra-list-title" data-showcase-filter data-query-key="q" data-facet-key="country" data-unit="支乐团">
     <div class="orchestra-section-heading"><div><p class="eyebrow">从真实的校园故事开始</p><h2 id="orchestra-list-title">遇见一支乐团</h2></div><p>每一份介绍都有可追溯的出处。<br>从一座校园走向另一座校园，留下各自的声音。</p></div>
     <form class="orchestra-filter" hidden data-showcase-form role="search" aria-label="筛选高校乐团"><label class="orchestra-search">搜索乐团或学校<input type="search" maxlength="180" name="q" data-showcase-search placeholder="乐团、学校、简称或城市"></label><label>国家或地区<select name="country" data-showcase-select><option value="">全部已收录地区</option>{options}</select></label><button type="reset" class="button">清除筛选</button></form>
     <p class="orchestra-filter-status" role="status" aria-live="polite" data-showcase-status>当前收录 {total} 支乐团</p><div class="orchestra-directory-list">{''.join(cards)}</div>
-    <div class="orchestra-empty" data-showcase-empty hidden><h3>还没有匹配的乐团</h3><p>试试学校简称、城市或英文缩写；也欢迎补充尚未收录的高校乐团。</p><div class="actions"><button type="button" class="button" data-showcase-reset>清除筛选</button><a href="#contribute" class="orchestra-inline-link">查看收录方式</a></div></div>
+    <div class="orchestra-empty" data-showcase-empty hidden><h3>还没有匹配的乐团</h3><p>{empty_hint}</p><div class="actions"><button type="button" class="button" data-showcase-reset>清除筛选</button></div></div>
     <noscript><p class="orchestra-fine">全部已收录乐团已列在此页；启用 JavaScript 后可使用搜索筛选。</p></noscript></section>
     {contribution_panel()}</div>'''
 
@@ -471,8 +475,8 @@ def detail_body(item):
 
 def build_showcase(api, contributions=None):
     entries = load_data()
-    if contributions is None:
-        contributions = orchestra_contributions.load_all()
+    pilot=bool(json.loads(DATA.read_text(encoding='utf-8')).get('pilotOnly'))
+    contributions=orchestra_contributions.publication_records(records=contributions)
     existing_slugs = [item['slug'] for item in entries]
     additions = {slug: record for slug,record in contributions.items()
                  if slug not in existing_slugs and record['profile']['state']=='ready'}
@@ -485,7 +489,8 @@ def build_showcase(api, contributions=None):
         item['_contribution'] = record
     archive_routes = []
     base = api.BASE
-    directory_description = f'走进高校民族乐团的舞台与日常，浏览真实活动照片、音乐会回看与资料出处。当前收录 {len(listed_groups)} 支乐团，面向全球高校持续征集。'
+    status='中科大、西工大和国科大参与首批共建试运行。' if pilot else f'当前收录 {len(listed_groups)} 支乐团，面向全球高校持续征集。'
+    directory_description='浏览高校民族乐团的演出照片、音乐会回看与资料出处。'+status
     directory_schema = {
         '@context': 'https://schema.org',
         '@graph': [
@@ -493,7 +498,7 @@ def build_showcase(api, contributions=None):
             breadcrumb_schema(base, [('高校乐团风采', DIRECTORY)]),
         ],
     }
-    emit(api, DIRECTORY, '高校乐团风采 · 校园里的中国声音', directory_description, directory_body(entries,additions), directory_schema, entries[0]['cover'])
+    emit(api, DIRECTORY, '高校乐团风采 · 校园里的中国声音', directory_description, directory_body(entries,additions,pilot=pilot), directory_schema, entries[0]['cover'])
     for item in entries:
         route = DIRECTORY + item['slug'] + '/'
         group_id = base + route + '#orchestra'

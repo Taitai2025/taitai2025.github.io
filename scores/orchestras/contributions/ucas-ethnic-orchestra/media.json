@@ -40,6 +40,51 @@
       "eventIds": [
         "ucas-ethnic-orchestra-2023-zhongxia"
       ]
+    },
+    {
+      "id": "ucas-ethnic-orchestra-new-year-stage",
+      "kind": "photo",
+      "url": "media/new-year-stage.webp",
+      "caption": "2026“飒沓古今”新年音乐会全团演出",
+      "credit": "国科大民族管弦乐团供稿",
+      "sourceUrl": "https://news.ucas.ac.cn/gygkd/ef3f7913c62a46d888b880b89f29ea30.htm",
+      "rights": "据提供的乐团资料选用原始照片，摄影版权归原作者。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "ucas-ethnic-orchestra-2026-sata-gujin"
+      ],
+      "width": 1427,
+      "height": 920
+    },
+    {
+      "id": "ucas-ethnic-orchestra-midsummer-stage",
+      "kind": "photo",
+      "url": "media/midsummer-stage.webp",
+      "caption": "2026“仲夏清韵·廿念不忘”全团现场",
+      "credit": "国科大民族管弦乐团供稿",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2026-zhongxia-anniversary",
+      "rights": "据提供的乐团资料选用原始照片，摄影版权归原作者。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "ucas-ethnic-orchestra-2026-zhongxia-anniversary"
+      ],
+      "width": 1080,
+      "height": 720
+    },
+    {
+      "id": "ucas-ethnic-orchestra-welcome-stage",
+      "kind": "photo",
+      "url": "media/welcome-stage.webp",
+      "caption": "2025“闻声而来”迎新音乐会室内乐现场",
+      "credit": "国科大民族管弦乐团供稿",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2025-drawn-by-melody",
+      "rights": "据提供的乐团资料选用原始照片，摄影版权归原作者。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "ucas-ethnic-orchestra-2025-drawn-by-melody"
+      ],
+      "width": 1227,
+      "height": 920
     }
   ]
 }

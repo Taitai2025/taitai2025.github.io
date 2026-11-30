@@ -1,5 +1,7 @@
 {
   "schemaVersion": 1,
+  "pilotOnly": true,
+  "pilotContributions": ["ucas-ethnic-orchestra"],
   "orchestras": [
     {
       "slug": "ustc-nmou",
@@ -154,7 +156,7 @@
         {
           "src": "/assets/images/music/weekly-rehearsal-spring-ensemble.webp",
           "alt": "排练室中，扬琴与笙等声部的团员跟随指挥合奏",
-          "caption": "扬琴与笙声部的合奏排练",
+          "caption": "乐团日常排练",
           "dateLabel": "2025 春季学期",
           "width": 1268,
           "height": 951,

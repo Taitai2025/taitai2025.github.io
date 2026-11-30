@@ -47,10 +47,14 @@ def event_calendar(rows, title):
         if event['programme']:
             note.append('节目：' + '、'.join(work['title'] for work in event['programme']))
         event_page = f'https://{HOST}/scores/orchestras/{slug}/#{event["id"]}'
-        source = event['sourceLinks'][0]['url']
         dates = [profile['updatedOn']] + [link['publishedOn'] for link in event['sourceLinks'] if link.get('publishedOn')]
         stamp = max(date.fromisoformat(day) for day in dates).strftime('%Y%m%dT000000Z')
-        note.extend(('乐团：' + profile['name'], '原公告：' + source, '乐团档案：' + event_page))
+        note.append('乐团：' + profile['name'])
+        if event['sourceLinks']:
+            note.append('公开来源：' + event['sourceLinks'][0]['url'])
+        if event.get('sourceNote'):
+            note.append(event['sourceNote'])
+        note.append('乐团档案：' + event_page)
         description = '\n'.join(note).replace('\r', '')
         lines.extend(('BEGIN:VEVENT', 'UID:' + event['id'] + '@' + HOST,
                       'DTSTAMP:' + stamp, start_line, 'TRANSP:TRANSPARENT',

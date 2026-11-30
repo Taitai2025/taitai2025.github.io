@@ -477,7 +477,7 @@ def main():
             filtered([work_card(w) for w in subset],[w['kind'] for w in subset],[w['ensemble'] for w in subset],extra_filters=[('format','谱面版本',[v for w in subset for v in w['variants']]+(['简谱指挥总谱'] if any(w['fullScores'] for w in subset) else []))]),script='/scores/filters.js')
     import orchestra_showcase
     import orchestra_contributions
-    contributions = orchestra_contributions.load_all(REPO)
+    contributions = orchestra_contributions.publication_records(REPO)
     orchestra_showcase.build_showcase(sys.modules[__name__], contributions)
     score_community.build_community(sys.modules[__name__])
     import score_experience

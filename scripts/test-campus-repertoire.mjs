@@ -52,43 +52,24 @@ test('keyword, orchestra and year compose, keep programme context and support re
   } finally { window.close(); }
 });
 
-test('source-backed international programmes preserve the performed selections and find-score links', () => {
-  const params = new URLSearchParams({q: '太阳颂', orchestra: 'cambridge-chinese-orchestra', year: '2025'});
-  const window = openPage(`?${params}`);
+test('the index contains the three pilot orchestras and keeps each published programme source', () => {
+  const window=openPage();
   try {
-    window.eval(code);
-    const doc = window.document;
-    const visible = [...doc.querySelectorAll('[data-repertoire-card]:not([hidden])')];
-    assert.equal(visible.length, 1);
-    assert.match(visible[0].querySelector('summary strong').textContent, /Javanese Gamelan/);
-    assert.match(visible[0].querySelector('.repertoire-match').textContent, /太阳颂.*第四乐章/s);
-    const link = new URL(visible[0].querySelector('.repertoire-match a').href);
-    assert.equal(link.searchParams.get('q'), '太阳颂');
-    const programmes = [...doc.querySelectorAll('[data-repertoire-card]')];
-    const camp = programmes.filter(card => card.textContent.includes('华夏炫音·南洋续情'));
-    assert.equal(camp.length, 1);
-    assert.equal(camp[0].dataset.orchestra, 'xmum-yanan-chinese-orchestra');
-    const malaya = programmes.find(card => card.dataset.orchestra === 'malaya-chinese-orchestra' && card.dataset.year === '2024');
-    assert.ok(malaya.querySelector('[data-repertoire-song*="古槐寻根"]'));
-    assert.match(malaya.querySelector('summary small').textContent, /2024 年$/);
-  } finally { window.close(); }
-});
-
-test('archived repertoire distinguishes documented team performances from other acts at the same event', () => {
-  const query = new URLSearchParams({q:'春江花月夜',orchestra:'stanford-baipu-chinese-music-ensemble',year:'2025'});
-  const window = openPage(`?${query}`);
-  try {
-    window.eval(code);
-    const doc = window.document;
-    const stanford = [...doc.querySelectorAll('[data-repertoire-card]:not([hidden])')];
-    assert.equal(stanford.length,1);
-    assert.match(stanford[0].querySelector('summary strong').textContent,/Spring Serenade/);
-    assert.ok(stanford[0].querySelector('a[href^="https://web.stanford.edu/"]'));
-    const gala = doc.querySelector('[data-repertoire-card][data-orchestra="hkustsu-chinese-orchestra"]');
-    assert.equal(gala.querySelectorAll('[data-repertoire-song]').length,4);
-    assert.match(gala.textContent,/天龙八部组曲.*联奏/s);
-    assert.doesNotMatch(gala.textContent,/拉德茨基/);
-    const historical = doc.querySelector('[data-repertoire-card][data-orchestra="cuhk-new-asia-chinese-music-society"][data-year="1976"]');
-    assert.match(historical.querySelector('[data-repertoire-song*="春江花月夜"]').textContent,/前任导师和名誉会员/);
+    const d=window.document;
+    const cards=[...d.querySelectorAll('[data-repertoire-card]')];
+    assert.deepEqual([...new Set(cards.map(card=>card.dataset.orchestra))].sort(),['npu-folk-orchestra','ucas-ethnic-orchestra','ustc-nmou']);
+    assert.ok(cards.every(card=>card.querySelector('.repertoire-card-footer a[href]')));
+    assert.ok(cards.find(card=>/青风抚乐/.test(card.textContent))?.querySelector('[data-repertoire-song*="湘西风情"]'));
+    const titles=cards.map(card=>card.querySelector('summary strong').textContent);
+    assert.ok(titles.some(title=>title.includes('盛世国乐')));
+    assert.ok(titles.some(title=>title.includes('Temple University')));
+    assert.ok(!titles.some(title=>title.includes('聆冬映雪') || title.includes('山语新音') || title.includes('廿载长歌')));
+    assert.ok(!titles.some(title=>title.includes('参评作品')));
+    for (const [title, count] of [['飒沓古今',12],['廿念不忘',9],['闻声而来',7]]) {
+      const concert=cards.find(card=>card.dataset.orchestra==='ucas-ethnic-orchestra' && card.querySelector('summary strong').textContent.includes(title));
+      assert.equal(concert?.querySelectorAll('[data-repertoire-song]').length,count);
+    }
+    assert.ok(cards.every(card=>card.querySelectorAll('[data-repertoire-song]').length>=3));
+    assert.equal(d.querySelector('a[href*="nmou-2025-guo44"]'),null);
   } finally { window.close(); }
 });

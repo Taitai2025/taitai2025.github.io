@@ -157,7 +157,7 @@ def validate_one(tree,slug,paths):
     event_map={};media_map={};local_media=set();total=0
     for event in events['events']:
         required = ('id','title','date','dateLabel','time','city','venue','status','description','programmeStatus','programme','sourceLinks','mediaIds')
-        fields(event,(*required,'utcOffset'),required,'活动记录')
+        fields(event,(*required,'utcOffset','sourceNote','programmeIsSinglePerformance'),required,'活动记录')
         require(event['id'].startswith(slug+'-') and SLUG.fullmatch(event['id']) and event['id'] not in event_map,'活动ID需以本团slug开头且不重复')
         event_map[event['id']]=event
         for key in ('title','dateLabel','city','venue'):text(event[key],key,240)
@@ -177,7 +177,11 @@ def validate_one(tree,slug,paths):
             fields(work,('title','composer','note'),('title',),'节目曲目');text(work['title'],'曲名',200)
             for key in ('composer','note'):
                 if key in work:text(work[key],key,500,empty=True)
-        links(event['sourceLinks'],'活动原始公告');require(event['sourceLinks'],'活动需提供公开公告或原始依据')
+        if 'sourceNote' in event:
+            text(event['sourceNote'],'供稿出处',720)
+        require(type(event.get('programmeIsSinglePerformance', True)) is bool,'节目是否属于同一场演出须为布尔值')
+        links(event['sourceLinks'],'活动原始公告')
+        require(event['sourceLinks'] or (event['status']=='completed' and event.get('sourceNote')), '活动需提供公开公告或原始依据')
         require(isinstance(event['mediaIds'],list) and len(set(event['mediaIds']))==len(event['mediaIds']),'活动媒体引用重复')
     for item in media['media']:
         fields(item,('id','kind','url','caption','credit','sourceUrl','rights','publicDisplayApproved','eventIds','width','height','pages'),('id','kind','url','caption','credit','sourceUrl','rights','publicDisplayApproved','eventIds'),'媒体记录')
@@ -227,6 +231,15 @@ def load_all(repo=ROOT,ref=None):
         parts=path.split('/');require(len(parts)>=5,'投稿文件需放入本团目录')
         slug=parts[3];groups.setdefault(slug,[]).append(path)
     return {slug:validate_one(tree,slug,paths) for slug,paths in sorted(groups.items())}
+
+def publication_records(repo=ROOT, records=None):
+    records=load_all(repo) if records is None else records
+    settings=json.loads((repo/'scores/orchestras/data.json').read_text(encoding='utf-8'))
+    if not settings.get('pilotOnly'):
+        return records
+    pilot_slugs={group['slug'] for group in settings['orchestras']} | set(settings.get('pilotContributions', []))
+    return {slug: record for slug,record in records.items() if slug in pilot_slugs}
+
 
 def scoped_changes(repo,base,head,slug=None):
     require(re.fullmatch(r'[0-9a-f]{40}',base) and re.fullmatch(r'[0-9a-f]{40}',head),'base/head需为完整提交SHA')
@@ -282,7 +295,9 @@ def event_html(record,event):
         if item['publicDisplayApproved'] and item['kind'] in {'photo','poster'} and not urlsplit(url).path.lower().endswith('.pdf'):
             image=f'<a href="{e(url)}"><img src="{e(url)}" alt="{e(item["caption"])}" loading="lazy" decoding="async"></a>'
         pictures+=f'<figure>{image}<figcaption><a href="{e(url)}">{e(item["caption"])}</a> · {e(item["credit"])} · <a href="{e(item["sourceUrl"])}">原始出处</a><p>{e(item["rights"])}</p></figcaption></figure>'
-    return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {event_time_html(event)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_html(event["sourceLinks"])}</article>'
+    source_note=f'<p class="meta">{e(event["sourceNote"])}</p>' if event.get('sourceNote') else ''
+    sources=source_html(event['sourceLinks']) if event['sourceLinks'] else ''
+    return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {event_time_html(event)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_note}{sources}</article>'
 
 def detail_section(record, *, include_summary=True):
     if not record or record['profile']['state']!='ready':return ''
@@ -298,7 +313,7 @@ def detail_section(record, *, include_summary=True):
     return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{official}{edit}'+('<h2>本团演出与节目</h2>'+campus+events if events else '')+'</section>'
 
 def build(api,records=None,known_slugs=()):
-    records=records if records is not None else load_all();ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
+    records=publication_records(records=records);ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
     for slug,record in ready.items():
         if slug not in known_slugs:
             p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record,include_summary=False),active='/scores/orchestras/',styles=(asset_url(),))
@@ -307,14 +322,18 @@ def build(api,records=None,known_slugs=()):
     orchestra_event_workbench.build(api,editable)
     actions = '<div class="hero-actions">'+api.anchor(orchestra_event_workbench.ROUTE,'打开乐团共建工作台','button primary')+api.anchor('/scores/orchestras/submit/','提交本团资料','button')+api.anchor('/scores/en/#join','English submissions','button')+'</div>'
     intro=api.hero('高校乐团档案','各校演出与自主更新','查找各校公布的日期、场地和曲目。乐团自主投稿与本站根据公开来源整理的记录均标明出处，演出时间以举办地当地时间显示。',actions)
-    intro+=campus_events.announced(ready,event_time_html)
+    calendar_records={slug:record if slug in ready else {**record,'events':[]} for slug,record in editable.items()}
+    intro+=campus_events.announced(calendar_records,event_time_html)
     intro+='<section class="shell" id="campus-archive"><h2>各团活动档案</h2><p><a href="/scores/orchestras/contribution-guide.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
+    for slug in known_slugs:
+        if slug not in ready and slug in records:
+            name=records[slug]['profile']['name']
+            intro+=f'<p><a href="/scores/orchestras/{e(slug)}/">{e(name)}活动档案</a> · <a href="{orchestra_event_workbench.ROUTE}?orchestra={e(slug)}">提交本团演出</a></p>'
     for slug, record in ready.items():
         profile=record['profile']
         basis='公开资料整理' if profile.get('publicationBasis')=='public-source' else '乐团自主维护'
         intro+='<h2><a href="/scores/orchestras/'+slug+'/#member-contribution">'+e(profile['name'])+'</a></h2>'
         intro+='<p class="meta">'+basis+'</p>'+''.join(event_html(record,x) for x in record['events'])
-    if not ready:intro+='<p>目前尚无经本团确认、进入正式站点的自主维护记录。已收录乐团可以从各自目录开始填写，核对后通过投稿分支提交。</p>'
     if hasattr(api,'REPO'):
         campus_events.write_feeds(api.REPO,ready)
     api.output(campus_events.ROUTE,'各校演出与自主更新','查找各高校民族乐团的演出时间、场地与曲目，按团订阅并查看原始公告。',intro+'</section>',active='/scores/orchestras/',styles=(asset_url(),),extra_script=campus_events.asset_url(ROOT))
