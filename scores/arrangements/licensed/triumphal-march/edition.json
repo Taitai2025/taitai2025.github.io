@@ -1,0 +1,29 @@
+{
+  "source_page": "https://thelaptop.info/music/compositions.html",
+  "original_score": "https://thelaptop.info/music/music/17_09-18.pdf",
+  "original_sha256": "75b0e1e3c6b6af7a12f2c829ae85a7427799fa51bcb2a2859c5f12eb81030d85",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "original_heads": 270,
+  "measures": 63,
+  "triplets": 12,
+  "ties": 6,
+  "book_pages": 5,
+  "book_sha256": "a8efb73011d19f9e7c71ee3ace739765b274a1276338e85587be1698512311fc",
+  "zip_sha256": "7e33a8e662650400de59d23683c52f84499eb7c2f7cee6921efa2ecd584bac56",
+  "scores": [
+    {
+      "path": "parts/fixed.pdf",
+      "label": "固定调 1=C",
+      "first_page_side": "left",
+      "pages": 2,
+      "sha256": "a351f46b419cccd17b4d75b30fc943c5a3f3f83100025d3472a4389314bf9971"
+    },
+    {
+      "path": "parts/movable.pdf",
+      "label": "首调 1=G → 1=C",
+      "first_page_side": "left",
+      "pages": 2,
+      "sha256": "2625462909ab2a52557eb880086bc4f2eb66616b4c08901fb69ad386c130252b"
+    }
+  ]
+}
