@@ -33,7 +33,7 @@ def hub():
     body += '</div></div></section><div class="shell">'+campus_forum.render()+'</div>'
     body += '<section class="campus-tinted"><div class="shell">'+heading('', '分享与投稿')+'''<div class="campus-three">
     <article><h3>曲谱与资源</h3><p>查阅曲谱国标和配器资料，也可以补充教程、谱源与练习工具。</p>'''+a('/scores/guides/study/','打开配器与制谱资料 →')+'<p>'+a('/scores/community/share/?type=resource#share-draft','整理资源分享 →')+'''</p></article>
-    <article><h3>演出信息</h3><p>各团可维护自己的日期、场地、节目与海报；全国主要乐团演出另列日历。</p>'''+a('/scores/campus-events/','各校演出与自主更新 →')+'<p>'+a('/scores/events/#submit','全国演出日历与线索 →')+'''</p></article>
+    <article><h3>演出信息</h3><p>各团可提供日期、场地、节目与海报，由站主整理发布。</p>'''+a('/scores/campus-events/','各校演出和资料征集 →')+'<p>'+a('/scores/events/#submit','全国演出日历与线索 →')+'''</p></article>
     <article><h3>乐团介绍</h3><p>介绍你们的声部、排练和校园故事，配上有图注、可展示的真实照片。</p>'''+a('/scores/orchestras/submit/','提交乐团介绍 →')+'''</article></div></div></section>'''
     body += '<section class="shell"><div class="campus-callout"><div><h2>如何参与</h2><p>写清上下文与出处。也可以先读原有的公开问答，或者用模板整理后再投稿。</p></div><div class="actions">'+a('/scores/community/participate/','阅读参与指南','button')+a(DISCUSSIONS+'/categories/q-a','阅读公开问答 ↗')+a(NEW_TOPIC+'?category=show-and-tell','发布通用资源 ↗')+'</div></div></section></div>'
     return body
@@ -109,12 +109,12 @@ def english_home():
     <p class="campus-lede">We welcome Chinese orchestras, chamber groups and ensembles that play Chinese and Western instruments together. Share what you play, how you rehearse and where your next concert will be.</p>
     <div class="actions">{a('#join','Contribute as an ensemble','button primary')}{a(DISCUSSIONS,'Open the discussion forum ↗','button')}</div>
     </div><aside class="campus-frontdesk"><a href="/scores/orchestras/"><div><strong>Meet the orchestras</strong><p>Profiles, photographs and performance archives (Chinese)</p></div><span aria-hidden="true">↗</span></a>
-    <a href="/scores/campus-events/"><div><strong>Campus concerts</strong><p>Concert listings updated by the ensembles (Chinese)</p></div><span aria-hidden="true">↗</span></a>
+    <a href="/scores/campus-events/"><div><strong>Campus concerts</strong><p>Concert listings submitted by ensembles (Chinese)</p></div><span aria-hidden="true">↗</span></a>
     <a href="/scores/library/"><div><strong>Guoyue Score Library</strong><p>Parts, repertoire and original sources (Chinese)</p></div><span aria-hidden="true">↗</span></a></aside></div></section>
     <section class="shell campus-guide" id="join"><article><h2>Contribute as an ensemble</h2><ol class="campus-steps"><li><strong>Introduce your ensemble</strong><p>Send your university, ensemble name, city and country or region, a short description and a public link. English and Chinese submissions are welcome.</p></li>
     <li><strong>Share a concert or programme</strong><p>Include your local date, time zone, venue, programme and a public event link. For images or files, include the photographer or author and permission for public display.</p></li>
-    <li><strong>Keep your page current</strong><p>Your ensemble can propose edits to its own profile and concert listings from a dedicated GitHub branch. A maintainer reviews each update before it appears on the site.</p></li></ol></article>
-    <aside><h2>Submission options</h2><div class="actions">{a(mail,'Submit by email','button primary')}{a('/scores/orchestras/contribution-guide.md','Read the workflow (Chinese)','button')}</div><p class="campus-note">The main catalogue and community guides are currently in Chinese. You can send your ensemble’s information in English using the email template here.</p></aside></section></div>'''
+    <li><strong>Keep your page current</strong><p>Send new concert notices, programme details or edits to the site owner. A maintainer checks the information and publishes updates.</p></li></ol></article>
+    <aside><h2>Submission options</h2><div class="actions">{a(mail,'Submit by email','button primary')}{a('/scores/orchestras/contribution-guide.md','Read the submission guide (Chinese)','button')}</div><p class="campus-note">The main catalogue and community guides are currently in Chinese. You can send your ensemble’s information in English using the email template here.</p></aside></section></div>'''
 
 def build(api, contributions):
     for route,title,description,body in [

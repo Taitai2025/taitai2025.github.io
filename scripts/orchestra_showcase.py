@@ -266,12 +266,16 @@ def contribution_panel(*, compact=False):
     </ol>'''
     return f'''<section class="orchestra-contribute" id="contribute" aria-labelledby="contribute-title"><div class="shell">
     <div class="orchestra-section-heading"><div><h2 id="contribute-title">{title}</h2></div><p>{intro}</p></div>{requirements}
-    <div class="actions"><a class="button primary" href="{CONTACT}">提交乐团资料</a><a class="button" href="{e(INTAKE_MAILTO)}">通过邮箱投稿</a><a class="button" href="{DIRECTORY}intake-template.txt" download>下载资料模板</a><a class="button" href="{DIRECTORY}contribution-guide.md">本团自主维护指南</a><a class="button" href="/scores/campus-events/">各校演出与自主更新</a></div>
+    <div class="actions"><a class="button primary" href="{CONTACT}">提交乐团资料</a><a class="button" href="{e(INTAKE_MAILTO)}">通过邮箱投稿</a><a class="button" href="{DIRECTORY}intake-template.txt" download>下载资料模板</a><a class="button" href="{DIRECTORY}contribution-guide.md">资料征集说明</a><a class="button" href="/scores/campus-events/">查看各校演出</a></div>
     <p class="orchestra-fine">专属收录页面提供资料清单、邮件草稿与微信 / QQ 联系方式。也可直接将介绍与照片发至 <a href="{e(INTAKE_MAILTO)}">{e(INTAKE_EMAIL)}</a>，由维护者核对后收录。点击或下载不会自动提交资料。</p></div></section>'''
 
 
 def card_top(number, country, city):
     return f'<div class="orchestra-card-top"><span class="orchestra-number">{number:02d}</span><span>{e(country)} · {e(city)}</span></div>'
+
+
+def name_search_values(names):
+    return e(json.dumps([name for name in names if name], ensure_ascii=False))
 
 
 def contribution_cover(record):
@@ -312,7 +316,8 @@ def contribution_card(slug, record, country_codes, number):
         image = f'<a href="{route}" class="orchestra-card-image"><img src="{e(src)}" alt="{e(cover["caption"])}"{dimensions} loading="lazy" decoding="async"></a>'
         credit = f'<p class="orchestra-card-fact">照片 {link(cover["sourceUrl"],cover["credit"])}</p>'
         variant = ''
-    return f'''<article class="orchestra-directory-card{variant}" data-showcase-entry data-search="{e(search)}" data-country="{e(country)}">
+    names = name_search_values([profile['name'], profile['university'], *profile.get('aliases', [])])
+    return f'''<article class="orchestra-directory-card{variant}" data-showcase-entry data-search="{e(search)}" data-exact-names="{names}" data-country="{e(country)}">
         {image}<div class="orchestra-card-copy">{card_top(number, profile['country'], profile['city'])}
         <h3>{link(route,profile['name'])}</h3><p>{e(profile['university'])}</p><p>{e(profile['summary'])}</p>{credit}
         <a href="{route}" class="orchestra-story-link">查看本团资料<span aria-hidden="true">→</span></a></div></article>'''
@@ -336,7 +341,8 @@ def directory_body(entries, additions=None, *, pilot=False):
         english = f'<p class="orchestra-english" lang="en">{e(item["englishName"])}</p>' if item.get('englishName') else ''
         founding = f'始于 {e(item["foundedLabel"])} <span aria-hidden="true">·</span> ' if item.get('founded') else ''
         group_type = e(item.get('groupType', '高校学生民族乐团'))
-        cards.append(f'''<article class="orchestra-directory-card" data-showcase-entry data-search="{e(search)}" data-country="{e(item['countryCode'])}">
+        names = name_search_values([item['name'], item['university'], item['shortName'], item.get('nickname'), item.get('englishName'), *item.get('aliases', [])])
+        cards.append(f'''<article class="orchestra-directory-card" data-showcase-entry data-search="{e(search)}" data-exact-names="{names}" data-country="{e(item['countryCode'])}">
         <a href="{route}" class="orchestra-card-image" aria-label="走进{e(item['name'])}">{photo_html(item['hero'])}<span class="orchestra-image-label">{e(item['shortName'])} <span aria-hidden="true">↗</span></span></a>
         <div class="orchestra-card-copy">{card_top(n, item['country'], item['city'])}<h3>{link(route, item['name'])}</h3>{english}<p>{e(item['summary'])}</p><p class="orchestra-card-fact">{founding}{group_type}</p><a href="{route}" class="orchestra-story-link">走进 {e(item['shortName'])}<span aria-hidden="true">→</span></a></div></article>''')
     cards.extend(contribution_card(slug, record, country_codes, number)

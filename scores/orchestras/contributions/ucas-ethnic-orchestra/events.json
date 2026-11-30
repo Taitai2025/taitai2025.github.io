@@ -269,14 +269,14 @@
     },
     {
       "id": "ucas-ethnic-orchestra-2024-music-festival",
-      "title": "2024年北京大学生音乐节 · 参评作品",
+      "title": "2024年北京大学生音乐节 · 器乐项目一金两银",
       "date": null,
       "dateLabel": "2024年",
       "time": null,
       "city": "北京",
       "venue": "音乐节作品报送",
       "status": "completed",
-      "description": "校团委记录器乐项目参评三首，获一金两银。原报道记述《胤禛美人图》采用民族和西洋乐器混编。",
+      "description": "三首报送作品分别获一金两银。《茶马》获民乐小合奏与重奏组银奖第一名，《胤禛美人图》第一乐章获民乐合奏组银奖，演出采用民族与西洋乐器混编。",
       "programmeStatus": "complete",
       "programme": [
         {
@@ -286,7 +286,7 @@
         },
         {
           "title": "茶马",
-          "note": "民乐小合奏及重奏组银奖"
+          "note": "民乐小合奏及重奏组银奖第一名"
         },
         {
           "title": "胤禛美人图",

@@ -44,7 +44,7 @@ def add_contributions(orchestras, programmes, contributions):
             title, date = event['title'], event['date'] or ''
             detail = f'/scores/orchestras/{slug}/#{event["id"]}'
             found = existing.get(event_key(slug, date, title), [])
-            official = [{'url': detail, 'label': '乐团自主更新'}, *event['sourceLinks']]
+            official = [{'url': detail, 'label': '本团节目档案'}, *event['sourceLinks']]
             if len(found) == 1:
                 saved = found[0]
                 saved.setdefault('additionalSources', []).extend(official)

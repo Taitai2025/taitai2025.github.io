@@ -123,7 +123,7 @@
     const count = event?.mediaIds.length ?? 0;
     element('workbench-media-note').textContent = count
       ? `本活动已关联 ${count} 项媒体，原记录会随导出一起保留。还可增加原发布方链接。`
-      : '可添加已经公开的图片或节目单出处。需上传原文件时，按维护指南把获准展示的文件交到本团分支。';
+      : '可添加已经公开的图片或节目单出处。获准展示的原件可以作为邮件附件发给站主。';
     element('workbench-media-fields').open = false;
     showWorks();
   }
@@ -148,11 +148,11 @@
         const load = async (name) => {
           const response = await fetch(`/scores/orchestras/contributions/${encodeURIComponent(slug)}/${name}.json`,
             {cache:'no-store', signal:controller.signal});
-          require(response.ok, '暂时无法读取本团档案。请稍后重试，或使用维护指南中的分支入口。');
+          require(response.ok, '暂时无法读取本团档案。请稍后重试，或通过投稿页提交。');
           const data = await response.json();
           const arrays = name === 'profile' ? ['intro','sections','sourceLinks','officialLinks'] : [name];
           require(data.schemaVersion === 1 && data.orchestraSlug === slug && arrays.every((key) => Array.isArray(data[key])),
-            '档案格式已发生变化，请从本团分支打开最新档案。');
+            '档案格式已发生变化，请刷新页面，或通过投稿页联系站主。');
           return data;
         };
         const [events, media, profile] = await Promise.all([load('events'),load('media'),load('profile')]);
@@ -174,7 +174,7 @@
   function existingLinks(records, url, label) {
     const same = records.find((record) => record.url === url);
     const updated = [{...same,label,url},...records.filter((record) => record !== same)];
-    require(updated.length <= 30, '该类链接已有 30 条，请在本团分支内整理后再提交。');
+    require(updated.length <= 30, '该类链接已有 30 条，请合并已有链接或在邮件里注明补充项。');
     return updated;
   }
 
@@ -275,11 +275,6 @@
     link.href = URL.createObjectURL(new Blob([`${JSON.stringify(payload,null,2)}\n`],{type:'application/json;charset=utf-8'}));
   }
 
-  function branch(slug) {
-    const name = encodeURIComponent(slug);
-    return `https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/${name}/scores/orchestras/contributions/${name}`;
-  }
-
   byOrchestra.addEventListener('change',loadOrchestra);
   mode.addEventListener('change',showMode);
   existing.addEventListener('change',() => {
@@ -302,7 +297,6 @@
       fillProfile(profile);
       element('workbench-profile-label').textContent = `${profile.name} · ${profile.state === 'ready' ? '申请展示' : '保留为草稿'}`;
       element('workbench-profile-preview').textContent = JSON.stringify(profile,null,2);
-      element('workbench-profile-branch').href = branch(slug);
       download(profileDownload,profile);
       profileResult.hidden = false;
       element('workbench-profile-title').focus();
@@ -346,7 +340,6 @@
       fillForm(event);
       element('workbench-result-label').textContent = `${event.title} · ${event.dateLabel} · 共 ${updated.events.events.length} 条本团活动`;
       element('workbench-preview').textContent = JSON.stringify(event,null,2);
-      element('workbench-branch').href = branch(slug);
       download(links[0],updated.events);
       download(links[1],updated.media);
       result.hidden = false;

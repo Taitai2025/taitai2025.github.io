@@ -17,8 +17,8 @@ def build(api,records):
                     f'{escape(r["profile"]["name"])}</option>' for slug,r in records.items())
     if not options:
         return
-    intro='维护本团介绍、演出和节目资料，在浏览器生成可交到本团分支的投稿文件。'
-    heading=api.hero('高校乐团共建','乐团共建工作台',intro)
+    intro='整理本团介绍、演出和节目资料，在浏览器生成可随邮件提交的投稿文件。核对后由站主统一发布。'
+    heading=api.hero('高校乐团共建','乐团资料工作台',intro)
     body='''<section class="shell workbench" id="workbench">
   <div class="workbench-start">
     <div><h2>选择乐团</h2><p>先选本团，再补充乐团介绍或演出。</p></div>
@@ -60,8 +60,8 @@ def build(api,records):
   <section id="workbench-profile-result" class="workbench-result" hidden aria-labelledby="workbench-profile-title">
     <h2 id="workbench-profile-title" tabindex="-1">本团介绍文件已生成</h2>
     <p id="workbench-profile-label"></p>
-    <p>把下载的文件交给本团维护者或随修改申请提交。</p>
-    <div class="actions"><a id="workbench-profile-download" class="button primary" download="profile.json">下载 profile.json</a><a class="button" id="workbench-profile-branch">打开本团分支</a></div>
+    <p>下载后可随邮件发给站主。也可直接发送介绍文字与出处。</p>
+    <div class="actions"><a id="workbench-profile-download" class="button primary" download="profile.json">下载 profile.json</a><a class="button" id="workbench-profile-submit" href="/scores/orchestras/submit/">查看投稿方式</a></div>
     <details><summary>查看生成的乐团介绍</summary><pre id="workbench-profile-preview"></pre></details>
   </section>
   <label class="community-field workbench-short" id="edit-existing-label" hidden><span>活动</span><select id="edit-existing"><option value="">新增一场活动</option></select></label>
@@ -92,7 +92,7 @@ def build(api,records):
     </fieldset>
     <fieldset>
       <legend>海报、节目单与照片</legend>
-      <p class="workbench-hint" id="workbench-media-note">可添加已经公开的图片或节目单出处。需上传原文件时，按维护指南把获准展示的文件交到本团分支。</p>
+      <p class="workbench-hint" id="workbench-media-note">可添加已经公开的图片或节目单出处。获准展示的原件可以作为邮件附件发给站主。</p>
       <details id="workbench-media-fields"><summary>添加一个公开媒体链接</summary>
         <div class="workbench-fields">
           <label class="community-field"><span>类型</span><select name="mediaKind"><option value="poster">海报</option><option value="programme">节目单</option><option value="photo">演出照片</option></select></label>
@@ -108,11 +108,11 @@ def build(api,records):
   <section id="workbench-result" class="workbench-result" hidden aria-labelledby="workbench-result-title">
     <h2 id="workbench-result-title" tabindex="-1">投稿文件已生成</h2>
     <p id="workbench-result-label"></p>
-    <p>选择本团分支并打开对应目录，把下载的文件交给本团维护者或随修改申请提交。</p>
-    <div class="actions"><a id="workbench-events-download" class="button primary" download="events.json">下载 events.json</a><a id="workbench-media-download" class="button" download="media.json">下载 media.json</a><a class="button" id="workbench-branch">打开本团分支</a></div>
+    <p>下载后可随邮件提交。请注明乐团、演出日期和资料出处。</p>
+    <div class="actions"><a id="workbench-events-download" class="button primary" download="events.json">下载 events.json</a><a id="workbench-media-download" class="button" download="media.json">下载 media.json</a><a class="button" id="workbench-submit" href="/scores/orchestras/submit/">查看投稿方式</a></div>
     <details><summary>查看本次生成的活动</summary><pre id="workbench-preview"></pre></details>
   </section>
-  <p><a href="/scores/orchestras/contribution-guide.md">查看本团分支与提交步骤</a> · <a href="/scores/orchestras/submit/">通过邮件等方式投稿</a> · <a href="/scores/campus-events/">查看各校演出</a></p>
+  <p><a href="/scores/orchestras/contribution-guide.md">查看资料征集说明</a> · <a href="/scores/orchestras/submit/">通过邮件等方式投稿</a> · <a href="/scores/campus-events/">查看各校演出</a></p>
   <noscript><p>浏览器需要启用 JavaScript 才能整理文件。也可使用上面的维护指南或邮件入口。</p></noscript>
 </section>
 <template id="workbench-work-row">
@@ -123,5 +123,5 @@ def build(api,records):
     <button class="button" type="button" data-remove-work>移除此曲</button>
   </div>
 </template>'''
-    api.output(ROUTE,'乐团共建工作台',intro,heading+body,active='/scores/orchestras/',
+    api.output(ROUTE,'乐团资料工作台',intro,heading+body,active='/scores/orchestras/',
                script=asset('event-workbench.js'),styles=(asset('event-workbench.css'),))
