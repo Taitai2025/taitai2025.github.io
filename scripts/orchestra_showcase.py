@@ -270,12 +270,38 @@ def contribution_panel(*, compact=False):
     <p class="orchestra-fine">专属收录页面提供资料清单、邮件草稿与微信 / QQ 联系方式。也可直接将介绍与照片发至 <a href="{e(INTAKE_MAILTO)}">{e(INTAKE_EMAIL)}</a>，由维护者核对后收录。点击或下载不会自动提交资料。</p></div></section>'''
 
 
-def contribution_card(slug, record, country_codes):
+def card_top(number, country, city):
+    return f'<div class="orchestra-card-top"><span class="orchestra-number">{number:02d}</span><span>{e(country)} · {e(city)}</span></div>'
+
+
+def contribution_cover(record):
+    return next((item for item in record['media'] if item['id']==record['profile'].get('coverMediaId')), None)
+
+
+def ensemble_photographs(entries, additions, photo_key):
+    selections = [(item, item[photo_key]) for item in entries]
+    for slug, record in additions.items():
+        cover = contribution_cover(record)
+        if not cover or not cover.get('width') or not cover.get('height'):
+            continue
+        profile = record['profile']
+        event = next((event for event in record['events'] if event['id'] in cover['eventIds']), None)
+        short_name = next(iter(profile.get('aliases', [])), profile['name'])
+        selections.append((
+            {'slug': slug, 'shortName': short_name},
+            {'src': orchestra_contributions.media_url(slug, cover), 'caption': cover['caption'], 'alt': cover['caption'],
+             'width': cover['width'], 'height': cover['height'], 'fit': 'contain',
+             'sourceUrl': cover['sourceUrl'], 'dateLabel': event['dateLabel'] if event else ''},
+        ))
+    return selections
+
+
+def contribution_card(slug, record, country_codes, number):
     profile = record['profile']
     route = DIRECTORY + slug + '/'
     search = ' '.join([profile[key] for key in ('name','university','country','city')] + profile.get('aliases',[]))
     country = country_codes.get(profile['country'],profile['country'])
-    cover = next((item for item in record['media'] if item['id']==profile.get('coverMediaId')),None)
+    cover = contribution_cover(record)
     image, credit = '', ''
     variant = ' orchestra-directory-card-text'
     if cover:
@@ -287,7 +313,7 @@ def contribution_card(slug, record, country_codes):
         credit = f'<p class="orchestra-card-fact">照片 {link(cover["sourceUrl"],cover["credit"])}</p>'
         variant = ''
     return f'''<article class="orchestra-directory-card{variant}" data-showcase-entry data-search="{e(search)}" data-country="{e(country)}">
-        {image}<div class="orchestra-card-copy"><div class="orchestra-card-top"><span>{e(profile['country'])} · {e(profile['city'])}</span></div>
+        {image}<div class="orchestra-card-copy">{card_top(number, profile['country'], profile['city'])}
         <h3>{link(route,profile['name'])}</h3><p>{e(profile['university'])}</p><p>{e(profile['summary'])}</p>{credit}
         <a href="{route}" class="orchestra-story-link">查看本团资料<span aria-hidden="true">→</span></a></div></article>'''
 
@@ -312,13 +338,15 @@ def directory_body(entries, additions=None, *, pilot=False):
         group_type = e(item.get('groupType', '高校学生民族乐团'))
         cards.append(f'''<article class="orchestra-directory-card" data-showcase-entry data-search="{e(search)}" data-country="{e(item['countryCode'])}">
         <a href="{route}" class="orchestra-card-image" aria-label="走进{e(item['name'])}">{photo_html(item['hero'])}<span class="orchestra-image-label">{e(item['shortName'])} <span aria-hidden="true">↗</span></span></a>
-        <div class="orchestra-card-copy"><div class="orchestra-card-top"><span class="orchestra-number">{n:02d}</span><span>{e(item['country'])} · {e(item['city'])}</span></div><h3>{link(route, item['name'])}</h3>{english}<p>{e(item['summary'])}</p><p class="orchestra-card-fact">{founding}{group_type}</p><a href="{route}" class="orchestra-story-link">走进 {e(item['shortName'])}<span aria-hidden="true">→</span></a></div></article>''')
-    cards.extend(contribution_card(slug,record,country_codes) for slug,record in additions.items())
+        <div class="orchestra-card-copy">{card_top(n, item['country'], item['city'])}<h3>{link(route, item['name'])}</h3>{english}<p>{e(item['summary'])}</p><p class="orchestra-card-fact">{founding}{group_type}</p><a href="{route}" class="orchestra-story-link">走进 {e(item['shortName'])}<span aria-hidden="true">→</span></a></div></article>''')
+    cards.extend(contribution_card(slug, record, country_codes, number)
+                 for number, (slug, record) in enumerate(additions.items(), len(cards)+1))
+    photo_selections = ensemble_photographs(entries, additions, 'cover')
     return f'''<div class="orchestra-showcase">
     <section class="orchestra-directory-hero"><div class="shell orchestra-directory-intro"><div>
     {breadcrumbs([('高校乐团风采', '')])}<p class="eyebrow">UNIVERSITY CHINESE ORCHESTRAS</p><h1>高校乐团风采</h1><p class="orchestra-hero-line">在世界的校园里，<br>听见中国乐器。</p><p class="orchestra-lede">走进一支乐团，听它的舞台，也看它的日常。这里收集高校民族乐团的故事、实景照片与音乐会回看，让校园里的热爱彼此相见。</p>
     <div class="actions"><a href="#orchestra-list" class="button primary">浏览乐团档案 <span aria-hidden="true">↓</span></a><a href="#contribute" class="orchestra-inline-link">参与本团共建</a></div><p class="orchestra-collection-note">{enrollment}</p></div>
-    {photo_story_html([(item, item['cover']) for item in entries], identifier='directory-photographs', label='高校乐团舞台精选', extra_class='orchestra-directory-photo')}</div></section>
+    {photo_story_html(photo_selections, identifier='directory-photographs', label='高校乐团舞台精选', extra_class='orchestra-directory-photo')}</div></section>
     <section class="shell orchestra-section" id="orchestra-list" aria-labelledby="orchestra-list-title" data-showcase-filter data-query-key="q" data-facet-key="country" data-unit="支乐团">
     <div class="orchestra-section-heading"><div><p class="eyebrow">从真实的校园故事开始</p><h2 id="orchestra-list-title">遇见一支乐团</h2></div><p>每一份介绍都有可追溯的出处。<br>从一座校园走向另一座校园，留下各自的声音。</p></div>
     <form class="orchestra-filter" hidden data-showcase-form role="search" aria-label="筛选高校乐团"><label class="orchestra-search">搜索乐团或学校<input type="search" maxlength="180" name="q" data-showcase-search placeholder="乐团、学校、简称或城市"></label><label>国家或地区<select name="country" data-showcase-select><option value="">全部已收录地区</option>{options}</select></label><button type="reset" class="button">清除筛选</button></form>

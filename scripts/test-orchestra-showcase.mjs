@@ -143,6 +143,10 @@ await check('static pages remain useful without JavaScript or a data fetch', asy
         }
       } else {
         assert.equal(s.all('.orchestra-directory-card').length, groupSlugs.length);
+        assert.deepEqual(s.all('.orchestra-directory-card .orchestra-number').map((item) => item.textContent),
+            groupSlugs.map((_, index) => String(index + 1).padStart(2, '0')));
+        assert.deepEqual(s.all('.orchestra-directory-card h3 a').map((item) => item.getAttribute('href')),
+            groupSlugs.map(slug => directory + slug + '/'));
         assert.ok(s.q('.orchestra-collection-note').textContent.includes(`当前收录 ${groupSlugs.length} 支乐团`));
       }
     } finally { await s.close(); }
