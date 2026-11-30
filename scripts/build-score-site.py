@@ -15,6 +15,7 @@ from build_rosters import ALIASES, observed_label, window_json
 import score_community
 import campus_community
 import score_publication
+import score_sync_jiumeng
 import licensed_arrangements
 
 BASE = 'https://taitai2025.github.io'
@@ -352,7 +353,7 @@ def source_card(w, group=''):
 
 def source_page(sources):
     intro=hero('官方谱源与出版入口','民族管弦乐总谱导航','从原机构下载、申请、租借或购买。按曲名、出版社、乐团及获取方式查找。',
-               '<div class="hero-actions">'+anchor(score_publication.ROUTE,'查看出版及许可证据','button primary')+'</div>')
+               '<div class="hero-actions">'+anchor(score_publication.ROUTE,'查看出版及许可证据','button primary')+anchor(score_sync_jiumeng.ROUTE,'久梦quq 曲谱同步目录','button')+'</div>')
     intro+='<section class="shell"><p class="callout">教育谱与活动限定谱，请查看谱本说明。编配、出版和再分发分别按相关授权处理。</p></section>'
     output('/scores/sources/','全球民族管弦乐总谱资源导航','收录香港中乐团、新加坡华乐团、台湾国乐团、吹鼓吹小站及出版商的官方谱源，覆盖下载、申请、购买与租借。',intro+filtered([source_card(w) for w in sources],[w['access'] for w in sources],extra_filters=[('provider','来源机构',[w.get('provider') or '综合资源' for w in sources])]),script='/scores/filters.js')
 
@@ -469,6 +470,7 @@ def main():
     licensed_arrangements.build(sys.modules[__name__])
     source_page(sources)
     score_publication.build(sys.modules[__name__], edition_data)
+    score_sync_jiumeng.build(sys.modules[__name__])
     search_page(works,opens,sources,edition_data)
     for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱，按曲名、乐器、编制或谱面版本筛选。',works),
                                  ('/scores/arrangements/','民乐与中西混编案例','按同一作品的不同编制比较谱件数量和交付形式。', [w for w in works if w['kind']=='编配版本'])]:

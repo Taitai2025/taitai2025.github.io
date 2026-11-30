@@ -1,0 +1,71 @@
+/* Inherits the restored Guoyue fonts and shared navigation from /scores/style.css. */
+.jm-hero{background:linear-gradient(118deg,#e4eee5 0%,#f5f5ec 90%);border-bottom:1px solid var(--line)}
+.jm-hero .shell{padding-block:2rem 2.25rem}
+.jm-breadcrumb{display:flex;flex-wrap:wrap;gap:.7rem;color:var(--muted);font-size:.95rem;margin-bottom:2.6rem}
+.jm-breadcrumb a{text-underline-offset:.25em}
+.jm-intro{display:grid;grid-template-columns:minmax(0,1fr) 19rem;gap:3.5rem;align-items:center}
+.jm-intro h1{font-size:clamp(2.5rem,6vw,4rem);margin:.4rem 0 1rem;line-height:1.2}
+.jm-intro h1 span{display:block;font-size:.59em;margin-top:.4em;letter-spacing:.06em}
+.jm-intro p{max-width:45rem}
+.jm-lead{font-size:1.2rem;color:var(--pine);margin-top:1.3rem}
+.jm-intro-note{border-left:1px solid #aabeb0;padding:1rem 0 1rem 2rem;color:var(--pine)}
+.jm-intro-note>strong{font-family:var(--serif);font-size:3.75rem;font-weight:600;line-height:1.2}
+.jm-intro-note>strong>span{display:block;font-family:inherit;font-weight:400;line-height:1.6;font-size:1rem}
+.jm-intro-note p{margin:.5rem 0}
+.jm-small-note{font-size:.9rem;line-height:1.7;color:var(--muted);margin-top:1rem;max-width:17rem}
+.jm-source-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font-size:.9rem;color:var(--muted);margin-top:2.25rem}
+.jm-rights{padding-block:1.4rem;display:flex;gap:1rem 2.5rem;align-items:center;border-bottom:1px solid var(--line);font-size:.95rem}
+.jm-rights p{margin:0;flex:1;line-height:1.8}
+.jm-rights a{flex-shrink:0;text-underline-offset:.3em}
+.jm-rights strong{color:var(--pine);margin-right:.5rem}
+.jm-collection-section{padding-top:1.5rem}
+.jm-collection-section details{border:1px solid var(--line);background:var(--surface);border-radius:.7rem;padding:1.15rem 1.3rem}
+.jm-collection-section summary{cursor:pointer;font-weight:600;color:var(--pine)}
+.jm-collection-section summary span{font-weight:400;color:var(--muted);margin-left:.7rem;font-size:.9rem}
+.jm-collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:0;padding:0;gap:1rem 1.5rem}
+.jm-collection-grid li{border-top:1px solid var(--line);padding-top:.75rem}
+.jm-collection-grid h3{font-family:inherit;font-size:1rem;margin:0 0 .15rem}
+.jm-collection-grid span{color:var(--muted);font-size:.9rem}
+.jm-catalog{padding-block:3rem 3.5rem;scroll-margin-top:2rem}
+.jm-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.5rem}
+.jm-section-heading h2{margin:.25rem 0 0}
+.jm-section-heading .eyebrow{margin:0}
+.jm-section-heading>p{margin:0 0 .2rem;font-size:.95rem}
+.jm-muted{color:var(--muted)}
+.jm-filters{padding:1.25rem 1.4rem;background:var(--surface);border:1px solid var(--line);border-radius:.7rem;margin-bottom:1.25rem}
+.jm-filter-fields{display:flex;flex-wrap:wrap;gap:1rem}
+.jm-filter-fields>label{flex:1 1 10rem;display:flex;flex-direction:column;gap:.45rem;font-weight:600;font-size:.95rem;min-width:0}
+.jm-filter-fields>.jm-query{flex:3 1 22rem}
+.jm-filter-fields input,.jm-filter-fields select{background:#fff;border:1px solid #a5bcb0;border-radius:.35rem;color:var(--ink);font:inherit;font-size:1rem;min-height:2.95rem;padding:.65rem .8rem;width:100%;box-sizing:border-box}
+.jm-filter-fields select{padding-right:2.5rem;appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2319443b' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center}
+.jm-filter-bottom{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1rem}
+.jm-checkbox{display:flex;align-items:center;gap:.55rem;font-size:.95rem;cursor:pointer}
+.jm-checkbox input{accent-color:var(--pine);width:1.1rem;height:1.1rem}
+.jm-reset{border:0;padding:.4rem 0;background:none;font:inherit;color:var(--pine);text-decoration:underline;text-underline-offset:.3em;cursor:pointer}
+.jm-results-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.25rem 0 .5rem;color:var(--muted);font-size:.95rem}
+.jm-results-top p{margin:0}
+.jm-kind-counts{display:flex;gap:.4rem 1.25rem;flex-wrap:wrap;font-size:.875rem}
+.jm-kind-counts strong{font-weight:500;color:var(--ink)}
+.jm-results{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.jm-video{display:grid;grid-template-columns:8rem minmax(0,1fr) 8.8rem;gap:1.25rem;padding:1.45rem 0;border-bottom:1px solid var(--line);align-items:start}
+.jm-row-kind{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;font-size:.9rem;color:var(--muted);padding-top:.15rem}
+.jm-priority{font-size:.8rem;color:#356346;background:#e7efe3;border-radius:.25rem;padding:.15rem .4rem}
+.jm-row-main{min-width:0}
+.jm-row-main h3{font-family:inherit;font-size:1.1rem;line-height:1.65;font-weight:650;letter-spacing:0;margin:0;overflow-wrap:anywhere}
+.jm-row-main h3 a{text-decoration:none;color:var(--pine)}
+.jm-row-main h3 a:hover{text-decoration:underline;text-underline-offset:.25em}
+.jm-meta,.jm-collections,.jm-license{margin:.35rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.75;overflow-wrap:anywhere}
+.jm-version{margin:.55rem 0 0;font-size:.95rem;line-height:1.75;color:var(--ink)}
+.jm-version strong{font-weight:600;color:var(--pine);margin-right:.4rem}
+.jm-row-link{display:flex;flex-direction:column;align-items:flex-end;gap:.45rem;padding-top:.1rem}
+.jm-row-link a{font-size:.95rem;text-underline-offset:.25em;white-space:nowrap}
+.jm-row-link span{font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.jm-endnote{border-left:2px solid #90aa99;padding-left:1rem;margin:2rem 0 0;font-size:.95rem;color:var(--muted);max-width:55rem}
+.jm-endnote p{margin:0 0 .5rem}
+.jm-empty,.jm-noscript{padding:1rem 1.25rem;background:var(--leaf);border-radius:.4rem;line-height:1.8}
+.jm-filters[hidden],.jm-video[hidden],.jm-empty[hidden]{display:none!important}
+.jm-catalog :focus-visible,.jm-hero a:focus-visible,.jm-rights a:focus-visible{outline:3px solid #8d5637;outline-offset:4px}
+@media(max-width:850px){.jm-intro{grid-template-columns:minmax(0,1fr) 14rem;gap:2rem}.jm-intro-note{padding-left:1.5rem}.jm-rights{display:block}.jm-rights a{display:inline-block;margin-top:.6rem}.jm-video{grid-template-columns:6.5rem minmax(0,1fr);gap:.5rem 1rem}.jm-row-link{grid-column:2;flex-direction:row;align-items:center;gap:1rem}.jm-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.jm-filter-fields>.jm-query{flex-basis:100%}.jm-kind-counts{display:none}}
+@media(max-width:540px){.jm-hero .shell{padding-block:1.35rem 1.6rem}.jm-breadcrumb{font-size:.85rem;gap:.45rem;margin-bottom:1.7rem}.jm-intro{grid-template-columns:1fr;gap:1.1rem}.jm-intro h1{font-size:2.5rem}.jm-lead{font-size:1.08rem}.jm-intro-note{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem .7rem;border-left:0;border-top:1px solid #aabeb0;padding:1rem 0 0}.jm-intro-note>p:first-child{flex-basis:100%;font-size:.9rem}.jm-intro-note>strong{font-size:2rem}.jm-intro-note>strong>span{display:inline;font-size:.95rem}.jm-intro-note>p{font-size:.85rem}.jm-small-note{flex-basis:100%;max-width:none;margin-top:.25rem}.jm-source-meta{font-size:.85rem;gap:.3rem 1rem;margin-top:1.1rem}.jm-collection-section summary span{display:block;margin:.25rem 0 0}.jm-collection-grid{grid-template-columns:1fr}.jm-catalog{padding-top:2rem}.jm-section-heading{display:block}.jm-section-heading>p{margin-top:.65rem}.jm-filters{padding:1rem}.jm-filter-fields>label{flex-basis:100%}.jm-video{grid-template-columns:1fr;padding-block:1.2rem;gap:.5rem}.jm-row-kind{flex-direction:row;align-items:center;gap:.6rem}.jm-row-link{grid-column:1;padding-top:.2rem}.jm-row-main h3{font-size:1.05rem}.jm-results-top{font-size:.9rem}.jm-endnote{font-size:.9rem}}
+@media print{.site-header,.site-footer,.jm-filters,.jm-rights a,.jm-row-link,.hero-actions,.jm-collection-section{display:none!important}.jm-hero{background:none}.jm-intro{grid-template-columns:1fr}.jm-intro-note{display:none}.jm-video{break-inside:avoid}.jm-video h3 a{color:#000}.jm-catalog{padding-top:1rem}}
+

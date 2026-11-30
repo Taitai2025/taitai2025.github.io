@@ -1,0 +1,2107 @@
+{
+  "name": "久梦quq",
+  "profile": "https://space.bilibili.com/520186738/",
+  "uid": "520186738",
+  "checkedAt": "2026-11-30",
+  "checkedBy": "jiumeng_inventory",
+  "scope": "视频入口与公开书目核验，不代表 PDF 下载、翻谱完成或转载授权",
+  "collections": [
+    {
+      "id": "ethnic-orchestral",
+      "title": "民族管弦乐合集",
+      "url": "https://www.bilibili.com/video/BV1tmSeYkEsf/",
+      "count": 108,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "browser-home-and-first-party-index",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "solo-concerto",
+      "title": "民乐独奏/协奏曲",
+      "url": "https://www.bilibili.com/video/BV1QjFkewE6W/",
+      "count": 216,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "browser-home-and-first-party-index",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "peng-xiuwen",
+      "title": "彭修文作品集",
+      "url": "https://www.bilibili.com/video/BV1vW8xzoECE/",
+      "count": 108,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "first-party-browser-home",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "dream-red-chamber",
+      "title": "红楼梦组曲",
+      "url": "https://www.bilibili.com/video/BV1MaAHeGE5Q/",
+      "count": 15,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "browser-home-and-first-party-index",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "chamber",
+      "title": "民族室内乐合集",
+      "url": "https://www.bilibili.com/video/BV1oTt7euEfi/",
+      "count": 105,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "browser-home-and-first-party-index",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "gao-weijie",
+      "title": "高为杰作品",
+      "url": "https://www.bilibili.com/video/BV1a8411X7vu/",
+      "count": 42,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "first-party-browser-home",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "silk-road-yueyun",
+      "title": "丝路粤韵",
+      "url": "https://www.bilibili.com/video/BV1Lj411Y7Py/",
+      "count": 7,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "browser-home-and-first-party-index",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "gu-guanren",
+      "title": "顾冠仁作品集",
+      "url": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "count": 26,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "first-party-page-snapshot",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "roots-of-china",
+      "title": "华夏之根",
+      "url": "https://www.bilibili.com/video/BV1niAPe1Er5/",
+      "count": 7,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "first-party-page-snapshot",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "lu-lianghui",
+      "title": "卢亮辉民乐作品",
+      "url": "https://www.bilibili.com/video/BV1m55qzBEvN/",
+      "count": 27,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "first-party-search-index",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "liu-dehai",
+      "title": "刘德海琵琶作品集",
+      "url": "https://www.bilibili.com/video/BV1FfN6eWEUF/",
+      "count": 36,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "first-party-search-index",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "he-zhanhao",
+      "title": "何占豪作品集",
+      "url": "https://www.bilibili.com/video/BV1dHbQzcExs/",
+      "count": 27,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "first-party-search-index",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "qiantang-river",
+      "title": "钱塘江音画",
+      "url": "https://www.bilibili.com/video/BV18MDdYkE6N/",
+      "count": 7,
+      "entryType": "video",
+      "entryNote": "从该原视频进入作者合集，不是独立合集页",
+      "evidenceStatus": "first-party-search-index",
+      "checkedAt": "2026-11-30"
+    }
+  ],
+  "videos": [
+    {
+      "id": "BV1Y94y1n7jG",
+      "title": "〖曲谱同步〗古筝独奏《西域随想》王建民 作曲，任洁 演奏",
+      "url": "https://www.bilibili.com/video/BV1Y94y1n7jG/",
+      "kind": "独奏",
+      "work": "西域随想",
+      "composer": "王建民",
+      "collections": [],
+      "posted": "2023-11-16",
+      "versionNote": "页面明确未经作者授权禁止转载。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1Y94y1n7jG/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1au411P7dK",
+      "title": "〖曲谱同步〗古曲《塞上曲》高为杰改编，琵琶与民族拉弦乐队(1999)",
+      "url": "https://www.bilibili.com/video/BV1au411P7dK/",
+      "kind": "协奏曲",
+      "work": "塞上曲",
+      "composer": "古曲／高为杰改编",
+      "collections": [],
+      "posted": "2023-09-07",
+      "versionNote": "1999 改编版，含思春、秋思、滴泪。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1au411P7dK/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1MC9VY8ESd",
+      "title": "〖曲谱同步〗隋利军《东北风》民族管弦乐；刘江滨指挥新竹青年国乐团",
+      "url": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "kind": "民族管弦乐",
+      "work": "东北风",
+      "composer": "隋利军",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2025-03-13",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-page"
+    },
+    {
+      "id": "BV1GE43eyENB",
+      "title": "〖曲谱同步〗王丹红《梅边四梦》民族室内乐；陈冰指挥中央民族乐团",
+      "url": "https://www.bilibili.com/video/BV1GE43eyENB/",
+      "kind": "室内乐",
+      "work": "梅边四梦",
+      "composer": "王丹红",
+      "collections": [
+        "chamber"
+      ],
+      "posted": "2024-10-06",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1GE43eyENB/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1QjFkewE6W",
+      "title": "〖曲谱同步〗李博禅《楚颂》二胡与民族管弦乐队版；章海玥 演奏，黄光佑指挥台北簪缨国乐团",
+      "url": "https://www.bilibili.com/video/BV1QjFkewE6W/",
+      "kind": "协奏曲",
+      "work": "楚颂",
+      "composer": "李博禅",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2025-02-17",
+      "versionNote": "二胡与民族管弦乐队版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1QjFkewE6W/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1A4SbYQE3K",
+      "title": "〖曲谱同步〗江洋《踏青调》琵琶二重奏（2017）",
+      "url": "https://www.bilibili.com/video/BV1A4SbYQE3K/",
+      "kind": "室内乐",
+      "work": "踏青调",
+      "composer": "江洋",
+      "collections": [
+        "chamber"
+      ],
+      "posted": null,
+      "versionNote": "琵琶二重奏。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1A4SbYQE3K/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1ZVrhYfEMx",
+      "title": "〖曲谱同步〗顾冠仁《序曲：蓝色畅想》民族管弦乐(2012)；上海民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "kind": "民族管弦乐",
+      "work": "序曲：蓝色畅想",
+      "composer": "顾冠仁",
+      "collections": [
+        "gu-guanren"
+      ],
+      "posted": "2025-01-21",
+      "versionNote": "简介称录音来自书附二维码，指挥信息未知。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "verification": "first-party-page"
+    },
+    {
+      "id": "BV1rJwGevE19",
+      "title": "〖曲谱同步〗彭修文、王丽南《欢庆伟大胜利》民族管弦乐（1976）；彭修文指挥中央广播文工团民乐团",
+      "url": "https://www.bilibili.com/video/BV1rJwGevE19/",
+      "kind": "民族管弦乐",
+      "work": "欢庆伟大胜利",
+      "composer": "彭修文、王丽南",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": null,
+      "versionNote": "又名欢庆胜利，1976 年版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1rJwGevE19/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1tmSeYkEsf",
+      "title": "〖曲谱同步〗张朝《七彩之和》民族管弦乐组曲；彭家鹏指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1tmSeYkEsf/",
+      "kind": "民族管弦乐",
+      "work": "七彩之和",
+      "composer": "张朝",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2024-11-06",
+      "versionNote": "七乐章组曲。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1tmSeYkEsf/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1eGcqeWE66",
+      "title": "〖曲谱同步〗彭修文改编、指挥《瑶族舞曲》民族管弦乐（1979第三稿）；中国广播民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1eGcqeWE66/",
+      "kind": "民族管弦乐",
+      "work": "瑶族舞曲",
+      "composer": "刘铁山、茅沅／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": null,
+      "versionNote": "1979 年第三稿。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1eGcqeWE66/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV18y421h7at",
+      "title": "〖曲谱同步〗民族管弦乐《龙腾虎跃》作曲：李民雄，演奏：广东民族乐团",
+      "url": "https://www.bilibili.com/video/BV18y421h7at/",
+      "kind": "民族管弦乐",
+      "work": "龙腾虎跃",
+      "composer": "李民雄",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2024-02-09",
+      "versionNote": "作者合集标记为待重做；页面明确未经作者授权禁止转载。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV18y421h7at/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1tjKhzeEhZ",
+      "title": "〖曲谱同步〗刘文金《长城随想》二胡与民族管弦乐队(1981)；闵惠芬 演奏",
+      "url": "https://www.bilibili.com/video/BV1tjKhzeEhZ/",
+      "kind": "协奏曲",
+      "work": "长城随想",
+      "composer": "刘文金",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2025-06-25",
+      "versionNote": "四乐章协奏曲，关山月、烽火操、忠魂祭、遥望篇。须与同名民族管弦乐曲区别。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1tjKhzeEhZ/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1rNE7zmEuC",
+      "title": "〖曲谱同步〗彭修文《五月——紫禁城的黄昏》民族管弦乐(1988)；中国广播民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1rNE7zmEuC/",
+      "kind": "民族管弦乐",
+      "work": "五月——紫禁城的黄昏",
+      "composer": "彭修文",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-05-18",
+      "versionNote": "十二月系列中的单篇。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1rNE7zmEuC/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1PdZJYnE6g",
+      "title": "〖曲谱同步〗李博禅《独克宗》民族管弦乐版(2018)；黄光佑指挥台北簪缨国乐团",
+      "url": "https://www.bilibili.com/video/BV1PdZJYnE6g/",
+      "kind": "民族管弦乐",
+      "work": "独克宗",
+      "composer": "李博禅",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2025-04-10",
+      "versionNote": "2018 民族管弦乐版，与 2014 室内乐原版区别。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1PdZJYnE6g/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1Lj411Y7Py",
+      "title": "〖曲谱同步〗大型民族交响套曲《丝路粤韵》第五乐章“乡愁”，赵季平 曲",
+      "url": "https://www.bilibili.com/video/BV1Lj411Y7Py/",
+      "kind": "民族管弦乐",
+      "work": "丝路粤韵：乡愁",
+      "composer": "赵季平",
+      "collections": [
+        "silk-road-yueyun"
+      ],
+      "posted": null,
+      "versionNote": "第五乐章，非整套丝路粤韵。简介标总谱出版方山东友谊出版社。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1Lj411Y7Py/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1niAPe1Er5",
+      "title": "〖曲谱同步〗赵季平《古槐寻根》民族管弦乐组曲之六；阎惠昌指挥香港中乐团",
+      "url": "https://www.bilibili.com/video/BV1niAPe1Er5/",
+      "kind": "民族管弦乐",
+      "work": "古槐寻根",
+      "composer": "赵季平",
+      "collections": [
+        "roots-of-china"
+      ],
+      "posted": "2025-03-02",
+      "versionNote": "华夏之根组曲之六。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1niAPe1Er5/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1HT4y1b7AC",
+      "title": "〖曲谱同步〗竹笛与民族管弦乐队《愁空山》作曲：郭文景，竹笛：唐俊乔，彭家鹏指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1HT4y1b7AC/",
+      "kind": "协奏曲",
+      "work": "愁空山",
+      "composer": "郭文景",
+      "collections": [],
+      "posted": "2024-01-22",
+      "versionNote": "页面明确未经作者授权禁止转载。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1HT4y1b7AC/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1te6iYoEqg",
+      "title": "〖曲谱同步〗顾冠仁《大地回春》民族管弦乐(1999)；上海民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1te6iYoEqg/",
+      "kind": "民族管弦乐",
+      "work": "大地回春",
+      "composer": "顾冠仁",
+      "collections": [
+        "gu-guanren"
+      ],
+      "posted": "2025-01-17",
+      "versionNote": "简介称录音来自书附二维码，指挥信息未知。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1te6iYoEqg/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1pZKAepEFi",
+      "title": "〖曲谱同步〗刘文金《我的祖国》民族管弦乐；彭家鹏指挥中央民族乐团 等",
+      "url": "https://www.bilibili.com/video/BV1pZKAepEFi/",
+      "kind": "民族管弦乐",
+      "work": "我的祖国",
+      "composer": "刘炽／刘文金创编",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2025-02-14",
+      "versionNote": "刘文金民族管弦乐版，区别于王丹红同名二胡协奏曲。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1pZKAepEFi/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1AFRmYDEdY",
+      "title": "〖曲谱同步〗刘文祥《思想起》民乐合奏；刘江滨指挥新竹青少年国乐团",
+      "url": "https://www.bilibili.com/video/BV1AFRmYDEdY/",
+      "kind": "民乐合奏",
+      "work": "思想起",
+      "composer": "刘文祥",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2025-04-07",
+      "versionNote": "作者明确说明视频乐谱为室内乐版，录音为乐队版，打击乐部分有所不同。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1AFRmYDEdY/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1vWXfBxEyV",
+      "title": "〖曲谱同步〗方岽清《风·雾·潺》古筝独奏",
+      "url": "https://www.bilibili.com/video/BV1vWXfBxEyV/",
+      "kind": "独奏",
+      "work": "风·雾·潺",
+      "composer": "方岽清",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2026-04-11",
+      "versionNote": "2007 年作，三乐章古筝独奏，王温豪演奏。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1vWXfBxEyV/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1m55qzBEvN",
+      "title": "〖曲谱同步〗卢亮辉《酒歌》民族管弦乐；周圣文指挥新竹青年国乐团",
+      "url": "https://www.bilibili.com/video/BV1m55qzBEvN/",
+      "kind": "民族管弦乐",
+      "work": "酒歌",
+      "composer": "卢亮辉",
+      "collections": [
+        "lu-lianghui"
+      ],
+      "posted": "2025-05-02",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1m55qzBEvN/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1qwFQeYEnQ",
+      "title": "〖曲谱同步〗王丹红《狂想曲》扬琴与民族管弦乐队版；王玉珏 演奏，陈志昇指挥小巨人丝竹乐团",
+      "url": "https://www.bilibili.com/video/BV1qwFQeYEnQ/",
+      "kind": "协奏曲",
+      "work": "狂想曲",
+      "composer": "王丹红",
+      "collections": [],
+      "posted": null,
+      "versionNote": "扬琴与民族管弦乐队版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1ppChYrELg",
+      "title": "〖曲谱同步〗姜莹《丝绸之路》民族管弦乐(2010)；陈燮阳指挥中央民族乐团",
+      "url": "https://www.bilibili.com/video/BV1ppChYrELg/",
+      "kind": "民族管弦乐",
+      "work": "丝绸之路",
+      "composer": "姜莹",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2025-01-09",
+      "versionNote": "2010 年民族管弦乐版，区别于室内乐丝路、敦煌新语。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ppChYrELg/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV15hzoY4Ex5",
+      "title": "〖曲谱同步〗王丹红《澳门随想曲》民族管弦乐(2015)；彭家鹏指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV15hzoY4Ex5/",
+      "kind": "民族管弦乐",
+      "work": "澳门随想曲",
+      "composer": "王丹红",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1Ghn1zHEJn",
+      "title": "〖曲谱同步〗卢亮辉《京韵随想曲》民族管弦乐",
+      "url": "https://www.bilibili.com/video/BV1Ghn1zHEJn/",
+      "kind": "民族管弦乐",
+      "work": "京韵随想曲",
+      "composer": "卢亮辉",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV14KJXzZETr",
+      "title": "〖曲谱同步〗李博禅《欢庆序曲》民族管弦乐",
+      "url": "https://www.bilibili.com/video/BV14KJXzZETr/",
+      "kind": "民族管弦乐",
+      "work": "欢庆序曲",
+      "composer": "李博禅",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1QUSBYtEB4",
+      "title": "〖曲谱同步〗王云飞《钱塘江音画-云境》竹笛与民族管弦乐队；彭家鹏指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1QUSBYtEB4/",
+      "kind": "协奏曲",
+      "work": "钱塘江音画：云境",
+      "composer": "王云飞",
+      "collections": [
+        "qiantang-river"
+      ],
+      "posted": "2024-11-10",
+      "versionNote": "钱塘江音画组曲第二乐章，竹笛独奏者未知。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1QUSBYtEB4/",
+      "verification": "first-party-page"
+    },
+    {
+      "id": "BV1becFeCEUF",
+      "title": "〖曲谱同步〗李博禅《晚秋》琵琶与民族管弦乐队版(2019)；张雅迪 演奏，黄光佑指挥台北簪缨国乐团",
+      "url": "https://www.bilibili.com/video/BV1becFeCEUF/",
+      "kind": "协奏曲",
+      "work": "晚秋",
+      "composer": "李博禅",
+      "collections": [],
+      "posted": null,
+      "versionNote": "2019 年琵琶与民族管弦乐队版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1TfErzfEwj",
+      "title": "一首具有配乐感的民族管弦乐丨陈思昂《生生不息》刘沙指挥中央民族乐团(2016)",
+      "url": "https://www.bilibili.com/video/BV1TfErzfEwj/",
+      "kind": "民族管弦乐",
+      "work": "生生不息",
+      "composer": "陈思昂",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1QpJdzCE3h",
+      "title": "〖曲谱同步〗施万春《节日序曲》民族管弦乐队版",
+      "url": "https://www.bilibili.com/video/BV1QpJdzCE3h/",
+      "kind": "民族管弦乐",
+      "work": "节日序曲",
+      "composer": "施万春",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1m2enz3EjZ",
+      "title": "〖曲谱同步〗杨春林《丝竹新韵》民族室内乐（1990）",
+      "url": "https://www.bilibili.com/video/BV1m2enz3EjZ/",
+      "kind": "室内乐",
+      "work": "丝竹新韵",
+      "composer": "杨春林",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV18oMezDEF6",
+      "title": "〖曲谱同步〗刘湲《火车托卡塔》民族管弦乐版；刘江滨指挥中央民族乐团、新竹青年国乐团",
+      "url": "https://www.bilibili.com/video/BV18oMezDEF6/",
+      "kind": "民族管弦乐",
+      "work": "火车托卡塔",
+      "composer": "刘湲／姜莹改编",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "民族管弦乐改编版，原作是刘湲的西方管弦乐作品。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV18oMezDEF6/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1XXQ3YoE2X",
+      "title": "〖曲谱同步〗罗麦朔《天山晟》柳琴、热瓦普与民族管弦乐队；王雪、努尔依力江·斯拉木 演奏，金野指挥北京民族乐团",
+      "url": "https://www.bilibili.com/video/BV1XXQ3YoE2X/",
+      "kind": "协奏曲",
+      "work": "天山晟",
+      "composer": "罗麦朔",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1f3eqzuEF6",
+      "title": "〖曲谱同步〗彭修文改编《关山月》民乐八重奏（1957）",
+      "url": "https://www.bilibili.com/video/BV1f3eqzuEF6/",
+      "kind": "室内乐",
+      "work": "关山月",
+      "composer": "彭修文改编",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1st92YUEnh",
+      "title": "〖曲谱同步〗高为杰《焚琴》笛萧、古琴、民族室内乐与一把中提琴（2020）",
+      "url": "https://www.bilibili.com/video/BV1st92YUEnh/",
+      "kind": "室内乐",
+      "work": "焚琴",
+      "composer": "高为杰",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1kykAYZEsp",
+      "title": "〖曲谱同步〗关乃忠《孔雀》笙与民族管弦乐队(1998)；郑浩筠演奏、梁永顺指挥静山华乐团",
+      "url": "https://www.bilibili.com/video/BV1kykAYZEsp/",
+      "kind": "协奏曲",
+      "work": "孔雀",
+      "composer": "关乃忠",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1WtKpeyEYZ",
+      "title": "〖曲谱同步〗程大兆《云冈印象》民族管弦乐组曲之四；阎惠昌指挥香港中乐团",
+      "url": "https://www.bilibili.com/video/BV1WtKpeyEYZ/",
+      "kind": "民族管弦乐",
+      "work": "云冈印象",
+      "composer": "程大兆",
+      "collections": [
+        "roots-of-china"
+      ],
+      "posted": null,
+      "versionNote": "华夏之根组曲之四。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MC9VY8ESd/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1V4STYGEro",
+      "title": "〖曲谱同步〗张朝《第一扬琴协奏曲：盘古》(2017)；王玉珏演奏、彭家鹏指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1V4STYGEro/",
+      "kind": "协奏曲",
+      "work": "第一扬琴协奏曲：盘古",
+      "composer": "张朝",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1wDT4zUE7i",
+      "title": "〖曲谱同步〗林乐培《昆虫世界》民族管弦乐(1979)；阎惠昌指挥香港中乐团",
+      "url": "https://www.bilibili.com/video/BV1wDT4zUE7i/",
+      "kind": "民族管弦乐",
+      "work": "昆虫世界",
+      "composer": "林乐培",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1eLKqzbEaL",
+      "title": "〖曲谱同步〗王丹红改编《玫瑰狂想曲》民族管弦乐；陈冰指挥中央民族乐团",
+      "url": "https://www.bilibili.com/video/BV1eLKqzbEaL/",
+      "kind": "民族管弦乐",
+      "work": "玫瑰狂想曲",
+      "composer": "王丹红改编",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1F2C8YKE2b",
+      "title": "〖曲谱同步〗姜莹《印象国乐Ⅲ-大曲》民族管弦乐(2013)；刘沙指挥中央民族乐团",
+      "url": "https://www.bilibili.com/video/BV1F2C8YKE2b/",
+      "kind": "民族管弦乐",
+      "work": "印象国乐Ⅲ：大曲",
+      "composer": "姜莹",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "印象国乐第三部分大曲，不能视为全部印象国乐。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1TgLTz9EFU",
+      "title": "〖曲谱同步〗卢亮辉《祭乐欢舞》民族管弦乐；顾宝文指挥台湾爱乐民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1TgLTz9EFU/",
+      "kind": "民族管弦乐",
+      "work": "祭乐欢舞",
+      "composer": "卢亮辉",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1XJXgYsEbr",
+      "title": "〖曲谱同步〗李玥锦《秋蒲蓉宾图》古琴与民族管弦乐队（2018）；赵家珍 演奏，叶聪指挥中央音乐学院民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1XJXgYsEbr/",
+      "kind": "协奏曲",
+      "work": "秋蒲蓉宾图",
+      "composer": "李玥锦",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZVrhYfEMx/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1GCkiYBEEh",
+      "title": "〖曲谱同步〗赵季平《国风》民族管弦乐(2015)；刘沙指挥中央民族乐团",
+      "url": "https://www.bilibili.com/video/BV1GCkiYBEEh/",
+      "kind": "民族管弦乐",
+      "work": "国风",
+      "composer": "赵季平",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2024-12-29",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/list/520186738?bvid=BV1GCkiYBEEh&oid=113696290376113",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1SJJ6z8EWm",
+      "title": "〖曲谱同步〗彭修文《夏之夜——太平山下不夜城》民族管弦乐套曲《四季》之二(1981)；中国广播民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1SJJ6z8EWm/",
+      "kind": "民族管弦乐",
+      "work": "四季：夏之夜",
+      "composer": "彭修文",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-06-05",
+      "versionNote": "四季套曲第二首，非整套。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1SJJ6z8EWm/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1p9q8BEETV",
+      "title": "〖曲谱同步〗张朝《干将·莫邪幻想曲》民族管弦乐（2018）",
+      "url": "https://www.bilibili.com/video/BV1p9q8BEETV/",
+      "kind": "民族管弦乐",
+      "work": "干将·莫邪幻想曲",
+      "composer": "张朝",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2025-12-17",
+      "versionNote": "四部分，誓言、山雪、烈火、涅槃。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1p9q8BEETV/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1tmBTYBEyu",
+      "title": "〖曲谱同步〗王云飞《春华秋实》民族管弦乐(2015)；王甫建指挥中央民族乐团",
+      "url": "https://www.bilibili.com/video/BV1tmBTYBEyu/",
+      "kind": "民族管弦乐",
+      "work": "春华秋实",
+      "composer": "王云飞",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2024-12-18",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1tmBTYBEyu/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1HRAUe3Exo",
+      "title": "〖曲谱同步〗刘文金《茉莉花》民族管弦乐(1994)；彭家鹏指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1HRAUe3Exo/",
+      "kind": "民族管弦乐",
+      "work": "茉莉花",
+      "composer": "刘文金",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2025-03-08",
+      "versionNote": "1994 年刘文金创编版，不将同名民歌曲谱混为一版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1HRAUe3Exo/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1Mk4y1u7vJ",
+      "title": "〖曲谱同步〗李博禅《竹石》为竹笛与钢琴而作",
+      "url": "https://www.bilibili.com/video/BV1Mk4y1u7vJ/",
+      "kind": "室内乐",
+      "work": "竹石",
+      "composer": "李博禅",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1QUSBYtEB4/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV17uC8YhEvZ",
+      "title": "〖曲谱同步〗郭文景《锣的宣叙》打击乐与中西混合乐队；尹飞演奏，陈琳指挥中央音乐学院交响乐团",
+      "url": "https://www.bilibili.com/video/BV17uC8YhEvZ/",
+      "kind": "协奏曲",
+      "work": "锣的宣叙",
+      "composer": "郭文景",
+      "collections": [],
+      "posted": null,
+      "versionNote": "打击乐与中西混合乐队。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1QUSBYtEB4/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1w2rhYMEt4",
+      "title": "〖曲谱同步〗郭文景《野火》竹笛与管弦乐队；唐俊乔 演奏，陈琳指挥成都交响乐团",
+      "url": "https://www.bilibili.com/video/BV1w2rhYMEt4/",
+      "kind": "协奏曲",
+      "work": "野火",
+      "composer": "郭文景",
+      "collections": [],
+      "posted": "2025-01-18",
+      "versionNote": "竹笛与西方管弦乐队。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1QUSBYtEB4/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV1zESuYxEqn",
+      "title": "〖曲谱同步〗张朝《青铜乐舞》柳琴与民族管弦乐队(2011)；唐一雯演奏、王甫建指挥新竹青年国乐团",
+      "url": "https://www.bilibili.com/video/BV1zESuYxEqn/",
+      "kind": "协奏曲",
+      "work": "青铜乐舞",
+      "composer": "张朝",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1QUSBYtEB4/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV11QKmzyESq",
+      "title": "〖曲谱同步〗民乐版《匈牙利狂想曲No.2》彭修文改编，中国广播民族乐团 演奏(1988)",
+      "url": "https://www.bilibili.com/video/BV11QKmzyESq/",
+      "kind": "民族管弦乐",
+      "work": "匈牙利狂想曲No.2",
+      "composer": "李斯特／彭修文改编",
+      "collections": [],
+      "posted": null,
+      "versionNote": "1988 年民族管弦乐改编版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1QUSBYtEB4/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV13jCNYSEeu",
+      "title": "〖曲谱同步〗王宁《庆节令》民族管弦乐Op.32（2004）",
+      "url": "https://www.bilibili.com/video/BV13jCNYSEeu/",
+      "kind": "民族管弦乐",
+      "work": "庆节令",
+      "composer": "王宁",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1QUSBYtEB4/",
+      "verification": "first-party-related-video-link"
+    },
+    {
+      "id": "BV18KcbexEt3",
+      "title": "〖曲谱同步〗民族管弦乐《花好月圆》1981第二稿；彭修文改编、指挥，中国广播民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV18KcbexEt3/",
+      "kind": "民族管弦乐",
+      "work": "花好月圆",
+      "composer": "黄贻钧／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-01-29",
+      "versionNote": "1981 年第二稿。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV18KcbexEt3/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1PeM4zWEbV",
+      "title": "〖曲谱同步〗民乐版《火鸟组曲》彭修文改编(1981)，中国广播民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1PeM4zWEbV/",
+      "kind": "民族管弦乐",
+      "work": "火鸟组曲",
+      "composer": "斯特拉文斯基／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-06-21",
+      "versionNote": "1981 年民族管弦乐改编版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1PeM4zWEbV/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1jm7DzNEjx",
+      "title": "〖曲谱同步〗彭修文改编《听松》二胡与民族管弦乐队(1980第二稿)；中国广播民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1jm7DzNEjx/",
+      "kind": "协奏曲",
+      "work": "听松",
+      "composer": "华彦钧／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": null,
+      "versionNote": "1980 年第二稿。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1jm7DzNEjx/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1kXbhzJEGs",
+      "title": "〖曲谱同步〗彭修文改编《阿细跳月》中国广播民族乐团 演奏(1981第二稿)",
+      "url": "https://www.bilibili.com/video/BV1kXbhzJEGs/",
+      "kind": "民族管弦乐",
+      "work": "阿细跳月",
+      "composer": "彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": null,
+      "versionNote": "1981 年第二稿。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1kXbhzJEGs/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1f8FsebEXH",
+      "title": "〖曲谱同步〗沈叶《一枝花》唢呐与管弦乐队(2022)；刘雯雯 演奏，张亮指挥上海爱乐乐团",
+      "url": "https://www.bilibili.com/video/BV1f8FsebEXH/",
+      "kind": "协奏曲",
+      "work": "一枝花",
+      "composer": "沈叶",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": null,
+      "versionNote": "2022 年唢呐与西方管弦乐队。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1f8FsebEXH/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1ZeoKYAEDz",
+      "title": "〖曲谱同步〗关乃忠《春思》民族管弦乐；顾宝文指挥桃园市立国乐团",
+      "url": "https://www.bilibili.com/video/BV1ZeoKYAEDz/",
+      "kind": "协奏曲",
+      "work": "春思",
+      "composer": "关乃忠",
+      "collections": [],
+      "posted": "2025-04-30",
+      "versionNote": "简介实为板胡与民族管弦乐队，板胡独奏者未知，含慕春、游春、闹春。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZeoKYAEDz/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1zHknYqE47",
+      "title": "〖曲谱同步〗关乃忠《台湾风情》民族管弦乐；郑立彬指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1zHknYqE47/",
+      "kind": "民族管弦乐",
+      "work": "台湾风情",
+      "composer": "关乃忠",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": "2024-12-21",
+      "versionNote": "三乐章，台北调、哭调、天乌乌。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/list/520186738?bvid=BV1zHknYqE47&oid=113667383232294",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1cm4PerEuF",
+      "title": "〖曲谱同步〗谢鹏《翩跹》民族室内乐",
+      "url": "https://www.bilibili.com/video/BV1cm4PerEuF/",
+      "kind": "室内乐",
+      "work": "翩跹",
+      "composer": "谢鹏",
+      "collections": [
+        "chamber"
+      ],
+      "posted": "2024-10-05",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1cm4PerEuF/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1msFkedE1Q",
+      "title": "〖曲谱同步〗李博禅《楚颂》双胡琴与民族管弦乐队版；赵寒阳、赵元春演奏，黄光佑指挥台北市立国乐团",
+      "url": "https://www.bilibili.com/video/BV1msFkedE1Q/",
+      "kind": "协奏曲",
+      "work": "楚颂",
+      "composer": "李博禅",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2025-02-17",
+      "versionNote": "双胡琴版，勿与单二胡版 BV1QjFkewE6W 合并为同一配器。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1msFkedE1Q/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1FfN6eWEUF",
+      "title": "〖曲谱同步〗刘德海作曲、演奏《陀螺》琵琶独奏",
+      "url": "https://www.bilibili.com/video/BV1FfN6eWEUF/",
+      "kind": "独奏",
+      "work": "陀螺",
+      "composer": "刘德海",
+      "collections": [
+        "liu-dehai"
+      ],
+      "posted": "2025-02-11",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1FfN6eWEUF/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV18p4y1u7i8",
+      "title": "〖曲谱同步〗声乐套曲《元曲小唱三首》室内乐伴奏版，高为杰 曲，肖玛 演唱",
+      "url": "https://www.bilibili.com/video/BV18p4y1u7i8/",
+      "kind": "声乐与室内乐",
+      "work": "元曲小唱三首",
+      "composer": "高为杰",
+      "collections": [],
+      "posted": "2023-10-16",
+      "versionNote": "室内乐伴奏版，含间奏曲。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV18p4y1u7i8/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1bFd5YvEAF",
+      "title": "〖曲谱同步〗孙沛立《红尘菩提》民乐六重奏（2004）",
+      "url": "https://www.bilibili.com/video/BV1bFd5YvEAF/",
+      "kind": "室内乐",
+      "work": "红尘菩提",
+      "composer": "孙沛立",
+      "collections": [
+        "chamber"
+      ],
+      "posted": "2025-04-11",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1bFd5YvEAF/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV17JFNevEnL",
+      "title": "〖曲谱同步〗彭修文编配《民歌五首：小河淌水》二胡与民族管弦乐队(1989)；彭修文指挥中国广播民族乐团",
+      "url": "https://www.bilibili.com/video/BV17JFNevEnL/",
+      "kind": "协奏曲",
+      "work": "民歌五首：小河淌水",
+      "composer": "云南民歌／彭修文编配",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-02-02",
+      "versionNote": "1989 年民族管弦乐版，作者注明另有西洋管弦乐版尚缺录音。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV17JFNevEnL/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1dHbQzcExs",
+      "title": "〖曲谱同步〗何占豪《山居秋暝》小阮、童声与民族管弦乐队",
+      "url": "https://www.bilibili.com/video/BV1dHbQzcExs/",
+      "kind": "协奏曲",
+      "work": "山居秋暝",
+      "composer": "何占豪",
+      "collections": [
+        "he-zhanhao"
+      ],
+      "posted": "2025-08-05",
+      "versionNote": "小阮、童声与民族管弦乐队。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1dHbQzcExs/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1wHQUYyEJo",
+      "title": "〖曲谱同步〗胡廷江《春度玉门关》唢呐与管弦乐队；张倩渊 演奏，金刚指挥中央芭蕾舞团交响乐团",
+      "url": "https://www.bilibili.com/video/BV1wHQUYyEJo/",
+      "kind": "协奏曲",
+      "work": "春度玉门关",
+      "composer": "胡廷江",
+      "collections": [],
+      "posted": "2025-03-30",
+      "versionNote": "唢呐与西方管弦乐队。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1wHQUYyEJo/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1Hq68YhEC9",
+      "title": "〖曲谱同步〗古筝与民族管弦乐队版《侬》刘乐作曲、演奏，侯丹宁指挥广东民族乐团",
+      "url": "https://www.bilibili.com/video/BV1Hq68YhEC9/",
+      "kind": "协奏曲",
+      "work": "侬",
+      "composer": "刘乐／李磊配器",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2025-01-13",
+      "versionNote": "民管协奏版。简介称上海音乐出版社出版《协奏曲·侬》，出版信息仍需另行出版社核验。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1Hq68YhEC9/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1u8V8zHEBA",
+      "title": "〖曲谱同步〗程大兆《陕北四章》竹笛与民族管弦乐队(1996)；侯广宇 演奏，李英指挥高雄市国乐团",
+      "url": "https://www.bilibili.com/video/BV1u8V8zHEBA/",
+      "kind": "协奏曲",
+      "work": "陕北四章",
+      "composer": "程大兆",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2025-05-15",
+      "versionNote": "四乐章，信天游、社戏、往事、闹红火。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1u8V8zHEBA/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1tbxjeEEwQ",
+      "title": "〖曲谱同步〗戚浩笛《山语·幻》民族室内乐",
+      "url": "https://www.bilibili.com/video/BV1tbxjeEEwQ/",
+      "kind": "室内乐",
+      "work": "山语·幻",
+      "composer": "戚浩笛",
+      "collections": [
+        "chamber"
+      ],
+      "posted": "2024-09-26",
+      "versionNote": "作者明确说明乐谱为六重奏版本，没有高胡，且曲谱稍有不同，不能把录音与画面谱等同。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1tbxjeEEwQ/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1AD5L6sEmb",
+      "title": "〖曲谱同步〗詹永明、杨春林 改编《兰花花》竹笛与民乐队",
+      "url": "https://www.bilibili.com/video/BV1AD5L6sEmb/",
+      "kind": "协奏曲",
+      "work": "兰花花",
+      "composer": "詹永明、杨春林改编",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2026-05-16",
+      "versionNote": "竹笛版，区别于关铭二胡叙事曲。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1AD5L6sEmb/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV18MDdYkE6N",
+      "title": "〖曲谱同步〗王云飞《钱塘江音画-大潮》民族管弦乐；彭家鹏指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV18MDdYkE6N/",
+      "kind": "民族管弦乐",
+      "work": "钱塘江音画：大潮",
+      "composer": "王云飞",
+      "collections": [
+        "qiantang-river"
+      ],
+      "posted": "2024-11-15",
+      "versionNote": "钱塘江音画第七乐章，非整套。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV18MDdYkE6N/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV19H4y117gE",
+      "title": "〖曲谱同步〗现代古筝独奏作品《太阳的影子Ⅳ》秦文琛 作曲，刘文佳 演奏",
+      "url": "https://www.bilibili.com/video/BV19H4y117gE/",
+      "kind": "独奏",
+      "work": "太阳的影子Ⅳ",
+      "composer": "秦文琛",
+      "collections": [],
+      "posted": "2023-12-03",
+      "versionNote": "共五部分，演奏时段落之间不停顿。页面明确未经作者授权禁止转载。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV19H4y117gE/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1zQ4y18711",
+      "title": "〖曲谱同步〗古筝协奏曲《阳光大地》钢琴伴奏版，王建民 曲，王钰 演奏",
+      "url": "https://www.bilibili.com/video/BV1zQ4y18711/",
+      "kind": "协奏曲",
+      "work": "阳光大地",
+      "composer": "王建民",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2023-11-12",
+      "versionNote": "钢琴伴奏版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1zQ4y18711/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1MaAHeGE5Q",
+      "title": "〖曲谱同步〗王立平《红楼梦组曲·序曲》民族管弦乐版；张列指挥新竹青年国乐团",
+      "url": "https://www.bilibili.com/video/BV1MaAHeGE5Q/",
+      "kind": "民族管弦乐",
+      "work": "红楼梦组曲：序曲",
+      "composer": "王立平",
+      "collections": [
+        "dream-red-chamber"
+      ],
+      "posted": "2025-03-06",
+      "versionNote": "民族管弦乐版，仅序曲。与声乐、西洋乐队原版区别。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1MaAHeGE5Q/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1SaEMzMEvg",
+      "title": "〖曲谱同步〗王立平《红楼梦组曲IX：分骨肉》民族声乐与民族管弦乐队；崔蕊 演唱，张列指挥新竹青年国乐团",
+      "url": "https://www.bilibili.com/video/BV1SaEMzMEvg/",
+      "kind": "民族声乐与乐队",
+      "work": "红楼梦组曲：分骨肉",
+      "composer": "王立平",
+      "collections": [
+        "dream-red-chamber"
+      ],
+      "posted": "2025-05-11",
+      "versionNote": "标题为组曲 IX，简介另称第十一首，目录顺序随版本不同，保留原题。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1SaEMzMEvg/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV15u4y1b7zg",
+      "title": "〖曲谱同步〗王建民《幻想叙事曲》二胡与钢琴版，二胡：陆轶文，钢琴：曲大卫",
+      "url": "https://www.bilibili.com/video/BV15u4y1b7zg/",
+      "kind": "协奏曲",
+      "work": "幻想叙事曲",
+      "composer": "王建民",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2023-11-13",
+      "versionNote": "二胡与钢琴版，另有交响乐队及民乐队版本。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV15u4y1b7zg/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1zT4y1n7R8",
+      "title": "〖曲谱同步〗刘文金《豫北叙事曲》二胡与钢伴，于红梅 演奏",
+      "url": "https://www.bilibili.com/video/BV1zT4y1n7R8/",
+      "kind": "独奏与钢琴",
+      "work": "豫北叙事曲",
+      "composer": "刘文金",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2024-01-13",
+      "versionNote": "页面明确未经作者授权禁止转载。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1zT4y1n7R8/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1X5sU6WEuc",
+      "title": "【曲谱同步】民乐版《马里奥兄弟组曲》",
+      "url": "https://www.bilibili.com/video/BV1X5sU6WEuc/",
+      "kind": "民族管弦乐",
+      "work": "马里奥兄弟组曲",
+      "composer": null,
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://space.bilibili.com/520186738/",
+      "verification": "first-party-browser-channel-dom",
+      "duration": "05:32",
+      "postedApproximate": "2026-11-27"
+    },
+    {
+      "id": "BV15xs16JEKV",
+      "title": "【曲谱同步】陕北民歌《三十里铺》刘文金编曲；高雄市立国乐团（1980）",
+      "url": "https://www.bilibili.com/video/BV15xs16JEKV/",
+      "kind": "民族管弦乐",
+      "work": "三十里铺",
+      "composer": "陕北民歌／刘文金编曲",
+      "collections": [],
+      "posted": "2026-11-24",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://space.bilibili.com/520186738/",
+      "verification": "first-party-browser-channel-dom",
+      "duration": "02:44"
+    },
+    {
+      "id": "BV1sPs16eELH",
+      "title": "【曲谱同步】赵东升编曲《少林雄风（将军令）》民乐合奏",
+      "url": "https://www.bilibili.com/video/BV1sPs16eELH/",
+      "kind": "民乐合奏",
+      "work": "少林雄风（将军令）",
+      "composer": "赵东升编曲",
+      "collections": [],
+      "posted": "2026-11-21",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://space.bilibili.com/520186738/",
+      "verification": "first-party-browser-channel-dom",
+      "duration": "06:14"
+    },
+    {
+      "id": "BV1k8sG6qEMZ",
+      "title": "【曲谱同步】张朝《第二扬琴协奏曲：和》扬琴与民族管弦乐队",
+      "url": "https://www.bilibili.com/video/BV1k8sG6qEMZ/",
+      "kind": "协奏曲",
+      "work": "第二扬琴协奏曲：和",
+      "composer": "张朝",
+      "collections": [],
+      "posted": "2026-11-18",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://space.bilibili.com/520186738/",
+      "verification": "first-party-browser-channel-dom",
+      "duration": "20:28"
+    },
+    {
+      "id": "BV1u35qzrEJS",
+      "title": "〖曲谱同步〗顾冠仁《草原》大三弦与民族管弦乐队(2006)；上海民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1u35qzrEJS/",
+      "kind": "协奏曲",
+      "work": "草原",
+      "composer": "顾冠仁",
+      "collections": [
+        "gu-guanren"
+      ],
+      "posted": "2025-04-20",
+      "versionNote": "两乐章协奏曲，美丽的大草原、欢腾的那达慕。简介未确认指挥与独奏者。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1u35qzrEJS/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1gA6uBCEk6",
+      "title": "〖曲谱同步〗高慧《一斛珠》为扬琴与钢琴而作",
+      "url": "https://www.bilibili.com/video/BV1gA6uBCEk6/",
+      "kind": "独奏与钢琴",
+      "work": "一斛珠",
+      "composer": "高慧",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2026-02-04",
+      "versionNote": "书附音频，演奏者未知。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1gA6uBCEk6/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1vDHYeeEXY",
+      "title": "〖曲谱同步〗张帅《舞！舞！舞！》圣风民族室内乐团委约、演奏",
+      "url": "https://www.bilibili.com/video/BV1vDHYeeEXY/",
+      "kind": "室内乐",
+      "work": "舞！舞！舞！",
+      "composer": "张帅",
+      "collections": [],
+      "posted": "2024-09-01",
+      "versionNote": "页面创作团队含作曲者，仍明确未经作者授权禁止转载。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1vDHYeeEXY/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1peJJz8Eye",
+      "title": "〖曲谱同步〗李博禅《青青思念》民族管弦乐音画(2021版)；张列指挥中国歌舞剧院民族乐团 等",
+      "url": "https://www.bilibili.com/video/BV1peJJz8Eye/",
+      "kind": "民族管弦乐",
+      "work": "青青思念",
+      "composer": "李博禅",
+      "collections": [
+        "ethnic-orchestral"
+      ],
+      "posted": null,
+      "versionNote": "2021 版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1peJJz8Eye/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1db4y1A765",
+      "title": "〖曲谱同步〗民乐丝弦五重奏《欢乐的夜晚》作曲：胡登跳，演奏：古龙乐团",
+      "url": "https://www.bilibili.com/video/BV1db4y1A765/",
+      "kind": "室内乐",
+      "work": "欢乐的夜晚",
+      "composer": "胡登跳",
+      "collections": [
+        "chamber"
+      ],
+      "posted": "2024-01-26",
+      "versionNote": "丝弦五重奏。页面明确未经作者授权禁止转载。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1db4y1A765/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1DZXzBhEoJ",
+      "title": "〖曲谱同步〗刘长远《月下舞影》柳琴与民族管弦乐队（2014）",
+      "url": "https://www.bilibili.com/video/BV1DZXzBhEoJ/",
+      "kind": "协奏曲",
+      "work": "月下舞影",
+      "composer": "刘长远",
+      "collections": [],
+      "posted": "2026-04-05",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1DZXzBhEoJ/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1KwpmetEeM",
+      "title": "〖曲谱同步〗李博禅《弦歌吟》二胡与钢琴版；二胡：闫国威；钢琴：李博禅",
+      "url": "https://www.bilibili.com/video/BV1KwpmetEeM/",
+      "kind": "协奏曲",
+      "work": "弦歌吟",
+      "composer": "李博禅",
+      "collections": [
+        "solo-concerto"
+      ],
+      "posted": "2024-08-19",
+      "versionNote": "2017 二胡与钢琴版。页面明确未经作者授权禁止转载。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1KwpmetEeM/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1uHegzUE4J",
+      "title": "〖曲谱同步〗彭修文改编《落花流水》中国广播民族乐团 演奏(1984)",
+      "url": "https://www.bilibili.com/video/BV1uHegzUE4J/",
+      "kind": "民族管弦乐",
+      "work": "落花流水",
+      "composer": "广东音乐／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-09-03",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1uHegzUE4J/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1db3czrEWJ",
+      "title": "〖曲谱同步〗民乐版《罗马尼亚狂想曲No.1》彭修文改编，中国广播民族乐团 演奏（1989）",
+      "url": "https://www.bilibili.com/video/BV1db3czrEWJ/",
+      "kind": "民族管弦乐",
+      "work": "罗马尼亚狂想曲No.1",
+      "composer": "埃内斯库／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-07-04",
+      "versionNote": "1989 年民族管弦乐改编版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1db3czrEWJ/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1YRcUeWEzw",
+      "title": "〖曲谱同步〗彭修文改编《春节序曲》民族管弦乐版(1972)；彭家鹏指挥苏州民族管弦乐团",
+      "url": "https://www.bilibili.com/video/BV1YRcUeWEzw/",
+      "kind": "民族管弦乐",
+      "work": "春节序曲",
+      "composer": "李焕之／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-01-28",
+      "versionNote": "原题标 1972，简介称 1974 改编，两处年份有差异待核。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1YRcUeWEzw/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV13QubzCEKQ",
+      "title": "〖曲谱同步〗民乐版《四小天鹅舞曲》彭修文改编，中国广播民族乐团 演奏(1981)",
+      "url": "https://www.bilibili.com/video/BV13QubzCEKQ/",
+      "kind": "民族管弦乐",
+      "work": "四小天鹅舞曲",
+      "composer": "柴科夫斯基／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-07-16",
+      "versionNote": "1981 年第二稿。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV13QubzCEKQ/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1y3TJzwE8s",
+      "title": "〖曲谱同步〗彭修文改编《二泉映月》二胡与民族管弦乐队(1973)；中国广播民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1y3TJzwE8s/",
+      "kind": "协奏曲",
+      "work": "二泉映月",
+      "composer": "华彦钧／彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-06-18",
+      "versionNote": "二胡与民族管弦乐队版，独奏者未知。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1y3TJzwE8s/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1aH4y1z7z5",
+      "title": "〖曲谱同步〗大型民族交响套曲《丝路粤韵》第四乐章“异域”，张晓峰 曲",
+      "url": "https://www.bilibili.com/video/BV1aH4y1z7z5/",
+      "kind": "民族管弦乐",
+      "work": "丝路粤韵：异域",
+      "composer": "张晓峰",
+      "collections": [
+        "silk-road-yueyun"
+      ],
+      "posted": null,
+      "versionNote": "第四乐章，非整套丝路粤韵。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1aH4y1z7z5/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1YgbCziEUN",
+      "title": "〖曲谱同步〗赵季平《乔家大院》民族管弦乐队版",
+      "url": "https://www.bilibili.com/video/BV1YgbCziEUN/",
+      "kind": "民族管弦乐",
+      "work": "乔家大院",
+      "composer": "赵季平／景建树移植",
+      "collections": [],
+      "posted": "2025-07-24",
+      "versionNote": "六乐章，采用不同演奏团体录音，不能描述为某一场音乐会的完整现场。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/list/ml3661090539?bvid=BV1YgbCziEUN&oid=114908091911512",
+      "verification": "first-party-page"
+    },
+    {
+      "id": "BV1djrhYoECs",
+      "title": "〖曲谱同步〗顾冠仁《可爱的玫瑰花——西部民歌主题组曲Ⅱ》民族管弦乐；上海民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1djrhYoECs/",
+      "kind": "民族管弦乐",
+      "work": "西部民歌主题组曲Ⅱ：可爱的玫瑰花",
+      "composer": "顾冠仁",
+      "collections": [
+        "gu-guanren"
+      ],
+      "posted": "2025-01-20",
+      "versionNote": "2004 年组曲，含嘎俄丽泰、玛依拉、可爱的玫瑰花；指挥未知。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1djrhYoECs/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1ZpwheLEsy",
+      "title": "〖曲谱同步〗顾冠仁编曲《西部民歌主题组曲Ⅰ：在那遥远的地方》民族管弦乐(1999)；上海民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1ZpwheLEsy/",
+      "kind": "民族管弦乐",
+      "work": "西部民歌主题组曲Ⅰ：在那遥远的地方",
+      "composer": "顾冠仁编曲",
+      "collections": [
+        "gu-guanren"
+      ],
+      "posted": "2025-02-02",
+      "versionNote": "1999 年版，曲目以四首西部民歌连接发展；指挥未知。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZpwheLEsy/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1kbJPzmEAJ",
+      "title": "〖曲谱同步〗刘长远《山河颂》古筝与管弦乐队(2020)；宋心馨 演奏，许知俊指挥中国乐派交响乐团",
+      "url": "https://www.bilibili.com/video/BV1kbJPzmEAJ/",
+      "kind": "协奏曲",
+      "work": "山河颂",
+      "composer": "刘长远",
+      "collections": [],
+      "posted": "2025-05-18",
+      "versionNote": "第三古筝协奏曲，西方管弦乐队版。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1kbJPzmEAJ/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV17tCKYcEKW",
+      "title": "〖曲谱同步〗王丹红《云想·花想》琵琶与民族管弦乐队；于源春演奏、刘沙指挥新竹青年国乐团",
+      "url": "https://www.bilibili.com/video/BV17tCKYcEKW/",
+      "kind": "协奏曲",
+      "work": "云想·花想",
+      "composer": "王丹红",
+      "collections": [],
+      "posted": null,
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV17tCKYcEKW/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1oTt7euEfi",
+      "title": "〖曲谱同步〗姜莹《敦煌》民乐五重奏（2009）",
+      "url": "https://www.bilibili.com/video/BV1oTt7euEfi/",
+      "kind": "室内乐",
+      "work": "敦煌",
+      "composer": "姜莹",
+      "collections": [
+        "chamber"
+      ],
+      "posted": "2024-09-18",
+      "versionNote": "2009 原曲非移调版本，后续版本又名敦煌新语；另有民族管弦乐改编丝绸之路，不能混同。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1oTt7euEfi/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1ZzjJzLEQA",
+      "title": "〖曲谱同步/电声乐器〗彭修文《冬之雪》民族管弦乐套曲《四季》之四(1980第一稿)；中国广播民族乐团 演奏",
+      "url": "https://www.bilibili.com/video/BV1ZzjJzLEQA/",
+      "kind": "民族管弦乐",
+      "work": "四季：冬之雪",
+      "composer": "彭修文",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": null,
+      "versionNote": "1980 第一稿，含电声乐器；四季套曲第四首，非整套。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1ZzjJzLEQA/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV1p1YkztErb",
+      "title": "〖曲谱同步〗彭修文改编《彩云追月》中国广播民族乐团 演奏(1996第二稿)",
+      "url": "https://www.bilibili.com/video/BV1p1YkztErb/",
+      "kind": "民族管弦乐",
+      "work": "彩云追月",
+      "composer": "彭修文改编",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": null,
+      "versionNote": "1996 第二稿。",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1p1YkztErb/",
+      "verification": "first-party-search-index"
+    },
+    {
+      "id": "BV15c7WzQEQf",
+      "title": "〖曲谱同步〗彭修文《流水操》民族管弦乐(1979)；彭修文指挥中国广播民族乐团",
+      "url": "https://www.bilibili.com/video/BV15c7WzQEQf/",
+      "kind": "民族管弦乐",
+      "work": "流水操",
+      "composer": "彭修文",
+      "collections": [
+        "peng-xiuwen"
+      ],
+      "posted": "2025-06-09",
+      "versionNote": "",
+      "sourceType": "曲谱同步视频",
+      "scoreFileAvailable": false,
+      "license": "未见可再分发谱件授权",
+      "evidenceUrl": "https://www.bilibili.com/video/BV15c7WzQEQf/",
+      "verification": "first-party-search-index"
+    }
+  ],
+  "notes": [
+    "本清单是 107 条独立 BV 入口，非作者全部投稿总数，也不宣称曲谱内容经过逐页校对。",
+    "verification=first-party-page 表示正文可打开；first-party-search-index 表示一手站点公开搜索索引；first-party-related-video-link 表示可打开的一手视频页中有作者名、标题和明确视频链接，但目标页部分受 412 限制。",
+    "全部默认仅外链原作者视频，scoreFileAvailable=false 表示本次没有取得对应可分发谱件，不能据此断言作者完全未提供文件。",
+    "主页在网页工具返回 412，部分目标页同样返回 412；没有使用替代域名、代理或绕过措施。",
+    "作者合集数量是不同抓取日期的页面快照，不能相加充当已核实视频数；当前主页数字交由主会话正常浏览器核验。",
+    "公开可看、已有出版、可免费再分发与公有领域是四种不同状态。此清单不据公开同步视频推定后两者。",
+    "仅保存短书目事实和作者版本说明，没有复制视频、谱面截图或完整介绍。"
+  ],
+  "pending": [
+    {
+      "work": "太阳颂",
+      "composer": "王丹红",
+      "title": "〖曲谱同步〗王丹红《太阳颂》民族管弦乐；彭家鹏指挥苏州民族管弦乐团",
+      "posted": "2024-11-30",
+      "duration": "31:13",
+      "evidenceUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%8E%A6%E9%97%A8%E7%88%B1%E4%B9%90%E4%B9%90%E5%9B%A2",
+      "reason": "一手搜索索引确认作者与标题，但未取得准确 BV，不作为详情直达发布。"
+    },
+    {
+      "work": "幻想曲：秦·兵马俑",
+      "composer": "彭修文",
+      "title": "〖曲谱同步〗彭修文《幻想曲：秦·兵马俑》民族管弦乐(1984)；彭修文指挥中国广播民族乐团",
+      "posted": "2025-02-18",
+      "duration": "22:09",
+      "evidenceUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E9%A6%99%E6%B8%AF%E4%B8%AD%E4%B9%90%E5%9B%A2",
+      "reason": "一手搜索索引确认作者与标题，但未取得准确 BV。"
+    },
+    {
+      "work": "丰年祭",
+      "composer": "关乃忠",
+      "title": "〖曲谱同步〗关乃忠《丰年祭》民族管弦乐(1980)；陈澄雄指挥新竹青年国乐团",
+      "posted": "2024-12-19",
+      "duration": "07:30",
+      "evidenceUrl": "https://search.bilibili.com/all?keyword=%E8%B1%90%E5%B9%B4%E7%A5%AD%2F",
+      "reason": "一手搜索索引确认作者与标题，但未取得准确 BV。"
+    },
+    {
+      "work": "滇西土风三首：祭祀-火把-烈酒",
+      "composer": "郭文景",
+      "title": "〖曲谱同步〗郭文景《滇西土风三首 Ⅲ祭祀-火把-烈酒》民族管弦乐，香港中乐团演奏",
+      "posted": "2024-04-07",
+      "duration": "07:59",
+      "evidenceUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E9%A6%99%E6%B8%AF%E4%B8%AD%E4%B9%90%E5%9B%A2",
+      "reason": "第三首独立曲目，一手搜索索引确认作者与标题但未取得准确 BV。"
+    },
+    {
+      "work": "云南印象",
+      "composer": "阮昆申",
+      "title": "〖曲谱同步〗阮昆申《云南印象》二胡与民族管弦乐队(2015)；黄晓晴演奏、金野指挥北京民族乐团",
+      "posted": "2024-12-23",
+      "duration": "12:10",
+      "evidenceUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%8C%97%E4%BA%AC%E6%B0%91%E6%97%8F%E4%B9%90%E5%9B%A2%2F",
+      "reason": "一手搜索索引确认作者与标题，但未取得准确 BV。"
+    },
+    {
+      "work": "四季：春之晨",
+      "composer": "彭修文",
+      "title": "〖曲谱同步〗彭修文《春之晨》民族管弦乐套曲《四季》之一(1981)；中国广播民族乐团 演奏",
+      "posted": "2025-06-04",
+      "duration": "04:20",
+      "evidenceUrl": "https://search.bilibili.com/zh-Hans/all?keyword=%E4%B8%AD%E5%9B%BD%E5%B9%BF%E6%92%AD%E6%B0%91%E6%97%8F%E4%B9%90%E5%9B%A2",
+      "reason": "一手搜索索引确认作者与标题，但未取得准确 BV。"
+    },
+    {
+      "work": "拉萨行",
+      "composer": "关乃忠",
+      "duration": "26:46",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1tmSeYkEsf/",
+      "reason": "作者合集可见该条目，但没有可提取的单条链接，未直接核实四乐章范围。"
+    },
+    {
+      "work": "滇西土风三首：阿佤山",
+      "composer": "郭文景",
+      "duration": "09:58",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1tmSeYkEsf/",
+      "reason": "作者合集可见第一首，但没有可提取的单条链接。"
+    },
+    {
+      "work": "滇西土风三首：基诺舞",
+      "composer": "郭文景",
+      "duration": "09:39",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1tmSeYkEsf/",
+      "reason": "作者合集可见第二首，但没有可提取的单条链接。"
+    },
+    {
+      "work": "飞天",
+      "composer": "徐景新、陈大伟",
+      "duration": "12:10",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1tmSeYkEsf/",
+      "reason": "作者合集标1982年版，但没有可提取的单条链接。"
+    },
+    {
+      "work": "四季：秋之歌",
+      "composer": "彭修文",
+      "duration": "05:56",
+      "evidenceUrl": "https://www.bilibili.com/video/BV1eGcqeWE66/",
+      "reason": "彭修文作品合集标1979年版，但没有可提取的单条链接。"
+    }
+  ]
+}
