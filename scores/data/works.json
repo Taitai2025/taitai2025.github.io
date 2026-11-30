@@ -1,5 +1,51 @@
 [
   {
+    "title": "青青思念",
+    "version": "2026-11-30 简谱修订版",
+    "slug": "qingqing-sinian",
+    "note": "全曲为连续单乐章133小节。保留羽状符梁、竖琴自由滑奏与音束扫奏；括号休止为编辑补记。打击乐5第124小节“弹奏／哼唱”等原谱异文详见编订说明。",
+    "combined": [
+      {
+        "label": "整曲合订本",
+        "bytes": 10064807,
+        "pages": 450,
+        "sha256": "e494127e296a6c390070343ce7fb495312310bae7a6fa0fa7c70c6992d1c0f45",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1/qingqing-sinian-combined.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP · 第 1 包",
+        "bytes": 22538588,
+        "count": 108,
+        "sha256": "7b72efc4281f207e785096a993f55520c37617e037d71f31f35eea00a66f82c5",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1/qingqing-sinian-parts-01.zip"
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "李博禅",
+    "ensemble": "大型民族管弦乐",
+    "tags": [
+      "青青思念简谱分谱",
+      "青青右玉（总谱内题）",
+      "民族管弦乐音画",
+      "27声部",
+      "音束",
+      "大军镲"
+    ],
+    "summary": "27个声部，固定调与首调各有带、不带主旋律提示两个版本，共108份独立分谱；合订本含全套索引和书签。",
+    "quality": "独立分谱、合订本页数及口令保护已核验",
+    "contentReview": "三轮独立内容与版面审查及修订；8,349个音头与总谱交叉核对。原谱异文与编辑补记保留在谱内说明。",
+    "rights": "负责人委托翻谱并授权在本站发布",
+    "rightsBasis": "2026-11-30 本次委托明确要求发布本制谱版本并沿用网站既有PDF口令。",
+    "movements": [
+      "整曲（单乐章，133小节）"
+    ],
+    "partCount": 108,
+    "priority": 0
+  },
+  {
     "title": "秦兵马俑",
     "version": "2026-11-27 紧凑终版",
     "slug": "qin-bingmayong",
