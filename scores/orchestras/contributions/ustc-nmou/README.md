@@ -1,6 +1,6 @@
 # 中国科学技术大学学生民族乐团 · 资料目录（自主维护暂停）
 
-当前由站主集中征集、核对并发布资料，`orchestra/ustc-nmou` 自主维护分支已暂停并归档。请按[现行资料征集说明](../../contribution-guide.md)联系站主，或用[乐团资料工作台](https://taitai2025.github.io/scores/orchestras/workbench/?orchestra=ustc-nmou)整理投稿文件；目前无需创建分支或提交 PR。
+当前由站主集中征集、核对并发布资料，`orchestra/ustc-nmou` 自主维护分支已暂停并归档。请按[现行资料征集说明](../../contribution-guide.md)联系站主，或用[乐团资料工作台](https://taitai2025.github.io/scores/orchestras/workbench/?orchestra=ustc-nmou)整理投稿文件。目前无需创建分支或提交 PR。
 
 ## 保留的技术参考
 

@@ -1,6 +1,6 @@
 # 西北工业大学大学生艺术团民乐队 · 资料目录（自主维护暂停）
 
-当前由站主集中征集、核对并发布资料，`orchestra/npu-folk-orchestra` 自主维护分支已暂停并归档。请按[现行资料征集说明](../../contribution-guide.md)联系站主，或用[乐团资料工作台](https://taitai2025.github.io/scores/orchestras/workbench/?orchestra=npu-folk-orchestra)整理投稿文件；目前无需创建分支或提交 PR。
+当前由站主集中征集、核对并发布资料，`orchestra/npu-folk-orchestra` 自主维护分支已暂停并归档。请按[现行资料征集说明](../../contribution-guide.md)联系站主，或用[乐团资料工作台](https://taitai2025.github.io/scores/orchestras/workbench/?orchestra=npu-folk-orchestra)整理投稿文件。目前无需创建分支或提交 PR。
 
 ## 保留的技术参考
 
