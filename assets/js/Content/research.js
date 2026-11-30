@@ -1383,6 +1383,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 7,
       "archive": true
+    },
+    {
+      "id": "bb-terminal-spectral-moments",
+      "zh": "延迟 BB 前缀的多阶末端谱矩重放",
+      "en": "Exact replay of multiple terminal spectral moments in delayed BB",
+      "groupZh": "谱梯度与周期切换",
+      "groupEn": "Spectral gradients and periodic switching",
+      "related": [
+        "bb-terminal-replay-dimension",
+        "bb-moving-spectrum-dimension",
+        "bb-fixed-spectrum-replay"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 6,
+      "archive": true
     }
   ],
   "papers": [

@@ -101,3 +101,4 @@
 - [固定谱点上的延迟 BB 前缀重放](./bb-fixed-spectrum-replay/)
 - [可移动谱上延迟 BB 前缀的维数判据](./bb-moving-spectrum-dimension/)
 - [延迟 BB 前缀的末端量与最小谱维数](./bb-terminal-replay-dimension/)
+- [延迟 BB 前缀的多阶末端谱矩重放](./bb-terminal-spectral-moments/)
