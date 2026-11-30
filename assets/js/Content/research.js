@@ -1288,6 +1288,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 5,
       "archive": true
+    },
+    {
+      "id": "rejected-trial-curvature",
+      "zh": "拒绝试探值的曲率信息与首停反例",
+      "en": "Curvature from rejected trial values and a first-hitting counterexample",
+      "groupZh": "曲率信息与步长",
+      "groupEn": "Curvature information and stepsizes",
+      "related": [
+        "terminal-half-firsthit-cost",
+        "midpoint-jet-recovery",
+        "trial-firsthit"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 6,
+      "archive": true
     }
   ],
   "papers": [
