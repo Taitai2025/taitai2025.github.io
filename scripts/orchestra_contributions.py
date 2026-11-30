@@ -313,7 +313,8 @@ def detail_section(record, *, include_summary=True):
     return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{official}{edit}'+('<h2>本团演出与节目</h2>'+campus+events if events else '')+'</section>'
 
 def build(api,records=None,known_slugs=()):
-    records=publication_records(records=records);ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
+    records=publication_records() if records is None else records
+    ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
     for slug,record in ready.items():
         if slug not in known_slugs:
             p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record,include_summary=False),active='/scores/orchestras/',styles=(asset_url(),))
