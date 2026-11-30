@@ -188,6 +188,12 @@
       "name": "重庆大剧院场次 · 秀动售票页",
       "url": "https://www.showstart.com/event/316547",
       "mode": "manual"
+    },
+    {
+      "id": "chengdu-orchestra-lesheng-2026",
+      "name": "猫眼演出 · 成都民族乐团场次",
+      "url": "https://www.douban.com/event/38197314/",
+      "mode": "manual"
     }
   ]
 }

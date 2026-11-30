@@ -122,7 +122,8 @@ def safe_url(value, label, *, external=False):
         require(parts.scheme == 'https' and bool(parts.netloc), f'{label}: expected HTTPS source URL')
     elif parts.scheme == 'webcal':
         require(parts.netloc == urlsplit(ORIGIN).netloc and not parts.query and not parts.fragment
-                and re.fullmatch(r'/scores/campus-events/(?:calendar|ics/[a-z0-9]+(?:-[a-z0-9]+)*)\.ics', parts.path),
+                and (parts.path == '/scores/events/calendar.ics' or
+                     re.fullmatch(r'/scores/campus-events/(?:calendar|ics/[a-z0-9]+(?:-[a-z0-9]+)*)\.ics', parts.path)),
                 f'{label}: unsupported calendar subscription URL')
     elif parts.scheme:
         require(parts.scheme in {'https', 'mailto', 'tel', 'data'}, f'{label}: unsupported URL scheme')
