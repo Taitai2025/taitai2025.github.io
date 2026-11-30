@@ -241,7 +241,8 @@ def emit(api, route, title, description, body, schema, photo):
     path = api.REPO / route.strip('/') / 'index.html'
     head = f'<link rel="stylesheet" href="{STYLE}?v={style_version}">'
     if photo:
-        head += f'<meta property="og:image" content="{e(api.BASE + photo["src"])}"><meta property="og:image:alt" content="{e(photo["alt"])}"><meta property="og:image:width" content="{photo["width"]}"><meta property="og:image:height" content="{photo["height"]}"><meta name="twitter:card" content="summary_large_image">'
+        photo_url = api.BASE + photo['src'] if photo['src'].startswith('/') else photo['src']
+        head += f'<meta property="og:image" content="{e(photo_url)}"><meta property="og:image:alt" content="{e(photo["alt"])}"><meta property="og:image:width" content="{photo["width"]}"><meta property="og:image:height" content="{photo["height"]}"><meta name="twitter:card" content="summary_large_image">'
     else:
         head += '<meta name="twitter:card" content="summary">'
     if route.startswith(DIRECTORY + 'ustc-nmou/'):
@@ -279,24 +280,29 @@ def name_search_values(names):
 
 
 def contribution_cover(record):
-    return next((item for item in record['media'] if item['id']==record['profile'].get('coverMediaId')), None)
+    return next((item for item in record['media'] if item['id'] == record['profile'].get('coverMediaId')), None)
+
+
+def contribution_short_name(profile):
+    return next(iter(profile.get('aliases', [])), profile['name'])
+
+
+def contribution_photo(slug, record, media):
+    if not media or media['kind'] != 'photo' or not media['publicDisplayApproved'] or not all(media.get(k) for k in ('width', 'height')):
+        return None
+    event = next((event for event in record['events'] if event['id'] in media['eventIds']), None)
+    return {'src': orchestra_contributions.media_url(slug, media), 'caption': media['caption'],
+            'alt': media['caption'], 'width': media['width'], 'height': media['height'],
+            'fit': 'contain', 'sourceUrl': media['sourceUrl'],
+            'dateLabel': event['dateLabel'] if event else ''}
 
 
 def ensemble_photographs(entries, additions, photo_key):
     selections = [(item, item[photo_key]) for item in entries]
     for slug, record in additions.items():
-        cover = contribution_cover(record)
-        if not cover or not cover.get('width') or not cover.get('height'):
-            continue
-        profile = record['profile']
-        event = next((event for event in record['events'] if event['id'] in cover['eventIds']), None)
-        short_name = next(iter(profile.get('aliases', [])), profile['name'])
-        selections.append((
-            {'slug': slug, 'shortName': short_name},
-            {'src': orchestra_contributions.media_url(slug, cover), 'caption': cover['caption'], 'alt': cover['caption'],
-             'width': cover['width'], 'height': cover['height'], 'fit': 'contain',
-             'sourceUrl': cover['sourceUrl'], 'dateLabel': event['dateLabel'] if event else ''},
-        ))
+        photo = contribution_photo(slug, record, contribution_cover(record))
+        if photo:
+            selections.append(({'slug': slug, 'shortName': contribution_short_name(record['profile'])}, photo))
     return selections
 
 
@@ -306,6 +312,7 @@ def contribution_card(slug, record, country_codes, number):
     search = ' '.join([profile[key] for key in ('name','university','country','city')] + profile.get('aliases',[]))
     country = country_codes.get(profile['country'],profile['country'])
     cover = contribution_cover(record)
+    short_name = contribution_short_name(profile)
     image, credit = '', ''
     variant = ' orchestra-directory-card-text'
     if cover:
@@ -313,14 +320,14 @@ def contribution_card(slug, record, country_codes, number):
         dimensions = ''
         if all(type(cover.get(key)) is int and 0<cover[key]<=10000 for key in ('width','height')):
             dimensions = f' width="{cover["width"]}" height="{cover["height"]}"'
-        image = f'<a href="{route}" class="orchestra-card-image"><img src="{e(src)}" alt="{e(cover["caption"])}"{dimensions} loading="lazy" decoding="async"></a>'
+        image = f'<a href="{route}" class="orchestra-card-image" aria-label="走进{e(profile["name"])}"><img src="{e(src)}" alt="{e(cover["caption"])}"{dimensions} loading="lazy" decoding="async"><span class="orchestra-image-label">{e(short_name)} <span aria-hidden="true">↗</span></span></a>'
         credit = f'<p class="orchestra-card-fact">照片 {link(cover["sourceUrl"],cover["credit"])}</p>'
         variant = ''
     names = name_search_values([profile['name'], profile['university'], *profile.get('aliases', [])])
     return f'''<article class="orchestra-directory-card{variant}" data-showcase-entry data-search="{e(search)}" data-exact-names="{names}" data-country="{e(country)}">
         {image}<div class="orchestra-card-copy">{card_top(number, profile['country'], profile['city'])}
         <h3>{link(route,profile['name'])}</h3><p>{e(profile['university'])}</p><p>{e(profile['summary'])}</p>{credit}
-        <a href="{route}" class="orchestra-story-link">查看本团资料<span aria-hidden="true">→</span></a></div></article>'''
+        <a href="{route}" class="orchestra-story-link">走进 {e(short_name)}<span aria-hidden="true">→</span></a></div></article>'''
 
 
 def directory_body(entries, additions=None, *, pilot=False):
@@ -507,6 +514,51 @@ def detail_body(item):
     {contribution_panel(compact=True)}</div>'''
 
 
+def emit_contribution_detail(api, slug, record):
+    profile = record['profile']
+    route = DIRECTORY + slug + '/'
+    short_name = contribution_short_name(profile)
+    name, university = profile['name'], profile['university']
+    display_name = e(name)
+    if name.startswith(university) and name != university:
+        display_name = e(university) + '<br>' + e(name[len(university):])
+    cover = contribution_cover(record)
+    candidates = [cover] + [media for media in record['media'] if media is not cover]
+    photos = [photo for media in candidates if (photo := contribution_photo(slug, record, media))]
+    hero_photo = photos[0] if photos else None
+    item = {'slug': slug, 'shortName': short_name}
+    photo_story = photo_story_html(
+        [(item, photo) for photo in photos], identifier=slug + '-hero-photographs',
+        label=short_name + ' 演出照片', extra_class='orchestra-hero-photo',
+    ) if photos else ''
+    jump_links = [('#member-contribution', '乐团介绍')]
+    if record['events']:
+        jump_links.append(('#performances', '演出与节目'))
+    jump_links.append(('#sources', '参与与来源'))
+    primary, label = jump_links[1] if record['events'] else jump_links[0]
+    nav = ''.join(link(href, title) for href, title in jump_links)
+    monogram_class = ' orchestra-monogram-long' if len(short_name) > 4 else ''
+    crumbs = [('高校乐团风采', DIRECTORY), (short_name, '')]
+    body = f"""<div class="orchestra-showcase">
+    <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs(crumbs)}
+    <div class="orchestra-detail-title"><div><p class="eyebrow">{e(profile['country'])} · {e(profile['city'])}</p><h1>{display_name}</h1></div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(short_name)}"><span>{e(short_name)}</span><p>{e(university)}</p></div></div>
+    <p class="orchestra-detail-lede">{e(profile['summary'])}</p><div class="actions"><a class="button orchestra-hero-button" href="{primary}">查看{e(label)} <span aria-hidden="true">↓</span></a>{link('#sources', '了解资料出处', 'button')}</div>
+    {photo_story}</div></section>
+    <div class="orchestra-jump"><nav class="shell" aria-label="本页章节">{nav}</nav></div>
+    {orchestra_contributions.detail_section(record, include_summary=False, standalone=True)}</div>"""
+    page = {'@type': 'WebPage', 'url': api.BASE + route, 'name': name,
+            'description': profile['summary'], 'inLanguage': 'zh-CN'}
+    if hero_photo:
+        src = hero_photo['src']
+        page['primaryImageOfPage'] = {
+            '@type': 'ImageObject', 'contentUrl': api.BASE + src if src.startswith('/') else src,
+            'caption': hero_photo['caption'],
+        }
+    schema = {'@context': 'https://schema.org',
+              '@graph': [page, breadcrumb_schema(api.BASE, [('高校乐团风采', DIRECTORY), (name, route)])]}
+    emit(api, route, name, profile['summary'], body, schema, hero_photo)
+
+
 def build_showcase(api, contributions=None):
     entries = load_data()
     pilot=bool(json.loads(DATA.read_text(encoding='utf-8')).get('pilotOnly'))
@@ -563,6 +615,8 @@ def build_showcase(api, contributions=None):
         emit(api, route, item['name'] + ' ' + item['shortName'] + ' · 乐团故事与音乐会回看', description, detail_body(item), schema, item['hero'])
         if item.get('_archive'):
             archive_routes.extend(orchestra_archive.build_event_pages(api, item, item['_archive'], emit))
+    for slug, record in additions.items():
+        emit_contribution_detail(api, slug, record)
     target = api.REPO / 'scores/orchestras/intake-template.txt'
     target.write_text(INTAKE_TEMPLATE, encoding='utf-8')
     orchestra_contributions.build(api,contributions,known_slugs=existing_slugs)

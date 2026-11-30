@@ -291,9 +291,19 @@ await check('public-source entries are discoverable and link to the original pro
       const page = surface(route,{run:false});
       try {
         assert.equal(page.q('link[rel=canonical]').href,`https://taitai2025.github.io${route}`);
-        assert.equal(page.q('#member-contribution h2').textContent,'公开资料与演出记录');
-        assert.ok(page.q('#member-contribution .contribution-sources a[href^="https://"]'));
-        for (const media of page.all('#member-contribution figure img')) {
+        assert.equal(page.q('#member-contribution h2').textContent,'乐团介绍');
+        assert.ok(page.q('#sources .contribution-sources a[href^="https://"]'));
+        assert.ok(page.q('.orchestra-jump a[href="#sources"]'));
+        const imageLink = expected.querySelector('a.orchestra-card-image');
+        const cover = imageLink?.querySelector('img');
+        if (cover) {
+          assert.equal(imageLink.getAttribute('href'),route);
+          assert.ok(imageLink.querySelector('.orchestra-image-label').textContent.trim());
+          const hero = page.q('.orchestra-detail-hero .orchestra-hero-photo img');
+          assert.equal(hero.getAttribute('src'),cover.getAttribute('src'));
+          assert.ok(hero.alt.trim());
+        }
+        for (const media of page.all('#performances figure img')) {
           assert.ok(media.alt.trim());
         }
       } finally { await page.close(); }

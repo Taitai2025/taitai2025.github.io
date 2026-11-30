@@ -299,7 +299,7 @@ def event_html(record,event):
     sources=source_html(event['sourceLinks']) if event['sourceLinks'] else ''
     return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {event_time_html(event)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_note}{sources}</article>'
 
-def detail_section(record, *, include_summary=True):
+def detail_section(record, *, include_summary=True, standalone=False):
     if not record or record['profile']['state']!='ready':return ''
     p=record['profile'];intro=''.join('<p>'+e(t)+'</p>' for t in p['intro'])
     events=''.join(event_html(record,x) for x in sorted(record['events'],key=lambda x:x['date'] or '',reverse=True))
@@ -310,14 +310,16 @@ def detail_section(record, *, include_summary=True):
     editor=f'/scores/orchestras/workbench/?orchestra={e(p["orchestraSlug"])}'
     edit=f'<p><a href="{editor}&amp;mode=profile">补充本团介绍</a> · <a href="{editor}">补充本团演出</a></p>'
     campus=f'<p><a href="{campus_events.ROUTE}?orchestra={e(p["orchestraSlug"])}#announced-campus-events">查看本团近期公告及订阅日历</a></p>' if any(event['date'] for event in record['events']) else ''
+    if standalone:
+        story = f'<section class="shell orchestra-section orchestra-contribution" id="member-contribution"><h2>乐团介绍</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}</section>'
+        performances = f'<section class="shell orchestra-section orchestra-contribution" id="performances"><h2>演出与节目</h2>{campus}{events}</section>' if events else ''
+        sources = f'<section class="shell orchestra-section orchestra-contribution" id="sources"><h2>参与与来源</h2>{source_html(p["sourceLinks"])}{official}{edit}</section>'
+        return story + performances + sources
     return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{official}{edit}'+('<h2>本团演出与节目</h2>'+campus+events if events else '')+'</section>'
 
 def build(api,records=None,known_slugs=()):
     records=publication_records() if records is None else records
     ready={s:r for s,r in records.items() if r['profile']['state']=='ready'}
-    for slug,record in ready.items():
-        if slug not in known_slugs:
-            p=record['profile'];api.output('/scores/orchestras/'+slug+'/',p['name'],p['summary'],api.hero(p['university'],p['name'],p['summary'])+detail_section(record,include_summary=False),active='/scores/orchestras/',styles=(asset_url(),))
     import orchestra_event_workbench
     editable={slug:record for slug,record in records.items() if slug in ready or slug in known_slugs}
     orchestra_event_workbench.build(api,editable)
