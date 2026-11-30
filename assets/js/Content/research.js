@@ -1304,6 +1304,22 @@ window.RESEARCH_CONTENT = {
       "releaseDate": "2026.11.30",
       "pages": 8,
       "archive": true
+    },
+    {
+      "id": "twin-gradient-firsthit",
+      "zh": "双点梯度选择可能推迟首次达标",
+      "en": "Choosing the smaller of two gradients can delay first attainment",
+      "groupZh": "步长设计与停止条件",
+      "groupEn": "Stepsize design and stopping rules",
+      "related": [
+        "terminal-half-firsthit-cost",
+        "rejected-trial-curvature",
+        "midpoint-jet-recovery"
+      ],
+      "version": "0.1",
+      "releaseDate": "2026.11.30",
+      "pages": 5,
+      "archive": true
     }
   ],
   "papers": [

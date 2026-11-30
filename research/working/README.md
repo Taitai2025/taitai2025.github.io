@@ -96,3 +96,4 @@
 - [中点梯度阈值的有限查询判定](./midpoint-stopping-information/)
 - [终止半步的首次达标与查询次数](./terminal-half-firsthit-cost/)
 - [拒绝试探值的曲率信息与首停反例](./rejected-trial-curvature/)
+- [双点梯度选择可能推迟首次达标](./twin-gradient-firsthit/)
