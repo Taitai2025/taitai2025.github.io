@@ -25155,6 +25155,656 @@
       "sha256": "40d4c77a91be2ffb94c0d7f118a39b42ef30c79c5a14c678701293e7908eafd6"
     }
   },
+  "qingqing-sinian": {
+    "001_01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 252129,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0001.pdf",
+      "sha256": "258f70ca48b58aafc81a061cc897561537dc13b1b61d299adfa98f029d18bc59"
+    },
+    "002_02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 251047,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0002.pdf",
+      "sha256": "e52841de89324dca72b3235177bbed70723547ced7699aecb410494f7a387c01"
+    },
+    "003_03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 246662,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0003.pdf",
+      "sha256": "2e434c9c651a4979c2674f1e3734d717b681f168171d50df8e79afcb4830083c"
+    },
+    "004_04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 307420,
+      "pages": 8,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0004.pdf",
+      "sha256": "00c099b8167430782b9c20332382b0250d13f7a9cb22950e0ae22840639412bd"
+    },
+    "005_05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 239751,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0005.pdf",
+      "sha256": "d1f52608d8e124afb30279c34254cb03b480d6e111a60a3e34c0ac15926fcb1f"
+    },
+    "006_06_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 245078,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0006.pdf",
+      "sha256": "06dd14affd5cd9194fad08b1b82c6e44ac632292f89d6ad11243a4c3c5560a9e"
+    },
+    "007_07_高音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 239793,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0007.pdf",
+      "sha256": "6abf172e2343034981e98098e6b4a8d2281f4ee263f8f94137216ae2416e0245"
+    },
+    "008_08_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 232086,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0008.pdf",
+      "sha256": "c10d15af042e502b59717f1d6cf508da87b04c28d1df63a4c3c4f832c64fc536"
+    },
+    "009_09_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 232306,
+      "pages": 4,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0009.pdf",
+      "sha256": "2f373a8033b839cb419059b4a23461f21eedb588463e66658ccb20efe4fc5a60"
+    },
+    "010_10_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 244625,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0010.pdf",
+      "sha256": "eec4421d672931155661a01dfcc9caa57fa9617970637b8368c41a1d56494ae4"
+    },
+    "011_11_打击乐1大军鼓_固定调_带主旋律.pdf": {
+      "bytes": 232368,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0011.pdf",
+      "sha256": "c6ede97973509368fd0d313bd9e150122c79ec8d845fc5fb51a3b2fba03f7109"
+    },
+    "012_12_打击乐2音束、大军镲_固定调_带主旋律.pdf": {
+      "bytes": 245904,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0012.pdf",
+      "sha256": "4dd6f761147b0d4ff48bc5e01a65588ad790bdf84ced99a14d13ad9a9d8e4ebe"
+    },
+    "013_13_打击乐3吊镲、管钟_固定调_带主旋律.pdf": {
+      "bytes": 233232,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0013.pdf",
+      "sha256": "358a5c237791d9d738da3dddd373101405890d0f3bb244597f6ed52dd4de2237"
+    },
+    "014_14_打击乐4大锣_固定调_带主旋律.pdf": {
+      "bytes": 230116,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0014.pdf",
+      "sha256": "3a28acb63da9e8743777c742771fda66dc7b340c1c89fb0736b098ad56991119"
+    },
+    "015_15_打击乐5钟琴、管钟_固定调_带主旋律.pdf": {
+      "bytes": 243841,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0015.pdf",
+      "sha256": "14f0495aa0acee4e1bba8af5d8d7e0ada5fb2b5d9b3ca3abc92980a4ef794da5"
+    },
+    "016_16_打击乐6颤音琴、小军鼓_固定调_带主旋律.pdf": {
+      "bytes": 243928,
+      "pages": 7,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0016.pdf",
+      "sha256": "cd352ffa5c7b8e4f184ea4606248256f08b845a713e6b0c68f1f532e92955111"
+    },
+    "017_17_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 255894,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0017.pdf",
+      "sha256": "2387d89be1f1dc0b80f8e27183ef85676282277a6f470ab6258efea1671dd187"
+    },
+    "018_18_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 250070,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0018.pdf",
+      "sha256": "afb53e2d92fe9c959d80dd3410cf146f36b25485a837c4b6fec6218439a97073"
+    },
+    "019_19_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 263014,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0019.pdf",
+      "sha256": "3c430ee75edbd50d3bca84d037f5b3dd63342d24b8a6520b9808b31b2aaa64aa"
+    },
+    "020_20_中阮_固定调_带主旋律.pdf": {
+      "bytes": 265595,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0020.pdf",
+      "sha256": "4dd508e906fa1b4bd0d38d5a571f23504820a40545422f080bf8861a4cce0f3e"
+    },
+    "021_21_大阮_固定调_带主旋律.pdf": {
+      "bytes": 254870,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0021.pdf",
+      "sha256": "d4e64020086b033cc79aec3e45e72cb239bbd44626012d64144c562b4d4aeacc"
+    },
+    "022_22_竖琴_固定调_带主旋律.pdf": {
+      "bytes": 324145,
+      "pages": 12,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0022.pdf",
+      "sha256": "e8605d2031fc7e6ed7ccdb86ed20c0ad7f41aca49ac5de77979036fa934d176b"
+    },
+    "023_23_高胡_固定调_带主旋律.pdf": {
+      "bytes": 279041,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0023.pdf",
+      "sha256": "644f34fa7b67e8090f45c654b0256484c2fdff12aec08babe194e5f5217cd730"
+    },
+    "024_24_二胡_固定调_带主旋律.pdf": {
+      "bytes": 283351,
+      "pages": 7,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0024.pdf",
+      "sha256": "fa46b8b49e128947bda879fa28d7a636a0397c169492f494419b5130b0e40ba4"
+    },
+    "025_25_中胡_固定调_带主旋律.pdf": {
+      "bytes": 257045,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0025.pdf",
+      "sha256": "cd753fdefc0a566e56621b474ff5b19de24303a09794819890af0d50a0ffa58a"
+    },
+    "026_26_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 263773,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0026.pdf",
+      "sha256": "a5d8b6aa0accc56f366f39b1bc41ced444b6432bc7ae6f19588ec810c8439dc3"
+    },
+    "027_27_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 255637,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0027.pdf",
+      "sha256": "2ab68b1c0d4478102d05b6ade063e5ab18c508c441e1771ed5bb1b9c4fe8c128"
+    },
+    "028_01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 239186,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0028.pdf",
+      "sha256": "7cc8fcdcc4242cb21f717c84d0bc98e5f80b2aa4d0514dd270e4fe21a7aede99"
+    },
+    "029_02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 246653,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0029.pdf",
+      "sha256": "5210d32e4da2d6f2206534f7ea1e00483b3d8a1e42fc811ab3a4c9021aa1ef74"
+    },
+    "030_03_新笛_首调_带主旋律.pdf": {
+      "bytes": 234055,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0030.pdf",
+      "sha256": "eee98b4b5e9211942f15dd95398983b00284f076871058d1b8b26f8d10fe13f7"
+    },
+    "031_04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 290829,
+      "pages": 8,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0031.pdf",
+      "sha256": "5a42d622f53236151b711e39bc4fb7d27fb73b2c08a404b57fb8ad005db1313c"
+    },
+    "032_05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 240188,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0032.pdf",
+      "sha256": "4e0c88a858637d21c6b29984aac00df467a647707818e4d00401c1e4a971a70e"
+    },
+    "033_06_低音笙_首调_带主旋律.pdf": {
+      "bytes": 244647,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0033.pdf",
+      "sha256": "4fc92228bc06544bd703dd5df0d6c9a3bc9c2aa9922edcc926726887bb2a5b27"
+    },
+    "034_07_高音唢呐_首调_带主旋律.pdf": {
+      "bytes": 227601,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0034.pdf",
+      "sha256": "64f13aec525be7dbb95dd38334aa1a31c23c87b261faa297aae0197df89b48dd"
+    },
+    "035_08_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 226342,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0035.pdf",
+      "sha256": "4fc3788530466e4c7f854fd4c5464c919ed57431d467a1d92192a3dc8c0a34e4"
+    },
+    "036_09_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 228062,
+      "pages": 4,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0036.pdf",
+      "sha256": "142bc4fad91667a2a2a083be4cfffee4b1b944b888a0eea057cedcc1802234b3"
+    },
+    "037_10_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 241623,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0037.pdf",
+      "sha256": "c5a8282db8affdaa570a4354133b0e2fe9577e7e9446e97240c5273b03ab7795"
+    },
+    "038_11_打击乐1大军鼓_首调_带主旋律.pdf": {
+      "bytes": 225084,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0038.pdf",
+      "sha256": "869a910c9184f33981921ebef864b6e984ada432554884e8f4052606a20fd509"
+    },
+    "039_12_打击乐2音束、大军镲_首调_带主旋律.pdf": {
+      "bytes": 239357,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0039.pdf",
+      "sha256": "3a17139575050a7acd6573301295067835c1da1470185d8b27906129a1642456"
+    },
+    "040_13_打击乐3吊镲、管钟_首调_带主旋律.pdf": {
+      "bytes": 225723,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0040.pdf",
+      "sha256": "f656824ce8de62d27087dfa5c029d3a19ac8d01951c8562f6d3067f03d1a061f"
+    },
+    "041_14_打击乐4大锣_首调_带主旋律.pdf": {
+      "bytes": 223249,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0041.pdf",
+      "sha256": "fb30f00d18d28e4ebc0da8e144964df283dc33b9d735dbbca3ddc65df3eee660"
+    },
+    "042_15_打击乐5钟琴、管钟_首调_带主旋律.pdf": {
+      "bytes": 236049,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0042.pdf",
+      "sha256": "e13f3e1836efaeaa170ac8b96e191b9d94a774f311a7c0e8872f599bdef1e195"
+    },
+    "043_16_打击乐6颤音琴、小军鼓_首调_带主旋律.pdf": {
+      "bytes": 236144,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0043.pdf",
+      "sha256": "7011b2859431f7d326ab35048cbccfb746345f5291d2be3530a20520b71f194a"
+    },
+    "044_17_柳琴_首调_带主旋律.pdf": {
+      "bytes": 241351,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0044.pdf",
+      "sha256": "a06f60a97c7ab7afd3a28f17334b72096e78286012e370ee891cddecd211ec25"
+    },
+    "045_18_琵琶_首调_带主旋律.pdf": {
+      "bytes": 238391,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0045.pdf",
+      "sha256": "7e51d67aa644594a301c017bc567a3d7d613e7ea8bc94517048ffe7bc268090d"
+    },
+    "046_19_扬琴_首调_带主旋律.pdf": {
+      "bytes": 267335,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0046.pdf",
+      "sha256": "f0d598c26a451b8e2bcaae2894b549f0c5c6fc508621fc4b005aefc72a5031a2"
+    },
+    "047_20_中阮_首调_带主旋律.pdf": {
+      "bytes": 264571,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0047.pdf",
+      "sha256": "44c69805592974b17195154c437221c9fe19ccd728a4ce58423769c8ec5b4964"
+    },
+    "048_21_大阮_首调_带主旋律.pdf": {
+      "bytes": 253607,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0048.pdf",
+      "sha256": "306542c104ccaaf320419e852dbe6e12c04fe674ed8bcef79d1d66e977280453"
+    },
+    "049_22_竖琴_首调_带主旋律.pdf": {
+      "bytes": 335567,
+      "pages": 12,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0049.pdf",
+      "sha256": "06bfc058a93c60c93eb0ea4a691d14c3527b974e9c6070b609aeb51363d4a2f1"
+    },
+    "050_23_高胡_首调_带主旋律.pdf": {
+      "bytes": 255282,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0050.pdf",
+      "sha256": "38165c7d59eb818bb67676ebb54e91299a0b42803688f732385b2a1176381ab7"
+    },
+    "051_24_二胡_首调_带主旋律.pdf": {
+      "bytes": 264327,
+      "pages": 7,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0051.pdf",
+      "sha256": "7405490ccfc61d8b53b510cac00fb2a800b2330dbeb3419f2b72f83e55f90563"
+    },
+    "052_25_中胡_首调_带主旋律.pdf": {
+      "bytes": 267431,
+      "pages": 6,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0052.pdf",
+      "sha256": "e5b15c3ee38d0f7b76c8e9b5ceb2b67638a8bbc2559762ed5b30af40439445ab"
+    },
+    "053_26_大提琴_首调_带主旋律.pdf": {
+      "bytes": 266237,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0053.pdf",
+      "sha256": "8e8e96c1e3ed1fbed7fab2866de58340e276aabae49afe6d8698d9ecc22f5266"
+    },
+    "054_27_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 254656,
+      "pages": 5,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0054.pdf",
+      "sha256": "895193973261ebd8d804041a405bc5cae73d8e0696937ad3e17978d80153636b"
+    },
+    "055_01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 190627,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0055.pdf",
+      "sha256": "b99a8162af5474b88e12a325910cffe209f07eadc3b4e4a7ba0ce68e167dda83"
+    },
+    "056_02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 184935,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0056.pdf",
+      "sha256": "135643b521c8044d4149fb7004266dac5b972470ad10e3261da301bd761c0317"
+    },
+    "057_03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 179165,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0057.pdf",
+      "sha256": "69884d42182529b7304057fb51acffbbec877f858fbc90ef1184c821ecbf0dcd"
+    },
+    "058_04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 236083,
+      "pages": 4,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0058.pdf",
+      "sha256": "da225e7b91aa79a2123f4cb15af04d889f3e8b054c383d55c6ab168ddbd20831"
+    },
+    "059_05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 170318,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0059.pdf",
+      "sha256": "2410d4e04e7fe1b93aa8b35103834b75ce20de45690c15acfd07f962f1ccb0a1"
+    },
+    "060_06_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 176029,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0060.pdf",
+      "sha256": "cdd67d06b06c919abd10211defb2831efa9070ff8de295683690ecc33282d6b1"
+    },
+    "061_07_高音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 171937,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0061.pdf",
+      "sha256": "fe67310f9e92238b21483d1573749eb58b3212e1c96733adc96efe26593fab09"
+    },
+    "062_08_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 163904,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0062.pdf",
+      "sha256": "094dbf9f10af5c6cf571a38be244dc4145c0158edf1582e291c1d8a59b070e48"
+    },
+    "063_09_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 145566,
+      "pages": 1,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0063.pdf",
+      "sha256": "29434ee891cf32a9585d5f7cef465a2e2f1e317eb83d9645dab39f927592652e"
+    },
+    "064_10_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 153707,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0064.pdf",
+      "sha256": "2c6b33a4c3f5d258fd91f187ed1b0f5bbc53b4a890b6a2b089d8c4785e7ecfbf"
+    },
+    "065_11_打击乐1大军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 139631,
+      "pages": 1,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0065.pdf",
+      "sha256": "5fb0a5e85d2dcdc90c1908b262489e7c9dd18399b2411c2f294861db84ad93c1"
+    },
+    "066_12_打击乐2音束、大军镲_固定调_不带主旋律.pdf": {
+      "bytes": 135487,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0066.pdf",
+      "sha256": "06a5590d86f0a3cd292b97dfb03c129f90d2695f63f650457f5a85a398e9823b"
+    },
+    "067_13_打击乐3吊镲、管钟_固定调_不带主旋律.pdf": {
+      "bytes": 142888,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0067.pdf",
+      "sha256": "deaa95133a4173b5240542053c58d54914629262ca0ada593813eb45a42ecfe9"
+    },
+    "068_14_打击乐4大锣_固定调_不带主旋律.pdf": {
+      "bytes": 119817,
+      "pages": 1,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0068.pdf",
+      "sha256": "3caa94aae471cf4678f3258ed3c7b9b9d9ecd2bdf6c39b4ee5a6e8c7d6da89a6"
+    },
+    "069_15_打击乐5钟琴、管钟_固定调_不带主旋律.pdf": {
+      "bytes": 176173,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0069.pdf",
+      "sha256": "823d462b65c752ff1a9db009071ae9de1117eed79777700f616a1eb699056402"
+    },
+    "070_16_打击乐6颤音琴、小军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 150377,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0070.pdf",
+      "sha256": "daac157889ce8425f422ffe7070969bf1dc8349b5f17f0da1286472f6acd4821"
+    },
+    "071_17_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 187985,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0071.pdf",
+      "sha256": "31fc476307edcac6e47bebd6115b4093ed0d6ea3d2ff79afa6d7c3874067d750"
+    },
+    "072_18_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 181788,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0072.pdf",
+      "sha256": "838b62bb89bc5585a877483b9c1c09184820d85720c604edc88a029b0ec9a13d"
+    },
+    "073_19_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 193553,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0073.pdf",
+      "sha256": "6ae9e393b4be418d572bb4b61b6b9044d0ff052bcf773c18682ae2447f7702cd"
+    },
+    "074_20_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 198657,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0074.pdf",
+      "sha256": "2ce7ff79139c353721753af00e7dadd6291b2075e21f3df85ec9ec034ad64194"
+    },
+    "075_21_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 187947,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0075.pdf",
+      "sha256": "37662a9a5dec2f7d00db67f6819ae8f9f68c4958ab1e1791f62cc053281d890b"
+    },
+    "076_22_竖琴_固定调_不带主旋律.pdf": {
+      "bytes": 254612,
+      "pages": 7,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0076.pdf",
+      "sha256": "ac4c5731c3e5205a4c1f92b0ed13de62a960f2519fcf9559352302371c360729"
+    },
+    "077_23_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 213040,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0077.pdf",
+      "sha256": "a419dcebcbdbd021a93a8bb539fdcb95276617eb6354c6eb1025a2cd8a810c2e"
+    },
+    "078_24_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 218551,
+      "pages": 4,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0078.pdf",
+      "sha256": "14ed167db484f70a8187d40c9e7ac66022136c0f6ebebe6407a4024293ca91ae"
+    },
+    "079_25_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 189969,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0079.pdf",
+      "sha256": "00556bfdd598308d648305151cdca06ef913b4ee1caaa1ef0c5ab732ecd43a35"
+    },
+    "080_26_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 197970,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0080.pdf",
+      "sha256": "e3f0ed6e13f036a33da5e547238cccd4f283e6b3e0b9fdb83405c133b9ba47c9"
+    },
+    "081_27_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 190515,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0081.pdf",
+      "sha256": "c7df5c0b1c29ec134bdf1995613f44bde48e7317fc4fd0180969f3ba515182e4"
+    },
+    "082_01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 189074,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0082.pdf",
+      "sha256": "c757e9d0fba813c6ef2d29e6b93d2965ab1a76e1a36ce0ff9f2dd31c924f3a98"
+    },
+    "083_02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 191619,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0083.pdf",
+      "sha256": "3f6e44b16a8e9d66f3dedbc8aefc6354de7583a15e22cc059b4b32f691faac64"
+    },
+    "084_03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 177592,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0084.pdf",
+      "sha256": "4ddb9df836506152390dcd7b53ceeefddc79e84ef8438a57fd3737f35e213b89"
+    },
+    "085_04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 230446,
+      "pages": 4,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0085.pdf",
+      "sha256": "71065beeaeb65300ad617b93ec12ed6c4847ed5d238d1d09ee1b423483a4ae4b"
+    },
+    "086_05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 180911,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0086.pdf",
+      "sha256": "7a45284f952ddf30aa83ec5795d5fc93412f173c921a9184f68c84bad1533f06"
+    },
+    "087_06_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 187080,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0087.pdf",
+      "sha256": "51a50228e96a8a3d010887b9128cfb7349232f086798ef1eb5c01a8c5e6be63e"
+    },
+    "088_07_高音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 170636,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0088.pdf",
+      "sha256": "cd06ebd78c88a1c956b54f36eee9e4d1249d4574e9ad1e545ce3066d230c2025"
+    },
+    "089_08_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 168908,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0089.pdf",
+      "sha256": "a072236d34ad27546869ef28f74b58b19601f237d90c0e2693411ea0e95019d8"
+    },
+    "090_09_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 151625,
+      "pages": 1,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0090.pdf",
+      "sha256": "521e200d4c99c1c1ae00d88dc08b4876e4a194022d778bb24712ed3b4bb1802c"
+    },
+    "091_10_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 182775,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0091.pdf",
+      "sha256": "8937ced2fd843d91babc28e693691b83bafe1c4fe401fab7da15d1ef815cb383"
+    },
+    "092_11_打击乐1大军鼓_首调_不带主旋律.pdf": {
+      "bytes": 143961,
+      "pages": 1,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0092.pdf",
+      "sha256": "f4e7351ea4df4ae9736b66fb2eed7748087083278b46423fc3f275058d498f0d"
+    },
+    "093_12_打击乐2音束、大军镲_首调_不带主旋律.pdf": {
+      "bytes": 140142,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0093.pdf",
+      "sha256": "03c3430ab1c0e35454d43800d5bfb3662cdfd9cef317aba5ccf342d043999b9c"
+    },
+    "094_13_打击乐3吊镲、管钟_首调_不带主旋律.pdf": {
+      "bytes": 146882,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0094.pdf",
+      "sha256": "edcedbac51a68ea679a582edee13f2eb86eb389890f7d1576f8afffa34e7ae27"
+    },
+    "095_14_打击乐4大锣_首调_不带主旋律.pdf": {
+      "bytes": 125111,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0095.pdf",
+      "sha256": "1194a2cb2d9982d814a75c3cfe985f129977552c58330db1966bbb4df7aa7751"
+    },
+    "096_15_打击乐5钟琴、管钟_首调_不带主旋律.pdf": {
+      "bytes": 179239,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0096.pdf",
+      "sha256": "8edabf8dba634bcf91e0b918a0479036bf567750e0164bf66f55f776318a589b"
+    },
+    "097_16_打击乐6颤音琴、小军鼓_首调_不带主旋律.pdf": {
+      "bytes": 176111,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0097.pdf",
+      "sha256": "9c19ace0c0173c39ed3b7f2c0bde2c75a45dc4b11633f6b855b672837ada42da"
+    },
+    "098_17_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 183479,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0098.pdf",
+      "sha256": "9e7bfd1d5e6133f13ca6405d08b8341874932989c9771f4fede8bf8fe41e6eab"
+    },
+    "099_18_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 181094,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0099.pdf",
+      "sha256": "da9d6781590ae84411ebb7c3fd807be09604a6d9715dcef8f2a453d0d4552b17"
+    },
+    "100_19_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 209292,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0100.pdf",
+      "sha256": "bbd3e86a9efcb0c43333a0a8c6347e40b05fae0ae96c9d24341619845bc74f0e"
+    },
+    "101_20_中阮_首调_不带主旋律.pdf": {
+      "bytes": 208348,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0101.pdf",
+      "sha256": "fd117fcc73b18366dc4df023753dac0020feedafebf1469c8d6cee6d5708a581"
+    },
+    "102_21_大阮_首调_不带主旋律.pdf": {
+      "bytes": 196823,
+      "pages": 2,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0102.pdf",
+      "sha256": "e56a0738b0a9aee2edccfd2451759139858c669672af027f5f5a0933e865d70a"
+    },
+    "103_22_竖琴_首调_不带主旋律.pdf": {
+      "bytes": 277465,
+      "pages": 8,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0103.pdf",
+      "sha256": "f21ef224d49c517d82cb5ec8c99bc374104fe074c3b45d491c1430044e52d519"
+    },
+    "104_23_高胡_首调_不带主旋律.pdf": {
+      "bytes": 200124,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0104.pdf",
+      "sha256": "65a58b2361845feaabc0b7d413cf738b30934c8137ac793d940a033b227973a5"
+    },
+    "105_24_二胡_首调_不带主旋律.pdf": {
+      "bytes": 210642,
+      "pages": 4,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0105.pdf",
+      "sha256": "8761f676a476e5fe8ad019d5f512f718e5f584f44e5a714a1d7374b928b49a32"
+    },
+    "106_25_中胡_首调_不带主旋律.pdf": {
+      "bytes": 212076,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0106.pdf",
+      "sha256": "6974ce8fc11fcaa487aae68fee5dd4dc9bde6300b64b5c447dadbc1f35043fb2"
+    },
+    "107_26_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 211645,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0107.pdf",
+      "sha256": "f872bd017b52394ecbab87561f685eff4cda3b852785e9883ce61997fa16dcec"
+    },
+    "108_27_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 200090,
+      "pages": 3,
+      "path": "parts/qingqing-sinian/minyue-jianpu-gb2025-qingqing-sinian-20261130-v1-7b72efc4281f207e/0108.pdf",
+      "sha256": "1f23f02c899c92309cc4a471b03afd4d34d5d6acefca9f7fe8b36f5bf6842634"
+    }
+  },
   "ruoxuelinzhi": {
     "001_01_梆笛_固定调_带主旋律.pdf": {
       "bytes": 361988,
