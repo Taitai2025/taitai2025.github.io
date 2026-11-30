@@ -10,6 +10,7 @@ from pathlib import Path
 ROUTE='/scores/arrangements/licensed/'
 WORK=ROUTE+'dream-space/'
 MARCH=ROUTE+'triumphal-march/'
+SUMMER=ROUTE+'summer-holiday/'
 ROOT=Path(__file__).resolve().parent.parent
 MODE_ORDER=('fixed-guide','movable-guide','fixed','movable')
 PARTS=('大笛','中胡','大提琴','低音提琴')
@@ -58,34 +59,61 @@ def march_card(api, scope=ACCESS):
     return api.card('凯旋曲',desc,MARCH,badges=('CC BY-NC 4.0',),meta='独奏 · 2 份独立简谱',attrs=attrs)
 
 
-def build_march(api):
-    edition=json.loads((ROOT/MARCH.lstrip('/')/'edition.json').read_text(encoding='utf-8'))
-    if edition['license']!='https://creativecommons.org/licenses/by-nc/4.0/' or edition['measures']!=63:
-        raise ValueError('Invalid source metadata for Triumphal March')
-    if [row['path'] for row in edition['scores']]!=['parts/fixed.pdf','parts/movable.pdf']:
-        raise ValueError('Triumphal March requires its fixed and movable editions in order')
-    verified_file(MARCH+'triumphal-march-book.pdf',edition['book_sha256'],'pdf')
-    verified_file(MARCH+'triumphal-march-jianpu.zip',edition['zip_sha256'],'zip')
+def summer_card(api, scope=ACCESS):
+    desc='麥文泰作曲。保留原和弦与反复导航，可选附和弦或旋律单行。'
+    attrs=api.filter_attr('暑假 暑夏 麥文泰 麦文泰 Mun-Thye Mak 旋律 和弦 非商业 简谱',scope,
+                          title='暑假',formats=('固定调简谱','首调简谱'))
+    return api.card('暑假',desc,SUMMER,badges=('CC BY-NC 4.0',),meta='旋律谱 · 4 份独立简谱',attrs=attrs)
 
-    intro='麥文泰（Mun-Thye Mak）作曲，作品号 17/09-18。全曲 63 小节，提供固定调和首调两种简谱。'
-    book=api.anchor(MARCH+'triumphal-march-book.pdf',f'打开合订 PDF · {edition["book_pages"]} 页','button primary')
-    zipped=api.anchor(MARCH+'triumphal-march-jianpu.zip','下载独立谱与合订 ZIP','button')
+
+def single_voice_downloads(api,route,measures,modes):
+    slug=route.strip('/').split('/')[-1]
+    edition=json.loads((ROOT/route.lstrip('/')/'edition.json').read_text(encoding='utf-8'))
+    if edition['license']!='https://creativecommons.org/licenses/by-nc/4.0/' or edition['measures']!=measures:
+        raise ValueError(f'Invalid source metadata for {slug}')
+    if [row['path'] for row in edition['scores']]!=[f'parts/{mode}.pdf' for mode in modes]:
+        raise ValueError(f'Score editions are incomplete or out of order for {slug}')
+    verified_file(route+slug+'-book.pdf',edition['book_sha256'],'pdf')
+    verified_file(route+slug+'-jianpu.zip',edition['zip_sha256'],'zip')
+    book=api.anchor(route+slug+'-book.pdf',f'打开合订 PDF · {edition["book_pages"]} 页','button primary')
+    zipped=api.anchor(route+slug+'-jianpu.zip','下载独立谱与合订 ZIP','button')
     source=api.anchor(edition['original_score'],'查看作曲者原谱','button')
-    detail=api.hero('非商业授权独奏','凯旋曲',intro,'<div class="hero-actions">'+book+zipped+source+'</div>')
+    actions='<div class="hero-actions">'+book+zipped+source+'</div>'
     scores=[]
     for row in edition['scores']:
-        verified_file(MARCH+row['path'],row['sha256'],'pdf')
+        verified_file(route+row['path'],row['sha256'],'pdf')
         pages=row['pages']
         side='左' if row['first_page_side']=='left' else '右'
-        scores.append(f'<li>{api.anchor(MARCH+row["path"],row["label"])} <small>{pages} 页 · {side}页起</small></li>')
-    detail+=api.block('全曲简谱','<ul data-march-parts>'+''.join(scores)+'</ul><p>首调版从 1=G 开始，第 34 小节换为 1=C。按提示左开印刷，两页可并排。</p>')
-    terms='原作 © 2017–2026 Mun-Thye Mak。国乐同台将五线谱转写为简谱，按署名—非商业性使用 4.0 国际许可提供。转载或改编时请保留原作署名、许可与改动说明。'
+        scores.append(f'<li>{api.anchor(route+row["path"],row["label"])} <small>{pages} 页 · {side}页起</small></li>')
+    return edition,actions,''.join(scores)
+
+
+def single_voice_rights(api,route,edition,terms):
     catalogue=api.anchor(edition['source_page'],'作曲者曲目目录')
     license_url=api.anchor(edition['license'],'CC BY-NC 4.0 许可原文')
-    printable=api.anchor(MARCH+'README.md','署名与印用说明')
-    evidence=api.anchor(MARCH+'edition.json','文件校验及音符统计')
-    detail+=api.block('原谱与使用许可',f'<p>{terms}</p><p class="actions">{catalogue}{license_url}{printable}{evidence}</p>')
+    printable=api.anchor(route+'README.md','署名与印用说明')
+    evidence=api.anchor(route+'edition.json','文件校验及音符统计')
+    return api.block('原谱与使用许可',f'<p>{terms}</p><p class="actions">{catalogue}{license_url}{printable}{evidence}</p>')
+
+
+def build_march(api):
+    edition,actions,scores=single_voice_downloads(api,MARCH,63,('fixed','movable'))
+    intro='麥文泰（Mun-Thye Mak）作曲，作品号 17/09-18。全曲 63 小节，提供固定调和首调两种简谱。'
+    detail=api.hero('非商业授权独奏','凯旋曲',intro,actions)
+    detail+=api.block('全曲简谱','<ul data-march-parts>'+scores+'</ul><p>首调版从 1=G 开始，第 34 小节换为 1=C。按提示左开印刷，两页可并排。</p>')
+    terms='原作 © 2017–2026 Mun-Thye Mak。国乐同台将五线谱转写为简谱，按署名—非商业性使用 4.0 国际许可提供。转载或改编时请保留原作署名、许可与改动说明。'
+    detail+=single_voice_rights(api,MARCH,edition,terms)
     api.output(MARCH,'凯旋曲 · 独奏简谱',intro,detail,active='/scores/open/')
+
+
+def build_summer(api):
+    edition,actions,scores=single_voice_downloads(api,SUMMER,42,('fixed-chords','movable-chords','fixed','movable'))
+    intro='麥文泰（Mun-Thye Mak）作曲，作品号 16/05-10。42 小节，提供附原谱和弦及旋律单行两种读法。'
+    detail=api.hero('非商业授权旋律谱','暑假',intro,actions)
+    detail+=api.block('全曲简谱','<ul data-summer-parts>'+scores+'</ul><p>按左页起印可两页并排。谱面保留两房、D.S. 及 Coda，和弦按原谱保留字母与转位。</p>')
+    terms='原作 © 2016–2026 Mun-Thye Mak。国乐同台将原五线旋律及和弦谱转写为简谱，按署名—非商业性使用 4.0 国际许可提供。转载或改编时请保留原作署名、许可与改动说明。'
+    detail+=single_voice_rights(api,SUMMER,edition,terms)
+    api.output(SUMMER,'暑假 · 旋律简谱',intro,detail,active='/scores/open/')
 
 
 def directory_link(api):
@@ -96,7 +124,7 @@ def build(api):
     edition=checked_edition()
     copy='从经作曲者明确许可的谱本出发，收录可免费获取的简谱和供试奏的编制。每首均列出署名、原谱及具体使用条件。'
     directory=api.hero('高校乐团用谱','非商业授权简谱',copy)
-    directory+=api.block('可下载的分谱',api.grid([search_card(api),march_card(api)]))
+    directory+=api.block('可下载的分谱',api.grid([search_card(api),march_card(api),summer_card(api)]))
     directory+=api.block('准备投稿',f'<p>如果你愿意分享原创或获授权的套谱，请附上署名、编制和允许他人使用、改编、分发的具体范围。</p><p>{api.anchor("/scores/community/share/?type=score#share-draft","提交乐谱线索","button")}</p>')
     api.output(ROUTE,'非商业授权简谱',copy,directory,active='/scores/open/')
 
@@ -122,3 +150,4 @@ def build(api):
     detail+=api.block('校对记录',f'<p>四件独立五线谱分谱和总谱逐项对照 1,092 枚音头。每份简谱均核对实际印出的数字、八度点与基本时值。合订本目录可点击，保留每个谱位的指定起页。</p><p>{evidence}</p>')
     api.output(WORK,'梦空间 · 四重奏简谱',copy,detail,active='/scores/open/')
     build_march(api)
+    build_summer(api)

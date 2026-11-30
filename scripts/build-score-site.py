@@ -361,6 +361,7 @@ def search_page(works, opens, sources, edition_data):
     cards=[*(work_card(w,group=groups[0]) for w in works),*(open_card(w,group=groups[1]) for w in opens),
            *(source_card(w,group=groups[2]) for w in sources),licensed_arrangements.search_card(sys.modules[__name__]),
            licensed_arrangements.march_card(sys.modules[__name__]),
+           licensed_arrangements.summer_card(sys.modules[__name__]),
            *score_publication.search_cards(sys.modules[__name__],edition_data,groups[4])]
     desc='同时查找曲名、乐器和出版谱源，再按资源类型筛选搜索结果。'
     intro=hero(TITLE,'搜索谱库',desc)
