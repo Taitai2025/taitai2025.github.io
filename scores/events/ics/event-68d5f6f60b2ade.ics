@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-68d5f6f60b2ade-202701021930@taitai2025.github.io
+DTSTAMP:20261130T163643Z
+DTSTART:20270102T113000Z
+SUMMARY:《金钟和鸣》陈甦超、薛淼琵琶与阮音乐会
+LOCATION:烟台 · 烟台大剧院
+DESCRIPTION:售票方公告最后核验：2026-12-01。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n秀动 · 
+ 烟台大剧院场次：https://www.showstart.com/event/316182\n节目选
+ 摘：瀛洲古调、金蛇狂舞、唱支山歌给党听
+URL:https://www.showstart.com/event/316182
+END:VEVENT
+END:VCALENDAR

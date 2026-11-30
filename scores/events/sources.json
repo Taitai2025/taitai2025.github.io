@@ -194,6 +194,18 @@
       "name": "猫眼演出 · 成都民族乐团场次",
       "url": "https://www.douban.com/event/38197314/",
       "mode": "manual"
+    },
+    {
+      "id": "shanghai-new-year-2027",
+      "name": "购票通 · 上海音乐厅场次",
+      "url": "https://www.goupiaotong.com.cn/mobile/Product/70892.shtml",
+      "mode": "manual"
+    },
+    {
+      "id": "yantai-jinzhong-2027",
+      "name": "秀动 · 烟台大剧院场次",
+      "url": "https://www.showstart.com/event/316182",
+      "mode": "manual"
     }
   ]
 }
