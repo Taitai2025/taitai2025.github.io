@@ -72,8 +72,7 @@ test('edited events keep original sources and related records, and link added me
     fields.mediaKind.value = 'programme';
     submit();
     assert.equal(find('workbench-result').hidden,false,find('workbench-form-feedback').textContent);
-    assert.equal(find('workbench-branch').href,
-      `https://github.com/Taitai2025/taitai2025.github.io/tree/orchestra/${npu}/scores/orchestras/contributions/${npu}`);
+    assert.equal(find('workbench-submit').getAttribute('href'),'/scores/orchestras/submit/');
     const events = await exported('events');
     const media = await exported('media');
     const edited = events.events.find((event) => event.id === original.id);
@@ -183,7 +182,7 @@ test('profile export preserves sources, published provenance, identity of the te
     assert.deepEqual(drafted.sourceLinks.slice(1),original.sourceLinks);
     assert.deepEqual(drafted.officialLinks,original.officialLinks);
     assert.match(drafted.updatedOn,/^\d{4}-\d{2}-\d{2}$/);
-    assert.match(find('workbench-profile-branch').href,new RegExp(`/orchestra/${npu}/`));
+    assert.equal(find('workbench-profile-submit').getAttribute('href'),'/scores/orchestras/submit/');
     assert.ok(!find('workbench-events-download').hasAttribute('href'));
     change(find('edit-mode'),'events');
     assert.equal(form.hidden,false);

@@ -500,23 +500,23 @@
         }
       ],
       "hero": {
-        "src": "/assets/images/music/npu-2026-new-year-group.webp",
-        "alt": "西工大民乐队成员与指挥在紫色幕布前合影，前排身着红色礼服",
-        "caption": "2026 新年音乐会 · 舞台合影",
+        "src": "/assets/images/music/npu-2026-new-year-performance.webp",
+        "alt": "指挥带领西工大民乐队演出，舞台上可见弹拨、弦乐、管乐和打击乐",
+        "caption": "2026 新年音乐会 · 合奏现场",
         "dateLabel": "2025.12.25",
         "width": 1090,
-        "height": 614,
+        "height": 727,
         "sourceUrl": "#sources",
         "sourceLabel": "投稿与图注说明",
         "fit": "contain"
       },
       "cover": {
-        "src": "/assets/images/music/npu-2026-new-year-group.webp",
-        "alt": "西工大民乐队成员与指挥在紫色幕布前合影，前排身着红色礼服",
-        "caption": "2026 新年音乐会 · 舞台合影",
+        "src": "/assets/images/music/npu-2026-new-year-performance.webp",
+        "alt": "指挥带领西工大民乐队演出，舞台上可见弹拨、弦乐、管乐和打击乐",
+        "caption": "2026 新年音乐会 · 合奏现场",
         "dateLabel": "2025.12.25",
         "width": 1090,
-        "height": 614,
+        "height": 727,
         "sourceUrl": "#sources",
         "sourceLabel": "投稿与图注说明",
         "fit": "contain"
@@ -665,8 +665,8 @@
       },
       "updatedAt": "2026-11-29",
       "heroSequence": [
-        "/assets/images/music/npu-2026-new-year-group.webp",
         "/assets/images/music/npu-2026-new-year-performance.webp",
+        "/assets/images/music/npu-2026-new-year-group.webp",
         "/assets/images/music/npu-2026-lawn-concert.webp"
       ]
     }

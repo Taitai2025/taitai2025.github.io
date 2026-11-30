@@ -15,13 +15,20 @@
     const facetKey = root.dataset.facetKey;
     const unit = root.dataset.unit;
     const allowed = new Set([...select.options].map(option => option.value));
-    const indexed = entries.map(node => ({node, search: normalize(node.dataset.search), facet: node.dataset[facetKey]}));
+    const indexed = entries.map(node => ({
+      node, search: normalize(node.dataset.search), facet: node.dataset[facetKey],
+      exactNames: (node.dataset.exactNames ? JSON.parse(node.dataset.exactNames) : []).map(normalize)
+    }));
 
     function update({writeURL = true} = {}) {
-      const terms = normalize(input.value).split(/\s+/u).filter(Boolean);
+      const query = normalize(input.value);
+      const terms = query.split(/\s+/u).filter(Boolean);
+      const eligible = entry => !select.value || entry.facet === select.value;
+      const useExactMatch = query && indexed.some(entry => eligible(entry) && entry.exactNames.includes(query));
       let count = 0;
-      indexed.forEach(({node, search, facet}) => {
-        const match = (!select.value || facet === select.value) && terms.every(term => search.includes(term));
+      indexed.forEach(entry => {
+        const {node, search, exactNames} = entry;
+        const match = eligible(entry) && (useExactMatch ? exactNames.includes(query) : terms.every(term => search.includes(term)));
         node.hidden = !match;
         if (match) count += 1;
       });

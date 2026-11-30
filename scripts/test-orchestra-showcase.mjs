@@ -105,6 +105,17 @@ function surface(route = directory, {query = '', run = true, reduced = false} = 
 }
 
 const results = [];
+await verifyExactUcasAlias();
+
+async function verifyExactUcasAlias() {
+  const surfaceUnderTest=surface();
+  try {
+    surfaceUnderTest.type('[data-showcase-search]','国科大');
+    const matches=surfaceUnderTest.all('.orchestra-directory-card:not([hidden])');
+    assert.deepEqual(matches.map(card=>card.querySelector('h3 a').getAttribute('href')),['/scores/orchestras/ucas-ethnic-orchestra/']);
+    assert.equal(matches[0].querySelector('.orchestra-number').textContent,'03');
+  } finally {await surfaceUnderTest.close();}
+}
 async function check(name, task) {
   try {
     await task();
