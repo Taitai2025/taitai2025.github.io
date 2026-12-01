@@ -26,6 +26,14 @@ NAV = [
     ('/scores/community/', '交流共建'), ('/scores/tools/', '排练工具'),
 ]
 GENERATED_PAGES = set()
+# Professional-library display order. Suites come first, followed by selected
+# repertoire. New entries retain catalogue order after these works.
+LIBRARY_ORDER = (
+    'taiyang-song', 'qicai-zhihe', 'hongloumeng-zuqu', 'siji-zuqu',
+    'wusheng-zuqu', 'xibei-suite', 'caoyuan-yingxiong-xiaojiemei', 'ganjiang-moye',
+    'qin-bingmayong', 'yinxiang-guoyue', 'wode-zuguo', 'chunhua-qiushi',
+    'fengnian-ji', 'dachao', 'xibu-gequ-lianzou',
+)
 SEARCH_ALIASES = ('高笙', '中笙', '低笙', '高唢', '中唢', '次中音唢', '低唢', '低革胡', '筝', '贝司', '吊钹')
 INSTRUMENT_GROUPS = {
     '笛子': ('梆笛', '曲笛', '新笛'),
@@ -479,7 +487,9 @@ def main():
     score_publication.build(sys.modules[__name__], edition_data)
     score_sync_jiumeng.build(sys.modules[__name__])
     search_page(works,opens,sources,edition_data)
-    for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱，按曲名、乐器、编制或谱面版本筛选。',works),
+    library_rank = {slug: index for index, slug in enumerate(LIBRARY_ORDER)}
+    library_works = sorted(works, key=lambda work: library_rank.get(work['slug'], len(library_rank)))
+    for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱，按曲名、乐器、编制或谱面版本筛选。',library_works),
                                  ('/scores/arrangements/','民乐与中西混编案例','按同一作品的不同编制比较谱件数量和交付形式。', [w for w in works if w['kind']=='编配版本'])]:
         link=f'<div class="hero-actions">{anchor("/scores/instruments/","按乐器找分谱","button")}</div>' if key=='/scores/library/' else ''
         output(key,title,copy+' 包含固定调和首调分谱、合订本及实际登记的指挥简谱总谱。',hero('曲目与版本',title,copy,link)+score_community.access_notice()+
