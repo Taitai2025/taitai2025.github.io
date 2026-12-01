@@ -1,5 +1,113 @@
 window.SCORE_CATALOG = [
   {
+    "title": "如是",
+    "version": "2026-12-01 · 简谱校订版",
+    "slug": "rushi",
+    "note": "全曲连续372小节，原谱未列独立乐章标题。定音鼓第327小节F♯2连续滚奏为明确标识的校订读法；原谱缺升号及入弧的事实保留在说明中。",
+    "combined": [
+      {
+        "bytes": 34441561,
+        "sha256": "53e8e85e138e392b50948b7d2f2fdf38ed0616dc2e01ce4379314b04d015664e",
+        "label": "全套分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-rushi-20261201-v1/rushi-combined.pdf",
+        "pages": 1400
+      },
+      {
+        "bytes": 1852506,
+        "sha256": "41fed3b91f7b7606d17cd4d636a7e1052bf1ceda368eab1eb8b3f39909a30e30",
+        "label": "编订说明与校勘",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-rushi-20261201-v1/rushi-usage.pdf",
+        "pages": 4
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 48302048,
+        "sha256": "edb082bc6c448269bd6396f9e2593bad9f9e8e63e3353d3ecbd1785aaaad4c87",
+        "label": "全部独立分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-rushi-20261201-v1/rushi-parts-01.zip",
+        "count": 104
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "王丹红",
+    "ensemble": "大型民族管弦乐",
+    "tags": [
+      "如是简谱分谱",
+      "民族管弦乐",
+      "26声部",
+      "王丹红"
+    ],
+    "summary": "26个乐器声部，固定调与首调各有带、不带主旋律提示两个版本，共104份独立分谱；1,400页合订本含目录、书签与读谱说明。",
+    "quality": "独立分谱、合订本页数及口令保护已核验",
+    "contentReview": "已完成独立内容、版面与交付完整性复核；第112、155小节节奏及251、258小节漏录音头按原图修正。全量程序核验与人工风险点视读分别记录，原谱歧义和校订读法见编订说明。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "2026-12-01负责人明确要求按既有密码方式发布本次翻谱文件；本记录不扩张原作授权范围。",
+    "movements": [
+      "整曲（连续372小节）"
+    ],
+    "partCount": 104,
+    "priority": 0
+  },
+  {
+    "title": "我的祖国",
+    "version": "2026-12-01 · 国标格式与独立复核版",
+    "slug": "wode-zuguo",
+    "note": "原作是连续单乐章，共188小节。四个排练分段为本次编辑的练习范围，并非四个乐章，沿用原小节号。二胡第79—80小节含糊下弧保留原图与校注，不补写低E或第二条E5延音线。",
+    "combined": [
+      {
+        "bytes": 58502393,
+        "sha256": "f3f9515bc3bb1575fc5f5ecb4aa8d21e5fdde3f51f45194df52b037181618b77",
+        "label": "全套分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-wode-zuguo-20261201-v6/wode-zuguo-combined.pdf",
+        "pages": 2144
+      },
+      {
+        "bytes": 167537,
+        "sha256": "1fcc1e466d1983c16da97a5540c651a562143381c6ede288e37961c8c929acca",
+        "label": "使用与审查说明",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-wode-zuguo-20261201-v6/wode-zuguo-usage.pdf",
+        "pages": 4
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 121768875,
+        "sha256": "86633a9cdbe7df85387d57c617cc27ccfd5cc9134b3f71d33ca0c2a147d64ea4",
+        "label": "全部独立分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-wode-zuguo-20261201-v6/wode-zuguo-parts-01.zip",
+        "count": 600
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "刘文金编曲（根据刘炽同名歌曲主题与河北民间音乐主题）",
+    "ensemble": "大型民族管弦乐",
+    "tags": [
+      "我的祖国简谱分谱",
+      "民族管弦乐",
+      "30声部",
+      "刘文金",
+      "刘炽",
+      "排练分段"
+    ],
+    "summary": "30个演奏声部的固定调、首调及带、不带主旋律参照四版：120份全曲连续版、480份编辑排练分段版，共600份独立分谱；合订本2,144页。",
+    "quality": "R6独立分谱、合订本页数及口令保护已核验",
+    "contentReview": "R6的600份成品、合订本与使用说明通过独立内容、版面和交付完整性复核。采用全量程序读回及人工风险点视读，普通同音延音线等修订已对应核验；原谱弧义、星号和打击乐音位等未定事项继续保留说明。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "2026-12-01负责人明确要求按既有密码方式发布本次翻谱文件；本记录不扩张原作授权范围。",
+    "movements": [
+      "全曲（单乐章，第1—188小节）",
+      "排练分段一（编辑练习范围，第1—40小节）",
+      "排练分段二（编辑练习范围，第41—70小节）",
+      "排练分段三（编辑练习范围，第71—160小节）",
+      "排练分段四（编辑练习范围，第161—188小节）"
+    ],
+    "partCount": 600,
+    "priority": 0
+  },
+  {
     "title": "丰年祭",
     "version": "2026-12-01 · 独立复核与力度位置修订版",
     "slug": "fengnian-ji",
