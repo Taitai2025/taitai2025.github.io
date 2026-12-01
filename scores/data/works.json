@@ -1,5 +1,64 @@
 [
   {
+    "title": "红楼梦组曲",
+    "version": "2026-12-01 简谱分谱归档版",
+    "slug": "hongloumeng-zuqu",
+    "note": "按交付文件保留十五个分曲及整体分谱。谱名、分曲次序与编号沿用这套版本。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "bytes": 92069014,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-hongloumeng-zuqu-20261201-v1/hongloumeng-zuqu-combined.pdf",
+        "sha256": "c54a8f3d2ab500865b4e83ba014231386b2cd9ac9c6712b43bd65736489a7782",
+        "pages": 4697
+      }
+    ],
+    "parts": [
+      {
+        "label": "独立分谱 ZIP",
+        "bytes": 254048794,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-hongloumeng-zuqu-20261201-v1/hongloumeng-zuqu-parts-01.zip",
+        "sha256": "6f5aaaffce1ecc1224b23549d4d3fb9be4c0656020adcde233dbe49592871011",
+        "count": 1380
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "王立平",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "红楼梦简谱",
+      "红楼梦分谱",
+      "葬花吟",
+      "枉凝眉",
+      "十五分曲"
+    ],
+    "summary": "收录十五个分曲及整体分谱，提供固定调、首调，以及各自带或不带主旋律提示的版本。可下载 1,380 份独立分谱与 4,697 页全套分谱合订本。",
+    "quality": "已核验 1,380 份独立分谱与 4,697 页合订本的完整性、页数和 PDF 打开口令保护。",
+    "contentReview": "沿用站主所提供的交付版。此次归档已核对文件、命名、页数和口令保护，整套逐音复核记录待补。",
+    "rights": "口令查阅。具体编配的转载、再发行和商业使用权限待核。",
+    "rightsBasis": "2026-12-01 站主指定归档本套加密分谱，沿用文件的原有 PDF 打开口令。进一步使用请联系站点维护者。",
+    "movements": [
+      "01 序曲",
+      "02 紫菱洲歌",
+      "03 红豆曲",
+      "04 晴雯歌",
+      "05 大出殡",
+      "06 刘姥姥",
+      "07 题帕诗",
+      "08 枉凝眉",
+      "09 分骨肉",
+      "10 叹香菱",
+      "11 聪明累",
+      "12 宝黛情",
+      "13 上元节",
+      "14 秋窗风雨夕",
+      "15 葬花吟"
+    ],
+    "partCount": 1380,
+    "priority": 0
+  },
+  {
     "title": "青青思念",
     "version": "2026-11-30 简谱修订版",
     "slug": "qingqing-sinian",
