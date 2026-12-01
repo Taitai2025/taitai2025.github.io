@@ -35411,6 +35411,632 @@
       "sha256": "03e6383f545edaccbdaa2f685d12a808361f44f27d1531a13478b4b3d80301ac"
     }
   },
+  "rushi": {
+    "001_01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 636670,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0001.pdf",
+      "sha256": "c18378f3cde56792894c2abb54ab0cc5f51cc477e09a13dd1a064badf83ee8c0"
+    },
+    "002_02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 643945,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0002.pdf",
+      "sha256": "f83e521afc421b166e95128cf4685eba015d4266aa614db03ae557ef27e484ad"
+    },
+    "003_03_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 655316,
+      "pages": 23,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0003.pdf",
+      "sha256": "04c9f1cbb5b2698b0200dc3bd28fae61028562d0b7e18f68141722a8fa3115b9"
+    },
+    "004_04_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 620301,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0004.pdf",
+      "sha256": "384f2a526a6d621bb2c7cc49c34caed778baf13d3929a73f54f3be54f28e3f22"
+    },
+    "005_05_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 654205,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0005.pdf",
+      "sha256": "155b942582ac322097d7dc2b583bed6804ae43609d19647319c05f3ca73d34b2"
+    },
+    "006_06_高音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 627645,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0006.pdf",
+      "sha256": "1ee8f868ecb65630374eaacd56b477aac8ee54dcc2a9a22a4492b4b62872fbe4"
+    },
+    "007_07_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 611538,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0007.pdf",
+      "sha256": "9c8c7e24dca4b10b827d81951f390c912940dd59372fc6e6a0ad61a1553a7823"
+    },
+    "008_08_次中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 600486,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0008.pdf",
+      "sha256": "4ca179d607ec6cc24825a097066f33ea20b92a169bbc31d7c54b54297e0217b6"
+    },
+    "009_09_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 608732,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0009.pdf",
+      "sha256": "4bd3bcc7d858e525e8ce0e44097825a1af13e4b67d16ebf95ef6803f6bcc1658"
+    },
+    "010_10_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 676601,
+      "pages": 23,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0010.pdf",
+      "sha256": "7ce30b1585851a090947773841b8fa30cc85659f835609018057b1ccea6aaa04"
+    },
+    "011_11_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 668750,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0011.pdf",
+      "sha256": "0012291f98f04fdcf73d3228e51563ef6d9fc9b875cef5e6ba48e2786ec17ff9"
+    },
+    "012_12_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 653431,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0012.pdf",
+      "sha256": "f15a10563354478c31a3d68dc238ab45ebdba1198f996c4ce61c3f5c35ddaa8a"
+    },
+    "013_13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 668270,
+      "pages": 23,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0013.pdf",
+      "sha256": "6deeacbf97debc0325b5b84eb1644c69d2ea02f02c70cfa6c9c3b53d7fdb5790"
+    },
+    "014_14_大阮_固定调_带主旋律.pdf": {
+      "bytes": 669472,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0014.pdf",
+      "sha256": "dfb6cca16f282bf321bc88e85c97962cc8101d7933bc4a18471598a1f3b47ee1"
+    },
+    "015_15_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 642269,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0015.pdf",
+      "sha256": "46c55ec45de939c5a5df7bfc46bb36218b7532c8146e2ff64b7c0fb9022c6a84"
+    },
+    "016_16_大军鼓_固定调_带主旋律.pdf": {
+      "bytes": 581281,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0016.pdf",
+      "sha256": "d240eaab6e7ace2d56328996a18037c775a610f8ebc5add9940b9e3053ccd244"
+    },
+    "017_17_吊镲_固定调_带主旋律.pdf": {
+      "bytes": 582588,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0017.pdf",
+      "sha256": "595dbd8a144f75718fa85eaae1fea9b7eff0eb1b8c6bc726eebbc4660a995915"
+    },
+    "018_18_大镲_固定调_带主旋律.pdf": {
+      "bytes": 577335,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0018.pdf",
+      "sha256": "fda896de59e272f0b2309acacdb167cb2da46135aaf9e1b0959a1180be5fecbd"
+    },
+    "019_19_小镲_固定调_带主旋律.pdf": {
+      "bytes": 581970,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0019.pdf",
+      "sha256": "9ac2759bcb4f0ea60e40116c3c006cb7bbecd5f17666cab129fafd486666f70e"
+    },
+    "020_20_通通鼓／大锣／管钟_固定调_带主旋律.pdf": {
+      "bytes": 595427,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0020.pdf",
+      "sha256": "eed1e2dc6eb593d3f37650d24a73eaa4aaceda2461e427720e07642bfabacdcd"
+    },
+    "021_21_古筝独奏_固定调_带主旋律.pdf": {
+      "bytes": 990202,
+      "pages": 42,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0021.pdf",
+      "sha256": "392e74ad7493d6d9c4510bd9673b6a037631e34ccd5b9be2eca7562e4f57bda7"
+    },
+    "022_22_高胡_固定调_带主旋律.pdf": {
+      "bytes": 699145,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0022.pdf",
+      "sha256": "210f65fca1ba80d959321db8d0ce38119a0b190a243e5fc833fd267c1ec9c9bd"
+    },
+    "023_23_二胡_固定调_带主旋律.pdf": {
+      "bytes": 679182,
+      "pages": 23,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0023.pdf",
+      "sha256": "49a28dc6b0b979189f9b41cdbaccf4a203edee4edb546e01074280f7d3d98adb"
+    },
+    "024_24_中胡_固定调_带主旋律.pdf": {
+      "bytes": 660472,
+      "pages": 23,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0024.pdf",
+      "sha256": "03e18153fb35b5e8384ac7efcf1d119475a65f1101cfc6d2e0c74d12416e68e7"
+    },
+    "025_25_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 693532,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0025.pdf",
+      "sha256": "bb5b49f0633ffff6c8f873aae83bc2504b05e02159b0ebafde9bb6608e3c6fd0"
+    },
+    "026_26_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 655447,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0026.pdf",
+      "sha256": "953d84d6bfa5f82622bee83931269519f500dc07d99d97f6429444d44a6761f3"
+    },
+    "027_01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 587649,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0027.pdf",
+      "sha256": "7fb4333b872520f640d99bcf145380b77ac83c430b30ee344989136fa99c9e4e"
+    },
+    "028_02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 591420,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0028.pdf",
+      "sha256": "b67f9df76aa5ea396863da80a9fa8a52b84ebf642974747dcd22017c81b93364"
+    },
+    "029_03_高音笙_首调_带主旋律.pdf": {
+      "bytes": 601021,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0029.pdf",
+      "sha256": "677603377df6c28a5a846b8473ecb72fbc3987e662328fa73b1d64256f6fe752"
+    },
+    "030_04_中音笙_首调_带主旋律.pdf": {
+      "bytes": 629910,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0030.pdf",
+      "sha256": "f4fdcc8a0f96fc1fd208d4c7657861df52e33577228c2b3d476e9ede000132ba"
+    },
+    "031_05_低音笙_首调_带主旋律.pdf": {
+      "bytes": 647185,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0031.pdf",
+      "sha256": "42869910be31987dadd29572588fec43853efd9715f4d69ffe9bef9444f17088"
+    },
+    "032_06_高音唢呐_首调_带主旋律.pdf": {
+      "bytes": 582173,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0032.pdf",
+      "sha256": "91b426e8bd7a4d0c1322c65bd7b12f45fa3366f5c3aa20dce58207e4f6c0d0b6"
+    },
+    "033_07_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 584534,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0033.pdf",
+      "sha256": "d258cb3547a9645813c4abca256b92e829347b91345a123475cc988e70e6020f"
+    },
+    "034_08_次中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 584171,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0034.pdf",
+      "sha256": "0645311c0c227427a66469f6fa3221eb5c70f1dd87eb69eaa6d26aa716384677"
+    },
+    "035_09_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 589697,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0035.pdf",
+      "sha256": "9453bc9a300d4051dc640d8da0bb7385efd28dc8473f229707221ec7c49615d4"
+    },
+    "036_10_扬琴_首调_带主旋律.pdf": {
+      "bytes": 627016,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0036.pdf",
+      "sha256": "03368443ac89a47c2b460d2fc0ad0e3d253d2ddd56eb47f8c847ca63b37e3a00"
+    },
+    "037_11_柳琴_首调_带主旋律.pdf": {
+      "bytes": 620950,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0037.pdf",
+      "sha256": "e926187dc6565f5b18b15f23c9102d68a89d01215d541f6691c8c61890f28f5b"
+    },
+    "038_12_琵琶_首调_带主旋律.pdf": {
+      "bytes": 616550,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0038.pdf",
+      "sha256": "38d907f25bbb0eea84322f09cdd3eb7241978ba133a8aeea9e36cd78cf30b7cf"
+    },
+    "039_13_中阮_首调_带主旋律.pdf": {
+      "bytes": 608294,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0039.pdf",
+      "sha256": "83f609b3bf4b16b2d2402627556163ad321435b1431ae326b07993982a2adaf2"
+    },
+    "040_14_大阮_首调_带主旋律.pdf": {
+      "bytes": 662646,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0040.pdf",
+      "sha256": "b50d46dfa2983c697f47ca6ca1ea46db32c2952a29df9bd8b6d95983225aa294"
+    },
+    "041_15_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 622734,
+      "pages": 18,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0041.pdf",
+      "sha256": "a9c563b86630ebf69c5181d4cf971e80a4e00b1346be489dc75c6a287f80f3dd"
+    },
+    "042_16_大军鼓_首调_带主旋律.pdf": {
+      "bytes": 554992,
+      "pages": 18,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0042.pdf",
+      "sha256": "8e1daef2e0b6d016216a6f888046760087df0d6a6cdbd9978bead1e5110b1539"
+    },
+    "043_17_吊镲_首调_带主旋律.pdf": {
+      "bytes": 556683,
+      "pages": 18,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0043.pdf",
+      "sha256": "e6d3a9ffaca984f138eb2beade761781f11b8448e3996bf765475ff4c680613d"
+    },
+    "044_18_大镲_首调_带主旋律.pdf": {
+      "bytes": 550082,
+      "pages": 17,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0044.pdf",
+      "sha256": "c814385c7b46d0cd6708549a19dc3f0b937392ba1798fbdf38a363f33e1e95fa"
+    },
+    "045_19_小镲_首调_带主旋律.pdf": {
+      "bytes": 554717,
+      "pages": 17,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0045.pdf",
+      "sha256": "9d4810e75472ab0bf987eb7332fedb6ddef1550bc6c505c887f323c91cc361eb"
+    },
+    "046_20_通通鼓／大锣／管钟_首调_带主旋律.pdf": {
+      "bytes": 568861,
+      "pages": 20,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0046.pdf",
+      "sha256": "32e4bb1a47df277fb56e5926467963c23b601ae4df95f0437c5d446dac97f14f"
+    },
+    "047_21_古筝独奏_首调_带主旋律.pdf": {
+      "bytes": 993152,
+      "pages": 39,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0047.pdf",
+      "sha256": "ad4aebc8c3a9a21f907d93bf2ab0878366505df0b962a0f17940ab45b715424c"
+    },
+    "048_22_高胡_首调_带主旋律.pdf": {
+      "bytes": 633889,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0048.pdf",
+      "sha256": "56f763fde64e98953e3cd89ba65b63e94e8d9baf8f789c3ba4551de6a0cdb8d0"
+    },
+    "049_23_二胡_首调_带主旋律.pdf": {
+      "bytes": 641260,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0049.pdf",
+      "sha256": "c24a90707fd8618ed934f82f609e8b81c1aecc5f6e859ab40d866eebe4322b74"
+    },
+    "050_24_中胡_首调_带主旋律.pdf": {
+      "bytes": 655447,
+      "pages": 21,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0050.pdf",
+      "sha256": "23139eb78a9230adbaaa0d37c1da1ecb41d8cbf62287c6d1ff655789f6f3b5a8"
+    },
+    "051_25_大提琴_首调_带主旋律.pdf": {
+      "bytes": 688826,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0051.pdf",
+      "sha256": "fba11c122d11d3edf4c51986f24ff9eadf784550edc84acabaeeecc5806902f9"
+    },
+    "052_26_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 648829,
+      "pages": 19,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0052.pdf",
+      "sha256": "bab0dcb087561c95b335406fdd51380fc4af103376927815e5e4a2c8b5190180"
+    },
+    "053_01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 284992,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0053.pdf",
+      "sha256": "e1d986dac0bd1152e22f1c2fab73cf53f125f907b5da32dbd9182ab89bbdae2b"
+    },
+    "054_02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 292778,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0054.pdf",
+      "sha256": "3e00a5e2bc42d0f6c38d754f28fad4e2ca272a9b8f7f9cd263c526df33ccb128"
+    },
+    "055_03_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 307776,
+      "pages": 7,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0055.pdf",
+      "sha256": "dfbc7f22f0c7dbfeacedde736595f89f393bb52b1dc18c9c0b2819b6e96d5fc8"
+    },
+    "056_04_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 271000,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0056.pdf",
+      "sha256": "94eea064139a9f7dc976d2b38b44ccddb25e1f275c102841260589071de6779e"
+    },
+    "057_05_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 301781,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0057.pdf",
+      "sha256": "f587934f076e871eecac3ca1e010e56164d9aedfe899fb73628adf1d78847556"
+    },
+    "058_06_高音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 271632,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0058.pdf",
+      "sha256": "4c02aab3770eddad00c32f69847dc154e0d9b00f3c1a50fec6bdeddff6beedfd"
+    },
+    "059_07_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 257818,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0059.pdf",
+      "sha256": "210c4b57ff40fb64bc049fd7a98b854a280ea448b41d616a5ece73cae8f6d3c7"
+    },
+    "060_08_次中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 245011,
+      "pages": 4,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0060.pdf",
+      "sha256": "819dedcfe54a7fe2bfd04513e105d96eb106a6254dce790df1a10c73f4171af7"
+    },
+    "061_09_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 251108,
+      "pages": 4,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0061.pdf",
+      "sha256": "246344aa0afe2e860649b3994f427cbf035b45d00fffd3954fedba1d7f88ad1c"
+    },
+    "062_10_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 323211,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0062.pdf",
+      "sha256": "629d7b88b4fb73408d0a174db7edbb4f6980057cb0d821c89a35bfbdf8dfbbf3"
+    },
+    "063_11_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 314438,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0063.pdf",
+      "sha256": "08cb796ec6afb8e069108839b60a5bec79f8e567ef46e900c5f80ad5c7a4ea1f"
+    },
+    "064_12_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 299126,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0064.pdf",
+      "sha256": "7a1aa73166403b5aafd455642fcdf23dd8abae614b72614a80660d7e49ac9e9a"
+    },
+    "065_13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 316789,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0065.pdf",
+      "sha256": "c399556d604720de988f02786183007a6a04ed834899757031a700f97d1c9969"
+    },
+    "066_14_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 319714,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0066.pdf",
+      "sha256": "4df609153fa3a2ebba118342f4cfbe04b84f7183caec583876189db08fa9ca2a"
+    },
+    "067_15_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 270715,
+      "pages": 4,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0067.pdf",
+      "sha256": "d5ff48afecb652ef2d0522fe8cb0f2f01d2d3d3b39a3a906fd684a81f0e35d31"
+    },
+    "068_16_大军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 184382,
+      "pages": 3,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0068.pdf",
+      "sha256": "0947a532dfc5c30dd0498471756c1e6e7f6b16053c45def8529069f6e2f632d6"
+    },
+    "069_17_吊镲_固定调_不带主旋律.pdf": {
+      "bytes": 186569,
+      "pages": 3,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0069.pdf",
+      "sha256": "0af942d45096be39a4c94485e95ca62fe90a01cf12470dab2e885c25235beba4"
+    },
+    "070_18_大镲_固定调_不带主旋律.pdf": {
+      "bytes": 178271,
+      "pages": 2,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0070.pdf",
+      "sha256": "8877ded71db0dfa5f92e7ad9fdbb7bca5eb1dec467d53894d7c3052b6c4ab091"
+    },
+    "071_19_小镲_固定调_不带主旋律.pdf": {
+      "bytes": 184580,
+      "pages": 3,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0071.pdf",
+      "sha256": "0d14c3b917cb852568784e3dc5c8ab5b40c5d0d7106c2983b84d2aa4130cbfec"
+    },
+    "072_20_通通鼓／大锣／管钟_固定调_不带主旋律.pdf": {
+      "bytes": 232409,
+      "pages": 2,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0072.pdf",
+      "sha256": "0c15c15468d01eb43834290448c789f0c3b7836851c52d028652a8fd4c5a3fd3"
+    },
+    "073_21_古筝独奏_固定调_不带主旋律.pdf": {
+      "bytes": 658628,
+      "pages": 24,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0073.pdf",
+      "sha256": "19cf15404af451a25f8a12087dd7983dae198e9c1f2f5b4318d8d1d3d73aab5f"
+    },
+    "074_22_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 349585,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0074.pdf",
+      "sha256": "03a13c3806629d6018f20f2202aa9c46ea225efb440a9a3a9435c80510401d65"
+    },
+    "075_23_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 331040,
+      "pages": 7,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0075.pdf",
+      "sha256": "238df16c4aed0a20178bf2eb3fc41f71acfe903bdf60450af9dd6bd430c37e11"
+    },
+    "076_24_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 311216,
+      "pages": 7,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0076.pdf",
+      "sha256": "49b679b250c459b0b187e3109cdbf2d37d73dd339ba4577e89804d3c67587600"
+    },
+    "077_25_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 342898,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0077.pdf",
+      "sha256": "f3c0da602dd5426d28e43fdd98ead27aab4e2bbf3bd7baa9fabc0fa562739b96"
+    },
+    "078_26_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 303169,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0078.pdf",
+      "sha256": "cb2526195b0194850299016d6abea856f2276bc4d3b487c2468b5b7a225b6424"
+    },
+    "079_01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 264928,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0079.pdf",
+      "sha256": "0080c62fc56dc92328658d73896f862d281fea52919b76c52520358030f60331"
+    },
+    "080_02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 268470,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0080.pdf",
+      "sha256": "c5d2a83177ef7d52532a9b2abc70b54baacdb49b64f34c5f9a4959a0c4832c84"
+    },
+    "081_03_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 281131,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0081.pdf",
+      "sha256": "4b29a224c5a65a168cf041b7fe91ad5cb7218034e6d98f522ec40968b1f6b237"
+    },
+    "082_04_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 306189,
+      "pages": 7,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0082.pdf",
+      "sha256": "e2b3caa72d449d6299ed724fc8ebd4df136920c6c698cd7cf2193dc49a02cf41"
+    },
+    "083_05_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 319685,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0083.pdf",
+      "sha256": "98f0071a105a573ef63524fc2234ae041894f551e3af1c0249a7b14a913b61f2"
+    },
+    "084_06_高音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 254735,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0084.pdf",
+      "sha256": "2c102ef3f74a95ab0e2c1cf1b89fde98a94a30f0eef3c2d5c9b5094934013fdf"
+    },
+    "085_07_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 256921,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0085.pdf",
+      "sha256": "e41ca5dd9f6eb812c9e63777561d007615b5cc5034a7df55c6965bf87999471b"
+    },
+    "086_08_次中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 254868,
+      "pages": 4,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0086.pdf",
+      "sha256": "786ab2548cb250351d9a149bcbf869a377a7f19206541263233043758a4e059e"
+    },
+    "087_09_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 258803,
+      "pages": 4,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0087.pdf",
+      "sha256": "62adf87869e979de95ff41aa6d5265a01fcb4f20eec6c87188c2d74212554470"
+    },
+    "088_10_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 301803,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0088.pdf",
+      "sha256": "b79c53a9d86bea9180022bfd0258ff4043e3e8f9bf6a047389e07f1d44aeb225"
+    },
+    "089_11_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 293638,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0089.pdf",
+      "sha256": "113bf3a9251216640fcdb6c479b3715ecedf4cafc98d2a8748a9df836e9e7458"
+    },
+    "090_12_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 290819,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0090.pdf",
+      "sha256": "e470d5565ebfdeba414e724eae21ec0acbddd72f8e59330d7b88b224053aa9d5"
+    },
+    "091_13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 284997,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0091.pdf",
+      "sha256": "1507dc723fdc5567c6e1f7ad6d9fd5296480359abb19adbe8de9b1da1f925059"
+    },
+    "092_14_大阮_首调_不带主旋律.pdf": {
+      "bytes": 339074,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0092.pdf",
+      "sha256": "80213196c83e667d91c694517f933b9ea70dc5fdc9c4338140cb5775a875f226"
+    },
+    "093_15_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 279979,
+      "pages": 4,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0093.pdf",
+      "sha256": "9e81ad523e3b8572640533785126ee07651f63b289d5aaf1dd7ab0883d8dbb4f"
+    },
+    "094_16_大军鼓_首调_不带主旋律.pdf": {
+      "bytes": 184547,
+      "pages": 3,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0094.pdf",
+      "sha256": "9e80cb744d8a60421144ecae8c0ae9d98214ea4bff4661a281911340394681d4"
+    },
+    "095_17_吊镲_首调_不带主旋律.pdf": {
+      "bytes": 186638,
+      "pages": 3,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0095.pdf",
+      "sha256": "9a98fbcec3d5b0ea038a3c1a8162829ab1f3fe2c3c511fc2d126c9684f3c6800"
+    },
+    "096_18_大镲_首调_不带主旋律.pdf": {
+      "bytes": 178372,
+      "pages": 2,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0096.pdf",
+      "sha256": "ca671a0ffc3088c9e47a9b3f62b562706bec9a1a31f388f41a2d9aa5ac75724a"
+    },
+    "097_19_小镲_首调_不带主旋律.pdf": {
+      "bytes": 184649,
+      "pages": 3,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0097.pdf",
+      "sha256": "11978244ea8fe09ffc15fde0bb4ea4697d86f28bb94cc53185499e6d13122caf"
+    },
+    "098_20_通通鼓／大锣／管钟_首调_不带主旋律.pdf": {
+      "bytes": 231706,
+      "pages": 2,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0098.pdf",
+      "sha256": "728f0268e0ea9748ebf2bb6753cdf268c0ff965551700a85e73310b1ea345985"
+    },
+    "099_21_古筝独奏_首调_不带主旋律.pdf": {
+      "bytes": 690857,
+      "pages": 22,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0099.pdf",
+      "sha256": "d86ce1058469914c3f51dc34538f4518636b8ba9bd57cb5ea69ca0458f8d1d7b"
+    },
+    "100_22_高胡_首调_不带主旋律.pdf": {
+      "bytes": 309584,
+      "pages": 6,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0100.pdf",
+      "sha256": "4ee33a7129d40534da02322cb37ac43852e9e87a4de5c716e3df5f1b9164613c"
+    },
+    "101_23_二胡_首调_不带主旋律.pdf": {
+      "bytes": 317807,
+      "pages": 7,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0101.pdf",
+      "sha256": "e0f53de8ecf067ccbffff95c71eb3a0e9a2dac03ba0d6edf29fb5482f4a9e532"
+    },
+    "102_24_中胡_首调_不带主旋律.pdf": {
+      "bytes": 330943,
+      "pages": 7,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0102.pdf",
+      "sha256": "644c6518392d0cd6e2015a88ceb13c615c9aff666467cdec26ed81093cedfd7d"
+    },
+    "103_25_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 364258,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0103.pdf",
+      "sha256": "6abac27bde3e22a2234cde2dcb2bac3b55b50c0631e4da4745cfcd826fd2ec5f"
+    },
+    "104_26_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 322241,
+      "pages": 5,
+      "path": "parts/rushi/minyue-jianpu-gb2025-rushi-20261201-v1-edb082bc6c448269/0104.pdf",
+      "sha256": "c53a16ba1389e1960dce73cc018586dcacbaeeaf1f4c46f08d95fda37de29446"
+    }
+  },
   "shediao-yingxiongzhuan": {
     "001_全曲｜01_梆笛_固定调_带主旋律.pdf": {
       "bytes": 207492,
@@ -43313,6 +43939,3608 @@
       "pages": 5,
       "path": "parts/tianshan-shenghui/minyue-jianpu-20261129-twelve-734530e20197b0c1/0088.pdf",
       "sha256": "ce5c2a979dafa1196fb9a0e04087423a20383cd7d2c5e06cb201a978ffd561a3"
+    }
+  },
+  "wode-zuguo": {
+    "0001_S1_排练分段一｜01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 215562,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0001.pdf",
+      "sha256": "1b1458329fd96737e0f82d5fbb3ad3d3256c8f0e8cdaaac187214a2a8beb6208"
+    },
+    "0002_S1_排练分段一｜02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 211962,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0002.pdf",
+      "sha256": "0dfe16a68c7aeefcc6d2c475d63a2f945d55457fd1df512d1f12513162a7aac6"
+    },
+    "0003_S1_排练分段一｜03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 210149,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0003.pdf",
+      "sha256": "307b2a405f65e72f2c3513c2fbd3978b3372f8fa36b403f380200cdc09ecdec6"
+    },
+    "0004_S1_排练分段一｜04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 221786,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0004.pdf",
+      "sha256": "d01388cd6e9e2b96e4b3a00367cff04bb8352e4701c145a13eef58688749ea80"
+    },
+    "0005_S1_排练分段一｜05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 225915,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0005.pdf",
+      "sha256": "c8d5326d0d4688f58a190811f21dee0cb8e8c3170699b048a48553a3b162f982"
+    },
+    "0006_S1_排练分段一｜06_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 221943,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0006.pdf",
+      "sha256": "0f4aa3c7719597a7bb1d357722037588073ea2160e7ab5cf030ff1ab9a4ee97e"
+    },
+    "0007_S1_排练分段一｜07_唢呐_固定调_带主旋律.pdf": {
+      "bytes": 208948,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0007.pdf",
+      "sha256": "05b6613935c68a665829dea58f3c964648a47fcad8e0caf2b4074499a2574c81"
+    },
+    "0008_S1_排练分段一｜08_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 203764,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0008.pdf",
+      "sha256": "92d33edcce1798e84843dc86aac91afa0aa83f8e93216e892ed5575d2016197c"
+    },
+    "0009_S1_排练分段一｜09_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 204741,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0009.pdf",
+      "sha256": "9394fb5d448f91c1925fe6b13c445a93791c94f0629c76a2d67c70767d80e389"
+    },
+    "0010_S1_排练分段一｜10_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 216965,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0010.pdf",
+      "sha256": "e777d42b896e58bc615f8ac63ba0cad9f96f7c8cb70cf31d0a1e89483ba81c6b"
+    },
+    "0011_S1_排练分段一｜11_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 209269,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0011.pdf",
+      "sha256": "f0b2da89b33e6dc3ed0a063645ca736ee91818871b7470da7edd2b4aecdd32ef"
+    },
+    "0012_S1_排练分段一｜12_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 227463,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0012.pdf",
+      "sha256": "af57b7dccc9be0a9756c3e23e98cb6e6540b4fd97a900faacaacf24431b5958f"
+    },
+    "0013_S1_排练分段一｜13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 220844,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0013.pdf",
+      "sha256": "0373444c549ff29983fcf1dfbda189922caf683171e832382520e1cf57c1ccc7"
+    },
+    "0014_S1_排练分段一｜14_大阮_固定调_带主旋律.pdf": {
+      "bytes": 214613,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0014.pdf",
+      "sha256": "bedd5f9f64566974ba0c55268180851c9d13963da139cbf7766bcd5e6009eaaa"
+    },
+    "0015_S1_排练分段一｜15_古筝_固定调_带主旋律.pdf": {
+      "bytes": 218935,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0015.pdf",
+      "sha256": "8bb7472b388d4106d49fddf3d9014dd561dd3d5899ce3a3e6db55abbc898ebc9"
+    },
+    "0016_S1_排练分段一｜16_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 203947,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0016.pdf",
+      "sha256": "146f4a2f4d6fb2361752be421f7fedbc3b98e77fc1ff38b37e84d9282f01e5e1"
+    },
+    "0017_S1_排练分段一｜17_排鼓_固定调_带主旋律.pdf": {
+      "bytes": 202382,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0017.pdf",
+      "sha256": "ca754c17804f0b9bae35dcc3c38432a4ea59ca5ae10b3dec2aa320d0fbcd7a64"
+    },
+    "0018_S1_排练分段一｜18_小军鼓_固定调_带主旋律.pdf": {
+      "bytes": 200848,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0018.pdf",
+      "sha256": "74a4fb7311283cc8f49537e4feca13fef969ff305afe6021577f5a4c07392e37"
+    },
+    "0019_S1_排练分段一｜19_大鼓_固定调_带主旋律.pdf": {
+      "bytes": 180937,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0019.pdf",
+      "sha256": "bc8e94ee107df497e611e4defb5b883da573616b7347dc9220f58ed88669ad2b"
+    },
+    "0020_S1_排练分段一｜20_钹_固定调_带主旋律.pdf": {
+      "bytes": 197387,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0020.pdf",
+      "sha256": "6782f890ef8ff79211119cf7f157f37754dfc1e71cd41dc824bd74dd2d3353f9"
+    },
+    "0021_S1_排练分段一｜21_小钗_固定调_带主旋律.pdf": {
+      "bytes": 180149,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0021.pdf",
+      "sha256": "7f6b23b818d25db1fa86a545d48f5a8685ee5333d178416e00108ef09283d3a6"
+    },
+    "0022_S1_排练分段一｜22_南梆子_固定调_带主旋律.pdf": {
+      "bytes": 177179,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0022.pdf",
+      "sha256": "9897546f1ab44e546a8d070131b48ec6c3529a8905c09e8ee38c40e5c5ccf714"
+    },
+    "0023_S1_排练分段一｜23_铝板琴_固定调_带主旋律.pdf": {
+      "bytes": 203701,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0023.pdf",
+      "sha256": "60e0d7569f0caf4948479e6dfd13459bdb4508cfb980a29cf2c924734ea13566"
+    },
+    "0024_S1_排练分段一｜24_颤音琴_固定调_带主旋律.pdf": {
+      "bytes": 203488,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0024.pdf",
+      "sha256": "974a46674ef54d0c4059fe5bd94859826737a6368c4907537d5f6167f88b9c12"
+    },
+    "0025_S1_排练分段一｜25_管钟_固定调_带主旋律.pdf": {
+      "bytes": 197840,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0025.pdf",
+      "sha256": "0f5b974464da243e64c61c34af23984a9e938226cdd6a06ea1b4239d7678c86b"
+    },
+    "0026_S1_排练分段一｜26_高胡_固定调_带主旋律.pdf": {
+      "bytes": 217810,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0026.pdf",
+      "sha256": "4d5b9897ea9ac9540ed230990d6b7895c3fdc68470ea3fd41f4f8c99e638a1b4"
+    },
+    "0027_S1_排练分段一｜27_二胡_固定调_带主旋律.pdf": {
+      "bytes": 217681,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0027.pdf",
+      "sha256": "c5e449d847a601c7f478814dc0120febfe789a56de2e03e65a0994632abce05d"
+    },
+    "0028_S1_排练分段一｜28_中胡_固定调_带主旋律.pdf": {
+      "bytes": 210071,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0028.pdf",
+      "sha256": "8f97a48aa20df77784320052ed35aef6bb865032bd7981b242c290cfc852d298"
+    },
+    "0029_S1_排练分段一｜29_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 226210,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0029.pdf",
+      "sha256": "66b37a3d85b41618ef9a066251f4923e442eb17b8f10b3aa73a8ed7355fcce31"
+    },
+    "0030_S1_排练分段一｜30_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 217537,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0030.pdf",
+      "sha256": "671468eec0e1d94e5653fd7cdd93bd356732afa99990eae63e25fae8c01762a5"
+    },
+    "0031_S1_排练分段一｜01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 204868,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0031.pdf",
+      "sha256": "43f34a196623a2b329910928941b2ae2a6a73e0ce202a8a31f912098105684e6"
+    },
+    "0032_S1_排练分段一｜02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 204916,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0032.pdf",
+      "sha256": "65073ee8eaac2778dd07a2d8564f57316593a3051c1a1b3d07e6b9485a43d19d"
+    },
+    "0033_S1_排练分段一｜03_新笛_首调_带主旋律.pdf": {
+      "bytes": 200575,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0033.pdf",
+      "sha256": "71c5a4cc539e95a4690be7be3b9a6038ce3eb4d1933eb94cdaed6c332577647a"
+    },
+    "0034_S1_排练分段一｜04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 208050,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0034.pdf",
+      "sha256": "c07056a68351cd4f74eaa795231a1f0c03b645f3857f0d73ab81fdccfa39fdcb"
+    },
+    "0035_S1_排练分段一｜05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 232774,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0035.pdf",
+      "sha256": "3f720cfaf6a36d0781ad251639a51b1006afc6c8dd44d0fd5cdaf3112903db57"
+    },
+    "0036_S1_排练分段一｜06_低音笙_首调_带主旋律.pdf": {
+      "bytes": 221122,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0036.pdf",
+      "sha256": "06621c24ebe4a2c0114560460da8632745eec3030e1a4d611c8260236b6fa3fd"
+    },
+    "0037_S1_排练分段一｜07_唢呐_首调_带主旋律.pdf": {
+      "bytes": 198074,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0037.pdf",
+      "sha256": "825c75a963df741ff75bc7e14e29676a5852d81b6a1d80aa61375b1fe8be5caa"
+    },
+    "0038_S1_排练分段一｜08_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 200415,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0038.pdf",
+      "sha256": "3324a3d7e1f9d9e7bb852b436d9e21df2d280d3cb44e794e24dd9a4c7376b627"
+    },
+    "0039_S1_排练分段一｜09_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 202412,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0039.pdf",
+      "sha256": "8c02330126c33441c25c58ff7b0a83e8ac3ffaf73beefb2d89d45e37f1462d1e"
+    },
+    "0040_S1_排练分段一｜10_柳琴_首调_带主旋律.pdf": {
+      "bytes": 206263,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0040.pdf",
+      "sha256": "532c6dafa96cc23c1e7f9392b4ea4d28f41d476a6d21d2f83c7177c25f48a40e"
+    },
+    "0041_S1_排练分段一｜11_琵琶_首调_带主旋律.pdf": {
+      "bytes": 206295,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0041.pdf",
+      "sha256": "f2740f68a28a34611207bbe632e0ebe6b7cb8072a9019f19fbb7a35ecc0f4d11"
+    },
+    "0042_S1_排练分段一｜12_扬琴_首调_带主旋律.pdf": {
+      "bytes": 227426,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0042.pdf",
+      "sha256": "3718b3a72dd526491cf8039cc759afbca51541d573543953d94c96567af89863"
+    },
+    "0043_S1_排练分段一｜13_中阮_首调_带主旋律.pdf": {
+      "bytes": 226455,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0043.pdf",
+      "sha256": "883325b96ff0dc442affe4228e20bd2a61a9f6cf9dc894199a6dc17a2952abec"
+    },
+    "0044_S1_排练分段一｜14_大阮_首调_带主旋律.pdf": {
+      "bytes": 213527,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0044.pdf",
+      "sha256": "30893093dacbadeed5fa4bcbfe57dd3bff09e79ab07fedf79e99dee817ebab0e"
+    },
+    "0045_S1_排练分段一｜15_古筝_首调_带主旋律.pdf": {
+      "bytes": 212835,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0045.pdf",
+      "sha256": "71d4813bb0be072d02d93a14aa04fd12c7caa80df0bbd0c59300d88760f79ff0"
+    },
+    "0046_S1_排练分段一｜16_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 198859,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0046.pdf",
+      "sha256": "a0b1f03c5b046b63aabee8a29119224368c2af2c7848a47d08ff8d5c0a232ba5"
+    },
+    "0047_S1_排练分段一｜17_排鼓_首调_带主旋律.pdf": {
+      "bytes": 195193,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0047.pdf",
+      "sha256": "b4b47ebfcaf09b3c5637dd1826b17d9efc611dfc372773ed6083b4a90da33200"
+    },
+    "0048_S1_排练分段一｜18_小军鼓_首调_带主旋律.pdf": {
+      "bytes": 194219,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0048.pdf",
+      "sha256": "b17ed38f0a4ef05a25604407ada977f1c63ac90d3c7e17ed054b08d0b3b47937"
+    },
+    "0049_S1_排练分段一｜19_大鼓_首调_带主旋律.pdf": {
+      "bytes": 174580,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0049.pdf",
+      "sha256": "27722e3b27369ed7e56bfa328740407b4168ad8c2f2d74a3d46f04807e044934"
+    },
+    "0050_S1_排练分段一｜20_钹_首调_带主旋律.pdf": {
+      "bytes": 190806,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0050.pdf",
+      "sha256": "5179d4ded75968343008c981db7098a950b7fea8ee7ab5c7e337f0c00c3a2d97"
+    },
+    "0051_S1_排练分段一｜21_小钗_首调_带主旋律.pdf": {
+      "bytes": 173808,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0051.pdf",
+      "sha256": "be28b3b80ca094adfbb0439849c6d3cdd7c3782ddc4e2fe9bf8dc1f4ccb885e0"
+    },
+    "0052_S1_排练分段一｜22_南梆子_首调_带主旋律.pdf": {
+      "bytes": 170806,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0052.pdf",
+      "sha256": "a5a6e8d95c9d80fa9758321d1e5a671a8bf9887cf24907db48f28e98c80fb3d4"
+    },
+    "0053_S1_排练分段一｜23_铝板琴_首调_带主旋律.pdf": {
+      "bytes": 194688,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0053.pdf",
+      "sha256": "70f481b0216d4629d7016d5c7dfdf46f5a79d665381bf9034c74d8d376e43d3d"
+    },
+    "0054_S1_排练分段一｜24_颤音琴_首调_带主旋律.pdf": {
+      "bytes": 195083,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0054.pdf",
+      "sha256": "db7e1a3f4ad4d70cb849aa03ec98047b48e010821966f3a3ade73c85c3f53b5b"
+    },
+    "0055_S1_排练分段一｜25_管钟_首调_带主旋律.pdf": {
+      "bytes": 191483,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0055.pdf",
+      "sha256": "28a22899cf58c0a3daf0df8877dc1fbaf0abd50c9054a7a682cfa80c1e3daa47"
+    },
+    "0056_S1_排练分段一｜26_高胡_首调_带主旋律.pdf": {
+      "bytes": 205885,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0056.pdf",
+      "sha256": "18c4e5fa3442c367cc1276bf60660d81c608153766e81f7cedd5d08150b2fee9"
+    },
+    "0057_S1_排练分段一｜27_二胡_首调_带主旋律.pdf": {
+      "bytes": 206199,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0057.pdf",
+      "sha256": "8f5e23af8f1b10439722d4a76d5f262d468bb4f74f27cde197e599b2d7c0f4d6"
+    },
+    "0058_S1_排练分段一｜28_中胡_首调_带主旋律.pdf": {
+      "bytes": 212546,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0058.pdf",
+      "sha256": "c799de7bf9ab789553624ec8911ea0a426d1156506c5e7e232a270ab288d83a7"
+    },
+    "0059_S1_排练分段一｜29_大提琴_首调_带主旋律.pdf": {
+      "bytes": 226593,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0059.pdf",
+      "sha256": "8b3f76463f5dfab13461534d87e5b39c3afe722df65ef5302a51b00e1e080417"
+    },
+    "0060_S1_排练分段一｜30_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 215884,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0060.pdf",
+      "sha256": "d8fc1b3942216726b7039659aab8a4ad3cf2a3de4bc4ca18df891d57f33a5750"
+    },
+    "0061_S2_排练分段二｜01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 165111,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0061.pdf",
+      "sha256": "6db10665064c937f59eafefe6dc866333c916c1bcf6ed437062cf0f1b18e5e6a"
+    },
+    "0062_S2_排练分段二｜02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 163431,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0062.pdf",
+      "sha256": "882e32d2e9abcbfefeaa609f2cbeb284812c47774cf66c149de6151941ab9c40"
+    },
+    "0063_S2_排练分段二｜03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 165591,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0063.pdf",
+      "sha256": "fcb8354315780c196892fa6655b9881a611e6c91e7b637d2d0dac6680cd11d43"
+    },
+    "0064_S2_排练分段二｜04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 162882,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0064.pdf",
+      "sha256": "2f1cd292ec0fb73501cbea64f7d07f21b134900b9100057e85ae3116f88d19f2"
+    },
+    "0065_S2_排练分段二｜05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 168689,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0065.pdf",
+      "sha256": "1b2bf0a5b7841fb0af2ee26532e08a4708ebcbdcc8796fd44f786f8cea3f1580"
+    },
+    "0066_S2_排练分段二｜06_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 170674,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0066.pdf",
+      "sha256": "429686b072df9ec4cdb57212fdab1b2da35e24aad821bd70a088cc18d6d96ba5"
+    },
+    "0067_S2_排练分段二｜07_唢呐_固定调_带主旋律.pdf": {
+      "bytes": 161585,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0067.pdf",
+      "sha256": "e5c9b2655874c7c1d462fa6d919da8da7a69026f914d560c57a81f2771045d5e"
+    },
+    "0068_S2_排练分段二｜08_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 161718,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0068.pdf",
+      "sha256": "0b611ccefc5d6e3db543de30b48a6589dc0bd95989c89443a106eda23fa86f21"
+    },
+    "0069_S2_排练分段二｜09_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 158215,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0069.pdf",
+      "sha256": "7c61e5c33762b0d4f100032dcd00c32d2d6446a64ad2cc7d0cea35b0d4133bfa"
+    },
+    "0070_S2_排练分段二｜10_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 179768,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0070.pdf",
+      "sha256": "eb558938d9033911c55db38bb2e8632105d21676575055e86c261b2dbc13b921"
+    },
+    "0071_S2_排练分段二｜11_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 172786,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0071.pdf",
+      "sha256": "84c3853d65f57f436dc563780018c04bfe8c6d5da3785c10a783cbc75c3e54c3"
+    },
+    "0072_S2_排练分段二｜12_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 167117,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0072.pdf",
+      "sha256": "d63f08fa477b10aba7f3cf123bd7394cf5a089d2774ba687e6e7ecea566a1136"
+    },
+    "0073_S2_排练分段二｜13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 173353,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0073.pdf",
+      "sha256": "27c3de6350813a85b9d18e10c2241805b797e4c7ad847c2c9c50263b49357bf2"
+    },
+    "0074_S2_排练分段二｜14_大阮_固定调_带主旋律.pdf": {
+      "bytes": 175666,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0074.pdf",
+      "sha256": "93051c400517caae7bfe1d29990e18cae952594aac41107af6285f8c5300ddb3"
+    },
+    "0075_S2_排练分段二｜15_古筝_固定调_带主旋律.pdf": {
+      "bytes": 161500,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0075.pdf",
+      "sha256": "c2d7809d05d54e78274cd332ff040aabfdd2a1c2058dbe94cbb6f52a95b1e3d6"
+    },
+    "0076_S2_排练分段二｜16_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 159485,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0076.pdf",
+      "sha256": "7e90df9cb2741584b2da466968a1a4e659b51ff7e774a5606589b11a58e31554"
+    },
+    "0077_S2_排练分段二｜17_排鼓_固定调_带主旋律.pdf": {
+      "bytes": 163920,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0077.pdf",
+      "sha256": "d00d353942bdccbd0a8764e832a8c819cde6ca4214672fdb8b442bfa225a4946"
+    },
+    "0078_S2_排练分段二｜18_小军鼓_固定调_带主旋律.pdf": {
+      "bytes": 157986,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0078.pdf",
+      "sha256": "037127f9114ed821f479fc0c2500e63f61da499a6653e1af9cdfca05c3169e09"
+    },
+    "0079_S2_排练分段二｜19_大鼓_固定调_带主旋律.pdf": {
+      "bytes": 161648,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0079.pdf",
+      "sha256": "a75d181b03af369dde65b730edb7f25d509b0b04caa8677c22471ab8f363c9bf"
+    },
+    "0080_S2_排练分段二｜20_钹_固定调_带主旋律.pdf": {
+      "bytes": 158045,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0080.pdf",
+      "sha256": "3c3b822997190501ef57655ea9ff8f9f7e2edb4dc3c4731d36f0870bffa60fd5"
+    },
+    "0081_S2_排练分段二｜21_小钗_固定调_带主旋律.pdf": {
+      "bytes": 162172,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0081.pdf",
+      "sha256": "abef23b0d9a88330b6376ee15ce8413295f3455cc80d5e04664b1da4a3950125"
+    },
+    "0082_S2_排练分段二｜22_南梆子_固定调_带主旋律.pdf": {
+      "bytes": 159906,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0082.pdf",
+      "sha256": "28fdbdcad48ca9c87b5c0595964ed06cddcbbfaa9ba32116125ed66fa70c3667"
+    },
+    "0083_S2_排练分段二｜23_铝板琴_固定调_带主旋律.pdf": {
+      "bytes": 157970,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0083.pdf",
+      "sha256": "07bc4df64f43796e06dcb342e00d95ebd6cb3645cd90a90d9b7c1c3a8b61ce9c"
+    },
+    "0084_S2_排练分段二｜24_颤音琴_固定调_带主旋律.pdf": {
+      "bytes": 157853,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0084.pdf",
+      "sha256": "83eec4d6d19ec6611d4947819c3bb2de97639ddcd585a09f9b7eee8ec3ea6241"
+    },
+    "0085_S2_排练分段二｜25_管钟_固定调_带主旋律.pdf": {
+      "bytes": 158578,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0085.pdf",
+      "sha256": "16e37040ca3fbe6b2f945aeedac437881d449ba485359d6d5821a873627711ce"
+    },
+    "0086_S2_排练分段二｜26_高胡_固定调_带主旋律.pdf": {
+      "bytes": 162546,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0086.pdf",
+      "sha256": "769390c126fc76416bdad5236c9856525abc34f41b2066144d1ef262ceae1849"
+    },
+    "0087_S2_排练分段二｜27_二胡_固定调_带主旋律.pdf": {
+      "bytes": 161959,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0087.pdf",
+      "sha256": "a4513ef210de3b66d2ecf31745d851b87bc23dee55456bb90412240322393505"
+    },
+    "0088_S2_排练分段二｜28_中胡_固定调_带主旋律.pdf": {
+      "bytes": 161554,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0088.pdf",
+      "sha256": "acc9b8cd2bd0e11ec2beb9e31d674fc55ac769fa13e04a6811819e9d7422e73d"
+    },
+    "0089_S2_排练分段二｜29_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 173170,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0089.pdf",
+      "sha256": "c1f7a91c756a6caa77447dc5308c5254bc34a063f4393d25b8a0b65ac835b45e"
+    },
+    "0090_S2_排练分段二｜30_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 166210,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0090.pdf",
+      "sha256": "433af86f522c68e5508f7e33a079c6c08222628edd9e82956b6c1055143217fe"
+    },
+    "0091_S2_排练分段二｜01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 164882,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0091.pdf",
+      "sha256": "a7bdf4421a9e39a4adc8ccc5310ea9c8cdf0f66ec263a0b954e8d452e733a4a9"
+    },
+    "0092_S2_排练分段二｜02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 163170,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0092.pdf",
+      "sha256": "9408d5b76d212203ae5f869ae3dfe2134d580229ca33c54f8496249614233643"
+    },
+    "0093_S2_排练分段二｜03_新笛_首调_带主旋律.pdf": {
+      "bytes": 165362,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0093.pdf",
+      "sha256": "98e5c3c42e9e234dc89bec2248d1541a690644378c153b7c57382c225c0115f5"
+    },
+    "0094_S2_排练分段二｜04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 162653,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0094.pdf",
+      "sha256": "d8dd2c6b114ee362f9787773673dfe5cdd08d635a180a37480f2eaad9ad6ec41"
+    },
+    "0095_S2_排练分段二｜05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 168460,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0095.pdf",
+      "sha256": "7d4757ed5edbe93167ee80ed36c9299e6bb79ab292acbd09327607794371c86d"
+    },
+    "0096_S2_排练分段二｜06_低音笙_首调_带主旋律.pdf": {
+      "bytes": 170477,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0096.pdf",
+      "sha256": "7ebce5759cbb93e6aa7342e159530e15979560ac48cca350df9d9140a808f676"
+    },
+    "0097_S2_排练分段二｜07_唢呐_首调_带主旋律.pdf": {
+      "bytes": 161372,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0097.pdf",
+      "sha256": "294d76e3c834eb1ed234ea52dec71bf5a4a649dc355d86c18d0dbb8379f20744"
+    },
+    "0098_S2_排练分段二｜08_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 161473,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0098.pdf",
+      "sha256": "7871d561a89edc532c691bf04136d7f6121c2fde7d1b03e6174684116c4fa8fb"
+    },
+    "0099_S2_排练分段二｜09_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 157970,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0099.pdf",
+      "sha256": "b96d9a9abb47ccddba01716e0655d837bca3271afdb2a30420e41e46f693dfa1"
+    },
+    "0100_S2_排练分段二｜10_柳琴_首调_带主旋律.pdf": {
+      "bytes": 179555,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0100.pdf",
+      "sha256": "8b6bfdf2584bd3fe0d2bef33798cdd1f5dd38495b6ba2660d0e2fc06c8178634"
+    },
+    "0101_S2_排练分段二｜11_琵琶_首调_带主旋律.pdf": {
+      "bytes": 172541,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0101.pdf",
+      "sha256": "516b7d9a9808645a38fd47ab8a31a0bb383a561d63a6f1a917c96d0b1989bf8f"
+    },
+    "0102_S2_排练分段二｜12_扬琴_首调_带主旋律.pdf": {
+      "bytes": 166904,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0102.pdf",
+      "sha256": "64b13445b639408e38daf459238fe4e60065624d2089de96abe121d90039542e"
+    },
+    "0103_S2_排练分段二｜13_中阮_首调_带主旋律.pdf": {
+      "bytes": 173140,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0103.pdf",
+      "sha256": "8464d468f7cec891be50bdff750010187f2929ccf30da9e0c324090b818c8a18"
+    },
+    "0104_S2_排练分段二｜14_大阮_首调_带主旋律.pdf": {
+      "bytes": 175453,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0104.pdf",
+      "sha256": "0c3f963fa65a27826fbf454deca4eef9d64209f42d4a0add924e10a5d777b12b"
+    },
+    "0105_S2_排练分段二｜15_古筝_首调_带主旋律.pdf": {
+      "bytes": 161291,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0105.pdf",
+      "sha256": "da21fbdb1581f0b9293680914cd50722eac6ddf9eb592c2b64805e41af76b33e"
+    },
+    "0106_S2_排练分段二｜16_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 159485,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0106.pdf",
+      "sha256": "7504d6f0a3ba3d18949d80d6071a1211da6613187df4f2909c6b582b1cc199a6"
+    },
+    "0107_S2_排练分段二｜17_排鼓_首调_带主旋律.pdf": {
+      "bytes": 163691,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0107.pdf",
+      "sha256": "090f24d8de43aee94093ffd9ae530df26c8505557b1daab22b6ad86bf9e7b49b"
+    },
+    "0108_S2_排练分段二｜18_小军鼓_首调_带主旋律.pdf": {
+      "bytes": 157789,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0108.pdf",
+      "sha256": "3b96ffafbf3cc9a7bd11489e46f053ea6c49c4860985e1146ad19c7265f1f432"
+    },
+    "0109_S2_排练分段二｜19_大鼓_首调_带主旋律.pdf": {
+      "bytes": 161435,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0109.pdf",
+      "sha256": "e921fcf80bba2f7a70bfdb11455eb8dd3db11743f3e34e2ef9f74364916ac172"
+    },
+    "0110_S2_排练分段二｜20_钹_首调_带主旋律.pdf": {
+      "bytes": 157800,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0110.pdf",
+      "sha256": "17a21669b7abf93c97822a7cf68f44fe30b3d199fbea74c197fc44ab38c61334"
+    },
+    "0111_S2_排练分段二｜21_小钗_首调_带主旋律.pdf": {
+      "bytes": 161959,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0111.pdf",
+      "sha256": "a404f0927b827fa9c3a3a6dfe19a8468f148be5e06f8e5ee131ea38feec9aad3"
+    },
+    "0112_S2_排练分段二｜22_南梆子_首调_带主旋律.pdf": {
+      "bytes": 159677,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0112.pdf",
+      "sha256": "2a07741079aef8384b59f2a3073c5b15d84fa1c349cdd3258ba8bf9d5df5f293"
+    },
+    "0113_S2_排练分段二｜23_铝板琴_首调_带主旋律.pdf": {
+      "bytes": 157741,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0113.pdf",
+      "sha256": "341f68dba8eaad907b7df2fe3e9828d9afc3219ea895926c50ad8e30d1b07eaa"
+    },
+    "0114_S2_排练分段二｜24_颤音琴_首调_带主旋律.pdf": {
+      "bytes": 157624,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0114.pdf",
+      "sha256": "b24008eb3493318cad7569c68593a13b2b85a4f4e2b77fd862774c3eaf71d77a"
+    },
+    "0115_S2_排练分段二｜25_管钟_首调_带主旋律.pdf": {
+      "bytes": 158365,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0115.pdf",
+      "sha256": "02893d5d95988c1e4861e7e609ba447e9512c79e94c53eb1e8235f7095aee01b"
+    },
+    "0116_S2_排练分段二｜26_高胡_首调_带主旋律.pdf": {
+      "bytes": 162317,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0116.pdf",
+      "sha256": "477606e70ebf83f140156d949f92cef13b83c6e7824cf44744e5bebd3e098eec"
+    },
+    "0117_S2_排练分段二｜27_二胡_首调_带主旋律.pdf": {
+      "bytes": 161730,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0117.pdf",
+      "sha256": "e8e300f603de152a3b41a39e992ac3f68586f00fbbe8063b4ed54bd70ff6a15e"
+    },
+    "0118_S2_排练分段二｜28_中胡_首调_带主旋律.pdf": {
+      "bytes": 161341,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0118.pdf",
+      "sha256": "007d64e8e08a03cff5c3d8b1bc092546958d4cf69819bfa4e9f213f17581d390"
+    },
+    "0119_S2_排练分段二｜29_大提琴_首调_带主旋律.pdf": {
+      "bytes": 172925,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0119.pdf",
+      "sha256": "e828d2826378c0960d99a847496c610302c1662479f068729d1d430efa57c3b1"
+    },
+    "0120_S2_排练分段二｜30_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 165933,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0120.pdf",
+      "sha256": "34d67a6a14cfba9247a71f1dcb825cfa840659a5f63fec5585e5b581ebc207f3"
+    },
+    "0121_S3_排练分段三｜01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 299426,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0121.pdf",
+      "sha256": "e358db44660c9bd549af5c30c8eb115836a50974a9eef4516914c5a0e7168b35"
+    },
+    "0122_S3_排练分段三｜02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 285522,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0122.pdf",
+      "sha256": "4d263afdcfa5ecbd4742ef7789a918e64c0f1ae20226f3e27bce46d0221c8350"
+    },
+    "0123_S3_排练分段三｜03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 301244,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0123.pdf",
+      "sha256": "127b1c213b17367c37c72571cdd08848dce8190c037ea26752bfeb94d38e7978"
+    },
+    "0124_S3_排练分段三｜04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 318026,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0124.pdf",
+      "sha256": "aa184b253501c96cc1e356c92030c9fbb728b0ebf69daaa7918d86f2d903e52e"
+    },
+    "0125_S3_排练分段三｜05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 330724,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0125.pdf",
+      "sha256": "f58027707f25e29f40c395b21190b5458bb4057761d9e44d1f28f3136dcb246a"
+    },
+    "0126_S3_排练分段三｜06_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 326178,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0126.pdf",
+      "sha256": "8a8276b9ff2f8a6c0bd8dfc49d555d9a14080453ff69dd1d8b23416ddba0d6e3"
+    },
+    "0127_S3_排练分段三｜07_唢呐_固定调_带主旋律.pdf": {
+      "bytes": 303714,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0127.pdf",
+      "sha256": "c36d80436fda3174e2a211d77bee32adfb290473317d9d6fedd2e9a805824e20"
+    },
+    "0128_S3_排练分段三｜08_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 274384,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0128.pdf",
+      "sha256": "1d081a1ffe4ea93da863ef6db5b36a28e96cd09479c999c328b06cfaa7887810"
+    },
+    "0129_S3_排练分段三｜09_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 278893,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0129.pdf",
+      "sha256": "302b974d43fc17d1da5809dfa8453fff37101e0f360516f3d0a6a3b34ed4bf4a"
+    },
+    "0130_S3_排练分段三｜10_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 372642,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0130.pdf",
+      "sha256": "bb77711f2578ef0637e51f78bc61635f012ec023fe2aba1dfadb3042dd50e946"
+    },
+    "0131_S3_排练分段三｜11_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 331688,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0131.pdf",
+      "sha256": "84c54a66547974ba169ec2a65592bfd61fa3bd8145ea2f8b60e5e024d9b1d77a"
+    },
+    "0132_S3_排练分段三｜12_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 337483,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0132.pdf",
+      "sha256": "a5e3c9cc77fb609e2a004945e86e3ab3865ce1756384de4ff29d1699cbd38ead"
+    },
+    "0133_S3_排练分段三｜13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 331472,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0133.pdf",
+      "sha256": "d72f253ca05c82fe83c270c0e4ff0a36b5424a580e942e5e05c92a737a65dade"
+    },
+    "0134_S3_排练分段三｜14_大阮_固定调_带主旋律.pdf": {
+      "bytes": 340358,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0134.pdf",
+      "sha256": "8a44abe21cd6de0108f3f255d146413731218d277b3ccedde9404817bd0eabbe"
+    },
+    "0135_S3_排练分段三｜15_古筝_固定调_带主旋律.pdf": {
+      "bytes": 324539,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0135.pdf",
+      "sha256": "23718538a3febc6bbd226cad35ca1a1f7982708e4404eb85e5c09659ab24a6bd"
+    },
+    "0136_S3_排练分段三｜16_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 272408,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0136.pdf",
+      "sha256": "79e6b253b5d2ed4cb3c613c070c373e76391b2a0b362d36ac6ab1427c5e05fab"
+    },
+    "0137_S3_排练分段三｜17_排鼓_固定调_带主旋律.pdf": {
+      "bytes": 265342,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0137.pdf",
+      "sha256": "43b842cd2c7c61ff8c7101c2fe02c7b1b7bbe1b6b531d9da56e04ad011bc5a44"
+    },
+    "0138_S3_排练分段三｜18_小军鼓_固定调_带主旋律.pdf": {
+      "bytes": 249718,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0138.pdf",
+      "sha256": "4b95e0e51c2ff24a368e001d37a98f14cb0155fae00eb0d971abbef57b325ea9"
+    },
+    "0139_S3_排练分段三｜19_大鼓_固定调_带主旋律.pdf": {
+      "bytes": 256792,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0139.pdf",
+      "sha256": "9d585dd7bb8007a42d1a0696c2f90a51cfdc0f3009f9895ca78e28b238a84f07"
+    },
+    "0140_S3_排练分段三｜20_钹_固定调_带主旋律.pdf": {
+      "bytes": 252523,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0140.pdf",
+      "sha256": "29cac1545b36f2f9e5422bfe21cce0731e05d6ff9656d08f6e3909eeff1eba78"
+    },
+    "0141_S3_排练分段三｜21_小钗_固定调_带主旋律.pdf": {
+      "bytes": 262142,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0141.pdf",
+      "sha256": "a1a76265c97f9168d10fc8473998b46e66eb82c469b81541ea5106f50486659c"
+    },
+    "0142_S3_排练分段三｜22_南梆子_固定调_带主旋律.pdf": {
+      "bytes": 258987,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0142.pdf",
+      "sha256": "e51752c83da1eef92aa727e5a48278ec834c0face0859352b8c0747d57e05e21"
+    },
+    "0143_S3_排练分段三｜23_铝板琴_固定调_带主旋律.pdf": {
+      "bytes": 228913,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0143.pdf",
+      "sha256": "01c0cb5f80e904db8b8e143155a3daa688fa0b27bfd2119513412084d79ff400"
+    },
+    "0144_S3_排练分段三｜24_颤音琴_固定调_带主旋律.pdf": {
+      "bytes": 228796,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0144.pdf",
+      "sha256": "989bee925682cb0cb196d4551660f8a4ff2925b7d9a8b7537dcbd399099eae12"
+    },
+    "0145_S3_排练分段三｜25_管钟_固定调_带主旋律.pdf": {
+      "bytes": 228913,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0145.pdf",
+      "sha256": "d9beb870aac3a2c30427085db065a954e3f87d6b86388a755cd201a1123c5c7f"
+    },
+    "0146_S3_排练分段三｜26_高胡_固定调_带主旋律.pdf": {
+      "bytes": 353835,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0146.pdf",
+      "sha256": "2579e8c9a80d6626af9e0672bf55a7deaff2d9299edd22e2637fb93415f52e44"
+    },
+    "0147_S3_排练分段三｜27_二胡_固定调_带主旋律.pdf": {
+      "bytes": 366288,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0147.pdf",
+      "sha256": "1f5535b36d86cd004dfe755eb5b1ff5f43a8359da7f45bb8cea0873227136624"
+    },
+    "0148_S3_排练分段三｜28_中胡_固定调_带主旋律.pdf": {
+      "bytes": 313878,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0148.pdf",
+      "sha256": "589ab2457c3b453046803876131d676d0125d70ac2b92aebd5e691efd4ab1b16"
+    },
+    "0149_S3_排练分段三｜29_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 323381,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0149.pdf",
+      "sha256": "ab3cbb56ca1e6fe6bab98d461f2d9ec3d316367db2a5aa023f576e5eb7440af8"
+    },
+    "0150_S3_排练分段三｜30_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 296533,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0150.pdf",
+      "sha256": "a1701934084c2ff7664c54b835e5ae17a8a6b9a1b73cf2652f02b84398752c45"
+    },
+    "0151_S3_排练分段三｜01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 281885,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0151.pdf",
+      "sha256": "88740035a2795349c523f67560c556c973f8ad593ff6ec5bfe615af4b40ffdd2"
+    },
+    "0152_S3_排练分段三｜02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 268800,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0152.pdf",
+      "sha256": "63783bb30654ab6292b06811e64bdc6c82acf43e3e2a905162f9c502cc6a5cdd"
+    },
+    "0153_S3_排练分段三｜03_新笛_首调_带主旋律.pdf": {
+      "bytes": 279845,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0153.pdf",
+      "sha256": "c6ffdb419e27d0779ac4acc0c7674d66649d43ba188f7e816f33db443a5ee97f"
+    },
+    "0154_S3_排练分段三｜04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 288315,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0154.pdf",
+      "sha256": "7c0becefd434d319bac9004e980f680f1e106150e7e3ee0e892a18dfa3ed5e6e"
+    },
+    "0155_S3_排练分段三｜05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 327198,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0155.pdf",
+      "sha256": "d3f0a1d6aee631885061d564f404f484fc2164bf38d3751053daaf713ff9a6e1"
+    },
+    "0156_S3_排练分段三｜06_低音笙_首调_带主旋律.pdf": {
+      "bytes": 316272,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0156.pdf",
+      "sha256": "ec142d164e253b141f2728137104d2224138f16edaef31c30c247aee7cef31ca"
+    },
+    "0157_S3_排练分段三｜07_唢呐_首调_带主旋律.pdf": {
+      "bytes": 287629,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0157.pdf",
+      "sha256": "2c5cdbfb687dce4ffcaabbd8335e9dc4b05c8fe0a90221c41b1948f9063c5cd0"
+    },
+    "0158_S3_排练分段三｜08_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 262661,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0158.pdf",
+      "sha256": "6f959f73d1d94b0cd7978355ba2e481371cca0c8ecebdebd14525d2a08e9ad75"
+    },
+    "0159_S3_排练分段三｜09_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 266302,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0159.pdf",
+      "sha256": "3f78d75db4ffd50da7d081153373014b6270643c647fae277fcc3c93c7eae5ff"
+    },
+    "0160_S3_排练分段三｜10_柳琴_首调_带主旋律.pdf": {
+      "bytes": 345539,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0160.pdf",
+      "sha256": "226b8b132b2657c650d4e6ea10390de243a4fe49f9dc60d757dfcf89bdceff30"
+    },
+    "0161_S3_排练分段三｜11_琵琶_首调_带主旋律.pdf": {
+      "bytes": 309091,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0161.pdf",
+      "sha256": "ec40eff212c6849f69816da08d8d37f2222e200aeb3e775642afcb1143d05161"
+    },
+    "0162_S3_排练分段三｜12_扬琴_首调_带主旋律.pdf": {
+      "bytes": 313820,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0162.pdf",
+      "sha256": "eaf1990057111e3ad3fa5bcf76463d028bed77b0acb6b1fb39023208d70b6291"
+    },
+    "0163_S3_排练分段三｜13_中阮_首调_带主旋律.pdf": {
+      "bytes": 324465,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0163.pdf",
+      "sha256": "85679009674a3f31d86b89551ad6224228af5603ec7c1294b78edda383fe14d5"
+    },
+    "0164_S3_排练分段三｜14_大阮_首调_带主旋律.pdf": {
+      "bytes": 327369,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0164.pdf",
+      "sha256": "3f2bc88181ed36eb2c2505e345b2301758ceddc24815f764a6f2bde797ee2145"
+    },
+    "0165_S3_排练分段三｜15_古筝_首调_带主旋律.pdf": {
+      "bytes": 307647,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0165.pdf",
+      "sha256": "d98880e49ed472b35b6be5289057763146999eec4a8b2030ede2ce7886c4a77f"
+    },
+    "0166_S3_排练分段三｜16_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 258145,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0166.pdf",
+      "sha256": "fa75bf02ea48c59fcb4a60a8a8bc78b929097aeb4e45bdea691c31828d61bb64"
+    },
+    "0167_S3_排练分段三｜17_排鼓_首调_带主旋律.pdf": {
+      "bytes": 252433,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0167.pdf",
+      "sha256": "e9586622d79ab90d3b21aefde6ae092d2634cf90137dd3fcb092bdcddf03ebe2"
+    },
+    "0168_S3_排练分段三｜18_小军鼓_首调_带主旋律.pdf": {
+      "bytes": 237889,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0168.pdf",
+      "sha256": "4373d12be7af2fa25b56ab82f55169e3357830049967bbc01bc89bafde41e95c"
+    },
+    "0169_S3_排练分段三｜19_大鼓_首调_带主旋律.pdf": {
+      "bytes": 244739,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0169.pdf",
+      "sha256": "6a46d02e82fb912c6060d859c76bf1c6cafdc2cf371e70ddc481b6cad9886150"
+    },
+    "0170_S3_排练分段三｜20_钹_首调_带主旋律.pdf": {
+      "bytes": 240918,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0170.pdf",
+      "sha256": "d798dec9e6ce5eecc178acd77d773de5d3e0bd2c305d1ab5b03b4358948cfeb6"
+    },
+    "0171_S3_排练分段三｜21_小钗_首调_带主旋律.pdf": {
+      "bytes": 250425,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0171.pdf",
+      "sha256": "04222b799fdfbcd44f79bb7850f3b00649c93f8fd007978dc392360e8d455c16"
+    },
+    "0172_S3_排练分段三｜22_南梆子_首调_带主旋律.pdf": {
+      "bytes": 245473,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0172.pdf",
+      "sha256": "a1445665c69c8475ca9925c0fdd9c9d181bfe822cd6c18d563b354fae31f4433"
+    },
+    "0173_S3_排练分段三｜23_铝板琴_首调_带主旋律.pdf": {
+      "bytes": 216279,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0173.pdf",
+      "sha256": "56532db815eaff93a688fd43627db683e6caa39be396a7fe40bad5a9fdd9c3ef"
+    },
+    "0174_S3_排练分段三｜24_颤音琴_首调_带主旋律.pdf": {
+      "bytes": 216178,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0174.pdf",
+      "sha256": "66825a8922a21d2cb25426a2c2ff373a165404d40dfedc520dd17dc431665835"
+    },
+    "0175_S3_排练分段三｜25_管钟_首调_带主旋律.pdf": {
+      "bytes": 216375,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0175.pdf",
+      "sha256": "66e52a19a978be1db1c0a6ac8e69853fba4a16934a6ebe6031a9c8b3969ac473"
+    },
+    "0176_S3_排练分段三｜26_高胡_首调_带主旋律.pdf": {
+      "bytes": 327865,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0176.pdf",
+      "sha256": "5ea353499e415be5cf1a3b6aade0a001054471731110657687f6cf7412a3044d"
+    },
+    "0177_S3_排练分段三｜27_二胡_首调_带主旋律.pdf": {
+      "bytes": 334953,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0177.pdf",
+      "sha256": "eec3b16db3c885110d0d52bb05a3fd5a063d5b1b0b91477ac88f51a7a7f42a21"
+    },
+    "0178_S3_排练分段三｜28_中胡_首调_带主旋律.pdf": {
+      "bytes": 312257,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0178.pdf",
+      "sha256": "b4e7790d45f1b3fa33eb13f367f62fd4c110624215f3598406772dc657b1c8f0"
+    },
+    "0179_S3_排练分段三｜29_大提琴_首调_带主旋律.pdf": {
+      "bytes": 312512,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0179.pdf",
+      "sha256": "6b56fed97f773b64047f49deaf1f3bee470d24658d1f060942a50b873dd9ea37"
+    },
+    "0180_S3_排练分段三｜30_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 283704,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0180.pdf",
+      "sha256": "1f059a8ad6e510ddc4b06e08a27918b518769fbecdc6ca0755015ae81fe6739d"
+    },
+    "0181_S4_排练分段四｜01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 207079,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0181.pdf",
+      "sha256": "9e4c20620e484662c5f94b4f6c2a97966c44880a25b8baaaa1be2fbe38aeb82c"
+    },
+    "0182_S4_排练分段四｜02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 202134,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0182.pdf",
+      "sha256": "f8c392cae2fb47da894458baf9fefe54662eba332e1da82e280e863d93bfe297"
+    },
+    "0183_S4_排练分段四｜03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 203788,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0183.pdf",
+      "sha256": "a926d0dbcbfcc75ccf080ba7e9550f2f2a2d5a3d223b3d8f3f5c8a5ed892c6d8"
+    },
+    "0184_S4_排练分段四｜04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 223961,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0184.pdf",
+      "sha256": "232b6467942dd66c049bdb10bac2173b3ead27009e8be1a3631815c6c29e8f99"
+    },
+    "0185_S4_排练分段四｜05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 215891,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0185.pdf",
+      "sha256": "e95cea3e2914be180ee018d46f4d6e859cb58ca0e84afd28fdd10ed49c034c91"
+    },
+    "0186_S4_排练分段四｜06_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 211481,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0186.pdf",
+      "sha256": "be953eadf459ed7788fe9d96f756aa2e5bb5b48339bc0f83c4cf7577244e7879"
+    },
+    "0187_S4_排练分段四｜07_唢呐_固定调_带主旋律.pdf": {
+      "bytes": 203472,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0187.pdf",
+      "sha256": "b5549632f44eb25d711c7948055437a1f7d84faef814eaa6df31d94e36268486"
+    },
+    "0188_S4_排练分段四｜08_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 199941,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0188.pdf",
+      "sha256": "104ea25e20481b768682044b955ef24e42950c4f05ccf355812f504156e4f1dc"
+    },
+    "0189_S4_排练分段四｜09_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 199158,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0189.pdf",
+      "sha256": "147ee56870fe101a9e0ce9a3057cdf64a22fa2cf313455eee5abb1f725f0f9a9"
+    },
+    "0190_S4_排练分段四｜10_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 229438,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0190.pdf",
+      "sha256": "7788d1b788b3d1d2b89a068935f44370bfb34f6fbf256858663832eb22044edb"
+    },
+    "0191_S4_排练分段四｜11_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 216990,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0191.pdf",
+      "sha256": "912d7b2a6989fe0f73b240157d8dae39910dd29faf4bffb901b77644c3c42eba"
+    },
+    "0192_S4_排练分段四｜12_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 212542,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0192.pdf",
+      "sha256": "2ae4d0f0340450ca7b770ee4321b820ea441454218c1b9fe9101d23c8d0181c4"
+    },
+    "0193_S4_排练分段四｜13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 219216,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0193.pdf",
+      "sha256": "ef18cfa1670ccd8c5788c105419b1c825b997c96de2522fa350e52f962fc00b0"
+    },
+    "0194_S4_排练分段四｜14_大阮_固定调_带主旋律.pdf": {
+      "bytes": 216514,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0194.pdf",
+      "sha256": "79d1ee72ecf5f31af4803056151ff66b13a92a7556108a019cab1f891edfd22a"
+    },
+    "0195_S4_排练分段四｜15_古筝_固定调_带主旋律.pdf": {
+      "bytes": 218658,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0195.pdf",
+      "sha256": "0c56dce98ada175ab54c48a70893e49e52272e5a0c0642cc58d9d1248fbe271a"
+    },
+    "0196_S4_排练分段四｜16_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 199661,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0196.pdf",
+      "sha256": "0af9d551f846dd5624be580a3b99ca12d8c7d9926c051b48c4470ed580e95f0f"
+    },
+    "0197_S4_排练分段四｜17_排鼓_固定调_带主旋律.pdf": {
+      "bytes": 198059,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0197.pdf",
+      "sha256": "45c32845bcc08dc9a572cb10b35a53e9980c3428865fe603b183d8e82702603f"
+    },
+    "0198_S4_排练分段四｜18_小军鼓_固定调_带主旋律.pdf": {
+      "bytes": 194450,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0198.pdf",
+      "sha256": "bec6b685f0670d5fb42013fc9ba47c923316bf0f19e315c147860b0c3c11a36f"
+    },
+    "0199_S4_排练分段四｜19_大鼓_固定调_带主旋律.pdf": {
+      "bytes": 194806,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0199.pdf",
+      "sha256": "e386bc9f617d81b18c482ba3dd563cd02ef0dd63c509056f74b0b640e8354954"
+    },
+    "0200_S4_排练分段四｜20_钹_固定调_带主旋律.pdf": {
+      "bytes": 192780,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0200.pdf",
+      "sha256": "9c16106a3c1f62869441c78d27d8496492a21f6c9c23661dcff19cc08d36eb18"
+    },
+    "0201_S4_排练分段四｜21_小钗_固定调_带主旋律.pdf": {
+      "bytes": 193666,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0201.pdf",
+      "sha256": "ef9a85a06124e0d4a6ba70f3503c3396b1bf90c9423db3fa0553aa4347082b16"
+    },
+    "0202_S4_排练分段四｜22_南梆子_固定调_带主旋律.pdf": {
+      "bytes": 190813,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0202.pdf",
+      "sha256": "d0a49f3f719c0600aa0fb59576bf6183ff8d7d0deeac1f2711b0a0f031223bbe"
+    },
+    "0203_S4_排练分段四｜23_铝板琴_固定调_带主旋律.pdf": {
+      "bytes": 191170,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0203.pdf",
+      "sha256": "b6afb79c1443a9e7c12bc6b363b26ca164454917deda9dc37fbd7313987fec24"
+    },
+    "0204_S4_排练分段四｜24_颤音琴_固定调_带主旋律.pdf": {
+      "bytes": 191069,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0204.pdf",
+      "sha256": "17a6b3ffab528289a53077cab4c9cd19fe8bae2b73c129d2ec9780b7cf66b8a2"
+    },
+    "0205_S4_排练分段四｜25_管钟_固定调_带主旋律.pdf": {
+      "bytes": 193921,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0205.pdf",
+      "sha256": "cad8228e07df7f9b285e85665d5715b18c353eb2c45e431e72d6ad39ee89e08a"
+    },
+    "0206_S4_排练分段四｜26_高胡_固定调_带主旋律.pdf": {
+      "bytes": 215023,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0206.pdf",
+      "sha256": "dffe91ca02b712c28d3c8838f971e986402e9eda4cf56214990a98bf8df17ce7"
+    },
+    "0207_S4_排练分段四｜27_二胡_固定调_带主旋律.pdf": {
+      "bytes": 207337,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0207.pdf",
+      "sha256": "4ef7a0b1cebb210c41926ae7cab1abeea9cadf7e36072af510f3c2a2a97ebc62"
+    },
+    "0208_S4_排练分段四｜28_中胡_固定调_带主旋律.pdf": {
+      "bytes": 203812,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0208.pdf",
+      "sha256": "539c545934665e55d161bef7d520c9d374109356c706de3f31fe88a0ae52b4ef"
+    },
+    "0209_S4_排练分段四｜29_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 210334,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0209.pdf",
+      "sha256": "0707d5d135e03f906457080a8611581b87e9801dbef7afe4ddcd295f49f6db2e"
+    },
+    "0210_S4_排练分段四｜30_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 208828,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0210.pdf",
+      "sha256": "0d19a7d0dc70d8990d79a5b193067d31dab9aa029556d0177a5a301e75ea6219"
+    },
+    "0211_S4_排练分段四｜01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 175184,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0211.pdf",
+      "sha256": "a2f813cfca769080d2b99fd22573c345c17bc1f3f76cecf02fb7646f1466f06f"
+    },
+    "0212_S4_排练分段四｜02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 173888,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0212.pdf",
+      "sha256": "0147a8c5a53cbde016433d60c47c8bfc7f3896e06d17efe0b64be10ff46d32bf"
+    },
+    "0213_S4_排练分段四｜03_新笛_首调_带主旋律.pdf": {
+      "bytes": 194721,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0213.pdf",
+      "sha256": "ac5e59c6b93290c589f90df76b97fb7f8bc5fc416adc880667789e7874a62690"
+    },
+    "0214_S4_排练分段四｜04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 199242,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0214.pdf",
+      "sha256": "c5ab0a03b6cfafdffd579b822f6975eb2e5e7aaf2c720a6bdc5d5183fa5bd14d"
+    },
+    "0215_S4_排练分段四｜05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 219193,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0215.pdf",
+      "sha256": "47cac371dc15ed073e0fcdbaf8dcfa80f6c28de429c10502d72bc59442f17406"
+    },
+    "0216_S4_排练分段四｜06_低音笙_首调_带主旋律.pdf": {
+      "bytes": 208495,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0216.pdf",
+      "sha256": "3fa0c645df8c8e3424518f6c497abcbd010625d9895035887c4612be3b9dc0d9"
+    },
+    "0217_S4_排练分段四｜07_唢呐_首调_带主旋律.pdf": {
+      "bytes": 171914,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0217.pdf",
+      "sha256": "90aec8a59b3a85a6240157cfd080e5f4a58924c67f314d74b0873b024efbefab"
+    },
+    "0218_S4_排练分段四｜08_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 174543,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0218.pdf",
+      "sha256": "c68db6d96d6ad261eb211e66931edb59cdb61c155adfd9d0be5c29e5e30db0ed"
+    },
+    "0219_S4_排练分段四｜09_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 193308,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0219.pdf",
+      "sha256": "ba93fdd1c1b6fb31165b52b675fd912c6eeaffb22f780310fc1c6c685d346c52"
+    },
+    "0220_S4_排练分段四｜10_柳琴_首调_带主旋律.pdf": {
+      "bytes": 193048,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0220.pdf",
+      "sha256": "edc884b34c46c16e5e93b909eab4a8182a5d1f419a3f0acc3b95c7db78bfab02"
+    },
+    "0221_S4_排练分段四｜11_琵琶_首调_带主旋律.pdf": {
+      "bytes": 183239,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0221.pdf",
+      "sha256": "7422a8c3bc4df28834967b4a10fc9e21e8eb6957b39c9f8fee97f90355c9442c"
+    },
+    "0222_S4_排练分段四｜12_扬琴_首调_带主旋律.pdf": {
+      "bytes": 205551,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0222.pdf",
+      "sha256": "cf9471f5b24f35a5ae0f05e20b9d75e5961a4dd763ca3eb11b644a926ba5bc9c"
+    },
+    "0223_S4_排练分段四｜13_中阮_首调_带主旋律.pdf": {
+      "bytes": 204586,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0223.pdf",
+      "sha256": "3e90522e6b2339e11368f3cdc269d2100ca99590420e93ba4f3bd6c318d7f697"
+    },
+    "0224_S4_排练分段四｜14_大阮_首调_带主旋律.pdf": {
+      "bytes": 214503,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0224.pdf",
+      "sha256": "043d605f1530cbe392e370cf845af540201f2a107a54af9fccfc6663d80da36e"
+    },
+    "0225_S4_排练分段四｜15_古筝_首调_带主旋律.pdf": {
+      "bytes": 191195,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0225.pdf",
+      "sha256": "c58bb1b8e9de8a48a7244f8d4166dcf889b0b05b254c3144d8b11cbe25a5f096"
+    },
+    "0226_S4_排练分段四｜16_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 193576,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0226.pdf",
+      "sha256": "07ddf8fb6d976eec0cdac99cf167724287aebeb6324d25e59db957f3348a9120"
+    },
+    "0227_S4_排练分段四｜17_排鼓_首调_带主旋律.pdf": {
+      "bytes": 189872,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0227.pdf",
+      "sha256": "2ef124980cba039a1321d02d61cd398b2facb6971c6f0ed3b70698db15505e1d"
+    },
+    "0228_S4_排练分段四｜18_小军鼓_首调_带主旋律.pdf": {
+      "bytes": 166379,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0228.pdf",
+      "sha256": "7f31a517faadf9be313a504eaa60721f523834df1aa9c24907dd350da2a63a6f"
+    },
+    "0229_S4_排练分段四｜19_大鼓_首调_带主旋律.pdf": {
+      "bytes": 166736,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0229.pdf",
+      "sha256": "927584fa802615cbe91c7e9969a35ace5f4151a8db1ebba82788eca4696bcb43"
+    },
+    "0230_S4_排练分段四｜20_钹_首调_带主旋律.pdf": {
+      "bytes": 164726,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0230.pdf",
+      "sha256": "299a8604188a73264049b2d2b9360b4e6ded8f571a1f63a2c60006290d35148e"
+    },
+    "0231_S4_排练分段四｜21_小钗_首调_带主旋律.pdf": {
+      "bytes": 165580,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0231.pdf",
+      "sha256": "d877b91532827aa4cd3622e8eeea5f9dfdcd6bf22af7f3bdb116182192bf9bb1"
+    },
+    "0232_S4_排练分段四｜22_南梆子_首调_带主旋律.pdf": {
+      "bytes": 162743,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0232.pdf",
+      "sha256": "2dccea3965b2f028f825cf3e2a3270c4e789e11ab51b12cf42066fc0fdd90721"
+    },
+    "0233_S4_排练分段四｜23_铝板琴_首调_带主旋律.pdf": {
+      "bytes": 163164,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0233.pdf",
+      "sha256": "05ef4e0c596519a38bcb3ec190b329faeceb0faec418a2f46dcff51a12f7b5e8"
+    },
+    "0234_S4_排练分段四｜24_颤音琴_首调_带主旋律.pdf": {
+      "bytes": 163031,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0234.pdf",
+      "sha256": "cdd4343918d3c757b433683bab6158ceeaf28bcabdfe408ff1c94265fd2b200a"
+    },
+    "0235_S4_排练分段四｜25_管钟_首调_带主旋律.pdf": {
+      "bytes": 163911,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0235.pdf",
+      "sha256": "265fff40399ef38f4f9a40dc558b834e7ecb04a40a832d9d8a183d69dea00b4b"
+    },
+    "0236_S4_排练分段四｜26_高胡_首调_带主旋律.pdf": {
+      "bytes": 202517,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0236.pdf",
+      "sha256": "cf640f61141231e2737d616608a9be73ccdd0483127f1439d9a84e91b16dc3d5"
+    },
+    "0237_S4_排练分段四｜27_二胡_首调_带主旋律.pdf": {
+      "bytes": 175011,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0237.pdf",
+      "sha256": "bf451b20c3e714030460f5e57c0e63e383ef0600ff6212208dfe005c87fa9939"
+    },
+    "0238_S4_排练分段四｜28_中胡_首调_带主旋律.pdf": {
+      "bytes": 202794,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0238.pdf",
+      "sha256": "fdc0c26357c8bbdcae426aeed61b114d7850b60fac2368b8377808b5f6149025"
+    },
+    "0239_S4_排练分段四｜29_大提琴_首调_带主旋律.pdf": {
+      "bytes": 206900,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0239.pdf",
+      "sha256": "067d55bfd30eb613a32d856e68a25922d160a607c4044d8614e497831a00b1f0"
+    },
+    "0240_S4_排练分段四｜30_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 205220,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0240.pdf",
+      "sha256": "69c847e93da83721b75b227970786c9581521e45edcf1c1db1cd160b2db6e35e"
+    },
+    "0241_全曲｜01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 407558,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0241.pdf",
+      "sha256": "817923b21032178022600e146d992f47902e93aaadf68cc9f9341aeafb6c4a00"
+    },
+    "0242_全曲｜02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 385309,
+      "pages": 10,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0242.pdf",
+      "sha256": "39ab595bba3e457214d61d3e639ab4801a701a6823ac9de1680cd19fc2b52263"
+    },
+    "0243_全曲｜03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 403474,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0243.pdf",
+      "sha256": "05fecb8cf496948c057cec3567359d4a5eba795232a7c2c184732decbebe1163"
+    },
+    "0244_全曲｜04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 455415,
+      "pages": 13,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0244.pdf",
+      "sha256": "ac470eeb1f8680320f41caf96e77c5590cf6fc412650f0fa5bb3e5bb8cc218a8"
+    },
+    "0245_全曲｜05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 442860,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0245.pdf",
+      "sha256": "c55e371c234693e3d1176973ce049910ab51fd164eb31b452fc735bf4b3d0fd0"
+    },
+    "0246_全曲｜06_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 445878,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0246.pdf",
+      "sha256": "6f17658e941020fcb0600bb9611e43f5a9f609376e9d299654c57254a16afad0"
+    },
+    "0247_全曲｜07_唢呐_固定调_带主旋律.pdf": {
+      "bytes": 398071,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0247.pdf",
+      "sha256": "21610bb8444fbe831feb63e645aafdbe6e5cafac21c5c768e934c1b9d6ae7d01"
+    },
+    "0248_全曲｜08_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 360348,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0248.pdf",
+      "sha256": "87b97ee2f3a9e357ece8b15439462fbd0b00c02f41b10d08732dbbe1a092aa7b"
+    },
+    "0249_全曲｜09_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 370295,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0249.pdf",
+      "sha256": "bfaf46198822c78bd84dcc5e259a71348be282e42febe936590fbd40dc7f2de2"
+    },
+    "0250_全曲｜10_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 503125,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0250.pdf",
+      "sha256": "ff437ca45977825d86add929731e3fdf5352d23a322bb194469cd87eb15faf0b"
+    },
+    "0251_全曲｜11_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 437008,
+      "pages": 13,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0251.pdf",
+      "sha256": "dbf50688171a14331a0d783175b86c482a9c4484d14d0bf652440d37a8c641d8"
+    },
+    "0252_全曲｜12_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 456058,
+      "pages": 12,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0252.pdf",
+      "sha256": "a313b4d42b27c3351ee9828b3093b4a03c191872a72004d8748a6182651a2252"
+    },
+    "0253_全曲｜13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 443182,
+      "pages": 13,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0253.pdf",
+      "sha256": "822785d2e391cdd78814bbd418e32ccf7e5ca44909c4714898bbc5d5b973714a"
+    },
+    "0254_全曲｜14_大阮_固定调_带主旋律.pdf": {
+      "bytes": 463016,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0254.pdf",
+      "sha256": "c19b261f2499f8535c476b64fb4498beb69d64d635f5a03533366501e24bcdc6"
+    },
+    "0255_全曲｜15_古筝_固定调_带主旋律.pdf": {
+      "bytes": 444584,
+      "pages": 13,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0255.pdf",
+      "sha256": "0bbc7e695298087ad72d5b382c7a5c90df135388624bc8f9176eac19929346f6"
+    },
+    "0256_全曲｜16_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 366887,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0256.pdf",
+      "sha256": "51074173487709c95610ea9c54f26faac1c489e5acfbe3c212b9f88df7835d85"
+    },
+    "0257_全曲｜17_排鼓_固定调_带主旋律.pdf": {
+      "bytes": 352797,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0257.pdf",
+      "sha256": "6638fa4aba20e0513eb6d3e16818c7fa538658eba34d1742a5fa3deb51e888fa"
+    },
+    "0258_全曲｜18_小军鼓_固定调_带主旋律.pdf": {
+      "bytes": 334892,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0258.pdf",
+      "sha256": "20bfe1c5f5c933b4e56cb2bffa3d6f8bb3c0d6815c506615ceef63d76e61f073"
+    },
+    "0259_全曲｜19_大鼓_固定调_带主旋律.pdf": {
+      "bytes": 337220,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0259.pdf",
+      "sha256": "07cafbdfc25aff42b686e9b08c32492dc77cd1c0c261d901823ae4f5f734887e"
+    },
+    "0260_全曲｜20_钹_固定调_带主旋律.pdf": {
+      "bytes": 333612,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0260.pdf",
+      "sha256": "50afacc5da71c0a264be4595083a1e3e9ad86d5c50d56fb2348aa645ad5cdfc8"
+    },
+    "0261_全曲｜21_小钗_固定调_带主旋律.pdf": {
+      "bytes": 343108,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0261.pdf",
+      "sha256": "035f922aa302a65d090c160131c0b17154b364890922fe371d69e279d423b07d"
+    },
+    "0262_全曲｜22_南梆子_固定调_带主旋律.pdf": {
+      "bytes": 339911,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0262.pdf",
+      "sha256": "1488a2349b9b945236eddde7c5d00a592e6daea7d8240079b4e92fe299c26850"
+    },
+    "0263_全曲｜23_铝板琴_固定调_带主旋律.pdf": {
+      "bytes": 332962,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0263.pdf",
+      "sha256": "ef79a0c3059a99acf9791d7c260dd0860916ba4302d8e4b59051115b59a7eeef"
+    },
+    "0264_全曲｜24_颤音琴_固定调_带主旋律.pdf": {
+      "bytes": 332781,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0264.pdf",
+      "sha256": "ac23f1f9fbaa39c4f6434b62941b9341eb99e5efbceb5c21921cef7db42f1103"
+    },
+    "0265_全曲｜25_管钟_固定调_带主旋律.pdf": {
+      "bytes": 331223,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0265.pdf",
+      "sha256": "34aace4b44b1412a7f75fc5eaf95670f60ce478d60bf01f9fdcec99296d1b7e8"
+    },
+    "0266_全曲｜26_高胡_固定调_带主旋律.pdf": {
+      "bytes": 460466,
+      "pages": 10,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0266.pdf",
+      "sha256": "fedd6810fb504f00b308988101d95595a8946d6cd10e031e3d83e741f5b32099"
+    },
+    "0267_全曲｜27_二胡_固定调_带主旋律.pdf": {
+      "bytes": 464904,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0267.pdf",
+      "sha256": "986cb1bdba75f253d761a0376b699e88f00e064b54a5b0d968e98464626842c6"
+    },
+    "0268_全曲｜28_中胡_固定调_带主旋律.pdf": {
+      "bytes": 404031,
+      "pages": 10,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0268.pdf",
+      "sha256": "b384a8dc5cffeebb8dcc85701ef14f8c215b77fb38e6eea01584cce3194580bb"
+    },
+    "0269_全曲｜29_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 442624,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0269.pdf",
+      "sha256": "1e068c8235522d17b41d78dd6adec6dc6625f2091d39ab65e40a4e607cf08efb"
+    },
+    "0270_全曲｜30_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 417280,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0270.pdf",
+      "sha256": "07dee7277b66c598d2f5ce6bdacd1b67a387760be4ff6e51e2218a64d6e7393c"
+    },
+    "0271_全曲｜01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 368179,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0271.pdf",
+      "sha256": "c11f01804986c4793b169791fa005c3b81ab8aac1263b26d76b78fb7c6242038"
+    },
+    "0272_全曲｜02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 354189,
+      "pages": 10,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0272.pdf",
+      "sha256": "6146d06eabc4ad0daad87ef6af76c9339ceb738a8e95f4dc876f3fdf2c9927c5"
+    },
+    "0273_全曲｜03_新笛_首调_带主旋律.pdf": {
+      "bytes": 361528,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0273.pdf",
+      "sha256": "16b2addd153ccf8cf2ff22d855fa09e18b20f909c2406b0597fe682c406638f1"
+    },
+    "0274_全曲｜04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 387886,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0274.pdf",
+      "sha256": "519f5f419381c57a6f781b3238d11d53e963c0bf50218b8339d2552ea4b5be1f"
+    },
+    "0275_全曲｜05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 448606,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0275.pdf",
+      "sha256": "eba5ed53cb492080ae69b91d835ed587aa34b5608799047f554e17d1ddf15975"
+    },
+    "0276_全曲｜06_低音笙_首调_带主旋律.pdf": {
+      "bytes": 428684,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0276.pdf",
+      "sha256": "e1f370e7d521e8651f93562fb006ddb2e5ad5979a00debd4c0f2f5944bc1ac39"
+    },
+    "0277_全曲｜07_唢呐_首调_带主旋律.pdf": {
+      "bytes": 360739,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0277.pdf",
+      "sha256": "36e8478ddff4b602b3224618973fcab145db26383cfa32e9f2eb7ea27763c8cb"
+    },
+    "0278_全曲｜08_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 339096,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0278.pdf",
+      "sha256": "7f66a869ee7344ff2b1456834f6e63ca0b7503c6a3e8e17a39a7998e9cc7d793"
+    },
+    "0279_全曲｜09_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 349240,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0279.pdf",
+      "sha256": "bfcb142c5505e4671703475b42b348732fc0895ac9f445640c162f10605cf8c3"
+    },
+    "0280_全曲｜10_柳琴_首调_带主旋律.pdf": {
+      "bytes": 451117,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0280.pdf",
+      "sha256": "26feba38dea8cef5ef9eae6192df11982f1b5b0c8755e79ffbd15fa3a3856ed7"
+    },
+    "0281_全曲｜11_琵琶_首调_带主旋律.pdf": {
+      "bytes": 395656,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0281.pdf",
+      "sha256": "e230b0cbd1a350928a751b04f44750c5bbc18e8b0967683b86a8c4856e830283"
+    },
+    "0282_全曲｜12_扬琴_首调_带主旋律.pdf": {
+      "bytes": 426132,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0282.pdf",
+      "sha256": "62bfe30f1988f61615c78a843e7425d16c19e8a623b0a021fd38082433f8d7b7"
+    },
+    "0283_全曲｜13_中阮_首调_带主旋律.pdf": {
+      "bytes": 448719,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0283.pdf",
+      "sha256": "1b51a8d040d6ab336e2500c6bda02e33aba00ff4432c23cfa711033e6c378089"
+    },
+    "0284_全曲｜14_大阮_首调_带主旋律.pdf": {
+      "bytes": 446852,
+      "pages": 10,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0284.pdf",
+      "sha256": "aed06480df972e6adfb6f73b906826670906eb318479b52ff401e01be5ef5a58"
+    },
+    "0285_全曲｜15_古筝_首调_带主旋律.pdf": {
+      "bytes": 415503,
+      "pages": 11,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0285.pdf",
+      "sha256": "d2e33b4cb1ad0be088301a4853852f09a2a368e6fee7b13d02dcd73e034fe3a1"
+    },
+    "0286_全曲｜16_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 343389,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0286.pdf",
+      "sha256": "fc1fc97d6b580f089e237abc3308e79636352831e6c88584a0065dd6d9dc9716"
+    },
+    "0287_全曲｜17_排鼓_首调_带主旋律.pdf": {
+      "bytes": 323769,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0287.pdf",
+      "sha256": "fef0ea5a73d53f4789fab7db01db01c65a7017d7fbffbea172f74e2aa357b958"
+    },
+    "0288_全曲｜18_小军鼓_首调_带主旋律.pdf": {
+      "bytes": 310125,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0288.pdf",
+      "sha256": "474162565373203a5457fda23447934adcb211f1cf93d62ab94050414abfa024"
+    },
+    "0289_全曲｜19_大鼓_首调_带主旋律.pdf": {
+      "bytes": 312821,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0289.pdf",
+      "sha256": "0f02b7ccaf7c3c519b14e2394932279d0b41fd4562ce37cd4a30c60f33b08ffd"
+    },
+    "0290_全曲｜20_钹_首调_带主旋律.pdf": {
+      "bytes": 308216,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0290.pdf",
+      "sha256": "cce1bcfa6cf9d8ea7604965ff66378c742bae2c10ce9a76246281459025e0716"
+    },
+    "0291_全曲｜21_小钗_首调_带主旋律.pdf": {
+      "bytes": 318085,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0291.pdf",
+      "sha256": "4bb0d8e4da8d76ee16502b141394eb7b7fc3d9edb59189bc5b8ecec39fbbbe4c"
+    },
+    "0292_全曲｜22_南梆子_首调_带主旋律.pdf": {
+      "bytes": 314456,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0292.pdf",
+      "sha256": "b35b027490079180c399a1a490b31dc74a6e37077f4812b96028f373e3d64e39"
+    },
+    "0293_全曲｜23_铝板琴_首调_带主旋律.pdf": {
+      "bytes": 306707,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0293.pdf",
+      "sha256": "903dc5f3eeb1ea76c996a8facb2835608239c488167a651a1cd792bced15e3d8"
+    },
+    "0294_全曲｜24_颤音琴_首调_带主旋律.pdf": {
+      "bytes": 307182,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0294.pdf",
+      "sha256": "aa805b2c3ab118e72d1ed24542c76324cab38de83adc7d01f79f0bd3db854547"
+    },
+    "0295_全曲｜25_管钟_首调_带主旋律.pdf": {
+      "bytes": 305171,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0295.pdf",
+      "sha256": "165690824092cc81a5c1125e0fe252540a1607ac1fea9de86e02136e28fbf184"
+    },
+    "0296_全曲｜26_高胡_首调_带主旋律.pdf": {
+      "bytes": 413068,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0296.pdf",
+      "sha256": "8856a6136846a6ace903db35370921f9a27879fc93f4150e2455c728db1c9385"
+    },
+    "0297_全曲｜27_二胡_首调_带主旋律.pdf": {
+      "bytes": 416078,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0297.pdf",
+      "sha256": "276906e96d79b70bc662a1f3480a887fdd1b276118d4ceb4037cfc026b8f4984"
+    },
+    "0298_全曲｜28_中胡_首调_带主旋律.pdf": {
+      "bytes": 403498,
+      "pages": 9,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0298.pdf",
+      "sha256": "72e891af81efec33b11531cccda9895301ffd2078e71109f89930f07716e0e34"
+    },
+    "0299_全曲｜29_大提琴_首调_带主旋律.pdf": {
+      "bytes": 428204,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0299.pdf",
+      "sha256": "48b9e725eb0608ea33a0dc533dd442acc51a8c6cc631fc54ca852384b5f00419"
+    },
+    "0300_全曲｜30_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 398585,
+      "pages": 8,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0300.pdf",
+      "sha256": "4377d04e0ca5c6c22cfd3b802fd24465cd529b1c6c887e63c3ee510ac550f80c"
+    },
+    "0301_S1_排练分段一｜01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 179061,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0301.pdf",
+      "sha256": "62b85b27c9f58128b3e78bff42d5d930163f78f64257cb8e6296a63b143a67ec"
+    },
+    "0302_S1_排练分段一｜02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 174896,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0302.pdf",
+      "sha256": "3d99df9aa851c6c9a70cbf2edd8f82dee3b43ba5d70b05ed7ced2b9ea79ea37d"
+    },
+    "0303_S1_排练分段一｜03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 174853,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0303.pdf",
+      "sha256": "edb76134f41d35719e6c27577cbba0c30103d1408cbaaab64c23e576258bf5f1"
+    },
+    "0304_S1_排练分段一｜04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 188460,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0304.pdf",
+      "sha256": "5879ccf4d07d9f4040472051d371ac63e733f57940b439ee7ce55aa781b4b411"
+    },
+    "0305_S1_排练分段一｜05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 190869,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0305.pdf",
+      "sha256": "b58e39988ab874d49d97bcf307cb3f7e6a71fa37e287e77f66dca47f25bdb513"
+    },
+    "0306_S1_排练分段一｜06_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 187137,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0306.pdf",
+      "sha256": "bda677ca418338248aae098194042ade2a9a4fb61304585f1155da2c7c14fceb"
+    },
+    "0307_S1_排练分段一｜07_唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 171476,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0307.pdf",
+      "sha256": "24f634fd39e4ec73c33316f3cf2aa821e09f5c79b8dbdaf6f6a67473aaa289be"
+    },
+    "0308_S1_排练分段一｜08_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 167337,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0308.pdf",
+      "sha256": "4ef83920cfe5a9ec27f7fed5ca8cbbd0be81ee38aed2c516d19c217d7ff9cdae"
+    },
+    "0309_S1_排练分段一｜09_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 167999,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0309.pdf",
+      "sha256": "295970c48b04cf361a4286397d30bbe8c7531bd250877ecd03030096e7768ef7"
+    },
+    "0310_S1_排练分段一｜10_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 178875,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0310.pdf",
+      "sha256": "7485a8b6b28f6eeb7b61adc8d6584aa39db6254df951d1ed4386642d269122a3"
+    },
+    "0311_S1_排练分段一｜11_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 170907,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0311.pdf",
+      "sha256": "7d179aa9ac21f1b789cf3f168023aba3bd56ae46be32bd4eeb9d26dabebb52d0"
+    },
+    "0312_S1_排练分段一｜12_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 190540,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0312.pdf",
+      "sha256": "07b86e0ec75fc72a86e9a061835b5ab405f684d083f35caeaac8fe904555ec09"
+    },
+    "0313_S1_排练分段一｜13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 186913,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0313.pdf",
+      "sha256": "68927d3d6720c9bd2dea1a669d383b00508c28fbbb2b79305c2e7dff2c453134"
+    },
+    "0314_S1_排练分段一｜14_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 176747,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0314.pdf",
+      "sha256": "67b6cc9875cf96f91b43b341277141e7ea1561abef3cab5e74f2130667ab3557"
+    },
+    "0315_S1_排练分段一｜15_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 160124,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0315.pdf",
+      "sha256": "c3ec9885f2a3ef86a67ad1f311601133a94d68695e3f816cd1aadb82e5da5779"
+    },
+    "0316_S1_排练分段一｜16_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 145577,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0316.pdf",
+      "sha256": "5f2a2bcdab723aefd16fc962e6ccdd8685c0b17f276015c6ce27a6d6aa483df7"
+    },
+    "0317_S1_排练分段一｜17_排鼓_固定调_不带主旋律.pdf": {
+      "bytes": 166065,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0317.pdf",
+      "sha256": "9c244de66cf5deb8395b3072903d9847dedb7838d1dd9eb2bdf0a8e206a6763d"
+    },
+    "0318_S1_排练分段一｜18_小军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 142414,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0318.pdf",
+      "sha256": "db0cf123aa06258c90170d45a6ef61b98b5638e3b763a5690c856a91803abc7d"
+    },
+    "0319_S1_排练分段一｜19_大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 122971,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0319.pdf",
+      "sha256": "40516fae684b7f2668a06526ba96b26dc8e84d75eb8648ecbc0efcd47dda452c"
+    },
+    "0320_S1_排练分段一｜20_钹_固定调_不带主旋律.pdf": {
+      "bytes": 138841,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0320.pdf",
+      "sha256": "20847a0311e3931b4812310ea20085a85ff3dfd00ffde1c0b37d0103c9889d5e"
+    },
+    "0321_S1_排练分段一｜21_小钗_固定调_不带主旋律.pdf": {
+      "bytes": 121614,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0321.pdf",
+      "sha256": "c0d4ad7255a3e3cf945123faa441f4e98604451a3b5ff2e27e1ac67e2f1b74a6"
+    },
+    "0322_S1_排练分段一｜22_南梆子_固定调_不带主旋律.pdf": {
+      "bytes": 118510,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0322.pdf",
+      "sha256": "ba0055bb0e982795f9021d40e99d9d6fbdbd851a1fae5833c187d00bd6d07a5f"
+    },
+    "0323_S1_排练分段一｜23_铝板琴_固定调_不带主旋律.pdf": {
+      "bytes": 166623,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0323.pdf",
+      "sha256": "a5735cd0ae5ab53e56868d9b29dc329d75fba048e41aed4bc5d3611c267dff8a"
+    },
+    "0324_S1_排练分段一｜24_颤音琴_固定调_不带主旋律.pdf": {
+      "bytes": 166282,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0324.pdf",
+      "sha256": "3de8adcc1676ee8dd12a0dc64aedde113db69ae8fa568c13f6a848b378261890"
+    },
+    "0325_S1_排练分段一｜25_管钟_固定调_不带主旋律.pdf": {
+      "bytes": 160506,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0325.pdf",
+      "sha256": "e239215addc3e7f587829ea2ce092fd832799552acc70ee0cc9868e6fedc7e46"
+    },
+    "0326_S1_排练分段一｜26_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 180154,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0326.pdf",
+      "sha256": "fbb65262870d50da62a5f1f55a10d01aa79362f96dcf0d98fe063a0b73df1aa8"
+    },
+    "0327_S1_排练分段一｜27_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 182789,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0327.pdf",
+      "sha256": "d0071ae0bb9efa4d47b960c558f76f39ecd9787bad499a18be3c2ab7f24b57ce"
+    },
+    "0328_S1_排练分段一｜28_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 175931,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0328.pdf",
+      "sha256": "cabd941632d11089e354f2a9c6e08fd0a1e6106064cfcb77ebcc0b88d2a33b5c"
+    },
+    "0329_S1_排练分段一｜29_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 190353,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0329.pdf",
+      "sha256": "694c7aafab9221960efd7e288d9cd8141bedf2cc6b923ea8df80110861426b25"
+    },
+    "0330_S1_排练分段一｜30_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 179232,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0330.pdf",
+      "sha256": "2bb523f720f66b2d0eac8649ecd9d931ae3d8825b4b7f3b0557c78d5754afaed"
+    },
+    "0331_S1_排练分段一｜01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 153220,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0331.pdf",
+      "sha256": "5234935b62827ed05f3198d8083c05854e7a5ebb6d1b8eb75b39d8d93bc1c7c6"
+    },
+    "0332_S1_排练分段一｜02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 174123,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0332.pdf",
+      "sha256": "2b847898605e522ac852777c4cd87c2977885bea58a13551a6d147f2b6371348"
+    },
+    "0333_S1_排练分段一｜03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 150372,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0333.pdf",
+      "sha256": "429d3d5cc4844772b8e4126ac4a677cd92a43919b1f5d5a0761c1b1e299fa1c1"
+    },
+    "0334_S1_排练分段一｜04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 178806,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0334.pdf",
+      "sha256": "d8ac4f461af77a128c83e5d2292471620bb110d50c08d8695eb9342dd941a784"
+    },
+    "0335_S1_排练分段一｜05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 203760,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0335.pdf",
+      "sha256": "5f6474c9ca85047baf85249c9040dd935c5c747738c371d7da3098a3082fe7d9"
+    },
+    "0336_S1_排练分段一｜06_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 193015,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0336.pdf",
+      "sha256": "bd91b9d358d5849a3c73886ccb94554d050f2cca25f2555cd2a19cd7b405b453"
+    },
+    "0337_S1_排练分段一｜07_唢呐_首调_不带主旋律.pdf": {
+      "bytes": 146739,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0337.pdf",
+      "sha256": "7c2194f3e453aa83ff41b48a607a82678baad079cca2469a0154a70deb15c759"
+    },
+    "0338_S1_排练分段一｜08_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 170274,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0338.pdf",
+      "sha256": "eb028b4a4658a2398dc59cab35e2522c3f97cacb02e50c7aa06697b0457d3e26"
+    },
+    "0339_S1_排练分段一｜09_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 148479,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0339.pdf",
+      "sha256": "d4bb512c8f060b092ca6057ea7e03f6063c1486864bd64e10995f1488e52b5d5"
+    },
+    "0340_S1_排练分段一｜10_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 173574,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0340.pdf",
+      "sha256": "a99577a768fe9cf218b28a70ebaba733c1ea084e7947b3e2f32c4eed180bcb37"
+    },
+    "0341_S1_排练分段一｜11_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 173542,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0341.pdf",
+      "sha256": "dc8522c97c922cbc200ae1328a45e6fe7bd67aeab1ce68eaf29ba47b34fcd2c9"
+    },
+    "0342_S1_排练分段一｜12_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 197063,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0342.pdf",
+      "sha256": "9161e8af8df9e79cbc0b318d08c90ef10d964911d69cfdd1f098784eef56c45e"
+    },
+    "0343_S1_排练分段一｜13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 199885,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0343.pdf",
+      "sha256": "7037383f613986bcc478b740a24e1a23e564f4792adaa2142ff8bda2ee0a52a6"
+    },
+    "0344_S1_排练分段一｜14_大阮_首调_不带主旋律.pdf": {
+      "bytes": 181078,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0344.pdf",
+      "sha256": "082c538b64872d764dc472d6aa79e1657108e2e1df1d90e96dbcc3d119be1562"
+    },
+    "0345_S1_排练分段一｜15_古筝_首调_不带主旋律.pdf": {
+      "bytes": 160215,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0345.pdf",
+      "sha256": "03192b2ac6c0a63068cab2c9d8e1e2af7e956c73e1da93650cf39ca91dc37ff4"
+    },
+    "0346_S1_排练分段一｜16_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 146650,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0346.pdf",
+      "sha256": "0450a98dc0b11e7e2d26113f8df3567270572b9259b39c5d607d49df0b3f0c75"
+    },
+    "0347_S1_排练分段一｜17_排鼓_首调_不带主旋律.pdf": {
+      "bytes": 164860,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0347.pdf",
+      "sha256": "c2bcf131d12e66c149bb9683214c36ab8ef6ab333676feae1ead50fffef75221"
+    },
+    "0348_S1_排练分段一｜18_小军鼓_首调_不带主旋律.pdf": {
+      "bytes": 142185,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0348.pdf",
+      "sha256": "bd347d9bfe7b81d513197b7898b1ba0511e06cb0b657378ef82545cd117ad8b4"
+    },
+    "0349_S1_排练分段一｜19_大鼓_首调_不带主旋律.pdf": {
+      "bytes": 122742,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0349.pdf",
+      "sha256": "8913c0faad75281854f48ff55f396db5db68c713b68de6baa3073616dd698a9c"
+    },
+    "0350_S1_排练分段一｜20_钹_首调_不带主旋律.pdf": {
+      "bytes": 138612,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0350.pdf",
+      "sha256": "ca069e3aa6b6b6e281e51a7a1c5b155200dfafa2f35f841983651fdbca6d7a8a"
+    },
+    "0351_S1_排练分段一｜21_小钗_首调_不带主旋律.pdf": {
+      "bytes": 121401,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0351.pdf",
+      "sha256": "dad0d1ad55584ea81abbdfb0940f154cc98676d3c8e92de704cad75ac836f7f9"
+    },
+    "0352_S1_排练分段一｜22_南梆子_首调_不带主旋律.pdf": {
+      "bytes": 118297,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0352.pdf",
+      "sha256": "a13c89b03deb217ebde56ed80518a53bfac9858ec5d933b77fa2d4a6a5be53a2"
+    },
+    "0353_S1_排练分段一｜23_铝板琴_首调_不带主旋律.pdf": {
+      "bytes": 163738,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0353.pdf",
+      "sha256": "f4934a86b921cf0e1194efd4d2066bc6005865972f0bc918ad9ac3c5af1604c1"
+    },
+    "0354_S1_排练分段一｜24_颤音琴_首调_不带主旋律.pdf": {
+      "bytes": 164133,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0354.pdf",
+      "sha256": "25da6d2056f3e136601cd58bd8cecc1420d2a73df7bf13aa92784888fc098dbe"
+    },
+    "0355_S1_排练分段一｜25_管钟_首调_不带主旋律.pdf": {
+      "bytes": 160309,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0355.pdf",
+      "sha256": "24d661532a694fd5cd22bda552beabb4ad4ea88118eb58c68d5a1af924287098"
+    },
+    "0356_S1_排练分段一｜26_高胡_首调_不带主旋律.pdf": {
+      "bytes": 174614,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0356.pdf",
+      "sha256": "38b2d559b26583a8f38afcd5c56c83472b6ca1aca69b89f800039c531cc11e10"
+    },
+    "0357_S1_排练分段一｜27_二胡_首调_不带主旋律.pdf": {
+      "bytes": 178976,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0357.pdf",
+      "sha256": "b58badad78655aab7715a969709c9299f764c4723ae16ecd66d0a1e7a1842789"
+    },
+    "0358_S1_排练分段一｜28_中胡_首调_不带主旋律.pdf": {
+      "bytes": 184966,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0358.pdf",
+      "sha256": "157bcf7692da0db0f29af2f8c5f1841fbe3839583ad986f46f20901477bfbee1"
+    },
+    "0359_S1_排练分段一｜29_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 197020,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0359.pdf",
+      "sha256": "5886274dc272177921def28df1ce7ad0da5cfc5ea6a17e84962ca0bd9671d1fe"
+    },
+    "0360_S1_排练分段一｜30_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 183771,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0360.pdf",
+      "sha256": "0fb90f93d7e39ce35f35867bba05520d0ede8ee41fc04c5ab6312572e8338ef1"
+    },
+    "0361_S2_排练分段二｜01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 128024,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0361.pdf",
+      "sha256": "b464b96251301e6a3affc52cfdc43ed54e4e9852f2430a29e569eab259ea109e"
+    },
+    "0362_S2_排练分段二｜02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 147279,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0362.pdf",
+      "sha256": "75d90fccb6ab866827f13aab89d55b195a049ffe33764affc2ad70ae77be47ff"
+    },
+    "0363_S2_排练分段二｜03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 150068,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0363.pdf",
+      "sha256": "877d42ca8f1330ad06cdebec3ff6944b9b50c2516a36a2b8339f38d89e13352b"
+    },
+    "0364_S2_排练分段二｜04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 146506,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0364.pdf",
+      "sha256": "028f578ee69836d16f6a23a07a7366cceb6a87acf893e18ce9c2fe8a793479d9"
+    },
+    "0365_S2_排练分段二｜05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 153235,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0365.pdf",
+      "sha256": "54653e75a9a6385037ba0e5486d5be138d1a62623e26ffdfe6ef289d23038a1f"
+    },
+    "0366_S2_排练分段二｜06_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 154587,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0366.pdf",
+      "sha256": "61c3d290929cc13bbac0e37df3e480a8f43b4f71caa21291d781344e6a22e17d"
+    },
+    "0367_S2_排练分段二｜07_唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 103619,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0367.pdf",
+      "sha256": "d39e8bd47e492183024f82042d2f3e9a1ab0080e1be6f5ca16a7c961e52cfe06"
+    },
+    "0368_S2_排练分段二｜08_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 103752,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0368.pdf",
+      "sha256": "427c35c054c16af50abfe8623d9df370c36a96949f26d8428ff9b6cada203c46"
+    },
+    "0369_S2_排练分段二｜09_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 99917,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0369.pdf",
+      "sha256": "923c7256961c92eebe9a1fe1e98773fc18aeafaac7c82e256b88f12e718d8f29"
+    },
+    "0370_S2_排练分段二｜10_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 162058,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0370.pdf",
+      "sha256": "73cad15c2cf98708f0ba0ebbd797b1e30c5c1b7816ff1d929adfdba9669a508c"
+    },
+    "0371_S2_排练分段二｜11_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 153977,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0371.pdf",
+      "sha256": "f678cea189508b7ac163bb1bf79d9249d9456246db8a445959942a110150f2cd"
+    },
+    "0372_S2_排练分段二｜12_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 151083,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0372.pdf",
+      "sha256": "87690800cf60d5c930fe9ff5f6995f0d7c1246b2b01407bbf30d046c15e5198e"
+    },
+    "0373_S2_排练分段二｜13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 157217,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0373.pdf",
+      "sha256": "85ac039acec9fa0d993e8d11055af75de52dcc1f1cbd5bedacbe8f9b5e397dce"
+    },
+    "0374_S2_排练分段二｜14_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 159307,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0374.pdf",
+      "sha256": "434ddd0d2a99710e94d907aefb9bc168c6788861e54a81cd2114eb436e7acdc1"
+    },
+    "0375_S2_排练分段二｜15_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 104241,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0375.pdf",
+      "sha256": "1cce45d9cd78ae252a9be215ecc719698bd91cf33d5bbca8ee4c7d0bcc21742d"
+    },
+    "0376_S2_排练分段二｜16_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 142389,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0376.pdf",
+      "sha256": "0223e4222a65e0235bda9c2014cfdfdbf75c8180bd6c1628d2848d18e8af9987"
+    },
+    "0377_S2_排练分段二｜17_排鼓_固定调_不带主旋律.pdf": {
+      "bytes": 148033,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0377.pdf",
+      "sha256": "0538096d5107a5040d22c32b2d37fa8fc74ba88af018362ab30381a1f2edcfee"
+    },
+    "0378_S2_排练分段二｜18_小军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 99768,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0378.pdf",
+      "sha256": "db7a7274915eb89ce44f08fed8e00c179dbb0943b011f8e9f712d7addf7d69d2"
+    },
+    "0379_S2_排练分段二｜19_大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 104315,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0379.pdf",
+      "sha256": "2e4a64666dfb7a08093ad8636434a901cb6d2a6ae18e4e8be45f21c33f5c5cea"
+    },
+    "0380_S2_排练分段二｜20_钹_固定调_不带主旋律.pdf": {
+      "bytes": 99763,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0380.pdf",
+      "sha256": "3b30481dbe1cf8c74fb819d2c8121d88c6c9feb5526d7933380a26cfafbedf79"
+    },
+    "0381_S2_排练分段二｜21_小钗_固定调_不带主旋律.pdf": {
+      "bytes": 124803,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0381.pdf",
+      "sha256": "0058802355388c43d858367abecf9c0b4cab13fe260facbd99b1786d54681572"
+    },
+    "0382_S2_排练分段二｜22_南梆子_固定调_不带主旋律.pdf": {
+      "bytes": 122227,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0382.pdf",
+      "sha256": "54f29bfa8447f77beef41e7e000a3ac0138ef28d494418b9aab3b5eefe64b470"
+    },
+    "0383_S2_排练分段二｜23_铝板琴_固定调_不带主旋律.pdf": {
+      "bytes": 99981,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0383.pdf",
+      "sha256": "2e774b915c98806c5ac753c77a3d5f1ef6cec500c87e8f8a4f71ecb4aae49737"
+    },
+    "0384_S2_排练分段二｜24_颤音琴_固定调_不带主旋律.pdf": {
+      "bytes": 99880,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0384.pdf",
+      "sha256": "08eed494ebda4f95b634df0fbb4173268f236c38c6a7282208ea4ebce3db1ea6"
+    },
+    "0385_S2_排练分段二｜25_管钟_固定调_不带主旋律.pdf": {
+      "bytes": 100312,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0385.pdf",
+      "sha256": "6f4b184dfcd2ad09c451622f8fe558a0ec0d350503398832bdf847087dd5ad58"
+    },
+    "0386_S2_排练分段二｜26_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 146170,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0386.pdf",
+      "sha256": "b7bbcf547655549b7967b43879888b2113db888a01aa8f234ca4ea9ff81f8049"
+    },
+    "0387_S2_排练分段二｜27_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 145711,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0387.pdf",
+      "sha256": "975214410b5083a614246e8ee163783fea11f8579bf54a05de48af9e71820fb8"
+    },
+    "0388_S2_排练分段二｜28_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 145258,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0388.pdf",
+      "sha256": "6168c350fba20e5fa4da836d6c488f5dd4fe4a7be8309249f96417e69ff2dc31"
+    },
+    "0389_S2_排练分段二｜29_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 157024,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0389.pdf",
+      "sha256": "3278cb6ec3464963eded4069f30e493283a2781ff56d052fc784f94318ffa01f"
+    },
+    "0390_S2_排练分段二｜30_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 149695,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0390.pdf",
+      "sha256": "0fea9afa1b54d5ee261122359eadcd6102d64c23b2393cc8bc8004e0c444ca3f"
+    },
+    "0391_S2_排练分段二｜01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 127807,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0391.pdf",
+      "sha256": "bad401b5952d3e662a1018798c4b6fe7858a2c79fb7eccb19c8e66903dfecae3"
+    },
+    "0392_S2_排练分段二｜02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 147066,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0392.pdf",
+      "sha256": "0dfee78244b84884483e8df5e8fcf6c626140662430345ca8ff1c7f2ab6d120e"
+    },
+    "0393_S2_排练分段二｜03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 149855,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0393.pdf",
+      "sha256": "afb060e2dc7fefbd9f67824449c4c9ce001ed9bf19298f70bfd1604c094b8929"
+    },
+    "0394_S2_排练分段二｜04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 146277,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0394.pdf",
+      "sha256": "ac2fd0d7fae5e606a1b9b42894df457d46722a768deb548672648543ffea9661"
+    },
+    "0395_S2_排练分段二｜05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 152958,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0395.pdf",
+      "sha256": "5a51b0f14ce7b9aa89830a03d69fcbf6850fbd4d33402758cce97d6c21bf5524"
+    },
+    "0396_S2_排练分段二｜06_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 154342,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0396.pdf",
+      "sha256": "fef876ea1c568d92c52a86927d6ab183bfd756e96c6c0cd197e44628812eeedc"
+    },
+    "0397_S2_排练分段二｜07_唢呐_首调_不带主旋律.pdf": {
+      "bytes": 103406,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0397.pdf",
+      "sha256": "0b76fb9b70fcf963b136f7b5bcea9bbe15ee261aa4d53ad66e5fcda800cf82f5"
+    },
+    "0398_S2_排练分段二｜08_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 103555,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0398.pdf",
+      "sha256": "1db29c05a16bc8b27153c00f32f006a9a456011322ce573675b2385a34eba697"
+    },
+    "0399_S2_排练分段二｜09_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 99720,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0399.pdf",
+      "sha256": "a0f8fdfe55b98dd537b27cd9e76e1b46b4cada62ccf7b40a21d40c9e784ad105"
+    },
+    "0400_S2_排练分段二｜10_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 161829,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0400.pdf",
+      "sha256": "c4369777dd3237b63fb4a6a2c17df1666d8bab4e4c1091d5fe561775b19fb147"
+    },
+    "0401_S2_排练分段二｜11_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 153748,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0401.pdf",
+      "sha256": "3583eda937abc2998d2f27d0f256e6a1c422d975a26f2797169bf430764c174c"
+    },
+    "0402_S2_排练分段二｜12_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 150886,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0402.pdf",
+      "sha256": "2362c025d491b8af2b4e3d61e0c04c0835e38e0dd70727239baab200478d6732"
+    },
+    "0403_S2_排练分段二｜13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 157004,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0403.pdf",
+      "sha256": "5657600c8ac486d914999a28b2a611b1e75bc40f99c4a638d6cf0c7b058c25e0"
+    },
+    "0404_S2_排练分段二｜14_大阮_首调_不带主旋律.pdf": {
+      "bytes": 159062,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0404.pdf",
+      "sha256": "b62b08999a459b57d9adcec08dddfb53ca04256ce5aefeb683473cd7ecaa3f35"
+    },
+    "0405_S2_排练分段二｜15_古筝_首调_不带主旋律.pdf": {
+      "bytes": 104044,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0405.pdf",
+      "sha256": "dc070aac3285756d0d14959c64c21fb140ac1b98d017b4880a6966e31be7b9b6"
+    },
+    "0406_S2_排练分段二｜16_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 142357,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0406.pdf",
+      "sha256": "b59aac443b4bb5986a4769064a0e755387278fdacf2e1614c07d1196e3fd7ae4"
+    },
+    "0407_S2_排练分段二｜17_排鼓_首调_不带主旋律.pdf": {
+      "bytes": 147836,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0407.pdf",
+      "sha256": "bd0babbd58430e45f32ca2de428a4860ae0ed9f3db91597380764f03611d3bc8"
+    },
+    "0408_S2_排练分段二｜18_小军鼓_首调_不带主旋律.pdf": {
+      "bytes": 99507,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0408.pdf",
+      "sha256": "8e0155ff4e45d9efaebaeaf9020e74511f92d6f2cab797081485a466fa9649e9"
+    },
+    "0409_S2_排练分段二｜19_大鼓_首调_不带主旋律.pdf": {
+      "bytes": 104086,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0409.pdf",
+      "sha256": "b3d46db0aa8a2ddf22d4b65338f1348a03160d98835588f4180fe43a73214857"
+    },
+    "0410_S2_排练分段二｜20_钹_首调_不带主旋律.pdf": {
+      "bytes": 99550,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0410.pdf",
+      "sha256": "97f285ff39ed26fc34e4dd4d6ab5aaa69d7ff9e035085ed5d08ec670a36ddb22"
+    },
+    "0411_S2_排练分段二｜21_小钗_首调_不带主旋律.pdf": {
+      "bytes": 124606,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0411.pdf",
+      "sha256": "ac63167b6b2f4fb30e1bbdd034e79e9b251ca653790538a0194c820ff9eaba0c"
+    },
+    "0412_S2_排练分段二｜22_南梆子_首调_不带主旋律.pdf": {
+      "bytes": 121966,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0412.pdf",
+      "sha256": "39c910e3bd06df2c179989310793c13bd5a7def13b433375e118e50b2f3e8310"
+    },
+    "0413_S2_排练分段二｜23_铝板琴_首调_不带主旋律.pdf": {
+      "bytes": 99720,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0413.pdf",
+      "sha256": "b9ab1fce1da4dcf5924d0db375f2837cd96e6177e348616190538d5259d34a00"
+    },
+    "0414_S2_排练分段二｜24_颤音琴_首调_不带主旋律.pdf": {
+      "bytes": 99603,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0414.pdf",
+      "sha256": "070deb3370726852651e7da6082fac0456b40fa3d3be06b28022ace49a86b597"
+    },
+    "0415_S2_排练分段二｜25_管钟_首调_不带主旋律.pdf": {
+      "bytes": 100083,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0415.pdf",
+      "sha256": "2c7aa0d999f02c9776e44694f07c81ed9431b194f468bc903f8e6d36831a9716"
+    },
+    "0416_S2_排练分段二｜26_高胡_首调_不带主旋律.pdf": {
+      "bytes": 145941,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0416.pdf",
+      "sha256": "678b303e36245cab170df307c0424f2086586f8a72c9ed31018db44b185db194"
+    },
+    "0417_S2_排练分段二｜27_二胡_首调_不带主旋律.pdf": {
+      "bytes": 145498,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0417.pdf",
+      "sha256": "dbd6870a8ec701d10a67ba5867ff338f941847f830cd0d1291e335b7ab5996f2"
+    },
+    "0418_S2_排练分段二｜28_中胡_首调_不带主旋律.pdf": {
+      "bytes": 145029,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0418.pdf",
+      "sha256": "1ec68d911d14c9fb947f3f5156540529e64e3014cda55b1ae5e7c9cf43c57b58"
+    },
+    "0419_S2_排练分段二｜29_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 156779,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0419.pdf",
+      "sha256": "64e100cd2398284adeca16baec44d69cb8242cb0fcf3e659bb7e9c22b2d68b77"
+    },
+    "0420_S2_排练分段二｜30_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 149498,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0420.pdf",
+      "sha256": "007d60f4d7aa59d8c18f25e69c3e7e3d0c552e58067eb3c778db02f9c0843706"
+    },
+    "0421_S3_排练分段三｜01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 198132,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0421.pdf",
+      "sha256": "bbfffcde1a6bc7dad035e3f06f064f6e4ca1a22be65602aed27a81036af3d038"
+    },
+    "0422_S3_排练分段三｜02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 184319,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0422.pdf",
+      "sha256": "2c65a551c1c31e3ed70ca31fbab33e237614bb793d9bac438a0eebc27196ab9e"
+    },
+    "0423_S3_排练分段三｜03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 198660,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0423.pdf",
+      "sha256": "607d86953f8485f85497346f5b39b3be277d8241236377f74a4687080044c1c6"
+    },
+    "0424_S3_排练分段三｜04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 213005,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0424.pdf",
+      "sha256": "7f2267c27c52e1c522b73119bb0e1f72c883d901bb9bad48b19d764508d5299f"
+    },
+    "0425_S3_排练分段三｜05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 228827,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0425.pdf",
+      "sha256": "1af14e15ddde08065257c43aab2da47744bb6d69850ad1e76498c1829a9d99e2"
+    },
+    "0426_S3_排练分段三｜06_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 226205,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0426.pdf",
+      "sha256": "5e9ae02365932ad2c322f23728777e6560ebd122af4648ed9f4dc3d747665c52"
+    },
+    "0427_S3_排练分段三｜07_唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 202271,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0427.pdf",
+      "sha256": "fa300e2d6bc8bf3ccd8a39cab208a674c15affac14b57f04a684bd521cc6f87b"
+    },
+    "0428_S3_排练分段三｜08_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 172436,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0428.pdf",
+      "sha256": "17ce45d291b6ead5248f2c5c8f0a197897688997f3309f550fbe2fa54935fc39"
+    },
+    "0429_S3_排练分段三｜09_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 176747,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0429.pdf",
+      "sha256": "3b693068ffa4e48b398520978ebfa851521702da68b3018072249c0855787a48"
+    },
+    "0430_S3_排练分段三｜10_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 268018,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0430.pdf",
+      "sha256": "a3c0c44c7af39cd95a0335cdb8dd9744562fece42b07a3301b679ccd8d40ac2e"
+    },
+    "0431_S3_排练分段三｜11_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 228130,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0431.pdf",
+      "sha256": "f25286a3428ff64b270ce911dcf7de5deb82fa71f7445b43141dac93117deff2"
+    },
+    "0432_S3_排练分段三｜12_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 230872,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0432.pdf",
+      "sha256": "f3c33b39598088470a0f0ba6cb0c7a496973d8423ed2f3908f832750daf17bf1"
+    },
+    "0433_S3_排练分段三｜13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 223785,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0433.pdf",
+      "sha256": "a3725d2d169d083e645143dcfcfacdb28a239e2f520fc8c15881a6ccd8473d58"
+    },
+    "0434_S3_排练分段三｜14_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 235475,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0434.pdf",
+      "sha256": "781f42ca1cf00278cb75581bac8713dce27ce9b06b196097648440e6322fd018"
+    },
+    "0435_S3_排练分段三｜15_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 217548,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0435.pdf",
+      "sha256": "4a23f8ef43d8d8f5f7f230ad3610e8c8b0c0ac073b969794ccf00438224305ba"
+    },
+    "0436_S3_排练分段三｜16_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 163434,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0436.pdf",
+      "sha256": "78fa3b0d71bd7ae5204de66d5a3cd22935b89ae181e215b75675a1ce0fc8a2d3"
+    },
+    "0437_S3_排练分段三｜17_排鼓_固定调_不带主旋律.pdf": {
+      "bytes": 161839,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0437.pdf",
+      "sha256": "a977d203fab2dff0641de88b9e680de44c42f0793ba195f9d1e98bb2ec248d66"
+    },
+    "0438_S3_排练分段三｜18_小军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 120318,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0438.pdf",
+      "sha256": "a99688679a4123c79a9bcf5e89a00579a40af83b0e11fc10bedcdcad7196746a"
+    },
+    "0439_S3_排练分段三｜19_大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 131385,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0439.pdf",
+      "sha256": "63772e4098f5ed3cf39c935779a9a72827bf5033374254cc55f88f58f6d2ff08"
+    },
+    "0440_S3_排练分段三｜20_钹_固定调_不带主旋律.pdf": {
+      "bytes": 126067,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0440.pdf",
+      "sha256": "d219ea3dc315a4739f9bdc3b241ea1bb719bd40ef363b2721c810f0e0f038afb"
+    },
+    "0441_S3_排练分段三｜21_小钗_固定调_不带主旋律.pdf": {
+      "bytes": 137890,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0441.pdf",
+      "sha256": "0e1c95e4f9818e2f441843fd56fbd052f32fd39dd59bcb049deedf8f72af0c27"
+    },
+    "0442_S3_排练分段三｜22_南梆子_固定调_不带主旋律.pdf": {
+      "bytes": 132471,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0442.pdf",
+      "sha256": "38ec89c71d57f1a479a89d3457ed4d97aace934cde62000de1c08d8f10956bbe"
+    },
+    "0443_S3_排练分段三｜23_铝板琴_固定调_不带主旋律.pdf": {
+      "bytes": 100141,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0443.pdf",
+      "sha256": "da4c249d94c7f39419d2fb2a60f94bc2250b6950d0cca92f9ac278464c753f41"
+    },
+    "0444_S3_排练分段三｜24_颤音琴_固定调_不带主旋律.pdf": {
+      "bytes": 100040,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0444.pdf",
+      "sha256": "6bc5c693bd38e5b75c2e76cdc91e4292f2eda285de43d003df2761d1027b3f9c"
+    },
+    "0445_S3_排练分段三｜25_管钟_固定调_不带主旋律.pdf": {
+      "bytes": 99944,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0445.pdf",
+      "sha256": "d01730d4653a17da8f5d26216a61e6043ffda6bba29c558c1ac668fdeac0e10f"
+    },
+    "0446_S3_排练分段三｜26_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 252871,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0446.pdf",
+      "sha256": "a7aa0b9e906730419923b95a1522097d25e59147e4d91757a71a5c175c0d7a5d"
+    },
+    "0447_S3_排练分段三｜27_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 268782,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0447.pdf",
+      "sha256": "fb8a0901e4775970e80e182175832a8dde95ae0fc56011e86a883fb4c0475340"
+    },
+    "0448_S3_排练分段三｜28_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 213397,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0448.pdf",
+      "sha256": "d84afed14591b1c011aed3177a03fee76772ffb4b38c27b2692c6be4ef92004e"
+    },
+    "0449_S3_排练分段三｜29_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 218657,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0449.pdf",
+      "sha256": "b30c07c54ef7e122d1a5d29d7c38251a30080b1275f912d5916d0d3c42742a57"
+    },
+    "0450_S3_排练分段三｜30_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 191447,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0450.pdf",
+      "sha256": "1db415814cab511858cb4e377e2dd6ace039c4e0d18956fdccddfb4a7b20e547"
+    },
+    "0451_S3_排练分段三｜01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 192330,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0451.pdf",
+      "sha256": "b99ebc39dd316a7f6c1c278b86bb5517b4964621145f11157573d653ff2afd21"
+    },
+    "0452_S3_排练分段三｜02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 180281,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0452.pdf",
+      "sha256": "0f20b31794281b70662663d08e929744a1865995851ab336aad86d7a871c9588"
+    },
+    "0453_S3_排练分段三｜03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 191927,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0453.pdf",
+      "sha256": "ca986156a72d99bf00494f4e9b30d8adc573af0e021c18887f4c29f5a6fadc55"
+    },
+    "0454_S3_排练分段三｜04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 199128,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0454.pdf",
+      "sha256": "d89ce9d25cd95e67658624f7691849f2bb6b9f29f68969a24c712e01dfe767f7"
+    },
+    "0455_S3_排练分段三｜05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 237143,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0455.pdf",
+      "sha256": "39b7c0f6ec765ad7e5a8ec84a839c889ea7d236baa24d138fcb328e87394843a"
+    },
+    "0456_S3_排练分段三｜06_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 227480,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0456.pdf",
+      "sha256": "902c51cd2d3596b401f01ad16fe3aa5610a6fcfc7abf846b3b8cf36e58e402b3"
+    },
+    "0457_S3_排练分段三｜07_唢呐_首调_不带主旋律.pdf": {
+      "bytes": 199575,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0457.pdf",
+      "sha256": "206707af333563a00e26f42436b3600abda0e845ebd4f5f9249b290b564ea93a"
+    },
+    "0458_S3_排练分段三｜08_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 173084,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0458.pdf",
+      "sha256": "df92b0619a33fcd70e35dd6efd249ace59657ffd258486107360ec347a2632f9"
+    },
+    "0459_S3_排练分段三｜09_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 176422,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0459.pdf",
+      "sha256": "80e5407b158ed24a46f4000ddcf49bd332c15c94b75fe42b607db621401d3add"
+    },
+    "0460_S3_排练分段三｜10_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 256669,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0460.pdf",
+      "sha256": "3f2efbc70ca382bdc0bac64d696aa1ab9782a7413611582c8bc7674ba36f73dc"
+    },
+    "0461_S3_排练分段三｜11_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 217309,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0461.pdf",
+      "sha256": "165bbbdcd23f5b5ee0e74f44122d33be39e5f21e16af5f5e81bd6b17e4c70258"
+    },
+    "0462_S3_排练分段三｜12_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 222706,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0462.pdf",
+      "sha256": "0bae8cb3f1d0f67c57c6f6a02877f0ee8029a110d4ec1ba80e43a5f02335285f"
+    },
+    "0463_S3_排练分段三｜13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 232324,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0463.pdf",
+      "sha256": "462be87dd8d53de43415f77260c2acfa4eda95a3f216be663c44a64f9de0986f"
+    },
+    "0464_S3_排练分段三｜14_大阮_首调_不带主旋律.pdf": {
+      "bytes": 237363,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0464.pdf",
+      "sha256": "bff4ad8f7e2e5d5b7c6c6c58abf40d0d6c252c18ccca80bbba4863a6b73a6896"
+    },
+    "0465_S3_排练分段三｜15_古筝_首调_不带主旋律.pdf": {
+      "bytes": 192550,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0465.pdf",
+      "sha256": "0b4747ded915fff49a80f7dd72bae4925d18a3747c4d5978614d179230228048"
+    },
+    "0466_S3_排练分段三｜16_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 142206,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0466.pdf",
+      "sha256": "96cd7556954411c64de0727be866990445414e0445200c8639639670be209fe1"
+    },
+    "0467_S3_排练分段三｜17_排鼓_首调_不带主旋律.pdf": {
+      "bytes": 160938,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0467.pdf",
+      "sha256": "37be2cc01fb3c558ab979354f2a4bfb2801c58ae99735521046b57b27f05940a"
+    },
+    "0468_S3_排练分段三｜18_小军鼓_首调_不带主旋律.pdf": {
+      "bytes": 120121,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0468.pdf",
+      "sha256": "c6aac08c8cda908a708b38a98a286f63465a9a67530d2f330f13a6ca50745090"
+    },
+    "0469_S3_排练分段三｜19_大鼓_首调_不带主旋律.pdf": {
+      "bytes": 131140,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0469.pdf",
+      "sha256": "e29553a1a826f320b15cf6af68b69d30287800893a53a00a2320096794022101"
+    },
+    "0470_S3_排练分段三｜20_钹_首调_不带主旋律.pdf": {
+      "bytes": 125854,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0470.pdf",
+      "sha256": "737b322fe4e7939432e4072b346794a0589bc1419bfc9cee66129531bbe07798"
+    },
+    "0471_S3_排练分段三｜21_小钗_首调_不带主旋律.pdf": {
+      "bytes": 137661,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0471.pdf",
+      "sha256": "147e07e168adcf3ee790bbaeef5e0961b0816685a5ea1f2dedfc8dea61619a1d"
+    },
+    "0472_S3_排练分段三｜22_南梆子_首调_不带主旋律.pdf": {
+      "bytes": 132242,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0472.pdf",
+      "sha256": "1470348639896264cab42d146b9e523aa94cc783eaff797404bf5046b4f1abff"
+    },
+    "0473_S3_排练分段三｜23_铝板琴_首调_不带主旋律.pdf": {
+      "bytes": 99928,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0473.pdf",
+      "sha256": "251124e570cbaa8b98b476f88837be515f6e0e38d7fb17eff0161f5701e94ee0"
+    },
+    "0474_S3_排练分段三｜24_颤音琴_首调_不带主旋律.pdf": {
+      "bytes": 99811,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0474.pdf",
+      "sha256": "761c44439541845255e72c4d47eb02100a8cdac1ba6fb98fa5bba44627482b0c"
+    },
+    "0475_S3_排练分段三｜25_管钟_首调_不带主旋律.pdf": {
+      "bytes": 99699,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0475.pdf",
+      "sha256": "3bc6e6e92bacae55756b62fa5eaf5fdc472c5a595423e3235e217613ee5e6a5f"
+    },
+    "0476_S3_排练分段三｜26_高胡_首调_不带主旋律.pdf": {
+      "bytes": 243186,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0476.pdf",
+      "sha256": "acc1b0fec36f1351e6c04e48477cc36b307a851e0c353edff5234f2db9dc142f"
+    },
+    "0477_S3_排练分段三｜27_二胡_首调_不带主旋律.pdf": {
+      "bytes": 252417,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0477.pdf",
+      "sha256": "c1428f467a0280dde2add18cfd1edae3e7e8310510f24f826df7413854e25272"
+    },
+    "0478_S3_排练分段三｜28_中胡_首调_不带主旋律.pdf": {
+      "bytes": 224642,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0478.pdf",
+      "sha256": "6a24a64a80c29b9610e356c4e4a8e224dd2180aca89fd169392d67500215c7c5"
+    },
+    "0479_S3_排练分段三｜29_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 220732,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0479.pdf",
+      "sha256": "3155941c49f6cd4b744a97fa437cd1326dd52f0a2302d267540b1fced30289a8"
+    },
+    "0480_S3_排练分段三｜30_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 192866,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0480.pdf",
+      "sha256": "20d01301ef43e8dba70f3598bd62d5228fc79e604913d6e7bc24e2d9dd106747"
+    },
+    "0481_S4_排练分段四｜01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 161812,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0481.pdf",
+      "sha256": "eaf86e3369b8276a65491f35771d1db37568e351b8483ee5ebd255ec7a389b30"
+    },
+    "0482_S4_排练分段四｜02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 156350,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0482.pdf",
+      "sha256": "6bc5eade17e643915b94fd0dabd6b086b60ef04e4432c47c9de39d4f9593227c"
+    },
+    "0483_S4_排练分段四｜03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 158004,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0483.pdf",
+      "sha256": "fdf835417f9a620975b7b198667d0cc5e224c81391e3181d00f1ae8777a6d4ee"
+    },
+    "0484_S4_排练分段四｜04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 195335,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0484.pdf",
+      "sha256": "79aee2f15c74f3afd38f35b21079face71ae34d7af0a2abb9fc16ae04df480c8"
+    },
+    "0485_S4_排练分段四｜05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 186569,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0485.pdf",
+      "sha256": "0d21f85b3e7390adfa79cf53e9e97af4dd5a170902e92ccf0238ca793ab226ea"
+    },
+    "0486_S4_排练分段四｜06_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 181371,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0486.pdf",
+      "sha256": "01149e82b2254ad7d0b26753462325bdbc996ea8deae85dcb7a8d9a2a875e9d1"
+    },
+    "0487_S4_排练分段四｜07_唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 157492,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0487.pdf",
+      "sha256": "29b8ad2b5f11f0d2599b9b3c08555658c50f860fd4f6657cf88299efc1b45dba"
+    },
+    "0488_S4_排练分段四｜08_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 153896,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0488.pdf",
+      "sha256": "2f81f1d3af2dce7eb94f149fd1719b9f241ad1307b2a1c654053b32d8d00fbb5"
+    },
+    "0489_S4_排练分段四｜09_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 152623,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0489.pdf",
+      "sha256": "50315288bcbddeda60a7521ecc6a0c29af8029b216244d53364fe727720f33eb"
+    },
+    "0490_S4_排练分段四｜10_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 197958,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0490.pdf",
+      "sha256": "34c951f7a5f1ce2a9532ea82af6c3d1ed383f71240fd5de18039e9b27f74e0ff"
+    },
+    "0491_S4_排练分段四｜11_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 185142,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0491.pdf",
+      "sha256": "ecc9cf11302605f6680e631b729408ea759e2ffd772f309d562c10281d686b9d"
+    },
+    "0492_S4_排练分段四｜12_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 180757,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0492.pdf",
+      "sha256": "b7954aa4dde3e47132c6517a76191ed3f7f08731981c74493de34658cc6bc20e"
+    },
+    "0493_S4_排练分段四｜13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 186719,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0493.pdf",
+      "sha256": "a91b82f470b0362e7768b2b7e3f99799b99d5ad184d02e2cbf04cab23beeb0a0"
+    },
+    "0494_S4_排练分段四｜14_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 184949,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0494.pdf",
+      "sha256": "736ba9d98f465df146e17c86b4efdaf11a874fe6fb89a3a2e328e531f2502f78"
+    },
+    "0495_S4_排练分段四｜15_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 149814,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0495.pdf",
+      "sha256": "84c7a928f7440eb13864d4f9324670a5e477a0185c8e296ebe2ec32ddbe51cb4"
+    },
+    "0496_S4_排练分段四｜16_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 149167,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0496.pdf",
+      "sha256": "a7a9512f5ee9df5132ee0ee51ca6116d6661374cdc56a294bddcc19e5d5ad12e"
+    },
+    "0497_S4_排练分段四｜17_排鼓_固定调_不带主旋律.pdf": {
+      "bytes": 148779,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0497.pdf",
+      "sha256": "5cb372b3e41f59b8c96ac774240cf348398d4f0607e3a87d315e8310f7523147"
+    },
+    "0498_S4_排练分段四｜18_小军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 141160,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0498.pdf",
+      "sha256": "69cfca2ee7d8e8e6bd17d9a745ce98ceed06abd160c7b68405ee803ad68fee00"
+    },
+    "0499_S4_排练分段四｜19_大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 125386,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0499.pdf",
+      "sha256": "cb7f6c48df92c7d7ab015db64ec3d9615bf1bd634d3bbe448e32a0169fc4164f"
+    },
+    "0500_S4_排练分段四｜20_钹_固定调_不带主旋律.pdf": {
+      "bytes": 121363,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0500.pdf",
+      "sha256": "51aeeddc0daa7445e858398142690f19a87a9ef88c256f35c2ddf112a8578151"
+    },
+    "0501_S4_排练分段四｜21_小钗_固定调_不带主旋律.pdf": {
+      "bytes": 103464,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0501.pdf",
+      "sha256": "befd9d72e9c0b1a470e7e2c14d3ede94164ad2e4c736c8acddeb895bfb60c213"
+    },
+    "0502_S4_排练分段四｜22_南梆子_固定调_不带主旋律.pdf": {
+      "bytes": 100343,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0502.pdf",
+      "sha256": "1bce8dd994163f368d553c45e47a559cfae461f54ee269c0a69b6b1c1a2f5542"
+    },
+    "0503_S4_排练分段四｜23_铝板琴_固定调_不带主旋律.pdf": {
+      "bytes": 100471,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0503.pdf",
+      "sha256": "65d8a6afe08b9e37a54e891665637f80d435937502b97cd85213354f5d8f5a60"
+    },
+    "0504_S4_排练分段四｜24_颤音琴_固定调_不带主旋律.pdf": {
+      "bytes": 100322,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0504.pdf",
+      "sha256": "6821bb0a0516398695f86b7b21f17bb329571200401ecec4040190d1673cec05"
+    },
+    "0505_S4_排练分段四｜25_管钟_固定调_不带主旋律.pdf": {
+      "bytes": 121976,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0505.pdf",
+      "sha256": "f0e88562886501cf35c2fbbb90ae04d2385595e48292d346084bcf305b8d282d"
+    },
+    "0506_S4_排练分段四｜26_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 185739,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0506.pdf",
+      "sha256": "1726b621d68765ffbc2125e3c64b0d147c28381ec3043685c5f92960f6f229af"
+    },
+    "0507_S4_排练分段四｜27_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 178165,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0507.pdf",
+      "sha256": "458c3d1d3e859313e40e49878d73de07e980a730f79eae0281ab721a83aff12b"
+    },
+    "0508_S4_排练分段四｜28_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 174155,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0508.pdf",
+      "sha256": "351371e19c3737959fd33cdbb4d5133c400ef076130dcc8288a383ddb6022669"
+    },
+    "0509_S4_排练分段四｜29_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 176906,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0509.pdf",
+      "sha256": "7a2a28c7fee80bf61fd43a00b6d8ac4c94a5b4ccc26d27fd189b3be8e71582c1"
+    },
+    "0510_S4_排练分段四｜30_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 175418,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0510.pdf",
+      "sha256": "662f717dc81d752638e32a7039b15e83e99df4918cc9a5af4a15bf00393e3371"
+    },
+    "0511_S4_排练分段四｜01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 136649,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0511.pdf",
+      "sha256": "87138649a28c06792efd7fac887d9db2a65209514cb948efbb296c72dec66b1b"
+    },
+    "0512_S4_排练分段四｜02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 135060,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0512.pdf",
+      "sha256": "b14b594797c3159bc76dcce73169d42d24ff631505eff5c97fd1e08f25506bfd"
+    },
+    "0513_S4_排练分段四｜03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 155668,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0513.pdf",
+      "sha256": "3a2cb730ffa967b5eae217db082f2a40b8a3c7e73538935a382253da4e69b5d9"
+    },
+    "0514_S4_排练分段四｜04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 178823,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0514.pdf",
+      "sha256": "905f16279c4f7271d92ed77773e189e1f5e0528e94bdcaa3712e208ce33c42aa"
+    },
+    "0515_S4_排练分段四｜05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 199270,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0515.pdf",
+      "sha256": "fd01eb6d87580c2104226758131e0aa8ef53b77796c2ae9029a83a3980a56c72"
+    },
+    "0516_S4_排练分段四｜06_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 184748,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0516.pdf",
+      "sha256": "6df88b1f861f2cd79494ce54a5d4c8a2fd022b10c228fa6d0a6afc122cc90781"
+    },
+    "0517_S4_排练分段四｜07_唢呐_首调_不带主旋律.pdf": {
+      "bytes": 132504,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0517.pdf",
+      "sha256": "1c6ba33e929591b784b9332428559c56742614196c59efcc8cf5a005443ddb36"
+    },
+    "0518_S4_排练分段四｜08_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 135037,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0518.pdf",
+      "sha256": "9823abb0a205f920e6d7920a6baa63148c5853a9bcd4803700db4fd7e0f9e4ab"
+    },
+    "0519_S4_排练分段四｜09_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 153553,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0519.pdf",
+      "sha256": "3f867dbe5da8892bc54db8c7020b070e59bf50bf140948641aaf44e4baf5bef4"
+    },
+    "0520_S4_排练分段四｜10_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 167931,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0520.pdf",
+      "sha256": "a14f4e0101299794215579bb2097684f8122ab59fc85a5ac8b9b717051ead655"
+    },
+    "0521_S4_排练分段四｜11_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 158378,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0521.pdf",
+      "sha256": "cda7b34401f73080ef89c5c79cf4fbc5ec4d336b1a8a94f83ed0e17b29ed874e"
+    },
+    "0522_S4_排练分段四｜12_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 181782,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0522.pdf",
+      "sha256": "49f5c293c9748a690f9c697ef44a4880c85e1cbef06128f604df37b5433584a3"
+    },
+    "0523_S4_排练分段四｜13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 180801,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0523.pdf",
+      "sha256": "b5b506334abd2c2d05c946d55c1ddd5b544d538fb30fb1c974b3a2960aa3e421"
+    },
+    "0524_S4_排练分段四｜14_大阮_首调_不带主旋律.pdf": {
+      "bytes": 189638,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0524.pdf",
+      "sha256": "18da2a4e7f39a6c68df7ee906cae4d7e779eb5ce78ba7389c71197825023f893"
+    },
+    "0525_S4_排练分段四｜15_古筝_首调_不带主旋律.pdf": {
+      "bytes": 146583,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0525.pdf",
+      "sha256": "293324cf04f4e8fa4a2528ac73ef5407618db0d5e61115168407778165b5110b"
+    },
+    "0526_S4_排练分段四｜16_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 149301,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0526.pdf",
+      "sha256": "7a10d355a4ddf39ee237a5ed9b7a97ac0d60ea7d774d54e81f57effe4a36cf3b"
+    },
+    "0527_S4_排练分段四｜17_排鼓_首调_不带主旋律.pdf": {
+      "bytes": 147307,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0527.pdf",
+      "sha256": "0f04a430ce804d41013ca63bfa25a89633b50e12a7f2214d705135376911b44f"
+    },
+    "0528_S4_排练分段四｜18_小军鼓_首调_不带主旋律.pdf": {
+      "bytes": 140729,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0528.pdf",
+      "sha256": "6a11274883a5af3d319f29314b73c37c93f4eb65251fbec3ccce96531cb8d1df"
+    },
+    "0529_S4_排练分段四｜19_大鼓_首调_不带主旋律.pdf": {
+      "bytes": 124938,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0529.pdf",
+      "sha256": "d3da349263168b4e7e320fe4185b585ed64db0162dd248f43042ce96cefcffaa"
+    },
+    "0530_S4_排练分段四｜20_钹_首调_不带主旋律.pdf": {
+      "bytes": 120884,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0530.pdf",
+      "sha256": "8e65ed52383c1e99366853327081a6c3ca53f2fb9549d656a363c9a7a41f51b0"
+    },
+    "0531_S4_排练分段四｜21_小钗_首调_不带主旋律.pdf": {
+      "bytes": 103017,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0531.pdf",
+      "sha256": "6f2b238097dd0a3453c3620fcdfa7e2882a4fc6ea1f8e9f9a4a62a5d1191a682"
+    },
+    "0532_S4_排练分段四｜22_南梆子_首调_不带主旋律.pdf": {
+      "bytes": 99896,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0532.pdf",
+      "sha256": "b9b4b7a5cfaf3c3b31160042ef85ababcfe7985fe02b2293e37097fc58cc51c0"
+    },
+    "0533_S4_排练分段四｜23_铝板琴_首调_不带主旋律.pdf": {
+      "bytes": 99992,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0533.pdf",
+      "sha256": "f45a31bf09e09218419d49984a19d8abd92d897a23634c21ed6a3ad40dc3c0a7"
+    },
+    "0534_S4_排练分段四｜24_颤音琴_首调_不带主旋律.pdf": {
+      "bytes": 99875,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0534.pdf",
+      "sha256": "e0cc7515d780cb06efc73d8f1fdbdde3429c0f067ce2fce689bcf6ae272484e2"
+    },
+    "0535_S4_排练分段四｜25_管钟_首调_不带主旋律.pdf": {
+      "bytes": 120761,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0535.pdf",
+      "sha256": "457c2fd8eea6f4b2070ea694f60b994003d39b21ea72c1ea507ae507d338be77"
+    },
+    "0536_S4_排练分段四｜26_高胡_首调_不带主旋律.pdf": {
+      "bytes": 179916,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0536.pdf",
+      "sha256": "5fdcfea7de07064a4f22b43bb5e174acdcb3a79292b7b005868851a4aa116eec"
+    },
+    "0537_S4_排练分段四｜27_二胡_首调_不带主旋律.pdf": {
+      "bytes": 152394,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0537.pdf",
+      "sha256": "248ae76fa4c957ce37412751fc3705867a40d41e5e7c1a3ca8cc004c1a0006d0"
+    },
+    "0538_S4_排练分段四｜28_中胡_首调_不带主旋律.pdf": {
+      "bytes": 179612,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0538.pdf",
+      "sha256": "484f65812a87e9d87fe8cd1ceb5773cca311d098215d7db1f096e781ba036f97"
+    },
+    "0539_S4_排练分段四｜29_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 179755,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0539.pdf",
+      "sha256": "e9475c44aac0d89bce171f2d7652391814539c47f290b480413aa4e74ea7bc51"
+    },
+    "0540_S4_排练分段四｜30_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 178059,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0540.pdf",
+      "sha256": "5b74b4d1d94e5627504e3ad32dd070bd67c3d97375dca49b76bf2dd8c2f65ede"
+    },
+    "0541_全曲｜01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 242713,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0541.pdf",
+      "sha256": "dd3604c01ecff125f5adab5bcd73fbb28d9fe65fb8ef71e1b115f84c7d4dc0e4"
+    },
+    "0542_全曲｜02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 218276,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0542.pdf",
+      "sha256": "83dae1a49835d5d8a9f11cface2da95f2b268238b5bbde0cf8804b79231e6316"
+    },
+    "0543_全曲｜03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 235193,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0543.pdf",
+      "sha256": "38156760c6ca7e4a3b9f9ea8fd7d55b2390ea4d75d039687a19bd0e3b98eb656"
+    },
+    "0544_全曲｜04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 287501,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0544.pdf",
+      "sha256": "cd3493d345f5ffeecc9225d570e31782cd51ce7c3b32865620e28b2781527237"
+    },
+    "0545_全曲｜05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 277387,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0545.pdf",
+      "sha256": "033530f6d0677c20617996ef7d42297c67ea28f3223661d47efd96789d9de30d"
+    },
+    "0546_全曲｜06_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 277510,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0546.pdf",
+      "sha256": "4a867bcf6e5efe0fb664e47727fc98802ef0d2d831ad8b4d3cc649cd3b8eb41b"
+    },
+    "0547_全曲｜07_唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 230276,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0547.pdf",
+      "sha256": "00c40d863c5f977fb5e810705c22e5cc7b09223fdfd27af4375eec666375aeb6"
+    },
+    "0548_全曲｜08_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 192312,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0548.pdf",
+      "sha256": "71cd7cf5ec9221c761c1328b8ea0cef8e17c01fe543ada3d9312e6c3ed8449f1"
+    },
+    "0549_全曲｜09_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 203479,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0549.pdf",
+      "sha256": "b100e0083cad8d84c2eb5baa090db622a6ccb2ff62602e83bf399cb440687f74"
+    },
+    "0550_全曲｜10_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 336121,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0550.pdf",
+      "sha256": "846e81ba4effd7f6826b828c67032fe1bf90195419d769d4ecb419fe9c7b4f47"
+    },
+    "0551_全曲｜11_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 267625,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0551.pdf",
+      "sha256": "7d9f0c5feb91d9ce1519744a7b21b6db80a9d9c2eacc8860f65cd30af3d442c1"
+    },
+    "0552_全曲｜12_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 286089,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0552.pdf",
+      "sha256": "ba510dd89d4d55c0fa3f4a7911a1c6bc501907534d92c66b34cea434dce9eef3"
+    },
+    "0553_全曲｜13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 273506,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0553.pdf",
+      "sha256": "11f50bd402aee31e3c1789fc0b52535ac95d0bccca2922bb7dbacd064a193a39"
+    },
+    "0554_全曲｜14_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 293363,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0554.pdf",
+      "sha256": "f414b6181184b91205e67139d2b63d029535549b53426f19561af1cc98df48f2"
+    },
+    "0555_全曲｜15_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 271349,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0555.pdf",
+      "sha256": "5429ed63f87b60660e1dae34db90ba2089835119cff9de4554209d40b86bc035"
+    },
+    "0556_全曲｜16_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 195581,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0556.pdf",
+      "sha256": "3674dfecb5765b9f41e4786380b90de01c97fff9457d874a644325d9f60d673c"
+    },
+    "0557_全曲｜17_排鼓_固定调_不带主旋律.pdf": {
+      "bytes": 185126,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0557.pdf",
+      "sha256": "0eea279fad6ceed4bd19fc73769b0284161a3de517077fe5ed200cf411c5f898"
+    },
+    "0558_全曲｜18_小军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 141956,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0558.pdf",
+      "sha256": "13243c261bf9fbedace4352c17459113bb81663bf69c6048b472ec92bc711b64"
+    },
+    "0559_全曲｜19_大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 146716,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0559.pdf",
+      "sha256": "1ae3afff5b9cb438472336cffcc9340b84b681758e553aa6803df972ba38eb15"
+    },
+    "0560_全曲｜20_钹_固定调_不带主旋律.pdf": {
+      "bytes": 143204,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0560.pdf",
+      "sha256": "9f2e0b45bec978249c8a667b0203da29b51f6c4e3f71e56067819c1b4deb3264"
+    },
+    "0561_全曲｜21_小钗_固定调_不带主旋律.pdf": {
+      "bytes": 152414,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0561.pdf",
+      "sha256": "853544f0397c74ff96eeb635688ce8ff4ff6dd0c96d746a76a1bb0f8f4844122"
+    },
+    "0562_全曲｜22_南梆子_固定调_不带主旋律.pdf": {
+      "bytes": 148564,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0562.pdf",
+      "sha256": "4b91e7420f023f990fcb463f2d15ccb3543910c08be2f3909d66c8d7a3594a08"
+    },
+    "0563_全曲｜23_铝板琴_固定调_不带主旋律.pdf": {
+      "bytes": 161516,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0563.pdf",
+      "sha256": "26e020ef34760a154a7ef1116c3004325a781315fee76385f78212a4cde44c41"
+    },
+    "0564_全曲｜24_颤音琴_固定调_不带主旋律.pdf": {
+      "bytes": 161255,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0564.pdf",
+      "sha256": "55249b91c02cca92f7e495f53d95b7a664f9b130a6d033b19eb9b159713d5219"
+    },
+    "0565_全曲｜25_管钟_固定调_不带主旋律.pdf": {
+      "bytes": 158007,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0565.pdf",
+      "sha256": "59145a30edb32b8f62961e66560ab4b27b7616cd469e2570d0c1c0b67530c363"
+    },
+    "0566_全曲｜26_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 295190,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0566.pdf",
+      "sha256": "fd7fa3710f246a32fbd020cd0139951bd23a6a912ff9536d30b6bfbbce1f7d90"
+    },
+    "0567_全曲｜27_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 306162,
+      "pages": 7,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0567.pdf",
+      "sha256": "6c997219d2e5be03dbd84ff164e4b4c3db865ba5619d354164d137bb5a67521b"
+    },
+    "0568_全曲｜28_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 239531,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0568.pdf",
+      "sha256": "ef739d3a536b3b6d4ccfbbb3635a20afdbe42f2e6b797a7d40c11db1f52cbfa0"
+    },
+    "0569_全曲｜29_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 277880,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0569.pdf",
+      "sha256": "d892f5dc64b5ff70ee49ed827c22be6fc54bea559add767a9559efe2de247078"
+    },
+    "0570_全曲｜30_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 248348,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0570.pdf",
+      "sha256": "7fc3cdf2e370268ab0d8100f60407ba8567c4bb29843c3837815a744d289c52e"
+    },
+    "0571_全曲｜01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 228528,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0571.pdf",
+      "sha256": "a226e3b6268e06ecb0b03d55e39f85ad3cc6ab8c3fd83888922aae749befabab"
+    },
+    "0572_全曲｜02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 212720,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0572.pdf",
+      "sha256": "725d1b7f23dce7039cf1f59b01385168cd9d0edda730dd582da715157ef68081"
+    },
+    "0573_全曲｜03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 222852,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0573.pdf",
+      "sha256": "d6926b4647f73f0b3db7c7b86ce027c6c927a2061671a38e85483ff7d0cc09db"
+    },
+    "0574_全曲｜04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 247124,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0574.pdf",
+      "sha256": "e07c7a57b342a7d108891a804f8ea6d6d00479585efa2e5a40b14915c0f262fe"
+    },
+    "0575_全曲｜05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 308023,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0575.pdf",
+      "sha256": "dbe551b5502e54e66df6e4a65e25be6cc3145a46988c542a8df82761f4636efd"
+    },
+    "0576_全曲｜06_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 287015,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0576.pdf",
+      "sha256": "67866573b6de66d6677e513fc5e6fe0f14771ce9cc17ad512dd2d10e21318457"
+    },
+    "0577_全曲｜07_唢呐_首调_不带主旋律.pdf": {
+      "bytes": 218687,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0577.pdf",
+      "sha256": "f0f623edc6f546379b414cfe83b26d04041fca58d3673e6d85e403b51393172a"
+    },
+    "0578_全曲｜08_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 196597,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0578.pdf",
+      "sha256": "0298eb616576897b299d9f10ff520f1f8dfa1124809724e18744bd5ca23139a2"
+    },
+    "0579_全曲｜09_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 206003,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0579.pdf",
+      "sha256": "599f89401d737843fb16fa7d647e98d502d237599aa66e5c9207d727f8848a4b"
+    },
+    "0580_全曲｜10_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 308067,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0580.pdf",
+      "sha256": "8e790984f59b7923fb9d99a52891503ba9df8949a6d29475247c4f2eb9e2cade"
+    },
+    "0581_全曲｜11_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 251635,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0581.pdf",
+      "sha256": "de05ed8659134897ff91db4f956277f892f33519fde2418967bf12d8936cfe5a"
+    },
+    "0582_全曲｜12_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 285429,
+      "pages": 6,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0582.pdf",
+      "sha256": "7fe2e2ce8d62a772b3291573d13d9a4c204805555136ff73116c234ec6ddd69e"
+    },
+    "0583_全曲｜13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 307200,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0583.pdf",
+      "sha256": "9bdd65a00fbb6e0560f1cd172e92f6b3756536263833e38df2bc04f680db586a"
+    },
+    "0584_全曲｜14_大阮_首调_不带主旋律.pdf": {
+      "bytes": 305201,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0584.pdf",
+      "sha256": "fee5b97aea8e038292c177898d00c182ca00f70b6ad26745c3402b522f6b65bd"
+    },
+    "0585_全曲｜15_古筝_首调_不带主旋律.pdf": {
+      "bytes": 247717,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0585.pdf",
+      "sha256": "3dc38b70cdea8d77ead0c4f5d269aa2ec1e6de8948955ad703ff7f7db1ba7521"
+    },
+    "0586_全曲｜16_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 196350,
+      "pages": 3,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0586.pdf",
+      "sha256": "9da93704294fb90e2105ded17ee2191b7ab4ff61f6d7534c4224c2e8afeaf448"
+    },
+    "0587_全曲｜17_排鼓_首调_不带主旋律.pdf": {
+      "bytes": 180686,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0587.pdf",
+      "sha256": "e93c575fdcc8fe0370e70777e8fc887e0bde3b02ae05dbfb1948e10eb71aa37d"
+    },
+    "0588_全曲｜18_小军鼓_首调_不带主旋律.pdf": {
+      "bytes": 141216,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0588.pdf",
+      "sha256": "596bd4b01b26cafe2a4ac2864ebb0f282fccc78fafbc50f430fc1def317d1f51"
+    },
+    "0589_全曲｜19_大鼓_首调_不带主旋律.pdf": {
+      "bytes": 146008,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0589.pdf",
+      "sha256": "ecf75458f76a0d2f63c2045588a4745c88415e9858f5f7babda233fafd759de8"
+    },
+    "0590_全曲｜20_钹_首调_不带主旋律.pdf": {
+      "bytes": 142448,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0590.pdf",
+      "sha256": "44e07d8e72384ba6c52c459289e68930f180902ba5ee0dc2a1e4005dc3290146"
+    },
+    "0591_全曲｜21_小钗_首调_不带主旋律.pdf": {
+      "bytes": 151690,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0591.pdf",
+      "sha256": "ecc0d0cb34c69820ed2cf140a421d582f707a6d506815cc338a3acaf30d067ab"
+    },
+    "0592_全曲｜22_南梆子_首调_不带主旋律.pdf": {
+      "bytes": 147809,
+      "pages": 2,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0592.pdf",
+      "sha256": "5415f350f0b952a9c44337cba093ccc68638502fd892b2c6f7619524e22cfe1b"
+    },
+    "0593_全曲｜23_铝板琴_首调_不带主旋律.pdf": {
+      "bytes": 158056,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0593.pdf",
+      "sha256": "a89fe6602f36ee54b01a8b053669971111606a2a55840b0173e94a67cea02f7d"
+    },
+    "0594_全曲｜24_颤音琴_首调_不带主旋律.pdf": {
+      "bytes": 158643,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0594.pdf",
+      "sha256": "a7f2726604a6e039e3cd8c2a39890c6efca5666cd7788dc2a307a3366e0ce0a8"
+    },
+    "0595_全曲｜25_管钟_首调_不带主旋律.pdf": {
+      "bytes": 156579,
+      "pages": 1,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0595.pdf",
+      "sha256": "6a5908e126ccea66473d369291cfe25eb27b0aa9361b8a7053954bf571df3f32"
+    },
+    "0596_全曲｜26_高胡_首调_不带主旋律.pdf": {
+      "bytes": 274370,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0596.pdf",
+      "sha256": "8d357c27d3067cd0b2685302d8a154563a5a9b849a9b9b56c8d53fbd8319f438"
+    },
+    "0597_全曲｜27_二胡_首调_不带主旋律.pdf": {
+      "bytes": 281604,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0597.pdf",
+      "sha256": "daf5d340c0314b9e3fbdbca6b5cfef0704394e1532804f52661e99bf1e007239"
+    },
+    "0598_全曲｜28_中胡_首调_不带主旋律.pdf": {
+      "bytes": 265540,
+      "pages": 5,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0598.pdf",
+      "sha256": "05786b6742976759d48722257070027ca7dc476554e7718d68e804f23cfb9fa1"
+    },
+    "0599_全曲｜29_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 288612,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0599.pdf",
+      "sha256": "caad3567ace892dd70d152c59693b377a407f10dcaaeb4cf066960c8dab9e235"
+    },
+    "0600_全曲｜30_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 256536,
+      "pages": 4,
+      "path": "parts/wode-zuguo/minyue-jianpu-gb2025-wode-zuguo-20261201-v6-86633a9cdbe7df85/0600.pdf",
+      "sha256": "cf3050907ca801fd03d3cf2ca53e739f55ceb7ffc452f53863911a3e4662777d"
     }
   },
   "wusheng-zuqu": {
