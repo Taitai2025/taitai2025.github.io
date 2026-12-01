@@ -40,7 +40,7 @@ def build_experience(api, works, opens, sources):
     featured = [w for w in works if w['priority'] < 999][:6]
     tiles = []
     for i, w in enumerate(featured):
-        label = '分乐章套谱' if w.get('movements') else '整曲与独立分谱'
+        label = '分乐章套谱' if len(w.get('movements', [])) > 1 else '整曲与独立分谱'
         tiles.append(f'''<article class="edition-card tone-{i % 3}" data-collection-card>
           <div class="edition-art" aria-hidden="true"><span>{escape(w['title'][:4])}</span><i></i><i></i><i></i><i></i></div>
           <div class="edition-content"><p class="eyebrow">{escape(w['ensemble'])}</p>
