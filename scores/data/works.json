@@ -1,5 +1,50 @@
 [
   {
+    "title": "丰年祭",
+    "version": "2026-12-01 · 独立复核与力度位置修订版",
+    "slug": "fengnian-ji",
+    "note": "连续单乐章，123个书写小节。保留筝自由滑奏、交替震音及原反复符号；回Segno后的第一／第二结尾取法原谱未明示，排练时统一。",
+    "combined": [
+      {
+        "label": "整曲合订本",
+        "bytes": 10541971,
+        "pages": 399,
+        "sha256": "5124b856e05c4baa5031deb72a87339da4eedf861e612f378d6f875683a857be",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-fengnian-ji-20261201-v1/fengnian-ji-combined.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "bytes": 24769875,
+        "count": 100,
+        "sha256": "69524cff94c432051a8c4d8174609ad8748bcdef37fbf6e046be055fd41b8ac5",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-fengnian-ji-20261201-v1/fengnian-ji-parts-01.zip"
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "关迺忠",
+    "ensemble": "大型民族管弦乐",
+    "tags": [
+      "丰年祭简谱分谱",
+      "民族管弦乐",
+      "25声部",
+      "筝自由滑奏",
+      "关迺忠"
+    ],
+    "summary": "25个乐器声部，固定调与首调各有带、不带主旋律提示两个版本，共100份独立分谱；合订本含完整索引和分层书签。",
+    "quality": "独立分谱、合订本页数及口令保护已核验",
+    "contentReview": "本次25声部123小节版本已完成两轮新的独立内容与版面复核；修正独立力度词及延续虚线位置，四版音乐语义一致，100份分谱与399页合订本对应核验通过；原谱反复取法和未释义字形说明保留。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "2026-12-01负责人明确要求按既有密码方式发布本次翻谱文件；本记录不扩张原作授权范围。",
+    "movements": [
+      "整曲（单乐章，123小节）"
+    ],
+    "partCount": 100,
+    "priority": 0
+  },
+  {
     "title": "红楼梦组曲",
     "version": "2026-12-01 简谱分谱归档版",
     "slug": "hongloumeng-zuqu",
