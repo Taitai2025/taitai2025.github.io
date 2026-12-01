@@ -80,7 +80,7 @@ def home(api, contributions):
         body += f'<article><h2>{a(url,title)}</h2><p>{e(copy)}</p></article>'
     body += '</div><p class="campus-note">'+a('/scores/events/','查看全国重点演出日历 →','text-link')+'</p></section><section class="shell">'+heading('', '国乐谱汇',a('/scores/library/','全部已发布简谱 →','text-link'))
     body += '<div class="cards campus-editions">'
-    featured_order = {slug: index for index, slug in enumerate(('molihua', 'qin-bingmayong', 'shediao-yingxiongzhuan'))}
+    featured_order = {slug: index for index, slug in enumerate(('taiyang-song', 'qin-bingmayong', 'qicai-zhihe'))}
     for work in sorted(works, key=lambda item: (featured_order.get(item['slug'], len(featured_order)), item['priority']))[:3]:
         body += api.card(work['title'],work['summary'],'/scores/work/'+work['slug']+'/',meta=work['version']+' · '+str(work['partCount'])+' 份分谱')
     body += f'</div><p class="campus-note">现有 {version_count} 个已发布简谱版本、{open_count} 份原站开放谱本；具体来源与查阅方式见对应条目。</p><div class="campus-resource-links">'
