@@ -1,0 +1,732 @@
+{
+  "format": 1,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "rushi",
+  "tag": "minyue-jianpu-gb2025-rushi-20261201-v1",
+  "title": "如是｜2026-12-01 简谱校订版",
+  "body": "《如是》｜王丹红曲｜2026-12-01简谱校订版\n\n26个声部，固定调、首调各有带与不带主旋律提示两个版本，共104份独立PDF。全曲连续372小节，原谱没有独立乐章标题。合订本包含全套分谱、目录、书签和读谱说明。\n\n沿用原书写音区，保留自由符梁、滑奏、箭头、琶音和特殊符头。第112、155小节节奏及251、258小节漏录音头已按原图复核修正。定音鼓327的F♯2接续为谱内明确标注的校订读法，原谱缺入弧事实仍在说明中保留。\n\n已完成独立内容、版面及交付完整性审查；报告区分全量程序核验和实际看图范围。两项下载均为受口令保护的PDF内容，沿用网站既有PDF口令。ZIP包含104份独立PDF，合订本单独提供。\n",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "a1373ec8da085037e923a836fa07219d6d8680145f7969239be390c07c06de61",
+  "content_review_sha256": "3b8d42604209e603756345060e0e9489f178a5cfa3834fb685b127daca281dc0",
+  "layout_review_sha256": "ee3bcd6ddd6a954bf86c779b2604c281a4c2730a040a03669a64323193766aab",
+  "part_count": 104,
+  "parts": [
+    {
+      "filename": "001_01_梆笛_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 636670,
+      "sha256": "c18378f3cde56792894c2abb54ab0cc5f51cc477e09a13dd1a064badf83ee8c0"
+    },
+    {
+      "filename": "002_02_曲笛_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 643945,
+      "sha256": "f83e521afc421b166e95128cf4685eba015d4266aa614db03ae557ef27e484ad"
+    },
+    {
+      "filename": "003_03_高音笙_固定调_带主旋律.pdf",
+      "pages": 23,
+      "bytes": 655316,
+      "sha256": "04c9f1cbb5b2698b0200dc3bd28fae61028562d0b7e18f68141722a8fa3115b9"
+    },
+    {
+      "filename": "004_04_中音笙_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 620301,
+      "sha256": "384f2a526a6d621bb2c7cc49c34caed778baf13d3929a73f54f3be54f28e3f22"
+    },
+    {
+      "filename": "005_05_低音笙_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 654205,
+      "sha256": "155b942582ac322097d7dc2b583bed6804ae43609d19647319c05f3ca73d34b2"
+    },
+    {
+      "filename": "006_06_高音唢呐_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 627645,
+      "sha256": "1ee8f868ecb65630374eaacd56b477aac8ee54dcc2a9a22a4492b4b62872fbe4"
+    },
+    {
+      "filename": "007_07_中音唢呐_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 611538,
+      "sha256": "9c8c7e24dca4b10b827d81951f390c912940dd59372fc6e6a0ad61a1553a7823"
+    },
+    {
+      "filename": "008_08_次中音唢呐_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 600486,
+      "sha256": "4ca179d607ec6cc24825a097066f33ea20b92a169bbc31d7c54b54297e0217b6"
+    },
+    {
+      "filename": "009_09_低音唢呐_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 608732,
+      "sha256": "4bd3bcc7d858e525e8ce0e44097825a1af13e4b67d16ebf95ef6803f6bcc1658"
+    },
+    {
+      "filename": "010_10_扬琴_固定调_带主旋律.pdf",
+      "pages": 23,
+      "bytes": 676601,
+      "sha256": "7ce30b1585851a090947773841b8fa30cc85659f835609018057b1ccea6aaa04"
+    },
+    {
+      "filename": "011_11_柳琴_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 668750,
+      "sha256": "0012291f98f04fdcf73d3228e51563ef6d9fc9b875cef5e6ba48e2786ec17ff9"
+    },
+    {
+      "filename": "012_12_琵琶_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 653431,
+      "sha256": "f15a10563354478c31a3d68dc238ab45ebdba1198f996c4ce61c3f5c35ddaa8a"
+    },
+    {
+      "filename": "013_13_中阮_固定调_带主旋律.pdf",
+      "pages": 23,
+      "bytes": 668270,
+      "sha256": "6deeacbf97debc0325b5b84eb1644c69d2ea02f02c70cfa6c9c3b53d7fdb5790"
+    },
+    {
+      "filename": "014_14_大阮_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 669472,
+      "sha256": "dfb6cca16f282bf321bc88e85c97962cc8101d7933bc4a18471598a1f3b47ee1"
+    },
+    {
+      "filename": "015_15_定音鼓_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 642269,
+      "sha256": "46c55ec45de939c5a5df7bfc46bb36218b7532c8146e2ff64b7c0fb9022c6a84"
+    },
+    {
+      "filename": "016_16_大军鼓_固定调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 581281,
+      "sha256": "d240eaab6e7ace2d56328996a18037c775a610f8ebc5add9940b9e3053ccd244"
+    },
+    {
+      "filename": "017_17_吊镲_固定调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 582588,
+      "sha256": "595dbd8a144f75718fa85eaae1fea9b7eff0eb1b8c6bc726eebbc4660a995915"
+    },
+    {
+      "filename": "018_18_大镲_固定调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 577335,
+      "sha256": "fda896de59e272f0b2309acacdb167cb2da46135aaf9e1b0959a1180be5fecbd"
+    },
+    {
+      "filename": "019_19_小镲_固定调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 581970,
+      "sha256": "9ac2759bcb4f0ea60e40116c3c006cb7bbecd5f17666cab129fafd486666f70e"
+    },
+    {
+      "filename": "020_20_通通鼓／大锣／管钟_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 595427,
+      "sha256": "eed1e2dc6eb593d3f37650d24a73eaa4aaceda2461e427720e07642bfabacdcd"
+    },
+    {
+      "filename": "021_21_古筝独奏_固定调_带主旋律.pdf",
+      "pages": 42,
+      "bytes": 990202,
+      "sha256": "392e74ad7493d6d9c4510bd9673b6a037631e34ccd5b9be2eca7562e4f57bda7"
+    },
+    {
+      "filename": "022_22_高胡_固定调_带主旋律.pdf",
+      "pages": 22,
+      "bytes": 699145,
+      "sha256": "210f65fca1ba80d959321db8d0ce38119a0b190a243e5fc833fd267c1ec9c9bd"
+    },
+    {
+      "filename": "023_23_二胡_固定调_带主旋律.pdf",
+      "pages": 23,
+      "bytes": 679182,
+      "sha256": "49a28dc6b0b979189f9b41cdbaccf4a203edee4edb546e01074280f7d3d98adb"
+    },
+    {
+      "filename": "024_24_中胡_固定调_带主旋律.pdf",
+      "pages": 23,
+      "bytes": 660472,
+      "sha256": "03e18153fb35b5e8384ac7efcf1d119475a65f1101cfc6d2e0c74d12416e68e7"
+    },
+    {
+      "filename": "025_25_大提琴_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 693532,
+      "sha256": "bb5b49f0633ffff6c8f873aae83bc2504b05e02159b0ebafde9bb6608e3c6fd0"
+    },
+    {
+      "filename": "026_26_低音提琴_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 655447,
+      "sha256": "953d84d6bfa5f82622bee83931269519f500dc07d99d97f6429444d44a6761f3"
+    },
+    {
+      "filename": "027_01_梆笛_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 587649,
+      "sha256": "7fb4333b872520f640d99bcf145380b77ac83c430b30ee344989136fa99c9e4e"
+    },
+    {
+      "filename": "028_02_曲笛_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 591420,
+      "sha256": "b67f9df76aa5ea396863da80a9fa8a52b84ebf642974747dcd22017c81b93364"
+    },
+    {
+      "filename": "029_03_高音笙_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 601021,
+      "sha256": "677603377df6c28a5a846b8473ecb72fbc3987e662328fa73b1d64256f6fe752"
+    },
+    {
+      "filename": "030_04_中音笙_首调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 629910,
+      "sha256": "f4fdcc8a0f96fc1fd208d4c7657861df52e33577228c2b3d476e9ede000132ba"
+    },
+    {
+      "filename": "031_05_低音笙_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 647185,
+      "sha256": "42869910be31987dadd29572588fec43853efd9715f4d69ffe9bef9444f17088"
+    },
+    {
+      "filename": "032_06_高音唢呐_首调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 582173,
+      "sha256": "91b426e8bd7a4d0c1322c65bd7b12f45fa3366f5c3aa20dce58207e4f6c0d0b6"
+    },
+    {
+      "filename": "033_07_中音唢呐_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 584534,
+      "sha256": "d258cb3547a9645813c4abca256b92e829347b91345a123475cc988e70e6020f"
+    },
+    {
+      "filename": "034_08_次中音唢呐_首调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 584171,
+      "sha256": "0645311c0c227427a66469f6fa3221eb5c70f1dd87eb69eaa6d26aa716384677"
+    },
+    {
+      "filename": "035_09_低音唢呐_首调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 589697,
+      "sha256": "9453bc9a300d4051dc640d8da0bb7385efd28dc8473f229707221ec7c49615d4"
+    },
+    {
+      "filename": "036_10_扬琴_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 627016,
+      "sha256": "03368443ac89a47c2b460d2fc0ad0e3d253d2ddd56eb47f8c847ca63b37e3a00"
+    },
+    {
+      "filename": "037_11_柳琴_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 620950,
+      "sha256": "e926187dc6565f5b18b15f23c9102d68a89d01215d541f6691c8c61890f28f5b"
+    },
+    {
+      "filename": "038_12_琵琶_首调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 616550,
+      "sha256": "38d907f25bbb0eea84322f09cdd3eb7241978ba133a8aeea9e36cd78cf30b7cf"
+    },
+    {
+      "filename": "039_13_中阮_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 608294,
+      "sha256": "83f609b3bf4b16b2d2402627556163ad321435b1431ae326b07993982a2adaf2"
+    },
+    {
+      "filename": "040_14_大阮_首调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 662646,
+      "sha256": "b50d46dfa2983c697f47ca6ca1ea46db32c2952a29df9bd8b6d95983225aa294"
+    },
+    {
+      "filename": "041_15_定音鼓_首调_带主旋律.pdf",
+      "pages": 18,
+      "bytes": 622734,
+      "sha256": "a9c563b86630ebf69c5181d4cf971e80a4e00b1346be489dc75c6a287f80f3dd"
+    },
+    {
+      "filename": "042_16_大军鼓_首调_带主旋律.pdf",
+      "pages": 18,
+      "bytes": 554992,
+      "sha256": "8e1daef2e0b6d016216a6f888046760087df0d6a6cdbd9978bead1e5110b1539"
+    },
+    {
+      "filename": "043_17_吊镲_首调_带主旋律.pdf",
+      "pages": 18,
+      "bytes": 556683,
+      "sha256": "e6d3a9ffaca984f138eb2beade761781f11b8448e3996bf765475ff4c680613d"
+    },
+    {
+      "filename": "044_18_大镲_首调_带主旋律.pdf",
+      "pages": 17,
+      "bytes": 550082,
+      "sha256": "c814385c7b46d0cd6708549a19dc3f0b937392ba1798fbdf38a363f33e1e95fa"
+    },
+    {
+      "filename": "045_19_小镲_首调_带主旋律.pdf",
+      "pages": 17,
+      "bytes": 554717,
+      "sha256": "9d4810e75472ab0bf987eb7332fedb6ddef1550bc6c505c887f323c91cc361eb"
+    },
+    {
+      "filename": "046_20_通通鼓／大锣／管钟_首调_带主旋律.pdf",
+      "pages": 20,
+      "bytes": 568861,
+      "sha256": "32e4bb1a47df277fb56e5926467963c23b601ae4df95f0437c5d446dac97f14f"
+    },
+    {
+      "filename": "047_21_古筝独奏_首调_带主旋律.pdf",
+      "pages": 39,
+      "bytes": 993152,
+      "sha256": "ad4aebc8c3a9a21f907d93bf2ab0878366505df0b962a0f17940ab45b715424c"
+    },
+    {
+      "filename": "048_22_高胡_首调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 633889,
+      "sha256": "56f763fde64e98953e3cd89ba65b63e94e8d9baf8f789c3ba4551de6a0cdb8d0"
+    },
+    {
+      "filename": "049_23_二胡_首调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 641260,
+      "sha256": "c24a90707fd8618ed934f82f609e8b81c1aecc5f6e859ab40d866eebe4322b74"
+    },
+    {
+      "filename": "050_24_中胡_首调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 655447,
+      "sha256": "23139eb78a9230adbaaa0d37c1da1ecb41d8cbf62287c6d1ff655789f6f3b5a8"
+    },
+    {
+      "filename": "051_25_大提琴_首调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 688826,
+      "sha256": "fba11c122d11d3edf4c51986f24ff9eadf784550edc84acabaeeecc5806902f9"
+    },
+    {
+      "filename": "052_26_低音提琴_首调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 648829,
+      "sha256": "bab0dcb087561c95b335406fdd51380fc4af103376927815e5e4a2c8b5190180"
+    },
+    {
+      "filename": "053_01_梆笛_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 284992,
+      "sha256": "e1d986dac0bd1152e22f1c2fab73cf53f125f907b5da32dbd9182ab89bbdae2b"
+    },
+    {
+      "filename": "054_02_曲笛_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 292778,
+      "sha256": "3e00a5e2bc42d0f6c38d754f28fad4e2ca272a9b8f7f9cd263c526df33ccb128"
+    },
+    {
+      "filename": "055_03_高音笙_固定调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 307776,
+      "sha256": "dfbc7f22f0c7dbfeacedde736595f89f393bb52b1dc18c9c0b2819b6e96d5fc8"
+    },
+    {
+      "filename": "056_04_中音笙_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 271000,
+      "sha256": "94eea064139a9f7dc976d2b38b44ccddb25e1f275c102841260589071de6779e"
+    },
+    {
+      "filename": "057_05_低音笙_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 301781,
+      "sha256": "f587934f076e871eecac3ca1e010e56164d9aedfe899fb73628adf1d78847556"
+    },
+    {
+      "filename": "058_06_高音唢呐_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 271632,
+      "sha256": "4c02aab3770eddad00c32f69847dc154e0d9b00f3c1a50fec6bdeddff6beedfd"
+    },
+    {
+      "filename": "059_07_中音唢呐_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 257818,
+      "sha256": "210c4b57ff40fb64bc049fd7a98b854a280ea448b41d616a5ece73cae8f6d3c7"
+    },
+    {
+      "filename": "060_08_次中音唢呐_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 245011,
+      "sha256": "819dedcfe54a7fe2bfd04513e105d96eb106a6254dce790df1a10c73f4171af7"
+    },
+    {
+      "filename": "061_09_低音唢呐_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 251108,
+      "sha256": "246344aa0afe2e860649b3994f427cbf035b45d00fffd3954fedba1d7f88ad1c"
+    },
+    {
+      "filename": "062_10_扬琴_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 323211,
+      "sha256": "629d7b88b4fb73408d0a174db7edbb4f6980057cb0d821c89a35bfbdf8dfbbf3"
+    },
+    {
+      "filename": "063_11_柳琴_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 314438,
+      "sha256": "08cb796ec6afb8e069108839b60a5bec79f8e567ef46e900c5f80ad5c7a4ea1f"
+    },
+    {
+      "filename": "064_12_琵琶_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 299126,
+      "sha256": "7a1aa73166403b5aafd455642fcdf23dd8abae614b72614a80660d7e49ac9e9a"
+    },
+    {
+      "filename": "065_13_中阮_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 316789,
+      "sha256": "c399556d604720de988f02786183007a6a04ed834899757031a700f97d1c9969"
+    },
+    {
+      "filename": "066_14_大阮_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 319714,
+      "sha256": "4df609153fa3a2ebba118342f4cfbe04b84f7183caec583876189db08fa9ca2a"
+    },
+    {
+      "filename": "067_15_定音鼓_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 270715,
+      "sha256": "d5ff48afecb652ef2d0522fe8cb0f2f01d2d3d3b39a3a906fd684a81f0e35d31"
+    },
+    {
+      "filename": "068_16_大军鼓_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 184382,
+      "sha256": "0947a532dfc5c30dd0498471756c1e6e7f6b16053c45def8529069f6e2f632d6"
+    },
+    {
+      "filename": "069_17_吊镲_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 186569,
+      "sha256": "0af942d45096be39a4c94485e95ca62fe90a01cf12470dab2e885c25235beba4"
+    },
+    {
+      "filename": "070_18_大镲_固定调_不带主旋律.pdf",
+      "pages": 2,
+      "bytes": 178271,
+      "sha256": "8877ded71db0dfa5f92e7ad9fdbb7bca5eb1dec467d53894d7c3052b6c4ab091"
+    },
+    {
+      "filename": "071_19_小镲_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 184580,
+      "sha256": "0d14c3b917cb852568784e3dc5c8ab5b40c5d0d7106c2983b84d2aa4130cbfec"
+    },
+    {
+      "filename": "072_20_通通鼓／大锣／管钟_固定调_不带主旋律.pdf",
+      "pages": 2,
+      "bytes": 232409,
+      "sha256": "0c15c15468d01eb43834290448c789f0c3b7836851c52d028652a8fd4c5a3fd3"
+    },
+    {
+      "filename": "073_21_古筝独奏_固定调_不带主旋律.pdf",
+      "pages": 24,
+      "bytes": 658628,
+      "sha256": "19cf15404af451a25f8a12087dd7983dae198e9c1f2f5b4318d8d1d3d73aab5f"
+    },
+    {
+      "filename": "074_22_高胡_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 349585,
+      "sha256": "03a13c3806629d6018f20f2202aa9c46ea225efb440a9a3a9435c80510401d65"
+    },
+    {
+      "filename": "075_23_二胡_固定调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 331040,
+      "sha256": "238df16c4aed0a20178bf2eb3fc41f71acfe903bdf60450af9dd6bd430c37e11"
+    },
+    {
+      "filename": "076_24_中胡_固定调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 311216,
+      "sha256": "49b679b250c459b0b187e3109cdbf2d37d73dd339ba4577e89804d3c67587600"
+    },
+    {
+      "filename": "077_25_大提琴_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 342898,
+      "sha256": "f3c0da602dd5426d28e43fdd98ead27aab4e2bbf3bd7baa9fabc0fa562739b96"
+    },
+    {
+      "filename": "078_26_低音提琴_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 303169,
+      "sha256": "cb2526195b0194850299016d6abea856f2276bc4d3b487c2468b5b7a225b6424"
+    },
+    {
+      "filename": "079_01_梆笛_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 264928,
+      "sha256": "0080c62fc56dc92328658d73896f862d281fea52919b76c52520358030f60331"
+    },
+    {
+      "filename": "080_02_曲笛_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 268470,
+      "sha256": "c5d2a83177ef7d52532a9b2abc70b54baacdb49b64f34c5f9a4959a0c4832c84"
+    },
+    {
+      "filename": "081_03_高音笙_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 281131,
+      "sha256": "4b29a224c5a65a168cf041b7fe91ad5cb7218034e6d98f522ec40968b1f6b237"
+    },
+    {
+      "filename": "082_04_中音笙_首调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 306189,
+      "sha256": "e2b3caa72d449d6299ed724fc8ebd4df136920c6c698cd7cf2193dc49a02cf41"
+    },
+    {
+      "filename": "083_05_低音笙_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 319685,
+      "sha256": "98f0071a105a573ef63524fc2234ae041894f551e3af1c0249a7b14a913b61f2"
+    },
+    {
+      "filename": "084_06_高音唢呐_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 254735,
+      "sha256": "2c102ef3f74a95ab0e2c1cf1b89fde98a94a30f0eef3c2d5c9b5094934013fdf"
+    },
+    {
+      "filename": "085_07_中音唢呐_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 256921,
+      "sha256": "e41ca5dd9f6eb812c9e63777561d007615b5cc5034a7df55c6965bf87999471b"
+    },
+    {
+      "filename": "086_08_次中音唢呐_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 254868,
+      "sha256": "786ab2548cb250351d9a149bcbf869a377a7f19206541263233043758a4e059e"
+    },
+    {
+      "filename": "087_09_低音唢呐_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 258803,
+      "sha256": "62adf87869e979de95ff41aa6d5265a01fcb4f20eec6c87188c2d74212554470"
+    },
+    {
+      "filename": "088_10_扬琴_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 301803,
+      "sha256": "b79c53a9d86bea9180022bfd0258ff4043e3e8f9bf6a047389e07f1d44aeb225"
+    },
+    {
+      "filename": "089_11_柳琴_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 293638,
+      "sha256": "113bf3a9251216640fcdb6c479b3715ecedf4cafc98d2a8748a9df836e9e7458"
+    },
+    {
+      "filename": "090_12_琵琶_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 290819,
+      "sha256": "e470d5565ebfdeba414e724eae21ec0acbddd72f8e59330d7b88b224053aa9d5"
+    },
+    {
+      "filename": "091_13_中阮_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 284997,
+      "sha256": "1507dc723fdc5567c6e1f7ad6d9fd5296480359abb19adbe8de9b1da1f925059"
+    },
+    {
+      "filename": "092_14_大阮_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 339074,
+      "sha256": "80213196c83e667d91c694517f933b9ea70dc5fdc9c4338140cb5775a875f226"
+    },
+    {
+      "filename": "093_15_定音鼓_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 279979,
+      "sha256": "9e81ad523e3b8572640533785126ee07651f63b289d5aaf1dd7ab0883d8dbb4f"
+    },
+    {
+      "filename": "094_16_大军鼓_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 184547,
+      "sha256": "9e80cb744d8a60421144ecae8c0ae9d98214ea4bff4661a281911340394681d4"
+    },
+    {
+      "filename": "095_17_吊镲_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 186638,
+      "sha256": "9a98fbcec3d5b0ea038a3c1a8162829ab1f3fe2c3c511fc2d126c9684f3c6800"
+    },
+    {
+      "filename": "096_18_大镲_首调_不带主旋律.pdf",
+      "pages": 2,
+      "bytes": 178372,
+      "sha256": "ca671a0ffc3088c9e47a9b3f62b562706bec9a1a31f388f41a2d9aa5ac75724a"
+    },
+    {
+      "filename": "097_19_小镲_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 184649,
+      "sha256": "11978244ea8fe09ffc15fde0bb4ea4697d86f28bb94cc53185499e6d13122caf"
+    },
+    {
+      "filename": "098_20_通通鼓／大锣／管钟_首调_不带主旋律.pdf",
+      "pages": 2,
+      "bytes": 231706,
+      "sha256": "728f0268e0ea9748ebf2bb6753cdf268c0ff965551700a85e73310b1ea345985"
+    },
+    {
+      "filename": "099_21_古筝独奏_首调_不带主旋律.pdf",
+      "pages": 22,
+      "bytes": 690857,
+      "sha256": "d86ce1058469914c3f51dc34538f4518636b8ba9bd57cb5ea69ca0458f8d1d7b"
+    },
+    {
+      "filename": "100_22_高胡_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 309584,
+      "sha256": "4ee33a7129d40534da02322cb37ac43852e9e87a4de5c716e3df5f1b9164613c"
+    },
+    {
+      "filename": "101_23_二胡_首调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 317807,
+      "sha256": "e0f53de8ecf067ccbffff95c71eb3a0e9a2dac03ba0d6edf29fb5482f4a9e532"
+    },
+    {
+      "filename": "102_24_中胡_首调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 330943,
+      "sha256": "644c6518392d0cd6e2015a88ceb13c615c9aff666467cdec26ed81093cedfd7d"
+    },
+    {
+      "filename": "103_25_大提琴_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 364258,
+      "sha256": "6abac27bde3e22a2234cde2dcb2bac3b55b50c0631e4da4745cfcd826fd2ec5f"
+    },
+    {
+      "filename": "104_26_低音提琴_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 322241,
+      "sha256": "c53a16ba1389e1960dce73cc018586dcacbaeeaf1f4c46f08d95fda37de29446"
+    }
+  ],
+  "assets": [
+    {
+      "name": "rushi-combined.pdf",
+      "bytes": 34441561,
+      "sha256": "53e8e85e138e392b50948b7d2f2fdf38ed0616dc2e01ce4379314b04d015664e",
+      "chunks": [
+        {
+          "path": "combined-001.b64",
+          "bytes": 7865000,
+          "sha256": "8a6c12970cff3c014e328ba42ee06d379538f1fec6413c4705cb2cd928e33ee5"
+        },
+        {
+          "path": "combined-002.b64",
+          "bytes": 7865000,
+          "sha256": "7825b55638b0e7afcd9c740255aa827d5e00b20967514ff2d1fc9056bb57ab78"
+        },
+        {
+          "path": "combined-003.b64",
+          "bytes": 7865000,
+          "sha256": "15d0602f19f883f035304d0e93d3ade82158538bc890d88324c71b5b3e9ef5fb"
+        },
+        {
+          "path": "combined-004.b64",
+          "bytes": 7865000,
+          "sha256": "3c8a1a25c82be958d15c51ef4c2fd5f8814db80188b7cb71ad0d9167e2bed399"
+        },
+        {
+          "path": "combined-005.b64",
+          "bytes": 7865000,
+          "sha256": "6ed67ac3af39483c5a928bdc9412ac148108317123248f45ded690c8773a1c6e"
+        },
+        {
+          "path": "combined-006.b64",
+          "bytes": 6979769,
+          "sha256": "7e94679a9949dbb0731bc1a6058ca3b6562fae8e706039c5366380034539d455"
+        }
+      ],
+      "pages": 1400
+    },
+    {
+      "name": "rushi-parts-01.zip",
+      "bytes": 48302048,
+      "sha256": "edb082bc6c448269bd6396f9e2593bad9f9e8e63e3353d3ecbd1785aaaad4c87",
+      "chunks": [
+        {
+          "path": "parts-001.b64",
+          "bytes": 7865000,
+          "sha256": "f37df31dc83d327b992c8ebefbdaedaafb5571bd8921fbad416efeb6f1b00b96"
+        },
+        {
+          "path": "parts-002.b64",
+          "bytes": 7865000,
+          "sha256": "a777edc48e9597bd0f4950388ac8beaee43feeaa899eedd93f876ccb7f5c85d8"
+        },
+        {
+          "path": "parts-003.b64",
+          "bytes": 7865000,
+          "sha256": "dca41864fffd479e4f1a86dbec03acd420a54bc1dba42ba0150de9dad685aa14"
+        },
+        {
+          "path": "parts-004.b64",
+          "bytes": 7865000,
+          "sha256": "64a83e80e5843fb1b7b7805badd5ac156e0c53726e3691135770909d5570052c"
+        },
+        {
+          "path": "parts-005.b64",
+          "bytes": 7865000,
+          "sha256": "cd0cc2bd86da3654b045db9e9fa275769083913bfeb47ac0425608242637e049"
+        },
+        {
+          "path": "parts-006.b64",
+          "bytes": 7865000,
+          "sha256": "f33014e69ccfd1ffbaf05cbaf5e8e906e9450b6df9eea833a6d37e3ca4d5f5ef"
+        },
+        {
+          "path": "parts-007.b64",
+          "bytes": 7865000,
+          "sha256": "314171e195f4fe6f9d52fdfe34fee5d1a10081b8090e7c9725baf90a353c047f"
+        },
+        {
+          "path": "parts-008.b64",
+          "bytes": 7865000,
+          "sha256": "a7b5dcaa984a361ab0f4996da2310564507b2635dcd350fc55c98526840f1bf0"
+        },
+        {
+          "path": "parts-009.b64",
+          "bytes": 2019422,
+          "sha256": "3af04f2b3f8d669cd8654838be825daf88bc98fecbec7c609067876cd2b70015"
+        }
+      ]
+    }
+  ]
+}
