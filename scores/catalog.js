@@ -1,5 +1,63 @@
 window.SCORE_CATALOG = [
   {
+    "title": "丝绸之路",
+    "version": "2026-12-02 · 简谱校订与独立复核版",
+    "slug": "sichou-zhilu",
+    "note": "依据38页、254小节原总谱制作。原谱未标分乐章，六个排练分段为编辑练习范围，并非六个乐章；沿用原小节号。原谱不明确的古筝时值、曲笛叠印休止和特殊弧形保留原图或校注。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-sichou-zhilu-20261202-v18/sichou-zhilu-combined.pdf",
+        "bytes": 181566594,
+        "sha256": "cd2c167ac3500b163dcedb31d14a6ccc1387927a489ce7e437dd824e4a9be3bd",
+        "pages": 2931
+      },
+      {
+        "label": "使用与审查说明",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-sichou-zhilu-20261202-v18/sichou-zhilu-usage.pdf",
+        "bytes": 174915,
+        "sha256": "1e662030a8a49af9ce0f69cf8e43b39474c8f66a1c48135c9b60120112f0d415",
+        "pages": 4
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-sichou-zhilu-20261202-v18/sichou-zhilu-parts-01.zip",
+        "bytes": 167797403,
+        "sha256": "1927ddf057e65981e3ea99b3d2998b86c7491e0a5d817305be5b2ab0116fb033",
+        "count": 756
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "姜莹",
+    "ensemble": "大型民族管弦乐",
+    "tags": [
+      "丝绸之路简谱分谱",
+      "民族管弦乐",
+      "27分谱单元",
+      "姜莹",
+      "排练分段"
+    ],
+    "summary": "27个分谱单元的固定调、首调及带、不带主旋律参照四版：108份全曲连续版、648份编辑排练分段版，共756份独立分谱；合订本2,931页。",
+    "quality": "独立内容、版面及交付完整性复核完成；PDF口令保护已核验",
+    "contentReview": "参照GB/T 46845—2025的适用条款，对实际分谱实施全量程序核验与独立智能体风险点视读，分别记录覆盖范围；核对音高与节奏、同拍对齐、连线与倚音、连音组及速度和力度的字形与位置。原谱未明事项、分段承前速度及首调唱名的编辑依据见使用说明；不将本次核验表述为整部标准认证。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已确认按既有密码查阅方式发布本次翻谱版本；本记录不扩张原作授权范围。",
+    "movements": [
+      "全曲（连续第1—254小节）",
+      "排练分段一（编辑练习范围，第1—14小节）",
+      "排练分段二（编辑练习范围，第15—84小节）",
+      "排练分段三（编辑练习范围，第85—155小节）",
+      "排练分段四（编辑练习范围，第156—187小节）",
+      "排练分段五（编辑练习范围，第188—235小节）",
+      "排练分段六（编辑练习范围，第236—254小节）"
+    ],
+    "partCount": 756,
+    "priority": 0
+  },
+  {
     "title": "如是",
     "version": "2026-12-01 · 简谱校订版",
     "slug": "rushi",
