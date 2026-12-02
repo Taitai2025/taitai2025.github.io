@@ -12,6 +12,7 @@ import re
 import sys
 import tempfile
 import threading
+import time
 import unittest
 import urllib.error
 import urllib.request
@@ -34,6 +35,18 @@ class Response(io.BytesIO):
         super().__init__(data)
         self.status = status
         self.headers = headers if headers is not None else {"Content-Length": str(len(data))}
+
+
+class FakeClock:
+    def __init__(self, value=1000.0):
+        self.value, self.waits = value, []
+
+    def __call__(self):
+        return self.value
+
+    def wait(self, seconds, reason):
+        self.waits.append((seconds, reason))
+        self.value += seconds
 
 
 def fixtures(payloads):
@@ -358,6 +371,10 @@ class VaultTests(unittest.TestCase):
         self.assertEqual(M.retry_delay({"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "100"}, clock=lambda: 10), 91)
         self.assertEqual(M.retry_delay({"Retry-After": "Thu, 01 Jan 1970 00:02:00 GMT"}, clock=lambda: 10), 110)
         self.assertEqual(M.retry_delay({"X-RateLimit-Remaining": "0"}, clock=lambda: 10), 60)
+        self.assertEqual(M.retry_delay({"Retry-After": "5", "X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "100"}, clock=lambda: 10), 91)
+        for invalid in ["NaN", "Infinity", "-Infinity", "bad-header"]:
+            self.assertEqual(M.retry_delay({"Retry-After": invalid}, default=120, clock=lambda: 10), 120)
+            self.assertEqual(M.retry_delay({"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": invalid}, default=120, clock=lambda: 10), 120)
         client = M.GitHub("public-test-token", self.stop, max_rate_wait=2)
         with self.assertRaisesRegex(M.VaultError, "rate_limit_wait"):
             client.wait(3, "test")
@@ -549,8 +566,9 @@ class VaultTests(unittest.TestCase):
             return httpx.Response(201, stream=Stream())
         factory = lambda **options: httpx.Client(**options, transport=httpx.MockTransport(handler))
         opener = M.HttpxOpener(client_factory=factory, proxy_resolver=lambda url: None)
-        client = M.GitHub("public-test-token", self.stop, opener=opener, transport="httpx")
-        waits = []; client.wait = lambda seconds, reason: waits.append((seconds, reason))
+        clock = FakeClock()
+        client = M.GitHub("public-test-token", self.stop, opener=opener, transport="httpx", clock=clock, monotonic=clock)
+        waits = clock.waits; client.wait = clock.wait
         try:
             result = client.upload(1001, "a" * 32 + "-00000.js", b"immutable synthetic ciphertext")
             self.assertEqual(result, {})
@@ -562,7 +580,7 @@ class VaultTests(unittest.TestCase):
 
     def test_upload_pacer_is_one_strict_rolling_budget_and_can_cancel(self):
         clock = [1000.0]; waits, admitted = [], []
-        pacer = M.UploadPacer(clock=lambda: clock[0], on_admit=lambda history: admitted.append(history))
+        pacer = M.UploadPacer(clock=lambda: clock[0], on_admit=lambda history: admitted.append(history), min_interval=0)
         def wait(seconds, reason):
             waits.append((seconds, reason)); clock[0] += seconds
         for _ in range(60): pacer.acquire(self.stop, wait)
@@ -595,6 +613,238 @@ class VaultTests(unittest.TestCase):
         client3 = M.GitHub("public-test-token", self.stop)
         client3.bind_upload_checkpoint(checkpoint)
         self.assertEqual(len(client3.upload_pacer.history), 60)
+
+    def test_terminal_403_429_persist_retry_after_without_reconcile_get(self):
+        sources, fake, checkpoint, migrator = self.setup_job()
+        source = sources[0]
+        state = checkpoint.ensure_file(source)
+        wrapper, size = M.seal_chunk(state, 0, fake.payloads[source.asset_id])
+        chunk = checkpoint.prepared(source, 0, wrapper, size)
+        with checkpoint.lock:
+            checkpoint.data["uploadAttemptTimes"] = []
+            checkpoint.save()
+        for status in [403, 429]:
+            with self.subTest(status=status):
+                clock, calls = FakeClock(2000 + status * 1000), []
+                class Opener:
+                    def open(self, request, **_options):
+                        calls.append(request.get_method())
+                        return Response(b"private error body", status=status,
+                                        headers={"Retry-After": "120", "X-RateLimit-Resource": "core"})
+                client = M.GitHub("private-synthetic-token", self.stop, opener=Opener(), retries=0, clock=clock, monotonic=clock)
+                client.wait = clock.wait
+                client.bind_upload_checkpoint(checkpoint)
+                migrator.client = client
+                before = clock()
+                with self.assertRaises(M.HttpFailure) as caught:
+                    migrator.upload_chunk(chunk, wrapper)
+                self.assertEqual(caught.exception.status, status)
+                self.assertEqual(calls, ["POST"])
+                self.assertEqual(client.retry_count, 0)
+                self.assertEqual(client.not_before, before + 120)
+                reloaded = M.Checkpoint(checkpoint.path, DEMO_PASSWORD, sources, RELEASES, create=False)
+                self.assertEqual(reloaded.snapshot()["githubNotBefore"], before + 120)
+                self.assertNotIn("githubNotBefore", checkpoint.path.read_text())
+                self.assertTrue(client.upload_lock.acquire(blocking=False))
+                client.upload_lock.release()
+        logs = [json.loads(row) for row in self.output.getvalue().splitlines()]
+        diagnostics = [row for row in logs if row["event"] == "github_cooldown"]
+        self.assertEqual([row["status"] for row in diagnostics], [403, 429])
+        self.assertTrue(all(set(row) == {"event", "at", "status", "retryAttempt", "waitSeconds", "rateResource"} for row in diagnostics))
+        for secret in ["private error body", "private-synthetic-token", chunk["assetName"], DEMO_PASSWORD]:
+            self.assertNotIn(secret, self.output.getvalue())
+
+    def test_last_retry_updates_longer_deadline_before_raising(self):
+        sources, fake, checkpoint, migrator = self.setup_job()
+        clock, calls = FakeClock(), []
+        class Opener:
+            def open(self, request, **_options):
+                calls.append(request.get_method())
+                return Response(b"rate limit", status=429, headers={"Retry-After": "2" if len(calls) == 1 else "120"})
+        client = M.GitHub("public-test-token", self.stop, opener=Opener(), retries=1, clock=clock, monotonic=clock)
+        client.wait = clock.wait; client.bind_upload_checkpoint(checkpoint)
+        with self.assertRaises(M.HttpFailure):
+            client.request("https://uploads.github.com/test", method="POST", body=b"synthetic")
+        self.assertEqual(calls, ["POST", "POST"])
+        self.assertEqual(client.retry_count, 1)
+        self.assertEqual(checkpoint.snapshot()["githubNotBefore"], 1122)
+        self.assertEqual(clock.waits, [(2, "github_rate_limit")])
+
+    def test_rate_limit_header_survives_broken_error_body_and_resource_is_allowlisted(self):
+        sources, fake, checkpoint, migrator = self.setup_job()
+        clock = FakeClock()
+        class Broken(Response):
+            def read(self, *_):
+                raise urllib.error.URLError("private error-body transport details")
+        response = Broken(status=429, headers={"Retry-After": "180", "X-RateLimit-Resource": "https://private.invalid/secret"})
+        class Opener:
+            def open(self, *_args, **_options): return response
+        client = M.GitHub("public-test-token", self.stop, opener=Opener(), retries=0, clock=clock, monotonic=clock)
+        client.bind_upload_checkpoint(checkpoint)
+        with self.assertRaises(M.HttpFailure) as caught:
+            client.request("https://uploads.github.com/test?private=secret", method="POST", body=b"synthetic")
+        self.assertEqual(caught.exception.status, 429)
+        self.assertEqual(checkpoint.snapshot()["githubNotBefore"], 1180)
+        self.assertTrue(response.closed)
+        self.assertNotIn("rateResource", self.output.getvalue())
+        self.assertNotIn("private", self.output.getvalue())
+        self.assertNotIn("secret", self.output.getvalue())
+
+    def test_excessive_advised_wait_is_persisted_and_does_not_reconcile(self):
+        sources, fake, checkpoint, migrator = self.setup_job()
+        source = sources[0]; state = checkpoint.ensure_file(source)
+        wrapper, size = M.seal_chunk(state, 0, fake.payloads[source.asset_id])
+        chunk = checkpoint.prepared(source, 0, wrapper, size)
+        with checkpoint.lock:
+            checkpoint.data["uploadAttemptTimes"] = []
+            checkpoint.save()
+        clock, calls = FakeClock(), []
+        class Opener:
+            def open(self, request, **_options):
+                calls.append(request.get_method())
+                return Response(status=429, headers={"Retry-After": "7200"})
+        client = M.GitHub("public-test-token", self.stop, opener=Opener(), max_rate_wait=3600, clock=clock, monotonic=clock)
+        client.bind_upload_checkpoint(checkpoint); migrator.client = client
+        # No fake wait: the real wait rejects excessive advised waits before sleeping.
+        with self.assertRaisesRegex(M.VaultError, "rate_limit_wait_exceeds"):
+            migrator.upload_chunk(chunk, wrapper)
+        self.assertEqual(calls, ["POST"])
+        self.assertEqual(checkpoint.snapshot()["githubNotBefore"], 8200)
+
+    def test_restored_cooldown_gates_first_get_and_cannot_be_shortened(self):
+        sources, fake, checkpoint, migrator = self.setup_job()
+        clock = FakeClock()
+        first = M.GitHub("public-test-token", self.stop, clock=clock, monotonic=clock)
+        first.bind_upload_checkpoint(checkpoint)
+        first.defer_requests(180)
+        first.defer_requests(20)
+        self.assertEqual(checkpoint.snapshot()["githubNotBefore"], 1180)
+        clock.value = 1050
+        resumed = M.Checkpoint(checkpoint.path, DEMO_PASSWORD, sources, RELEASES, create=False)
+        opened = []
+        class Opener:
+            def open(self, request, **_options):
+                opened.append((clock(), request.get_method())); return Response(b"{}")
+        client = M.GitHub("public-test-token", self.stop, opener=Opener(), clock=clock, monotonic=clock)
+        client.wait = clock.wait; client.bind_upload_checkpoint(resumed)
+        client.request("https://api.github.com/first-read-after-resume").close()
+        self.assertEqual(opened, [(1180, "GET")])
+        self.assertEqual(clock.waits, [(130, "github_remaining_quota")])
+        self.assertEqual(resumed.snapshot()["githubNotBefore"], 1180)
+        for invalid in [True, -1, float("inf"), float("nan"), "1180"]:
+            with checkpoint.lock:
+                checkpoint.data["githubNotBefore"] = invalid
+            with self.assertRaisesRegex(M.VaultError, "invalid_checkpoint_cooldown"):
+                M.GitHub("public-test-token", self.stop).bind_upload_checkpoint(checkpoint)
+
+    def test_successful_exhausted_quota_is_durable_before_next_request(self):
+        sources, fake, checkpoint, migrator = self.setup_job()
+        clock = FakeClock()
+        response = Response(b"{}", headers={"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "1120"})
+        class Opener:
+            def open(self, *_args, **_options): return response
+        client = M.GitHub("public-test-token", self.stop, opener=Opener(), clock=clock, monotonic=clock)
+        client.bind_upload_checkpoint(checkpoint)
+        client.request("https://api.github.com/test").close()
+        self.assertEqual(checkpoint.snapshot()["githubNotBefore"], 1121)
+
+    def test_secondary_fallback_is_bounded_exponential_and_counts_retries(self):
+        clock, calls = FakeClock(), []
+        class Opener:
+            def open(self, request, **_options):
+                calls.append(clock())
+                return Response(b"rate limit", status=403, headers={}) if len(calls) <= 8 else Response(b"{}")
+        client = M.GitHub("public-test-token", self.stop, opener=Opener(), retries=8, clock=clock, monotonic=clock)
+        client.wait = clock.wait
+        client.request("https://api.github.com/test").close()
+        self.assertEqual([seconds for seconds, reason in clock.waits], [60, 120, 240, 480, 960, 1920, 3600, 3600])
+        self.assertTrue(all(reason == "github_rate_limit" for _, reason in clock.waits))
+        self.assertEqual((client.requests, client.retry_count), (9, 8))
+
+    def test_post_starts_are_serial_and_spaced_while_get_can_run(self):
+        first_response_open = threading.Event()
+        release_first = threading.Event()
+        second_called = threading.Event()
+        second_opened = threading.Event()
+        guard, starts, errors = threading.Lock(), [], []
+        active = [0, 0]
+        class Tracked(Response):
+            def close(self):
+                if not self.closed:
+                    with guard: active[0] -= 1
+                super().close()
+        class Opener:
+            def open(self, request, **_options):
+                if request.get_method() == "GET": return Response(b"get while upload response is held")
+                with guard:
+                    starts.append(time.monotonic())
+                    active[0] += 1; active[1] = max(active)
+                    if len(starts) == 2: second_opened.set()
+                return Tracked(b"{}", status=201)
+        client = M.GitHub("public-test-token", self.stop, opener=Opener())
+        def upload(first):
+            try:
+                if not first: second_called.set()
+                with client.request("https://uploads.github.com/test", method="POST", body=b"synthetic") as response:
+                    if first:
+                        first_response_open.set()
+                        if not release_first.wait(3): raise AssertionError("test release missing")
+                    response.read()
+            except BaseException as error:
+                errors.append(error)
+        threads = [threading.Thread(target=upload, args=(first,)) for first in (True, False)]
+        try:
+            threads[0].start(); self.assertTrue(first_response_open.wait(2))
+            threads[1].start(); self.assertTrue(second_called.wait(2))
+            self.assertFalse(second_opened.wait(0.05))
+            with client.request("https://api.github.com/parallel-read") as response:
+                self.assertEqual(response.read(), b"get while upload response is held")
+        finally:
+            release_first.set()
+            for thread in threads:
+                if thread.ident is not None: thread.join(4)
+        self.assertFalse(errors)
+        self.assertFalse(any(thread.is_alive() for thread in threads))
+        self.assertEqual(len(starts), 2)
+        self.assertGreaterEqual(starts[1] - starts[0], 0.999)
+        self.assertEqual(active, [0, 1])
+
+    def test_actual_start_spacing_survives_variable_checkpoint_write_time(self):
+        clock, starts = FakeClock(), []
+        class Opener:
+            def open(self, *_args, **_options):
+                starts.append(clock()); return Response(b"{}", status=201)
+        client = M.GitHub("public-test-token", self.stop, opener=Opener(), clock=clock, monotonic=clock)
+        client.wait = clock.wait
+        saves = []
+        def persist(_history):
+            saves.append(clock())
+            if len(saves) == 1: clock.value += 2.0
+        client.upload_pacer = M.UploadPacer(clock=clock, on_admit=persist)
+        for _ in range(2): client.request("https://uploads.github.com/test", method="POST", body=b"synthetic").close()
+        self.assertEqual(starts, [1002, 1003])
+        self.assertEqual(clock.waits, [(1, "upload_spacing")])
+
+    def test_upload_response_read_failure_and_queued_cancel_release_serial_slot(self):
+        class Broken(Response):
+            def read(self, *_): raise urllib.error.URLError("synthetic read failed")
+        class Opener:
+            def open(self, *_args, **_options): return Broken(b"{}", status=201)
+        client = M.GitHub("public-test-token", self.stop, opener=Opener())
+        response = client.request("https://uploads.github.com/test", method="POST", body=b"synthetic")
+        with self.assertRaises(urllib.error.URLError): response.read()
+        self.assertTrue(response.closed)
+        self.assertTrue(client.upload_lock.acquire(blocking=False))
+        errors = []
+        def queued():
+            try: client.request("https://uploads.github.com/test", method="POST", body=b"synthetic")
+            except M.VaultError as error: errors.append(error.code)
+        thread = threading.Thread(target=queued)
+        try:
+            thread.start(); self.stop.set(); thread.join(2)
+        finally: client.upload_lock.release()
+        self.assertFalse(thread.is_alive())
+        self.assertEqual(errors, ["interrupted"])
 
 
 if __name__ == "__main__":

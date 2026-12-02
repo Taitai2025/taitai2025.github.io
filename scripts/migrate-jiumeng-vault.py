@@ -515,10 +515,11 @@ class HttpxOpener:
 
 
 class UploadPacer:
-    """One rolling 60-attempt/60-second budget for every worker and retry."""
-    def __init__(self, *, history=(), on_admit=None, clock=time.time, limit=60, window=60):
+    """One rolling budget and smooth minimum interval for workers and retries."""
+    def __init__(self, *, history=(), on_admit=None, clock=time.time, limit=60, window=60, min_interval=1.0):
         self.history = collections.deque(sorted(history))
         self.on_admit, self.clock, self.limit, self.window = on_admit, clock, limit, window
+        self.min_interval = min_interval
         self.lock = threading.Lock()
 
     def acquire(self, stop, wait):
@@ -529,45 +530,88 @@ class UploadPacer:
                 current = self.clock()
                 while self.history and self.history[0] <= current - self.window:
                     self.history.popleft()
-                if len(self.history) < self.limit:
+                budget_delay = self.window - (current - self.history[0]) + 0.01 if len(self.history) >= self.limit else 0.0
+                interval_delay = self.history[-1] + self.min_interval - current if self.history else 0.0
+                delay = max(0.0, budget_delay, interval_delay)
+                if delay <= 0:
                     self.history.append(current)
                     if self.on_admit:
                         self.on_admit(list(self.history))
                     return
-                delay = max(0.01, self.window - (current - self.history[0]) + 0.01)
-            wait(delay, "upload_minute_budget")
+                reason = "upload_minute_budget" if budget_delay >= interval_delay else "upload_spacing"
+            wait(delay, reason)
+
+
+class UploadResponse:
+    """Keep the single POST slot until its response is consumed and closed."""
+    def __init__(self, response, release):
+        self.response, self.release = response, release
+        self.status, self.headers = response.status, response.headers
+        self.closed = False
+
+    def read(self, size=-1):
+        try:
+            return self.response.read(size)
+        except BaseException:
+            self.close()
+            raise
+
+    def close(self):
+        if not self.closed:
+            self.closed = True
+            try:
+                self.response.close()
+            finally:
+                self.release()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        self.close()
 
 
 def retry_delay(headers, *, default=60.0, clock=time.time) -> float:
+    delays = []
     retry = headers.get("Retry-After")
     if retry:
         try:
-            return max(0.0, float(retry))
-        except ValueError:
+            seconds = float(retry)
+            if math.isfinite(seconds):
+                delays.append(max(0.0, seconds))
+        except (ValueError, TypeError):
             try:
-                return max(0.0, email.utils.parsedate_to_datetime(retry).timestamp() - clock())
+                seconds = email.utils.parsedate_to_datetime(retry).timestamp() - clock()
+                if math.isfinite(seconds):
+                    delays.append(max(0.0, seconds))
             except (ValueError, TypeError, OverflowError):
                 pass
     if headers.get("X-RateLimit-Remaining") == "0":
         try:
             reset = headers.get("X-RateLimit-Reset")
             if reset is not None:
-                return max(0.0, float(reset) - clock()) + 1.0
+                seconds = float(reset) - clock()
+                if math.isfinite(seconds):
+                    delays.append(max(0.0, seconds) + 1.0)
         except (ValueError, TypeError):
             pass
-    return default
+    # If both headers apply, neither server deadline may be shortened.
+    return max(delays) if delays else default
 
 
 class GitHub:
-    def __init__(self, token: str, stop: threading.Event, *, retries=6, max_rate_wait=3600, opener=None, transport="urllib"):
+    def __init__(self, token: str, stop: threading.Event, *, retries=6, max_rate_wait=3600, opener=None, transport="urllib", clock=None, monotonic=None):
         self._token, self.stop = token, stop
         self.retries, self.max_rate_wait = retries, max_rate_wait
+        self.clock, self.monotonic = clock or time.time, monotonic or time.monotonic
         if transport not in {"urllib", "httpx"}:
             raise VaultError("invalid_http_transport")
         self.opener = opener if opener is not None else (HttpxOpener() if transport == "httpx" else urllib.request.build_opener(NoRedirect()))
         self.transport = transport
-        self.upload_pacer = UploadPacer()
+        self.upload_pacer = UploadPacer(clock=self.clock)
+        self.upload_lock, self.last_upload_start = threading.Lock(), None
         self.rate_lock, self.not_before = threading.Lock(), 0.0
+        self.checkpoint = None
         self.metrics_lock = threading.Lock()
         self.requests, self.retry_count = 0, 0
 
@@ -579,7 +623,10 @@ class GitHub:
     def bind_upload_checkpoint(self, checkpoint):
         snapshot = checkpoint.snapshot()
         history = snapshot.get("uploadAttemptTimes")
-        current = time.time()
+        current = self.clock()
+        not_before = snapshot.get("githubNotBefore", 0.0)
+        if type(not_before) not in (int, float) or not math.isfinite(not_before) or not 0 <= not_before <= MAX_SAFE_INTEGER:
+            raise VaultError("invalid_checkpoint_cooldown")
         if history is None:
             # Older checkpoints did not record POST starts. A recent checkpoint
             # update conservatively fills the prior minute until it ages out,
@@ -598,13 +645,39 @@ class GitHub:
                 checkpoint.data["uploadAttemptTimes"] = values
                 checkpoint.save()
 
+        with self.rate_lock:
+            self.checkpoint = checkpoint
+            self.not_before = max(self.not_before, not_before)
         persist(history)
-        self.upload_pacer = UploadPacer(history=history, on_admit=persist)
+        self.upload_pacer = UploadPacer(history=history, on_admit=persist, clock=self.clock)
+
+    def defer_requests(self, seconds):
+        """Record the longest known deadline before waiting OR raising."""
+        with self.rate_lock:
+            deadline = self.clock() + max(0.0, seconds)
+            if deadline > self.not_before:
+                self.not_before = deadline
+                if self.checkpoint is not None:
+                    with self.checkpoint.lock:
+                        self.checkpoint.data["githubNotBefore"] = deadline
+                        self.checkpoint.save()
+
+    @staticmethod
+    def cooldown_diagnostic(status, attempt, delay, headers):
+        # Only explicitly recognized quota families may enter public logs.
+        known_resources = {"core", "search", "code_search", "graphql", "integration_manifest",
+                           "actions_runner_registration", "scim", "source_import",
+                           "code_scanning_upload", "dependency_snapshots"}
+        fields = {"status": status, "retryAttempt": attempt, "waitSeconds": math.ceil(delay)}
+        resource = headers.get("X-RateLimit-Resource")
+        if resource in known_resources:
+            fields["rateResource"] = resource
+        emit("github_cooldown", **fields)
 
     def wait_for_quota(self):
         while True:
             with self.rate_lock:
-                delay = max(0.0, self.not_before - time.time())
+                delay = max(0.0, self.not_before - self.clock())
             if delay <= 0:
                 return
             self.wait(delay, "github_remaining_quota")
@@ -625,28 +698,56 @@ class GitHub:
             raise VaultError("rate_limit_wait_exceeds_configured_maximum")
         if seconds > 0:
             emit("waiting", reason=reason, seconds=math.ceil(seconds))
-        deadline, notice = time.monotonic() + max(0, seconds), time.monotonic() + 30
-        while time.monotonic() < deadline:
-            if self.stop.wait(min(5, max(0, deadline - time.monotonic()))):
+        deadline, notice = self.monotonic() + max(0, seconds), self.monotonic() + 30
+        while self.monotonic() < deadline:
+            if self.stop.wait(min(5, max(0, deadline - self.monotonic()))):
                 raise VaultError("interrupted")
-            if time.monotonic() >= notice:
-                emit("waiting", reason=reason, seconds=math.ceil(max(0, deadline - time.monotonic())))
-                notice = time.monotonic() + 30
+            if self.monotonic() >= notice:
+                emit("waiting", reason=reason, seconds=math.ceil(max(0, deadline - self.monotonic())))
+                notice = self.monotonic() + 30
 
     def request(self, url: str, *, method="GET", body=None, accept="application/vnd.github+json", content_type=None, authenticated=True):
         parsed = urllib.parse.urlsplit(url)
         allowed = {"api.github.com", "uploads.github.com"} if authenticated else {"release-assets.githubusercontent.com"}
         if parsed.scheme != "https" or parsed.hostname not in allowed or parsed.username or parsed.password or parsed.port:
             raise VaultError("unapproved_http_destination")
+        upload = authenticated and parsed.hostname == "uploads.github.com" and method == "POST"
+        if not upload:
+            return self._request(url, method=method, body=body, accept=accept, content_type=content_type, authenticated=authenticated)
+        # Serial POSTs include retries and response consumption. GETs never
+        # take this lock and can download concurrently outside cooldowns.
+        while not self.stop.is_set():
+            if self.upload_lock.acquire(timeout=0.25):
+                break
+        else:
+            raise VaultError("interrupted")
+        try:
+            response = self._request(url, method=method, body=body, accept=accept,
+                                     content_type=content_type, authenticated=authenticated, upload=True)
+            return UploadResponse(response, self.upload_lock.release)
+        except BaseException:
+            self.upload_lock.release()
+            raise
+
+    def _request(self, url, *, method, body, accept, content_type, authenticated, upload=False):
         for attempt in range(self.retries + 1):
             if self.stop.is_set():
                 raise VaultError("interrupted")
             if authenticated:
                 self.wait_for_quota()
-            if authenticated and parsed.hostname == "uploads.github.com" and method == "POST":
+            if upload:
                 self.upload_pacer.acquire(self.stop, self.wait)
                 # Another worker may learn a longer Retry-After while this one
                 # is waiting for its upload slot.
+                self.wait_for_quota()
+                # Persisting the rolling budget can take time. Measure the
+                # actual starts separately so varying disk latency cannot
+                # turn admitted slots into a burst of network requests.
+                while self.last_upload_start is not None:
+                    delay = self.last_upload_start + 1.0 - self.monotonic()
+                    if delay <= 0:
+                        break
+                    self.wait(delay, "upload_spacing")
                 self.wait_for_quota()
             headers = {"Accept": accept, "Accept-Encoding": "identity", "User-Agent": "jiumeng-vault-migration/1"}
             if authenticated:
@@ -657,6 +758,8 @@ class GitHub:
             with self.metrics_lock:
                 self.requests += 1
             try:
+                if upload:
+                    self.last_upload_start = self.monotonic()
                 response = self.opener.open(req, timeout=90)
             except urllib.error.HTTPError as error:
                 response = error
@@ -668,25 +771,40 @@ class GitHub:
                 self.wait(min(30, 2 ** attempt), "transport_retry")
                 continue
             status = response.status
-            if authenticated and response.headers.get("X-RateLimit-Remaining") == "0":
-                with self.rate_lock:
-                    self.not_before = max(self.not_before, time.time() + retry_delay(response.headers))
+            exhausted = authenticated and response.headers.get("X-RateLimit-Remaining") == "0"
+            advised_wait = response.headers.get("Retry-After") is not None
+            rate_limited = status == 429 or (status == 403 and (advised_wait or exhausted))
+            fallback = min(3600.0, 60.0 * 2 ** attempt)
+            delay = None
+            # Header/status evidence is sufficient: preserve it even if
+            # reading the error body fails, or this is the final attempt.
+            if exhausted or (status >= 400 and (rate_limited or advised_wait)):
+                delay = retry_delay(response.headers, default=fallback, clock=self.clock)
+                self.defer_requests(delay)
             if 200 <= status < 400:
+                if delay is not None:
+                    self.cooldown_diagnostic(status, attempt, delay, response.headers)
                 return response
-            error_body = response.read(64 * 1024)
-            response.close()
-            rate_limited = status == 429 or (status == 403 and (response.headers.get("Retry-After") is not None or response.headers.get("X-RateLimit-Remaining") == "0" or b"rate limit" in error_body.lower()))
+            try:
+                error_body = response.read(64 * 1024)
+            except (urllib.error.URLError, TimeoutError, OSError):
+                error_body = b""
+            finally:
+                response.close()
+            rate_limited = rate_limited or (status == 403 and b"rate limit" in error_body.lower())
+            if rate_limited and delay is None:
+                delay = retry_delay(response.headers, default=fallback, clock=self.clock)
+                self.defer_requests(delay)
+            if delay is not None:
+                self.cooldown_diagnostic(status, attempt, delay, response.headers)
             retryable = rate_limited or status in {408, 500, 502, 503, 504}
             if not retryable or attempt == self.retries:
                 raise HttpFailure(status)
             with self.metrics_lock:
                 self.retry_count += 1
-            advised_wait = response.headers.get("Retry-After") is not None
-            delay = retry_delay(response.headers, default=60 * (attempt + 1)) if rate_limited or advised_wait else min(30, 2 ** attempt)
-            if rate_limited or advised_wait:
-                with self.rate_lock:
-                    self.not_before = max(self.not_before, time.time() + delay)
-            self.wait(delay, "github_rate_limit" if rate_limited else "github_retry")
+            if delay is None:
+                delay = min(30, 2 ** attempt)
+            self.wait(delay, "github_rate_limit" if rate_limited or exhausted else "github_retry")
         raise VaultError("unreachable_http_state")
 
     def json(self, path: str, *, method="GET", body=None, upload=False):
@@ -921,9 +1039,15 @@ class Migrator:
             return existing
         try:
             asset = self.client.upload(chunk["releaseId"], chunk["assetName"], payload)
-        except VaultError:
+        except VaultError as error:
             # A timeout may follow a successful POST. Resolve by immutable name;
             # never delete or overwrite an unexpected/partial asset.
+            # A definitive rejection, cancellation, or advised wait is not an
+            # uncertain write and must not trigger an extra listing request.
+            uncertain = (error.code == "github_transport_failure" or
+                         isinstance(error, HttpFailure) and error.status in {408, 422, 500, 502, 503, 504})
+            if not uncertain:
+                raise
             assets = self.client.assets(chunk["releaseId"])
             asset = assets.get(chunk["assetName"])
             if asset is None:
@@ -1255,8 +1379,9 @@ def main(argv=None) -> int:
         with exclusive_checkpoint(arguments.checkpoint):
             checkpoint = Checkpoint(arguments.checkpoint, password, sources, releases, create=arguments.mode == "migrate")
             client = GitHub.authenticated(stop, retries=arguments.retries, max_rate_wait=arguments.max_rate_wait, transport=arguments.transport)
-            if arguments.mode == "migrate":
-                client.bind_upload_checkpoint(checkpoint)
+            # Every mode makes authenticated reads; a prior cooldown applies
+            # before even the first release/asset listing on resume.
+            client.bind_upload_checkpoint(checkpoint)
             work_dir = arguments.work_dir or arguments.checkpoint.parent / "vault-tmp"
             migrator = Migrator(client, checkpoint, sources, releases, work_dir, arguments.report, stop)
             migrator.refresh_remote()

@@ -35,7 +35,9 @@ Service Worker 不可用时，只为不超过 64 MiB 的 PDF 使用校验后的 
 
 `migrate-jiumeng-vault.py` 从已认证的 GitHub draft Release 读取原 PDF，先逐份核对完整大小和 SHA-256，再加密上传。每次上传核对 GitHub 返回的附件名、状态、MIME、大小和摘要。每线程最多暂存一份原件，支持 1–4 个线程，并遵守 GitHub 的额度与重试等待。
 
-默认使用 Python urllib。已有 httpx 时可加 `--transport httpx` 使用逐线程连接复用；它沿用相同的系统 HTTPS 代理和 CA，不自动跟随重定向或保存 Cookie。全部线程及重试共用每 60 秒最多 60 次上传尝试的预算，预算随加密 checkpoint 保存，恢复时不会清空；服务返回的额度与等待要求仍优先。
+默认使用 Python urllib。已有 httpx 时可加 `--transport httpx` 使用逐线程连接复用；它沿用相同的系统 HTTPS 代理和 CA，不自动跟随重定向或保存 Cookie。原件读取可并行，上传 POST 则逐个发送，实际开始时间至少相隔 1 秒。全部线程及重试共用每 60 秒最多 60 次上传尝试的预算，预算随加密 checkpoint 保存，恢复时不会清空；服务返回的额度与等待要求仍优先。
+
+限流等待截止点也保存在加密 checkpoint 内，所有运行模式在恢复后的首次认证请求之前遵守它。没有明确等待头的持续限流使用有上限的指数退避；收到明确等待头时不缩短服务端要求。最后一次失败仍先保存冷却，明确的 403/429 不额外列举附件。只有上传结果可能不确定的失败才核对远端资产；重试耗尽时保留断点并退出，不能通过反复启动清空等待。
 
 密钥和上传回执保存在**仓库外**的加密 checkpoint，AAD 为 `jiumeng-vault-v1:checkpoint`。checkpoint 必须备份；丢失它会丢失尚未写入最终目录的文件密钥。恢复时继续使用同一 checkpoint，禁止为同一文件标识随意更换密钥或 nonce。
 
