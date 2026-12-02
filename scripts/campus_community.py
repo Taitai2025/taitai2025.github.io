@@ -84,7 +84,7 @@ def home(api, contributions):
     for work in sorted(works, key=lambda item: (featured_order.get(item['slug'], len(featured_order)), item['priority']))[:3]:
         body += api.card(work['title'],work['summary'],'/scores/work/'+work['slug']+'/',meta=work['version']+' · '+str(work['partCount'])+' 份分谱')
     body += f'</div><p class="campus-note">现有 {version_count} 个已发布简谱版本、{open_count} 份原站开放谱本；具体来源与查阅方式见对应条目。</p><div class="campus-resource-links">'
-    for url,title,copy in [('/scores/library/','专业谱库','版本、声部与查阅方式'),('/scores/open/','免费谱库','按具体原谱与许可取用'),('/scores/sources/','官方总谱来源','出版、乐团与馆藏入口'),('/scores/arrangements/','编配案例','不同编制与谱式'),('/scores/tools/','排练工具','编制与MusicXML试配'),('/scores/guides/study/','配器与制谱资料','国标、音域与参考资料'),('/scores/guides/','排练指南','校谱与版本交接')]:
+    for url,title,copy in [('/scores/library/','专业谱库','版本、声部与查阅方式'),('/scores/library/jiumeng/','久梦总谱','按作品、合集与画质查阅 PDF'),('/scores/open/','免费谱库','按具体原谱与许可取用'),('/scores/sources/','官方总谱来源','出版、乐团与馆藏入口'),('/scores/arrangements/','编配案例','不同编制与谱式'),('/scores/tools/','排练工具','编制与MusicXML试配'),('/scores/guides/study/','配器与制谱资料','国标、音域与参考资料'),('/scores/guides/','排练指南','校谱与版本交接')]:
         body += f'<a href="{url}"><h3>{e(title)}</h3><p>{e(copy)}</p><span aria-hidden="true">↗</span></a>'
     body += '</div></section>'
     tiles=[]

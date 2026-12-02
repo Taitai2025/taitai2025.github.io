@@ -18,6 +18,7 @@
 | 投稿、联系与自愿支持 | `scores/community/config.json`、`scripts/score_community.py`、`scores/community/community.js` | 专用乐团投稿页、查阅联系页、支持页；公开联系方式集中配置 |
 | 谱件版本动态 | `scores/data/version-watch.json` | 只描述已有发布证据或明确的修订状态，不据文件上传时间替换正式版本 |
 | 独立检查 | `scripts/verify-score-site.py`、`scripts/check-score-discovery.py`、`scripts/test-score-turn-scope.mjs` | 离线一致性及可选上线检查 |
+| 久梦总谱 PDF 目录 | `scores/library/jiumeng/catalog.json`、`scripts/jiumeng_full_scores.py` | 总谱专区、合集筛选、分页和全站搜索 |
 
 不要只改生成的曲目 HTML；下次构建会覆盖。新增文件索引不等于音乐内容已校勘。声部索引来自实际文件名，不能据此推断每个乐章的到场人数或确认可兼奏。
 
@@ -65,6 +66,18 @@ npm run check:scores:orchestras
 删除或撤下曲目时，同时处理数据、生成的旧详情页、旧索引和地图；不要留下仍能被发现的旧入口。已发布附件的撤下按具体授权和用户既有使用范围单独处理。`robots.txt` 不能撤销下载权限。
 
 ## 外部谱源
+
+### 久梦曲谱同步总谱
+
+`/scores/library/jiumeng/` 以原视频 BV 为稳定标识。同一个视频在合集与播放排行出现时共用一份 PDF，原合集序号分别记录；不同视频版本分别保留。公开目录仅包含作品、署名、编制、画质、实际页数、源视频、文件哈希与本站 Release 的永久下载地址。
+
+`sourceLimitations` 记录源视频没有展示的谱面、缺声部或节选范围；`sourceAnnotations` 记录录音删节、字幕等说明。两者不能互相替代。文件成功生成或校验不能自动改写为逐音审校通过，原片标为待重做的条目须保持相应说明。
+
+源记录、私人 Drive/Library 标识、临时文件引用及上传回执放在仓库外。`scripts/publish-jiumeng-scores.py` 从已核验的暂存记录生成 AES-256 加密副本，在内存中接收口令，核对全部内容流和抽样渲染，取得上传后 SHA-256 与大小一致的回执才清理暂存字节。上传结果不明时先读远端附件清单核对，不能直接重试或覆盖。已有源文件在原私人归档中保留。
+
+先用 `scripts/reconcile-jiumeng-release.py` 将回执与远端附件完整集合、大小、SHA-256 对账，再发布 Release 并回读正式链接。发布目录使用 `scripts/prepare-jiumeng-catalog.py` 的 `--require-all --require-published` 参数：所有预期 PDF 都有可核验上传回执、Release 已实际发布、且全部链接为正式地址后再生成最终数据。发布页不能使用草稿 Release 的 `untagged-` 地址。生成器检查 BV、重复下载、页数和永久链接，禁止私人 Drive/Library 链接进入公开目录。已核对的题名、署名和版本说明修正保存在 `scores/library/jiumeng/metadata-corrections.json`，原归档名作为搜索别名保留。
+
+更新后运行全站构建、既有谱库检查以及 `node --test scripts/test-jiumeng-full-scores.mjs`，核对实际数据中的合集顺序、搜索、手机布局与下载。浏览器内筛选只改变展示；无 JavaScript 时仍提供完整静态目录。
 
 以具体谱本记录版次、编制、署名、页数、来源、许可和下载方式。登记申请、付费、租借、样张与完整下载分别描述，不把免费访问等同于可转售。保留原机构入口，不复制上传未获准公开的文件。维护时抽查高频外链并记录实际核查日期；短时不可访问先标为待复查，不自动判断永久失效。
 
