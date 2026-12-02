@@ -137,7 +137,8 @@ export async function initVaultApp({document = globalThis.document, window = glo
       const decrypting = api.decryptCatalogue(password, JSON.parse(encoded));
       password = '';
       const decoded = await decrypting;
-      if (generation !== attempt || controller.signal.aborted) return;
+      if (generation !== attempt) return;
+      if (controller.signal.aborted) throw new Error('Unlock timed out');
       const files = new Map(Object.entries(decoded.files));
       const fragment = readerFragment(decoded.html, files, document, window.location.href);
       mount.replaceChildren(fragment);
@@ -146,7 +147,10 @@ export async function initVaultApp({document = globalThis.document, window = glo
       session = {files, disposeCatalogue, preview, expiresAt: Date.now() + SESSION_MILLISECONDS, download: undefined};
       gate.hidden = true;
       mount.hidden = false;
-      expiry = setTimeout(() => checkExpiry(), SESSION_MILLISECONDS);
+      const opened = session;
+      expiry = setTimeout(() => {
+        if (session === opened) lock('本次查阅已满 8 小时，请重新输入访问密码。');
+      }, SESSION_MILLISECONDS);
       document.getElementById('jfs-heading')?.focus({preventScroll: true});
     } catch {
       if (generation !== attempt) return;

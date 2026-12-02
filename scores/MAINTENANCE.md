@@ -18,7 +18,7 @@
 | 投稿、联系与自愿支持 | `scores/community/config.json`、`scripts/score_community.py`、`scores/community/community.js` | 专用乐团投稿页、查阅联系页、支持页；公开联系方式集中配置 |
 | 谱件版本动态 | `scores/data/version-watch.json` | 只描述已有发布证据或明确的修订状态，不据文件上传时间替换正式版本 |
 | 独立检查 | `scripts/verify-score-site.py`、`scripts/check-score-discovery.py`、`scripts/test-score-turn-scope.mjs` | 离线一致性及可选上线检查 |
-| 久梦总谱内部参考入口 | `scripts/jiumeng_full_scores.py`、`scores/library/jiumeng/preview.json` | 公开密码门户；真实目录由独立服务验证会话后提供 |
+| 久梦总谱内部参考入口 | `scripts/jiumeng_full_scores.py`、`scores/library/jiumeng/preview.json`、`scores/library/jiumeng/vault/` | 本站密码门户；目录与文件外层密文在浏览器内解密，PDF 保留原打开密码 |
 
 不要只改生成的曲目 HTML；下次构建会覆盖。新增文件索引不等于音乐内容已校勘。声部索引来自实际文件名，不能据此推断每个乐章的到场人数或确认可兼奏。
 
@@ -69,21 +69,21 @@ npm run check:scores:orchestras
 
 ### 久梦曲谱同步总谱
 
-`/scores/library/jiumeng/` 现在只生成公开密码门户，原生表单仅以 POST 提交 `password` 到独立服务的 `/auth/login`。密码验证与固定登录后跳转由服务端完成。公开页面、JSON、全站搜索及客户端脚本不得包含内部 PDF 目录；该入口设为 noindex，不列入两个 sitemap。全站搜索只保留一张通用内部参考入口卡。原有 `/scores/sources/jiumeng-quq/` 是独立的公开 B 站视频目录，继续保留。
+`/scores/library/jiumeng/` 生成本站密码门户，不提交到外部登录服务。输入访问密码后，浏览器解密 `vault/catalog.enc.json`，成功后才显示目录。公开页面、全站搜索及客户端脚本不得包含明文内部 PDF 目录、实际密码或文件密钥；该入口设为 noindex，不列入两个 sitemap。全站搜索只保留一张通用内部参考入口卡。原有 `/scores/sources/jiumeng-quq/` 是独立的公开 B 站视频目录，继续保留。
 
-完整目录迁入「国乐谱汇 PDF 预览」Sites 服务的 `data/jiumeng-catalogue.json`，题名、署名和版本修正保存在该服务的 `data/metadata-corrections.json`。`scripts/generate-reader.py` 生成仅供服务器导入的 `lib/reader-page.mjs`；先验证会话，再返回 `/internal/catalog` 的 HTML。完整数据和生成页面不能放到 `public/`、客户端 bundle 或公开主站仓库。`public/reader-assets/` 仅放通用 CSS/JS，不包含作品清单。源视频 BV 仍为稳定标识，同一视频在合集与播放排行出现时共用同一份 PDF，原合集序号分别记录。
+完整目录源数据、题名署名及版本修正继续保存在私有归档中。`scripts/generate-jiumeng-vault-reader.py` 生成仓库外的明文 BODY，保留原分类、合集次序和限制说明；`scripts/migrate-jiumeng-vault.py` 只在全部远端密文核对通过后生成公开的加密目录。明文目录及其生成页面不能写入公开主站仓库。源视频 BV 仍为稳定标识，同一视频在合集与播放排行出现时共用同一份 PDF，原合集序号分别记录。
 
-`sourceLimitations` 记录源视频没有展示的谱面、缺声部或节选范围；`sourceAnnotations` 记录录音删节、字幕等说明。两者不能互相替代。文件成功生成或校验不能自动改写为逐音审校通过，原片标为待重做的条目须保持相应说明。门户与内部目录注明仅供内部参考、联系 UP 主久梦quq 了解素材整理与使用详情，不据目录收录宣称取得授权。
+`sourceLimitations` 记录源视频没有展示的谱面、缺声部或节选范围；`sourceAnnotations` 记录录音删节、字幕等说明。两者不能互相替代。文件成功生成或校验不能自动改写为逐音审校通过，原片标为待重做的条目须保持相应说明。门户与内部目录注明仅供内部参考、联系 UP 主久梦quq 了解谱子获取途径及使用详情，不据目录收录宣称取得授权。
 
 源记录、私人 Drive/Library 标识、临时文件引用及上传回执放在仓库外。`scripts/publish-jiumeng-scores.py` 从已核验的暂存记录生成 AES-256 加密副本，在内存中接收口令，核对全部内容流和抽样渲染，取得上传后 SHA-256 与大小一致的回执才清理暂存字节。上传结果不明时先读远端附件清单核对，不能直接重试或覆盖。已有源文件在原私人归档中保留。
 
-更新数据先完成上传回执与远端附件的完整集合、大小和 SHA-256 对账。`scripts/prepare-jiumeng-catalog.py` 使用 `--require-all --require-published`，并以 `--corrections` 显式传入私有修正文件；`--output` 必须指向公开主站仓库之外的内部目录。该脚本拒绝把完整清单写回本仓库。更新后同时维护服务端 PDF 代理清单，并重新生成 reader 页面。
+更新数据先完成上传回执与远端附件的完整集合、大小和 SHA-256 对账。`scripts/prepare-jiumeng-catalog.py` 使用 `--require-all --require-published`，并以 `--corrections` 显式传入私有修正文件；`--output` 必须指向公开主站仓库之外的内部目录。该脚本拒绝把完整清单写回本仓库。随后重新生成明文 BODY，并使用已验证的加密 checkpoint 重新封装目录。
 
-服务地址为 `https://guoyue-pdf-preview.yangshutai51.chatgpt.site`。目录内预览使用 `/internal/pdf/<BV>`，下载使用 `/internal/download/<BV>`，退出通过 POST `/auth/logout`。所有目录、JSON、HEAD、PDF、Range 和条件请求均先验证会话，再查询或返回文件信息；私有响应使用 `private, no-store`。前端 HEAD 使用 `credentials: same-origin`，会话 Cookie 只发给同源服务，不转发给 GitHub。PDF 阅读器仍处理文件原有打开密码，目录访问密码不替代 PDF 加密。
+访客流程仅使用 GitHub Pages 与本仓库的专用 Release 密文附件，不要求 ChatGPT 账户。每份已有密码的 PDF 再以独立密钥分成 AES-256-GCM 加密块；隔离 iframe 只运输密文，不接收文件密钥或明文。PDF.js、字体和 worker 均固定版本自行托管。目录访问密码与原 PDF 打开密码分别生效；这是公开密文的浏览器解密保护，不得称为服务器私有存储或双因素认证。原 PDF Release 必须保持 draft，迁移密钥 checkpoint 必须在仓库外加密备份。协议、迁移和恢复详见 `scripts/JIUMENG_VAULT.md`。
 
-视口宽度小于 640px，或浏览器不支持内嵌预览能力检测时，预览沿用同源新标签页阅读入口，不创建弹窗或发起 HEAD 检查，避免手机密码框被裁切。浏览器内筛选只改变已鉴权目录的展示；登录后无 JavaScript 时仍有完整目录。
+预览采用范围读取、单页 canvas、翻页与缩放，窄屏使用适配的对话框。下载使用同源 Service Worker 逐块写入，并在最后一块输出前核对完整 SHA-256；不支持流式下载时，只对不超过 64 MiB 的文件使用 Blob 回退。退出、离开页面或满 8 小时会清除页面会话，不持久保存密码、密钥或明文。无 JavaScript 时保持锁定，并显示启用提示。
 
-主站更新后运行全站构建及 `npm run check:scores`，其中 `scripts/test-jiumeng-gate.py` 核对密码表单、公开数据删除、搜索收口与 sitemap。服务端运行 `scripts/generate-reader.py` 及 `node --test tests/reader-*.test.mjs`，同时执行会话和 PDF 代理测试。上线验收核对未登录无法读取目录或 PDF 元数据、登录后搜索与预览、退出后重新受限，以及手机新标签页。原简谱资源的 `part-pdf.js` 继续使用既有发布方式。
+主站更新后运行全站构建及 `npm run check:scores`，其中 `scripts/test-jiumeng-gate.py` 核对本地密码入口、目录解密接线、搜索收口与 sitemap。另外运行迁移器、加密核心、下载流和 worker 的定向测试。上线验收核对错误密码不能显示目录、正确解密后的搜索与预览、原 PDF 密码提示、实际浏览器下载及退出后重新锁定。真实密码和密钥不得写入公开测试页面。原简谱资源的 `part-pdf.js` 继续使用既有发布方式。
 
 以具体谱本记录版次、编制、署名、页数、来源、许可和下载方式。登记申请、付费、租借、样张与完整下载分别描述，不把免费访问等同于可转售。保留原机构入口，不复制上传未获准公开的文件。维护时抽查高频外链并记录实际核查日期；短时不可访问先标为待复查，不自动判断永久失效。
 

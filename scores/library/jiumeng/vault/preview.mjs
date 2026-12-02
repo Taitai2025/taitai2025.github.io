@@ -59,7 +59,7 @@ export function createPdfPreview({document = globalThis.document, window = globa
   }
 
   function fail(state, text) {
-    if (!current(state)) return;
+    if (!current(state) || state.failed) return;
     state.failed = true;
     state.status.textContent = text;
     state.status.setAttribute('data-error', '');
@@ -153,7 +153,7 @@ export function createPdfPreview({document = globalThis.document, window = globa
     listen(query('[data-close]'), 'click', () => close());
     listen(dialog, 'cancel', event => { event.preventDefault(); close(); });
     listen(dialog, 'close', () => { if (active === state) close(); });
-    listen(query('[data-download]'), 'click', () => onDownload(id));
+    listen(query('[data-download]'), 'click', () => { close(); onDownload(id); });
     const go = number => {
       if (!state.pdf || state.failed) return;
       const next = Math.max(1, Math.min(state.pdf.numPages, Math.trunc(number) || 1));

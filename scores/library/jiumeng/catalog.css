@@ -1,4 +1,4 @@
-/* Public portal only. The protected catalogue has its own server-side reader. */
+/* Public portal only; the full catalogue is unlocked in this page's memory. */
 .jfs-gate{background:#fff;border-bottom:1px solid var(--line);padding:2rem 0 5rem}
 .jfs-gate-breadcrumb{display:flex;align-items:center;gap:.65rem;font-size:.875rem;color:var(--muted);margin-bottom:3rem}
 .jfs-gate-breadcrumb a{text-decoration:none}
@@ -18,6 +18,7 @@
 .jfs-gate-card input[type=password]{width:100%;min-height:3.1rem;padding:.7rem .85rem;font-size:1rem;background:#fff;border:1px solid #aebfb5;border-radius:.35rem;letter-spacing:.08em}
 .jfs-gate-card button{width:100%;min-height:3.1rem;margin-top:.45rem;font-size:1rem}
 .jfs-gate-card #jfs-gate-help{font-size:.875rem;line-height:1.8;color:var(--muted);margin:.3rem 0 0}
+.jfs-gate[hidden]{display:none}.jfs-gate-card button:disabled{opacity:.55;cursor:wait}.jfs-gate-card #jfs-gate-status{font-size:.875rem;line-height:1.7;color:var(--pine);margin:.35rem 0 0;min-height:1.7em}.jfs-gate-card #jfs-gate-status[data-error]{color:#8d3b2d}.jfs-gate-noscript{padding:.8rem;border:1px solid #bba47e;border-radius:.35rem;color:#695340;font-size:.875rem;line-height:1.8}
 .jfs-gate-contact{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.45rem .75rem;border-top:1px solid var(--line);padding-top:1.25rem;margin-top:1.5rem;font-size:.875rem}
 .jfs-gate-contact span{color:var(--muted)}
 .jfs-gate-contact a{font-weight:600}
