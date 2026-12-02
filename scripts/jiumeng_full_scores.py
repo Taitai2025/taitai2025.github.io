@@ -16,6 +16,7 @@ TITLE = '久梦总谱'
 DESCRIPTION = '按曲名、作曲家、编制、合集与画质查找久梦曲谱同步总谱 PDF，保留原合集顺序、页数及谱面说明。'
 DATA_PATH = 'library/jiumeng/catalog.json'
 GROUP = '久梦总谱 PDF'
+PREVIEW_ORIGIN = 'https://guoyue-pdf-preview.yangshutai51.chatgpt.site'
 
 
 def text(value):
@@ -110,6 +111,19 @@ def read(site):
     return validate(json.loads((site.SCORES / DATA_PATH).read_text(encoding='utf-8-sig')))
 
 
+def validate_preview_origin(value):
+    """Only the dedicated public reader may receive preview requests."""
+    value = text(value)
+    if value not in (PREVIEW_ORIGIN, PREVIEW_ORIGIN + '/'):
+        raise ValueError('PDF previews must use the dedicated public preview service origin')
+    return PREVIEW_ORIGIN
+
+
+def read_preview_origin(site):
+    config = json.loads((site.SCORES / 'library/jiumeng/preview.json').read_text(encoding='utf-8-sig'))
+    return validate_preview_origin(config.get('origin'))
+
+
 def link(url, label, css='', **attrs):
     extra = ''.join(f' {key.replace("_", "-")}="{escape(str(value), quote=True)}"' for key, value in attrs.items())
     cls = f' class="{escape(css, quote=True)}"' if css else ''
@@ -128,7 +142,7 @@ def resolution_group(value):
     return '其他画质'
 
 
-def score_html(item):
+def score_html(item, preview_origin=''):
     groups = item['collections']
     search = ' '.join([item['title'], item['composer'], item['ensemble'], item['bv'], item['sourceTitle'], item['note'], *item['aliases'], *item['sourceLimitations'], *item['sourceAnnotations'], *(g['title'] for g in groups)])
     scope = 'limited' if item['sourceLimitations'] else 'annotated' if item['note'] or item['sourceAnnotations'] else ''
@@ -151,10 +165,14 @@ def score_html(item):
     content = f'<dt>收录内容</dt><dd>{escape(item["contentNote"])}</dd>' if item['contentNote'] else ''
     dimensions = f'<dt>谱页图像</dt><dd>{escape(item["imageDimensions"])}</dd>' if item['imageDimensions'] else ''
     info = f'<details class="jfs-file-info"><summary>文件信息</summary><dl>{source_title}<dt>来源视频</dt><dd>{item["bv"]}</dd><dt>原片画质</dt><dd>{escape(item["resolution"])}</dd>{dimensions}<dt>谱件形式</dt><dd>曲谱同步截图 PDF</dd>{content}{sha}</dl></details>'
+    preview = link(preview_origin + '/pdf/' + item['id'], '预览 PDF', 'jfs-preview',
+                   data_jfs_preview='', data_pdf_bytes=item['bytes'], target='_blank', rel='noopener',
+                   aria_label='预览《'+item['title']+'》PDF') if preview_origin else ''
+    actions_class = 'jfs-score-actions jfs-with-preview' if preview else 'jfs-score-actions'
     return f'''<li class="jfs-score" id="score-{item['id']}" {attributes}>
 <div class="jfs-score-main"><h3>{escape(item['title'])}</h3><p class="jfs-byline">{composer}<span>{escape(item['ensemble'])}</span></p><p class="jfs-memberships">{group_labels}</p>{limitation}{note}{info}</div>
 <div class="jfs-score-format"><strong>{item['pages']:,}<span> 页</span></strong><span class="jfs-quality">{escape(resolution_group(item['resolution']))}</span>{size}</div>
-<div class="jfs-score-actions">{link(item['pdfUrl'], '下载 PDF', 'jfs-download', aria_label='下载《'+item['title']+'》PDF')}{link(item['sourceUrl'], '原视频', 'jfs-source', aria_label='查看《'+item['title']+'》原视频')}</div>
+<div class="{actions_class}">{preview}{link(item['pdfUrl'], '下载 PDF', 'jfs-download', aria_label='下载《'+item['title']+'》PDF')}{link(item['sourceUrl'], '原视频', 'jfs-source', aria_label='查看《'+item['title']+'》原视频')}</div>
 </li>'''
 
 
@@ -162,8 +180,22 @@ def options(values):
     return ''.join(f'<option value="{escape(value, quote=True)}">{escape(value)}</option>' for value in values)
 
 
-def render(data):
+def preview_template():
+    return '''<template data-jfs-pdf-preview>
+<dialog class="part-pdf-dialog jfs-preview-dialog" aria-labelledby="jfs-pdf-title" aria-describedby="jfs-pdf-status">
+<div class="dialog-heading"><div><h2 id="jfs-pdf-title">总谱 PDF 预览</h2><p class="jfs-preview-meta" data-jfs-preview-meta></p></div><form method="dialog"><button class="button" autofocus>关闭</button></form></div>
+<p id="jfs-pdf-status" class="meta" role="status" aria-live="polite">正在连接预览…</p>
+<div class="actions jfs-preview-toolbar"><a class="button" data-jfs-pdf-download>下载 PDF</a><a class="button" data-jfs-pdf-new-tab target="_blank" rel="noopener">在新标签页打开</a><a href="/scores/contact/">获取查阅方式</a></div>
+<div class="jfs-preview-placeholder" data-jfs-preview-placeholder>预览将在这里打开。</div>
+<iframe title="总谱 PDF 预览" referrerpolicy="no-referrer" hidden></iframe>
+</dialog>
+</template>'''
+
+
+def render(data, preview_origin=None):
     data = validate(data)
+    preview_origin = validate_preview_origin(preview_origin) if preview_origin else ''
+    preview_config = f' data-jfs-preview-origin="{escape(preview_origin, quote=True)}"' if preview_origin else ''
     items, collections = data['items'], data['collections']
     total = len(items)
     pages = sum(item['pages'] for item in items)
@@ -179,7 +211,7 @@ def render(data):
 <p class="jfs-intro">久梦 quq 曲谱同步视频的谱面归档。保留合集顺序、来源与画质信息，便于选曲、听谱和配器学习。</p>
 </div></section>
 <div class="shell jfs-access"><div><strong>PDF 需打开密码</strong><span>目录可直接检索。查阅谱面请联系维护者，说明曲目与用途。</span></div><a href="/scores/contact/">获取查阅方式</a></div>
-<div class="shell jfs-layout" id="catalog">
+<div class="shell jfs-layout" id="catalog"{preview_config}>
 <aside class="jfs-sidebar"><div class="jfs-sidebar-inner"><h2>按合集查找</h2><nav aria-label="总谱合集"><a href="?#catalog" data-collection="" aria-current="true"><span>全部总谱</span><span class="jfs-count">{total}</span></a>{collection_links}</nav><p class="jfs-side-note">同一视频只收录一份 PDF；交叉收录的合集共用同一文件。</p><a class="jfs-video-directory" href="/scores/sources/jiumeng-quq/">浏览曲谱同步视频目录</a></div></aside>
 <section class="jfs-catalog" aria-labelledby="jfs-heading"><div class="jfs-catalog-title"><h2 id="jfs-heading" tabindex="-1">全部总谱</h2><span>更新于 <time datetime="{data['updatedAt']}">{data['updatedAt']}</time></span></div>
 <form class="jfs-filters" data-jfs-filters hidden role="search" aria-label="检索久梦总谱">
@@ -188,11 +220,11 @@ def render(data):
 <div class="jfs-filter-bottom"><span>保留所选合集的原始编号</span><button type="reset">清除筛选</button></div></form>
 <noscript><p class="jfs-noscript">下方是完整目录。可使用浏览器“查找”搜索曲名，或启用 JavaScript 使用合集筛选与分页。</p></noscript>
 <div class="jfs-results-bar"><p id="jfs-status" role="status" aria-live="polite" aria-atomic="true">共 {total:,} 份 PDF · {pages:,} 页</p><span>保留原版谱面</span></div>
-<ul class="jfs-results" id="jfs-results">{''.join(score_html(item) for item in items)}</ul>
+<ul class="jfs-results" id="jfs-results">{''.join(score_html(item, preview_origin) for item in items)}</ul>
 <div class="jfs-empty" id="jfs-empty" hidden><h3>没有找到匹配的总谱</h3><p>试试只输入曲名的一部分，或减少合集、编制和画质条件。</p><button type="button" data-jfs-clear>清除筛选</button></div>
 <nav class="jfs-pagination" id="jfs-pagination" aria-label="总谱目录分页" hidden><button type="button" data-jfs-prev>上一页</button><span id="jfs-page-status"></span><button type="button" data-jfs-next>下一页</button></nav>
 <div class="jfs-endnote"><p>页数为 PDF 实际页数。画质按原视频素材记录；封面、介绍及原片中的谱面说明随对应文件保留。节选、缺失声部等情况见条目说明。</p><p>谱面与原视频对应，具体版次请结合来源查阅。使用范围沿用查阅约定。发现版本问题可<a href="/scores/contact/">联系维护者</a>。</p></div>
-</section></div>'''
+</section></div>{preview_template() if preview_origin else ''}'''
 
 
 def asset_url(site, name):
@@ -202,8 +234,9 @@ def asset_url(site, name):
 
 def build(site):
     data = read(site)
-    site.output(ROUTE, TITLE, DESCRIPTION, render(data), active='/scores/library/',
-                script=asset_url(site, 'catalog.js'), styles=(asset_url(site, 'catalog.css'),))
+    site.output(ROUTE, TITLE, DESCRIPTION, render(data, read_preview_origin(site)), active='/scores/library/',
+                script=asset_url(site, 'catalog.js'), extra_script=asset_url(site, 'preview.js'),
+                styles=(asset_url(site, 'catalog.css'),))
 
 
 def directory_link(site):

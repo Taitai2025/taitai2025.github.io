@@ -79,6 +79,10 @@ npm run check:scores:orchestras
 
 更新后运行全站构建、既有谱库检查以及 `node --test scripts/test-jiumeng-full-scores.mjs`，核对实际数据中的合集顺序、搜索、手机布局与下载。浏览器内筛选只改变展示；无 JavaScript 时仍提供完整静态目录。
 
+总谱条目的「预览 PDF」由 `preview.json`、`preview.js` 和独立的「国乐谱汇 PDF 预览」Sites 服务提供。服务地址为 `https://guoyue-pdf-preview.yangshutai51.chatgpt.site`，路径固定为 `/pdf/<BV>`。独立服务的 `data/scores.json` 只登记公开目录中已核验的 PDF 地址、大小和 SHA-256；增加或更换文件时应同步该清单并发布服务后，再发布目录。预览服务只转发原加密字节，支持 HEAD 与单段 Range，不接收任意来源 URL、私人文件链接或密码，不复制 PDF 到主分支。浏览器原生阅读器处理密码、翻页与缩放。页面只在点击后检查响应头并打开预览，关闭会中止连接；原下载入口始终保留。
+
+预览修改后运行 `node --test scripts/test-jiumeng-preview.mjs scripts/test-jiumeng-full-scores.mjs scripts/test-part-pdf.mjs`，并在独立服务运行 `node --test tests/pdf-proxy.test.mjs`。上线验收至少核对 HEAD 的 PDF 类型与实际长度、Range 的 206 和加密原文件字节、内嵌阅读器及失败后的下载入口。原简谱资源的 `part-pdf.js` 继续使用既有发布方式。
+
 以具体谱本记录版次、编制、署名、页数、来源、许可和下载方式。登记申请、付费、租借、样张与完整下载分别描述，不把免费访问等同于可转售。保留原机构入口，不复制上传未获准公开的文件。维护时抽查高频外链并记录实际核查日期；短时不可访问先标为待复查，不自动判断永久失效。
 
 有多个官方总谱版本的来源可填写 `checkedAt`、`versionCount`、`scoreVersions`；三个字段必须一起维护。每一版记录标题、实际 PDF 页数、总谱正文页码与官方 HTTPS 文件地址。校验器拒绝不完整日期、重复版本、重复 PDF 地址、越界页码和未获准的文件域名。能下载官方总谱，不代表分谱无需申请，也不代表取得再分发或商业使用许可。
