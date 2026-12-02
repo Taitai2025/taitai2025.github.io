@@ -369,7 +369,7 @@ def source_card(w, group=''):
 
 def source_page(sources):
     intro=hero('官方谱源与出版入口','民族管弦乐总谱导航','从原机构下载、申请、租借或购买。按曲名、出版社、乐团及获取方式查找。',
-               '<div class="hero-actions">'+anchor(score_publication.ROUTE,'查看出版及许可证据','button primary')+anchor(jiumeng_full_scores.ROUTE,'久梦总谱 PDF','button')+anchor(score_sync_jiumeng.ROUTE,'曲谱同步视频目录','button')+'</div>')
+               '<div class="hero-actions">'+anchor(score_publication.ROUTE,'查看出版及许可证据','button primary')+anchor(jiumeng_full_scores.ROUTE,'久梦总谱 · 内部参考','button')+anchor(score_sync_jiumeng.ROUTE,'曲谱同步视频目录','button')+'</div>')
     intro+='<section class="shell"><p class="callout">教育谱与活动限定谱，请查看谱本说明。编配、出版和再分发分别按相关授权处理。</p></section>'
     output('/scores/sources/','全球民族管弦乐总谱资源导航','收录香港中乐团、新加坡华乐团、台湾国乐团、吹鼓吹小站及出版商的官方谱源，覆盖下载、申请、购买与租借。',intro+filtered([source_card(w) for w in sources],[w['access'] for w in sources],extra_filters=[('provider','来源机构',[w.get('provider') or '综合资源' for w in sources])]),script='/scores/filters.js')
 
@@ -492,10 +492,9 @@ def main():
     search_page(works,opens,sources,edition_data)
     library_rank = {slug: index for index, slug in enumerate(LIBRARY_ORDER)}
     library_works = sorted(works, key=lambda work: library_rank.get(work['slug'], len(library_rank)))
-    for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱与久梦总谱。简谱按乐器与版本筛选，总谱按作品、作曲家和原合集查阅。',library_works),
+    for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱，按乐器与版本筛选。久梦总谱设有独立的内部参考入口。',library_works),
                                  ('/scores/arrangements/','民乐与中西混编案例','按同一作品的不同编制比较谱件数量和交付形式。', [w for w in works if w['kind']=='编配版本'])]:
-        score_count = len(jiumeng_full_scores.read(sys.modules[__name__])['items'])
-        link=f'<div class="hero-actions">{anchor(jiumeng_full_scores.ROUTE,f"久梦总谱 · {score_count:,} 份 PDF","button primary")}{anchor("/scores/instruments/","按乐器找分谱","button")}</div>' if key=='/scores/library/' else ''
+        link=f'<div class="hero-actions">{anchor(jiumeng_full_scores.ROUTE,"久梦总谱 · 内部参考","button primary")}{anchor("/scores/instruments/","按乐器找分谱","button")}</div>' if key=='/scores/library/' else ''
         output(key,title,copy+' 包含固定调和首调分谱、合订本及实际登记的指挥简谱总谱。',hero('曲目与版本',title,copy,link)+score_community.access_notice()+
             filtered([work_card(w) for w in subset],[w['kind'] for w in subset],[w['ensemble'] for w in subset],extra_filters=[('format','谱面版本',[v for w in subset for v in w['variants']]+(['简谱指挥总谱'] if any(w['fullScores'] for w in subset) else []))]),script='/scores/filters.js')
     import orchestra_showcase

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Project verified private inventory/receipts into the public score catalogue.
+"""Project verified inventory/receipts into the protected reader's catalogue.
 
 Only allowlisted musical metadata and verified release download URLs are emitted.
-Never pass the original private inventories to the public site's build directory.
+The resulting full catalogue must stay outside the public GitHub Pages repository.
 """
 import argparse
 import collections
@@ -76,6 +76,7 @@ def main():
     parser.add_argument('--workspace', required=True)
     parser.add_argument('--output', required=True)
     parser.add_argument('--date', required=True)
+    parser.add_argument('--corrections', required=True, help='Private metadata-corrections.json input')
     parser.add_argument('--require-all', action='store_true')
     parser.add_argument('--require-published', action='store_true')
     args = parser.parse_args()
@@ -83,8 +84,10 @@ def main():
     root = Path(__file__).resolve().parent.parent
     source = json.loads((workspace / 'space_inventory.json').read_text())
     known = {row['id']: row for row in json.loads((root / 'scores/sources/jiumeng-quq/catalog.json').read_text())['videos']}
-    corrections_file = root / 'scores/library/jiumeng/metadata-corrections.json'
-    corrections = json.loads(corrections_file.read_text()) if corrections_file.exists() else {}
+    output = Path(args.output).resolve()
+    if output.is_relative_to(root):
+        raise ValueError('The full catalogue must be written outside the public website repository')
+    corrections = json.loads(Path(args.corrections).read_text())
     group_ids = {title: ident for ident, title in GROUPS}
     receipts = {}
     for path in (workspace / 'published').glob('BV*.json'):
@@ -137,12 +140,11 @@ def main():
             item[field] = list(dict.fromkeys([*item[field], *correction.get(field, [])]))
     if len({item['id'] for item in items}) != len(items) or len({item['pdfUrl'] for item in items}) != len(items):
         raise ValueError('Repeated video or download in projected catalogue')
-    public = {'updatedAt': args.date, 'passwordProtected': True,
+    catalogue = {'updatedAt': args.date, 'passwordProtected': True,
               'collections': [{'id': ident, 'title': title if ident != 'popular' else '最多播放 · 已归档'} for ident, title in GROUPS],
               'items': items}
-    output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps(public, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    output.write_text(json.dumps(catalogue, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({'count': len(items), 'pages': sum(i['pages'] for i in items),
                       'sourceLimited': sum(bool(i['sourceLimitations']) for i in items),
                       'ensembles': dict(collections.Counter(i['ensemble'] for i in items))}, ensure_ascii=False))

@@ -18,7 +18,7 @@
 | 投稿、联系与自愿支持 | `scores/community/config.json`、`scripts/score_community.py`、`scores/community/community.js` | 专用乐团投稿页、查阅联系页、支持页；公开联系方式集中配置 |
 | 谱件版本动态 | `scores/data/version-watch.json` | 只描述已有发布证据或明确的修订状态，不据文件上传时间替换正式版本 |
 | 独立检查 | `scripts/verify-score-site.py`、`scripts/check-score-discovery.py`、`scripts/test-score-turn-scope.mjs` | 离线一致性及可选上线检查 |
-| 久梦总谱 PDF 目录 | `scores/library/jiumeng/catalog.json`、`scripts/jiumeng_full_scores.py` | 总谱专区、合集筛选、分页和全站搜索 |
+| 久梦总谱内部参考入口 | `scripts/jiumeng_full_scores.py`、`scores/library/jiumeng/preview.json` | 公开密码门户；真实目录由独立服务验证会话后提供 |
 
 不要只改生成的曲目 HTML；下次构建会覆盖。新增文件索引不等于音乐内容已校勘。声部索引来自实际文件名，不能据此推断每个乐章的到场人数或确认可兼奏。
 
@@ -69,21 +69,21 @@ npm run check:scores:orchestras
 
 ### 久梦曲谱同步总谱
 
-`/scores/library/jiumeng/` 以原视频 BV 为稳定标识。同一个视频在合集与播放排行出现时共用一份 PDF，原合集序号分别记录；不同视频版本分别保留。公开目录仅包含作品、署名、编制、画质、实际页数、源视频、文件哈希与本站 Release 的永久下载地址。
+`/scores/library/jiumeng/` 现在只生成公开密码门户，原生表单仅以 POST 提交 `password` 到独立服务的 `/auth/login`。密码验证与固定登录后跳转由服务端完成。公开页面、JSON、全站搜索及客户端脚本不得包含内部 PDF 目录；该入口设为 noindex，不列入两个 sitemap。全站搜索只保留一张通用内部参考入口卡。原有 `/scores/sources/jiumeng-quq/` 是独立的公开 B 站视频目录，继续保留。
 
-`sourceLimitations` 记录源视频没有展示的谱面、缺声部或节选范围；`sourceAnnotations` 记录录音删节、字幕等说明。两者不能互相替代。文件成功生成或校验不能自动改写为逐音审校通过，原片标为待重做的条目须保持相应说明。
+完整目录迁入「国乐谱汇 PDF 预览」Sites 服务的 `data/jiumeng-catalogue.json`，题名、署名和版本修正保存在该服务的 `data/metadata-corrections.json`。`scripts/generate-reader.py` 生成仅供服务器导入的 `lib/reader-page.mjs`；先验证会话，再返回 `/internal/catalog` 的 HTML。完整数据和生成页面不能放到 `public/`、客户端 bundle 或公开主站仓库。`public/reader-assets/` 仅放通用 CSS/JS，不包含作品清单。源视频 BV 仍为稳定标识，同一视频在合集与播放排行出现时共用同一份 PDF，原合集序号分别记录。
+
+`sourceLimitations` 记录源视频没有展示的谱面、缺声部或节选范围；`sourceAnnotations` 记录录音删节、字幕等说明。两者不能互相替代。文件成功生成或校验不能自动改写为逐音审校通过，原片标为待重做的条目须保持相应说明。门户与内部目录注明仅供内部参考、联系 UP 主久梦quq 了解素材整理与使用详情，不据目录收录宣称取得授权。
 
 源记录、私人 Drive/Library 标识、临时文件引用及上传回执放在仓库外。`scripts/publish-jiumeng-scores.py` 从已核验的暂存记录生成 AES-256 加密副本，在内存中接收口令，核对全部内容流和抽样渲染，取得上传后 SHA-256 与大小一致的回执才清理暂存字节。上传结果不明时先读远端附件清单核对，不能直接重试或覆盖。已有源文件在原私人归档中保留。
 
-先用 `scripts/reconcile-jiumeng-release.py` 将回执与远端附件完整集合、大小、SHA-256 对账，再发布 Release 并回读正式链接。发布目录使用 `scripts/prepare-jiumeng-catalog.py` 的 `--require-all --require-published` 参数：所有预期 PDF 都有可核验上传回执、Release 已实际发布、且全部链接为正式地址后再生成最终数据。发布页不能使用草稿 Release 的 `untagged-` 地址。生成器检查 BV、重复下载、页数和永久链接，禁止私人 Drive/Library 链接进入公开目录。已核对的题名、署名和版本说明修正保存在 `scores/library/jiumeng/metadata-corrections.json`，原归档名作为搜索别名保留。
+更新数据先完成上传回执与远端附件的完整集合、大小和 SHA-256 对账。`scripts/prepare-jiumeng-catalog.py` 使用 `--require-all --require-published`，并以 `--corrections` 显式传入私有修正文件；`--output` 必须指向公开主站仓库之外的内部目录。该脚本拒绝把完整清单写回本仓库。更新后同时维护服务端 PDF 代理清单，并重新生成 reader 页面。
 
-更新后运行全站构建、既有谱库检查以及 `node --test scripts/test-jiumeng-full-scores.mjs`，核对实际数据中的合集顺序、搜索、手机布局与下载。浏览器内筛选只改变展示；无 JavaScript 时仍提供完整静态目录。
+服务地址为 `https://guoyue-pdf-preview.yangshutai51.chatgpt.site`。目录内预览使用 `/internal/pdf/<BV>`，下载使用 `/internal/download/<BV>`，退出通过 POST `/auth/logout`。所有目录、JSON、HEAD、PDF、Range 和条件请求均先验证会话，再查询或返回文件信息；私有响应使用 `private, no-store`。前端 HEAD 使用 `credentials: same-origin`，会话 Cookie 只发给同源服务，不转发给 GitHub。PDF 阅读器仍处理文件原有打开密码，目录访问密码不替代 PDF 加密。
 
-总谱条目的「预览 PDF」由 `preview.json`、`preview.js` 和独立的「国乐谱汇 PDF 预览」Sites 服务提供。服务地址为 `https://guoyue-pdf-preview.yangshutai51.chatgpt.site`，路径固定为 `/pdf/<BV>`。独立服务的 `data/scores.json` 只登记公开目录中已核验的 PDF 地址、大小和 SHA-256；增加或更换文件时应同步该清单并发布服务后，再发布目录。预览服务只转发原加密字节，支持 HEAD 与单段 Range，不接收任意来源 URL、私人文件链接或密码，不复制 PDF 到主分支。浏览器原生阅读器处理密码、翻页与缩放。页面只在点击后检查响应头并打开预览，关闭会中止连接；原下载入口始终保留。
+视口宽度小于 640px，或浏览器不支持内嵌预览能力检测时，预览沿用同源新标签页阅读入口，不创建弹窗或发起 HEAD 检查，避免手机密码框被裁切。浏览器内筛选只改变已鉴权目录的展示；登录后无 JavaScript 时仍有完整目录。
 
-视口宽度小于 640px，或浏览器不支持内嵌预览能力检测时，预览沿用新标签页原生阅读入口，不创建弹窗或发起 HEAD 检查，避免手机密码框被裁切。
-
-预览修改后运行 `node --test scripts/test-jiumeng-preview.mjs scripts/test-jiumeng-full-scores.mjs scripts/test-part-pdf.mjs`，并在独立服务运行 `node --test tests/pdf-proxy.test.mjs`。上线验收至少核对 HEAD 的 PDF 类型与实际长度、Range 的 206 和加密原文件字节、内嵌阅读器及失败后的下载入口。原简谱资源的 `part-pdf.js` 继续使用既有发布方式。
+主站更新后运行全站构建及 `npm run check:scores`，其中 `scripts/test-jiumeng-gate.py` 核对密码表单、公开数据删除、搜索收口与 sitemap。服务端运行 `scripts/generate-reader.py` 及 `node --test tests/reader-*.test.mjs`，同时执行会话和 PDF 代理测试。上线验收核对未登录无法读取目录或 PDF 元数据、登录后搜索与预览、退出后重新受限，以及手机新标签页。原简谱资源的 `part-pdf.js` 继续使用既有发布方式。
 
 以具体谱本记录版次、编制、署名、页数、来源、许可和下载方式。登记申请、付费、租借、样张与完整下载分别描述，不把免费访问等同于可转售。保留原机构入口，不复制上传未获准公开的文件。维护时抽查高频外链并记录实际核查日期；短时不可访问先标为待复查，不自动判断永久失效。
 
