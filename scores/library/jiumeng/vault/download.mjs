@@ -25,6 +25,7 @@ export async function* verifiedChunks(reader, options) {
   const {bytes, sha256: expected, signal, onProgress} = options;
   const hash = sha256.create();
   let received = 0;
+  let lastChunk;
   try {
     for await (const chunk of reader.streamChunks()) {
       if (signal?.aborted) throw abortError();
@@ -34,11 +35,15 @@ export async function* verifiedChunks(reader, options) {
       hash.update(chunk);
       received += chunk.byteLength;
       onProgress?.({loaded: received, total: bytes});
-      yield chunk;
+      // Keep the final block until the full checksum succeeds. A browser may
+      // finish a Content-Length response as soon as all promised bytes arrive.
+      if (lastChunk) yield lastChunk;
+      lastChunk = chunk;
     }
     if (signal?.aborted) throw abortError();
     if (received !== bytes || hex(hash.digest()) !== expected) throw new Error('文件校验未通过，请重新下载。');
-  } finally { hash.destroy(); }
+    yield lastChunk;
+  } finally { lastChunk = undefined; hash.destroy(); }
 }
 
 function saveBlob(blob, filename) {
