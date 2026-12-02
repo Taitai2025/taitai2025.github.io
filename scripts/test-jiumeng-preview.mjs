@@ -34,7 +34,8 @@ const responseFor = (record, {status = 200, bytes = record.bytes, type = 'applic
   blob() { throw new Error('The preview must never buffer PDF bytes'); },
 });
 
-function surface({pdfViewerEnabled = true, dialogSupported = true, fetcher, filters = true, manualTimeout = false} = {}) {
+function surface({pdfViewerEnabled = true, dialogSupported = true, fetcher, filters = true, manualTimeout = false,
+  viewportWidth = 1024, matchMediaSupported = true} = {}) {
   const errors = [];
   const virtualConsole = new VirtualConsole();
   virtualConsole.on('jsdomError', error => errors.push(error.message));
@@ -48,6 +49,10 @@ function surface({pdfViewerEnabled = true, dialogSupported = true, fetcher, filt
     w.clearTimeout = id => timers.delete(id);
   }
   Object.defineProperty(w.navigator, 'pdfViewerEnabled', {value: pdfViewerEnabled});
+  w.matchMedia = matchMediaSupported ? query => {
+    const minimum = /^\(min-width:\s*(\d+)px\)$/.exec(query);
+    return {media: query, matches: !!minimum && viewportWidth >= Number(minimum[1])};
+  } : undefined;
   w.HTMLElement.prototype.scrollIntoView = function () {};
   if (dialogSupported) {
     w.HTMLDialogElement.prototype.showModal = function () { this.open = true; };
@@ -219,8 +224,30 @@ test('pagination and filtering keep preview working for records that were initia
   } finally { s.close(); }
 });
 
+test('narrow screens use the full native reading page without HEAD or a clipped password dialog', async () => {
+  for (const viewportWidth of [390, 639]) {
+    const s = surface({viewportWidth});
+    try {
+      const link = s.q('[data-jfs-preview]');
+      assert.equal(s.click(link), false);
+      assert.equal(s.calls.length, 0);
+      assert.equal(s.q('.jfs-preview-dialog'), null);
+      assert.equal(link.href, origin + '/pdf/' + fixture.items[0].id);
+      assert.equal(link.target, '_blank');
+      assert.equal(s.q('.jfs-download').href, fixture.items[0].pdfUrl);
+    } finally { s.close(); }
+  }
+  const wide = surface({viewportWidth: 640});
+  try {
+    assert.equal(wide.click(), true);
+    await tick();
+    assert.equal(wide.calls.length, 1);
+    assert.equal(wide.q('.jfs-preview-dialog').open, true);
+  } finally { wide.close(); }
+});
+
 test('unsupported readers and modified clicks retain a direct new-tab link with no HEAD request', () => {
-  for (const options of [{pdfViewerEnabled: false}, {dialogSupported: false}, {pdfViewerEnabled: null}]) {
+  for (const options of [{pdfViewerEnabled: false}, {dialogSupported: false}, {pdfViewerEnabled: null}, {matchMediaSupported: false}]) {
     const s = surface(options);
     try {
       assert.equal(s.click(), false);

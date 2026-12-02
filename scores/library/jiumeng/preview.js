@@ -9,7 +9,8 @@
   let dialog;
   let active;
   let trigger;
-  const supported = () => navigator.pdfViewerEnabled === true
+  const supported = () => typeof matchMedia === 'function' && matchMedia('(min-width: 640px)').matches
+    && navigator.pdfViewerEnabled === true
     && typeof HTMLDialogElement !== 'undefined'
     && typeof HTMLDialogElement.prototype.showModal === 'function'
     && typeof AbortController !== 'undefined' && typeof fetch === 'function';

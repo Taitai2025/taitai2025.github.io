@@ -81,6 +81,8 @@ npm run check:scores:orchestras
 
 总谱条目的「预览 PDF」由 `preview.json`、`preview.js` 和独立的「国乐谱汇 PDF 预览」Sites 服务提供。服务地址为 `https://guoyue-pdf-preview.yangshutai51.chatgpt.site`，路径固定为 `/pdf/<BV>`。独立服务的 `data/scores.json` 只登记公开目录中已核验的 PDF 地址、大小和 SHA-256；增加或更换文件时应同步该清单并发布服务后，再发布目录。预览服务只转发原加密字节，支持 HEAD 与单段 Range，不接收任意来源 URL、私人文件链接或密码，不复制 PDF 到主分支。浏览器原生阅读器处理密码、翻页与缩放。页面只在点击后检查响应头并打开预览，关闭会中止连接；原下载入口始终保留。
 
+视口宽度小于 640px，或浏览器不支持内嵌预览能力检测时，预览沿用新标签页原生阅读入口，不创建弹窗或发起 HEAD 检查，避免手机密码框被裁切。
+
 预览修改后运行 `node --test scripts/test-jiumeng-preview.mjs scripts/test-jiumeng-full-scores.mjs scripts/test-part-pdf.mjs`，并在独立服务运行 `node --test tests/pdf-proxy.test.mjs`。上线验收至少核对 HEAD 的 PDF 类型与实际长度、Range 的 206 和加密原文件字节、内嵌阅读器及失败后的下载入口。原简谱资源的 `part-pdf.js` 继续使用既有发布方式。
 
 以具体谱本记录版次、编制、署名、页数、来源、许可和下载方式。登记申请、付费、租借、样张与完整下载分别描述，不把免费访问等同于可转售。保留原机构入口，不复制上传未获准公开的文件。维护时抽查高频外链并记录实际核查日期；短时不可访问先标为待复查，不自动判断永久失效。
