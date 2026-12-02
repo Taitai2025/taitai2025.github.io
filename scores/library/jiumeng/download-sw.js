@@ -11,7 +11,7 @@ self.addEventListener('activate', event => event.waitUntil(self.clients.claim())
 function isReader(client) {
   try {
     const url = new URL(client.url);
-    return url.origin === self.location.origin && (url.pathname === ROOT || url.pathname === ROOT + 'index.html' || url.pathname === ROOT + 'vault/compatibility.html');
+    return url.origin === self.location.origin && (url.pathname === ROOT || url.pathname === ROOT + 'index.html');
   } catch { return false; }
 }
 
