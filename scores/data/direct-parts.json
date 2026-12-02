@@ -5069,6 +5069,452 @@
       "sha256": "8b0bfc965383534db3692c975d05d58e2b71733cd0608f0d954f445c24391e38"
     }
   },
+  "chiweiduiyuan-wucundaowu": {
+    "01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 118541,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0038.pdf",
+      "sha256": "04646e5b5e9686fbb6f79c0c29de513a6193a16c3e27810cef396a743bb504d8"
+    },
+    "01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 153930,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0001.pdf",
+      "sha256": "f0b558a4617b4bf3d69c7f18a95eb61b43675c0b12fcbc2eeadb6065207a9b80"
+    },
+    "02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 113230,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0039.pdf",
+      "sha256": "9f8f64d9a1435619417fafe05d166645d8b8b13afa8d48de58fe2b87c8787697"
+    },
+    "02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 149531,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0002.pdf",
+      "sha256": "8ba93a792ef2429359c809623b8d0deab3b1a5b1be1f93b26bdb51308972b6e3"
+    },
+    "03_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 120278,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0041.pdf",
+      "sha256": "1ff143c04ee29927aef47645a6d08eaa71b8fddf49cb26c02f65afeba36220cb"
+    },
+    "03_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 153394,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0004.pdf",
+      "sha256": "259ce43e0d0ff477a9abf6bdbf95cff9ee9c393c57d80f4be5d97fdb114fe1d1"
+    },
+    "03_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 121745,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0040.pdf",
+      "sha256": "8fbb3b1ebc584ffea95751f5ae3e6558243c1ec4975f7fff5d8fc72c0003957c"
+    },
+    "03_高音笙_首调_带主旋律.pdf": {
+      "bytes": 157101,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0003.pdf",
+      "sha256": "2acac9bae23b6b257a037f0f89ff2bd9589c41e7e00a231636aa6f3a5e3ccc1b"
+    },
+    "04_短笛_五线谱_不带主旋律.pdf": {
+      "bytes": 97471,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0042.pdf",
+      "sha256": "c93600b9164d3d3eea6c2aac9eac307f2740f0b4612266ce75fd5297085c0524"
+    },
+    "04_短笛_五线谱_带主旋律.pdf": {
+      "bytes": 137459,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0005.pdf",
+      "sha256": "6b91be80d83eae4b42f5684fa213df83f942e16a8131df73cc8d719ef3ae198f"
+    },
+    "05_长笛1与2_五线谱_不带主旋律.pdf": {
+      "bytes": 119233,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0043.pdf",
+      "sha256": "349c4fb27e91ee34023f27c8e2070bbeacbb0f5e0904341b7735aa62d56e1b15"
+    },
+    "05_长笛1与2_五线谱_带主旋律.pdf": {
+      "bytes": 149272,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0006.pdf",
+      "sha256": "fafe6e855f8555e93e1a841df18fbe9af82b1b794eafe0e0c2aa3e5d533f8397"
+    },
+    "06_双簧管1与2_五线谱_不带主旋律.pdf": {
+      "bytes": 112116,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0044.pdf",
+      "sha256": "a59b69adde73dd93061d3b08af9271097f18201d3405ab5e509ba7d27f9fc098"
+    },
+    "06_双簧管1与2_五线谱_带主旋律.pdf": {
+      "bytes": 142200,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0007.pdf",
+      "sha256": "2c1813cc5953b327c1f7ebde3da509cbf2ebbe3cf96127b7e175b88a145e30ea"
+    },
+    "07_Bb调单簧管1与2_五线谱_不带主旋律.pdf": {
+      "bytes": 114786,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0045.pdf",
+      "sha256": "9e81937f8cc8e3cf97595632f7ad56f167b0b358333c461d29d3992ce3ab6523"
+    },
+    "07_Bb调单簧管1与2_五线谱_带主旋律.pdf": {
+      "bytes": 145047,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0008.pdf",
+      "sha256": "0ee588dc9b795ad91bc6690768528a3b319b73ddff6423d309a26a50ed12e7a7"
+    },
+    "08_Bb调低音单簧管_五线谱_不带主旋律.pdf": {
+      "bytes": 108476,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0046.pdf",
+      "sha256": "54a2e12963ed951b1917d359d85dd773ff43a9c41963eafdbcca3895d1687a9a"
+    },
+    "08_Bb调低音单簧管_五线谱_带主旋律.pdf": {
+      "bytes": 139260,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0009.pdf",
+      "sha256": "1aa4d533581cbc12231a38090e5c7bc09c4ed0a06da9890caf49ba29fc550a3e"
+    },
+    "09_大管1与2_五线谱_不带主旋律.pdf": {
+      "bytes": 107784,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0047.pdf",
+      "sha256": "5eb2d5f04552192d69a382c48f09036ad6e30f31997669814402d41e50048b3f"
+    },
+    "09_大管1与2_五线谱_带主旋律.pdf": {
+      "bytes": 138700,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0010.pdf",
+      "sha256": "3401f5a952d6ad94f85e45eb6bc332bd833b3594d0ffd4078403e3ff50f7a1d6"
+    },
+    "10_Bb调高音萨克斯_五线谱_不带主旋律.pdf": {
+      "bytes": 118921,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0048.pdf",
+      "sha256": "72fe838440aa88ba89682a8f7496d9bc6dd8a0bb1829cbc5dd24f2d5fb35d360"
+    },
+    "10_Bb调高音萨克斯_五线谱_带主旋律.pdf": {
+      "bytes": 149420,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0011.pdf",
+      "sha256": "99e34eb7ff9f2d8150f820e4847743213da5b32714dc6000d1b456f11b05efe6"
+    },
+    "11_Eb调中音萨克斯_五线谱_不带主旋律.pdf": {
+      "bytes": 109356,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0049.pdf",
+      "sha256": "b0f4ae6a92647bc0eae6f3046dda0662c85c625f4b1695d20dc3ddbf624de2dc"
+    },
+    "11_Eb调中音萨克斯_五线谱_带主旋律.pdf": {
+      "bytes": 140032,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0012.pdf",
+      "sha256": "08a6fa94c914d0c0b7b787d6fdda89a26bfbf76fd49b5af472382b9bd73f6cbe"
+    },
+    "12_F调圆号1与2_五线谱_不带主旋律.pdf": {
+      "bytes": 109197,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0050.pdf",
+      "sha256": "fcd45e8ee9f8e62e45c99eea9a0192fb1df275b1fb31c07201467fba63eff364"
+    },
+    "12_F调圆号1与2_五线谱_带主旋律.pdf": {
+      "bytes": 139777,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0013.pdf",
+      "sha256": "398f2210ac67acdf6e499698320a2626ed3649d48d4e200e87fd54d018156318"
+    },
+    "13_F调圆号3与4_五线谱_不带主旋律.pdf": {
+      "bytes": 109389,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0051.pdf",
+      "sha256": "a6ddd4b5ab8cf8693a6d584ab593a14cbe86ff7d3d7acc6e8f621462f7e3e05d"
+    },
+    "13_F调圆号3与4_五线谱_带主旋律.pdf": {
+      "bytes": 139937,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0014.pdf",
+      "sha256": "3628f499e52d50728627cf5592015cd9242155fe7d9a04599d6b8080df3c2a42"
+    },
+    "14_Bb调小号1-3_五线谱_不带主旋律.pdf": {
+      "bytes": 118186,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0052.pdf",
+      "sha256": "6e6d1f788ce91c05421f7c0420b08ed2cc6de2587e1d8ac1ac18eb8deb3e4a52"
+    },
+    "14_Bb调小号1-3_五线谱_带主旋律.pdf": {
+      "bytes": 148669,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0015.pdf",
+      "sha256": "4898796439ce9952eba3376607b82bcb31c0245649b8396b1d770ad93b7114de"
+    },
+    "15_长号1与2_五线谱_不带主旋律.pdf": {
+      "bytes": 113092,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0053.pdf",
+      "sha256": "cca9e9494a5c71f88d359d2871e7cce6181220502ded72fccfde67af7a5f9de4"
+    },
+    "15_长号1与2_五线谱_带主旋律.pdf": {
+      "bytes": 143752,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0016.pdf",
+      "sha256": "c4c5783bbccaeff07457d44cfa3622a60aee3e2bd34e640c1ae2f0082b266cea"
+    },
+    "16_上低音号_五线谱_不带主旋律.pdf": {
+      "bytes": 114975,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0054.pdf",
+      "sha256": "3d12a0dd00cbeab14b6d665124bc5b596cbac748f8e7d4fd15c2afa89ac9a742"
+    },
+    "16_上低音号_五线谱_带主旋律.pdf": {
+      "bytes": 145666,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0017.pdf",
+      "sha256": "1aaef554444fc7173ef29db30255f0076dbd02bdb820e0992ef835238ac9fee5"
+    },
+    "17_长号3与大号_五线谱_不带主旋律.pdf": {
+      "bytes": 112554,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0055.pdf",
+      "sha256": "7de5ed88d1ea19972ebbc12ffaf56867447ad7a4cc6bc9eec47f7d82ac95b434"
+    },
+    "17_长号3与大号_五线谱_带主旋律.pdf": {
+      "bytes": 143341,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0018.pdf",
+      "sha256": "08331182edf13af2c4a0f443181f0776d3030278f2b43d4e6907244b055cf086"
+    },
+    "18_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 132117,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0056.pdf",
+      "sha256": "c7d476d67f1645614f1888c4c60f9c81f726d83537edefa1457f24737c8508fe"
+    },
+    "18_扬琴_首调_带主旋律.pdf": {
+      "bytes": 165138,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0019.pdf",
+      "sha256": "4f9f285484568593188d387ab66de2ad79621dc5f49fe5ebcf6d6d6016cee05a"
+    },
+    "19_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 123875,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0057.pdf",
+      "sha256": "ca21cf701016810d415249559ed37c676470d5618a5658f6ca8083bd5e0c07ef"
+    },
+    "19_柳琴_首调_带主旋律.pdf": {
+      "bytes": 159231,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0020.pdf",
+      "sha256": "0f8d3d97956fb4d411092d1901ca32bd04d54346afcc1fe1a72de58a7986ef0f"
+    },
+    "20_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 123955,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0058.pdf",
+      "sha256": "97e2a7021546a2c6c909bf55efd8d22773df7780099f5edc8abb10964abdd853"
+    },
+    "20_琵琶_首调_带主旋律.pdf": {
+      "bytes": 159375,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0021.pdf",
+      "sha256": "257b4cdb708147b81579dc00efd2d8356c12e4a13627e876a54feb3f5324cc0a"
+    },
+    "21_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 126227,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0060.pdf",
+      "sha256": "684c09bc43b10545a250db18063f08736d23fc6e905062e10e49596f4d72043c"
+    },
+    "21_古筝_固定调_带主旋律.pdf": {
+      "bytes": 160416,
+      "pages": 7,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0023.pdf",
+      "sha256": "6f44d3db04cfb464091b75ba808b7e4e4851b7f904cae7eba7c988835478309b"
+    },
+    "21_古筝_首调_不带主旋律.pdf": {
+      "bytes": 122108,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0059.pdf",
+      "sha256": "730272f5823b1454f35cf5c0dcbe0c4d1fe56b2425757a8e42677ce499e4f834"
+    },
+    "21_古筝_首调_带主旋律.pdf": {
+      "bytes": 158540,
+      "pages": 7,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0022.pdf",
+      "sha256": "305e67e69a679c99132f490ad4cd195c4c1bfc3b38307859b536d839d5536ed3"
+    },
+    "23_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 124232,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0062.pdf",
+      "sha256": "c0f79778d45dc32ea944b2c9ded15cddb6b80ea982800106f039fe0c500d9552"
+    },
+    "23_中阮_固定调_带主旋律.pdf": {
+      "bytes": 156964,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0025.pdf",
+      "sha256": "07d560d0f5f591c1ab91491502a465a7b68570200b3702c31062c021583fec72"
+    },
+    "23_中阮_首调_不带主旋律.pdf": {
+      "bytes": 123923,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0061.pdf",
+      "sha256": "8a7a7801afaa03e544a7835b8e72844e2826992ae36f7d040b68f598dc4f2777"
+    },
+    "23_中阮_首调_带主旋律.pdf": {
+      "bytes": 159327,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0024.pdf",
+      "sha256": "93d549c342d9b756044f406052b107f8d95acb192dae4e05f9142cdcb4508952"
+    },
+    "24_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 125721,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0064.pdf",
+      "sha256": "34b3b89b5c8b880d2b85a6967e590313ab36bc9d21b8645fd199a0487c5a4dc0"
+    },
+    "24_大阮_固定调_带主旋律.pdf": {
+      "bytes": 159302,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0027.pdf",
+      "sha256": "cd934e6e3bc4d9ec7ee46f5cfef82bff41d546c8c2b09e885d27d6baeb70fe05"
+    },
+    "24_大阮_首调_不带主旋律.pdf": {
+      "bytes": 123812,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0063.pdf",
+      "sha256": "7a00382c0edbae3b972972cafc02f22232a41ec3dc61134d88dbf8272ccc4725"
+    },
+    "24_大阮_首调_带主旋律.pdf": {
+      "bytes": 159346,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0026.pdf",
+      "sha256": "9d5a2c374f976ef1663d5fbc4b8e79d56020c9352f137dd771671580b347f939"
+    },
+    "25_定音鼓_五线谱_不带主旋律.pdf": {
+      "bytes": 93373,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0065.pdf",
+      "sha256": "760dc68136da9b2da9cd50d63e436206c0c7be91033c3dd73a4ff80e95174350"
+    },
+    "25_定音鼓_五线谱_带主旋律.pdf": {
+      "bytes": 133481,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0028.pdf",
+      "sha256": "20bcdfb994426fc369e1995644c2dde89e33b0334c3027a076f3edea6b56566f"
+    },
+    "26_小堂鼓_五线谱_不带主旋律.pdf": {
+      "bytes": 96557,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0066.pdf",
+      "sha256": "b4c57fc0ce60801f00eda7886d012ffa95aae2972c59dc417624f485585b900d"
+    },
+    "26_小堂鼓_五线谱_带主旋律.pdf": {
+      "bytes": 136363,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0029.pdf",
+      "sha256": "b4d3e455229cfc33e69effe647baec40b62b87aab72cdaa90f493019a61db55e"
+    },
+    "27_小镲_五线谱_不带主旋律.pdf": {
+      "bytes": 94984,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0067.pdf",
+      "sha256": "a8c5d3a8a1a784d0f1a58df1504446f8ea93062968472a42fccf423dcfc4f9c5"
+    },
+    "27_小镲_五线谱_带主旋律.pdf": {
+      "bytes": 134742,
+      "pages": 5,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0030.pdf",
+      "sha256": "62d5c64e21cb0644c07953f0463141b22b72eccbd3cfeb2f2fb2b9908de4ec13"
+    },
+    "28_钢琴_五线谱_不带主旋律.pdf": {
+      "bytes": 114757,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0068.pdf",
+      "sha256": "49d4d629d79aba710718a7404f01db8b770d68a13a174129709defc44e7bc884"
+    },
+    "28_钢琴_五线谱_带主旋律.pdf": {
+      "bytes": 154199,
+      "pages": 8,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0031.pdf",
+      "sha256": "5805723819994a9d5977ad1917a46b1e5aff8ea665587c614c63744819f51d8c"
+    },
+    "30_二胡_首调_不带主旋律.pdf": {
+      "bytes": 125728,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0069.pdf",
+      "sha256": "52f285d875b7ca16a52f321da4726a861a4b796f850a8135d06138f0526b67ee"
+    },
+    "30_二胡_首调_带主旋律.pdf": {
+      "bytes": 161068,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0032.pdf",
+      "sha256": "2add3714e8c8e733f3035ebd5b0e790ceea61f38c393d1f03f7a09b9f4182db4"
+    },
+    "31_小提琴1_五线谱_不带主旋律.pdf": {
+      "bytes": 121874,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0070.pdf",
+      "sha256": "d116d06ff3ba3158503391ba0e11812e1140c748d594c05243e5f0e4bd4d4195"
+    },
+    "31_小提琴1_五线谱_带主旋律.pdf": {
+      "bytes": 151822,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0033.pdf",
+      "sha256": "c316162dd3c949975469828c267b877dd84c8d95ab355edd9a4634b7c7eadef0"
+    },
+    "32_小提琴2_五线谱_不带主旋律.pdf": {
+      "bytes": 121689,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0071.pdf",
+      "sha256": "3af1e4572a9139b1570fedb8dd4b5f3c9f3314e6f219223c49ee4622f754f953"
+    },
+    "32_小提琴2_五线谱_带主旋律.pdf": {
+      "bytes": 151576,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0034.pdf",
+      "sha256": "c86e517c596cbabbcb800276b6eff5076970fded698390d992fe4e8955ef4afb"
+    },
+    "33_中提琴_五线谱_不带主旋律.pdf": {
+      "bytes": 108937,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0072.pdf",
+      "sha256": "ddf93990b607e282d988ea156477b48d0040fd98389332026510eeb1d210f3ab"
+    },
+    "33_中提琴_五线谱_带主旋律.pdf": {
+      "bytes": 148151,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0035.pdf",
+      "sha256": "be8bec6497c4af5e4be3f1b51b2a949e73d1e36f277d9d5750f1d83f2bdf8f80"
+    },
+    "34_大提琴加合成低音I_五线谱_不带主旋律.pdf": {
+      "bytes": 103664,
+      "pages": 4,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0073.pdf",
+      "sha256": "0e44e204bc691c8225f3febdca1bcc131e44dc358be04dffa69ccb4791ded9ef"
+    },
+    "34_大提琴加合成低音I_五线谱_带主旋律.pdf": {
+      "bytes": 143468,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0036.pdf",
+      "sha256": "54136e2d98383a2dac06e794c4139a0bc9cdcf23d03af3cac96a357df5bd552a"
+    },
+    "35_低音提琴加合成低音II_五线谱_不带主旋律.pdf": {
+      "bytes": 106325,
+      "pages": 3,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0074.pdf",
+      "sha256": "a8d36d56770fd91e41bd1af39ae7e311b9f016a02e476f6260c4a2a9932f88e1"
+    },
+    "35_低音提琴加合成低音II_五线谱_带主旋律.pdf": {
+      "bytes": 137871,
+      "pages": 6,
+      "path": "parts/chiweiduiyuan-wucundaowu/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1-e8d24ea6f08fa8aa/0037.pdf",
+      "sha256": "04e59c271633090c4062ebd57f34aa32b65780b6f623a33ef42cfbe38c48ba21"
+    }
+  },
   "chunhua-qiushi": {
     "001_全曲｜01_梆笛_固定调_带主旋律.pdf": {
       "bytes": 254120,
