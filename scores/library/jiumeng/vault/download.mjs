@@ -179,7 +179,8 @@ async function streamDownload(worker, reader, options) {
         finish(abortError());
       } else if (message.type === 'error') {
         const error = new Error('下载连接未完成，请重新下载。');
-        if (['timeout','protocol','size','checksum','channel'].includes(message.code)) error.code = message.code;
+        if (['timeout','protocol','size','checksum','channel','client',
+          'registration-reader','registration-token','registration-filename','registration-bytes','registration-digest','registration-capacity'].includes(message.code)) error.code = message.code;
         finish(error);
       }
     };

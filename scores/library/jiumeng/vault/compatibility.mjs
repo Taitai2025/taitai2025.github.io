@@ -1,5 +1,5 @@
 import {createVaultFileReader} from './vault-crypto.mjs';
-import {downloadPdf, verifiedChunks} from './download.mjs';
+import {downloadPdf, verifiedChunks} from './download.mjs?revision=iframe-diagnostic';
 import {createPdfPreview} from './preview.mjs';
 
 const status = document.querySelector('#status');
@@ -50,5 +50,5 @@ try {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   fixture = await response.json();
   buttons.forEach(button => {button.disabled = false;});
-  status.textContent = '已准备好。可依次验证完整读取、密码预览及浏览器下载。';
+  status.textContent = '已准备好。可依次验证完整读取、密码预览及浏览器下载。（iframe 版本）';
 } catch (error) {status.textContent = `准备失败：${error.message}`;}

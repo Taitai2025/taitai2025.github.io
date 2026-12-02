@@ -46,14 +46,17 @@ self.addEventListener('message', event => {
   const data = event.data;
   if (!data || data.type !== 'jiumeng-register-download' || event.ports.length !== 1) return;
   const port = event.ports[0];
-  const valid = isReader(event.source)
-    && /^[a-f0-9]{64}$/.test(data.token || '')
-    && typeof data.filename === 'string' && data.filename.length >= 1 && data.filename.length <= 255
-    && !/[\r\n\u0000/\\]/.test(data.filename)
-    && Number.isSafeInteger(data.bytes) && data.bytes > 0 && data.bytes < 2 ** 31
-    && /^[a-f0-9]{64}$/.test(data.sha256 || '')
-    && !tasks.has(data.token) && tasks.size < 3;
-  if (!valid) { port.postMessage({type: 'error'}); port.close(); return; }
+  const checks = {
+    reader: isReader(event.source),
+    token: /^[a-f0-9]{64}$/.test(data.token || ''),
+    filename: typeof data.filename === 'string' && data.filename.length >= 1 && data.filename.length <= 255
+      && !/[\r\n\u0000/\\]/.test(data.filename),
+    bytes: Number.isSafeInteger(data.bytes) && data.bytes > 0 && data.bytes < 2 ** 31,
+    digest: /^[a-f0-9]{64}$/.test(data.sha256 || ''),
+    capacity: !tasks.has(data.token) && tasks.size < 3,
+  };
+  const rejected = Object.keys(checks).find(key => !checks[key]);
+  if (rejected) { port.postMessage({type: 'error', code:'registration-' + rejected}); port.close(); return; }
   const task = {token: data.token, filename: data.filename, bytes: data.bytes, sha256: data.sha256,
     clientId: event.source.id, port, consumed: false, closed: false, count: 0, sequence: 0, pending: null};
   task.done = new Promise(resolve => { task.resolveDone = resolve; });
@@ -93,7 +96,10 @@ self.addEventListener('fetch', event => {
     const task = tasks.get(token);
     if (!task || task.closed || task.consumed) return failResponse(404);
     const client = await self.clients.get(task.clientId);
-    if (!isReader(client) || (event.clientId && event.clientId !== task.clientId)) return failResponse(403);
+    if (!isReader(client) || (event.clientId && event.clientId !== task.clientId)) {
+      dispose(task, 'client');
+      return failResponse(403);
+    }
     task.consumed = true; clearTimeout(task.timer);
     const stream = new ReadableStream({
       start(controller) { task.controller = controller; },
