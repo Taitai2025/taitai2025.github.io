@@ -6,13 +6,21 @@ const status = document.querySelector('#status');
 const buttons = [...document.querySelectorAll('main button')];
 let fixture;
 let controller;
+// GitHub transport was separately verified with these same two synthetic
+// chunks. Serve only the temporary fixture locally during full migration.
+async function demoChunk(descriptor, index, {signal} = {}) {
+  const response = await fetch(`./compatibility-chunk-${String(index).padStart(5,'0')}.bin`,{signal,credentials:'omit'});
+  if (!response.ok) throw new Error(`Demo chunk HTTP ${response.status}`);
+  return new Uint8Array(await response.arrayBuffer());
+}
+const demoReader = (descriptor, options = {}) => createVaultFileReader(descriptor,{...options,loadChunk:demoChunk});
 const progress = ({loaded, total}) => {
   status.textContent = `正在读取并校验：${loaded.toLocaleString()} / ${total.toLocaleString()} 字节`;
 };
 async function download() {
   if (controller) return;
   controller = new AbortController();
-  const reader = createVaultFileReader(fixture.descriptor, {signal: controller.signal});
+  const reader = demoReader(fixture.descriptor, {signal: controller.signal});
   buttons.forEach(button => {button.disabled = true;});
   try {
     const result = await downloadPdf(reader, {
@@ -26,7 +34,7 @@ async function download() {
   } catch (error) {status.textContent = `下载失败：${error.message} ${error.code || ''}`;}
   finally {reader.dispose(); controller = undefined; buttons.forEach(button => {button.disabled = false;});}
 }
-const preview = createPdfPreview({onDownload: download});
+const preview = createPdfPreview({onDownload: download, dependencies:{createVaultFileReader:demoReader}});
 document.querySelector('#preview').addEventListener('click', event => {
   void preview.open(fixture, event.currentTarget);
 });
@@ -34,7 +42,7 @@ document.querySelector('#download').addEventListener('click', download);
 document.querySelector('#verify').addEventListener('click', async () => {
   if (controller) return;
   controller = new AbortController();
-  const reader = createVaultFileReader(fixture.descriptor, {signal: controller.signal});
+  const reader = demoReader(fixture.descriptor, {signal: controller.signal});
   buttons.forEach(button => {button.disabled = true;});
   try {
     let count = 0;
