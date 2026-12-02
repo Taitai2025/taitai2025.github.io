@@ -1,0 +1,164 @@
+import {sha256} from './vendor/noble-hashes/sha2.js';
+
+const ROOT = '/scores/library/jiumeng/';
+const MAX_BLOB_BYTES = 64 * 1024 * 1024;
+const MAX_FILE_BYTES = 2 ** 31 - 1;
+const hex = bytes => Array.from(bytes, value => value.toString(16).padStart(2, '0')).join('');
+const abortError = () => new DOMException('下载已取消。', 'AbortError');
+
+export function safeFilename(value) {
+  let name = String(value || 'score.pdf').replace(/[\u0000-\u001f\u007f/\\<>:"|?*]/g, '_').replace(/[. ]+$/g, '').trim();
+  if (!name.toLowerCase().endsWith('.pdf')) name += '.pdf';
+  let stem = name.slice(0, -4);
+  while (new TextEncoder().encode(stem).length > 220) stem = [...stem].slice(0, -1).join('');
+  return (stem || 'score') + '.pdf';
+}
+
+function validateOptions({bytes, sha256: digest}) {
+  if (!Number.isSafeInteger(bytes) || bytes < 1 || bytes > MAX_FILE_BYTES || !/^[a-f0-9]{64}$/.test(digest || '')) {
+    throw new Error('下载文件信息不完整，请重新进入总谱库。');
+  }
+}
+
+export async function* verifiedChunks(reader, options) {
+  validateOptions(options);
+  const {bytes, sha256: expected, signal, onProgress} = options;
+  const hash = sha256.create();
+  let received = 0;
+  try {
+    for await (const chunk of reader.streamChunks()) {
+      if (signal?.aborted) throw abortError();
+      if (!(chunk instanceof Uint8Array) || chunk.byteLength < 1 || received + chunk.byteLength > bytes) {
+        throw new Error('下载数据长度不符，文件未保存完成。');
+      }
+      hash.update(chunk);
+      received += chunk.byteLength;
+      onProgress?.({loaded: received, total: bytes});
+      yield chunk;
+    }
+    if (signal?.aborted) throw abortError();
+    if (received !== bytes || hex(hash.digest()) !== expected) throw new Error('文件校验未通过，请重新下载。');
+  } finally { hash.destroy(); }
+}
+
+function saveBlob(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url; link.download = filename; link.hidden = true;
+  document.body.appendChild(link); link.click(); link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+}
+
+async function blobDownload(reader, options) {
+  if (options.bytes > MAX_BLOB_BYTES) throw new Error('当前浏览器暂不支持大文件下载。请用新版 Chrome 或 Edge 打开此页面后重试。');
+  const chunks = [];
+  try {
+    for await (const chunk of verifiedChunks(reader, options)) chunks.push(chunk);
+    if (options.signal?.aborted) throw abortError();
+    saveBlob(new Blob(chunks, {type: 'application/pdf'}), options.filename);
+    return {method: 'blob', verified: true, bytes: options.bytes};
+  } finally { chunks.length = 0; }
+}
+
+let registrationPromise;
+function downloadWorker() {
+  if (!('serviceWorker' in navigator) || !window.isSecureContext) return Promise.reject(new Error('Streaming download is unavailable'));
+  if (registrationPromise) return registrationPromise;
+  registrationPromise = (async () => {
+    const registration = await navigator.serviceWorker.register(ROOT + 'download-sw.js', {scope: ROOT, updateViaCache: 'none'});
+    if (registration.active) return registration.active;
+    const worker = registration.installing || registration.waiting;
+    if (!worker) throw new Error('Download worker did not start');
+    await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => finish(new Error('Download worker activation timed out')), 20000);
+      function finish(error) { clearTimeout(timer); worker.removeEventListener('statechange', change); error ? reject(error) : resolve(); }
+      function change() {
+        if (worker.state === 'activated') finish();
+        else if (worker.state === 'redundant') finish(new Error('Download worker was replaced'));
+      }
+      worker.addEventListener('statechange', change); change();
+    });
+    return registration.active || worker;
+  })().catch(error => { registrationPromise = undefined; throw error; });
+  return registrationPromise;
+}
+
+async function streamDownload(worker, reader, options) {
+  const token = hex(crypto.getRandomValues(new Uint8Array(32)));
+  const channel = new MessageChannel();
+  const port = channel.port1;
+  const iterator = verifiedChunks(reader, options)[Symbol.asyncIterator]();
+  let started = false, pending = false, sequence = 0, settled = false, timer;
+  return await new Promise((resolve, reject) => {
+    function finish(error, result) {
+      if (settled) return;
+      settled = true; clearTimeout(timer);
+      options.signal?.removeEventListener('abort', cancel);
+      window.removeEventListener('pagehide', cancel);
+      if (error) { try { port.postMessage({type: 'abort'}); } catch {} }
+      port.close();
+      Promise.resolve(iterator.return?.()).catch(() => {});
+      error ? reject(error) : resolve(result);
+    }
+    function cancel() { finish(abortError()); }
+    function armTimeout(ms) { clearTimeout(timer); timer = setTimeout(() => finish(new Error('下载连接已中断，请重新下载。')), ms); }
+    port.onmessage = async event => {
+      const message = event.data;
+      if (settled || !message || typeof message !== 'object') return;
+      if (message.type === 'registered') {
+        if (started) return finish(new Error('下载通道状态异常。'));
+        started = true;
+        armTimeout(150000);
+        const link = document.createElement('a');
+        link.href = ROOT + 'downloads/' + token;
+        link.download = options.filename;
+        link.hidden = true;
+        document.body.appendChild(link); link.click(); link.remove();
+      } else if (message.type === 'pull') {
+        if (!started || pending || message.sequence !== sequence) return finish(new Error('下载顺序异常，请重试。'));
+        pending = true; armTimeout(150000);
+        try {
+          const next = await iterator.next();
+          if (settled) return;
+          if (next.done) {
+            port.postMessage({type: 'end', sequence, bytes: options.bytes, digest: options.sha256});
+          } else {
+            const chunk = next.value;
+            // Own a tightly bounded transfer buffer; do not detach the reader's cache.
+            const buffer = chunk.buffer.slice(chunk.byteOffset, chunk.byteOffset + chunk.byteLength);
+            port.postMessage({type: 'chunk', sequence, buffer}, [buffer]);
+            sequence += 1;
+          }
+        } catch (error) { finish(error); }
+        finally { pending = false; }
+      } else if (message.type === 'complete') {
+        finish(null, {method: 'stream', verified: true, bytes: options.bytes});
+      } else if (message.type === 'cancelled') {
+        finish(abortError());
+      } else if (message.type === 'error') {
+        finish(new Error('下载连接未完成，请重新下载。'));
+      }
+    };
+    port.onmessageerror = () => finish(new Error('下载通道已断开。'));
+    port.start();
+    options.signal?.addEventListener('abort', cancel, {once: true});
+    window.addEventListener('pagehide', cancel, {once: true});
+    if (options.signal?.aborted) return cancel();
+    armTimeout(20000);
+    worker.postMessage({type: 'jiumeng-register-download', token, filename: options.filename, bytes: options.bytes, sha256: options.sha256}, [channel.port2]);
+  });
+}
+
+/** Uses a dedicated reader. It is disposed when downloading finishes or fails. */
+export async function downloadPdf(reader, supplied) {
+  const options = {...supplied, filename: safeFilename(supplied.filename)};
+  validateOptions(options);
+  try {
+    if (options.signal?.aborted) throw abortError();
+    let worker;
+    try { worker = await downloadWorker(); }
+    catch { return await blobDownload(reader, options); }
+    // Once a stream starts, never silently start a second download as fallback.
+    return await streamDownload(worker, reader, options);
+  } finally { reader.dispose(); }
+}

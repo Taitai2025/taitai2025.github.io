@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; frame-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>国乐谱汇 · 阅读器兼容性验证</title>
+  <link rel="stylesheet" href="./preview.css">
+  <link rel="stylesheet" href="./compatibility.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">国乐谱汇 · 合成文档测试</p>
+    <h1>阅读器兼容性验证</h1>
+    <p>本页仅使用公开的合成测试 PDF，不含真实谱子、用户信息或私人密码。文档为两页，附带约 9 MiB 随机测试数据。</p>
+    <p>测试 PDF 的公开密码：<strong>Jiumeng-demo-only</strong></p>
+    <div class="buttons">
+      <button type="button" id="verify" disabled>验证加密读取与完整性</button>
+      <button type="button" id="preview" disabled>预览测试 PDF</button>
+      <button type="button" id="download" disabled>下载测试 PDF</button>
+    </div>
+    <p id="status" role="status" aria-live="polite">正在准备测试…</p>
+    <p><a href="/scores/library/jiumeng/">返回久梦内部参考板块</a></p>
+  </main>
+  <script type="module" src="./compatibility.mjs"></script>
+</body>
+</html>
