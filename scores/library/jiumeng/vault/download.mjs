@@ -66,19 +66,40 @@ async function blobDownload(reader, options) {
 }
 
 let registrationPromise;
+async function waitForDownloadControl(worker) {
+  const expected = new URL(ROOT + 'download-sw.js', window.location.href).href;
+  const controlled = () => navigator.serviceWorker.controller?.scriptURL === expected
+    && navigator.serviceWorker.controller.state === 'activated'
+    && (navigator.serviceWorker.controller === worker || worker.state === 'redundant');
+  if (!controlled()) {
+    await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => finish(new Error('Download worker did not control this page')), 20000);
+      function finish(error) {
+        clearTimeout(timer);
+        navigator.serviceWorker.removeEventListener('controllerchange', changed);
+        error ? reject(error) : resolve();
+      }
+      function changed() {if (controlled()) finish();}
+      navigator.serviceWorker.addEventListener('controllerchange', changed);
+      changed();
+    });
+  }
+  return navigator.serviceWorker.controller || worker;
+}
+
 async function downloadWorker() {
   if (!('serviceWorker' in navigator) || !window.isSecureContext) return Promise.reject(new Error('Streaming download is unavailable'));
   if (registrationPromise) {
     const previous = await registrationPromise;
-    if (previous.state !== 'redundant') return previous;
+    if (previous.state !== 'redundant') return waitForDownloadControl(previous);
     // skipWaiting may replace a worker while this page remains open.
     registrationPromise = undefined;
   }
   registrationPromise = (async () => {
     const registration = await navigator.serviceWorker.register(ROOT + 'download-sw.js', {scope: ROOT, updateViaCache: 'none'});
-    if (registration.active) return registration.active;
-    const worker = registration.installing || registration.waiting;
+    const worker = registration.installing || registration.waiting || registration.active;
     if (!worker) throw new Error('Download worker did not start');
+    if (worker.state === 'activated') return worker;
     await new Promise((resolve, reject) => {
       const timer = setTimeout(() => finish(new Error('Download worker activation timed out')), 20000);
       function finish(error) { clearTimeout(timer); worker.removeEventListener('statechange', change); error ? reject(error) : resolve(); }
@@ -90,7 +111,7 @@ async function downloadWorker() {
     });
     return registration.active || worker;
   })().catch(error => { registrationPromise = undefined; throw error; });
-  return registrationPromise;
+  return waitForDownloadControl(await registrationPromise);
 }
 
 async function streamDownload(worker, reader, options) {
@@ -98,7 +119,7 @@ async function streamDownload(worker, reader, options) {
   const channel = new MessageChannel();
   const port = channel.port1;
   const iterator = verifiedChunks(reader, options)[Symbol.asyncIterator]();
-  let started = false, pending = false, sequence = 0, settled = false, timer;
+  let started = false, pending = false, sequence = 0, settled = false, timer, frame;
   return await new Promise((resolve, reject) => {
     function finish(error, result) {
       if (settled) return;
@@ -107,6 +128,13 @@ async function streamDownload(worker, reader, options) {
       window.removeEventListener('pagehide', cancel);
       if (error) { try { port.postMessage({type: 'abort'}); } catch {} }
       port.close();
+      if (frame) {
+        const completedFrame = frame;
+        frame = undefined;
+        // Retain the navigation until the browser has received the full stream.
+        if (error) completedFrame.remove();
+        else setTimeout(() => completedFrame.remove(), 1000);
+      }
       Promise.resolve(iterator.return?.()).catch(() => {});
       error ? reject(error) : resolve(result);
     }
@@ -119,11 +147,15 @@ async function streamDownload(worker, reader, options) {
         if (started) return finish(new Error('下载通道状态异常。'));
         started = true;
         armTimeout(150000);
-        const link = document.createElement('a');
-        link.href = ROOT + 'downloads/' + token;
-        link.download = options.filename;
-        link.hidden = true;
-        document.body.appendChild(link); link.click(); link.remove();
+        // Chromium bypasses a Service Worker for <a download> requests. A
+        // normal same-origin navigation reaches its fetch handler instead.
+        frame = document.createElement('iframe');
+        frame.hidden = true;
+        frame.title = 'PDF 下载';
+        frame.setAttribute('aria-hidden', 'true');
+        frame.referrerPolicy = 'no-referrer';
+        frame.src = ROOT + 'downloads/' + token;
+        document.body.appendChild(frame);
       } else if (message.type === 'pull') {
         if (!started || pending || message.sequence !== sequence) return finish(new Error('下载顺序异常，请重试。'));
         pending = true; armTimeout(150000);

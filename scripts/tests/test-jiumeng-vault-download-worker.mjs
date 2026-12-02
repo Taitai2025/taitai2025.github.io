@@ -20,13 +20,13 @@ function installGlobals(values) {
   };
 }
 
-test('an open page selects the new active worker after its cached worker becomes redundant', async () => {
+test('downloads wait for page control and select the new active worker after replacement', async () => {
   const bytes = Uint8Array.from([37, 80, 68, 70, 45, 100, 101, 109, 111]);
   const digest = createHash('sha256').update(bytes).digest('hex');
-  const ports = [], downloads = [];
+  const ports = [], downloads = [], frames = [];
   let registrations = 0, disposed = 0;
   function worker(name) {
-    return {name, state: 'activated', received: [], postMessage(message, [port]) {
+    return {name, state: 'activated', scriptURL: ORIGIN + ROOT + 'download-sw.js', received: [], postMessage(message, [port]) {
       assert.notEqual(this.state, 'redundant', 'download must not address the replaced worker');
       assert.equal(message.type, 'jiumeng-register-download');
       this.received.push(message); ports.push(port);
@@ -56,17 +56,30 @@ test('an open page selects the new active worker after its cached worker becomes
   const oldWorker = worker('old');
   const newWorker = worker('new');
   let currentWorker = oldWorker;
-  const window = Object.assign(new EventTarget(), {isSecureContext: true});
-  const restore = installGlobals({window, MessageChannel,
-    navigator: {serviceWorker: {async register(url, options) {
+  let currentController = null;
+  const window = Object.assign(new EventTarget(), {isSecureContext: true, location: new URL(ORIGIN + ROOT)});
+  const serviceWorker = Object.assign(new EventTarget(), {async register(url, options) {
       registrations += 1;
       assert.equal(url, ROOT + 'download-sw.js');
       assert.equal(options.scope, ROOT);
-      return {active: currentWorker};
-    }}},
-    document: {body: {appendChild() {}}, createElement(tag) {
-      assert.equal(tag, 'a');
-      return {click() { downloads.push(this.href); }, remove() {}};
+      return {active: currentWorker, scope: ORIGIN + ROOT};
+    }});
+  Object.defineProperties(serviceWorker, {
+    controller: {get() { return currentController; }},
+    ready: {get() { return Promise.resolve({active: currentWorker, scope: ORIGIN + ROOT}); }},
+  });
+  const restore = installGlobals({window, MessageChannel,
+    navigator: {serviceWorker},
+    document: {baseURI: ORIGIN + ROOT, body: {appendChild(element) {
+      if (element.tagName === 'IFRAME') {
+        frames.push(element);
+        downloads.push(element.src);
+      }
+    }}, createElement(tag) {
+      assert.ok(tag === 'a' || tag === 'iframe');
+      return {tagName: tag.toUpperCase(), attributes: {},
+        setAttribute(key, value) { this.attributes[key] = value; },
+        click() { downloads.push(this.href); }, remove() { this.removed = true; }};
     }},
   });
   try {
@@ -74,13 +87,21 @@ test('an open page selects the new active worker after its cached worker becomes
     const {downloadPdf} = await import('../../scores/library/jiumeng/vault/download.mjs?worker-lifecycle-test');
     const reader = () => ({async *streamChunks() { yield bytes.slice(); }, dispose() { disposed += 1; }});
     const options = {filename: 'public-synthetic-test.pdf', bytes: bytes.length, sha256: digest};
-    const first = await downloadPdf(reader(), options);
+    const firstDownload = downloadPdf(reader(), options);
+    await immediate();
+    assert.equal(registrations, 1);
+    assert.equal(oldWorker.received.length, 0, 'an active but non-controlling worker is not enough');
+    assert.equal(downloads.length, 0);
+    currentController = oldWorker;
+    serviceWorker.dispatchEvent(new Event('controllerchange'));
+    const first = await firstDownload;
     assert.equal(first.method, 'stream');
     assert.equal(oldWorker.received.length, 1);
     assert.equal(registrations, 1);
 
     oldWorker.state = 'redundant';
     currentWorker = newWorker;
+    currentController = newWorker;
     const second = await downloadPdf(reader(), options);
     assert.equal(second.method, 'stream');
     assert.equal(oldWorker.received.length, 1);
@@ -88,6 +109,11 @@ test('an open page selects the new active worker after its cached worker becomes
     assert.equal(registrations, 2);
     assert.equal(disposed, 2);
     assert.equal(downloads.length, 2);
+    // Streaming navigation uses a persistent iframe; only Blob fallbacks may
+    // use the anchor download attribute, which can bypass SW fetch handling.
+    assert.equal(frames.length, 2);
+    assert.ok(frames.every(frame => frame.hidden && !frame.removed));
+    assert.ok(frames.every(frame => !Object.hasOwn(frame.attributes, 'sandbox')));
   } finally {
     for (const port of ports) port.close();
     restore();
