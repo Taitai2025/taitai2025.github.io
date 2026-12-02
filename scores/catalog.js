@@ -1,5 +1,37 @@
 window.SCORE_CATALOG = [
   {
+    "title": "赤卫队员五寸刀舞",
+    "version": "2026-12-02 · 分谱翻制与独立复核版",
+    "slug": "chiweiduiyuan-wucundaowu",
+    "note": "依据《红色娘子军 音乐会组曲》第4曲的11页完整总谱制作，保留93小节及原合并声部。此份为单曲，不另设分乐章或编辑分段版。主旋律使用源总谱已有的独立主旋律行。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-combined.pdf",
+        "bytes": 4128607,
+        "sha256": "10a47fc5a3ba2bc3b4dee963ab51c1718da13b3df4adc5d880348ba6109a1875",
+        "pages": 359
+      },
+      {
+        "label": "使用与核验说明",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-usage.pdf",
+        "bytes": 102521,
+        "sha256": "bc7121d9434051044e748748d64bd6b4b81371e4d167e11a20d9a7c678398ad2",
+        "pages": 2
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-parts-01.zip",
+        "bytes": 9014252,
+        "sha256": "e8d24ea6f08fa8aa115168d678d95d43331de8a9ab4537efcd9947576ef1c454",
+        "count": 74
+      }
+    ],
+    "fullScores": []
+  },
+  {
     "title": "丝绸之路",
     "version": "2026-12-02 · 简谱校订与独立复核版",
     "slug": "sichou-zhilu",

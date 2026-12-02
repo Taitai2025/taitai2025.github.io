@@ -25,6 +25,8 @@ ALIASES = {
 
     "高音木琴": "高音木琴", "F圆号": "圆号", "B♭小号": "小号",
     "B♭单簧管": "单簧管", "小打击": "小打击", "鼓": "鼓",
+    "Bb调低音单簧管": "低音单簧管", "Bb调高音萨克斯": "高音萨克斯",
+    "Eb调中音萨克斯": "中音萨克斯",
     "中胡独奏": "中胡", "扬琴II": "扬琴", "打击": "打击乐",
 }
 TRAD = str.maketrans("嗩箏鐵鈸鑼擊揚鈴鬍", "唢筝铁钹锣击扬铃胡")
@@ -33,19 +35,36 @@ FAMILIES = {
     "民族管乐": "笛 箫 埙 排箫 哨笛 小笛 高笛 中笛 梆笛 曲笛 大笛 新笛 长膜笛 短膜笛 笙 高音笙 中音笙 低音笙 高音键笙 中音排笙 低音抱笙 抱笙 唢呐 高音唢呐 中音唢呐 次中音唢呐 低音唢呐 巴乌 管子 葫芦丝",
     "弹拨与键盘": "扬琴 柳琴 琵琶 三弦 中阮 大阮 古筝 箜篌 竖琴 钢琴",
     "弦乐与低音": "高胡 二胡 中胡 革胡 低音革胡 小提琴 中提琴 大提琴 低音提琴 贝斯",
-    "西洋管乐": "短笛 长笛 双簧管 单簧管 大管 低音管 中音萨克斯 小号 圆号 长号 大号",
+    "西洋管乐": "短笛 长笛 双簧管 单簧管 低音单簧管 大管 低音管 高音萨克斯 中音萨克斯 小号 圆号 长号 上低音号 大号",
     "打击乐": "打击乐 鼓 定音鼓 堂鼓 低箔 小堂鼓 大堂鼓 大鼓 中国大鼓 大军鼓 小军鼓 低音鼓 排鼓 手鼓 手鼓与小军鼓 小打击 小锣 大锣 中锣 芒锣 低锣 风锣 云锣 京锣 小铮锣 小汤锣 碰铃 铃鼓 小铃鼓 大镲 吊镲 小镲 小钹 大钹 中国钹 铙钹 钹 吊镲 小钹 颤音琴 木琴 高音木琴 铁琴 钢片琴 铝板琴 钟琴 管钟 编钟 音束 大军镲 三角铁 响板 梆子 竹板 南梆子 木鱼 沙槌 卡巴萨 音树 马铃 铃 铃圈 串钟 风铃 弹弓盒 弹响器 碎子 奶锣 大铙 唢呐",
     "声乐与其他": "声乐",
 }
 CATEGORY = {name: family for family, names in FAMILIES.items() for name in names.split()}
 CATEGORY["唢呐"] = "民族管乐"
 SCOPE_NOTES = {
+    "chiweiduiyuan-wucundaowu": "保留原总谱33个演奏声部分组；1与2、3与4等合并谱不拆分，合成低音I、II沿用原称。文件索引不推定人数或兼奏。",
     "fengnian-ji": "25个原总谱乐器分别制谱；隐藏的休止谱表已补足全曲位置，低箔名称依原谱保留。",
     "qicai-zhihe": "33个原分谱分册含筝独奏与筝两个独立分册；原谱注明钢琴可不用。七章有兼奏及打击分工变化，文件索引不等于每章到场人数。",
     "la-la-land": "当前索引覆盖简谱中的有音高声部，不能据此排除原总谱中的其他声部。",
     "siji-zuqu": "本组曲按乐章有兼奏与编制变化，逐项显示全曲文件索引中出现的乐器。",
     "taiyang-song": "本作品按乐章有打击乐分工变化，逐项显示全曲文件索引中出现的乐器。",
     "wusheng-zuqu": "五个乐章编制有变化，索引并集不能还原逐乐章所需人数。",
+}
+
+# Preserve source combined-player labels while indexing known instruments.
+# The two synthetic bass labels remain explicit, without guessing their setup.
+SOURCE_GROUPS = {
+    "长笛1与2": (["长笛"], []),
+    "双簧管1与2": (["双簧管"], []),
+    "Bb调单簧管1与2": (["单簧管"], []),
+    "大管1与2": (["大管"], []),
+    "F调圆号1与2": (["圆号"], []),
+    "F调圆号3与4": (["圆号"], []),
+    "Bb调小号1-3": (["小号"], []),
+    "长号1与2": (["长号"], []),
+    "长号3与大号": (["长号", "大号"], []),
+    "大提琴加合成低音I": (["大提琴"], ["合成低音I"]),
+    "低音提琴加合成低音II": (["低音提琴"], ["合成低音II"]),
 }
 
 
@@ -57,7 +76,7 @@ def window_json(path):
 def observed_label(filename):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     stem = re.sub(r"^(?:\d+_)+", "", stem)
-    stem = re.split(r"_(?:固定调|首调)", stem, maxsplit=1)[0]
+    stem = re.split(r"_(?:固定调|首调|五线谱|节奏谱|打击乐谱)", stem, maxsplit=1)[0]
     return re.sub(r"_整曲$", "", stem).strip()
 
 
@@ -71,6 +90,9 @@ def normalize(text):
 
 
 def parse(label):
+    if label in SOURCE_GROUPS:
+        instruments, unresolved = SOURCE_GROUPS[label]
+        return {"label": label, "kind": "observed", "instruments": instruments, "unresolved": unresolved}
     if label.startswith(("主旋律备用", "缺", "钢琴缺员接管")):
         return {"label": label, "kind": "reserve", "instruments": []}
     kind = "optional" if "可选" in label else "observed"
