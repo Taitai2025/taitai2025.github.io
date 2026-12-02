@@ -1,5 +1,58 @@
 [
   {
+    "title": "赤卫队员五寸刀舞",
+    "version": "2026-12-02 · 分谱翻制与独立复核版",
+    "slug": "chiweiduiyuan-wucundaowu",
+    "note": "依据《红色娘子军 音乐会组曲》第4曲的11页完整总谱制作，保留93小节及原合并声部。此份为单曲，不另设分乐章或编辑分段版。主旋律使用源总谱已有的独立主旋律行。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-combined.pdf",
+        "bytes": 4128607,
+        "sha256": "10a47fc5a3ba2bc3b4dee963ab51c1718da13b3df4adc5d880348ba6109a1875",
+        "pages": 359
+      },
+      {
+        "label": "使用与核验说明",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-usage.pdf",
+        "bytes": 102521,
+        "sha256": "bc7121d9434051044e748748d64bd6b4b81371e4d167e11a20d9a7c678398ad2",
+        "pages": 2
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-parts-01.zip",
+        "bytes": 9014252,
+        "sha256": "e8d24ea6f08fa8aa115168d678d95d43331de8a9ab4537efcd9947576ef1c454",
+        "count": 74
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "吴祖强、杜鸣心、王燕樵、施万春、戴宏威 作曲；李野 改编",
+    "ensemble": "中西混合管弦乐",
+    "tags": [
+      "赤卫队员五寸刀舞",
+      "红色娘子军",
+      "民乐首调简谱",
+      "西洋五线谱",
+      "带主旋律",
+      "33声部分组"
+    ],
+    "summary": "33个演奏声部分组，74份独立PDF：28份简谱、46份五线谱及打击乐谱；带与不带主旋律各37份。民乐均提供首调，笙、中阮、大阮、古筝另有固定调。合订本359页。",
+    "quality": "独立内容、版面及交付完整性复核完成；PDF口令保护已核验",
+    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025的适用条款核对，采用全量程序核验与独立智能体风险点视读，范围分别记录。简谱实际数字、八度点、变音及节奏符号与独立源谱基准比对；西洋谱保留源矢量符号，并核查谱号、移调、八度线和全局速度。原记谱八度及合并声部保持不变，不将本次核验表述为整部标准认证。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱版本；本记录不扩张原作授权范围。",
+    "movements": [
+      "全曲（第1—93小节）"
+    ],
+    "partCount": 74,
+    "priority": 0
+  },
+  {
     "title": "丝绸之路",
     "version": "2026-12-02 · 简谱校订与独立复核版",
     "slug": "sichou-zhilu",
