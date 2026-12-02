@@ -31,7 +31,7 @@ function dispose(task, reason, complete = false) {
   if (!complete) {
     try { task.controller?.error(new Error('Download interrupted')); } catch {}
   }
-  try { task.port.postMessage({type: complete ? 'complete' : reason === 'cancelled' ? 'cancelled' : 'error'}); } catch {}
+  try { task.port.postMessage({type: complete ? 'complete' : reason === 'cancelled' ? 'cancelled' : 'error', code: reason}); } catch {}
   task.port.close();
   task.pending?.resolve(); task.pending = null;
   task.resolveDone();
@@ -70,7 +70,8 @@ self.addEventListener('message', event => {
       task.count += buffer.byteLength; task.sequence += 1;
       task.controller.enqueue(new Uint8Array(buffer));
       const pending = task.pending; task.pending = null;
-      clearTimeout(task.timer); pending.resolve();
+      // A paused browser or a vanished reader may never request another block.
+      arm(task, 150000); pending.resolve();
     } else if (message.type === 'end') {
       if (task.count !== task.bytes || message.bytes !== task.bytes || message.digest !== task.sha256) return dispose(task, 'checksum');
       task.controller.close();

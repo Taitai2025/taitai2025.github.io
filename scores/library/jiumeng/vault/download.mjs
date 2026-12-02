@@ -66,9 +66,14 @@ async function blobDownload(reader, options) {
 }
 
 let registrationPromise;
-function downloadWorker() {
+async function downloadWorker() {
   if (!('serviceWorker' in navigator) || !window.isSecureContext) return Promise.reject(new Error('Streaming download is unavailable'));
-  if (registrationPromise) return registrationPromise;
+  if (registrationPromise) {
+    const previous = await registrationPromise;
+    if (previous.state !== 'redundant') return previous;
+    // skipWaiting may replace a worker while this page remains open.
+    registrationPromise = undefined;
+  }
   registrationPromise = (async () => {
     const registration = await navigator.serviceWorker.register(ROOT + 'download-sw.js', {scope: ROOT, updateViaCache: 'none'});
     if (registration.active) return registration.active;
@@ -141,7 +146,9 @@ async function streamDownload(worker, reader, options) {
       } else if (message.type === 'cancelled') {
         finish(abortError());
       } else if (message.type === 'error') {
-        finish(new Error('下载连接未完成，请重新下载。'));
+        const error = new Error('下载连接未完成，请重新下载。');
+        if (['timeout','protocol','size','checksum','channel'].includes(message.code)) error.code = message.code;
+        finish(error);
       }
     };
     port.onmessageerror = () => finish(new Error('下载通道已断开。'));
@@ -150,7 +157,9 @@ async function streamDownload(worker, reader, options) {
     window.addEventListener('pagehide', cancel, {once: true});
     if (options.signal?.aborted) return cancel();
     armTimeout(20000);
-    worker.postMessage({type: 'jiumeng-register-download', token, filename: options.filename, bytes: options.bytes, sha256: options.sha256}, [channel.port2]);
+    try {
+      worker.postMessage({type: 'jiumeng-register-download', token, filename: options.filename, bytes: options.bytes, sha256: options.sha256}, [channel.port2]);
+    } catch (error) { channel.port2.close(); finish(error); }
   });
 }
 

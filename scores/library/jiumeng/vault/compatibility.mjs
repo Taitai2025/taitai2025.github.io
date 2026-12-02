@@ -23,7 +23,7 @@ async function download() {
       onProgress: progress,
     });
     status.textContent = `下载数据已完整校验并交给浏览器：${result.bytes.toLocaleString()} 字节；方式 ${result.method}。`;
-  } catch (error) {status.textContent = `下载失败：${error.message}`;}
+  } catch (error) {status.textContent = `下载失败：${error.message} ${error.code || ''}`;}
   finally {reader.dispose(); controller = undefined; buttons.forEach(button => {button.disabled = false;});}
 }
 const preview = createPdfPreview({onDownload: download});
