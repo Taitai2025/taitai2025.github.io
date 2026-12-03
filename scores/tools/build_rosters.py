@@ -67,6 +67,15 @@ SOURCE_GROUPS = {
     "低音提琴加合成低音II": (["低音提琴"], ["合成低音II"]),
 }
 
+# BEGIN 2026-12-03 SCORE LABELS
+SCOPE_NOTES.update({'liyue': '保留原总谱48个演奏声部分组。中阮与柳琴、小军鼓与大军鼓、吊镲与对镲等原合并谱不拆分；仅柳琴提示依源谱标注；合成低音I、II沿用原称。索引不推定人数或兼奏。', 'niangzijun-caolianwu': '保留原总谱30个演奏声部分组；原合并吹管声部、大提琴加合成低音I、低音提琴加合成低音II不拆分。萨克斯原谱未注明具体类型，索引保持原称，不据此推定型号或人数。'})
+WORK_SOURCE_GROUPS = {'liyue': {'笛子': (['笛'], []), '长笛I': (['长笛'], []), '长笛II': (['长笛'], []), '双簧管I': (['双簧管'], []), '双簧管II': (['双簧管'], []), 'Bb及A调单簧管I': (['单簧管'], []), 'Bb及A调单簧管II': (['单簧管'], []), 'Bb调低音单簧管': (['低音单簧管'], []), 'F调圆号I_II': (['圆号'], []), 'F调圆号III_IV': (['圆号'], []), 'Bb调小号I_II': (['小号'], []), '长号I_II': (['长号'], []), '中阮与柳琴': (['中阮', '柳琴'], []), '吊镲与对镲': (['吊镲', '对镲'], []), '沙筒': (['沙筒'], []), '小军鼓与大军鼓': (['小军鼓', '大军鼓'], []), '架子鼓': (['架子鼓'], []), '电贝司': (['贝斯'], []), '独奏小提琴': (['小提琴'], []), '合成低音I': ([], ['合成低音I']), '合成低音II': ([], ['合成低音II'])}, 'niangzijun-caolianwu': {'长笛I_II': (['长笛'], []), '双簧管I_II': (['双簧管'], []), 'A调单簧管I_II': (['单簧管'], []), 'Bb调低音单簧管': (['低音单簧管'], []), '萨克斯': ([], ['萨克斯（原谱未注明类型）']), 'F调圆号I_II': (['圆号'], []), 'F调圆号III_IV': (['圆号'], []), 'Bb调小号I_II_III': (['小号'], []), '长号I_II': (['长号'], []), '大提琴加合成低音I': (['大提琴'], ['合成低音I']), '低音提琴加合成低音II': (['低音提琴'], ['合成低音II'])}}
+# Display the explicitly named new percussion instruments. Existing parsing
+# uses the earlier CATEGORY snapshot; only the new scoped groups use these.
+for _score_instrument in ["对镲", "沙筒", "架子鼓"]:
+    if _score_instrument not in FAMILIES["打击乐"].split():
+        FAMILIES["打击乐"] += " " + _score_instrument
+# END 2026-12-03 SCORE LABELS
 
 def window_json(path):
     text = path.read_text(encoding="utf-8")
@@ -89,7 +98,10 @@ def normalize(text):
     return ALIASES.get(text, text)
 
 
-def parse(label):
+def parse(label, slug=None):
+    if label in WORK_SOURCE_GROUPS.get(slug, {}):
+        instruments, unresolved = WORK_SOURCE_GROUPS[slug][label]
+        return {"label": label, "kind": "observed", "instruments": instruments, "unresolved": unresolved}
     if label in SOURCE_GROUPS:
         instruments, unresolved = SOURCE_GROUPS[label]
         return {"label": label, "kind": "observed", "instruments": instruments, "unresolved": unresolved}
@@ -111,7 +123,7 @@ def build(catalog, filenames):
     works = []
     for entry in catalog:
         slug = entry["slug"]
-        lines = [parse(label) for label in dict.fromkeys(
+        lines = [parse(label, slug) for label in dict.fromkeys(
             observed_label(row["filename"]) for row in filenames.get(slug, [])
         )]
         works.append({

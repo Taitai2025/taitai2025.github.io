@@ -1,31 +1,138 @@
 [
   {
-    "title": "赤卫队员五寸刀舞",
-    "version": "2026-12-02 · 分谱翻制与独立复核版",
-    "slug": "chiweiduiyuan-wucundaowu",
-    "note": "依据《红色娘子军 音乐会组曲》第4曲的11页完整总谱制作，保留93小节及原合并声部。此份为单曲，不另设分乐章或编辑分段版。主旋律使用源总谱已有的独立主旋律行。",
+    "title": "璃月",
+    "version": "2026-12-03 · 分谱翻制与署名补全版",
+    "slug": "liyue",
     "combined": [
       {
         "label": "全套分谱合订本",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-combined.pdf",
-        "bytes": 4128607,
-        "sha256": "10a47fc5a3ba2bc3b4dee963ab51c1718da13b3df4adc5d880348ba6109a1875",
-        "pages": 359
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-liyue-20261203-v1/liyue-combined.pdf",
+        "bytes": 10998561,
+        "sha256": "3f309a65ffb119a18643697c32136b720efbc0911a46d0ff354f30d96be5c0a6",
+        "pages": 890
       },
       {
-        "label": "使用与核验说明",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-usage.pdf",
-        "bytes": 102521,
-        "sha256": "bc7121d9434051044e748748d64bd6b4b81371e4d167e11a20d9a7c678398ad2",
-        "pages": 2
+        "label": "使用说明与版本记录",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-liyue-20261203-v1/liyue-usage.pdf",
+        "bytes": 68827,
+        "sha256": "8833430bd4a871557a4e6eee072cc0278d53e2e37e180eb15a98d45c9eb9d833",
+        "pages": 1
       }
     ],
     "parts": [
       {
         "label": "全部独立分谱 ZIP",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261202-v1/chiweiduiyuan-wucundaowu-parts-01.zip",
-        "bytes": 9014252,
-        "sha256": "e8d24ea6f08fa8aa115168d678d95d43331de8a9ab4537efcd9947576ef1c454",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-liyue-20261203-v1/liyue-parts-01.zip",
+        "bytes": 16777080,
+        "sha256": "5b9402cea27abd0883a7746c54805d14ca9445b006305a3ae29da1feff3db1bf",
+        "count": 108
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "陈致逸 作曲；李野 改编",
+    "ensemble": "中西混合管弦乐",
+    "tags": [
+      "璃月",
+      "民乐首调简谱",
+      "西洋五线谱",
+      "带主旋律",
+      "48声部分组"
+    ],
+    "summary": "48个演奏声部分组，108份独立PDF：40份简谱、68份五线谱及打击乐谱；带与不带主旋律各54份。民乐均提供首调，笙、中阮、大阮、古筝另有固定调。合订本890页，全部分谱末页补齐原制谱名单。",
+    "quality": "独立内容、版面及交付完整性复核完成；原总谱制谱署名与PDF口令保护已核验",
+    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025的适用条款核对，区分全量程序检查和独立审查员的风险点视读。核查源音高与节奏、谱号和移调、主旋律交接、连线及倚音、连音组、力度与速度位置、实际PDF字形、同拍对齐、页面与署名完整性。主旋律是注明来源的实音提示线，演奏者本声部保持原记谱；不将本次核验表述为第三方认证或实际排练验收。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱版本；本记录不扩张原作授权范围。",
+    "creditSource": "作曲、改编及制谱名单均据用户提供的原总谱PDF；名单与原年月在每份分谱末页保留。",
+    "movements": [
+      "全曲（第1—128小节）"
+    ],
+    "partCount": 108,
+    "priority": 0,
+    "note": "依据25页、128小节完整总谱制作，保留原48个演奏声部分组；单曲不另设分乐章版。主旋律从总谱各声部编选并注明来源，修正弱起和持续音交接；第42小节起“仅柳琴”段的提示线依其低八度记谱惯例还原实音，演奏分谱仍保留原记谱。全部分谱及合订本对应末页依原谱补全制谱名单。"
+  },
+  {
+    "title": "娘子军操练舞",
+    "version": "2026-12-03 · 分谱翻制与署名补全版",
+    "slug": "niangzijun-caolianwu",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-niangzijun-caolianwu-20261203-v1/niangzijun-caolianwu-combined.pdf",
+        "bytes": 7933866,
+        "sha256": "9dc01aa7cdb54d194bb6511f486db5e9b252826ece09096efe06e36f909df4e4",
+        "pages": 586
+      },
+      {
+        "label": "使用说明与版本记录",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-niangzijun-caolianwu-20261203-v1/niangzijun-caolianwu-usage.pdf",
+        "bytes": 66553,
+        "sha256": "f7102e70535ba5e8f364ce7f7c71e2b8a28e1e4f8c53ae880fa24cac58ac7604",
+        "pages": 1
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-niangzijun-caolianwu-20261203-v1/niangzijun-caolianwu-parts-01.zip",
+        "bytes": 13128350,
+        "sha256": "323f3ea886f949b297794bc95ecea92197277a4735703ac067240376edd07583",
+        "count": 68
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "吴祖强、杜鸣心、王燕樵、施万春、戴宏威 作曲；李野 改编",
+    "ensemble": "中西混合管弦乐",
+    "tags": [
+      "娘子军操练舞",
+      "红色娘子军",
+      "民乐首调简谱",
+      "西洋五线谱",
+      "带主旋律",
+      "30声部分组"
+    ],
+    "summary": "30个演奏声部分组，68份独立PDF：28份简谱、40份五线谱及打击乐谱；带与不带主旋律各34份。民乐均提供首调，笙、中阮、大阮、古筝另有固定调。合订本586页，全部分谱末页补齐原制谱名单。",
+    "quality": "独立内容、版面及交付完整性复核完成；原总谱制谱署名与PDF口令保护已核验",
+    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025的适用条款核对，区分全量程序检查和独立审查员的风险点视读。核查源音高与节奏、谱号和移调、主旋律交接、连线及倚音、连音组、力度与速度位置、实际PDF字形、同拍对齐、页面与署名完整性。主旋律是注明来源的实音提示线，演奏者本声部保持原记谱；不将本次核验表述为第三方认证或实际排练验收。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱版本；本记录不扩张原作授权范围。",
+    "creditSource": "作曲、改编及制谱名单均据用户提供的原总谱PDF；名单与原年月在每份分谱末页保留。",
+    "movements": [
+      "全曲（第1—116小节）"
+    ],
+    "partCount": 68,
+    "priority": 0,
+    "note": "依据《红色娘子军 音乐会组曲》第3曲26页、116小节完整总谱制作，保留30个原演奏声部分组、变拍、反复及两个结尾；单曲不另设分乐章版。主旋律从总谱编选为实音提示线，保留第52小节末小号弱起等旋律交接。全部分谱及合订本对应末页依原谱补全制谱名单。"
+  },
+  {
+    "title": "赤卫队员五寸刀舞",
+    "version": "2026-12-03 · 原总谱制谱署名补全版",
+    "slug": "chiweiduiyuan-wucundaowu",
+    "note": "依据《红色娘子军 音乐会组曲》第4曲的11页完整总谱制作，保留93小节及原合并声部。主旋律使用源总谱已有的独立主旋律行。本轮按原总谱末页为全部74份分谱及合订本对应末页补齐“张植竣、杨宇轩、张柏榕、秦雪晴”，保留原单位与2026年11月署名；原有音符内容保持一致。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261203-v2/chiweiduiyuan-wucundaowu-combined.pdf",
+        "bytes": 4164428,
+        "sha256": "eab267bd8c1ded28982574f57517989bd2520b0d4c159ce20ed1309c6633d679",
+        "pages": 359
+      },
+      {
+        "label": "使用说明与版本记录",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261203-v2/chiweiduiyuan-wucundaowu-usage.pdf",
+        "bytes": 62546,
+        "sha256": "71921e1afc5ce30461e02b3e9a161a24a786ad071a5ea6510f081354efb923d0",
+        "pages": 1
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chiweiduiyuan-wucundaowu-20261203-v2/chiweiduiyuan-wucundaowu-parts-01.zip",
+        "bytes": 10053092,
+        "sha256": "7cfb83dc554789d5ba110eb62bd6a410b1ff8d733092d50dd700c539c93504aa",
         "count": 74
       }
     ],
@@ -41,16 +148,17 @@
       "带主旋律",
       "33声部分组"
     ],
-    "summary": "33个演奏声部分组，74份独立PDF：28份简谱、46份五线谱及打击乐谱；带与不带主旋律各37份。民乐均提供首调，笙、中阮、大阮、古筝另有固定调。合订本359页。",
-    "quality": "独立内容、版面及交付完整性复核完成；PDF口令保护已核验",
-    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025的适用条款核对，采用全量程序核验与独立智能体风险点视读，范围分别记录。简谱实际数字、八度点、变音及节奏符号与独立源谱基准比对；西洋谱保留源矢量符号，并核查谱号、移调、八度线和全局速度。原记谱八度及合并声部保持不变，不将本次核验表述为整部标准认证。",
+    "summary": "33个演奏声部分组，74份独立PDF：28份简谱、46份五线谱及打击乐谱；带与不带主旋律各37份。民乐均提供首调，笙、中阮、大阮、古筝另有固定调。合订本359页，全部分谱末页补齐原制谱名单。",
+    "quality": "沿用已复核分谱；本轮全部末页署名、合订本及交付完整性复验完成，PDF口令保护已核验",
+    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025的适用条款核对，采用全量程序核验与独立智能体风险点视读，范围分别记录。简谱实际数字、八度点、变音及节奏符号与独立源谱基准比对；西洋谱保留源矢量符号，并核查谱号、移调、八度线和全局速度。原记谱八度及合并声部保持不变，不将本次核验表述为整部标准认证。 本轮署名修订：逐份核对原制谱姓名顺序及年月，并检查补注前后原谱面区域像素一致、文件完整性及网站口令保护。",
     "rights": "密码查阅；原作及原谱权利归相应权利人",
     "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱版本；本记录不扩张原作授权范围。",
     "movements": [
       "全曲（第1—93小节）"
     ],
     "partCount": 74,
-    "priority": 0
+    "priority": 0,
+    "creditSource": "作曲、改编及制谱名单均据用户提供的原总谱PDF；名单与原年月在每份分谱末页保留。"
   },
   {
     "title": "丝绸之路",
