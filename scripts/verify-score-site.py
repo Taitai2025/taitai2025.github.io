@@ -41,7 +41,7 @@ SECRET_SIGNATURES = [
 WORK_FIELDS = {
     'title', 'version', 'slug', 'note', 'combined', 'parts', 'fullScores', 'kind',
     'composer', 'ensemble', 'tags', 'summary', 'quality', 'rights', 'rightsBasis',
-    'partCount', 'priority', 'creditSource', 'movements', 'contentReview',
+    'partCount', 'priority', 'creditSource', 'movements', 'contentReview', 'fullScoreNotation', 'packages',
 }
 OPEN_FIELDS = {
     'slug', 'title', 'composer', 'composerEn', 'provider', 'source', 'download',
@@ -238,6 +238,9 @@ def verify_catalogue():
     for slug, work in works.items():
         label = f'work {slug}'
         fields(work, WORK_FIELDS, label)
+        if 'fullScoreNotation' in work:
+            require(work['fullScoreNotation'] in ('jianpu','staff'), f'{label}: invalid fullScoreNotation')
+            require(work['fullScoreNotation'] == catalog[slug].get('fullScoreNotation'), f'{label}: legacy full-score notation differs')
         for key in ('title', 'version', 'ensemble', 'quality', 'rights', 'rightsBasis'):
             require(nonempty(work.get(key)), f'{label}: missing {key}; use an explicit pending status when unverified')
         # Public review summary already rendered by the work-page template;
@@ -248,21 +251,22 @@ def verify_catalogue():
         require(positive(work.get('partCount')), f'{label}: invalid partCount')
         require(type(work.get('priority')) is int and 0 <= work['priority'] <= 999, f'{label}: invalid priority')
         require(isinstance(work.get('tags'), list) and all(nonempty(x) for x in work['tags']), f'{label}: invalid tags')
-        for group in ('combined', 'parts', 'fullScores'):
+        for group in ('combined', 'parts', 'fullScores', *(['packages'] if 'packages' in work else [])):
             require(isinstance(work.get(group), list), f'{label}: missing {group} list')
             require(work[group] == catalog[slug].get(group), f'{label}: legacy {group} links differ from current version')
             for asset in work[group]:
                 fields(asset, {'label', 'bytes', 'url', 'pages', 'count', 'sha256'}, f'{label}/{group}')
                 require(nonempty(asset.get('label')) and positive(asset.get('bytes')), f'{label}/{group}: invalid label or byte length')
-                measure = 'count' if group == 'parts' else 'pages'
-                require(positive(asset.get(measure)), f'{label}/{group}: invalid {measure}')
+                if group!='packages':
+                    measure = 'count' if group == 'parts' else 'pages'
+                    require(positive(asset.get(measure)), f'{label}/{group}: invalid {measure}')
                 url = asset.get('url')
                 safe_url(url, f'{label}/{group}', external=True)
                 prefix = 'https://github.com/Taitai2025/taitai2025.github.io/releases/download/'
                 require(url.startswith(prefix), f'{label}/{group}: unreviewed delivery host; update the explicit allowlist when changing delivery provider')
                 require(url not in seen_assets, f'{label}/{group}: duplicate release asset')
                 seen_assets.add(url)
-                suffix = '.zip' if group == 'parts' else '.pdf'
+                suffix = '.zip' if group in ('parts','packages') else '.pdf'
                 require(urlsplit(url).path.endswith(suffix), f'{label}/{group}: expected {suffix} asset')
                 if 'sha256' in asset:
                     require(re.fullmatch(r'[0-9a-f]{64}', asset['sha256']), f'{label}/{group}: invalid SHA-256')

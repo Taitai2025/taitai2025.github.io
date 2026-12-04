@@ -2,6 +2,37 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "work:dunhuang",
+      "slug": "dunhuang",
+      "kind": "已发布简谱",
+      "title": "敦煌",
+      "url": "/scores/work/dunhuang/",
+      "composer": "姜莹",
+      "ensemble": "民族室内乐五重奏",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-04 · 简谱与矢量总谱校订版",
+      "partCount": 20,
+      "instruments": [
+        "琵琶",
+        "二胡",
+        "中阮",
+        "古筝"
+      ],
+      "movements": [
+        "全曲（连续单乐章，第1—73小节）"
+      ],
+      "summary": "五个乐器各四版，共20份独立简谱、139张谱页；合订本141页。另附两版29页矢量五线谱总谱、可编辑MusicXML及完整校订资料。",
+      "access": "需密码 · 联系维护者",
+      "quality": "独立内容与版面复核完成；实际PDF、文件身份、口令保护及交付完整性已核验",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "work:qingdian-xuqu",
       "slug": "qingdian-xuqu",
       "kind": "已发布简谱",

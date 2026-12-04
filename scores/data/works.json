@@ -1,5 +1,83 @@
 [
   {
+    "title": "敦煌",
+    "slug": "dunhuang",
+    "version": "2026-12-04 · 简谱与矢量总谱校订版",
+    "note": "依据用户提供的29页原总谱，保留笛子、琵琶、二胡、中阮、古筝五个乐器与第1—73小节；全曲连续演奏，不另划分乐章。固定调保留原记谱音高与升降拼写，首调以明确标注的1=♯C作为编辑读谱基准；原谱无调号，不因此给五线谱添加调号。主旋律为标明来源的编辑提示线。矢量五线谱另附源符号保留版及通用规范整理版，各29页；100个震音事件中41处斜线数不同，详见校勘表。",
+    "combined": [
+      {
+        "bytes": 4208406,
+        "sha256": "7e45ac363164a18a0c4e117147c4144f37fbec6c3ed022e339ac223f428cb2f3",
+        "pages": 141,
+        "label": "全套简谱分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dunhuang-20261204-v1/dunhuang-combined.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 6040861,
+        "sha256": "67ad00a2a18d313296e7112c706cd26866984446154289beede3176e1796cb57",
+        "label": "全部独立简谱分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dunhuang-20261204-v1/dunhuang-parts-01.zip",
+        "count": 20
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 5053634,
+        "sha256": "9f2c3f7461d7cf93ad72613dae922edd0754f4dddf4693b99b25d6d7c407c23c",
+        "pages": 29,
+        "label": "五线谱总谱 · 源符号保留版",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dunhuang-20261204-v1/dunhuang-staff-source.pdf"
+      },
+      {
+        "bytes": 5074989,
+        "sha256": "eb11f938e54c4ef27488ca766e18835ee0fb67698117a763734df12f2458689f",
+        "pages": 29,
+        "label": "五线谱总谱 · 通用规范整理版",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dunhuang-20261204-v1/dunhuang-staff-gb.pdf"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 131138728,
+        "sha256": "5d72d0850d63a4a142f9bbaccd8e8da55d642703ae90d68a27516d535d248070",
+        "label": "完整交付 ZIP · 含 MusicXML、SVG 与独立审查",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dunhuang-20261204-v1/dunhuang-complete.zip"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "姜莹",
+    "ensemble": "民族室内乐五重奏",
+    "tags": [
+      "敦煌",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "5乐器",
+      "笛子",
+      "琵琶",
+      "二胡",
+      "中阮",
+      "古筝"
+    ],
+    "summary": "五个乐器各四版，共20份独立简谱、139张谱页；合订本141页。另附两版29页矢量五线谱总谱、可编辑MusicXML及完整校订资料。",
+    "quality": "独立内容与版面复核完成；实际PDF、文件身份、口令保护及交付完整性已核验",
+    "contentReview": "依据GB/T 46845—2025、GB/T 46846—2025的适用条款核对。共同源模型、MusicXML、MEI、SVG及实际PDF分别接受内容与版面独立复核，记录核查范围和闭环修正。核查音高、八度、时值、多声部及跨谱表关系、提示线来源、连线与现代演奏图形、力度、速度及行末对齐。震音奏数性质等原谱未明确事项保留语义边界；本次复核不表示第三方认证。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "署名依据用户提供的《敦煌》原总谱：姜莹，2009年；来源为久梦曲谱同步资料，原视频索引BV1oTt7euEfi。",
+    "movements": [
+      "全曲（连续单乐章，第1—73小节）"
+    ],
+    "partCount": 20,
+    "priority": 0
+  },
+  {
     "title": "庆典序曲",
     "version": "2026-12-04 · 简谱翻制与独立复核版",
     "slug": "qingdian-xuqu",

@@ -153,13 +153,19 @@ def get_details(w):
 def get_open(w):
     return '/scores/open/'+w['slug']+'/'
 
+def full_score_label(w, *, conductor=False):
+    if w.get('fullScoreNotation')=='staff':return '五线谱总谱'
+    return '简谱指挥总谱' if conductor else '简谱总谱'
+
 def file_section(w):
     cards=[]
-    groups=[('combined','合订 PDF'),('parts','独立分谱'),('fullScores','简谱总谱')]
+    groups=[('combined','合订 PDF'),('parts','独立分谱'),('fullScores',full_score_label(w))]
+    if w.get('packages'):groups.append(('packages','完整交付包'))
     for key,label in groups:
         links=[]
         for item in w[key]:
-            measure = f'{item["pages"]:,} 页' if 'pages' in item else f'{item["count"]:,} 份 PDF'
+            measure = (f'{item["pages"]:,} 页' if 'pages' in item else
+                f'{item["count"]:,} 份 PDF' if 'count' in item else '完整文件与校订记录')
             size=f'{item["bytes"]/1048576:.1f} MiB'
             links.append(f'<li>{anchor(item["url"], item["label"])} <small>{measure} · {size}</small></li>')
         empty = {'combined': '这一版本未登记合订本。', 'parts': '这一版本未登记独立分谱包。', 'fullScores': '这一版本未登记独立指挥总谱。'}
@@ -173,11 +179,12 @@ def work_card(w, filtering=True, group=''):
     if w['combined']:
         formats.append('合订本')
     if w['fullScores']:
-        formats.extend(('总谱', '简谱总谱', '指挥总谱', '简谱指挥总谱'))
+        formats.extend(('总谱','五线谱','五线谱总谱') if w.get('fullScoreNotation')=='staff'
+            else ('总谱', '简谱总谱', '指挥总谱', '简谱指挥总谱'))
     attrs=filter_attr(search,group or w['kind'],w['ensemble'],title=w['title'],formats=formats,facets={'format': formats})
     badges = [w['ensemble'], w['kind'], '简谱分谱']
     if w['fullScores']:
-        badges.append('简谱指挥总谱')
+        badges.append(full_score_label(w,conductor=True))
     return card(w['title'],w['summary'],get_details(w),badges=badges,
         meta=f'{w["partCount"]} 份独立分谱 · {w["version"]}', attrs=attrs if filtering else '')
 
@@ -288,9 +295,10 @@ def work_pages(works, parts, publication):
         versions=w['variants']
         detail=f'<section class="shell"><div class="cards two"><article class="card"><h2>谱件信息</h2>{fact_list([("曲目",w["title"]),("作曲与编曲",w["composer"] or "署名待补录"),("编制",w["ensemble"]),("现行版本",w["version"]),("乐章", "、".join(w.get("movements",[]))),("分谱",str(w["partCount"])+" 份"),("谱面", "、".join(versions))])}<p class="meta">分谱数量包含不同乐章、谱式和提示版本，不代表声部或演奏员人数。</p></article><article class="card"><h2>制谱与使用</h2>{fact_list([("文件核验",w["quality"]),("内容校勘",w.get("contentReview","验收记录待整理")),("制谱权利",w["rights"]),("实际排练", w.get("rehearsal","尚未登记试奏记录")),("修订说明",w["note"])])}<p class="meta">保留原交付版本名称；文件核验、内容校勘与实际试奏分别记录。</p></article></div></section>'
         roster=voice_section(w,variants)
-        files=f'<section class="shell" id="files"><h2>乐谱版本与下载</h2>{file_section(w)}<p class="meta">ZIP 解压后，每份分谱 PDF 都有打开密码。演出、公开再发行和其他使用范围请按对应授权确认。</p></section>'
+        package_note='完整交付包与 PDF 使用相同的查阅口令。' if w.get('packages') else ''
+        files=f'<section class="shell" id="files"><h2>乐谱版本与下载</h2>{file_section(w)}<p class="meta">{package_note}ZIP 解压后，每份分谱 PDF 都有打开密码。演出、公开再发行和其他使用范围请按对应授权确认。</p></section>'
         feedback=f'<section class="shell"><div class="callout">有错音、错拍、换页或缺席声部问题时，可使用{anchor("/scores/tools/cooperation/","校谱反馈模板")}记录曲名、版次、小节和声部。</div></section>'
-        assets='独立'+score_label+'与合订本'+('，另附简谱指挥总谱' if w['fullScores'] else '')
+        assets='独立'+score_label+'与合订本'+('，另附'+full_score_label(w,conductor=True) if w['fullScores'] else '')
         desc=f'{w["title"]} {w["ensemble"]}。{w["partCount"]} 份{assets}。查看谱面、版次、声部搜索和发布范围。'
         schema={'@context':'https://schema.org','@type':'WebPage','name':w['title']+score_label,'url':BASE+route,'description':desc}
         evidence = score_publication.work_evidence(sys.modules[__name__], publication.get(w['slug'], []))
@@ -496,8 +504,8 @@ def main():
     for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱，按乐器与版本筛选。久梦总谱设有独立的内部参考入口。',library_works),
                                  ('/scores/arrangements/','民乐与中西混编案例','按同一作品的不同编制比较谱件数量和交付形式。', [w for w in works if w['kind']=='编配版本'])]:
         link=f'<div class="hero-actions">{anchor(jiumeng_full_scores.ROUTE,"久梦总谱 · 内部参考","button primary")}{anchor("/scores/instruments/","按乐器找分谱","button")}</div>' if key=='/scores/library/' else ''
-        output(key,title,copy+' 包含固定调和首调分谱、合订本及实际登记的指挥简谱总谱。',hero('曲目与版本',title,copy,link)+score_community.access_notice()+
-            filtered([work_card(w) for w in subset],[w['kind'] for w in subset],[w['ensemble'] for w in subset],extra_filters=[('format','谱面版本',[v for w in subset for v in w['variants']]+(['简谱指挥总谱'] if any(w['fullScores'] for w in subset) else []))]),script='/scores/filters.js')
+        output(key,title,copy+' 包含固定调和首调分谱、合订本及实际登记的简谱或五线谱总谱。',hero('曲目与版本',title,copy,link)+score_community.access_notice()+
+            filtered([work_card(w) for w in subset],[w['kind'] for w in subset],[w['ensemble'] for w in subset],extra_filters=[('format','谱面版本',[v for w in subset for v in w['variants']]+list(dict.fromkeys(full_score_label(w,conductor=True) for w in subset if w['fullScores'])))]),script='/scores/filters.js')
     import orchestra_showcase
     import orchestra_contributions
     contributions = orchestra_contributions.publication_records(REPO)

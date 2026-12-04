@@ -13,7 +13,7 @@ def build_experience(api, works, opens, sources):
         records.append({
             'id': 'work:' + work['slug'], 'slug': work['slug'], 'kind': '已发布简谱',
             'title': work['title'], 'url': api.get_details(work), 'composer': work['composer'] or '署名待补录',
-            'ensemble': work['ensemble'], 'format': '简谱分谱' + ('、独立简谱总谱' if work['fullScores'] else ''),
+            'ensemble': work['ensemble'], 'format': '简谱分谱' + ('、独立'+api.full_score_label(work) if work['fullScores'] else ''),
             'version': work['version'], 'partCount': work['partCount'],
             'instruments': list(dict.fromkeys(n for line in work['roster'] for n in line['instruments'])),
             'movements': work.get('movements', []), 'summary': work['summary'],
