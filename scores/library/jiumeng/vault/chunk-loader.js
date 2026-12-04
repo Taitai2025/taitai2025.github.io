@@ -4,7 +4,7 @@
   'use strict';
   const PARENT_ORIGIN = 'https://taitai2025.github.io';
   const MAX_CIPHER_BYTES = 8 * 1024 * 1024 + 16;
-  const RELEASE_URL = /^https:\/\/github\.com\/Taitai2025\/taitai2025\.github\.io\/releases\/download\/jiumeng-vault-20261202-0[1-4]\/([^/?#]+)$/;
+  const RELEASE_URL = /^https:\/\/github\.com\/Taitai2025\/taitai2025\.github\.io\/releases\/download\/jiumeng-vault-2026120[24]-0[1-4]\/([^/?#]+)$/;
   const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
   let request = null;
   let script = null;

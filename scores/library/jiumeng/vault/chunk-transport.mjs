@@ -3,10 +3,10 @@
 export const FORMAT = 'jiumeng-vault-v1';
 export const CHUNK_SIZE = 8 * 1024 * 1024;
 export const VAULT_ORIGIN = 'https://taitai2025.github.io';
-export const LOADER_URL = VAULT_ORIGIN + '/scores/library/jiumeng/vault/chunk-loader.html';
+export const LOADER_URL = VAULT_ORIGIN + '/scores/library/jiumeng/vault/chunk-loader.html?v=9767e204264e';
 export const TRANSPORT_TIMEOUT_MS = 90_000;
 const MAX_ACTIVE = 2;
-const RELEASE_URL = /^https:\/\/github\.com\/Taitai2025\/taitai2025\.github\.io\/releases\/download\/jiumeng-vault-20261202-0[1-4]\/([^/?#]+)$/;
+const RELEASE_URL = /^https:\/\/github\.com\/Taitai2025\/taitai2025\.github\.io\/releases\/download\/jiumeng-vault-2026120[24]-0[1-4]\/([^/?#]+)$/;
 let active = 0;
 const waiting = [];
 

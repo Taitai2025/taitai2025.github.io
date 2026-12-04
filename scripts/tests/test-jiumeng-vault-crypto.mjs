@@ -400,6 +400,25 @@ test('loader validates its parent and exact Release URL before creating a classi
   assert.equal(script.referrerPolicy, 'no-referrer');
 });
 
+test('only the eight approved Release tags pass both readers and the frame policy', async () => {
+  const html = await readFile(new URL('../../scores/library/jiumeng/vault/chunk-loader.html', import.meta.url), 'utf8');
+  const allowed = ['20261202', '20261204'].flatMap(day => [1, 2, 3, 4].map(index => `jiumeng-vault-${day}-0${index}`));
+  const policy = [...html.matchAll(/https:\/\/github\.com\/Taitai2025\/taitai2025\.github\.io\/releases\/download\/([^/]+)\//g)].map(match => match[1]);
+  assert.deepEqual(policy, allowed);
+  for (const tag of [...allowed, 'jiumeng-vault-20261203-01', 'jiumeng-vault-20261204-05', 'jiumeng-anything-01']) {
+    const harness = loaderHarness();
+    const url = harness.packet.url.replace('jiumeng-vault-20261202-01', tag);
+    harness.send({...harness.packet, url});
+    if (allowed.includes(tag)) {
+      assert.equal(validateChunkUrl(url, harness.packet.fileId, 0), url);
+      assert.equal(harness.scripts[0].src, url);
+    } else {
+      assert.throws(() => validateChunkUrl(url, harness.packet.fileId, 0), {name: 'VaultFormatError'});
+      assert.equal(harness.scripts.length, 0);
+    }
+  }
+});
+
 test('loader returns only a canonical, exactly-sized ciphertext to the exact HTTPS parent', () => {
   const harness = loaderHarness(); harness.send();
   harness.window.__jiumengChunk(harness.packet.fileId, 0, Buffer.from(small.ciphertext[0]).toString('base64'));
@@ -439,6 +458,6 @@ test('loader rejects altered callback identity, noncanonical padding, truncated 
 test('loader document blocks network APIs, embeds, forms and inline handlers and has no inline executable code', async () => {
   const html = await readFile(new URL('../../scores/library/jiumeng/vault/chunk-loader.html', import.meta.url), 'utf8');
   for (const policy of ["default-src 'none'", "connect-src 'none'", "form-action 'none'", "frame-src 'none'", "script-src-attr 'none'", "worker-src 'none'"]) assert.ok(html.includes(policy));
-  assert.match(html, /<script src="\.\/chunk-loader\.js" defer><\/script>/);
+  assert.match(html, /<script src="\.\/chunk-loader\.js\?v=[0-9a-f]{12}" defer><\/script>/);
   assert.equal(/srcdoc|allow-same-origin|unsafe-inline|unsafe-eval/.test(html), false);
 });

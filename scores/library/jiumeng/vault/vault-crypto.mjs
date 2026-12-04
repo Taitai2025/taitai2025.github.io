@@ -1,7 +1,7 @@
 import {
   FORMAT, CHUNK_SIZE, VaultFormatError, abortError, isRecord,
   loadEncryptedChunk, validateTransportDescriptor,
-} from './chunk-transport.mjs';
+} from './chunk-transport.mjs?v=cebf722e4210';
 
 export {FORMAT, CHUNK_SIZE, VaultFormatError};
 export const PASSWORD_ITERATIONS = 600_000;

@@ -234,7 +234,7 @@ export async function initVaultApp({document = globalThis.document, window = glo
     if (dependencies) api = dependencies;
     else {
       const [crypto, catalogue, preview, download] = await Promise.all([
-        import('./vault-crypto.mjs'), import('./catalog.js'), import('./preview.mjs'), import('./download.mjs'),
+        import('./vault-crypto.mjs?v=1c44cb302032'), import('./catalog.js'), import('./preview.mjs'), import('./download.mjs'),
       ]);
       api = {...crypto, ...catalogue, ...preview, ...download};
     }
