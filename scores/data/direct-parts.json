@@ -9833,6 +9833,128 @@
       "sha256": "03dbe81f07331aa5e68808cac61256e553a58b8df20348720fd61ada2de999a6"
     }
   },
+  "dunhuang": {
+    "01_笛子_固定调_不带主旋律.pdf": {
+      "bytes": 189335,
+      "pages": 2,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0001.pdf",
+      "sha256": "7b143540b92843533272f28ffd46b31963f8f4c9a70c896b47dc3845171840f9"
+    },
+    "01_笛子_固定调_带主旋律.pdf": {
+      "bytes": 277659,
+      "pages": 6,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0011.pdf",
+      "sha256": "3bef88b4eb0b7ee7befb1fd1aa737111626141ee98a9e5cb745195ed82e2c830"
+    },
+    "01_笛子_首调_不带主旋律.pdf": {
+      "bytes": 189595,
+      "pages": 2,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0006.pdf",
+      "sha256": "49924b7445452434076059d104f749025ece9bbda14797bbdc5e42e9c40343d0"
+    },
+    "01_笛子_首调_带主旋律.pdf": {
+      "bytes": 273573,
+      "pages": 6,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0016.pdf",
+      "sha256": "7ed156e01b66b7e28231a47faa1b0ac841d160252e1d501cdc4e905b63d53ca2"
+    },
+    "02_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 350312,
+      "pages": 8,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0002.pdf",
+      "sha256": "bf39b1a2a4b44b37e6ba5baa7ae0a7e258f07ac3e52077bc85c2560ec3687ae5"
+    },
+    "02_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 439465,
+      "pages": 12,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0012.pdf",
+      "sha256": "af1ed935d23973ddf44a9ee9670b6d6b7ee6aeb45f384098dce614d74a56e3de"
+    },
+    "02_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 344086,
+      "pages": 7,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0007.pdf",
+      "sha256": "8e230cf6ccc213f1e4fc131dd91006a84a85c76dd47209d8d1519a9678ae4d65"
+    },
+    "02_琵琶_首调_带主旋律.pdf": {
+      "bytes": 429170,
+      "pages": 11,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0017.pdf",
+      "sha256": "c72e331e263bc7959970d1ff12badb9cc03239dc81af7bf4ef6e6cc6c4ed37e6"
+    },
+    "03_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 214567,
+      "pages": 3,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0003.pdf",
+      "sha256": "414a5675f96333a4902a4e780dc68e2e95306db21210d8b9f2b3537798d7ca5f"
+    },
+    "03_二胡_固定调_带主旋律.pdf": {
+      "bytes": 302593,
+      "pages": 7,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0013.pdf",
+      "sha256": "cc31a8e3c79ed5e6ed903eaa062e7c3121a524057fd9157447bbfe9694a584df"
+    },
+    "03_二胡_首调_不带主旋律.pdf": {
+      "bytes": 214069,
+      "pages": 3,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0008.pdf",
+      "sha256": "1293cb84cb184c50adf42edca0e65c4759ce41edffdae3f1fe7c6d1a1f5a9d90"
+    },
+    "03_二胡_首调_带主旋律.pdf": {
+      "bytes": 298543,
+      "pages": 7,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0018.pdf",
+      "sha256": "0190b4427e4123c971eb215c424b7aebc1bd688da15b7abab683c426f335e704"
+    },
+    "04_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 310439,
+      "pages": 6,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0004.pdf",
+      "sha256": "89f402d5f0f8194116e86f036ac1cb8e1b79441c487683dc55569a8c635d4ffe"
+    },
+    "04_中阮_固定调_带主旋律.pdf": {
+      "bytes": 421605,
+      "pages": 10,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0014.pdf",
+      "sha256": "cf009ecf43893ab97c7b951a858c257395a1e6bd6957d8d8f43d5de662f0259f"
+    },
+    "04_中阮_首调_不带主旋律.pdf": {
+      "bytes": 306671,
+      "pages": 6,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0009.pdf",
+      "sha256": "cffbfdc9ff824fd43e0ce6dd78841af9aeb45abb9161bb91a6e790c5bb6fd371"
+    },
+    "04_中阮_首调_带主旋律.pdf": {
+      "bytes": 411869,
+      "pages": 9,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0019.pdf",
+      "sha256": "6140b008d2d2f641688b2061f740e83663273ea5db8b8dcb05960548a2cea35a"
+    },
+    "05_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 275033,
+      "pages": 7,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0005.pdf",
+      "sha256": "b4a9378bd6526a539056c22d9c94ed48a2538a00630f4c5be8b82f1f1beee3e3"
+    },
+    "05_古筝_固定调_带主旋律.pdf": {
+      "bytes": 365806,
+      "pages": 11,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0015.pdf",
+      "sha256": "fb4fede459b90525de0f400f21d7ea808cf7556f7cf5f9219bfd79873cd2fbbf"
+    },
+    "05_古筝_首调_不带主旋律.pdf": {
+      "bytes": 268892,
+      "pages": 6,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0010.pdf",
+      "sha256": "14115547c87fcaeedf23bdae77d225f71ceac838bf862514f5c91d49c177e5b1"
+    },
+    "05_古筝_首调_带主旋律.pdf": {
+      "bytes": 354599,
+      "pages": 10,
+      "path": "parts/dunhuang/minyue-jianpu-gb2025-dunhuang-20261204-v1-67ad00a2a18d3132/0020.pdf",
+      "sha256": "1ea62a2cb229d69e39d557f12994c7f4e1e961adc9666d2895104a4c42944812"
+    }
+  },
   "feitian": {
     "001_全曲｜01_口笛（兼梆笛）_固定调_带主旋律.pdf": {
       "bytes": 309961,
