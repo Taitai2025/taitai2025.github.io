@@ -1,0 +1,287 @@
+name: Temporary verified Celebration Overture catalogue
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: temporary-qingdian-catalogue
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: github.repository == 'Taitai2025/taitai2025.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install existing validation dependencies
+        run: |
+          python -m pip install PyMuPDF==1.26.6 pypdf==6.21.4
+          npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+      - name: Verify pinned draft assets and static delta, run existing gates, and commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          """Inline body for the one-use, owner-dispatched catalogue workflow.
+
+          PINNED is inserted as a literal by make_temporary_workflow.py. No code is loaded
+          from the release attachment. Only locally reviewed static files are accepted.
+          This body must not be run locally against an ordinary working directory.
+          """
+          from __future__ import annotations
+          PINNED = {'repository': 'Taitai2025/taitai2025.github.io', 'slug': 'qingdian-xuqu', 'tag': 'minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1', 'workflow_path': '.github/workflows/temporary-qingdian-catalogue.yml', 'baseline_commit': 'ddf049f8f2bc25713ad08486c41f174d5129a927', 'delta_name': 'qingdian-xuqu-site-delta.zip', 'archive_sha256': '740300a1eb04f01b96ce98d7b5c2d5f3e98098fbca45e36c1859abf0cd0805dc', 'manifest_sha256': 'abda66676d73a604a9e82d69cda29c9e1c4d3263d77dc0e5190091b5d23016e3', 'allowed_paths': ['scores/catalog.js', 'scores/collection-index.json', 'scores/data.json', 'scores/data/works.json', 'scores/index.html', 'scores/instruments/index.html', 'scores/legacy-links.js', 'scores/library/index.html', 'scores/parts-index.js', 'scores/search/index.html', 'scores/sitemap.xml', 'scores/tools/rosters.json', 'scores/work/qingdian-xuqu/index.html', 'sitemap.xml']}
+          import hashlib
+          import importlib.util
+          import json
+          import os
+          from pathlib import Path, PurePosixPath
+          import re
+          import stat
+          import subprocess
+          import sys
+          import tempfile
+          from zipfile import ZipFile
+
+          sys.dont_write_bytecode = True
+
+
+          def require(ok, message):
+              if not ok:
+                  raise ValueError(message)
+
+
+          def sha(data):
+              return hashlib.sha256(data).hexdigest()
+
+
+          def unique(pairs):
+              out = {}
+              for key, value in pairs:
+                  require(key not in out, "Duplicate JSON key")
+                  out[key] = value
+              return out
+
+
+          def parse(data):
+              return json.loads(data, object_pairs_hook=unique)
+
+
+          def cmd(*args, binary=False, env=None, quiet=True):
+              p = subprocess.run(args, capture_output=True, env=env)
+              if not quiet:
+                  print(p.stdout.decode("utf-8", "replace"))
+                  print(p.stderr.decode("utf-8", "replace"), file=sys.stderr)
+              require(p.returncode == 0, "Command failed: " + args[0] + " (exit " + str(p.returncode) + ")")
+              return p.stdout if binary else p.stdout.decode("utf-8").strip()
+
+
+          def module(name, path):
+              spec = importlib.util.spec_from_file_location(name, path)
+              result = importlib.util.module_from_spec(spec)
+              spec.loader.exec_module(result)
+              return result
+
+
+          def safe_name(name):
+              p = PurePosixPath(name)
+              return (isinstance(name, str) and not p.is_absolute() and "\\" not in name
+                      and all(x not in ("", ".", "..") for x in name.split("/"))
+                      and not any(ord(c) < 32 for c in name))
+
+
+          def read_window(data, variable):
+              text = data.decode("utf-8")
+              prefix = "window." + variable + " = "
+              require(text.startswith(prefix) and text.rstrip().endswith(";"), "Not a data-only catalogue")
+              return parse(text[len(prefix):].strip().removesuffix(";"))
+
+
+          def capture_tree(expected_files, workflow_path):
+              with tempfile.TemporaryDirectory(dir=os.environ["RUNNER_TEMP"]) as temp:
+                  env = {**os.environ, "GIT_INDEX_FILE": str(Path(temp) / "index")}
+                  cmd("git", "read-tree", "HEAD", env=env)
+                  cmd("git", "add", "--", *expected_files, env=env)
+                  cmd("git", "update-index", "--force-remove", "--", workflow_path, env=env)
+                  return cmd("git", "write-tree", env=env)
+
+
+          def main():
+              cfg = PINNED
+              require(os.environ.get("GITHUB_REPOSITORY") == cfg["repository"], "Wrong repository")
+              require(os.environ.get("GITHUB_REF") == "refs/heads/main" and os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch", "Owner manual dispatch on main required")
+              head = cmd("git", "rev-parse", "HEAD")
+              require(head == os.environ.get("GITHUB_SHA"), "Checkout SHA differs from dispatch SHA")
+              remote_url = cmd("git", "remote", "get-url", "origin")
+              require(remote_url in {"https://github.com/" + cfg["repository"], "https://github.com/" + cfg["repository"] + ".git"}, "Unexpected remote URL")
+              parents = cmd("git", "rev-list", "--parents", "-n", "1", head).split()
+              require(parents == [head, cfg["baseline_commit"]], "Main moved, or bootstrap is not a single direct child of the reviewed baseline")
+              require(cmd("git", "diff", "--name-only", cfg["baseline_commit"], head).splitlines() == [cfg["workflow_path"]], "Bootstrap commit contains unrelated changes")
+              require(not cmd("git", "status", "--porcelain"), "Checkout must start clean")
+
+              # Read the same-repository draft only. Neither release publication nor token
+              # settings are changed by this workflow.
+              release = parse(cmd("gh", "api", f"repos/{cfg['repository']}/releases/tags/{cfg['tag']}"))
+              require(release.get("draft") is True and release.get("tag_name") == cfg["tag"], "Expected the reviewed draft release")
+              expected_asset_names = {cfg["delta_name"], cfg["slug"] + "-combined.pdf", cfg["slug"] + "-parts-01.zip"}
+              actual_assets = release.get("assets", [])
+              require(len(actual_assets) == 3 and {x["name"] for x in actual_assets} == expected_asset_names, "Draft must contain only the two protected assets and the temporary static delta")
+              require(all(type(x.get("size")) is int and 0 < x["size"] <= (32 if x["name"] == cfg["delta_name"] else 250) * 1024 * 1024 for x in actual_assets), "Draft attachment exceeds its existing size budget")
+              require(sum(x["size"] for x in actual_assets if x["name"] != cfg["delta_name"]) < 450 * 1024 * 1024, "Protected draft assets exceed the existing transfer budget")
+              temp_root = Path(tempfile.mkdtemp(prefix="qingdian-static-", dir=os.environ["RUNNER_TEMP"]))
+              for name in sorted(expected_asset_names):
+                  cmd("gh", "release", "download", cfg["tag"], "--repo", cfg["repository"], "--pattern", name, "--dir", str(temp_root))
+              archive = temp_root / cfg["delta_name"]
+              require(archive.stat().st_size <= 32 * 1024 * 1024, "Static delta is oversized")
+              require(sha(archive.read_bytes()) == cfg["archive_sha256"], "Static delta SHA-256 differs")
+              with ZipFile(archive) as z:
+                  infos = z.infolist()
+                  names = [i.filename for i in infos]
+                  require(len(names) == len(set(names)) <= 512, "Duplicate or excessive archive entries")
+                  require(sum(i.file_size for i in infos) <= 64 * 1024 * 1024, "Expanded delta is oversized")
+                  for i in infos:
+                      require(safe_name(i.filename) and not i.is_dir() and not (i.flag_bits & 1), "Unsafe archive member")
+                      require(not stat.S_ISLNK(i.external_attr >> 16), "Archive symlink is forbidden")
+                  raw_manifest = z.read("manifest.json")
+                  require(sha(raw_manifest) == cfg["manifest_sha256"], "Manifest SHA-256 differs")
+                  manifest = parse(raw_manifest)
+                  require(manifest.get("format") == 1 and manifest.get("status") == "prepared", "Unexpected existing-gate manifest")
+                  require(manifest.get("baselineCommit") == cfg["baseline_commit"] and manifest.get("sourceHead") == cfg["baseline_commit"], "Manifest baseline differs")
+                  require(manifest.get("realIndexModified") is False and manifest.get("patchReplayVerified") is True, "Existing local release checks were not completed")
+                  require(manifest.get("deployment", {}).get("verified") is False, "Prepared delta cannot assert deployment")
+                  require(sha(z.read("release.patch")) == manifest.get("patchSha256"), "Existing replay-checked patch identity differs")
+                  rows = manifest["files"]
+                  paths = [row["path"] for row in rows]
+                  require(paths == cfg["allowed_paths"] and len(paths) == len(set(paths)), "Exact reviewed path list differs")
+                  require(set(names) == {"manifest.json", "asset-manifest.json", "release.patch", "SHA256SUMS", "README_RELEASE.md", *["upload/" + p for p in paths]}, "Unexpected archive content")
+                  gate = module("existing_release_gate", Path("scripts/prepare-score-release.py"))
+                  payloads = {}
+                  for row in rows:
+                      name = row["path"]
+                      require(safe_name(name) and gate.allowed(name), "Existing release allowlist rejected a path")
+                      require((name.startswith("scores/") and Path(name).suffix in {".html", ".json", ".xml"})
+                              or name in {"scores/catalog.js", "scores/parts-index.js", "scores/legacy-links.js", "sitemap.xml"}, "Delta may contain static catalogue data only")
+                      require(row["change"] in {"A", "M"} and row["mode"] == "100644", "No deletions or executable files are accepted")
+                      data = z.read("upload/" + name)
+                      require(len(data) == row["bytes"] and sha(data) == row["sha256"], "Static file identity differs: " + name)
+                      payloads[name] = data
+                  asset_manifest = parse(z.read("asset-manifest.json"))
+
+              require(asset_manifest.get("format") == 1 and asset_manifest.get("repository") == cfg["repository"] and asset_manifest.get("slug") == cfg["slug"] and asset_manifest.get("tag") == cfg["tag"], "Asset manifest destination differs")
+              require(not asset_manifest.get("test_fixture"), "Local fixtures cannot be published")
+              require(asset_manifest.get("baseline_commit") == cfg["baseline_commit"] and asset_manifest.get("part_count") == 84, "Asset manifest baseline or count differs")
+              require(all(type(asset_manifest.get(key)) is int and asset_manifest[key] == 0 for key in ("independent_content_required_changes", "independent_layout_required_changes")), "Independent reviews remain open")
+              hashes = asset_manifest.get("acceptance_sha256", {})
+              require(set(hashes) == {"freeze", "content", "layout", "source_model_full_program_audit", "pdf_protection_review"}
+                      and all(re.fullmatch(r"[0-9a-f]{64}", value) for value in hashes.values()), "Accepted review identities are incomplete")
+              require(hashes["content"] != hashes["layout"], "Content and layout evidence must be independent")
+
+              # Only one new catalogue entry is permitted; all older versions and links
+              # must be identical to the pinned base. Do not alter gates or public schemas.
+              works = parse(payloads["scores/data/works.json"])
+              old_works = parse(cmd("git", "show", cfg["baseline_commit"] + ":scores/data/works.json", binary=True))
+              require(works[1:] == old_works and works[0]["slug"] == cfg["slug"], "Existing work data changed")
+              catalog = read_window(payloads["scores/catalog.js"], "SCORE_CATALOG")
+              old_catalog = read_window(cmd("git", "show", cfg["baseline_commit"] + ":scores/catalog.js", binary=True), "SCORE_CATALOG")
+              require(catalog[1:] == old_catalog and catalog[0]["slug"] == cfg["slug"], "Existing download catalogue changed")
+              legacy = payloads["scores/legacy-links.js"].decode("utf-8").splitlines(keepends=True)
+              old_legacy = cmd("git", "show", cfg["baseline_commit"] + ":scores/legacy-links.js", binary=True).decode("utf-8").splitlines(keepends=True)
+              prefix = "const scoreSlugs = "
+              require(legacy[1:] == old_legacy[1:] and legacy[0].startswith(prefix) and old_legacy[0].startswith(prefix), "Legacy redirect executable logic changed")
+              require(parse(legacy[0][len(prefix):].strip().removesuffix(";")) == [cfg["slug"], *parse(old_legacy[0][len(prefix):].strip().removesuffix(";"))], "Legacy slug list changed beyond the new work")
+              indices = read_window(payloads["scores/parts-index.js"], "SCORE_PARTS")
+              old_indices = read_window(cmd("git", "show", cfg["baseline_commit"] + ":scores/parts-index.js", binary=True), "SCORE_PARTS")
+              require({key: val for key, val in indices.items() if key != cfg["slug"]} == old_indices and cfg["slug"] not in old_indices, "Existing part index changed")
+              part_rows = asset_manifest["parts"]
+              require(len(part_rows) == 84 and indices[cfg["slug"]] == [{"filename": x["filename"], "pages": x["pages"]} for x in part_rows], "Protected ZIP index differs from static catalogue")
+              assets = asset_manifest["assets"]
+              require(len(assets) == 2 and {a["name"] for a in assets} == expected_asset_names - {cfg["delta_name"]}, "Unexpected protected asset names")
+              pdf_gate = module("existing_pdf_gate", Path("scripts/publish-score-transfer.py"))
+              for asset in assets:
+                  path = temp_root / asset["name"]
+                  require(path.stat().st_size == asset["bytes"] and sha(path.read_bytes()) == asset["sha256"], "Uploaded protected asset differs")
+                  group = "combined" if asset["name"].endswith(".pdf") else "parts"
+                  entry = works[0][group]
+                  require(len(entry) == 1 and entry[0]["sha256"] == asset["sha256"] and entry[0]["bytes"] == asset["bytes"], "Website asset identity differs")
+                  require(entry[0]["url"] == f"https://github.com/{cfg['repository']}/releases/download/{cfg['tag']}/{asset['name']}", "Website asset URL differs")
+                  if group == "combined":
+                      pdf_gate.pdf_check(path.read_bytes(), asset["pages"], asset["name"])
+                      require(entry[0]["pages"] == asset["pages"], "Combined page count differs")
+                  else:
+                      require(entry[0]["count"] == 84, "Public part count differs")
+                      lookup = {x["filename"]: x for x in part_rows}
+                      require(len(lookup) == 84, "Duplicate protected part name")
+                      with ZipFile(path) as z:
+                          require(len(z.infolist()) == 84 and set(z.namelist()) == set(lookup), "Protected ZIP members differ")
+                          require(sum(i.file_size for i in z.infolist()) <= 400 * 1024 * 1024, "Protected ZIP exceeds existing budget")
+                          for i in z.infolist():
+                              require("/" not in i.filename and "\\" not in i.filename and i.filename.endswith(".pdf"), "Unsafe protected ZIP member")
+                              row = lookup[i.filename]
+                              data = z.read(i)
+                              require(len(data) == row["bytes"] and sha(data) == row["sha256"], "Protected PDF identity differs")
+                              pdf_gate.pdf_check(data, row["pages"], i.filename)
+
+              root = Path.cwd().resolve()
+              for name, data in payloads.items():
+                  target = root / name
+                  require(target.resolve().is_relative_to(root) and not any(p.is_symlink() for p in [target, *target.parents]), "Destination symlink or escape")
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(data)
+                  target.chmod(0o644)
+              require(capture_tree(paths, cfg["workflow_path"]) == manifest["snapshotTree"], "Applied tree differs from locally reviewed tree")
+
+              # The same existing build and check commands are retained. No package script,
+              # validator, source generator, or allowlist is supplied by the attachment.
+              cmd("npm", "run", "build:scores", quiet=False)
+              cmd("npm", "run", "check:scores", quiet=False)
+              for path in sorted(Path("scores").rglob("*")):
+                  if path.suffix in {".js", ".mjs"}:
+                      cmd("node", "--check", str(path))
+              cmd("npm", "run", "check:scores:orchestras", quiet=False)
+              cmd("npm", "run", "check:scores:community", quiet=False)
+              cmd("python3", "scripts/test-performance-calendar.py", quiet=False)
+              cmd("python3", "scripts/test-orchestra-contributions.py", quiet=False)
+              for row in rows:
+                  data = Path(row["path"]).read_bytes()
+                  require(len(data) == row["bytes"] and sha(data) == row["sha256"], "Build does not reproduce reviewed static bytes")
+              require(capture_tree(paths, cfg["workflow_path"]) == manifest["snapshotTree"], "Post-check tree differs")
+              changed = set(cmd("git", "diff", "--name-only", "--no-renames").splitlines())
+              changed.update(cmd("git", "ls-files", "--others", "--exclude-standard").splitlines())
+              require(changed == set(paths), "Checks changed files outside the exact reviewed delta")
+              require(cmd("git", "remote", "get-url", "origin") == remote_url, "Remote URL changed during checks")
+              require(cmd("git", "ls-remote", "origin", "refs/heads/main").split()[0] == head, "Remote main moved; regenerate on the new baseline")
+              cmd("git", "config", "user.name", "github-actions[bot]")
+              cmd("git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+              cmd("git", "add", "--", *paths)
+              require(set(cmd("git", "diff", "--cached", "--name-only").splitlines()) == set(paths), "Unexpected staged paths")
+              cmd("git", "commit", "-m", "Publish Celebration Overture numbered-notation catalogue")
+              # Existing GITHUB_TOKEN authority only. No force push, PAT, permission
+              # changes, branch-rule bypass, or token persistence in the checkout.
+              cmd("git", "-c", "credential.helper=", "-c", "credential.helper=!gh auth git-credential", "push", "origin", "HEAD:refs/heads/main")
+              published_commit = cmd("git", "rev-parse", "HEAD")
+              summary = ("## Catalogue commit prepared\n\nCommit: `" + published_commit + "`\n\n"
+                         "The two protected draft assets matched their locally accepted SHA-256 values. "
+                         "Static data, build reproducibility, and the existing checks passed. "
+                         "This workflow has not published the draft release or verified a Pages deployment.\n\n"
+                         "The owner must remove the temporary delta attachment, publish the two protected assets, "
+                         "then delete this temporary workflow through the normal GitHub UI commit and inspect Pages.\n")
+              Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text(summary)
+              print(json.dumps({"status": "catalogue_committed_pages_not_verified", "commit": published_commit, "files": len(paths)}))
+
+
+          if __name__ == "__main__":
+              main()
+          PY
