@@ -84,7 +84,7 @@ def window_json(path):
 
 def observed_label(filename):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
-    stem = re.sub(r"^(?:\d+_)+", "", stem)
+    stem = re.sub(r"^(?:P?\d+_)+", "", stem)
     stem = re.split(r"_(?:固定调|首调|五线谱|节奏谱|打击乐谱)", stem, maxsplit=1)[0]
     return re.sub(r"_整曲$", "", stem).strip()
 
