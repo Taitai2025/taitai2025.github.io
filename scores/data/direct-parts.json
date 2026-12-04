@@ -34485,6 +34485,512 @@
       "sha256": "40d4c77a91be2ffb94c0d7f118a39b42ef30c79c5a14c678701293e7908eafd6"
     }
   },
+  "qingdian-xuqu": {
+    "01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 219209,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0043.pdf",
+      "sha256": "00c0b13172cc48473a98d84af04a9eddbef6c38f701e9a3ad6f38192aaf23702"
+    },
+    "01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 337649,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0001.pdf",
+      "sha256": "2aa093e2614a53f1713b92225ea45415c88e2c041a3b1263015439485c624efd"
+    },
+    "01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 195027,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0064.pdf",
+      "sha256": "1c7ffbe7ebe6bda1521f839899333f3644c9c58eb1c9c29fbecd610fdd19c403"
+    },
+    "01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 322306,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0022.pdf",
+      "sha256": "274cef096ad963316e7bc3e07c85e2835688a86245ad706fdb4daa1962ab3bb6"
+    },
+    "02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 225428,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0044.pdf",
+      "sha256": "ed3d2ebd257c6b570bc5d658bb9be7d4773f8e5b76738f8f4c4652dc2451e1a6"
+    },
+    "02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 342940,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0002.pdf",
+      "sha256": "682082cc391caa1297a185a2727b4ac588295560aadaf9c45e11b7cddf6d021f"
+    },
+    "02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 219758,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0065.pdf",
+      "sha256": "bd3ed3e43a08eb0ea4ed0a875b244000ea9ec0ddba18ae011469b156f8a77d03"
+    },
+    "02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 325842,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0023.pdf",
+      "sha256": "82abe1073f7051e6aa2de1a822cab7a9277aef933228435a954722e86f159851"
+    },
+    "03_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 239323,
+      "pages": 4,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0045.pdf",
+      "sha256": "e0b6265ef67cf9f3a2b7aae4d8bbe09bccebacb5116337d6cb2ca12c863c4b89"
+    },
+    "03_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 357795,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0003.pdf",
+      "sha256": "18da38288183a972101653d7d4b4767939f0ee0b91326c3ffe49debe94ecf247"
+    },
+    "03_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 233297,
+      "pages": 4,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0066.pdf",
+      "sha256": "647c3f3b56b29c6892413365af7cd607a73d228198e1b3eca5f3bd9a2fb828cd"
+    },
+    "03_高音笙_首调_带主旋律.pdf": {
+      "bytes": 339657,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0024.pdf",
+      "sha256": "369755f059e7bec4cbf9a25b2001e712592342037cb58d19bef20534dcb68001"
+    },
+    "04_高音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 217301,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0046.pdf",
+      "sha256": "598151db1d3056a7665d0099460a71d8c736cfc2d9a0e145126834383f1b5475"
+    },
+    "04_高音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 337078,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0004.pdf",
+      "sha256": "00a376f0947440a0027580be29ea7601f9c5082930656e736641faec168363f4"
+    },
+    "04_高音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 194163,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0067.pdf",
+      "sha256": "d6f6ece7db8b2293dd2c1d9ee2719cd56563afeed28c4861ae71022f454d6b41"
+    },
+    "04_高音唢呐_首调_带主旋律.pdf": {
+      "bytes": 322935,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0025.pdf",
+      "sha256": "7b73d6fe12931484ec3415777901e206eec85bf3f929ea9bb4ccd531f941862b"
+    },
+    "05_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 204420,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0047.pdf",
+      "sha256": "8d27c7e0924a6524a833c155f6d76565424c44604e4657be844bf5f652b15853"
+    },
+    "05_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 322849,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0005.pdf",
+      "sha256": "7dc0e18d73ce00b9a3c5a99a054518069258aa47f35ccc35969d5104db79fb4f"
+    },
+    "05_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 203169,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0068.pdf",
+      "sha256": "560d2e81d92821bfe768a9469033036c837406249e76f4553b0d1f4991bb2826"
+    },
+    "05_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 309703,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0026.pdf",
+      "sha256": "2b54fb2a38873038b667fe689f38a9912dbf9971148758d82e4ee8c656a1f3d5"
+    },
+    "06_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 268573,
+      "pages": 4,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0048.pdf",
+      "sha256": "0fc7bdc8034fb16382d9f2cabe3c911a82ed2e753ce82b624579ca6a5970566d"
+    },
+    "06_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 384149,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0006.pdf",
+      "sha256": "08bda28340b200a192399c5062d522c03307805cc9b8bc9ef21fdac52c6a922c"
+    },
+    "06_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 267223,
+      "pages": 4,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0069.pdf",
+      "sha256": "44d69202524a12d906f9166b53d9715c4c548b20873ead79effedbb12ca0fc10"
+    },
+    "06_扬琴_首调_带主旋律.pdf": {
+      "bytes": 371979,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0027.pdf",
+      "sha256": "97efa2083b61952f6c1ddea59271f2f531e111bebed54567104b20bc19ea9e5f"
+    },
+    "07_柳琴（小阮）_固定调_不带主旋律.pdf": {
+      "bytes": 226781,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0049.pdf",
+      "sha256": "041d26f80883a4eb814c34400b242349d4f3ae1f7fc4a20281489505000882a8"
+    },
+    "07_柳琴（小阮）_固定调_带主旋律.pdf": {
+      "bytes": 345109,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0007.pdf",
+      "sha256": "830bd483b69e68c1d90cf66670d659bcf16d82e5c94a32ade59bb68f1e219cbf"
+    },
+    "07_柳琴（小阮）_首调_不带主旋律.pdf": {
+      "bytes": 220775,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0070.pdf",
+      "sha256": "357708ab73f862018562e5507a26f057479c1cc2e20851e2451f3a0d29ecbb6b"
+    },
+    "07_柳琴（小阮）_首调_带主旋律.pdf": {
+      "bytes": 327243,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0028.pdf",
+      "sha256": "2af2c7f27837ea25abc34baa743e2ee979be1f3ee368d7bfcd18e4c504f75956"
+    },
+    "08_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 231337,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0050.pdf",
+      "sha256": "5d1cafc950e094d8d345d92d12eddde2a4cea3b3291d0df87f58582d3c2b0af2"
+    },
+    "08_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 348966,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0008.pdf",
+      "sha256": "8d734a22313d7c7db496e92736d32300e9b1fcaf7dfd18170a7c66b13d29a57a"
+    },
+    "08_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 233299,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0071.pdf",
+      "sha256": "f69dd3db068547607f0751a771d35a145c417c487a157bcf0fb4483139d55712"
+    },
+    "08_琵琶_首调_带主旋律.pdf": {
+      "bytes": 339671,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0029.pdf",
+      "sha256": "60451c5d2b3dbedf1b33974d58bad35592309e920ce388166090398bb050e05a"
+    },
+    "09_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 223569,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0051.pdf",
+      "sha256": "38a4580ba8bcc0a2e3960e26d0af745b70b4709671a081eda6a45c88708488cf"
+    },
+    "09_中阮_固定调_带主旋律.pdf": {
+      "bytes": 340302,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0009.pdf",
+      "sha256": "c773038e68fd4a34b600fb3c5eff86853237fbaea9fe7e2868c97342d01f17b5"
+    },
+    "09_中阮_首调_不带主旋律.pdf": {
+      "bytes": 204878,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0072.pdf",
+      "sha256": "4b550f57a21103563daf3d31be3bd5b2f54e5701d8ce248c351be18cec936942"
+    },
+    "09_中阮_首调_带主旋律.pdf": {
+      "bytes": 331919,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0030.pdf",
+      "sha256": "ae425f900d529f7d61fa88772b60f22a7901b7200be020b5688e90bc0d294c36"
+    },
+    "10_大阮（三弦）_固定调_不带主旋律.pdf": {
+      "bytes": 245869,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0052.pdf",
+      "sha256": "ba69a352adac6c671e710e6d9c4d1626444ebee7d5ba18112d6d186999b12a6e"
+    },
+    "10_大阮（三弦）_固定调_带主旋律.pdf": {
+      "bytes": 362709,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0010.pdf",
+      "sha256": "7441ae679b39fabe75b572ab5c2e67918d2c212869f710bc29d93d5525324b33"
+    },
+    "10_大阮（三弦）_首调_不带主旋律.pdf": {
+      "bytes": 246439,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0073.pdf",
+      "sha256": "6db14d6e2478bc6016b22a53f5c411bca536a492107b40d7f5a516e7cd54d961"
+    },
+    "10_大阮（三弦）_首调_带主旋律.pdf": {
+      "bytes": 353467,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0031.pdf",
+      "sha256": "7bd6fffc22ee57b27af4e7667a7ce53e4674ad067ddfc4af8bad537f5b3c5fa6"
+    },
+    "11_筝_固定调_不带主旋律.pdf": {
+      "bytes": 227204,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0053.pdf",
+      "sha256": "b200301ccbfa6705298a0a929a991edbd96451028c99161a8b4d8dfcbf2cced7"
+    },
+    "11_筝_固定调_带主旋律.pdf": {
+      "bytes": 367020,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0011.pdf",
+      "sha256": "f2243eb4c11ad866021b73ecda68c817be8a0e4dd2e86877c77f0657e8c8bb91"
+    },
+    "11_筝_首调_不带主旋律.pdf": {
+      "bytes": 226718,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0074.pdf",
+      "sha256": "f2bb1db44593566ca3e55246c46eb02bab0ead489ec657ae05bbf8f5695db07d"
+    },
+    "11_筝_首调_带主旋律.pdf": {
+      "bytes": 356418,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0032.pdf",
+      "sha256": "0af2718753223721fb8f877b48cad46b6f1d76eb04ab31e5d57deae868f03a7f"
+    },
+    "12_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 211396,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0054.pdf",
+      "sha256": "5eeed6ee85ca5165a6fee32807a4437194ea34a223ac801aaf55b22ae544859f"
+    },
+    "12_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 351052,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0012.pdf",
+      "sha256": "1dcfce34c2a10e5079f88aec8f702903296b7431c9b8d367cd8bbe9e3f261b34"
+    },
+    "12_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 211859,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0075.pdf",
+      "sha256": "f767719bbca62a84df7d5cb1171851e05ae260a07cbb79a385ba557695d93101"
+    },
+    "12_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 339895,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0033.pdf",
+      "sha256": "36c84cd82cab4ba32fc1f7f88729c9762189fd5eb1f08cc1fecd8dbf49bcd1b4"
+    },
+    "13_铝板琴_固定调_不带主旋律.pdf": {
+      "bytes": 197337,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0055.pdf",
+      "sha256": "988347e0c6d95e52ebe3d8643b5e98a26df207102c2bc1329c715e6c9498b528"
+    },
+    "13_铝板琴_固定调_带主旋律.pdf": {
+      "bytes": 319836,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0013.pdf",
+      "sha256": "fdb60d0ce423c6cc4cd5382f768017b35189826403deff653f501b1cf9b8d4ee"
+    },
+    "13_铝板琴_首调_不带主旋律.pdf": {
+      "bytes": 172594,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0076.pdf",
+      "sha256": "3f66855edb68ad2e9930122848d91e9f5ddd452a792c44d54f4de6216b633f0f"
+    },
+    "13_铝板琴_首调_带主旋律.pdf": {
+      "bytes": 305281,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0034.pdf",
+      "sha256": "2d8829c60b2e0006624649991c0086048e24520b796f306d41e049628202cade"
+    },
+    "14_中国大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 165168,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0056.pdf",
+      "sha256": "fd5e200c31b26090fc54621495cdc0d9bd6e7b467d171ff1f6f82e0f1176b3bf"
+    },
+    "14_中国大鼓_固定调_带主旋律.pdf": {
+      "bytes": 309247,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0014.pdf",
+      "sha256": "d9dd0679fdfb6b830444ca8b7801f194e7467e0796c4a20ae377a360fd153206"
+    },
+    "14_中国大鼓_首调_不带主旋律.pdf": {
+      "bytes": 164455,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0077.pdf",
+      "sha256": "9a42590c4db83565b032bcc6c1617942c4f1b86b3386558dcd1a096f40f32d83"
+    },
+    "14_中国大鼓_首调_带主旋律.pdf": {
+      "bytes": 297210,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0035.pdf",
+      "sha256": "b2656cc2d2f98df0be06b77a2f84eb4c94a7ffb4d2ddf02f8b6e90661acd395b"
+    },
+    "15_中国小鼓_固定调_不带主旋律.pdf": {
+      "bytes": 165744,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0057.pdf",
+      "sha256": "03240d2ba26220ad2b644c0979bba53988548a56ddb233ac7fff4300fd02db76"
+    },
+    "15_中国小鼓_固定调_带主旋律.pdf": {
+      "bytes": 310399,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0015.pdf",
+      "sha256": "328c90b5dd1b836630ad51d69f8c161a1ee8a3b419549094c62253365b883a32"
+    },
+    "15_中国小鼓_首调_不带主旋律.pdf": {
+      "bytes": 164999,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0078.pdf",
+      "sha256": "01e4e854d8e3aad76689edf95c00a0f89ff8005abdd30571193cc559e9500b75"
+    },
+    "15_中国小鼓_首调_带主旋律.pdf": {
+      "bytes": 298714,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0036.pdf",
+      "sha256": "cb98b03da4c69284143c73e6826bcd2b23a6cd82ebf15da9c9bb7194563c81c2"
+    },
+    "16_大钹_固定调_不带主旋律.pdf": {
+      "bytes": 173040,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0058.pdf",
+      "sha256": "d64b6f8f31f1c439344bab190ff4ec03e74af9439e318a33a8dcad98e949b430"
+    },
+    "16_大钹_固定调_带主旋律.pdf": {
+      "bytes": 315295,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0016.pdf",
+      "sha256": "97aa3505c54e323be80c19c7c014c3d9f7a4c133be9a1458cbd91e5611cac979"
+    },
+    "16_大钹_首调_不带主旋律.pdf": {
+      "bytes": 172343,
+      "pages": 2,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0079.pdf",
+      "sha256": "171269ea0bf6a181ce866f21cc6ef6f85fa0a0a0a110f7b109dbf39832fd3f3a"
+    },
+    "16_大钹_首调_带主旋律.pdf": {
+      "bytes": 303061,
+      "pages": 6,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0037.pdf",
+      "sha256": "bb69cbc10c4962272cc09fa2d322a1ce60f183001a019a6a33fd46223a669775"
+    },
+    "17_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 254516,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0059.pdf",
+      "sha256": "b1b41f3e88fba7832cf03c869b551ac4852414cd0b4eb5b9f7b16889bbe0cc86"
+    },
+    "17_高胡_固定调_带主旋律.pdf": {
+      "bytes": 370433,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0017.pdf",
+      "sha256": "6e3b913ef3b43b9eacb231110b3da5a4617761e93aa4443a6c6d3b69400605ee"
+    },
+    "17_高胡_首调_不带主旋律.pdf": {
+      "bytes": 244702,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0080.pdf",
+      "sha256": "16f3a5ba29bfb1d64b379d039f84bdb62c5149475dff3d57ca03b134d5597473"
+    },
+    "17_高胡_首调_带主旋律.pdf": {
+      "bytes": 348418,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0038.pdf",
+      "sha256": "6999241e1d1f0d683fc6cb4c2d44e424420f0f41b3dbd311e2e4f5589b099f9c"
+    },
+    "18_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 255901,
+      "pages": 5,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0060.pdf",
+      "sha256": "7d6de77586a57f5e7be2bcb7602ea914e4c00e3fecf3c358efbe22d461f981ff"
+    },
+    "18_二胡_固定调_带主旋律.pdf": {
+      "bytes": 369269,
+      "pages": 9,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0018.pdf",
+      "sha256": "452c6b96f6817b57d8f70de5c39a4295922eeb071ec99b286bce75453d6b2ded"
+    },
+    "18_二胡_首调_不带主旋律.pdf": {
+      "bytes": 244642,
+      "pages": 4,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0081.pdf",
+      "sha256": "6ef814fd30261e5fe11d3513e9d9358868aa550afa16d9e9eb1354b1058aa4fc"
+    },
+    "18_二胡_首调_带主旋律.pdf": {
+      "bytes": 346806,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0039.pdf",
+      "sha256": "cb5c0b9042fca4fa5f7ad5035261a46b5db77f4972b40b5da7dd8f5fd7732885"
+    },
+    "19_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 242906,
+      "pages": 4,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0061.pdf",
+      "sha256": "30cbdc93a87ab04e225865bf7c9e5f4743f9dea0278fb6fef270f0fb8d2c19f6"
+    },
+    "19_中胡_固定调_带主旋律.pdf": {
+      "bytes": 360227,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0019.pdf",
+      "sha256": "73c499976595c494f9481bc752d67f99d3633c43bad1f8d38d794c0e06f6b1f9"
+    },
+    "19_中胡_首调_不带主旋律.pdf": {
+      "bytes": 252050,
+      "pages": 4,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0082.pdf",
+      "sha256": "cbc7f0083db72b26e8a0da87fed02b9a4289d5f55c7cc86363e142fdef304f60"
+    },
+    "19_中胡_首调_带主旋律.pdf": {
+      "bytes": 358857,
+      "pages": 8,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0040.pdf",
+      "sha256": "3f4008e2ba186b636dca494740b433a7e36e59fa633e37a4ab3f34ab5dfe4893"
+    },
+    "20_革胡（大提琴）_固定调_不带主旋律.pdf": {
+      "bytes": 253027,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0062.pdf",
+      "sha256": "27d93dee412f21db938a5cf37e534da876df1f70ed2977f104b2e4e75d555331"
+    },
+    "20_革胡（大提琴）_固定调_带主旋律.pdf": {
+      "bytes": 370342,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0020.pdf",
+      "sha256": "2454daf92b88aa9f33037edad917c0a1a6556022eb4d446314ca4b846820e317"
+    },
+    "20_革胡（大提琴）_首调_不带主旋律.pdf": {
+      "bytes": 255493,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0083.pdf",
+      "sha256": "379ffc3c02900740c2326bb0f4e2fbd170d83ea9ee184200445cdde4ff7b7494"
+    },
+    "20_革胡（大提琴）_首调_带主旋律.pdf": {
+      "bytes": 361948,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0041.pdf",
+      "sha256": "ba4df18babd04b1eb32f46de94f173b537655809f093ae43a743777944345ff9"
+    },
+    "21_低音革胡（低音大提琴）_固定调_不带主旋律.pdf": {
+      "bytes": 242146,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0063.pdf",
+      "sha256": "35ee1e36349aba609f65ec9e57900d3f07cc491f6a749db488441ab58306ec9d"
+    },
+    "21_低音革胡（低音大提琴）_固定调_带主旋律.pdf": {
+      "bytes": 360069,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0021.pdf",
+      "sha256": "d6191919b2d4417cf043709cacfb6bd57fbc8499c9df169490ba7f42c4bdc3c5"
+    },
+    "21_低音革胡（低音大提琴）_首调_不带主旋律.pdf": {
+      "bytes": 243084,
+      "pages": 3,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0084.pdf",
+      "sha256": "e24c515954aea1da668667620420d4bd903164f2ad4f72a969a57cce1a7eca3d"
+    },
+    "21_低音革胡（低音大提琴）_首调_带主旋律.pdf": {
+      "bytes": 350059,
+      "pages": 7,
+      "path": "parts/qingdian-xuqu/minyue-jianpu-gb2025-qingdian-xuqu-20261204-v1-c46cfefc1fb59de1/0042.pdf",
+      "sha256": "630deae137151247932aea5a2f092a2c17ef039d5d699c07261ba5e9bc498939"
+    }
+  },
   "qingqing-sinian": {
     "001_01_梆笛_固定调_带主旋律.pdf": {
       "bytes": 252129,
