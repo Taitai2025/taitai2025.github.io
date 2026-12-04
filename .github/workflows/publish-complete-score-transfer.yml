@@ -1,0 +1,54 @@
+name: Publish verified complete score edition
+
+on:
+  workflow_dispatch:
+    inputs:
+      data_commit:
+        description: 'Exact 40-character commit containing .score-transfer/manifest.json and data-only chunks'
+        type: string
+        required: true
+
+permissions: {}
+
+concurrency:
+  group: publish-protected-score-assets
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'Taitai2025/taitai2025.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate transfer commit
+        env:
+          SCORE_DATA_COMMIT: ${{ inputs.data_commit }}
+        run: |
+          python - <<'PY'
+          import os, re
+          assert re.fullmatch(r'[0-9a-f]{40}', os.environ['SCORE_DATA_COMMIT'])
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.data_commit }}
+          path: transfer-data
+          persist-credentials: false
+          sparse-checkout: .score-transfer
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF validation dependency
+        run: python -m pip install "PyMuPDF==1.26.6"
+      - name: Validate, upload, read back, and publish encrypted assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python scripts/publish-complete-score-transfer.py
+          --manifest transfer-data/.score-transfer/manifest.json
+          --output "$RUNNER_TEMP/verified-score-assets"
+          --publish
