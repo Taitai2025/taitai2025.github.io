@@ -1,5 +1,72 @@
 [
   {
+    "title": "寄少年",
+    "slug": "ji-shaonian",
+    "version": "2026-12-04 · 简谱与矢量总谱独立复核版",
+    "note": "依据21页原总谱，保留22个器乐声部与第1—133小节；全曲为单乐章，不另设重复的分乐章版。四种简谱采用原谱记谱音区，主旋律为注明来源的编辑提示线；无固定音高打击乐保留节奏、鼓位及原演奏说明。筝的特殊折返刮奏图形、方向与跨页延续依原图恢复，原谱歧义及编辑处理见完整交付包。",
+    "combined": [
+      {
+        "bytes": 9509291,
+        "sha256": "ecd13ea73b0db0dcd64b77653cbbb876691d4baf6fffe8f40010fd1aea73c389",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261204-v1/ji-shaonian-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 497
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 19855542,
+        "sha256": "a997055f30fe9df03ef4ed485038b128887b9e7ebb32e495d37c448b9a14ce35",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261204-v1/ji-shaonian-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 88
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 701505,
+        "sha256": "e38570fa1dc1a874d8e8de91f6651e0679d1d09156048404e9a2d47491717531",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261204-v1/ji-shaonian-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 21
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 50085364,
+        "sha256": "2d782e17b83c9ab80f960465695e5ab6052ec8b8bd822a1aac37423fae6c612a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261204-v1/ji-shaonian-complete-protected.zip",
+        "label": "完整交付 ZIP · 含 MusicXML、SVG 与独立审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "温展力",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "寄少年",
+      "温展力",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "22个器乐声部"
+    ],
+    "summary": "22个器乐声部各四版，共88份独立简谱、494张谱页；合订本497页，另附21页矢量五线谱总谱、可编辑MusicXML与完整校核资料。",
+    "quality": "独立内容与版面复核完成；实际PDF、文件身份、口令保护及交付完整性已核验",
+    "contentReview": "依据GB/T 46845—2025、GB/T 46846—2025的适用条款核对。内容审查与版面审查分别记录覆盖范围；修订后已发现的必改项闭合。版面复核覆盖88份简谱与21页五线谱总谱，重点放大检查密集节奏、符号避让、筝特殊图形及跨页延续，核对合订本正文对应关系和行末对齐。本次为制作质量复核，不表示第三方认证，尚未登记实际试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "温展力作曲；署名及记谱依据用户指定的21页久梦曲谱同步总谱，来源与校勘记录随完整交付包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—133小节）"
+    ],
+    "partCount": 88,
+    "priority": 0
+  },
+  {
     "title": "敦煌",
     "slug": "dunhuang",
     "version": "2026-12-04 · 简谱与矢量总谱校订版",
