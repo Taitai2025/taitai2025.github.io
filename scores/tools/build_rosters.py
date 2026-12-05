@@ -90,6 +90,50 @@ WORK_SOURCE_GROUPS["qiaoran"] = {
 SCOPE_NOTES.update({'shengsheng-buxi': '保留原总谱28个声部，四种简谱各含全曲与五段；分奏仍在所属声部分谱内。括号中的打击乐名称只是源声部的已知乐器提示，“等”及换奏分工请读原谱；文件索引不推定演奏员人数或可兼奏安排。'})
 WORK_SOURCE_GROUPS.update({'shengsheng-buxi': {'次中音笙／低音笙': [['低音笙'], ['次中音笙（源声部原称）']], '打击乐1（大鼓／小军鼓）': [['大鼓', '小军鼓'], []], '打击乐2（三角铁等）': [['三角铁'], ['其他换奏乐器见原谱']], '打击乐3（镲等）': [[], ['镲类与其他换奏乐器（依原谱）']], '打击乐4（钟琴）': [['钟琴'], []], '打击乐5（颤音琴等）': [['颤音琴'], ['其他换奏乐器见原谱']], '打击乐6（管钟等）': [['管钟'], ['其他换奏乐器见原谱']]}})
 
+# Spring Suite keeps movement-specific combined staves and doublings visible.
+# These scoped labels avoid treating I/II as instrument names or treating a
+# whole-suite table family as one player's fixed assignment.
+SCOPE_NOTES["spring-suite"] = (
+    "五章共107个乐章谱表分组，依章合订为34个全曲谱表族；数量不代表演奏员人数。"
+    "第一笛谱表册包含第一章梆笛I、II合谱及第四章梆笛／曲笛合谱；第二笛谱表只在第二、三章独立设置。"
+    "芦笙兼高音笙、大革胡与大提琴、低音革胡与低音提琴各自保留；未设谱表的章不另造休止。"
+)
+WORK_SOURCE_GROUPS["spring-suite"] = {
+    "笛组第一谱表": (["梆笛", "小笛", "笛", "口笛", "曲笛"], []),
+    "笛组第二谱表": (["曲笛", "笛", "小笛"], []),
+    "梆笛 I、II": (["梆笛"], []),
+    "小笛／梆笛": (["小笛", "梆笛"], []),
+    "小笛／曲笛": (["小笛", "曲笛"], []),
+    "竹笛 I（兼口笛）": (["笛", "口笛"], []),
+    "竹笛 II（兼小笛）": (["笛", "小笛"], []),
+    "梆笛／曲笛": (["梆笛", "曲笛"], []),
+    "新笛 I、II": (["新笛"], []),
+    "新笛I／II": (["新笛"], []),
+    "芦笙（兼高音笙）": (["芦笙", "高音笙"], []),
+    "大三弦": (["三弦"], []),
+    "吊镲／双钹": (["吊镲", "双钹"], []),
+    "吊镲兼双钹": (["吊镲", "双钹"], []),
+    "铃鼓／色巴依": (["铃鼓", "色巴依"], []),
+    "手鼓（兼大军鼓、双钹）": (["手鼓", "大军鼓", "双钹"], []),
+    "排鼓兼小军鼓": (["排鼓", "小军鼓"], []),
+    "方响": (["方响"], []),
+    "大革胡": (["革胡"], []),
+}
+# Search labels do not add required instruments or change canonical checkbox
+# values. Source spellings remain visible even when a scoped row uses a family.
+INSTRUMENT_SEARCH_ALIASES = {
+    "革胡": ["大革胡"],
+    "三弦": ["大三弦"],
+    "笛": ["竹笛"],
+}
+for _family, _names in {
+    "民族管乐": ["口笛", "芦笙"],
+    "打击乐": ["双钹", "色巴依", "方响"],
+}.items():
+    for _name in _names:
+        if _name not in FAMILIES[_family].split():
+            FAMILIES[_family] += " " + _name
+
 def window_json(path):
     text = path.read_text(encoding="utf-8")
     return json.loads(text.split(" = ", 1)[1].strip().removesuffix(";"))
@@ -191,7 +235,11 @@ def build(catalog, filenames):
             "lines": lines,
             "note": SCOPE_NOTES.get(slug, ""),
         })
-    return {"families": {family: list(dict.fromkeys(names.split())) for family, names in FAMILIES.items()}, "works": works}
+    return {
+        "families": {family: list(dict.fromkeys(names.split())) for family, names in FAMILIES.items()},
+        "searchAliases": INSTRUMENT_SEARCH_ALIASES,
+        "works": works,
+    }
 
 
 if __name__ == "__main__":

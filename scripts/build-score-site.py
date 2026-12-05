@@ -263,7 +263,7 @@ def voice_section(w, variants):
 </template>'''
     return f'<section class="shell" id="voices" data-part-work="{escape(w["slug"],quote=True)}" data-part-tags="{release_tags}"><h2>分谱文件索引</h2><p class="meta">展开声部可核对文件名和实际页数。已发布单件链接的分谱可直接打开 PDF。兼奏、备用和不同谱式分别显示，PDF 使用该版本原有口令。</p>{search}<div class="voice-index">{"".join(lines)}</div><p hidden data-filter-empty class="callout">没有匹配文件。试试乐器原名、简谱版本或乐章。</p><p class="actions">{links}</p>{preview}</section>'
 
-def instruments_page(works, families):
+def instruments_page(works, families, search_aliases):
     library={}
     for work in works:
         canonicals={name for line in work['roster'] for name in line['instruments']}
@@ -281,7 +281,7 @@ def instruments_page(works, families):
             for w in group:
                 url=get_details(w)+'?'+urlencode({'q':name})+'#voices'
                 rows.append('<li>'+anchor(url,w['title'])+'</li>')
-            lookup=' '.join([*instrument_terms([name]),family,*(w['title'] for w in group)])
+            lookup=' '.join([*instrument_terms([name]),*search_aliases.get(name,[]),family,*(w['title'] for w in group)])
             cards.append(f'<article class="card"{filter_attr(lookup,family)}><h3>{escape(name)}</h3><p class="meta">{escape(family)} · {len(group)} 个曲目版本</p><ul class="compact-list">{"".join(rows)}</ul></article>')
     assert set(categories)==set(library)
     desc='按曲笛、高音笙、唢呐、琵琶、二胡、中阮等乐器查找国乐谱汇的简谱分谱、谱式和 ZIP 内文件页数。'
@@ -494,7 +494,7 @@ def main():
     output('/scores/','高校民乐简谱与民族管弦乐总谱',desc,home,script='/scores/legacy-links.js',schema={'@context':'https://schema.org','@type':'WebSite','name':TITLE,'url':BASE+'/scores/'})
     edition_data, publication = score_publication.read(works)
     work_pages(works,parts,publication)
-    instruments_page(works,roster_data['families'])
+    instruments_page(works,roster_data['families'],roster_data.get('searchAliases',{}))
     open_pages(opens)
     licensed_arrangements.build(sys.modules[__name__])
     source_page(sources)

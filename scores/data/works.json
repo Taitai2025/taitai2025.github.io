@@ -1,5 +1,78 @@
 [
   {
+    "title": "春天组曲",
+    "slug": "spring-suite",
+    "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
+    "note": "依据110页原总谱重排五乐章，保留731小节及原谱合并谱表、兼奏与自由图形。107个乐章谱表分组分别制作固定调／首调、带／不带主旋律四版；34个全曲谱表族不代表演奏员人数，未设独立谱表的乐章不补造休止。简谱按原记谱音高转换，明确的8va折入八度点；主旋律为注明来源的编辑提示线。第二章高胡第67小节的三连音与第五章笛第70小节括号G♯均以†披露编辑处理。",
+    "combined": [
+      {
+        "bytes": 82512546,
+        "sha256": "146071ff8077c5d5a4b90df27644cd620dc284ade9d9402a76cd29d5e085ac7f",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-spring-suite-20261205-v1/spring-suite-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 3666
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 169391180,
+        "sha256": "af6c91e0929a87302da0a2c28aa4de3c2be619af78c7b2dcdb980f752acf75f4",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-spring-suite-20261205-v1/spring-suite-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 564
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 3001584,
+        "sha256": "ae6b278a545fb056fcd574af86564638458141dd1dd2f19463f1ebe31a9efbd1",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-spring-suite-20261205-v1/spring-suite-staff-full-score.pdf",
+        "label": "完整矢量五线谱总谱",
+        "pages": 110
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 517272275,
+        "sha256": "a24a3933f9df45ddb883c0f1130e68b51b45810b65def2bd00052aa8647ea144",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-spring-suite-20261205-v1/spring-suite-complete-protected.zip",
+        "label": "完整交付 ZIP · 含 MusicXML、MSCZ 与独立审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "顾冠仁",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "春天组曲",
+      "顾冠仁",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "分乐章",
+      "全曲",
+      "矢量五线谱",
+      "MusicXML",
+      "MSCZ"
+    ],
+    "summary": "五乐章共428份分乐章简谱（1760页）与136份全曲册，合计564份独立简谱；合订本3666页。另附110页矢量五线谱总谱、五份分乐章总谱、各五份MusicXML与MSCZ，以及完整校核资料。",
+    "quality": "独立内容、简谱版面与五线谱版面复核完成；实际PDF、文件身份、口令保护及交付完整性已核验",
+    "contentReview": "按GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》与GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容与版面审查分别记录覆盖范围；修订后已发现的必改项闭合。简谱采用紧凑排版并核对行末对齐；五线谱正文108页逐页对应原扫描，另有2页矢量重排前置页。原谱疑义、自由节奏及跨谱表图形的处理与复验记录随完整包提供。MusicXML用于结构交换，复杂图形与排印以MSCZ／PDF为准。本次为制作质量复核，不表示第三方认证，尚未登记实际试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "顾冠仁作曲；署名及记谱依据用户指定的110页久梦曲谱同步总谱，来源与校勘记录随完整交付包保留。",
+    "movements": [
+      "第一乐章 杜鹃花开（82小节）",
+      "第二乐章 骏马奔驰（211小节）",
+      "第三乐章 苗岭春早（166小节）",
+      "第四乐章 水乡绿野（44小节）",
+      "第五乐章 天山盛会（228小节）"
+    ],
+    "partCount": 564,
+    "priority": 0
+  },
+  {
     "title": "生生不息",
     "slug": "shengsheng-buxi",
     "version": "2026-12-05 · 简谱与矢量总谱独立复核版",

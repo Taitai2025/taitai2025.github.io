@@ -158,7 +158,8 @@ async function initialize() {
       input.checked = store.has(name);
       label.append(input,name);
       grid.append(label);
-      members.push({name,label,input});
+      const searchText = [name,...(data.searchAliases?.[name] || [])].join(' ').toLocaleLowerCase();
+      members.push({name,label,input,searchText});
       input.addEventListener('change',() => {
         if (input.checked) store.add(name); else store.delete(name);
         refresh(true);
@@ -176,7 +177,7 @@ async function initialize() {
       for (const member of choice.members) {
         member.input.checked = store.has(member.name);
         if (member.input.checked) checked++;
-        member.label.hidden = Boolean(look) && !member.name.toLocaleLowerCase().includes(look);
+        member.label.hidden = Boolean(look) && !member.searchText.includes(look);
         if (!member.label.hidden) shown++;
       }
       choice.summary.textContent = checked ? `${choice.family}（已选 ${checked}）` : choice.family;
