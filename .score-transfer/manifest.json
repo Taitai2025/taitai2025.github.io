@@ -1,0 +1,471 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "xiaohe-li",
+  "tag": "minyue-jianpu-gb2025-xiaohe-li-20261205-v1",
+  "title": "小河淌水 · 李滨扬版（2013） · 完整校核版",
+  "body": "## 小河淌水 · 李滨扬版（2013）\n\n依据用户指定原总谱制作，并按 GB/T 46845—2025、GB/T 46846—2025 的适用条款进行内容和版式独立复核。\n\n- 原声部 8 个，各固定调／首调、带／不带主旋律提示四版，共 32 份独立PDF、173 张分谱页。\n- 分谱合订本 174 页，矢量五线谱总谱 26 页。\n- 完整保护包含全部PDF、MusicXML、SVG、具体修订及两类独立验收；本曲为连续单乐章，不重复拆章。\n- 发布字节与接受文件绑定，保护前后每页的矢量、文本、链接和书签一致性已回读；ZIP每一成员均已回读核验。\n\n沿用网站既有密码查阅方式。原作及原谱权利归相应权利人。审查报告列明全量回读、目视及抽核范围；不表示第三方认证或实际试奏。\n",
+  "part_count": 32,
+  "complete_member_count": 422,
+  "parts": [
+    {
+      "filename": "01_高胡_固定调_不带主旋律_整曲.pdf",
+      "part": "gaohu",
+      "instrument": "高胡",
+      "mode": "fixed",
+      "melody": false,
+      "pages": 3,
+      "bytes": 285513,
+      "sha256": "859196552ed7f46c66da24e676fccb9a331a396284deaeab572194e2ab1c7ccd",
+      "source_sha256": "a9b1524d776728bc0217e95739d2c27bdd25e3b3d2a14c11960bc4c028903059"
+    },
+    {
+      "filename": "01_高胡_固定调_带主旋律_整曲.pdf",
+      "part": "gaohu",
+      "instrument": "高胡",
+      "mode": "fixed",
+      "melody": true,
+      "pages": 7,
+      "bytes": 427391,
+      "sha256": "49344772d5548a38633f8047852d9136d0e3d807a53278b124c0bf1553e4d3cf",
+      "source_sha256": "fe60f427bbd5e1823574b9e41c3f88c9113be4ba6a7821689ee20279c7b4d3b6"
+    },
+    {
+      "filename": "01_高胡_首调_不带主旋律_整曲.pdf",
+      "part": "gaohu",
+      "instrument": "高胡",
+      "mode": "movable",
+      "melody": false,
+      "pages": 3,
+      "bytes": 265865,
+      "sha256": "4d0a9970c230d2691b12638c90d1d1ef06c1b30aafd4796cd74626e3ea5465f5",
+      "source_sha256": "6a3614ba5724c1ac18d02987356550c9f470be7ae609376a846c15a4af8076c8"
+    },
+    {
+      "filename": "01_高胡_首调_带主旋律_整曲.pdf",
+      "part": "gaohu",
+      "instrument": "高胡",
+      "mode": "movable",
+      "melody": true,
+      "pages": 6,
+      "bytes": 393206,
+      "sha256": "f3951b486c17ef995bd8e8415ba7e42640503d66bc16c89488b9feeb4f735aef",
+      "source_sha256": "2d4fd13f8bb7f4e7cc2b64a201ccd8b8463d9606549f69c859308011b85b7b68"
+    },
+    {
+      "filename": "02_二胡 I_固定调_不带主旋律_整曲.pdf",
+      "part": "erhu1",
+      "instrument": "二胡 I",
+      "mode": "fixed",
+      "melody": false,
+      "pages": 4,
+      "bytes": 276957,
+      "sha256": "0c51c828d401955485cc96ef483bbda9645519cca011225466f6038f87d16bdb",
+      "source_sha256": "887a7e4aec508e4583776c70873b4eb6fea5a818aeb6a1cf9ab4c401d1c79ef2"
+    },
+    {
+      "filename": "02_二胡 I_固定调_带主旋律_整曲.pdf",
+      "part": "erhu1",
+      "instrument": "二胡 I",
+      "mode": "fixed",
+      "melody": true,
+      "pages": 7,
+      "bytes": 416078,
+      "sha256": "ccc1d0b6c435c4f547becc98fd93279b338336cb51e121e2e86d7f7532f8b8ca",
+      "source_sha256": "663c975fc0c56ed70fa1f47726938d3ca56945fecb20cba4d5beb1c362f40cdd"
+    },
+    {
+      "filename": "02_二胡 I_首调_不带主旋律_整曲.pdf",
+      "part": "erhu1",
+      "instrument": "二胡 I",
+      "mode": "movable",
+      "melody": false,
+      "pages": 4,
+      "bytes": 277560,
+      "sha256": "89da0772afc15080b8b5ef4bf9591a99fb8c6095d7b9c2171bfcdf2f26c961b6",
+      "source_sha256": "36b598c3ded37b09ace3594b23cb462ea26fe03dbea8324dea9cc6aa448bfb7c"
+    },
+    {
+      "filename": "02_二胡 I_首调_带主旋律_整曲.pdf",
+      "part": "erhu1",
+      "instrument": "二胡 I",
+      "mode": "movable",
+      "melody": true,
+      "pages": 7,
+      "bytes": 402810,
+      "sha256": "7c12eb37b4f728436a0166b277f6c9bdf79592f2d78533ae262f65abcffba4d9",
+      "source_sha256": "f9bcff7c9a48a565557ff1109b2b8e8b5ba6909eb30025ba4aaa5dbd24af7b33"
+    },
+    {
+      "filename": "03_二胡 II_固定调_不带主旋律_整曲.pdf",
+      "part": "erhu2",
+      "instrument": "二胡 II",
+      "mode": "fixed",
+      "melody": false,
+      "pages": 4,
+      "bytes": 258446,
+      "sha256": "2faf75e977f02f057aa39bb5e87666353c7d9248812fab90472546952bb02f2a",
+      "source_sha256": "7c3b243d8f0ef91ecf2575f2e9a7493d4e6c195883fd977fc584b31a02e1fb06"
+    },
+    {
+      "filename": "03_二胡 II_固定调_带主旋律_整曲.pdf",
+      "part": "erhu2",
+      "instrument": "二胡 II",
+      "mode": "fixed",
+      "melody": true,
+      "pages": 7,
+      "bytes": 398927,
+      "sha256": "1bf8259cac917e710fce7fd269becbf5b047fc4576e098f82bdf263762dfa872",
+      "source_sha256": "9dfdac723369d297a19e3dbb1eba595340cb1d9c5a32f8e0fe5065b05b2afe6a"
+    },
+    {
+      "filename": "03_二胡 II_首调_不带主旋律_整曲.pdf",
+      "part": "erhu2",
+      "instrument": "二胡 II",
+      "mode": "movable",
+      "melody": false,
+      "pages": 4,
+      "bytes": 268110,
+      "sha256": "56d867d6880fe94892037a2e71609ac487ca5c177303cbb6e10b985174027e38",
+      "source_sha256": "f14e7df4b6ca137a080084c63b3b1af2733d45447d6cd4ab2d498b7258bf3294"
+    },
+    {
+      "filename": "03_二胡 II_首调_带主旋律_整曲.pdf",
+      "part": "erhu2",
+      "instrument": "二胡 II",
+      "mode": "movable",
+      "melody": true,
+      "pages": 7,
+      "bytes": 395115,
+      "sha256": "614a1f461540589325b3e6a538a2387b5cd9f2e409e3cf2390f8768f5a6df318",
+      "source_sha256": "f20b0dfe65fdfaa1667cac32cbac9623cba8825355fc06061837917d66177ce6"
+    },
+    {
+      "filename": "04_中胡_固定调_不带主旋律_整曲.pdf",
+      "part": "zhonghu",
+      "instrument": "中胡",
+      "mode": "fixed",
+      "melody": false,
+      "pages": 4,
+      "bytes": 266685,
+      "sha256": "d6cf43f0f517fe602736513c979c78250ad87f851bef3e6d9f3e4dfe7df21986",
+      "source_sha256": "d4ccdc5be7720c2a802d9b53422e2ccc9c6cb56b4204960b086d7dbbf441bf30"
+    },
+    {
+      "filename": "04_中胡_固定调_带主旋律_整曲.pdf",
+      "part": "zhonghu",
+      "instrument": "中胡",
+      "mode": "fixed",
+      "melody": true,
+      "pages": 7,
+      "bytes": 405807,
+      "sha256": "2a577a43719e6854f0908f0571db8acc8bb54306841c1bde19681188bf5470be",
+      "source_sha256": "3db7401404926d323f99917956d9af45db9dd0a3a193c6453c9ca77a143be217"
+    },
+    {
+      "filename": "04_中胡_首调_不带主旋律_整曲.pdf",
+      "part": "zhonghu",
+      "instrument": "中胡",
+      "mode": "movable",
+      "melody": false,
+      "pages": 4,
+      "bytes": 271064,
+      "sha256": "4ca4c4af0c346a4748fa4e75f3471a3b1929a301c1af5ccd72e175dc64823054",
+      "source_sha256": "a73cca68b4945214a193a030cee6b541d96347af1a094c1f2eb9148dce428415"
+    },
+    {
+      "filename": "04_中胡_首调_带主旋律_整曲.pdf",
+      "part": "zhonghu",
+      "instrument": "中胡",
+      "mode": "movable",
+      "melody": true,
+      "pages": 7,
+      "bytes": 396490,
+      "sha256": "3bf9fad7a6a32c7fa90b92ce66f2dc8211d0f4b88711f2b6445c87666b065501",
+      "source_sha256": "4189378488fa33abb3e85f1d7c2d40dcbba089c66c0c6a65f4472d34c0381ad0"
+    },
+    {
+      "filename": "05_打击乐 I_固定调_不带主旋律_整曲.pdf",
+      "part": "percussion1",
+      "instrument": "打击乐 I",
+      "mode": "fixed",
+      "melody": false,
+      "pages": 2,
+      "bytes": 171138,
+      "sha256": "c35c229d4c6c52c38a13bc4acf907b6156adc396ae287185b10fda9c0722f66b",
+      "source_sha256": "2a4a70a9c58301bf444d049cea4c77db6adad88ddced8cafd9acfc366049b520"
+    },
+    {
+      "filename": "05_打击乐 I_固定调_带主旋律_整曲.pdf",
+      "part": "percussion1",
+      "instrument": "打击乐 I",
+      "mode": "fixed",
+      "melody": true,
+      "pages": 5,
+      "bytes": 335228,
+      "sha256": "cb923f70cfea0d12cd2539879dd14f5eeed0e429d12badb18d3a425074d9457b",
+      "source_sha256": "726f1af9c1138258892db33d6945a2db1cd00926f0a5a4b6572795d1eae3f63a"
+    },
+    {
+      "filename": "05_打击乐 I_首调_不带主旋律_整曲.pdf",
+      "part": "percussion1",
+      "instrument": "打击乐 I",
+      "mode": "movable",
+      "melody": false,
+      "pages": 2,
+      "bytes": 170957,
+      "sha256": "70093ff4d6f126494d17553f7f46466ae1d9213adae816d0b1bb43139c53eac9",
+      "source_sha256": "9965f64a9c90c2a15dcaa4fcd3abe2aa55c65f8a94ca995e6054866311c33845"
+    },
+    {
+      "filename": "05_打击乐 I_首调_带主旋律_整曲.pdf",
+      "part": "percussion1",
+      "instrument": "打击乐 I",
+      "mode": "movable",
+      "melody": true,
+      "pages": 5,
+      "bytes": 320583,
+      "sha256": "0fa73408f025bc451fb0600f494226ec96d910c25b54c0124f93bef5ba7e4867",
+      "source_sha256": "3100939fd61cc274650484d10e04c2789c185cc15fdf3046496161d6b36f8f34"
+    },
+    {
+      "filename": "06_打击乐 II_固定调_不带主旋律_整曲.pdf",
+      "part": "percussion2",
+      "instrument": "打击乐 II",
+      "mode": "fixed",
+      "melody": false,
+      "pages": 3,
+      "bytes": 189958,
+      "sha256": "01c1c7f0796d621f0cfc3d19ce17db1684705ae47eb5dc1f614091bbca25db31",
+      "source_sha256": "3d2b3d5d091ccb6c1147ba9adad9f9f94ad04eb168bcbd67b5c58a7694cc8aad"
+    },
+    {
+      "filename": "06_打击乐 II_固定调_带主旋律_整曲.pdf",
+      "part": "percussion2",
+      "instrument": "打击乐 II",
+      "mode": "fixed",
+      "melody": true,
+      "pages": 7,
+      "bytes": 353587,
+      "sha256": "87fc220971731007bc0f954c7cfe56a5b2fbc7a6075bd9ec352224e4947634ae",
+      "source_sha256": "972dfc5781af2c6c3e852291739264075f882703d9439652dc4c75b204bcb432"
+    },
+    {
+      "filename": "06_打击乐 II_首调_不带主旋律_整曲.pdf",
+      "part": "percussion2",
+      "instrument": "打击乐 II",
+      "mode": "movable",
+      "melody": false,
+      "pages": 3,
+      "bytes": 189729,
+      "sha256": "5f5ca307ea09e95b3cd30bbf7c739bb791d3a5ede0146460a1423f1e82ef9f43",
+      "source_sha256": "4ca1b05e29ad813b5ae47aefeb7a2261278b37e03d7161ed5ca1c1adbbf26830"
+    },
+    {
+      "filename": "06_打击乐 II_首调_带主旋律_整曲.pdf",
+      "part": "percussion2",
+      "instrument": "打击乐 II",
+      "mode": "movable",
+      "melody": true,
+      "pages": 7,
+      "bytes": 339230,
+      "sha256": "670d0954f50106f4d49a7c1bf6b56c8bd120d4523954ccd85121d553b4a88527",
+      "source_sha256": "4d5658840095eea6ea837ad1ba0d527e65c4293d1e12a1bf3bbdb83537043cff"
+    },
+    {
+      "filename": "07_中阮_固定调_不带主旋律_整曲.pdf",
+      "part": "zhongruan",
+      "instrument": "中阮",
+      "mode": "fixed",
+      "melody": false,
+      "pages": 5,
+      "bytes": 275924,
+      "sha256": "d882497f698724aaec96a0b8ba97e5fde5c00ddc6c856690bda1a1e96504e70b",
+      "source_sha256": "e7deb389da7444d61f48f5ec855636fb8f66c1a48a7e44505ef41498f689775e"
+    },
+    {
+      "filename": "07_中阮_固定调_带主旋律_整曲.pdf",
+      "part": "zhongruan",
+      "instrument": "中阮",
+      "mode": "fixed",
+      "melody": true,
+      "pages": 10,
+      "bytes": 440527,
+      "sha256": "e747a7010729e155a0d82acb8f04e8b8ef9f7a7abca6c11fb677a25033b5e2dd",
+      "source_sha256": "01daf38b70e9f1595f96cadd365f9c5b5defb3605160b2a13b127e9ca872f913"
+    },
+    {
+      "filename": "07_中阮_首调_不带主旋律_整曲.pdf",
+      "part": "zhongruan",
+      "instrument": "中阮",
+      "mode": "movable",
+      "melody": false,
+      "pages": 6,
+      "bytes": 305731,
+      "sha256": "80c731343b2af9476e9e16f83069008aba46b986724a0ad3907e13f408951483",
+      "source_sha256": "40fb2f41f85fcf97ba906e44dd45beab045a15e560077965be2aecfa8a4bb729"
+    },
+    {
+      "filename": "07_中阮_首调_带主旋律_整曲.pdf",
+      "part": "zhongruan",
+      "instrument": "中阮",
+      "mode": "movable",
+      "melody": true,
+      "pages": 10,
+      "bytes": 455881,
+      "sha256": "c1552749155f20f4ce99f5911b659e44485e8d22ae27deb2f919ba84a2b271a8",
+      "source_sha256": "ed30a120b170ffec370f57fc5778315b2d87406060f904d8064ab7bd0eb230c8"
+    },
+    {
+      "filename": "08_大阮_固定调_不带主旋律_整曲.pdf",
+      "part": "daruan",
+      "instrument": "大阮",
+      "mode": "fixed",
+      "melody": false,
+      "pages": 4,
+      "bytes": 286816,
+      "sha256": "63353c099c12623a7e27ff0de3965aa2e12c80aa08f5388011669516144c38ba",
+      "source_sha256": "c1f7d121b643182d28e1c7ac9bf6c0e442a406b294ca260d9d0492eef5c35cc7"
+    },
+    {
+      "filename": "08_大阮_固定调_带主旋律_整曲.pdf",
+      "part": "daruan",
+      "instrument": "大阮",
+      "mode": "fixed",
+      "melody": true,
+      "pages": 7,
+      "bytes": 451205,
+      "sha256": "82e5e48e552b395ebf22584b5c510bda653e6582112465c69ec72703afd73ccb",
+      "source_sha256": "f3ed31ca66c42cb879f7cc82708d5f61b07f70d9956876950e3ddf905e7b4e42"
+    },
+    {
+      "filename": "08_大阮_首调_不带主旋律_整曲.pdf",
+      "part": "daruan",
+      "instrument": "大阮",
+      "mode": "movable",
+      "melody": false,
+      "pages": 4,
+      "bytes": 310352,
+      "sha256": "ef4a70a54048f65ef2fb04c752ae2acf2e5d25d61488ac32d6aef7b82aac91a2",
+      "source_sha256": "9dba9489bc368dc0f37b0be5a01bd92351a8fac69f7edeeb717b134da5cae5c3"
+    },
+    {
+      "filename": "08_大阮_首调_带主旋律_整曲.pdf",
+      "part": "daruan",
+      "instrument": "大阮",
+      "mode": "movable",
+      "melody": true,
+      "pages": 8,
+      "bytes": 462181,
+      "sha256": "90281b1754684018f24bc2b43fcfb39c7674080eae037edab852e3c9b62044f9",
+      "source_sha256": "4e4247288a4057903932f095dbc2de0f2d5c6b68c187e37db39f9ae2551e3061"
+    }
+  ],
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "a1495e63cbbd8434e0024b3fbdfc86b912df77f84a53c8ada1b5136f6f1c4956",
+  "content_review_sha256": "47e58e82d075ec8b1a88204b78b7fffc948701a6d07c7194a41ae5686326b71e",
+  "layout_review_sha256": "0ce5f3bc7a4ccb25dc81c0186e1a8e0a794a35434797a93ed36fdf7e199c4f55",
+  "assets": [
+    {
+      "name": "xiaohe-li-combined.pdf",
+      "bytes": 10465179,
+      "sha256": "46118fd902526e0fca8931219ed44548cf15e22fa27de0bfb7a60347637c43a7",
+      "pages": 174,
+      "chunks": [
+        {
+          "path": "xiaohe-li-combined.pdf.0000.b64",
+          "bytes": 5592408,
+          "sha256": "190b67ab27688516707766b609aedbbe2b6cc96bc8b42b6483009715d3f2d05c"
+        },
+        {
+          "path": "xiaohe-li-combined.pdf.0001.b64",
+          "bytes": 5592408,
+          "sha256": "6117cfa195ed55ab800b63b78854d97f3afbf360fbedc7e33d7c533fbbb8d27a"
+        },
+        {
+          "path": "xiaohe-li-combined.pdf.0002.b64",
+          "bytes": 2768764,
+          "sha256": "df67077da6392fccc00a4d19040877b3fa07fcfeed276e726fa12f83dd61bbbe"
+        }
+      ]
+    },
+    {
+      "name": "xiaohe-li-staff-full-score.pdf",
+      "bytes": 3595533,
+      "sha256": "d4efc7daa96a276d498ec36d337a6d8a47a1601b6c68b3b79a2269d38ae36fe0",
+      "pages": 26,
+      "chunks": [
+        {
+          "path": "xiaohe-li-staff-full-score.pdf.0000.b64",
+          "bytes": 4794044,
+          "sha256": "976f1b24d8a40b45a757773b485e955230b094cb7e7f8ef7376e97a7796ff6cc"
+        }
+      ]
+    },
+    {
+      "name": "xiaohe-li-parts-01.zip",
+      "bytes": 10470385,
+      "sha256": "85e20380c451fafdd094e313cb6b3476a2d6bb81892a291141086406a03fe128",
+      "chunks": [
+        {
+          "path": "xiaohe-li-parts-01.zip.0000.b64",
+          "bytes": 5592408,
+          "sha256": "b37fa7d53987e878477403426939b04a8a5cc1e2499977cd174a5c0f4171f302"
+        },
+        {
+          "path": "xiaohe-li-parts-01.zip.0001.b64",
+          "bytes": 5592408,
+          "sha256": "42722683a0a6a27557347448c24cbc761cb0d19426001c5fbbb3ea333a20a52e"
+        },
+        {
+          "path": "xiaohe-li-parts-01.zip.0002.b64",
+          "bytes": 2775704,
+          "sha256": "74b07774a4318a7c5c160ca1a57b18eb81b6c3a2a5472ec681b76846f305cfa6"
+        }
+      ]
+    },
+    {
+      "name": "xiaohe-li-complete-protected.zip",
+      "bytes": 29134421,
+      "sha256": "22b5b592841249ce50403474377dc5ec024f176eb446aafae8a38079227e5c0d",
+      "chunks": [
+        {
+          "path": "xiaohe-li-complete-protected.zip.0000.b64",
+          "bytes": 5592408,
+          "sha256": "b8856920460b72b6240c619d63da52278343be08d1e386ff16e96e934526fd62"
+        },
+        {
+          "path": "xiaohe-li-complete-protected.zip.0001.b64",
+          "bytes": 5592408,
+          "sha256": "126a462a30086f3a05bfc545d0e2c55467a05c84e86bb109fc68f3d3bd9123b0"
+        },
+        {
+          "path": "xiaohe-li-complete-protected.zip.0002.b64",
+          "bytes": 5592408,
+          "sha256": "335b831dd03baf6aa82a2c2bdf554ff198e039b906d6e7a5529ffca5aa9526f7"
+        },
+        {
+          "path": "xiaohe-li-complete-protected.zip.0003.b64",
+          "bytes": 5592408,
+          "sha256": "5417075f2f01b23b97ec39ef943ea57b2c2fb282c982412f977eb095ec76f728"
+        },
+        {
+          "path": "xiaohe-li-complete-protected.zip.0004.b64",
+          "bytes": 5592408,
+          "sha256": "8bc36f3a4521928a090857e980aecd3f94582ebbec3a06258ae115fd27052863"
+        },
+        {
+          "path": "xiaohe-li-complete-protected.zip.0005.b64",
+          "bytes": 5592408,
+          "sha256": "ba5e3fa15e4eeaee4fcea59aaaa98f896eca19df7d846809c352fc4d15f88b64"
+        },
+        {
+          "path": "xiaohe-li-complete-protected.zip.0006.b64",
+          "bytes": 5291464,
+          "sha256": "4f18c6d209a3da2c927f9a29a4366f0576bd2bf85884d46574513946993e234b"
+        }
+      ]
+    }
+  ]
+}
