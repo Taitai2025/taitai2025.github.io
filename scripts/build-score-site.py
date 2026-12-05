@@ -232,7 +232,7 @@ def part_formats(melody):
 def voice_section(w, variants):
     grouped={}
     for item in variants:
-        grouped.setdefault(observed_label(item['filename']), []).append(item)
+        grouped.setdefault(observed_label(item['filename'], w['slug']), []).append(item)
     if not grouped:
         return ''
     lines=[]
@@ -299,7 +299,7 @@ def work_pages(works, parts, publication):
         roster=voice_section(w,variants)
         package_note=('完整交付包与 PDF 使用相同的查阅口令。' if w.get('packages') else
             '完整交付 ZIP 可直接解压。' if w.get('complete') else '')
-        files=f'<section class="shell" id="files"><h2>乐谱版本与下载</h2>{file_section(w)}<p class="meta">{package_note}ZIP 解压后，每份分谱 PDF 都有打开密码。演出、公开再发行和其他使用范围请按对应授权确认。</p></section>'
+        files=f'<section class="shell" id="files"><h2>乐谱版本与下载</h2>{file_section(w)}<p class="meta">{package_note}独立分谱 ZIP 解压后，每份分谱 PDF 都有打开密码。演出、公开再发行和其他使用范围请按对应授权确认。</p></section>'
         feedback=f'<section class="shell"><div class="callout">有错音、错拍、换页或缺席声部问题时，可使用{anchor("/scores/tools/cooperation/","校谱反馈模板")}记录曲名、版次、小节和声部。</div></section>'
         assets='独立'+score_label+'与合订本'+('，另附'+full_score_label(w,conductor=True) if w['fullScores'] else '')
         desc=f'{w["title"]} {w["ensemble"]}。{w["partCount"]} 份{assets}。查看谱面、版次、声部搜索和发布范围。'
