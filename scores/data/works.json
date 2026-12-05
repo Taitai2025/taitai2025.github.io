@@ -2045,5 +2045,63 @@
     ],
     "partCount": 116,
     "priority": 0
+  },
+  {
+    "title": "悄然",
+    "slug": "qiaoran",
+    "version": "2026-12-05 · 国标核对与独立复核版",
+    "note": "保留原总谱8个乐器（组）和203小节连续整曲，不另设分乐章版本。固定调、首调各有带主旋律与合奏提示、不带新增提示两版；上方小字仅供定位，正式演奏内容为本乐器行。原谱疑点与编订选择随完整交付包明示。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "bytes": 11522433,
+        "sha256": "a8af8dd9d9c717000f84ecdd0e2e229ea6dc5840abaf9bfdb611b652852bb9f0",
+        "pages": 268,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qiaoran-20261205-v1/qiaoran-combined.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "bytes": 11013122,
+        "sha256": "666ecd34a4d1dfb58a82a87a45b576e9decbd96981aa689da3b29d4424ca5984",
+        "count": 32,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qiaoran-20261205-v1/qiaoran-parts-01.zip"
+      }
+    ],
+    "fullScores": [],
+    "complete": [
+      {
+        "label": "完整交付 ZIP · 分谱、合订本与说明",
+        "bytes": 22184748,
+        "sha256": "dafcc8d6b923355b5ae81a124bba2a5c817baa9287991187003dc70a90112bae",
+        "count": 32,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qiaoran-20261205-v1/qiaoran-complete.zip"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "李博禅",
+    "ensemble": "弹拨室内乐团",
+    "tags": [
+      "悄然",
+      "李博禅",
+      "弹拨室内乐",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "8个乐器组"
+    ],
+    "summary": "8个乐器（组）各四版，共32份独立简谱、265页谱面正文；268页合订本含可点击目录及书签。完整交付包附使用校勘说明、独立审查记录和文件校验表。",
+    "quality": "独立内容与排版复核通过；已发现必改项关闭，原谱疑点明示",
+    "contentReview": "按GB/T 46845—2025适用条款核对，参照《太阳颂》紧凑排版，谱行含末行排至右边界。新的独立内容与排版审查均针对实际最终文件，机器与目视范围在随包报告分别列明。首调1=A（F♯作6）为编订唱名基准；琵琶第35→36小节延音连接的编订推断、第42小节渐强弱图形及自由滑奏未定终音均有说明。原谱印刷署2016、Op.38-no.2，2019.12.30是原文件名日期。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "资料提供者明确要求按既有方式在本人主页发布本次翻谱文件；本记录不扩张原作与原谱授权范围。",
+    "creditSource": "李博禅曲；署名及记谱依据用户提供《悄然》弹拨室内乐团版总谱与随最终版本保存的校勘说明。",
+    "movements": [
+      "全曲（连续整曲，不另设分乐章版本）"
+    ],
+    "partCount": 32,
+    "priority": 0
   }
 ]

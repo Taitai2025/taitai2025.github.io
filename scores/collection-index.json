@@ -2349,6 +2349,41 @@
       ]
     },
     {
+      "id": "work:qiaoran",
+      "slug": "qiaoran",
+      "kind": "已发布简谱",
+      "title": "悄然",
+      "url": "/scores/work/qiaoran/",
+      "composer": "李博禅",
+      "ensemble": "弹拨室内乐团",
+      "format": "简谱分谱",
+      "version": "2026-12-05 · 国标核对与独立复核版",
+      "partCount": 32,
+      "instruments": [
+        "柳琴",
+        "琵琶",
+        "扬琴",
+        "中阮",
+        "大阮",
+        "古筝",
+        "大提琴",
+        "低音提琴"
+      ],
+      "movements": [
+        "全曲（连续整曲，不另设分乐章版本）"
+      ],
+      "summary": "8个乐器（组）各四版，共32份独立简谱、265页谱面正文；268页合订本含可点击目录及书签。完整交付包附使用校勘说明、独立审查记录和文件校验表。",
+      "access": "需密码 · 联系维护者",
+      "quality": "独立内容与排版复核通过；已发现必改项关闭，原谱疑点明示",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "open:shiliuban-xiansuo-beikao",
       "slug": "shiliuban-xiansuo-beikao",
       "kind": "原站开放谱本",
