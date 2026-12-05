@@ -160,11 +160,13 @@ def full_score_label(w, *, conductor=False):
 def file_section(w):
     cards=[]
     groups=[('combined','合订 PDF'),('parts','独立分谱'),('fullScores',full_score_label(w))]
+    if w.get('complete'):groups.insert(0, ('complete','完整交付 ZIP'))
     if w.get('packages'):groups.append(('packages','完整交付包'))
     for key,label in groups:
         links=[]
         for item in w[key]:
-            measure = (f'{item["pages"]:,} 页' if 'pages' in item else
+            measure = (f'{item["count"]:,} 份独立分谱及合订本' if key == 'complete' else
+                f'{item["pages"]:,} 页' if 'pages' in item else
                 f'{item["count"]:,} 份 PDF' if 'count' in item else '完整文件与校订记录')
             size=f'{item["bytes"]/1048576:.1f} MiB'
             links.append(f'<li>{anchor(item["url"], item["label"])} <small>{measure} · {size}</small></li>')
@@ -295,7 +297,8 @@ def work_pages(works, parts, publication):
         versions=w['variants']
         detail=f'<section class="shell"><div class="cards two"><article class="card"><h2>谱件信息</h2>{fact_list([("曲目",w["title"]),("作曲与编曲",w["composer"] or "署名待补录"),("编制",w["ensemble"]),("现行版本",w["version"]),("乐章", "、".join(w.get("movements",[]))),("分谱",str(w["partCount"])+" 份"),("谱面", "、".join(versions))])}<p class="meta">分谱数量包含不同乐章、谱式和提示版本，不代表声部或演奏员人数。</p></article><article class="card"><h2>制谱与使用</h2>{fact_list([("文件核验",w["quality"]),("内容校勘",w.get("contentReview","验收记录待整理")),("制谱权利",w["rights"]),("实际排练", w.get("rehearsal","尚未登记试奏记录")),("修订说明",w["note"])])}<p class="meta">保留原交付版本名称；文件核验、内容校勘与实际试奏分别记录。</p></article></div></section>'
         roster=voice_section(w,variants)
-        package_note='完整交付包与 PDF 使用相同的查阅口令。' if w.get('packages') else ''
+        package_note=('完整交付包与 PDF 使用相同的查阅口令。' if w.get('packages') else
+            '完整交付 ZIP 可直接解压。' if w.get('complete') else '')
         files=f'<section class="shell" id="files"><h2>乐谱版本与下载</h2>{file_section(w)}<p class="meta">{package_note}ZIP 解压后，每份分谱 PDF 都有打开密码。演出、公开再发行和其他使用范围请按对应授权确认。</p></section>'
         feedback=f'<section class="shell"><div class="callout">有错音、错拍、换页或缺席声部问题时，可使用{anchor("/scores/tools/cooperation/","校谱反馈模板")}记录曲名、版次、小节和声部。</div></section>'
         assets='独立'+score_label+'与合订本'+('，另附'+full_score_label(w,conductor=True) if w['fullScores'] else '')
