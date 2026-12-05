@@ -75,22 +75,22 @@
   {
     "title": "生生不息",
     "slug": "shengsheng-buxi",
-    "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
+    "version": "2026-12-05 · 简谱与矢量总谱修订版",
     "note": "依据40页原总谱，完整保留28个声部及第1—253小节；全曲连续版与原作五段均有固定调/首调、带/不带主旋律提示四版。提示音取自真实来源声部，沿用原谱记谱音区；无固定音高打击乐保留节奏、鼓位和换奏文字。自由滑奏开放终点、分奏与承前力度按源谱核对，原谱单竖字形及补拍号等校勘说明随完整包。",
     "combined": [
       {
         "bytes": 39988560,
-        "sha256": "4ed161105f44dc0f7f4cea5ff1ee6f3a0cbdc339d7240740556a45dae2ddcf72",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shengsheng-buxi-20261205-v1/shengsheng-buxi-combined.pdf",
+        "sha256": "d4c7eb75b0ead62275a688b3efffb7b283e5d8e775914118f94a77083615865a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shengsheng-buxi-20261205-v2/shengsheng-buxi-combined.pdf",
         "label": "全套简谱分谱合订本",
         "pages": 1740
       }
     ],
     "parts": [
       {
-        "bytes": 113407987,
-        "sha256": "4f50d66bd82bdb50e1d480bdfade4e9fa3981ed75562e327d3754cc4a37b52bd",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shengsheng-buxi-20261205-v1/shengsheng-buxi-parts-01.zip",
+        "bytes": 113407428,
+        "sha256": "3c6fdcbf8611d2b372c5f7dffca7289b33876e03ed7c757d45eb05b3e6618c77",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shengsheng-buxi-20261205-v2/shengsheng-buxi-parts-01.zip",
         "label": "全部独立简谱分谱 ZIP",
         "count": 672
       }
@@ -98,8 +98,8 @@
     "fullScores": [
       {
         "bytes": 1338696,
-        "sha256": "cd97a7791f0f9be147c040fd69a1b6a01e0ec1ae2fa3ab9007cdcd25f95da0e9",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shengsheng-buxi-20261205-v1/shengsheng-buxi-staff-full-score.pdf",
+        "sha256": "c5c08ee1b57568c42532866724e73cf4800c2c89fee540d9928d54c8ac5d5e22",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shengsheng-buxi-20261205-v2/shengsheng-buxi-staff-full-score.pdf",
         "label": "矢量五线谱总谱",
         "pages": 40
       }
@@ -107,9 +107,9 @@
     "fullScoreNotation": "staff",
     "packages": [
       {
-        "bytes": 143907464,
-        "sha256": "57c1566a69628f0b0dd8b79322f25f12bf022b87c4db1ec33ca0b53cdf371a0c",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shengsheng-buxi-20261205-v1/shengsheng-buxi-complete-protected.zip",
+        "bytes": 143956376,
+        "sha256": "5ac20620614ed858839e4cd3f93289e17ba8e7347cb04ac28c5fcb3dc48e3827",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shengsheng-buxi-20261205-v2/shengsheng-buxi-complete-protected.zip",
         "label": "完整交付 ZIP · 含 MusicXML、MSCX 与独立审查"
       }
     ],
@@ -131,7 +131,7 @@
     ],
     "summary": "28个原总谱声部，四种简谱各有全曲与五段版，共672份独立简谱、1737张谱页；合订本1740页，另附40页矢量五线谱总谱、六份MusicXML和全曲可编辑MSCX。",
     "quality": "独立内容与版面复核完成；实际PDF、文件身份、口令保护及交付完整性已核验",
-    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025适用条款核对。新一轮独立审查覆盖672份实际简谱及1737页正文，逐项核对音高、节奏、曲线、旋律来源、拍组、力度渐变与行末齐右；45页目视样本覆盖28个声部。1740页合订本的1737页正文与独立分谱逐页比对一致，715书签与目录正确。40页矢量总谱绑定已审身份，并新核对8处源图风险位置。已确认必改项闭合，保留源字形说明；复核范围详见完整包，不表示第三方认证。",
+    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025适用条款核对。672份实际简谱、1737页正文的内容核验由原全量独立检查、670份字节同一性及两件完整修订差分支持；全新独立组另对照原图复核两条系统末延音线。全部672份再次扫描末端曲线与小节线，真实相交和未分类对象均为零。1740页合订本的1737页正文与当前分谱逐页像素/文本/路径数量一致，715书签及目录正确。40页矢量总谱保留已审身份。已确认必改项闭合，原谱单竖字形说明保留；具体审查范围见完整包，不表示第三方认证。",
     "rights": "密码查阅；原作及原谱权利归相应权利人",
     "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
     "creditSource": "陈思昂作曲；署名与记谱依据用户指定的40页久梦曲谱同步4K总谱，原作五段、小节号和校勘记录随完整交付包保留。",
