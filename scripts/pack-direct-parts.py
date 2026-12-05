@@ -39,7 +39,13 @@ def require(condition, message):
 
 
 def fetch(url):
-    return urlopen(Request(url, headers={"User-Agent": USER_AGENT}), timeout=120)
+    request = Request(url, headers={"User-Agent": USER_AGENT})
+    token = os.environ.get("SCORE_ASSET_PUSH_TOKEN", "")
+    if token and re.fullmatch(rf"{re.escape(API)}/releases/tags/{TAG}", url):
+        # The existing workflow token is scoped to this repository's metadata.
+        # urllib must not copy it when following any redirect, including to a CDN.
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
+    return urlopen(request, timeout=120)
 
 
 def read_json(url):
