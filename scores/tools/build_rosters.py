@@ -78,6 +78,14 @@ for _score_instrument in ["对镲", "沙筒", "架子鼓"]:
         FAMILIES["打击乐"] += " " + _score_instrument
 # END 2026-12-03 SCORE LABELS
 
+# Preserve the two explicitly combined source groups in Qiaoran.
+SCOPE_NOTES["qiaoran"] = "保留原总谱8个乐器（组）；柳琴1-2、琵琶1-2沿用原合组，I、II为原演奏分组，文件索引不推定人数或兼奏。"
+WORK_SOURCE_GROUPS["qiaoran"] = {
+    "柳琴1-2": (["柳琴"], []),
+    "琵琶1-2": (["琵琶"], []),
+}
+
+
 def window_json(path):
     text = path.read_text(encoding="utf-8")
     return json.loads(text.split(" = ", 1)[1].strip().removesuffix(";"))
