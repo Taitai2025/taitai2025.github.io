@@ -17097,6 +17097,704 @@
       "sha256": "950e357cd0b380cda4e8af9de91c39aaa04b2b07fcf39dac46e825cec98c0559"
     }
   },
+  "honggaoliang": {
+    "01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 148387,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0059.pdf",
+      "sha256": "5cbd1eda41ce5658b0ebe5ad6e3cd914df01632840a15902bccc23714e9b0635"
+    },
+    "01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 206981,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0001.pdf",
+      "sha256": "e55bb14bc1d83e4718d05c93c449357aa931d67a5b11822ce0b357812dcb79ec"
+    },
+    "01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 144147,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0088.pdf",
+      "sha256": "bbba944cb19952b2c45667291417cfebabb3fca12206dc0a39b5fbea4186d4af"
+    },
+    "01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 198747,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0030.pdf",
+      "sha256": "d012d2e3c1e9a231c5e640fa4a29fd184f7e8bffdeaddc5a1c835317402fd2e4"
+    },
+    "02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 163823,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0060.pdf",
+      "sha256": "60107ad4c36850d1138fe90e46ff75cf955ea7b35b88d7a6fcde173daca5c7b8"
+    },
+    "02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 222641,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0002.pdf",
+      "sha256": "7a7beb7b5baaded1594f0c8eb0e8ce6deef99d51504e3a6960e6e94beca5dd38"
+    },
+    "02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 163619,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0089.pdf",
+      "sha256": "7dd7844594d674612d1d1b79654c3aec0bfe1a55151a2561d2f169137401841f"
+    },
+    "02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 219165,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0031.pdf",
+      "sha256": "3eb452be204565c12795640635dd692705cc771001772b8d95e4459e2ab97664"
+    },
+    "03_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 160842,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0061.pdf",
+      "sha256": "59a739452cabdf82d475992ffd2ffdc36c8d11b80f5aa16c23f8a46c4b5644a5"
+    },
+    "03_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 219953,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0003.pdf",
+      "sha256": "b6e33697cb42d57663376ed4fec7ac08cca5678aa209416aeb56cc96a7bc25c5"
+    },
+    "03_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 151405,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0090.pdf",
+      "sha256": "8f1f48e278eba6fff17abab061088690ed58c3820e0451a70bfd6be921171cce"
+    },
+    "03_高音笙_首调_带主旋律.pdf": {
+      "bytes": 207069,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0032.pdf",
+      "sha256": "dd827c222be8dff1461562abf8a3ac7fad20f2bdc89bf59f2a353ca4bb82ef0e"
+    },
+    "04_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 171439,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0062.pdf",
+      "sha256": "751358f8faed35b66d9d8f33e47d7d1107f0f53d7b7d06be4dd2c0c48bdd2772"
+    },
+    "04_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 231329,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0004.pdf",
+      "sha256": "6131f60d212cc7c2b0fb63e67dd43c810bc40b3d6008c62b7139069a3b2ee363"
+    },
+    "04_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 189781,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0091.pdf",
+      "sha256": "7f16daed89f7d9c350c374721246182e528b84c05f713a2a835b6cee54b7e8a5"
+    },
+    "04_中音笙_首调_带主旋律.pdf": {
+      "bytes": 247458,
+      "pages": 7,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0033.pdf",
+      "sha256": "07acec1a3f6871b4195b4a94ec8504bfe1fb6a1aebc9fd02c8b87a9b72eb4058"
+    },
+    "05_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 137306,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0063.pdf",
+      "sha256": "c135a3addc04272305e0b9872c9e163d591fb6a2104969a21e7c2e405a130871"
+    },
+    "05_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 195947,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0005.pdf",
+      "sha256": "6d06e0e8661a10bd003914f6a0ac55dbdd004b1a22555f5d6b55082606b9ce6f"
+    },
+    "05_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 144784,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0092.pdf",
+      "sha256": "40e4380ed401221606e260f9c733c3491919a0086cc6ae32b7004f8f01ecddcb"
+    },
+    "05_低音笙_首调_带主旋律.pdf": {
+      "bytes": 200280,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0034.pdf",
+      "sha256": "6ae9cb47e1f395724ffa4937699ebdc6d36315f7a1f17459f1ade735a5443919"
+    },
+    "06_高音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 121410,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0064.pdf",
+      "sha256": "cfb9a9b0f8abac0ea5306de882b98d9ef8d70bfff2685d1b9bbb8fedfd22b1f4"
+    },
+    "06_高音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 179873,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0006.pdf",
+      "sha256": "f40148049ab1d550e947eed102f0ad38d98731fad9f909a8ff36121e98e9b77b"
+    },
+    "06_高音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 122936,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0093.pdf",
+      "sha256": "07a61b990094c50f52a09e61ac2cbe243c13b4f9a522c604290ed1227d5b1185"
+    },
+    "06_高音唢呐_首调_带主旋律.pdf": {
+      "bytes": 177469,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0035.pdf",
+      "sha256": "300d0b7094d2049354413f1564c9c85f3362efd0c8711fe8568442b93b2fd59a"
+    },
+    "07_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 123313,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0065.pdf",
+      "sha256": "3942efc8c50168afab506a918c0060d1733a3c1b5a4397c4f99dc4b05995bd7e"
+    },
+    "07_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 181942,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0007.pdf",
+      "sha256": "acb84a90f4d3fdaeaa21650f6e843dd2f9b3d3460f107318ad7a498f75f5d222"
+    },
+    "07_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 135781,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0094.pdf",
+      "sha256": "26f51399596c42e67fec1267265cf297c46493fa5824c259d4fe14921092005e"
+    },
+    "07_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 192114,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0036.pdf",
+      "sha256": "f9b62ffe41bcf0e6ea0ed7b11e8ce93a281983b440b47770ecf2dfef2b74a863"
+    },
+    "08_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 131711,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0066.pdf",
+      "sha256": "b95b303a88145d2f9167db513a47818f6e48aacf3f9871c5a9f4a78f005a7c68"
+    },
+    "08_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 191532,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0008.pdf",
+      "sha256": "2eb862e196786e9c4bb9b5b57538b770af4d8cdba1e99bcdd794aadde4ac2812"
+    },
+    "08_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 140933,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0095.pdf",
+      "sha256": "68f10bdbae5064bfb8bac85b84de9bdd886a881985565783530be61c18e89927"
+    },
+    "08_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 196471,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0037.pdf",
+      "sha256": "d081d1364a5426e1de6f157cf7ae94383c615c8f9952db340a6571f86c0d9f67"
+    },
+    "09_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 149338,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0067.pdf",
+      "sha256": "1e57bacb9c18eda8af42d3a9bec01db7001b33fbb4edeb5f9dce8af69e94a622"
+    },
+    "09_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 209617,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0009.pdf",
+      "sha256": "6252751123118e7afc8e7b0d23d4e5806174683f94974446851f55354748483c"
+    },
+    "09_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 142720,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0096.pdf",
+      "sha256": "f5915d689aea8b85cf52b5444d0984874ce3b8535ff7fa36424e9391db196110"
+    },
+    "09_柳琴_首调_带主旋律.pdf": {
+      "bytes": 199004,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0038.pdf",
+      "sha256": "ab81e330fd05aadda66986723e8f0bdd33dae21dc8b007e189634cc27f4c7cc4"
+    },
+    "10_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 174303,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0068.pdf",
+      "sha256": "a835b4d45c80079ac70d48e14c007549b4a4fede1ab26629d10e651ecad08a52"
+    },
+    "10_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 232929,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0010.pdf",
+      "sha256": "21fd0e8f27e24c23a4645e06e87d7542452d74610c34b874549548d73bb157ec"
+    },
+    "10_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 161029,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0097.pdf",
+      "sha256": "48f04697ef99ca0a0e3c26aaa3e467682d75e3e35e24f2271be2f8e43d133af4"
+    },
+    "10_琵琶_首调_带主旋律.pdf": {
+      "bytes": 216348,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0039.pdf",
+      "sha256": "7eaaa3312bbbd0e762bc9c3322534d174db6cf4d676485f6641d7a9cd80fb15d"
+    },
+    "11_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 156703,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0069.pdf",
+      "sha256": "56dae26f6caf11ccbb13484ad1f0dc6d9be41723b08eaeac1478ba4c666b1db4"
+    },
+    "11_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 215985,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0011.pdf",
+      "sha256": "4f5e26fb3623e7f75481cdd6a28bed1c516b5cf4df95b98f50e872165aff5178"
+    },
+    "11_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 160021,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0098.pdf",
+      "sha256": "0c01c29354a82bc06880bb6b268fe8f872da19a1e472c12e43063aedc16e79e3"
+    },
+    "11_扬琴_首调_带主旋律.pdf": {
+      "bytes": 217389,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0040.pdf",
+      "sha256": "4c1c0bbf10a0d44ff2ee27445427e2a166e336f3ef3df8c31f9c1ec2c3c8f486"
+    },
+    "12_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 211200,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0070.pdf",
+      "sha256": "66b8b451dcbb938d4854af69393d2a9817a8e8b8fc1fea8af3e628087d443f52"
+    },
+    "12_中阮_固定调_带主旋律.pdf": {
+      "bytes": 271187,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0012.pdf",
+      "sha256": "8ad69c2de8afeb538f443cd00628e71bb2bde8b58dd9c2c3f58b63b292898ae2"
+    },
+    "12_中阮_首调_不带主旋律.pdf": {
+      "bytes": 238156,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0099.pdf",
+      "sha256": "663098251a4cdbc9765a7b581df86a0e49fb51ef81813fd8c7fecda58e673ba9"
+    },
+    "12_中阮_首调_带主旋律.pdf": {
+      "bytes": 295193,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0041.pdf",
+      "sha256": "c11a45015a1061c52579022331d351bf070720fb7b50e75cb3ab4e4e227d98a5"
+    },
+    "13_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 197519,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0071.pdf",
+      "sha256": "b2938e2da1a26cf2f1677380ccc36783b70442df844d985a8c72fbc9e769ae94"
+    },
+    "13_大阮_固定调_带主旋律.pdf": {
+      "bytes": 258124,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0013.pdf",
+      "sha256": "add97094dec3ef8352c901f4cb55cbf65fe6a4974889bd96e13a97ee4d87a5cf"
+    },
+    "13_大阮_首调_不带主旋律.pdf": {
+      "bytes": 217637,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0100.pdf",
+      "sha256": "702f82f3fc72c96b1bbdf663ca1896cd6281cd15423f450d7bb0db3c36b6bd08"
+    },
+    "13_大阮_首调_带主旋律.pdf": {
+      "bytes": 276152,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0042.pdf",
+      "sha256": "bfd13cd29186d5b9b594b6c74138389aa026da4d5ae42a364fb32abdce01468f"
+    },
+    "14_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 293780,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0072.pdf",
+      "sha256": "cb7b1b00da2a8fbc102f69a19aeae932617f193a186e8361cafe8ef34580f2f1"
+    },
+    "14_古筝_固定调_带主旋律.pdf": {
+      "bytes": 377325,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0014.pdf",
+      "sha256": "e9dfd56b26dcc5684155b3bcd569d14e52cbdc25e204e2dcd747fcf7edc451c3"
+    },
+    "14_古筝_首调_不带主旋律.pdf": {
+      "bytes": 311952,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0101.pdf",
+      "sha256": "73391ef9cd991005e0748a7c3f56c13997a22b88e5ddfcbb8492fc3bd6493845"
+    },
+    "14_古筝_首调_带主旋律.pdf": {
+      "bytes": 369715,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0043.pdf",
+      "sha256": "e522896582ffa6d850716eebdffb7d28c67ee539b9a5b5a3801228b79f8c5889"
+    },
+    "15_竖琴_固定调_不带主旋律.pdf": {
+      "bytes": 239963,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0073.pdf",
+      "sha256": "5f7dbb070e33c53bc9e714be7b1b8f6e63af04e0e11e775fc90109e87f626b05"
+    },
+    "15_竖琴_固定调_带主旋律.pdf": {
+      "bytes": 302712,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0015.pdf",
+      "sha256": "05ecc169e5c05772f5191b0bfdaf7e5e21f910ddd2a16aae287fcfcc8c44e1d4"
+    },
+    "15_竖琴_首调_不带主旋律.pdf": {
+      "bytes": 235757,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0102.pdf",
+      "sha256": "6a2d40c45d3d1c7c205de2260c86671ee517e4b2935a10fe6ef696dfca1670c4"
+    },
+    "15_竖琴_首调_带主旋律.pdf": {
+      "bytes": 294674,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0044.pdf",
+      "sha256": "a7e5b482e3d15b43555670664e0c5271b1d9d5beeccd406285a9ff0d3bb7a0bd"
+    },
+    "16_钢片琴_固定调_不带主旋律.pdf": {
+      "bytes": 117309,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0074.pdf",
+      "sha256": "a31f0cc10851fd0ec297d4548a6736fb53b79f6cd3fc422d989fef5294196dfa"
+    },
+    "16_钢片琴_固定调_带主旋律.pdf": {
+      "bytes": 176055,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0016.pdf",
+      "sha256": "8d954f783c33f2a38e903c0dba7a72bd3ec6c90ac5e5254443c416d96ab94872"
+    },
+    "16_钢片琴_首调_不带主旋律.pdf": {
+      "bytes": 116867,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0103.pdf",
+      "sha256": "b08c99c56ff931933e29372ac538a2d315ff944335d43c2a00cd1543887bef68"
+    },
+    "16_钢片琴_首调_带主旋律.pdf": {
+      "bytes": 171955,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0045.pdf",
+      "sha256": "0ba0c39a26a1a69c1a9a9bd9eebe860c3393c00390fd755c2c9f6dc47f7185af"
+    },
+    "17_管钟_固定调_不带主旋律.pdf": {
+      "bytes": 109188,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0075.pdf",
+      "sha256": "5ce290ed46abc9d3ecbbefbeeeac61381c2146fbfe6ce97dec05ce70ed09f13f"
+    },
+    "17_管钟_固定调_带主旋律.pdf": {
+      "bytes": 170257,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0017.pdf",
+      "sha256": "758224a8665fd5aca90d0669f258b095876c4420917661a948e5e958a340cb35"
+    },
+    "17_管钟_首调_不带主旋律.pdf": {
+      "bytes": 111642,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0104.pdf",
+      "sha256": "a2dfd57c5fca3472697ecdf7646ed7bfa1268ce7eb6f1874cad2d4fdd2f588ec"
+    },
+    "17_管钟_首调_带主旋律.pdf": {
+      "bytes": 169437,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0046.pdf",
+      "sha256": "01d405e4afaddda280330e143c31138daecaabd446ab9bc9512e792dde3b4810"
+    },
+    "18_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 123400,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0076.pdf",
+      "sha256": "6ca993d2ebb2ee388cba33dbe1587be92c4744149740da5e581a8f8ad7431185"
+    },
+    "18_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 205249,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0018.pdf",
+      "sha256": "14a8c979aa149cda8cd94442e5009cb199d49bab93925b1d33c5a3aa7b460d06"
+    },
+    "18_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 128803,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0105.pdf",
+      "sha256": "5e9c9c9de7c56e84491a823c8443848ffdfe21fc3fa9430cbf1667acd6c07867"
+    },
+    "18_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 206930,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0047.pdf",
+      "sha256": "9ca4ec3a2eb00cc13425a1132142a7a2f4a5a6e0df2b0feef491173e3975dbb7"
+    },
+    "19_大军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 96153,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0077.pdf",
+      "sha256": "ea0b19209111fc52f3f1dc4bf56c202e1a109db6649e5fc7aaae182cdaeb82e0"
+    },
+    "19_大军鼓_固定调_带主旋律.pdf": {
+      "bytes": 176736,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0019.pdf",
+      "sha256": "d4751201e1029e8d1db5f4e831e8652c395c3d829f91cfb9cb6235c434a9c85c"
+    },
+    "19_大军鼓_首调_不带主旋律.pdf": {
+      "bytes": 96120,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0106.pdf",
+      "sha256": "3b2b70cd03e00609e0e723219cfb5ac60f9374b661dcacd77e62e3d0ca17b796"
+    },
+    "19_大军鼓_首调_带主旋律.pdf": {
+      "bytes": 176140,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0048.pdf",
+      "sha256": "b8f123c31fb0094559967c1e1a761dc46380f03ffcfb8b2e8b7cede39d3c39d9"
+    },
+    "20_中国大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 102019,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0078.pdf",
+      "sha256": "de984f4d3f3f2c385390c81e91f907f8e8d5bf2386eaba944d65f5ecfd98f989"
+    },
+    "20_中国大鼓_固定调_带主旋律.pdf": {
+      "bytes": 183060,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0020.pdf",
+      "sha256": "e7396383bf51e572acf186622fa3509db1c83a0bc047f406263ce1833fcbd9f6"
+    },
+    "20_中国大鼓_首调_不带主旋律.pdf": {
+      "bytes": 102003,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0107.pdf",
+      "sha256": "da906800d4804292f4b27ddd3f84a890ee1c7a71bc9d743991b72820645c3857"
+    },
+    "20_中国大鼓_首调_带主旋律.pdf": {
+      "bytes": 181759,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0049.pdf",
+      "sha256": "8209d8384c61726f44c5109e7ce158ae68185cb6f9abba3de6ad4cb35487a471"
+    },
+    "21_小军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 113697,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0079.pdf",
+      "sha256": "6c3edb9573881a2a0381e3b8c6f3f32e4dd0052d968b1dcb6966b31c9ea5dc9b"
+    },
+    "21_小军鼓_固定调_带主旋律.pdf": {
+      "bytes": 193465,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0021.pdf",
+      "sha256": "c98a9a6a4fc0920fdf76885f79cdaa0090cbc2d0f6dd7488afbc072e11f81724"
+    },
+    "21_小军鼓_首调_不带主旋律.pdf": {
+      "bytes": 113452,
+      "pages": 2,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0108.pdf",
+      "sha256": "d052d23a8b92b1b630949cd48252e587fdf7a78cc78195e87b8503acd1ace4da"
+    },
+    "21_小军鼓_首调_带主旋律.pdf": {
+      "bytes": 193225,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0050.pdf",
+      "sha256": "08b778a91b2f9a77ddeb4e83e33f5c641aa848590e4cec01f91f0f89569307c7"
+    },
+    "22_大军镲_固定调_不带主旋律.pdf": {
+      "bytes": 91052,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0080.pdf",
+      "sha256": "eab51310fef550b3d41f167c602563b2cd748fa6a0b32b393aa490653548a766"
+    },
+    "22_大军镲_固定调_带主旋律.pdf": {
+      "bytes": 171017,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0022.pdf",
+      "sha256": "ef47509030b7aefc0cd2c60b39e72ff27b4aaf3bdd84aad2e7efeab635ed2133"
+    },
+    "22_大军镲_首调_不带主旋律.pdf": {
+      "bytes": 90802,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0109.pdf",
+      "sha256": "d70c5de6f5b241a1a908801dc2aaeb519e3f95d18e031c54d20fbd0e6dde017c"
+    },
+    "22_大军镲_首调_带主旋律.pdf": {
+      "bytes": 170453,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0051.pdf",
+      "sha256": "90733e5eed1021a77d67a573573e06dab17a68441308ec7ade44363cf8733337"
+    },
+    "23_吊镲_固定调_不带主旋律.pdf": {
+      "bytes": 93271,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0081.pdf",
+      "sha256": "e2d28b10e667b2b96f9d90b8e8751dbc27c1552267afaa9e4c7eb2349df28b68"
+    },
+    "23_吊镲_固定调_带主旋律.pdf": {
+      "bytes": 173609,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0023.pdf",
+      "sha256": "bcac17dd9db3d40df3dfba2e96197debc437094cb1dbf5f489fa1d196fe3e8e7"
+    },
+    "23_吊镲_首调_不带主旋律.pdf": {
+      "bytes": 93058,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0110.pdf",
+      "sha256": "7aa0f7d5db2c1109967bb54f195228d41e4cdcb6f615371c82c9cf26ba588108"
+    },
+    "23_吊镲_首调_带主旋律.pdf": {
+      "bytes": 173016,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0052.pdf",
+      "sha256": "cf7596fa36b85e8a2b2541da53ec5086e7883bf1d8ef41d87a41f7938934acf4"
+    },
+    "24_低锣_固定调_不带主旋律.pdf": {
+      "bytes": 88983,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0082.pdf",
+      "sha256": "c592ca3e6c6c5869d34277742e445e03025f7c2e9e60a5a97752cad77cafe299"
+    },
+    "24_低锣_固定调_带主旋律.pdf": {
+      "bytes": 169604,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0024.pdf",
+      "sha256": "865f8b60f59164006253825a3439f98db22ea96ac2dc834f0e80e2caa5ea6a9c"
+    },
+    "24_低锣_首调_不带主旋律.pdf": {
+      "bytes": 88770,
+      "pages": 1,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0111.pdf",
+      "sha256": "d552d8c9e6945d7a1c8ab7626ffb9d08444bfd9a253000bf95ca8fd59c54f832"
+    },
+    "24_低锣_首调_带主旋律.pdf": {
+      "bytes": 168848,
+      "pages": 4,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0053.pdf",
+      "sha256": "9c12a84a8420d824e0e5499250ae08423fa7c419ce9a6ef685adbeb60745aae0"
+    },
+    "25_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 161402,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0083.pdf",
+      "sha256": "dfb2aabd31fa5ab3c569f91b2eced164427ffa2ea4338485476d452a14b3e1ff"
+    },
+    "25_高胡_固定调_带主旋律.pdf": {
+      "bytes": 221729,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0025.pdf",
+      "sha256": "dda0b76b5525348774666b75fb71903b29e80b67e99b78de876432ccf78f1720"
+    },
+    "25_高胡_首调_不带主旋律.pdf": {
+      "bytes": 150976,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0112.pdf",
+      "sha256": "412d987bb355e3f330b1646bc6656d492e407bff9f15c37a42208069c0297949"
+    },
+    "25_高胡_首调_带主旋律.pdf": {
+      "bytes": 206445,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0054.pdf",
+      "sha256": "209e31cdba62508933829eb7c22446b48b581d88e0fd950b8f822a15de76c110"
+    },
+    "26_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 147497,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0084.pdf",
+      "sha256": "1edddb56a73c235bfdc2f53b241dac26a74e6434469c2d82221b0b10307a7533"
+    },
+    "26_二胡_固定调_带主旋律.pdf": {
+      "bytes": 206475,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0026.pdf",
+      "sha256": "1350e98a7e9bc4897c83a0f01f1ad5bbb1ddff9338144f98a5b3055c9bf28bec"
+    },
+    "26_二胡_首调_不带主旋律.pdf": {
+      "bytes": 142367,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0113.pdf",
+      "sha256": "54686ffece8eb24f058a52668b66b9eee9fbe630af779ae7fdc0f586b6270a3d"
+    },
+    "26_二胡_首调_带主旋律.pdf": {
+      "bytes": 196631,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0055.pdf",
+      "sha256": "1df2b636960d96c2d48d1cd1bd188c0471f9ea3ce504a6ddaa6fbea06a4d9838"
+    },
+    "27_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 157214,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0085.pdf",
+      "sha256": "7cdb5a3ade9f91526772cda8dfb2dd77654793b5ba5c39825534006e155b7900"
+    },
+    "27_中胡_固定调_带主旋律.pdf": {
+      "bytes": 216252,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0027.pdf",
+      "sha256": "766f0de994676c028d5b0af5a1d3809c1bdd23877763bae4da89ebe5e41bcc6a"
+    },
+    "27_中胡_首调_不带主旋律.pdf": {
+      "bytes": 174517,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0114.pdf",
+      "sha256": "79f453a66b1776c8ab85ace4ce0750a7fdf8371791076c6e4c80fe7c679a394f"
+    },
+    "27_中胡_首调_带主旋律.pdf": {
+      "bytes": 229693,
+      "pages": 6,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0056.pdf",
+      "sha256": "d7f0124443d4956923b3235b09136df9e67e0e7322a64dfaa36a02001e320c65"
+    },
+    "28_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 153583,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0086.pdf",
+      "sha256": "c3a1da07090f3a2f9282566b949734b29311471c5a21f27d1da0d16660969aea"
+    },
+    "28_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 210572,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0028.pdf",
+      "sha256": "0059a36103d9af044cfb75c7d189a3c075e70b7309907115d37499fe5306631c"
+    },
+    "28_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 166373,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0115.pdf",
+      "sha256": "256ffe382bd3e67a4ff1ca89c6701aad0c3ca585876b6557b75d791c08af42da"
+    },
+    "28_大提琴_首调_带主旋律.pdf": {
+      "bytes": 219144,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0057.pdf",
+      "sha256": "a683fe8d234c04d8555284bd9bf7b06a3bb77c7640fa8aaae24550ca7fcea6ce"
+    },
+    "29_贝司_固定调_不带主旋律.pdf": {
+      "bytes": 167709,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0087.pdf",
+      "sha256": "db8abdfe8dbf611262041505f10fb88cc1a3a1998980790ddc8b64131015f0e6"
+    },
+    "29_贝司_固定调_带主旋律.pdf": {
+      "bytes": 225483,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0029.pdf",
+      "sha256": "394219ed8fc5bbb71a2c338a9d829531917525515159562b1ad74e4a2c62e387"
+    },
+    "29_贝司_首调_不带主旋律.pdf": {
+      "bytes": 177370,
+      "pages": 3,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0116.pdf",
+      "sha256": "54ea8637c526bcfdea2a833034e2134a648a765ffeb6c8daa50d54cab4dfe272"
+    },
+    "29_贝司_首调_带主旋律.pdf": {
+      "bytes": 231399,
+      "pages": 5,
+      "path": "parts/honggaoliang/minyue-jianpu-gb2025-honggaoliang-20261204-v1-9fe86326fddeabbc/0058.pdf",
+      "sha256": "535d7e1a6493964b3dd7e83c7f602bbe2eee01239934666d7fc21258fcd4a48d"
+    }
+  },
   "hongloumeng-zuqu": {
     "三弦_固定调_不带主旋律_01_序曲.pdf": {
       "bytes": 156389,
