@@ -42,6 +42,7 @@ FAMILIES = {
 CATEGORY = {name: family for family, names in FAMILIES.items() for name in names.split()}
 CATEGORY["唢呐"] = "民族管乐"
 SCOPE_NOTES = {
+    "honggaoliang": "保留所提供分谱的29个乐器（组），按原谱名称索引；编号、合并谱和打击乐分工不用于推定演奏员人数或兼奏。",
     "chiweiduiyuan-wucundaowu": "保留原总谱33个演奏声部分组；1与2、3与4等合并谱不拆分，合成低音I、II沿用原称。文件索引不推定人数或兼奏。",
     "fengnian-ji": "25个原总谱乐器分别制谱；隐藏的休止谱表已补足全曲位置，低箔名称依原谱保留。",
     "qicai-zhihe": "33个原分谱分册含筝独奏与筝两个独立分册；原谱注明钢琴可不用。七章有兼奏及打击分工变化，文件索引不等于每章到场人数。",
