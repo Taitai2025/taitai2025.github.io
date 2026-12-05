@@ -1987,5 +1987,63 @@
       "紫·天之歌",
       "橙·太阳歌"
     ]
+  },
+  {
+    "title": "红高粱",
+    "slug": "honggaoliang",
+    "version": "2026-12-04 · 国标核对与独立复核版",
+    "note": "按所提供原分谱汇编整理为连续整曲，保留29个乐器（组），不另造分乐章版本。固定调、首调各有带主旋律提示和不带新增提示两版；上方小字提示用于合奏定位，正式演奏声部为本乐器行。原谱歧义、补拍与速度字形处理随完整交付包明示。",
+    "combined": [
+      {
+        "label": "全套分谱合订本",
+        "bytes": 11411558,
+        "pages": 425,
+        "sha256": "db514c4684aaf088279656f6eecd7895af404ace6326f655ab703c86552e8a7e",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-honggaoliang-20261204-v1/honggaoliang-combined.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部独立分谱 ZIP",
+        "bytes": 20401663,
+        "count": 116,
+        "sha256": "9fe86326fddeabbc5f18a88470c62203599fb0099b1fc33230fae2514a4ac75a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-honggaoliang-20261204-v1/honggaoliang-parts-01.zip"
+      }
+    ],
+    "fullScores": [],
+    "complete": [
+      {
+        "label": "完整交付 ZIP · 分谱、合订本与说明",
+        "bytes": 31570841,
+        "count": 116,
+        "sha256": "de3cfdee60ec00f789790527c0139be9642337668ea60d598b33b7bb71cb6262",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-honggaoliang-20261204-v1/honggaoliang-complete.zip"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "阿鲲 作曲；兰添 编配",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "红高粱",
+      "阿鲲",
+      "兰添编配",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "29个乐器组"
+    ],
+    "summary": "29个乐器（组）各四版，共116份独立简谱、422页谱面正文；425页合订本含可点击目录及书签。完整交付包附使用校勘说明、独立审查记录和文件校验表。",
+    "quality": "独立内容与排版复核通过；已发现必改项关闭，原谱疑点明示",
+    "contentReview": "按GB/T 46845—2025适用条款核对，参照《太阳颂》紧凑排版，谱行内容排至右边界。最终R3内容与排版审查均通过；全量程序检查与实际目视抽查范围在随包报告分别列明，不称作全部逐页逐音人工校读或第三方国标认证。中阮第83小节补四分休止以[0]和页下注明，第106小节保留可辨读的Andante而不猜测损坏速度数字；首调1=F（D作6）为编订读法。",
+    "rights": "密码查阅；原作、编配及原谱权利归相应权利人",
+    "rightsBasis": "资料提供者明确要求按既有方式在本人主页发布本次翻谱文件；本记录不扩张原作、编配与原谱授权范围。",
+    "creditSource": "阿鲲作曲、兰添编配；署名及记谱依据用户提供原分谱汇编与随最终版本保存的校勘说明。",
+    "movements": [
+      "全曲（连续整曲，不另设分乐章版本）"
+    ],
+    "partCount": 116,
+    "priority": 0
   }
 ]
