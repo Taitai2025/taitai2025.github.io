@@ -28847,6 +28847,200 @@
       "sha256": "40b8082baf9d40217cf96a073340b2f2b8cc3ddb11c284e2a30bfe3041d7d96c"
     }
   },
+  "qiaoran": {
+    "01_柳琴1-2_固定调_不带主旋律.pdf": {
+      "bytes": 243190,
+      "pages": 4,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0017.pdf",
+      "sha256": "1b95d794fa0aac23555ccc3685806599fee99176ca06237b281df6f405527dfa"
+    },
+    "01_柳琴1-2_固定调_带主旋律.pdf": {
+      "bytes": 409903,
+      "pages": 11,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0001.pdf",
+      "sha256": "d9d635090f7a5028f184649301a507a98ecef6c86f4f030535e86b530ee40599"
+    },
+    "01_柳琴1-2_首调_不带主旋律.pdf": {
+      "bytes": 237510,
+      "pages": 4,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0025.pdf",
+      "sha256": "2af33429460b25d72b0054cb49778d007ab0e5f21aa477e22638c499bb90dabf"
+    },
+    "01_柳琴1-2_首调_带主旋律.pdf": {
+      "bytes": 396575,
+      "pages": 11,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0009.pdf",
+      "sha256": "490aa2836af28a36d1dc40d0e487407ec69ae190c5f94bac8f1f493befb61b39"
+    },
+    "02_琵琶1-2_固定调_不带主旋律.pdf": {
+      "bytes": 312991,
+      "pages": 7,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0018.pdf",
+      "sha256": "da3480deb0f396a9c33815f56ce4ce731a93c78280f88eafddfe5bafc392977d"
+    },
+    "02_琵琶1-2_固定调_带主旋律.pdf": {
+      "bytes": 474515,
+      "pages": 13,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0002.pdf",
+      "sha256": "90c8d907be74bc4496ef0395e8b2c4111fd738b465af07bae8c70cf1af1a6509"
+    },
+    "02_琵琶1-2_首调_不带主旋律.pdf": {
+      "bytes": 323439,
+      "pages": 7,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0026.pdf",
+      "sha256": "5b3efc04e78e129c36850e1740039bb251fb90603f2703d4f974d61b2e16250f"
+    },
+    "02_琵琶1-2_首调_带主旋律.pdf": {
+      "bytes": 476211,
+      "pages": 13,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0010.pdf",
+      "sha256": "2c596298ee259022aba1c751377ed1406cb4ba0c27e5fcafe39036f70dfb4bb4"
+    },
+    "03_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 332274,
+      "pages": 9,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0019.pdf",
+      "sha256": "d79cce522373a168903d3f7f4d4021a54f17e3a6a368d3b2f61c5c50ff48e4d1"
+    },
+    "03_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 497521,
+      "pages": 16,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0003.pdf",
+      "sha256": "232e405dd8034805fe8141a84aad406866cd9b81f0061c28763150805450567f"
+    },
+    "03_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 372025,
+      "pages": 9,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0027.pdf",
+      "sha256": "178df392f260279b7d8b5bdd3caf8c37aa8e7127fd1cf09f8db26e078da5a8c0"
+    },
+    "03_扬琴_首调_带主旋律.pdf": {
+      "bytes": 532210,
+      "pages": 16,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0011.pdf",
+      "sha256": "5feec1ca6140b319c40f2722062b8372c4ac0b62073d3af99719a2e6ec5ffec9"
+    },
+    "04_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 230473,
+      "pages": 4,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0020.pdf",
+      "sha256": "dcaf524ea6d28c1790436f9bf97491ab3973907ed64794b17a5cd166dc56f99d"
+    },
+    "04_中阮_固定调_带主旋律.pdf": {
+      "bytes": 399037,
+      "pages": 10,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0004.pdf",
+      "sha256": "f0962d2d28ce1899a513349265f126f8851de4a091e8cdb2afd52fdff1f0d344"
+    },
+    "04_中阮_首调_不带主旋律.pdf": {
+      "bytes": 253936,
+      "pages": 4,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0028.pdf",
+      "sha256": "c60a0f7d70de8f898ca3d3d1359ccc47a1d2e722bdea51ca25f5882224fd09d9"
+    },
+    "04_中阮_首调_带主旋律.pdf": {
+      "bytes": 415902,
+      "pages": 10,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0012.pdf",
+      "sha256": "afc95385928fb5c4bcc3b5bee427da20bf1bc709455b0a4347d19b4957ffd59a"
+    },
+    "05_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 280687,
+      "pages": 4,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0021.pdf",
+      "sha256": "b8a8bfb147e1157df6093cc58b6a6a6d6bfa71d6f76e4bf0b90f567accc55c24"
+    },
+    "05_大阮_固定调_带主旋律.pdf": {
+      "bytes": 451694,
+      "pages": 10,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0005.pdf",
+      "sha256": "7d2ed2668f2bf3fda9171db1168e54167f8e0c77d37bf176f83741c48cba6ae5"
+    },
+    "05_大阮_首调_不带主旋律.pdf": {
+      "bytes": 305046,
+      "pages": 4,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0029.pdf",
+      "sha256": "f0804e8e83fbb531c93e7b9554b1f4140941062b6e96986d42a7308dd7c96c84"
+    },
+    "05_大阮_首调_带主旋律.pdf": {
+      "bytes": 467311,
+      "pages": 10,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0013.pdf",
+      "sha256": "5fdeb4333ac8d90ee9dbf0fb775121e5047877e6bcabf2daeeee0ac444f7b574"
+    },
+    "06_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 279644,
+      "pages": 7,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0022.pdf",
+      "sha256": "8382df2c919562cf7285ea063dafecc74fc4b91310ef3c26c57a863082b6a0e4"
+    },
+    "06_古筝_固定调_带主旋律.pdf": {
+      "bytes": 448087,
+      "pages": 14,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0006.pdf",
+      "sha256": "377e65d0ae1892717eb8e80cf2ff2e57c1fdcb7d26401c3a22cb9ce1ab389a5d"
+    },
+    "06_古筝_首调_不带主旋律.pdf": {
+      "bytes": 305147,
+      "pages": 7,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0030.pdf",
+      "sha256": "cede0161168a5da91484c10382ecf905b77c5b3b8252e8191a45c5592308e9e8"
+    },
+    "06_古筝_首调_带主旋律.pdf": {
+      "bytes": 465875,
+      "pages": 13,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0014.pdf",
+      "sha256": "f49772d0c2b5f7877914ccc9ae1d05565910817c641a5c15a408f064fd7b5d81"
+    },
+    "07_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 221883,
+      "pages": 3,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0023.pdf",
+      "sha256": "927e9bcc0cca5a9d310e103982c8844a0c4e5b070a5399f70e284d3f4917acc9"
+    },
+    "07_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 391939,
+      "pages": 9,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0007.pdf",
+      "sha256": "d8855b98c792d0b176d1bd3dabd4c291f87aeabb771811c18e23b3ea8f788ba5"
+    },
+    "07_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 237826,
+      "pages": 3,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0031.pdf",
+      "sha256": "9daad7017d39c42b49b31957198618cb6e23c88e493aa64186452e31851d77b8"
+    },
+    "07_大提琴_首调_带主旋律.pdf": {
+      "bytes": 400116,
+      "pages": 9,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0015.pdf",
+      "sha256": "955d1aab57411be8fe110162c1f0cbb50d83719b2846206e4b9b551120ee01b3"
+    },
+    "08_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 199920,
+      "pages": 3,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0024.pdf",
+      "sha256": "3720c7552aa8c938a6997dd596b7c6ae0b81b5ab2b62cf1bd62944d38b6cd06b"
+    },
+    "08_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 370344,
+      "pages": 9,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0008.pdf",
+      "sha256": "c4c9eb566def1fef5d80ac2bf813e9375fbde4337dcaceca27080c656d47eddb"
+    },
+    "08_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 211367,
+      "pages": 3,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0032.pdf",
+      "sha256": "7c63293a8b0b27ef521fd3d33f75b363c01d6b32536fc8d1ed15155b497cee37"
+    },
+    "08_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 374873,
+      "pages": 9,
+      "path": "parts/qiaoran/minyue-jianpu-gb2025-qiaoran-20261205-v1-666ecd34a4d1dfb5/0016.pdf",
+      "sha256": "a4c27b12f5e0f7e5a82da78cf39720cc85614950fc7e9c6d44c2c75da407246c"
+    }
+  },
   "qicai-zhihe": {
     "0001_01·绿·风之歌｜01_筝独奏_固定调_带主旋律.pdf": {
       "bytes": 325343,
