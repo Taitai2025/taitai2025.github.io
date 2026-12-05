@@ -162,20 +162,32 @@ def gh(*args, allow_failure=False):
     return p
 
 
+def release_for_tag(tag):
+    # The release-by-tag endpoint can return 404 for an existing draft. The
+    # authenticated release list includes drafts, including those on later pages.
+    query = gh('api', f'repos/{REPOSITORY}/releases?per_page=100',
+               '--paginate', '--jq', '.[] | @json')
+    releases = [json.loads(line) for line in query.stdout.splitlines() if line.strip()]
+    require(all(isinstance(release, dict) for release in releases),
+            'Cannot verify the authenticated release list')
+    matches = [release for release in releases if release['tag_name'] == tag]
+    require(len(matches) <= 1, 'Multiple releases have the requested tag')
+    return matches[0] if matches else None
+
+
 def publish(m, paths):
     require(os.environ.get('GITHUB_REPOSITORY') == REPOSITORY
             and os.environ.get('GITHUB_REF') == 'refs/heads/main'
             and os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch',
             'Publication is restricted to a manually dispatched main-branch workflow')
-    query = gh('api', f'repos/{REPOSITORY}/releases/tags/{m["tag"]}', allow_failure=True)
-    if query.returncode:
-        require('HTTP 404' in query.stderr, 'Cannot verify whether release exists')
+    release = release_for_tag(m['tag'])
+    if release is None:
         with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', suffix='.md') as notes:
             notes.write(m['body']); notes.flush()
             gh('release', 'create', m['tag'], '--repo', REPOSITORY, '--draft', '--latest=false',
                '--target', os.environ['GITHUB_SHA'], '--title', m['title'], '--notes-file', notes.name)
-        query = gh('api', f'repos/{REPOSITORY}/releases/tags/{m["tag"]}')
-    release = json.loads(query.stdout)
+        release = release_for_tag(m['tag'])
+        require(release is not None, 'Cannot verify the newly created draft')
     require(release['draft'] is True, 'Refusing to modify an already public release')
     require(release['name'] == m['title'] and release['body'].strip() == m['body'].strip(),
             'Existing draft description differs')
