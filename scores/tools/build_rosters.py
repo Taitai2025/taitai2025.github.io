@@ -86,6 +86,10 @@ WORK_SOURCE_GROUPS["qiaoran"] = {
 }
 
 
+# REVIEWED 2026-12-05 shengsheng-buxi
+SCOPE_NOTES.update({'shengsheng-buxi': '保留原总谱28个声部，四种简谱各含全曲与五段；分奏仍在所属声部分谱内。括号中的打击乐名称只是源声部的已知乐器提示，“等”及换奏分工请读原谱；文件索引不推定演奏员人数或可兼奏安排。'})
+WORK_SOURCE_GROUPS.update({'shengsheng-buxi': {'次中音笙／低音笙': [['低音笙'], ['次中音笙（源声部原称）']], '打击乐1（大鼓／小军鼓）': [['大鼓', '小军鼓'], []], '打击乐2（三角铁等）': [['三角铁'], ['其他换奏乐器见原谱']], '打击乐3（镲等）': [[], ['镲类与其他换奏乐器（依原谱）']], '打击乐4（钟琴）': [['钟琴'], []], '打击乐5（颤音琴等）': [['颤音琴'], ['其他换奏乐器见原谱']], '打击乐6（管钟等）': [['管钟'], ['其他换奏乐器见原谱']]}})
+
 def window_json(path):
     text = path.read_text(encoding="utf-8")
     return json.loads(text.split(" = ", 1)[1].strip().removesuffix(";"))
