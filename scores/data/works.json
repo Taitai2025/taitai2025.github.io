@@ -75,22 +75,22 @@
   {
     "title": "寄少年",
     "slug": "ji-shaonian",
-    "version": "2026-12-04 · 简谱与矢量总谱独立复核版",
-    "note": "依据21页原总谱，保留22个器乐声部与第1—133小节；全曲为单乐章，不另设重复的分乐章版。四种简谱采用原谱记谱音区，主旋律为注明来源的编辑提示线；无固定音高打击乐保留节奏、鼓位及原演奏说明。筝的特殊折返刮奏图形、方向与跨页延续依原图恢复，原谱歧义及编辑处理见完整交付包。",
+    "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
+    "note": "依据21页原总谱，保留22个器乐声部与第1—133小节；全曲为单乐章。此次补齐高音笙、中音笙四版本的和弦各层附点，共8份分谱、192个附点；其余80份与原发布文件逐字节一致。音乐与原生矢量总谱内容沿用已复核版本。",
     "combined": [
       {
-        "bytes": 9509291,
-        "sha256": "ecd13ea73b0db0dcd64b77653cbbb876691d4baf6fffe8f40010fd1aea73c389",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261204-v1/ji-shaonian-combined.pdf",
+        "bytes": 9568552,
+        "sha256": "52713b3630fceb1b121ea9e71a53eaaeea6a89b57cd877bfe0cbfafd8df45fa5",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261205-v2/ji-shaonian-combined.pdf",
         "label": "全套简谱分谱合订本",
         "pages": 497
       }
     ],
     "parts": [
       {
-        "bytes": 19855542,
-        "sha256": "a997055f30fe9df03ef4ed485038b128887b9e7ebb32e495d37c448b9a14ce35",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261204-v1/ji-shaonian-parts-01.zip",
+        "bytes": 19896468,
+        "sha256": "701987c9b09b6517144c8bfc554e34b5897ce2d35b5578f4ed08fee4e3509557",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261205-v2/ji-shaonian-parts-01.zip",
         "label": "全部独立简谱分谱 ZIP",
         "count": 88
       }
@@ -98,8 +98,8 @@
     "fullScores": [
       {
         "bytes": 701505,
-        "sha256": "e38570fa1dc1a874d8e8de91f6651e0679d1d09156048404e9a2d47491717531",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261204-v1/ji-shaonian-staff-full-score.pdf",
+        "sha256": "607a38ff7b57b4ac7ebf139ced29d63a0830a70e5848ca6c3af50ba670e0d675",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261205-v2/ji-shaonian-staff-full-score.pdf",
         "label": "矢量五线谱总谱",
         "pages": 21
       }
@@ -107,10 +107,10 @@
     "fullScoreNotation": "staff",
     "packages": [
       {
-        "bytes": 50085364,
-        "sha256": "2d782e17b83c9ab80f960465695e5ab6052ec8b8bd822a1aac37423fae6c612a",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261204-v1/ji-shaonian-complete-protected.zip",
-        "label": "完整交付 ZIP · 含 MusicXML、SVG 与独立审查"
+        "bytes": 34597577,
+        "sha256": "300df49e245148cea1915367ca3bde892271ec6916ef9506d96f8a97a19a35f5",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ji-shaonian-20261205-v2/ji-shaonian-complete-protected.zip",
+        "label": "完整交付 ZIP · 含编辑源文件与独立审查"
       }
     ],
     "kind": "专业制谱",
@@ -125,18 +125,289 @@
       "不带主旋律",
       "矢量五线谱",
       "MusicXML",
-      "22个器乐声部"
+      "22个器乐分谱单元"
     ],
-    "summary": "22个器乐声部各四版，共88份独立简谱、494张谱页；合订本497页，另附21页矢量五线谱总谱、可编辑MusicXML与完整校核资料。",
-    "quality": "独立内容与版面复核完成；实际PDF、文件身份、口令保护及交付完整性已核验",
-    "contentReview": "依据GB/T 46845—2025、GB/T 46846—2025的适用条款核对。内容审查与版面审查分别记录覆盖范围；修订后已发现的必改项闭合。版面复核覆盖88份简谱与21页五线谱总谱，重点放大检查密集节奏、符号避让、筝特殊图形及跨页延续，核对合订本正文对应关系和行末对齐。本次为制作质量复核，不表示第三方认证，尚未登记实际试奏。",
+    "summary": "22个器乐分谱单元，共88份独立简谱、494张谱页；合订本497页，另附21页矢量五线谱总谱、可编辑源文件与完整校核资料。",
+    "quality": "独立内容、实际版面与交付组合复核完成；已核验文件身份、口令保护与目录对应关系",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容审查与版面审查分别记录覆盖范围，已发现的必改项逐轮修正。实际PDF全页总览结合密集小节及特殊符号放大核验；检查行末对齐、各版齐全、合订本正文对应关系及可编辑文件的音乐结构。本次为制作质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
     "rights": "密码查阅；原作及原谱权利归相应权利人",
     "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
-    "creditSource": "温展力作曲；署名及记谱依据用户指定的21页久梦曲谱同步总谱，来源与校勘记录随完整交付包保留。",
+    "creditSource": "温展力作曲；依据用户指定的21页久梦曲谱同步总谱。来源与校勘记录随完整交付包保留。",
     "movements": [
       "全曲（连续单乐章，第1—133小节）"
     ],
     "partCount": 88,
+    "priority": 0
+  },
+  {
+    "title": "在那遥远的地方（西部民歌主题组曲Ⅰ）",
+    "slug": "zai-na-yao-yuan-de-di-fang",
+    "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
+    "note": "依据顾冠仁1999年编曲的《西部民歌主题组曲Ⅰ》原总谱，第1—214小节。25个器乐分谱单元每个提供四种整曲版本，并为四个乐章分别提供同样四种版本，共500份独立PDF。分乐章版保留全曲小节号；高、中音唢呐与大三弦、大阮分别提取，原合组及兼奏依谱保留。五线谱总谱恢复34个有效音乐页，重复扫描页不重复排入。",
+    "combined": [
+      {
+        "bytes": 37567585,
+        "sha256": "833c45fdaaf0f7fe0332f4f467051cd8a5c3fee2725f70c635d5c24f000a5dc8",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zai-na-yao-yuan-de-di-fang-20261205-v1/zai-na-yao-yuan-de-di-fang-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 1491
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 100080540,
+        "sha256": "cbb2fc85e474db2bc08f14a5b7fb74e5b802368dc5180319d819fa6bc42ef942",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zai-na-yao-yuan-de-di-fang-20261205-v1/zai-na-yao-yuan-de-di-fang-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 500
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 856196,
+        "sha256": "20c2de0f5c751964adc83e455d612272ec77fcf0ead0b5177f09c2e48be2680f",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zai-na-yao-yuan-de-di-fang-20261205-v1/zai-na-yao-yuan-de-di-fang-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 34
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 239904099,
+        "sha256": "8d74349bb10359080ba1d8b0dce7b94bbef7f5acc1c7530418083636b439b8ff",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zai-na-yao-yuan-de-di-fang-20261205-v1/zai-na-yao-yuan-de-di-fang-complete-protected.zip",
+        "label": "完整交付 ZIP · 含编辑源文件与独立审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "顾冠仁（编曲）",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "在那遥远的地方",
+      "顾冠仁（编曲）",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "25个器乐分谱单元"
+    ],
+    "summary": "25个器乐分谱单元，共500份独立简谱、1480张谱页；合订本1491页，另附34页矢量五线谱总谱、可编辑源文件与完整校核资料。",
+    "quality": "独立内容、实际版面与交付组合复核完成；已核验文件身份、口令保护与目录对应关系",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容审查与版面审查分别记录覆盖范围，已发现的必改项逐轮修正。实际PDF全页总览结合密集小节及特殊符号放大核验；检查行末对齐、各版齐全、合订本正文对应关系及可编辑文件的音乐结构。本次为制作质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "顾冠仁编曲（1999年）；据用户指定的久梦同步《西部民歌主题组曲Ⅰ·在那遥远的地方》总谱。来源与校勘记录随完整交付包保留。",
+    "movements": [
+      "第一乐章：马车夫舞曲（第1—49小节）",
+      "第二乐章：在那遥远的地方（第50—85小节）",
+      "第三乐章：掀起你的盖头来（第86—148小节）",
+      "第四乐章：青春舞曲（第149—214小节）"
+    ],
+    "partCount": 500,
+    "priority": 0
+  },
+  {
+    "title": "德音",
+    "slug": "de-yin",
+    "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
+    "note": "依据李博禅《德音》（2014，Op.30）57页原总谱，第1—182小节，保留六位器乐分谱及原八谱表的归属。笛子、高音笙、二胡、二胡（兼中胡）、中阮、扬琴各有四版；二胡兼中胡按原谱换奏。自由奏保留原音列、无音头符干及非定量图形，不补造未指定的音高或节奏。全曲为连续单乐章。",
+    "combined": [
+      {
+        "bytes": 5127819,
+        "sha256": "68baa51e560d945ef1be660a6729369fab41c83951f06b0384a3f8b3d8e5404d",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-de-yin-20261205-v1/de-yin-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 211
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 7837317,
+        "sha256": "67b71cfe691d7e3babaec9b0a11831092c116bbd1d20b9fe3aea0f3d63335ff1",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-de-yin-20261205-v1/de-yin-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 24
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 437133,
+        "sha256": "c2b78ee2d3716d80d434ebca926d39cbdd0ee52db0b3ec5ae31c38c2e4566ff4",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-de-yin-20261205-v1/de-yin-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 57
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 73598212,
+        "sha256": "bffcaa8f754882c1122425f726b0be9a1cf327f9fd701341e76379e3c497d650",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-de-yin-20261205-v1/de-yin-complete-protected.zip",
+        "label": "完整交付 ZIP · 含编辑源文件与独立审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "李博禅",
+    "ensemble": "民乐六重奏",
+    "tags": [
+      "德音",
+      "李博禅",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "6个器乐分谱单元"
+    ],
+    "summary": "6个器乐分谱单元，共24份独立简谱、208张谱页；合订本211页，另附57页矢量五线谱总谱、可编辑源文件与完整校核资料。",
+    "quality": "独立内容、实际版面与交付组合复核完成；已核验文件身份、口令保护与目录对应关系",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容审查与版面审查分别记录覆盖范围，已发现的必改项逐轮修正。实际PDF全页总览结合密集小节及特殊符号放大核验；检查行末对齐、各版齐全、合订本正文对应关系及可编辑文件的音乐结构。本次为制作质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "李博禅作曲（2014，Op.30）；据用户指定的57页《德音》民乐六重奏总谱。来源与校勘记录随完整交付包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—182小节）"
+    ],
+    "partCount": 24,
+    "priority": 0
+  },
+  {
+    "title": "瑶族舞曲",
+    "slug": "yao-zu-wu-qu",
+    "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
+    "note": "依据彭修文改编的1979年第三稿，第1—235小节。短膜笛、长膜笛分别提取，共23个器乐分谱单元、92份独立简谱；保留原反复、房子与演奏说明。五线谱总谱恢复31个音乐页，原双系统页面继续双系统排印。大胡、低胡、低音喉管保留原称；原谱字面异文见完整包校勘记录。全曲为连续单乐章。",
+    "combined": [
+      {
+        "bytes": 12088342,
+        "sha256": "ef520c37aedc317d861795b403c2e073d8596193ab8092e8f00b138ca0be851d",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-yao-zu-wu-qu-20261205-v1/yao-zu-wu-qu-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 488
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 23813830,
+        "sha256": "c91107f8fa9cdab5c2cde887c05ccdea184aed9e30e90cef4af06aad325a9ad3",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-yao-zu-wu-qu-20261205-v1/yao-zu-wu-qu-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 92
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 599352,
+        "sha256": "9ab1dc5e8b798f5603a95553102659211e653ca5350b8b213f214aa833df43fc",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-yao-zu-wu-qu-20261205-v1/yao-zu-wu-qu-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 31
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 112459275,
+        "sha256": "b35a47be58c0a314136cabaf77ae43c86a907e8317f65ad7fc503ea03aa630b5",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-yao-zu-wu-qu-20261205-v1/yao-zu-wu-qu-complete-protected.zip",
+        "label": "完整交付 ZIP · 含编辑源文件与独立审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "刘铁山、茅沅；彭修文改编",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "瑶族舞曲",
+      "刘铁山、茅沅；彭修文改编",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "23个器乐分谱单元"
+    ],
+    "summary": "23个器乐分谱单元，共92份独立简谱、485张谱页；合订本488页，另附31页矢量五线谱总谱、可编辑源文件与完整校核资料。",
+    "quality": "独立内容、实际版面与交付组合复核完成；已核验文件身份、口令保护与目录对应关系",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容审查与版面审查分别记录覆盖范围，已发现的必改项逐轮修正。实际PDF全页总览结合密集小节及特殊符号放大核验；检查行末对齐、各版齐全、合订本正文对应关系及可编辑文件的音乐结构。本次为制作质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "刘铁山、茅沅曲；彭修文改编（1979年第三稿）。署名及记谱据用户指定的久梦同步原谱。来源与校勘记录随完整交付包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—235小节）"
+    ],
+    "partCount": 92,
+    "priority": 0
+  },
+  {
+    "title": "望春风",
+    "slug": "wang-chun-feng",
+    "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
+    "note": "依据关迺忠编曲的原总谱，第1—119小节；中音唢呐与次中音唢呐从原共用谱表分别提取，共26个器乐分谱单元。固定调、首调及有无主旋律提示共104份独立简谱。筝的独立声部用Ⅰ、Ⅱ定位，密集装饰音保持原音列与节奏归属；五线谱总谱恢复22个音乐页。全曲为连续单乐章。",
+    "combined": [
+      {
+        "bytes": 9149026,
+        "sha256": "48a5592916eb714ee6eff7146db151618a111d7ac16f048d07cb39c070e3d748",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-wang-chun-feng-20261205-v1/wang-chun-feng-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 394
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 21441031,
+        "sha256": "59356bfa880c04100020de28b42cf3e30163bbb594880f2aeadd235070c20e11",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-wang-chun-feng-20261205-v1/wang-chun-feng-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 104
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 408959,
+        "sha256": "8121669ce30e69dfd52aa03ea61b81919d2b52b56f01798243a4581f6cdebbab",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-wang-chun-feng-20261205-v1/wang-chun-feng-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 22
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 80398291,
+        "sha256": "e03d76e3609b06d27cdfa4a6b3b82d8e9419bf6ae5bc6e9f70c443b6d5e9bb6e",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-wang-chun-feng-20261205-v1/wang-chun-feng-complete-protected.zip",
+        "label": "完整交付 ZIP · 含编辑源文件与独立审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "邓雨贤；关迺忠编曲",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "望春风",
+      "邓雨贤；关迺忠编曲",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "26个器乐分谱单元"
+    ],
+    "summary": "26个器乐分谱单元，共104份独立简谱、391张谱页；合订本394页，另附22页矢量五线谱总谱、可编辑源文件与完整校核资料。",
+    "quality": "独立内容、实际版面与交付组合复核完成；已核验文件身份、口令保护与目录对应关系",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容审查与版面审查分别记录覆盖范围，已发现的必改项逐轮修正。实际PDF全页总览结合密集小节及特殊符号放大核验；检查行末对齐、各版齐全、合订本正文对应关系及可编辑文件的音乐结构。本次为制作质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "邓雨贤作曲；关迺忠编曲。署名及记谱据用户指定的久梦同步原总谱。来源与校勘记录随完整交付包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—119小节）"
+    ],
+    "partCount": 104,
     "priority": 0
   },
   {

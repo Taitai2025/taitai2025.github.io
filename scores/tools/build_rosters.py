@@ -95,9 +95,55 @@ def window_json(path):
     return json.loads(text.split(" = ", 1)[1].strip().removesuffix(";"))
 
 
-def observed_label(filename):
+RECOVERED_SCORE_SLUGS = {
+    "ji-shaonian", "zai-na-yao-yuan-de-di-fang", "de-yin",
+    "yao-zu-wu-qu", "wang-chun-feng",
+}
+SCOPE_NOTES.update({
+    "zai-na-yao-yuan-de-di-fang": "依原总谱保留25个器乐分谱单元；原合谱的高、中音唢呐及大三弦、大阮分别提取，I、II合组和打击乐兼奏仍依原谱。四乐章版本沿用整曲小节号，文件索引不推定演奏员人数。",
+    "de-yin": "保留原六重奏的6个器乐分谱单元；二胡（兼中胡）按原谱换奏，扬琴的双谱表仍属于同一分谱，不计为两位演奏员。",
+    "yao-zu-wu-qu": "依1979年第三稿提取23个器乐分谱单元；短膜笛、长膜笛分别制谱，大胡、低胡及低音喉管保留原称，不擅自替换为现代乐器名称。",
+    "wang-chun-feng": "保留26个器乐分谱单元；中音唢呐与次中音唢呐从原共用谱表分别提取。异节奏分行表示同一乐器的声部，不推定演奏员人数。",
+})
+WORK_SOURCE_GROUPS.update({
+    "zai-na-yao-yuan-de-di-fang": {
+        "梆笛 I、II": (["梆笛"], []),
+        "曲笛 I、II": (["曲笛"], []),
+        "新笛 I、II": (["新笛"], []),
+        "高音唢呐 I、II": (["高音唢呐"], []),
+        "大三弦": (["大三弦"], []),
+        "大革胡": (["大革胡"], []),
+        "方响兼木琴": (["方响", "木琴"], []),
+        "大镲／椰子／三角铁": (["大镲", "椰子", "三角铁"], []),
+    },
+    "de-yin": {"笛子": (["笛"], [])},
+    "yao-zu-wu-qu": {
+        "低音喉管": (["低音喉管"], []),
+        "大胡": (["大胡"], []),
+        "低胡": (["低胡"], []),
+    },
+    "wang-chun-feng": {"低音喉管": (["低音喉管"], [])},
+})
+# These source names remain distinct; only the explicitly scoped groups above
+# use them, so existing work parsing is unchanged.
+for _family, _names in {
+    "民族管乐": ["低音喉管"],
+    "弹拨与键盘": ["大三弦"],
+    "弦乐与低音": ["大革胡", "大胡", "低胡"],
+    "打击乐": ["方响", "椰子"],
+}.items():
+    for _name in _names:
+        if _name not in FAMILIES[_family].split():
+            FAMILIES[_family] += " " + _name
+
+
+def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
-    stem = re.sub(r"^(?:P?\d+_)+", "", stem)
+    if slug in RECOVERED_SCORE_SLUGS:
+        stem = re.sub(r"^M[1-4]_[^_]+_", "", stem)
+        stem = re.sub(r"^P\d+(?:[A-Z]+|_[A-Z]+)?_", "", stem)
+    else:
+        stem = re.sub(r"^(?:P?\d+_)+", "", stem)
     stem = re.split(r"_(?:固定调|首调|五线谱|节奏谱|打击乐谱)", stem, maxsplit=1)[0]
     return re.sub(r"_整曲$", "", stem).strip()
 
@@ -137,7 +183,7 @@ def build(catalog, filenames):
     for entry in catalog:
         slug = entry["slug"]
         lines = [parse(label, slug) for label in dict.fromkeys(
-            observed_label(row["filename"]) for row in filenames.get(slug, [])
+            observed_label(row["filename"], slug) for row in filenames.get(slug, [])
         )]
         works.append({
             "slug": slug,
