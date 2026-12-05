@@ -53,10 +53,74 @@ def pdf_check(data, pages, name):
                 and '/AESV3' in enc, 'Expected AES-256 revision 6 PDF: ' + name)
 
 
+
+def complete_check(path, manifest):
+    """Check a normal ZIP containing protected PDFs and the reviewed public notes."""
+    records = manifest.get('complete_members', [])
+    require(isinstance(records, list) and 1 <= len(records) <= 1500,
+            'Invalid complete-package member inventory')
+    lookup = {r['path']: r for r in records}
+    require(len(lookup) == len(records), 'Duplicate complete-package inventory path')
+    parts = manifest['parts']
+    part_lookup = {p.get('complete_path', '分谱/' + p['filename']): p for p in parts}
+    require(len(part_lookup) == manifest['part_count'], 'Invalid complete-package part count')
+    require(all(name.startswith(('分谱/', '独立分谱/'))
+                and PurePosixPath(name).name == record['filename']
+                for name, record in part_lookup.items()), 'Invalid complete-package part path')
+    combined = next(a for a in manifest['assets'] if a['name'].endswith('-combined.pdf'))
+    combined_member = manifest.get('combined_member', '')
+    require(combined_member.endswith('.pdf') and
+            ('/' not in combined_member or
+             (combined_member.startswith('合订本/') and combined_member.count('/') == 1)),
+            'Invalid combined PDF member path')
+    expected_pdfs = {**part_lookup, combined_member: combined}
+    metadata = {
+        '使用与校勘说明.md', '文件校验表.json',
+        '校勘与审查/独立内容审查.md', '校勘与审查/独立排版审查.md',
+        '校勘与审查/内容审查结论.json', '校勘与审查/排版审查结论.json',
+    }
+    require(set(lookup) == set(expected_pdfs) | metadata,
+            'Complete package must contain every protected PDF and only the public review notes')
+    require(lookup['校勘与审查/独立内容审查.md']['sha256'] == manifest['content_review_sha256']
+            and lookup['校勘与审查/独立排版审查.md']['sha256'] == manifest['layout_review_sha256'],
+            'Complete package reviews differ from accepted review identities')
+    with ZipFile(path) as z:
+        infos = z.infolist()
+        require(len(infos) == len(lookup) and {i.filename for i in infos} == set(lookup),
+                'Complete package members differ')
+        require(sum(i.file_size for i in infos) <= 600 * MIB,
+                'Complete expanded size exceeds limit')
+        for info in infos:
+            name = info.filename
+            require(not info.is_dir() and not PurePosixPath(name).is_absolute()
+                    and '\\' not in name and all(p not in ('', '.', '..') for p in name.split('/')),
+                    'Unsafe complete-package member')
+            require((info.external_attr >> 16) & 0o170000 != 0o120000,
+                    'Archive symlink is disallowed')
+            require(not info.flag_bits & 1 and info.compress_type in (0, 8),
+                    'Expected a standard ZIP wrapper containing protected PDFs')
+            record = lookup[name]
+            require(type(record['bytes']) is int and 0 < record['bytes'] == info.file_size
+                    and HASH.fullmatch(record['sha256']), 'Invalid complete member identity')
+            if name in metadata:
+                require(info.file_size <= 4 * MIB, 'Public review note is too large')
+            data = z.read(info)
+            require(sha256(data).hexdigest() == record['sha256'], 'Complete member digest differs')
+            if name in expected_pdfs:
+                expected = expected_pdfs[name]
+                require(info.file_size == expected['bytes'] and record['sha256'] == expected['sha256'],
+                        'Complete PDF differs from independently published PDF')
+                pdf_check(data, expected['pages'], name)
+            else:
+                require('Score-' not in data.decode('utf-8'), 'Opening password must remain private')
+                if name.endswith('.json'):
+                    json.loads(data)
+
+
 def reconstruct(manifest_path, output):
     require(manifest_path.stat().st_size < MIB, 'Manifest is too large')
     m = json.loads(manifest_path.read_text(encoding='utf-8'))
-    require(m.get('format') == 1 and m.get('repository') == REPOSITORY, 'Wrong manifest identity')
+    require(m.get('format') in (1, 3) and m.get('repository') == REPOSITORY, 'Wrong manifest identity')
     require(TAG.fullmatch(m.get('tag', '')), 'Invalid reviewed-score release tag')
     require(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', m.get('slug', '')), 'Invalid score slug')
     require(isinstance(m.get('title'), str) and 1 <= len(m['title']) <= 200, 'Invalid release title')
@@ -68,7 +132,9 @@ def reconstruct(manifest_path, output):
         require(HASH.fullmatch(m.get(key, '')), 'Missing accepted identity: ' + key)
     assets = m.get('assets', [])
     expected = {m['slug'] + '-combined.pdf', m['slug'] + '-parts-01.zip'}
-    require(len(assets) == 2 and {a.get('name') for a in assets} == expected, 'Unexpected public assets')
+    if m['format'] == 3:
+        expected.add(m['slug'] + '-complete.zip')
+    require(len(assets) == len(expected) and {a.get('name') for a in assets} == expected, 'Unexpected public assets')
     require(sum(a['bytes'] for a in assets) < 450 * MIB, 'Transfer exceeds size budget')
     output.mkdir(parents=True, exist_ok=True)
     paths = []
@@ -96,6 +162,8 @@ def reconstruct(manifest_path, output):
         require(total == a['bytes'] and digest.hexdigest() == a['sha256'], 'Asset digest differs')
         if a['name'].endswith('.pdf'):
             pdf_check(target.read_bytes(), a['pages'], a['name'])
+        elif a['name'].endswith('-complete.zip'):
+            complete_check(target, m)
         else:
             parts = m['parts']
             require(len(parts) == m['part_count'] and len(parts) <= 1000, 'Wrong part count')
