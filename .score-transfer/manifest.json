@@ -1,0 +1,603 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "tag": "minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1",
+  "slug": "caoyuan-tiandi",
+  "title": "草原天地 · 简谱与矢量总谱 · 2026-12-06",
+  "body": "《草原天地》王丹红作曲，依据指定21页、190小节总谱制作。\n\n- 10个器乐分谱单元，每件固定调/首调 × 带/不带主旋律，共40份独立PDF、278页。\n- 简谱合订本280页，含可点击目录和分层书签；连续单乐章，不另造分乐章版本。\n- 21页矢量五线谱总谱，另附MusicXML、MXL及可编辑MSCZ原生工程。\n- 完整ZIP包含编辑数据、三轮独立审查与整改闭环、适用国标条款核对、分页休止窗口和SHA-256清单。\n\n按GB/T 46845—2025与GB/T 46846—2025适用条款核对，源谱的弧线语义、个别符头/文字和归属歧义在读谱说明中明确保留。首调1=为编辑唱名参考，未改变原音。持续奏段的纸谱翻页条件另列，不声称完成实际合奏试奏。\n\nPDF及完整ZIP沿用本站成品口令；口令不写入公开目录。原作及原谱权利归相应权利人，按维护者授权沿用现有密码查阅方式发布。",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "41b8f254d0611bb6e123ca73bbac4f2b1cedd96a61b5fab717ee2216ff5ab0ec",
+  "content_review_sha256": "720a576b6d84f4024a992f8dae13b860816ed66d6d9f1982f10812131675b281",
+  "layout_review_sha256": "7611a2020c131ee281d4f667431a7fd2f2340f17562463ffa8c5d2ce0fdc358b",
+  "assets": [
+    {
+      "name": "caoyuan-tiandi-combined.pdf",
+      "bytes": 8263651,
+      "sha256": "ab16f0be3daf3e9a934673fcc1f69fbf7d2058828d22b1d1144ff0801351e261",
+      "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1/caoyuan-tiandi-combined.pdf",
+      "pages": 280,
+      "chunks": [
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.000.b64",
+          "bytes": 1048577,
+          "sha256": "6882943d6a3ff0a0765aaf370975a3e0159675b406f0ba0c9ccccc67bcf1f8cf"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.001.b64",
+          "bytes": 1048577,
+          "sha256": "d5855c410a5ffbdebfffc58b71ba2c13b935395550ddaf924d9b78195d15e1ad"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.002.b64",
+          "bytes": 1048577,
+          "sha256": "5a0a5c88d0d0950a60bbe5d20f43e59a84d716f0320fe5a8c1721fb7c43f58bc"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.003.b64",
+          "bytes": 1048577,
+          "sha256": "58c8f22f7e19107fbad47ba396d949ff2f766e402572698d540d715fa3e1e47c"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.004.b64",
+          "bytes": 1048577,
+          "sha256": "336ce4e863b5ef7649471fcbfc20b2ba8ed5b357f9d6fe94ab5d408ffac04f63"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.005.b64",
+          "bytes": 1048577,
+          "sha256": "b9388e0fb1eacc513b790f5c7fb86d23eb9c934d9ce9d871a0292dd4d158346e"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.006.b64",
+          "bytes": 1048577,
+          "sha256": "9efacdf9520f727ff72f13853a310f131545f0c4e35937215b9cbb3cc51eced3"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.007.b64",
+          "bytes": 1048577,
+          "sha256": "bc2bab75cb7e8974bb66d5b3aee2e7aadcc0f0bf012f8a89c4ecbbf2581e759b"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.008.b64",
+          "bytes": 1048577,
+          "sha256": "53a8c23e5bcdf2e95e609053fa382fa3ad02078ddd0c8a3ac685ff1b2e896053"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.009.b64",
+          "bytes": 1048577,
+          "sha256": "45974826f850c231227c8e75b67cab56314848d52b064813e5609990fcdad2c8"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-combined.pdf.010.b64",
+          "bytes": 532445,
+          "sha256": "52a5fefaad01b725c559e5c9d9c9bb1934a23fba15f5bb08206396db99dfda56"
+        }
+      ]
+    },
+    {
+      "name": "caoyuan-tiandi-parts-01.zip",
+      "bytes": 12799656,
+      "sha256": "6b2d39e636c83c1a62993e2064b2c165833c8c25e5ebc2fc97efc3e8b129eae2",
+      "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1/caoyuan-tiandi-parts-01.zip",
+      "chunks": [
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.000.b64",
+          "bytes": 1048577,
+          "sha256": "5bba155d2ea91f598be83cb7d1dbd06a9ffbb7937cbb8c9db349a836b3107b6d"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.001.b64",
+          "bytes": 1048577,
+          "sha256": "e2be7c5170f5f7d5044eb37b2c3149fa1b7d0ff3a7f68f88e3f03498ad7d5093"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.002.b64",
+          "bytes": 1048577,
+          "sha256": "9e74f5d021ab7cca9d9571d9d253db6c226c85633e2587957db91dca8ef2337d"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.003.b64",
+          "bytes": 1048577,
+          "sha256": "79770dd40104730492611f24cb2ea7699404ec037dd7a7cc99bc3aba1c4b89f5"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.004.b64",
+          "bytes": 1048577,
+          "sha256": "9ca2dad99849efeedc3fb51f3996a00bbcd14840d9a7941c7e6fa1b074099cce"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.005.b64",
+          "bytes": 1048577,
+          "sha256": "3ff7d348b568ddba6d8ed027cadb3859cc9724c113496cd04584c0d0fada9131"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.006.b64",
+          "bytes": 1048577,
+          "sha256": "c7b0a4f453478878a1c30b3ff4d7931b1ea7b67f6c9ac0031dd33b7ee59e0edc"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.007.b64",
+          "bytes": 1048577,
+          "sha256": "cafb3bb81a902dc5703380f85682e9d31ccb1cd57a0ddbd6b0220e9ed0ae5726"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.008.b64",
+          "bytes": 1048577,
+          "sha256": "ad905a2fc7eb281594147ab0c1ba50c74b1c90c8327305a0e6d40738095dcbf3"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.009.b64",
+          "bytes": 1048577,
+          "sha256": "f81607aac4930dedbd7344fbb42592fbd3ac39cde52d938c0305bc64314903b0"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.010.b64",
+          "bytes": 1048577,
+          "sha256": "4eb123735f3a61e54131d32ce6bb7162a387d21c33c248dd703a43f17efef2b5"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.011.b64",
+          "bytes": 1048577,
+          "sha256": "e1ddd864f18a32ddce0c28d97c0a92a76768cdc9699c34e6181b42c5187aa05e"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.012.b64",
+          "bytes": 1048577,
+          "sha256": "d8ab4387914560dd3327d62757d2cca65fe0b4418dcdb3eef674c42d6a182676"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.013.b64",
+          "bytes": 1048577,
+          "sha256": "0c6c97e9b59b29fad20ddcd6dac191b5445171a3700e75e875dd6ab7acaf077e"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.014.b64",
+          "bytes": 1048577,
+          "sha256": "97a2acc4f700af2002859319c013da1092ca9346c6c1cf18f8895b52e0983d45"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.015.b64",
+          "bytes": 1048577,
+          "sha256": "1b0b99c464790ca92da056d38e32828a9c7ee9c715aeeae9ab7af711fe19f5b7"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-parts-01.zip.016.b64",
+          "bytes": 288993,
+          "sha256": "a6bceda3d85c686a2d9db59664369951179769582082e5055704fab31e142f92"
+        }
+      ]
+    },
+    {
+      "name": "caoyuan-tiandi-staff-full-score.pdf",
+      "bytes": 578272,
+      "sha256": "26f55326be54d295ca6d4a278a0e3f3ac50449b95fea6447121ac83cd6ea0cc3",
+      "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1/caoyuan-tiandi-staff-full-score.pdf",
+      "pages": 21,
+      "chunks": [
+        {
+          "path": "chunks/caoyuan-tiandi-staff-full-score.pdf.000.b64",
+          "bytes": 771033,
+          "sha256": "26ced86af44b848e29e40bdcf45e0063f3978a790d0cd0071c80ffc7f7d32d06"
+        }
+      ]
+    },
+    {
+      "name": "caoyuan-tiandi-complete-protected.zip",
+      "bytes": 25321338,
+      "sha256": "f0fc074f8ea16770553cf5b5229f5caa9584cb6d0de883a347a8e56070502f42",
+      "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1/caoyuan-tiandi-complete-protected.zip",
+      "chunks": [
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.000.b64",
+          "bytes": 1048577,
+          "sha256": "2e8f6418a10fbeabdd1b8577e7a716730d9ccb29ea6eaacb2d15fc224f161c05"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.001.b64",
+          "bytes": 1048577,
+          "sha256": "70011698f310d51fe1ac7c9e7708d5fd01b03e58c3c3c4fece661b3b3e6fab8d"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.002.b64",
+          "bytes": 1048577,
+          "sha256": "1885a66f221377aa3c5c801e4081e808f150e71a026a4e2637c380e202ef9ce8"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.003.b64",
+          "bytes": 1048577,
+          "sha256": "211e28b35836d4711517352c6ca41e7223e74d72dfbeb78e51a477acb2e8632a"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.004.b64",
+          "bytes": 1048577,
+          "sha256": "7885420663a9386d5df38b090442f019d6cf64572b57a5aacedbe0de65a42239"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.005.b64",
+          "bytes": 1048577,
+          "sha256": "80517298fe56b3d1a2b75a294df08c11e638433c9b04d2a745220c40058df31e"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.006.b64",
+          "bytes": 1048577,
+          "sha256": "a34e7211779eaa46e4673d277567ad05c32db49bb508c4821e6e2b21baed9049"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.007.b64",
+          "bytes": 1048577,
+          "sha256": "35da0b3f6f380f563f5582ac8007911e03283ec773427567c14b4bcc8b94498d"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.008.b64",
+          "bytes": 1048577,
+          "sha256": "1a39266b2550de4899ec505f24cae8913dbcf596f687231cf527821a902c2140"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.009.b64",
+          "bytes": 1048577,
+          "sha256": "a496c67ebd9b90cade920ec9418856450be469f3b56f10ec3193e9708dba87b3"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.010.b64",
+          "bytes": 1048577,
+          "sha256": "2441a3fc565b37e623f898a615195163e1e0ce1a4347e27356cbe45db4038d2a"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.011.b64",
+          "bytes": 1048577,
+          "sha256": "4d6b9026aa5204859678bd18a681723a827266abab52a45f4e4e06436e1db6bc"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.012.b64",
+          "bytes": 1048577,
+          "sha256": "12ae64df584d2b6ee7a82bce85584cbbb367e35b8ebcf7f3cb6ed9f74b40c421"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.013.b64",
+          "bytes": 1048577,
+          "sha256": "2075655c95e38b75a6461c43a9196fa2fda49930e36f6f599a14e6f250f11d6e"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.014.b64",
+          "bytes": 1048577,
+          "sha256": "7dbdf062f074d69ff8ccd19aa031e5c64bd7b2410252183a047c1c8969e2b1e7"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.015.b64",
+          "bytes": 1048577,
+          "sha256": "7832ae6d4754f4af3ef06d5125274ccf3df81b266804448eb8faf496d30330ad"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.016.b64",
+          "bytes": 1048577,
+          "sha256": "dd1a895e091a8a35356a4043bdcfe418cc2a00c58ef3a8604a09e88faebe4e38"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.017.b64",
+          "bytes": 1048577,
+          "sha256": "7b2f48c19c53452e2dcc3e33f061ed04d49355317e1ff0227f7d67ef86a7725f"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.018.b64",
+          "bytes": 1048577,
+          "sha256": "bd514ae7a6198b0dd8541c5603a08175f9aa76f80b46a98c6906745c73b7a944"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.019.b64",
+          "bytes": 1048577,
+          "sha256": "7c9e6f1078f9f29b5c9712866d4dc838187528cf16a1667fb1c074fc8c473a03"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.020.b64",
+          "bytes": 1048577,
+          "sha256": "0b95a721253a2e67ae1aa7bf1000127a9ec835030850f74f5b861827308a8aa4"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.021.b64",
+          "bytes": 1048577,
+          "sha256": "6121e5c7fb915fa1309826ac8114aca00a4da2e85c6afa7c2f4a2a242dacd0b0"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.022.b64",
+          "bytes": 1048577,
+          "sha256": "7fc60ea8c7c8fbf5c05beb37245082c09df46f4a2036dc019a6961b287eaff29"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.023.b64",
+          "bytes": 1048577,
+          "sha256": "ef51562a77c8eb6a6d5da27c32ce580a54cc87ca473ff1792d1aae4030c27abe"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.024.b64",
+          "bytes": 1048577,
+          "sha256": "374540b5e2508964482a9f326ed7a139e49e8493ffef66238acf7dcce8bb5f48"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.025.b64",
+          "bytes": 1048577,
+          "sha256": "943d82e5bcee282f0dbbfccec04ec213c564175dcb01d63539aa25cfd5be6af9"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.026.b64",
+          "bytes": 1048577,
+          "sha256": "063fa295c317b543e000f601ea97bd737ca6af84056facf2301543047b8793b4"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.027.b64",
+          "bytes": 1048577,
+          "sha256": "0abff3694b73b8e5e0b569aedeaa8af858f3495aa04180c4895d318f9750bff2"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.028.b64",
+          "bytes": 1048577,
+          "sha256": "378c79d2588574841b48ae816389983ce554a004fab4141adfcf799e0781122c"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.029.b64",
+          "bytes": 1048577,
+          "sha256": "9720acae4421c4f400c845935e865b6cef2e785f098ebaa29f6a52dafef40f3d"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.030.b64",
+          "bytes": 1048577,
+          "sha256": "78ed15f2b8cc91f5dc6c2eb4e085358e030a20db679b1c04b81e12200b7e6d01"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.031.b64",
+          "bytes": 1048577,
+          "sha256": "fddbfaee1431c3225512953c36d09a4d6cc315b9262d0c678c0218d75f5c1927"
+        },
+        {
+          "path": "chunks/caoyuan-tiandi-complete-protected.zip.032.b64",
+          "bytes": 207353,
+          "sha256": "d511be1e986d0afdc065ee4fc200ec1c712b95519b9f0be985f5d6765725b0c6"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "filename": "P1_笛子_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 418042,
+      "sha256": "cf019feda822e5361d30d2c832ec6cf6eeba42035948c24b4945eb3750d26c64"
+    },
+    {
+      "filename": "P2_二胡Ⅰ_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 409920,
+      "sha256": "be7a08814299d733d2e1b69b26143923c91cb2357f6000fd16f2478d4c17460f"
+    },
+    {
+      "filename": "P3_二胡Ⅱ_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 393946,
+      "sha256": "8a2b2b031b874b8515c04f1af6f8bb031501e685a96a3761108243b1e3be504a"
+    },
+    {
+      "filename": "P4_琵琶_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 381360,
+      "sha256": "6a7b071cd37cc00bc9b36cffeec0fa26c68f7bf393dfe242cbac48edf4db8184"
+    },
+    {
+      "filename": "P5_大阮_固定调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 430712,
+      "sha256": "32945a871b601ae018a3822d8b4b50c9e00e243706647d332fad71d258c46f19"
+    },
+    {
+      "filename": "P6_中阮_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 402850,
+      "sha256": "01e3a0b3c8a7e3de500362694a42ad51003c4155daf22edc40ca453500c79ffc"
+    },
+    {
+      "filename": "P7_扬琴_固定调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 430603,
+      "sha256": "f19c4f4139a7dd3396d098884e041de03e6bb3de93c324a9e0d98315bfb851e6"
+    },
+    {
+      "filename": "P8_古筝_固定调_带主旋律.pdf",
+      "pages": 11,
+      "bytes": 447968,
+      "sha256": "47a9c0158ef8a3af5c6a9b8fc555280732bc8a0dbb39fe34c1b9845d13462767"
+    },
+    {
+      "filename": "P9_打击乐Ⅰ_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 341707,
+      "sha256": "203ac56a2235445007b080d00172e2fc825ddf387fb9ab2317b0ad7da63caeca"
+    },
+    {
+      "filename": "P10_打击乐Ⅱ_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 344807,
+      "sha256": "f58a18bdee5a5f34d746d5ce25e0fb560ea8972a5178bece4b90f7f6f3456537"
+    },
+    {
+      "filename": "P1_笛子_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 407147,
+      "sha256": "22fa47953288dd8ac35968ce5308bacad9e04ad3d46befee25696262d9b26489"
+    },
+    {
+      "filename": "P2_二胡Ⅰ_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 403543,
+      "sha256": "607828f9281b65c8f570f49c75c3422b3a6d4ac0739082b668eb503512769584"
+    },
+    {
+      "filename": "P3_二胡Ⅱ_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 386865,
+      "sha256": "3642c286ec4e2bca83cfc9c1a76d6c9173b365d134f093bf832c7d1df6d62921"
+    },
+    {
+      "filename": "P4_琵琶_首调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 390170,
+      "sha256": "b7d6b976796315e6b6127b935ac7999a677d75467a906bfbac49fbdab3f9ad3f"
+    },
+    {
+      "filename": "P5_大阮_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 418267,
+      "sha256": "0ca092c3bc58d06d134365a8ea2939761f4f648d45df0774aa59ce7033abcc48"
+    },
+    {
+      "filename": "P6_中阮_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 399144,
+      "sha256": "cb7fe07d0716ff8aec58df94721f53bb1d72f0d4bcacf47c77b73a0002a64c9f"
+    },
+    {
+      "filename": "P7_扬琴_首调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 430369,
+      "sha256": "2dc0078d4c122ccbf9744211c7576360a4fec331c76bae613032ee01b93963a8"
+    },
+    {
+      "filename": "P8_古筝_首调_带主旋律.pdf",
+      "pages": 11,
+      "bytes": 454263,
+      "sha256": "0be4cc76a1543d8f291115c00f5afc6f0b51ceec0d51e85990d33b7feff393de"
+    },
+    {
+      "filename": "P9_打击乐Ⅰ_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 338400,
+      "sha256": "d7d9a7121ff3ad08c9a2bd9edfde4b52a98c07a348204f286801e3dcd16b3974"
+    },
+    {
+      "filename": "P10_打击乐Ⅱ_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 340941,
+      "sha256": "017a213285e50539b84350810df8c7ef00c9594b20f51b4eb79787fe94114dfb"
+    },
+    {
+      "filename": "P1_笛子_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 270783,
+      "sha256": "f83bc93547264965160417f7edc871dfa935b1f4f0652f9c19366a0c25faa4b3"
+    },
+    {
+      "filename": "P2_二胡Ⅰ_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 261292,
+      "sha256": "b7936f4c61c6c574277172c20457393a0f2c925f4a4eea502839583cf3a824f8"
+    },
+    {
+      "filename": "P3_二胡Ⅱ_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 226428,
+      "sha256": "5b11123df0c56045d5e380ee0aa8dfe69faa32359555c9bd91ba11dd4b598cc8"
+    },
+    {
+      "filename": "P4_琵琶_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 219137,
+      "sha256": "5f1779f7b8392031b7a9edd4eef3599c7cb3e7867eba9af91657502d28c225c2"
+    },
+    {
+      "filename": "P5_大阮_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 260237,
+      "sha256": "20debfcaee68e0708adc4d1bad70f6d1c6e7594bf1e08a2361305e60c9bcbf07"
+    },
+    {
+      "filename": "P6_中阮_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 237485,
+      "sha256": "6af33da4d84654b2e128715ff7c7e2d5d10197401c12f4c880a0bbcab1a7e02c"
+    },
+    {
+      "filename": "P7_扬琴_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 262439,
+      "sha256": "52448a8918801ab815a5a175e1aa4e3bdbeadfbedb7fb7f88c60122b542bb3ae"
+    },
+    {
+      "filename": "P8_古筝_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 298874,
+      "sha256": "07c19146e504b3623ea0d0639f67bd4802bdc3f3939fec2cbd5addd7513991af"
+    },
+    {
+      "filename": "P9_打击乐Ⅰ_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 176211,
+      "sha256": "f02283296e0f6db450d5baa8db60fff5a1d76a425acf77c37dbee0ff92dca4f2"
+    },
+    {
+      "filename": "P10_打击乐Ⅱ_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 175841,
+      "sha256": "84b09331b3480395651b926a303b476b83dfb2644a2af73b907a0d71af4b5427"
+    },
+    {
+      "filename": "P1_笛子_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 267483,
+      "sha256": "ee7411ee1ab390a1fef033a6cb8d4a170be6ba91f2c1990694a458aeba02125e"
+    },
+    {
+      "filename": "P2_二胡Ⅰ_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 262700,
+      "sha256": "4e59f5755f790ff0f574a168a23020f9aea883dc4f2d6a28bfa41edf2b10d663"
+    },
+    {
+      "filename": "P3_二胡Ⅱ_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 227708,
+      "sha256": "f1c82524f2c0e1f309b05f264ad899ff2b94526fcb62fb8482ca14a211b0d639"
+    },
+    {
+      "filename": "P4_琵琶_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 231610,
+      "sha256": "93cd23b3c087a7add1c5cafeb652c2f6bdbd5371a64f7033314d68a7675787f9"
+    },
+    {
+      "filename": "P5_大阮_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 261438,
+      "sha256": "3c02c8185151da1e8a207743c645960978c27458576461cab8f7c7823138d06d"
+    },
+    {
+      "filename": "P6_中阮_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 240428,
+      "sha256": "a68b3037c94d1f3e34df7e64f3d26dd330e9e44ca23ec8f61c96529f02e09029"
+    },
+    {
+      "filename": "P7_扬琴_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 268636,
+      "sha256": "0de1f6457c15602b71b489af6e4bb2e2af0432a27014ac3eb5bea0fc9558b4fd"
+    },
+    {
+      "filename": "P8_古筝_首调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 315557,
+      "sha256": "2ad9ff6fe1892a130b4e97d5e32bf9a74786c4a53c7cce0e9fe56c2f4373cfd8"
+    },
+    {
+      "filename": "P9_打击乐Ⅰ_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 179172,
+      "sha256": "f6a96868835b9dc40699565ec22bb41079a4d619ca193f2fb3f9cbf04e703c20"
+    },
+    {
+      "filename": "P10_打击乐Ⅱ_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 179079,
+      "sha256": "3ed277343e2924bf350929c0acc80d8d8717f409baa63c5cdc50dd562f707b8b"
+    }
+  ],
+  "part_count": 40,
+  "complete_member_count": 262
+}

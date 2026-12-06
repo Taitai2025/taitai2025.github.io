@@ -1,5 +1,0 @@
-Source: https://registry.npmjs.org/@noble/hashes/-/hashes-2.0.1.tgz
-Version: 2.0.1
-License: MIT (see LICENSE)
-SHA-512: 5e53a511b41c13d7e6b97c6b5535c24e51b69e54576bd463debaf951effeb57fa79a481b5fbdb4607874551de1045f710efc276fc0f6b215463b0371fae940af
-Only unmodified runtime JS, package metadata and license are included.
