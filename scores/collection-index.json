@@ -2,6 +2,40 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "work:caoyuan-tiandi",
+      "slug": "caoyuan-tiandi",
+      "kind": "已发布简谱",
+      "title": "草原天地",
+      "url": "/scores/work/caoyuan-tiandi/",
+      "composer": "王丹红",
+      "ensemble": "民族室内乐",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-06 · 简谱与矢量总谱独立复核版",
+      "partCount": 40,
+      "instruments": [
+        "笛",
+        "二胡",
+        "琵琶",
+        "大阮",
+        "中阮",
+        "扬琴",
+        "古筝"
+      ],
+      "movements": [
+        "全曲（连续单乐章，第1—190小节）"
+      ],
+      "summary": "10个器乐分谱单元，共40份独立简谱、278页谱面；合订本280页，另附21页矢量五线谱总谱。完整AES加密ZIP含MusicXML、MXL、MSCZ、编辑数据、可复现脚本与校核资料。",
+      "access": "需密码 · 联系维护者",
+      "quality": "国标适用条款核对与独立内容、实际版面复核；源稿信息边界及交付文件身份随包说明",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "work:spring-suite",
       "slug": "spring-suite",
       "kind": "已发布简谱",

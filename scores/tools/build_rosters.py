@@ -85,6 +85,14 @@ WORK_SOURCE_GROUPS["qiaoran"] = {
     "琵琶1-2": (["琵琶"], []),
 }
 
+# Keep Caoyuan Tiandi's ten source groups; the two guzheng staves share a part.
+SCOPE_NOTES["caoyuan-tiandi"] = (
+    "保留原总谱10个器乐分谱单元；古筝上下两谱表合为同一分谱。"
+    "打击乐Ⅰ、Ⅱ保留源分组，换奏与摇铃等说明依谱面核对；"
+    "文件索引不推定演奏员人数或可兼奏安排。"
+)
+WORK_SOURCE_GROUPS["caoyuan-tiandi"] = {"笛子": (["笛"], [])}
+
 
 # REVIEWED 2026-12-05 shengsheng-buxi
 SCOPE_NOTES.update({'shengsheng-buxi': '保留原总谱28个声部，四种简谱各含全曲与五段；分奏仍在所属声部分谱内。括号中的打击乐名称只是源声部的已知乐器提示，“等”及换奏分工请读原谱；文件索引不推定演奏员人数或可兼奏安排。'})

@@ -1,5 +1,73 @@
 [
   {
+    "title": "草原天地",
+    "slug": "caoyuan-tiandi",
+    "version": "2026-12-06 · 简谱与矢量总谱独立复核版",
+    "note": "依据21页指定总谱从零转录，保留10个器乐分谱单元与第1—190小节；古筝上下两谱表合为同一分谱，全曲连续单乐章。固定调、首调各有带主旋律参考行和不带新增参考行两版。",
+    "combined": [
+      {
+        "bytes": 8263651,
+        "sha256": "ab16f0be3daf3e9a934673fcc1f69fbf7d2058828d22b1d1144ff0801351e261",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1/caoyuan-tiandi-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 280
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 12799656,
+        "sha256": "6b2d39e636c83c1a62993e2064b2c165833c8c25e5ebc2fc97efc3e8b129eae2",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1/caoyuan-tiandi-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 40
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 578272,
+        "sha256": "26f55326be54d295ca6d4a278a0e3f3ac50449b95fea6447121ac83cd6ea0cc3",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1/caoyuan-tiandi-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 21
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 25321338,
+        "sha256": "f0fc074f8ea16770553cf5b5229f5caa9584cb6d0de883a347a8e56070502f42",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caoyuan-tiandi-20261206-v1/caoyuan-tiandi-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含可编辑源文件与校核资料"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "王丹红",
+    "ensemble": "民族室内乐",
+    "tags": [
+      "草原天地",
+      "王丹红",
+      "民族室内乐",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "10个器乐分谱单元"
+    ],
+    "summary": "10个器乐分谱单元，共40份独立简谱、278页谱面；合订本280页，另附21页矢量五线谱总谱。完整AES加密ZIP含MusicXML、MXL、MSCZ、编辑数据、可复现脚本与校核资料。",
+    "quality": "国标适用条款核对与独立内容、实际版面复核；源稿信息边界及交付文件身份随包说明",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。独立内容与实际版面审查、音高和节奏反向核验、主旋律来源及全套文件对应关系分别留有记录，发现的必改项逐轮修订。原总谱没有印固定调号，首调1=为编辑唱名参考；笛子第7小节弧线、约第35小节孤立力度的归属及部分换铃、叉形／菱形头和未释文字仍按源稿说明保留。40份实际PDF的238个页边界按记谱速度核算共同休止，属于静态翻页评估；连续演奏段需双页显示、平铺或辅助翻页。本次为制作质量复核，不表示第三方认证，未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "王丹红作曲；依据用户指定的21页久梦曲谱同步总谱。来源、源稿歧义与逐轮校核记录随完整交付包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—190小节）"
+    ],
+    "partCount": 40,
+    "priority": 0
+  },
+  {
     "title": "春天组曲",
     "slug": "spring-suite",
     "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
