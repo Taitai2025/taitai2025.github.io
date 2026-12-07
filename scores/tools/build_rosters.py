@@ -202,6 +202,22 @@ WORK_SOURCE_GROUPS["jiangjun-ling-limo"] = {
 }
 
 
+# Preserve the source combined groups of Festival Overture.
+SCOPE_NOTES["jieri-xuqu"] = (
+    "保留原总谱23个器乐分谱单元、24条谱表；钢琴上下谱表合为同一分谱。"
+    "唢呐合组及打击乐换奏依原谱保留，索引不推定演奏员人数或兼奏安排。"
+)
+WORK_SOURCE_GROUPS["jieri-xuqu"] = {
+    "中音唢呐／次中音唢呐": (["中音唢呐", "次中音唢呐", "低音唢呐"], []),
+    "双镲／吊镲": (["双镲", "吊镲"], []),
+    "小鼓／小镲": (["小鼓", "小镲"], []),
+}
+# Keep the explicitly named percussion labels without changing old parsing.
+for _name in ["双镲", "小鼓"]:
+    if _name not in FAMILIES["打击乐"].split():
+        FAMILIES["打击乐"] += " " + _name
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if slug == "jiangjun-ling-limo":

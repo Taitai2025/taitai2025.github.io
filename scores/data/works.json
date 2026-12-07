@@ -1,5 +1,74 @@
 [
   {
+    "title": "节日序曲",
+    "slug": "jieri-xuqu",
+    "version": "2026-12-08 · 张列改编版简谱与矢量总谱独立复核版",
+    "note": "施万春作曲、张列改编。依据指定57页总谱，重复的第16页只计一次；保留23个器乐分谱单元、24条谱表及全曲559小节。连续单乐章，每个分谱单元均有固定调／首调、带／不带主旋律提示四版。",
+    "combined": [
+      {
+        "bytes": 27870760,
+        "sha256": "f5f9346f2f4363540c96dba34b4aa2639bbc13e8ca123794c85f8620a63c4d2c",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1/jieri-xuqu-combined.pdf",
+        "label": "全套92份简谱分谱合订本",
+        "pages": 1145
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 39430877,
+        "sha256": "51f2a9936e939246bd889c8863e14edd1fa17c4820659f06b03747c8f788cbb5",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1/jieri-xuqu-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 92
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 12318971,
+        "sha256": "c7026d9e0f21e67280c77139d4c370b273b82256e8c4b9bf274faa87c4e7fce9",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1/jieri-xuqu-staff-full-score.pdf",
+        "label": "矢量五线谱总谱 · 56页音乐及1页说明",
+        "pages": 57
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 111148590,
+        "sha256": "eb74d2823815234c7b244df498aba3a14cab5c8df12039172fca1c2f1c46a1cc",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1/jieri-xuqu-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含五线分谱、MusicXML、SVG与审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "施万春作曲；张列改编",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "节日序曲",
+      "施万春",
+      "张列",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "SVG",
+      "23个器乐分谱单元"
+    ],
+    "summary": "23个器乐分谱单元，共92份独立简谱、1140页音乐；总合订本1145页，另有57页矢量五线谱总谱。完整包含四类合订本、钢琴／大提琴／低音提琴五线分谱、5份MusicXML、56页SVG、排版MEI、谱本说明及独立审查记录。",
+    "quality": "独立内容与实际版面复核已闭合必改项；交付文件身份、完整性及口令保护已核验",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》和GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。独立审查分别覆盖源内容、主旋律提示选择、实际PDF版面、五线谱结构及合订完整性；报告区分新检查、已审像素继承与文件身份核验。提示行为注明来源的编辑排练参考。第331、341小节低弦渐弱／渐强图形的分拍锚点属于排版解释，详见包内谱本说明。本次为制谱质量复核，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "施万春作曲，张列改编；依据用户指定的久梦曲谱同步57页总谱。原署名、重复页说明、源图形疑义及逐轮审查记录随完整包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—559小节）"
+    ],
+    "partCount": 92,
+    "priority": 0
+  },
+  {
     "title": "将军令",
     "slug": "jiangjun-ling-limo",
     "version": "2026-12-07 · 李墨2018版简谱与矢量总谱独立复核版",
