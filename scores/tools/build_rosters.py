@@ -146,6 +146,16 @@ for _family, _names in {
 SCOPE_NOTES.update({'aomen-suixiangqu': '保留原总谱26个声部，四种简谱均含全曲与五段；竖琴左右手、弦乐分奏仍在所属分谱内。打击乐编号沿用源总谱，文件索引不推定演奏员人数或可兼奏安排。'})
 WORK_SOURCE_GROUPS.update({'aomen-suixiangqu': {'Timpani': [['定音鼓'], []], 'Violoncello': [['大提琴'], []], 'Double Bass': [['低音提琴'], []], '打击乐2': [['钟琴', '低音鼓'], []], '打击乐3': [['颤音琴'], ['Congas、Tam-tam（原谱乐器名，换奏见谱）']], '打击乐4': [['小军鼓'], ['Bongos（原谱乐器名）']], '打击乐5': [['铃鼓'], ['Wood Blocks（原谱乐器名）']], '打击乐6': [['管钟', '大镲', '三角铁'], ['Cymbals（第150小节原称，具体换奏依原谱）']]}})
 
+# BEGIN TAIWAN SPRING SOURCE LABELS
+SCOPE_NOTES.update({'taiwan-zhuixiangqu': '保留原总谱22个声部分组，各组均有四版全曲简谱。键盘与打击乐的实际换器名称、谱位及反复加入提示见分谱；未注明的器种不据原声部名猜定。文件索引不等于实际到场人数。', 'chunjie-xuqu': '25个演奏声部分册各有四版，共100份；另附原唢呐合谱与锣兼奏合谱各四版参考，共108份PDF。两个原合谱仅供核对，不另计演奏席位。单音合写的唢呐分配逐项见校勘方案；锣、大钹、大锣按原换器名称分别抽取。'})
+WORK_SOURCE_GROUPS.update({'taiwan-zhuixiangqu': {'高笛': (['高笛'], []), '中笛': (['中笛'], []), '高笙': (['高音笙'], []), '中笙': (['中音笙'], []), '低笙': (['低音笙'], []), '嗩吶': (['唢呐'], []), '中嗩': (['中音唢呐'], []), '揚琴': (['扬琴'], []), 'cello': (['大提琴'], []), 'bass': ([], ['低音声部（原标 bass）']), '鍵盤': ([], ['键盘（原声部名称，具体器种及换器见谱）']), '擊樂': ([], ['击乐（原声部分组，具体谱位及器种见谱）'])}, 'chunjie-xuqu': {'唢呐': (['唢呐'], []), '中音唢呐': (['中音唢呐'], []), '低音喉管': (['低音喉管'], []), '锣': (['锣'], []), '水镲': (['水镲'], [])}})
+for _family, _names in {'民族管乐': ['低音喉管'], '打击乐': ['锣', '水镲']}.items():
+    for _name in _names:
+        if _name not in FAMILIES[_family].split():
+            FAMILIES[_family] += ' ' + _name
+        CATEGORY[_name] = _family
+# END TAIWAN SPRING SOURCE LABELS
+
 def window_json(path):
     text = path.read_text(encoding="utf-8")
     return json.loads(text.split(" = ", 1)[1].strip().removesuffix(";"))
@@ -226,7 +236,7 @@ def observed_label(filename, slug=None):
         stem = re.sub(r"^M[1-4]_[^_]+_", "", stem)
         stem = re.sub(r"^P\d+(?:[A-Z]+|_[A-Z]+)?_", "", stem)
     else:
-        stem = re.sub(r"^(?:P?\d+_)+", "", stem)
+        stem = re.sub(r"^(?:P?\d+[A-Z]*_)+", "", stem)
     stem = re.split(r"_(?:固定调|首调|五线谱|节奏谱|打击乐谱)", stem, maxsplit=1)[0]
     return re.sub(r"_整曲$", "", stem).strip()
 
@@ -241,6 +251,8 @@ def normalize(text):
 
 
 def parse(label, slug=None):
+    if slug == 'chunjie-xuqu' and label in ('唢呐／中音唢呐', '锣／大钹／大锣', '唢呐合谱', '锣兼奏'):
+        return {'label': label, 'kind': 'reference', 'instruments': [], 'unresolved': []}
     if label in WORK_SOURCE_GROUPS.get(slug, {}):
         instruments, unresolved = WORK_SOURCE_GROUPS[slug][label]
         return {"label": label, "kind": "observed", "instruments": instruments, "unresolved": unresolved}

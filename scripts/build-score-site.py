@@ -242,7 +242,7 @@ def voice_section(w, variants):
         if not files:
             continue
         lookup=' '.join([label,*instrument_terms(entry['instruments'])])
-        optional=' · 可选' if entry['kind']=='optional' else ' · 备用' if entry['kind']=='reserve' else ''
+        optional=' · 可选' if entry['kind']=='optional' else ' · 备用' if entry['kind']=='reserve' else ' · 原合谱参考' if entry['kind']=='reference' else ''
         items=''.join(
             f'<li data-filename="{escape(p["filename"],quote=True)}" data-melody="{w["melody"][p["filename"]]}" '
             f'data-part-pages="{p["pages"]}">{escape(p["filename"])} <small>· {p["pages"]} 页</small></li>'

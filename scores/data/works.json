@@ -1,5 +1,137 @@
 [
   {
+    "title": "春节序曲",
+    "slug": "chunjie-xuqu",
+    "version": "2026-12-07 · 简谱与矢量总谱独立复核版",
+    "note": "据李焕之作曲、彭修文1972年改编的指定民族管弦乐总谱，录入40页乐谱正文、第1—237小节。两席唢呐及锣、大钹、大锣另列演奏分谱，并保留原合谱供核对。单音合写中没有明示席位的地方，采用公开的编者分配；扬琴跨谱表声部、装饰音辅助变音和原调拍转换均有逐项记录。",
+    "combined": [
+      {
+        "bytes": 17407779,
+        "sha256": "3f8acae345e3723c55c62fa06532fb93141f2ca1c9452d356f5acace351393a9",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chunjie-xuqu-20261207-v1/chunjie-xuqu-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 580
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 28941274,
+        "sha256": "42c7a63664491de1a07b842cb41e59866819b2d152326946d6c7c92ddf728225",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chunjie-xuqu-20261207-v1/chunjie-xuqu-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 108
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 6153147,
+        "sha256": "a22fd1b771c6318dd9dd4718fa8ba87dd6036e6f5d8da44a2b1668fe94cc1d4f",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chunjie-xuqu-20261207-v1/chunjie-xuqu-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 41
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 187984461,
+        "sha256": "cd816428b30f6fbf1b15cd3402875ffe3b46f7b6b234c05048f27f8dff83150e",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chunjie-xuqu-20261207-v1/chunjie-xuqu-complete-protected.zip",
+        "label": "完整交付 ZIP · 含 MusicXML、校勘及独立验收"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "李焕之；彭修文改编（1972）",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "春节序曲",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "连续全曲"
+    ],
+    "summary": "25个演奏声部分册、100份独立简谱及8份原合谱参考，分谱正文共575页；合订本580页。另附41页矢量五线谱总谱、原貌及演奏校勘MusicXML与完整核对资料。",
+    "quality": "独立内容与版面复核完成；原谱疑点与编辑处理随谱公开",
+    "contentReview": "简谱与五线谱分别核对GB/T 46845—2025、GB/T 46846—2025的适用条款。独立内容与版面审查各自记录覆盖范围、问题及修改闭合情况，验收绑定最终文件。每份简谱另经实际PDF音高、时值及行末对齐读回；五线总谱保留原页小节范围与谱表次序，采用可缩放矢量。详细范围与原谱未定记号见完整包。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已明确授权按既有密码查阅方式发布本次翻谱及矢量排印文件。",
+    "creditSource": "李焕之作曲，彭修文1972年改编；据用户指定的42页久梦曲谱同步PDF中的40页乐谱正文重录。封面与来源身份、原貌数据、编辑分配及独立复核记录随完整包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—237小节）"
+    ],
+    "partCount": 108,
+    "priority": 0
+  },
+  {
+    "title": "台湾追想曲",
+    "slug": "taiwan-zhuixiangqu",
+    "version": "2026-12-07 · 简谱与矢量总谱独立复核版",
+    "note": "依据34页指定原总谱，保留第1—170小节与原反复关系。全曲连续呈现，不另造乐章。第1—5小节保留自由速度；组别反复加入说明、兼奏换器与未定拍渐强渐弱按源处理。原谱缺拍、超拍及水印遮盖处的明确编辑处理见谱内校号和完整包校勘册。",
+    "combined": [
+      {
+        "bytes": 12775941,
+        "sha256": "7eb64f5fac24a275f7d13c321450c6a6f0cace484f21047bc90c60bfecbe0ea9",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-taiwan-zhuixiangqu-20261207-v1/taiwan-zhuixiangqu-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 483
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 23884864,
+        "sha256": "ba6f16aefc337717c4fa6e9906e7653a26e862662f0a548e7c6aaea0eb982686",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-taiwan-zhuixiangqu-20261207-v1/taiwan-zhuixiangqu-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 88
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 6010350,
+        "sha256": "1faf74ad5cb836ed2a362f41e53ca7915ec1d4afb0623c7ec1e79d5a3a4b0abc",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-taiwan-zhuixiangqu-20261207-v1/taiwan-zhuixiangqu-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 35
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 280077821,
+        "sha256": "3adbf452def2c8414920612d6ce14f019e833a486e163a0aad5ad7d620fe0b5a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-taiwan-zhuixiangqu-20261207-v1/taiwan-zhuixiangqu-complete-protected.zip",
+        "label": "完整交付 ZIP · 含 MusicXML、校勘及独立验收"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "苏文庆",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "台湾追想曲",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "连续全曲"
+    ],
+    "summary": "22个原声部分册、88份独立简谱，分谱正文共478页；合订本483页。另附35页矢量五线谱总谱、原貌及演奏校勘MusicXML与完整核对资料。",
+    "quality": "独立内容与版面复核完成；原谱疑点与编辑处理随谱公开",
+    "contentReview": "简谱与五线谱分别核对GB/T 46845—2025、GB/T 46846—2025的适用条款。独立内容与版面审查各自记录覆盖范围、问题及修改闭合情况，验收绑定最终文件。每份简谱另经实际PDF音高、时值及行末对齐读回；五线总谱保留原页小节范围与谱表次序，采用可缩放矢量。详细范围与原谱未定记号见完整包。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已明确授权按既有密码查阅方式发布本次翻谱及矢量排印文件。",
+    "creditSource": "苏文庆作曲；据用户指定的34页久梦曲谱同步总谱重录。原谱身份、原貌数据、编辑读法与独立复核记录随完整包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—170小节）"
+    ],
+    "partCount": 88,
+    "priority": 0
+  },
+  {
     "title": "节日序曲",
     "slug": "jieri-xuqu",
     "version": "2026-12-08 · 张列改编版简谱与矢量总谱独立复核版",
