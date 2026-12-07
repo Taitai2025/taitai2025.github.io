@@ -31345,6 +31345,560 @@
       "sha256": "3e7f29b32cfecb2878456527dbd126f263ea1480055ff5affc6a8c1834ff8665"
     }
   },
+  "jieri-xuqu": {
+    "P01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 334522,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0001.pdf",
+      "sha256": "408e23ba0e03b7119ab529b8e5f6b4a36b064a2444821166fad2aeddd79acbac"
+    },
+    "P01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 607034,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0002.pdf",
+      "sha256": "9192d4df456825d8f5051959ce318b3cdb02c0d17fee159c53ae1a9e0ae3d751"
+    },
+    "P01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 294677,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0003.pdf",
+      "sha256": "75a95e5e8d04a2e271de86416e53e4cf16992c7678d4249631747a4358a096eb"
+    },
+    "P01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 531360,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0004.pdf",
+      "sha256": "8f8a6e30079e4eea4cc0fb1d8e027ba8441f6ec1bc59a00eb59f2fdfb9d87464"
+    },
+    "P02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 322174,
+      "pages": 9,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0005.pdf",
+      "sha256": "a2edcbcdf35aec2527cf1a0c3956dae8779b6c7928c58cb888df359242d731d5"
+    },
+    "P02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 594767,
+      "pages": 19,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0006.pdf",
+      "sha256": "83be1e38081685f27b6bbb49d2955b5569d11460ed5640ef411f53c06e87bd78"
+    },
+    "P02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 280042,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0007.pdf",
+      "sha256": "d21fcbdb802da0e29ad830d09db47062e434ec6c59cc7a7d5d9e4be3a7f0af12"
+    },
+    "P02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 515157,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0008.pdf",
+      "sha256": "c7e20b2ecdb5e951e0e76f9d27a3e88d9d66a8eec03aefbf99cfeb73462419b4"
+    },
+    "P03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 290220,
+      "pages": 9,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0009.pdf",
+      "sha256": "38ca5eae238855ad5fbe5db87eb8c813b40680a0da005ca695ae88272fac2828"
+    },
+    "P03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 560902,
+      "pages": 19,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0010.pdf",
+      "sha256": "d9077ba4b2c404fd9e83b54c0e0f929adc5e6396290b7200d66fa387d4d11f44"
+    },
+    "P03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 300508,
+      "pages": 9,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0011.pdf",
+      "sha256": "09b858f69020a1fa5e16fe3c8e4945c977e324a20ccd4e025c1a802391782eba"
+    },
+    "P03_新笛_首调_带主旋律.pdf": {
+      "bytes": 533052,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0012.pdf",
+      "sha256": "ac0c88bd7a44e662ed0fc9c992664123066bb6cb560f58057ea170959164404c"
+    },
+    "P04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 329349,
+      "pages": 10,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0013.pdf",
+      "sha256": "16a821414356c480672ee96d1e162d6824b39aebef0384744db0e91581f3c15b"
+    },
+    "P04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 604313,
+      "pages": 21,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0014.pdf",
+      "sha256": "d7cf02e86c3c10bc858bfc904dfc8cc09078a2a8272e814b9833a2c04768e4af"
+    },
+    "P04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 350772,
+      "pages": 10,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0015.pdf",
+      "sha256": "9ba5446eab4d4f0b3cde0a5e0f67b813af2bdc4b78389646c7bf4c2061755726"
+    },
+    "P04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 589571,
+      "pages": 21,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0016.pdf",
+      "sha256": "45a043ab994cdf7d90e75ff5f150c8c67515209428173284acafc14fd52f8d48"
+    },
+    "P05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 296228,
+      "pages": 10,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0017.pdf",
+      "sha256": "c0abe1a0e4d0564238ae6d29ac3c7c48e85f089925546596d1c43507b7bc5fe8"
+    },
+    "P05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 571224,
+      "pages": 21,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0018.pdf",
+      "sha256": "df32a10a34577ac38a08aacb6fe31d304962deb5e3d155b58e927a0d298b89f9"
+    },
+    "P05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 367061,
+      "pages": 10,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0019.pdf",
+      "sha256": "f3becb968541d1165ec9b9029c2cee2b443c0d9ac7189270b007e73f4e3537bb"
+    },
+    "P05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 603647,
+      "pages": 20,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0020.pdf",
+      "sha256": "90b0781c2eec403c9a05556edafaf3af46973154f9c5a3818b352b4ec8842071"
+    },
+    "P06_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 361572,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0021.pdf",
+      "sha256": "690391f6e5e94f110b51abd7de7aa8e80d0eb10e3718537224043f8e82294c63"
+    },
+    "P06_低音笙_固定调_带主旋律.pdf": {
+      "bytes": 641859,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0022.pdf",
+      "sha256": "8ced2951a9cc10e31f29a65d5e7f586f0fd70c27161b817e70fccad2c16f386a"
+    },
+    "P06_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 403641,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0023.pdf",
+      "sha256": "54d92c52de2707781f90e8ae98d43e2f7b5605f2fcaf320026f4b0cc2b841445"
+    },
+    "P06_低音笙_首调_带主旋律.pdf": {
+      "bytes": 643657,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0024.pdf",
+      "sha256": "646655eb5d6861a53e893aa6cb8f1027c2c7b57f066ab8ddc4cd400b375e5b87"
+    },
+    "P07_高音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 266159,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0025.pdf",
+      "sha256": "b0189f19c43d3d64dd0eb6096c139d62c4b16e3cca3cd6867fa62061b25955cd"
+    },
+    "P07_高音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 549011,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0026.pdf",
+      "sha256": "ff8c02cec25fe4aab83ef71063792a517399bf608dca0c9a69ec04be4faa81cf"
+    },
+    "P07_高音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 242669,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0027.pdf",
+      "sha256": "2f63d6e95a174a3c5cd0cb56ba8c3324c559a359022096fc66e9d1d52b3cc544"
+    },
+    "P07_高音唢呐_首调_带主旋律.pdf": {
+      "bytes": 485652,
+      "pages": 16,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0028.pdf",
+      "sha256": "c8aa3d0989b57ba5d5216c3f104d329133bf0fe76b712917dc030d47eb6b6704"
+    },
+    "P08_中音唢呐／次中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 326341,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0029.pdf",
+      "sha256": "01b14e645bf087209bf59c7e5b7f01e436be9e39f8b4dff400c7c6d85507312f"
+    },
+    "P08_中音唢呐／次中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 610036,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0030.pdf",
+      "sha256": "ffbb6743c7050b20c12eeacd6aee7f2cad7d122e1cf4c7ca5387e142af428619"
+    },
+    "P08_中音唢呐／次中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 354757,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0031.pdf",
+      "sha256": "b1a02c8d2b69aec60300198d55d8096bb83bdab1ad36420c6f4806d4c47b52b6"
+    },
+    "P08_中音唢呐／次中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 601295,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0032.pdf",
+      "sha256": "4d4deb7a426ac982a6a155de692732039a344fda5150d3500fa4a671769c6756"
+    },
+    "P09_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 305841,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0033.pdf",
+      "sha256": "183bc3c9322a9f965dd11ba5c55108433af6fb4947a1b9d39b42f856504d569e"
+    },
+    "P09_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 586505,
+      "pages": 16,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0034.pdf",
+      "sha256": "96271d4d8bfc8452a7bf6291daeb36e1d2bc1437032a5875d3fa782d483f7819"
+    },
+    "P09_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 266764,
+      "pages": 5,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0035.pdf",
+      "sha256": "0bd0965445bd921122373547701ea48115cb5176da8c2d8a86c9aeb60031ec73"
+    },
+    "P09_柳琴_首调_带主旋律.pdf": {
+      "bytes": 510916,
+      "pages": 16,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0036.pdf",
+      "sha256": "dc9252a6aa037e5ca68290788cdf1af4a3170a332b607ec2de337d6d425322bb"
+    },
+    "P10_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 272943,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0037.pdf",
+      "sha256": "8b629e8c04d589c44cf9e9f0b946f14d225270627a960f20d5d7f5c33ec818d4"
+    },
+    "P10_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 552889,
+      "pages": 16,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0038.pdf",
+      "sha256": "189294f262541ce8f61bfc9455e89d91b5872c197bc51dc0e3f1887fc1e18f33"
+    },
+    "P10_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 243278,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0039.pdf",
+      "sha256": "1bc3d2899dc1cad0e2449d069056ac444ae698802c07238caf8d8a09dfda9013"
+    },
+    "P10_琵琶_首调_带主旋律.pdf": {
+      "bytes": 486228,
+      "pages": 16,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0040.pdf",
+      "sha256": "aeb4cd450d77dcedf50a065f9decb10c5ade48eb4f7d3f97014c655f73499d8e"
+    },
+    "P11_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 306724,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0041.pdf",
+      "sha256": "83886d401327ce97df72861f04744db38c27e68b4b15d0c4673ee825eb04ab46"
+    },
+    "P11_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 587192,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0042.pdf",
+      "sha256": "83540d70d8cc1973f0246e646d63c2a1b56a92cab10da09582d6b2ca60dc5b00"
+    },
+    "P11_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 289763,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0043.pdf",
+      "sha256": "b5ac02d05b63adee8b9404eefbd32cea703e2f6829db0a6cdeeec9b53fd743b1"
+    },
+    "P11_扬琴_首调_带主旋律.pdf": {
+      "bytes": 530782,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0044.pdf",
+      "sha256": "380da504c5069f8de96cc20b9e1fbcceab93453ac7149854635878305d7a0a9d"
+    },
+    "P12_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 284900,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0045.pdf",
+      "sha256": "f1c36a3f9c2b5afff1f811f678aa984eb2ccb239994242b0563cbeedae0757e3"
+    },
+    "P12_中阮_固定调_带主旋律.pdf": {
+      "bytes": 565843,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0046.pdf",
+      "sha256": "4ee69bef1b28a81a00a711a6f04405eabd0babcb0c1b93a3c5c23faa5b7eb356"
+    },
+    "P12_中阮_首调_不带主旋律.pdf": {
+      "bytes": 284371,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0047.pdf",
+      "sha256": "16466d40c61c0d5a392590629cffdb4b5f686782af5cf072febcbdfbcb9ef0e3"
+    },
+    "P12_中阮_首调_带主旋律.pdf": {
+      "bytes": 526441,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0048.pdf",
+      "sha256": "8f13484bd64adc8ad682da3e172a244e0410151593fd057b624398058a91a606"
+    },
+    "P13_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 344879,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0049.pdf",
+      "sha256": "5f4560d1b387d311d03641de8b481d71e7c744c5479cc5024806a78ae3d9adfa"
+    },
+    "P13_大阮_固定调_带主旋律.pdf": {
+      "bytes": 626611,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0050.pdf",
+      "sha256": "62af4ad5e7ed9136d59ab9a1c035891621f01a614d2049d0e651730395574f17"
+    },
+    "P13_大阮_首调_不带主旋律.pdf": {
+      "bytes": 374479,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0051.pdf",
+      "sha256": "a857f18d2463a11e15839a167a24aa965328e64465fbab67faea315e9c92ff52"
+    },
+    "P13_大阮_首调_带主旋律.pdf": {
+      "bytes": 619256,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0052.pdf",
+      "sha256": "71f00fc7aa5a043c40c54da08c9b28553dfc5486f9dd69b74eda0eb044a30b23"
+    },
+    "P14_钢琴_固定调_不带主旋律.pdf": {
+      "bytes": 346258,
+      "pages": 10,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0053.pdf",
+      "sha256": "83b5e5b8ce61f8c603c6f02fcaf9bcaabe10907cbb55375944898c84c7f45e3b"
+    },
+    "P14_钢琴_固定调_带主旋律.pdf": {
+      "bytes": 639475,
+      "pages": 25,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0054.pdf",
+      "sha256": "882fae096925d476b014558c877514e1b6caa272d6ce479a7080977f976dd7e1"
+    },
+    "P14_钢琴_首调_不带主旋律.pdf": {
+      "bytes": 345953,
+      "pages": 10,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0055.pdf",
+      "sha256": "0438164f6a50176832a3f5a39877b6d61f865a13d526d0568de59fc51e306e73"
+    },
+    "P14_钢琴_首调_带主旋律.pdf": {
+      "bytes": 596772,
+      "pages": 23,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0056.pdf",
+      "sha256": "beaf5740fa10eb0765a806c898fb68a33662e7f9f4f01bc1f2c1f9d346230841"
+    },
+    "P15_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 246597,
+      "pages": 4,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0057.pdf",
+      "sha256": "128c0281505980ed7980ff2b3660e93e1fee136deb19c79ec4d66096331647ca"
+    },
+    "P15_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 530441,
+      "pages": 15,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0058.pdf",
+      "sha256": "62c2b81277493992948fb67ab93606dc1c27e91dde25066c75fc2d99a0c06fa4"
+    },
+    "P15_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 260020,
+      "pages": 4,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0059.pdf",
+      "sha256": "2d8f034d38938b0ce6c2ff562c89e5b0650e7b20651caeb9ec11e9b5a35e5f87"
+    },
+    "P15_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 507881,
+      "pages": 15,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0060.pdf",
+      "sha256": "2eec7aad7caa896d5d2d147eff227b59df90e7aaaa98abcbcf8568e294e7fd4a"
+    },
+    "P16_双镲／吊镲_固定调_不带主旋律.pdf": {
+      "bytes": 164775,
+      "pages": 4,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0061.pdf",
+      "sha256": "060dea15426aa5126f19b505e01a71aaf0bfa3762da323c0bcd085538223dca9"
+    },
+    "P16_双镲／吊镲_固定调_带主旋律.pdf": {
+      "bytes": 473016,
+      "pages": 16,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0062.pdf",
+      "sha256": "0a2282818239726d55b0fb06cd1db12c0b00c44799d166412133e3c2a55d3c5c"
+    },
+    "P16_双镲／吊镲_首调_不带主旋律.pdf": {
+      "bytes": 164535,
+      "pages": 4,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0063.pdf",
+      "sha256": "691bec2afee5631fafbc4b8343b097875defea4a3ec1662e7ce7e35228a38a5d"
+    },
+    "P16_双镲／吊镲_首调_带主旋律.pdf": {
+      "bytes": 434094,
+      "pages": 15,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0064.pdf",
+      "sha256": "ddf3aa14e83525cfa1b69d81c159ce43ceaeeb3d5d21955d92af216773f876fc"
+    },
+    "P17_三角铁_固定调_不带主旋律.pdf": {
+      "bytes": 153391,
+      "pages": 3,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0065.pdf",
+      "sha256": "324ad6ec1bd1aeeacb4b5c4281c956ff1e637526fb549f55a7726aba5bf91e4c"
+    },
+    "P17_三角铁_固定调_带主旋律.pdf": {
+      "bytes": 463158,
+      "pages": 15,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0066.pdf",
+      "sha256": "8c91d2f8a85dc7206ed351ed6cf503edf5af85d484a30dde79e61ee0c67ea516"
+    },
+    "P17_三角铁_首调_不带主旋律.pdf": {
+      "bytes": 153183,
+      "pages": 3,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0067.pdf",
+      "sha256": "055adc1b7823c22b305d69258274c7b8e047482a3f58f04e76f32c1d3899f6f4"
+    },
+    "P17_三角铁_首调_带主旋律.pdf": {
+      "bytes": 424541,
+      "pages": 14,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0068.pdf",
+      "sha256": "37dcb1ae04ded61ef777273153ac847e184e0b743089c7143603aac2899e1881"
+    },
+    "P18_小鼓／小镲_固定调_不带主旋律.pdf": {
+      "bytes": 187168,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0069.pdf",
+      "sha256": "058c6e789a9cbaa18b7ec4cbf87e0d40e650c0dfe5a75e405eb549dc509b5253"
+    },
+    "P18_小鼓／小镲_固定调_带主旋律.pdf": {
+      "bytes": 491213,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0070.pdf",
+      "sha256": "b1199d4662080da484cbb95d5fc3ac03dcd1b893937a7ef348bc67fcfa43d54f"
+    },
+    "P18_小鼓／小镲_首调_不带主旋律.pdf": {
+      "bytes": 186928,
+      "pages": 6,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0071.pdf",
+      "sha256": "4101eee9192dc4cf8ecef2b8e863806e81f8c759b0b399f36083dccf3dc7a880"
+    },
+    "P18_小鼓／小镲_首调_带主旋律.pdf": {
+      "bytes": 454247,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0072.pdf",
+      "sha256": "7f78a7d85c551fbd70710903e33a5fdc7b3d4344463a44071102299c4780f30a"
+    },
+    "P19_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 370377,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0073.pdf",
+      "sha256": "df989620ea85a161d214917b6ed36bcc3f7e8e7c7866131fbba5234473a8fb13"
+    },
+    "P19_高胡_固定调_带主旋律.pdf": {
+      "bytes": 638430,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0074.pdf",
+      "sha256": "332d0b9ea72917f9cb09b8b850d43a926e0c7aed179a39bfbdbcef7651ce9f55"
+    },
+    "P19_高胡_首调_不带主旋律.pdf": {
+      "bytes": 311784,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0075.pdf",
+      "sha256": "27567c8fad47aa5e2150316e58f6898f7e1e60bbcb55496bc1388dab3779d0a7"
+    },
+    "P19_高胡_首调_带主旋律.pdf": {
+      "bytes": 544553,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0076.pdf",
+      "sha256": "bf453e1cf2b0cc189792756e4a7a03b9b30734e3e83c6a93e010de087143ba9b"
+    },
+    "P20_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 333326,
+      "pages": 9,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0077.pdf",
+      "sha256": "8524accaba73645a0d3b1d50ac3cab93371aff8ff98e4d2e8751e5584444321c"
+    },
+    "P20_二胡_固定调_带主旋律.pdf": {
+      "bytes": 603228,
+      "pages": 20,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0078.pdf",
+      "sha256": "97264dacb505c192a83863c404004bf112c72f2c6534e85f1743fbd258d291a6"
+    },
+    "P20_二胡_首调_不带主旋律.pdf": {
+      "bytes": 300761,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0079.pdf",
+      "sha256": "23acdae2f924faedeff2a7272c3809c7a92638bf4d56b9bbd770e56e3eb4c523"
+    },
+    "P20_二胡_首调_带主旋律.pdf": {
+      "bytes": 533726,
+      "pages": 18,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0080.pdf",
+      "sha256": "5c0b5e3b448561aa135a76c8f4f46606f252a5454fa94f23d7c8684563f8f208"
+    },
+    "P21_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 269929,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0081.pdf",
+      "sha256": "34570a51133b11dd43de825bb0130b9ce8b512f585f9a2c2c81617bfff447daf"
+    },
+    "P21_中胡_固定调_带主旋律.pdf": {
+      "bytes": 540478,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0082.pdf",
+      "sha256": "3a6c3e6dc1863c2c8575c3f53a0f90189b2e47146cb373a55c2601e76d2eecb8"
+    },
+    "P21_中胡_首调_不带主旋律.pdf": {
+      "bytes": 311369,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0083.pdf",
+      "sha256": "615049d356412b558b9f8109538ffaa4d663112e32d8542f598b2af24a2ca979"
+    },
+    "P21_中胡_首调_带主旋律.pdf": {
+      "bytes": 544184,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0084.pdf",
+      "sha256": "dd93c2a466b752299520b30c0c6f63e4f5e93d8c7662f9856f8ae8b8ca28631c"
+    },
+    "P22_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 358857,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0085.pdf",
+      "sha256": "ed32770a1341b245701130641f14f0f2e6214d9c8b6b9f463a165294183c4f62"
+    },
+    "P22_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 630151,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0086.pdf",
+      "sha256": "1a564208ca7c94ace7a505aaef40bc933712216d871205d2a4517ab01c5f46b9"
+    },
+    "P22_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 398025,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0087.pdf",
+      "sha256": "c39303f15ed144646d33b1f714add1a294cc0ecbe847907f066e14cfffd73d0b"
+    },
+    "P22_大提琴_首调_带主旋律.pdf": {
+      "bytes": 633561,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0088.pdf",
+      "sha256": "129d180e19c3b37f8e9c042da9b64d7fa2bedfd74eeb6612b7d24b74a63a763a"
+    },
+    "P23_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 342548,
+      "pages": 7,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0089.pdf",
+      "sha256": "d593474b9dedd1aec781fe3f3720cdfd6e0481821b27ec508bee775b5930a095"
+    },
+    "P23_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 616286,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0090.pdf",
+      "sha256": "5084e815649c08b7651975005d7ae1204685d1233eec6ae2ea35b56b9b1265da"
+    },
+    "P23_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 372137,
+      "pages": 8,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0091.pdf",
+      "sha256": "98b96d6590d822cb5fa8d3a58bb110e660d05f77079fda4241dd9dbd514a496b"
+    },
+    "P23_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 609289,
+      "pages": 17,
+      "path": "parts/jieri-xuqu/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1-51f2a9936e939246/0092.pdf",
+      "sha256": "6a61b49438eff27bd481ac2c3309b211b8dbcf16a88cc59c4863f4ccfee1f309"
+    }
+  },
   "la-la-land": {
     "01_梆笛_固定调简谱.pdf": {
       "bytes": 180089,
