@@ -193,8 +193,19 @@ for _family, _names in {
             FAMILIES[_family] += " " + _name
 
 
+SCOPE_NOTES["jiangjun-ling-limo"] = (
+    "保留李墨2018版总谱的10个器乐分谱单元；筝上下两谱表合为一份，二胡Ⅰ、Ⅱ分别保留。"
+    "打击乐分谱包含大鼓、碰铃、大镲、木鱼，换奏依谱面标注；文件索引不推定演奏员人数。"
+)
+WORK_SOURCE_GROUPS["jiangjun-ling-limo"] = {
+    "打击乐": (["大鼓", "碰铃", "大镲", "木鱼"], []),
+}
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
+    if slug == "jiangjun-ling-limo":
+        stem = re.sub(r"^(?:bangdi|qudi|sheng|yangqin|pipa|zhongruan|zheng|dagu|erhu[12])_", "", stem)
     if slug in RECOVERED_SCORE_SLUGS:
         stem = re.sub(r"^M[1-4]_[^_]+_", "", stem)
         stem = re.sub(r"^P\d+(?:[A-Z]+|_[A-Z]+)?_", "", stem)

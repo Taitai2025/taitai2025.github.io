@@ -2,6 +2,45 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "work:jiangjun-ling-limo",
+      "slug": "jiangjun-ling-limo",
+      "kind": "已发布简谱",
+      "title": "将军令",
+      "url": "/scores/work/jiangjun-ling-limo/",
+      "composer": "李墨编曲（2018）",
+      "ensemble": "民族器乐合奏",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-07 · 李墨2018版简谱与矢量总谱独立复核版",
+      "partCount": 40,
+      "instruments": [
+        "梆笛",
+        "曲笛",
+        "笙",
+        "扬琴",
+        "琵琶",
+        "中阮",
+        "古筝",
+        "大鼓",
+        "碰铃",
+        "大镲",
+        "木鱼",
+        "二胡"
+      ],
+      "movements": [
+        "全曲（连续单乐章，第1—262小节）"
+      ],
+      "summary": "10个器乐分谱单元，共40份独立简谱、256页音乐；合订本258页，另附46页矢量五线谱总谱。完整AES加密ZIP含两份可编辑MusicXML、45页SVG、校勘说明及独立内容与版面审查记录。",
+      "access": "需密码 · 联系维护者",
+      "quality": "独立内容与实际版面复核已闭合必改项；交付文件身份、完整性及口令保护已核验",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "work:aomen-suixiangqu",
       "slug": "aomen-suixiangqu",
       "kind": "已发布简谱",

@@ -1,5 +1,74 @@
 [
   {
+    "title": "将军令",
+    "slug": "jiangjun-ling-limo",
+    "version": "2026-12-07 · 李墨2018版简谱与矢量总谱独立复核版",
+    "note": "依据李墨2018年45页指定总谱，保留10个器乐分谱单元、11个原谱谱表及第1—262小节；筝上下谱表合为同一分谱，全曲连续单乐章。每件乐器均有固定调／首调、带／不带主旋律提示四版。",
+    "combined": [
+      {
+        "bytes": 5566134,
+        "sha256": "ba04d133703c798369dd5cd5ffa0d41158cd3b10e99e2c2d4d64292e2da6976b",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jiangjun-ling-limo-20261207-v1/jiangjun-ling-limo-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 258
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 10215808,
+        "sha256": "695a175aead23bf7a07074adfae21a5c7136f4ec93a0c82d417ff0b687617309",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jiangjun-ling-limo-20261207-v1/jiangjun-ling-limo-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 40
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 3377352,
+        "sha256": "2c4602805c76eff9c66a28161f85842452362d5d833afed35a95f4e2aa4d789d",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jiangjun-ling-limo-20261207-v1/jiangjun-ling-limo-staff-full-score.pdf",
+        "label": "矢量五线谱总谱 · 45页音乐及1页校勘",
+        "pages": 46
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 20238546,
+        "sha256": "d1cb6507bbfbd15ad2134ae5223d630c90ae634dafc607107d81d0704e2e067e",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jiangjun-ling-limo-20261207-v1/jiangjun-ling-limo-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含 MusicXML、SVG 与独立审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "李墨编曲（2018）",
+    "ensemble": "民族器乐合奏",
+    "tags": [
+      "将军令",
+      "李墨",
+      "2018版",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "SVG",
+      "10个器乐分谱单元"
+    ],
+    "summary": "10个器乐分谱单元，共40份独立简谱、256页音乐；合订本258页，另附46页矢量五线谱总谱。完整AES加密ZIP含两份可编辑MusicXML、45页SVG、校勘说明及独立内容与版面审查记录。",
+    "quality": "独立内容与实际版面复核已闭合必改项；交付文件身份、完整性及口令保护已核验",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》与GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。独立内容、实际PDF版面、修订变化和合订完整性分别留有记录；报告区分新检查与已验证历史范围的继承。琵琶第203小节原印附点的超拍处理以[校1]披露，第158、159小节保留散板语义。主旋律行为注明来源的编辑提示；MusicXML特殊图形扩展的显示边界见包内说明。2026-12-08仅更新两份MusicXML的制作状态元数据，音乐内容、布局及PDF/SVG未变。本次为制谱质量复核，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "李墨编曲；依据用户指定的2018版45页久梦曲谱同步总谱。原谱署名、源稿疑义和逐轮审查记录随完整交付包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—262小节）"
+    ],
+    "partCount": 40,
+    "priority": 0
+  },
+  {
     "title": "澳门随想曲",
     "slug": "aomen-suixiangqu",
     "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
