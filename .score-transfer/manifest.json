@@ -1,0 +1,484 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "dunhuang",
+  "title": "敦煌",
+  "tag": "minyue-jianpu-gb2025-dunhuang-20261208-v2",
+  "body": "《敦煌》2026-12-08修订交付：五件乐器固定调／首调×带／不带主旋律提示，共20份简谱、141音乐页，合订本143页；一份29页矢量五线谱总谱及可编辑MusicXML。\n\nR17补充整理118处简谱圆弓形连音括线，核验全部其余音乐文字与图形保持R16。此前修订包括和弦附点、震音与减时线净距、分组连谱号，以及第11、14、33小节明确括号标识的合奏同步记号。原41项震音差异保留逐项校勘。全曲连续73小节。\n\n附件仅在同一冻结版本的新独立内容与版面审查均关闭必改后生成。完整加密ZIP包含全部演奏PDF、MusicXML、源码、字体许可、复现与审查资料。沿用网站既有打开口令。\n\nGB/T 46845—2025、GB/T 46846—2025适用条款核对；不表示第三方认证。",
+  "candidate_freeze_sha256": "44955b13aadf5d412fb67fc30509c0d7ebe925b6c54c662f81b383aa48e3031f",
+  "content_review_sha256": "ed0c521ed82b2c5783fe120046c468fee167a675b731d69f0aefb38a71c1d9f7",
+  "layout_review_sha256": "81e9f2f859339d55f477154d3e14bf78104ed1820dc0621c7486a031faa0af8e",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "part_count": 20,
+  "parts": [
+    {
+      "part": "dizi",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 3,
+      "movement": null,
+      "filename": "01_笛子_固定调_不带主旋律.pdf",
+      "bytes": 196258,
+      "sha256": "b3baf2d1cd00306e83ebc037ead78ae59a54e030fb5f523b1da3b0f7715fa1c4"
+    },
+    {
+      "part": "pipa",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 8,
+      "movement": null,
+      "filename": "02_琵琶_固定调_不带主旋律.pdf",
+      "bytes": 353021,
+      "sha256": "3dd99492359ab35a0513ca666118f8aad98cccee02410189114427a752be935a"
+    },
+    {
+      "part": "erhu",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 3,
+      "movement": null,
+      "filename": "03_二胡_固定调_不带主旋律.pdf",
+      "bytes": 218768,
+      "sha256": "cdfccea9b99378f4b6757becc598a72ec291a9bf3ca95eb7ae4f087427e32019"
+    },
+    {
+      "part": "zhongruan",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 6,
+      "movement": null,
+      "filename": "04_中阮_固定调_不带主旋律.pdf",
+      "bytes": 312017,
+      "sha256": "56fa8e2178dfa89068886a1f3d8211d42e354748a35d822e1c507f8ce7f4a70d"
+    },
+    {
+      "part": "zheng",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 7,
+      "movement": null,
+      "filename": "05_古筝_固定调_不带主旋律.pdf",
+      "bytes": 280424,
+      "sha256": "c779d187f0aee64fbc79c00a26e6f55810f09acc731302a78bec055f8eb15910"
+    },
+    {
+      "part": "dizi",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "01_笛子_首调_不带主旋律.pdf",
+      "bytes": 194881,
+      "sha256": "2dbfc0e273c8655e22545692fe989ce738494eedb6fe90a6e2ca93557396b8b2"
+    },
+    {
+      "part": "pipa",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 7,
+      "movement": null,
+      "filename": "02_琵琶_首调_不带主旋律.pdf",
+      "bytes": 348955,
+      "sha256": "aa5cc18dc1af6ee06566c129318e4fb90e720df50404c7246d697b8599eba848"
+    },
+    {
+      "part": "erhu",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 3,
+      "movement": null,
+      "filename": "03_二胡_首调_不带主旋律.pdf",
+      "bytes": 218467,
+      "sha256": "4a71e5455a2eb4336ea6d0835e1f27fcd55fcdc7b7dd81057f2f318791629fc5"
+    },
+    {
+      "part": "zhongruan",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 6,
+      "movement": null,
+      "filename": "04_中阮_首调_不带主旋律.pdf",
+      "bytes": 308921,
+      "sha256": "417422e1b3121796ac14e5b3ab023edfe1b11f64e336527fddee78ebb82dc96e"
+    },
+    {
+      "part": "zheng",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 6,
+      "movement": null,
+      "filename": "05_古筝_首调_不带主旋律.pdf",
+      "bytes": 274731,
+      "sha256": "de7786d748d2168c762dec8bf3f95555c967b9988628467bb64277c7c405906e"
+    },
+    {
+      "part": "dizi",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 6,
+      "movement": null,
+      "filename": "01_笛子_固定调_带主旋律.pdf",
+      "bytes": 281091,
+      "sha256": "68c986ba75fe85bcf625d3476f92f586fe111e0a84f5d70108d0f25b00a76876"
+    },
+    {
+      "part": "pipa",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 12,
+      "movement": null,
+      "filename": "02_琵琶_固定调_带主旋律.pdf",
+      "bytes": 442494,
+      "sha256": "bf8b103219ca7851fcda48890e77283806f96ca139d95b449f7f3685e88b4ffd"
+    },
+    {
+      "part": "erhu",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 7,
+      "movement": null,
+      "filename": "03_二胡_固定调_带主旋律.pdf",
+      "bytes": 305557,
+      "sha256": "6f2d485779e186adf448d0c1307d2ea8e781d66642bef8ae3ff246e6c0eeddfb"
+    },
+    {
+      "part": "zhongruan",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 10,
+      "movement": null,
+      "filename": "04_中阮_固定调_带主旋律.pdf",
+      "bytes": 423915,
+      "sha256": "362f3e4fdce9d26c5e9c093cc1a6a67b89bc416387a9b3407dd71543189185e8"
+    },
+    {
+      "part": "zheng",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 12,
+      "movement": null,
+      "filename": "05_古筝_固定调_带主旋律.pdf",
+      "bytes": 371278,
+      "sha256": "c82224bd3542c5cb88cb31f473a6ef46e6096a9999442db56ee0885390cea3f6"
+    },
+    {
+      "part": "dizi",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 6,
+      "movement": null,
+      "filename": "01_笛子_首调_带主旋律.pdf",
+      "bytes": 277468,
+      "sha256": "6c6566e6f08e352c21e891e9d7386e4d4b480866b8256b096dba9d6b1d6e43db"
+    },
+    {
+      "part": "pipa",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 11,
+      "movement": null,
+      "filename": "02_琵琶_首调_带主旋律.pdf",
+      "bytes": 432776,
+      "sha256": "7b1e4b4bae1da7558455d1b101a956621149ba8a78f2b0f93fc6c1072ef51058"
+    },
+    {
+      "part": "erhu",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 7,
+      "movement": null,
+      "filename": "03_二胡_首调_带主旋律.pdf",
+      "bytes": 301736,
+      "sha256": "b4497c8ab4c3d55c251df86e3bd8276f59f539da7324ed6eb53527140d1e55b6"
+    },
+    {
+      "part": "zhongruan",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 9,
+      "movement": null,
+      "filename": "04_中阮_首调_带主旋律.pdf",
+      "bytes": 414227,
+      "sha256": "47f97f5d283b618924dcdc94ae89480fa977aeb5cd39da11f50ca23918376282"
+    },
+    {
+      "part": "zheng",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 10,
+      "movement": null,
+      "filename": "05_古筝_首调_带主旋律.pdf",
+      "bytes": 360146,
+      "sha256": "c9016cd68b97e8428909a3bb024d5126a649d0b7b59831788864c55491777791"
+    }
+  ],
+  "complete_member_count": 603,
+  "assets": [
+    {
+      "name": "dunhuang-combined.pdf",
+      "pages": 143,
+      "bytes": 4290780,
+      "sha256": "e147bcb4c1147836f6c79acc3c830f1f4d473acb087e1ccaf1655c03885ad235",
+      "chunks": [
+        {
+          "path": "chunks/dunhuang-combined.pdf.0000.b64",
+          "bytes": 4194305,
+          "sha256": "2a99dc2c73df9f9b8d368fd1642edd2c09a81fdf94ba7135849d70ed61a6eb0e"
+        },
+        {
+          "path": "chunks/dunhuang-combined.pdf.0001.b64",
+          "bytes": 1526737,
+          "sha256": "e2ae702f2a91ac790ea169ac7cd2ce47499f0ec0190750787d537023c368e6cf"
+        }
+      ]
+    },
+    {
+      "name": "dunhuang-staff-full-score.pdf",
+      "pages": 29,
+      "bytes": 5069521,
+      "sha256": "8d5a270cb1f9ecfbbc2837a4a423af49778af179e723edf6233ec830df114f03",
+      "chunks": [
+        {
+          "path": "chunks/dunhuang-staff-full-score.pdf.0000.b64",
+          "bytes": 4194305,
+          "sha256": "126b0dbf2f1fdbecd9e3a5c190172c94a87c7a1e2eb08ad5b461cb0f12c6b470"
+        },
+        {
+          "path": "chunks/dunhuang-staff-full-score.pdf.0001.b64",
+          "bytes": 2565061,
+          "sha256": "1df16902d38063037f9daf87c51a25bdc39b0a186b4a89aad5cbe089cdb53f0a"
+        }
+      ]
+    },
+    {
+      "name": "dunhuang-parts-01.zip",
+      "bytes": 6117306,
+      "sha256": "e916a07eb140bbc70bdc965d3d03ad099ab4ab205d3057105c1055468dc78fbc",
+      "chunks": [
+        {
+          "path": "chunks/dunhuang-parts-01.zip.0000.b64",
+          "bytes": 4194305,
+          "sha256": "3d5758602c8be0c3d5bb9d53aa055fb5474133cf9298a9fabcae09ff394dd390"
+        },
+        {
+          "path": "chunks/dunhuang-parts-01.zip.0001.b64",
+          "bytes": 3962105,
+          "sha256": "18b590a4d6389ad9c85e14a7de9a9333064eb10182bbf79ddf6b29106170aad2"
+        }
+      ]
+    },
+    {
+      "name": "dunhuang-complete-protected.zip",
+      "bytes": 127891596,
+      "sha256": "a52499052287c42fb76466a6df4b1a8362771b55addcda1c37c5b676bcfe14db",
+      "chunks": [
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0000.b64",
+          "bytes": 4194305,
+          "sha256": "e87ecc21bf8940bc81418c7fce668b26a6fef979033067471ca643e9af7dd026"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0001.b64",
+          "bytes": 4194305,
+          "sha256": "3bb77857eeef7915d296442e6e4d2bcc770b6453910d3a1e3c0ef8ff0ec66cae"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0002.b64",
+          "bytes": 4194305,
+          "sha256": "370269342a46d2e659227e9ef3f6a25c125e0b4f5dfb9705f9c80de17786c04b"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0003.b64",
+          "bytes": 4194305,
+          "sha256": "1bdb9a015a4116e9649aebfa70a0b84184c4490ebaa87c714a202b716da63bc1"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0004.b64",
+          "bytes": 4194305,
+          "sha256": "09f9da219fab67e1ccb879ef812517473a5fa8b146fb6707a987ba262bc01d78"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0005.b64",
+          "bytes": 4194305,
+          "sha256": "1d469c434bd3a593468718377d1297ae0d7ce2650809c239398730890ea7a12b"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0006.b64",
+          "bytes": 4194305,
+          "sha256": "65034f5c0f97097d95c90120c62e77ec679950dafc5c9454ac8cf652bf956ac6"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0007.b64",
+          "bytes": 4194305,
+          "sha256": "834332ff8c7c439c54945a6e267724129f654c9134c8dcd35db6dcdb0ac58558"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0008.b64",
+          "bytes": 4194305,
+          "sha256": "48fb5645406ac264cb4bc6a7a8e51c0d513f67f819b050b86b24e7534dc89458"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0009.b64",
+          "bytes": 4194305,
+          "sha256": "582ae59a68335c7d6fa6608cea4683dd0c4af45fdd8190a1bd61fc1d2a02c952"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0010.b64",
+          "bytes": 4194305,
+          "sha256": "ca9f03aa5a6722cd3356d6d429738c3be0da3af63c9df1f388ba4a46324c9932"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0011.b64",
+          "bytes": 4194305,
+          "sha256": "5ccf8c0e7a2913cc4fe2a60fcbf0619c0affed88f9600e0032339420a80317ca"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0012.b64",
+          "bytes": 4194305,
+          "sha256": "30012707937d61596622b1073b94bb05a861884e631538310e716a559fbaae7f"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0013.b64",
+          "bytes": 4194305,
+          "sha256": "ee08ee82ac5bcc74e2eb764fa2e2d0a98b320bacf76041e86d097b101e599437"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0014.b64",
+          "bytes": 4194305,
+          "sha256": "c0bac5835adbf4ba6396e72ee2f913d52b13634792d371a662f21e12beb6f2b2"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0015.b64",
+          "bytes": 4194305,
+          "sha256": "d38d23cce7e6d3ac396d6c0fd881bcc4484eaeff56ed30eb01cbb2cf1d045cf3"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0016.b64",
+          "bytes": 4194305,
+          "sha256": "f75fb6a8a43d865c91771d688f088f756b54ea8ffc1942fae556e4f81f9855a9"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0017.b64",
+          "bytes": 4194305,
+          "sha256": "9bb614c8da46b44f6912fa30a284fce1a75ede5cc2fb413c3866b30fe7c7cdb1"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0018.b64",
+          "bytes": 4194305,
+          "sha256": "cc691257ff0e849e396089b0f4e379c95ee1ecaf30060d9566e9b0fd46999c11"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0019.b64",
+          "bytes": 4194305,
+          "sha256": "0ca1a82db1baaa7f09ea18e8cd9748659e9c801d33051e6c76bafaa29ece6529"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0020.b64",
+          "bytes": 4194305,
+          "sha256": "5798e1d83f58a17b0d739a1e07a178f30de6a6f841b28fa1cbd2b6f44f7b426e"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0021.b64",
+          "bytes": 4194305,
+          "sha256": "f28d25919e2f3c682daa907d3b318c50b9e849d0b9a0995fc2021e92578095de"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0022.b64",
+          "bytes": 4194305,
+          "sha256": "e022d0f2bbe3da6428493c2e97411f35c1781e68d9e73388d21e9500202e9651"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0023.b64",
+          "bytes": 4194305,
+          "sha256": "74fb6b56ba5cd24c3b34f62b4613ab0ba1dbffd3175a4bd2f66cdffff753c1b2"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0024.b64",
+          "bytes": 4194305,
+          "sha256": "879d9931011bceb88e35221634e027822e09ee5fbf181387472b3f5deef60ef6"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0025.b64",
+          "bytes": 4194305,
+          "sha256": "310cd94eb8820a4d77d12e112b54394de23fa8f54f7afce7f4cb4f60312dc5d0"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0026.b64",
+          "bytes": 4194305,
+          "sha256": "a93250170e559176819616347f16ad958c92502aaf2dc92a2bca9e11059d2d08"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0027.b64",
+          "bytes": 4194305,
+          "sha256": "46e68281af21d22c3f39bea9dda283c0c8ce8d16394492bd8e52e12d4ed3772a"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0028.b64",
+          "bytes": 4194305,
+          "sha256": "e4c5aac606ee70fa000190249c8c120a1d331fc5e2ba0d4226e8fdaaebd1c612"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0029.b64",
+          "bytes": 4194305,
+          "sha256": "50729d9c07dce48e89d9f0a5d1a487873d9f57031b246ac8e37cc2d51c3dfc0f"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0030.b64",
+          "bytes": 4194305,
+          "sha256": "514b655aa6a28b6c6c52e01c8d60d0b26cb5d5d3d8483f5ed4f4acb2901b895e"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0031.b64",
+          "bytes": 4194305,
+          "sha256": "5ea94e9a011de87a36df0843b4152573021637421906b754986f4792af490eaf"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0032.b64",
+          "bytes": 4194305,
+          "sha256": "47482bf3ebe4b388ef4929b9703b3f33599c798b3fc42bb2c8be104902ce30c2"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0033.b64",
+          "bytes": 4194305,
+          "sha256": "0633182a3eac76114a0c4010ed7fe0e67ca1abf0d108e544aeaa082ac8bef5a1"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0034.b64",
+          "bytes": 4194305,
+          "sha256": "e0acf912d5bcea7faa1a4a7d391b2ca9165b2e5dc9f7c1cb64d32961950f5793"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0035.b64",
+          "bytes": 4194305,
+          "sha256": "0725564298b6deba6c6a24d0ed5d63a16ac12e9b387243b7cd61c8552424ae0f"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0036.b64",
+          "bytes": 4194305,
+          "sha256": "103f7724b9615df4f110d727bda47ea2a1a1444b1e8da94dab3b8ef30dce7b85"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0037.b64",
+          "bytes": 4194305,
+          "sha256": "b67459f113fc03010e9174f97f5af3402c549bd1da252b2b5cea488d18d55973"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0038.b64",
+          "bytes": 4194305,
+          "sha256": "835f2f68f5b33e7dce9e924b73a0167299e757619c497b27dc97ff459dcf7b0e"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0039.b64",
+          "bytes": 4194305,
+          "sha256": "d1294dbb5be3ec694502beb9fee609b7ce138355406ebd0d8e65de8770359b51"
+        },
+        {
+          "path": "chunks/dunhuang-complete-protected.zip.0040.b64",
+          "bytes": 2749969,
+          "sha256": "adb6cced07b7fe6a1a0dc2c9cc5bc18ef6b4bfc61fbacfc424aad3bfdf1ac180"
+        }
+      ]
+    }
+  ]
+}
