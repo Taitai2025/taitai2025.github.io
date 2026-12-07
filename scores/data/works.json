@@ -1,5 +1,78 @@
 [
   {
+    "title": "澳门随想曲",
+    "slug": "aomen-suixiangqu",
+    "version": "2026-12-05 · 简谱与矢量总谱独立复核版",
+    "note": "依据84页原总谱及对应1080版本第32页，保留26个声部和第1—662小节；全曲连续版与原作五段均含固定调/首调、带/不带主旋律提示四版。主旋律提示来自原总谱实际声部；自由竖琴音型、双线打击乐鼓位、换奏与两行独立力度按原谱处理。分段起始承前乐器名称、跨段延音及源谱省写拍号均附具体校勘依据。",
+    "combined": [
+      {
+        "bytes": 94348892,
+        "sha256": "bf435375e62a759470d59533e1805c373451e6bd8a0a0c54c0c26980b5af1f1f",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-aomen-suixiangqu-20261205-v1/aomen-suixiangqu-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 3654
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 163001251,
+        "sha256": "6914d0107d83510a987d89e5168b43df8c1d13cf9c72c3e24a6fd5f14e1c8d2d",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-aomen-suixiangqu-20261205-v1/aomen-suixiangqu-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 624
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 2721035,
+        "sha256": "0160a845061e57de5f8232eee320e790f0f2599861ab9528c990da497cad642e",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-aomen-suixiangqu-20261205-v1/aomen-suixiangqu-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 84
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 231092958,
+        "sha256": "358472952180aa1ea958ea16a9fdc1850dee7b95aa9f1de0e45644fdb1d1a622",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-aomen-suixiangqu-20261205-v1/aomen-suixiangqu-complete-protected.zip",
+        "label": "完整交付 ZIP · 含 MusicXML、MSCX 与独立审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "王丹红",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "澳门随想曲",
+      "王丹红",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "全曲与分段",
+      "矢量五线谱",
+      "MusicXML",
+      "MSCX",
+      "26个器乐声部"
+    ],
+    "summary": "26个原总谱声部，四种简谱各有全曲与五段版，共624份独立简谱、3651张谱页；合订本3654页，另附84页矢量五线谱总谱、六份MusicXML和全曲可编辑MSCX。",
+    "quality": "独立内容与版面复核完成；实际PDF、文件身份、口令保护及交付完整性已核验",
+    "contentReview": "最终独立内容与排版复核已闭合必改项；624份实际分谱身份、3651页合订正文、跨段延音与打击乐承前换奏均有核验记录。矢量五线谱由另一独立审查组复核。完整报告保留具体抽查范围与局限。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "王丹红作曲；以用户指定的84页久梦曲谱同步4K总谱为主，4K重复第32页以同曲1080原谱真实第32页复原；五段、小节号与校勘记录均随完整包保留。",
+    "movements": [
+      "一 教堂之光（第1—71小节）",
+      "二 葡萄牙节日（第72—217小节）",
+      "三 渔歌（第218—332小节）",
+      "四 憧憬（第333—394小节）",
+      "五 焰火（第395—662小节）"
+    ],
+    "partCount": 624,
+    "priority": 0
+  },
+  {
     "title": "草原天地",
     "slug": "caoyuan-tiandi",
     "version": "2026-12-06 · 简谱与矢量总谱独立复核版",

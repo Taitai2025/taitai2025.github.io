@@ -142,6 +142,10 @@ for _family, _names in {
         if _name not in FAMILIES[_family].split():
             FAMILIES[_family] += " " + _name
 
+# REVIEWED 2026-12-05 aomen-suixiangqu
+SCOPE_NOTES.update({'aomen-suixiangqu': '保留原总谱26个声部，四种简谱均含全曲与五段；竖琴左右手、弦乐分奏仍在所属分谱内。打击乐编号沿用源总谱，文件索引不推定演奏员人数或可兼奏安排。'})
+WORK_SOURCE_GROUPS.update({'aomen-suixiangqu': {'Timpani': [['定音鼓'], []], 'Violoncello': [['大提琴'], []], 'Double Bass': [['低音提琴'], []], '打击乐2': [['钟琴', '低音鼓'], []], '打击乐3': [['颤音琴'], ['Congas、Tam-tam（原谱乐器名，换奏见谱）']], '打击乐4': [['小军鼓'], ['Bongos（原谱乐器名）']], '打击乐5': [['铃鼓'], ['Wood Blocks（原谱乐器名）']], '打击乐6': [['管钟', '大镲', '三角铁'], ['Cymbals（第150小节原称，具体换奏依原谱）']]}})
+
 def window_json(path):
     text = path.read_text(encoding="utf-8")
     return json.loads(text.split(" = ", 1)[1].strip().removesuffix(";"))
