@@ -1,77 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-30",
-  "lastRefreshAttemptAt": "2026-11-30T17:52:29+08:00",
+  "asOf": "2026-12-07",
+  "lastRefreshAttemptAt": "2026-12-07T17:50:45+08:00",
   "events": [
-    {
-      "id": "event-b7246b1dc3a7a1",
-      "sourceId": "xinjiang-silk-road-2026",
-      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
-      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
-      "title": "河南民族乐团原创音乐会《浩浩中原》",
-      "sourceTitle": "河南民族乐团原创音乐会《浩浩中原》",
-      "performer": "河南民族乐团",
-      "venue": "乌鲁木齐音乐厅",
-      "city": "乌鲁木齐",
-      "starts": [
-        "2026-12-03T21:00+08:00",
-        "2026-12-04T21:00+08:00"
-      ],
-      "kind": "民族管弦乐",
-      "evidence": "2026-12-03T21:00+08:00 / 2026-12-04T21:00+08:00 · 乌鲁木齐音乐厅",
-      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
-      "verifiedAt": "2026-11-30T03:13:41+08:00",
-      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
-      "verificationMethod": "official-poster-manual",
-      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
-      "reviewState": "source-verified",
-      "sourceEntry": "hao-hao-zhong-yuan"
-    },
-    {
-      "title": "民族歌剧《小二黑结婚》（音乐会版）",
-      "sourceTitle": "民族歌剧《小二黑结婚》（音乐会版）",
-      "venue": "沈阳盛京大剧院·音乐厅",
-      "city": "沈阳",
-      "starts": [
-        "2026-12-04T19:00+08:00",
-        "2026-12-05T19:00+08:00"
-      ],
-      "performer": "沈阳音乐学院师生、北方民族乐团",
-      "kind": "国乐舞台与跨界",
-      "evidence": "2026-12-04T19:00+08:00 / 2026-12-05T19:00+08:00 · 沈阳盛京大剧院·音乐厅",
-      "id": "event-2ca4f9a6e323d8",
-      "sourceId": "sycm",
-      "sourceName": "沈阳音乐学院 · 艺术实践中心",
-      "sourceUrl": "https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1",
-      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
-      "verificationMethod": "official-page-parser",
-      "sourceSha256": "6f8d40e8c47f90415c8d993e5c8c9195daf9f6398f8d31038c17fe662ab27b4b",
-      "reviewState": "source-verified"
-    },
-    {
-      "title": "Liza & Friends摯友樂聚VIII 香港中樂團籌款晚會",
-      "sourceTitle": "Liza & Friends摯友樂聚VIII 香港中樂團籌款晚會",
-      "venue": "香港文化中心音樂廳",
-      "city": "香港",
-      "starts": [
-        "2026-12-05T19:30+08:00"
-      ],
-      "performer": "香港中乐团",
-      "kind": "国乐舞台与跨界",
-      "evidence": "2026-12-05T19:30+08:00 · 香港文化中心音樂廳",
-      "id": "event-46dcd78bb06d85",
-      "sourceId": "hkco",
-      "sourceName": "香港中乐团 · 音乐会一览",
-      "sourceUrl": "https://www.hkco.org/tc/Concerts/Liza---Friends-Viii.html",
-      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
-      "verificationMethod": "official-page-parser",
-      "sourceSha256": "696281ba8c65efa1c44a69e9a4cfcf2d38ebd73ede0dbeee8bf6b5e370f80465",
-      "reviewState": "source-verified"
-    },
     {
       "id": "event-f0e0c736ed959b",
       "sourceId": "ncpa-beijing-orchestra-dec-2026",
@@ -147,8 +78,8 @@
       "sourceName": "中央民族乐团 · 演出预告",
       "sourceUrl": "https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55a4029883576b0b2d94793.shtml",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "6ad853ad3fdc226ef242d69eff31f6b580b40825283567642d750b5307c55df4",
       "reviewState": "source-verified"
@@ -310,10 +241,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Passing-The-Torch.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "e3ac65e61168f0b361ff5a40775160b286974513885e584c752edcd07934d0c1",
+      "sourceSha256": "9b506025323eb5eb4cae9ff1624ef950633f54416bca5c7b909e455a2c6e9201",
       "reviewState": "source-verified"
     },
     {
@@ -355,8 +286,8 @@
       "sourceName": "北京大学百周年纪念讲堂 · 音乐",
       "sourceUrl": "https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd704b4840eb99919e8f788aa5eb.htm",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "40b9c902d5769a589d742028be2764fc420984798e56e05284cb39341116bc25",
       "reviewState": "source-verified",
@@ -440,8 +371,8 @@
       "sourceName": "澳门伦敦人 · 官方演出公告",
       "sourceUrl": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "ca8324d3b01d4d969a4cfba885ed0662af6902b6c5758ba7f670639baea3b62e",
       "reviewState": "source-verified"
@@ -462,10 +393,10 @@
       "sourceName": "台北市立国乐团 · 官方演出信息",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E25D586D5E5D&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "cdc485fd5d736876adaea67936b4ef4ac46a6db2aaa58ba0c768da67f6d62412",
+      "sourceSha256": "f607ba9733c7dddc5e1bf8026fc69ad669261ab935fcd87ab3f56af5580387f2",
       "reviewState": "source-verified"
     },
     {
@@ -545,8 +476,8 @@
       "sourceName": "上海普陀文旅 · 海心剧院演出公告",
       "sourceUrl": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
       "firstVerifiedAt": "2026-11-30T03:17:05+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
       "reviewState": "source-verified"
@@ -624,10 +555,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Commander-Hu.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "2ae694423ee12cf814a55909f888f5ac73b6dc02a290813b6b78a11745051997",
+      "sourceSha256": "d89f3c7229f0e9010eba1e228159883b06fef7fc0c952594d9c1c63974223038",
       "reviewState": "source-verified"
     },
     {
@@ -669,10 +600,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "28fdc472ba7d46cb55cfb2b5b73de522b4ad061498940cdbd31066de487ed441",
+      "sourceSha256": "4a8388c33dfc6eedb97bf99b5978c5b1c18df8f3f8afbfe8f6f0dce29cc6d309",
       "reviewState": "source-verified"
     },
     {
@@ -691,10 +622,32 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Musics-From-The-Heart---Budding-Composers.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "c9dfdb722e06e18671ae4bfa8e2aadc59ff74b8714cda03e02ed5e00e975a99e",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "中樂清唱劇《帝女花》 為中樂團、旁白及六位歌者而作",
+      "sourceTitle": "中樂清唱劇《帝女花》 為中樂團、旁白及六位歌者而作",
+      "venue": "香港文化中心音樂廳",
+      "city": "香港",
+      "starts": [
+        "2027-03-05T20:00+08:00"
+      ],
+      "performer": "香港中乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2027-03-05T20:00+08:00 · 香港文化中心音樂廳",
+      "id": "event-388588ea28cafc",
+      "sourceId": "hkco",
+      "sourceName": "香港中乐团 · 音乐会一览",
+      "sourceUrl": "https://www.hkco.org/tc/Concerts/The-Flower-Princess.html",
+      "firstVerifiedAt": "2026-12-07T17:50:45+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "2ac5112579e648aecdc69526a0bc0b73303f17724792389e728250e26dba9acf",
       "reviewState": "source-verified"
     }
   ]
