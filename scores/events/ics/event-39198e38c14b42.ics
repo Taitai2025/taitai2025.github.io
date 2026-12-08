@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-39198e38c14b42-202612271930@taitai2025.github.io
+DTSTAMP:20261208T065846Z
+DTSTART:20261227T113000Z
+SUMMARY:苏韵华章·乐迎新年｜江苏大剧院2027新年音乐会
+LOCATION:南京 · 江苏大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
+  · 官方开票公告：https://m.weibo.cn/2/detail/5363829875148034
+URL:https://m.weibo.cn/2/detail/5363829875148034
+END:VEVENT
+END:VCALENDAR

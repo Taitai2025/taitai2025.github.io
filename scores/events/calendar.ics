@@ -435,6 +435,20 @@ URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E
  25D586D5E5D&sms=778856C209BCE527
 END:VEVENT
 BEGIN:VEVENT
+UID:event-842024a3bb2f59-202612271430@taitai2025.github.io
+DTSTAMP:20261208T065846Z
+DTSTART:20261227T063000Z
+SUMMARY:乐脉光流
+LOCATION:高雄 · 卫武营音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n高雄市爱乐
+ 文化艺术基金会：https://www.kpcaf.org.tw/index.php?id=1269&index=3
+ &lang=cht&option=module&task=pageinfo\n节目选摘：出塞、洛神（
+ 选段）、洄澜音诗、夜炫
+URL:https://www.kpcaf.org.tw/index.php?id=1269&index=3&lang=cht&option=modu
+ le&task=pageinfo
+END:VEVENT
+BEGIN:VEVENT
 UID:event-83b9a07dd73f9f-202612271930@taitai2025.github.io
 DTSTAMP:20261130T163643Z
 DTSTART:20261227T113000Z
@@ -445,6 +459,17 @@ DESCRIPTION:售票方公告最后核验：2026-12-01。仅记录开场时
   上海音乐厅场次：https://www.goupiaotong.com.cn/mobile/Product/708
  92.shtml\n节目选摘：春节序曲、江南、梁祝、蜂飞
 URL:https://www.goupiaotong.com.cn/mobile/Product/70892.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:event-39198e38c14b42-202612271930@taitai2025.github.io
+DTSTAMP:20261208T065846Z
+DTSTART:20261227T113000Z
+SUMMARY:苏韵华章·乐迎新年｜江苏大剧院2027新年音乐会
+LOCATION:南京 · 江苏大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
+  · 官方开票公告：https://m.weibo.cn/2/detail/5363829875148034
+URL:https://m.weibo.cn/2/detail/5363829875148034
 END:VEVENT
 BEGIN:VEVENT
 UID:event-b67ed6a34918b7-202612271930@taitai2025.github.io
@@ -522,6 +547,20 @@ DESCRIPTION:售票方公告最后核验：2026-12-01。仅记录开场时
 URL:https://www.showstart.com/event/316182
 END:VEVENT
 BEGIN:VEVENT
+UID:event-77e5fd6c7351e2-202701101500@taitai2025.github.io
+DTSTAMP:20261208T065846Z
+DTSTART:20270110T070000Z
+SUMMARY:就是爱炫5·华韵流彩
+LOCATION:高雄 · 大东文化艺术中心
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n高雄市爱乐
+ 文化艺术基金会：https://www.kpcaf.org.tw/index.php?id=1284&index=2
+ &lang=cht&option=module&task=pageinfo\n节目选摘：英雄路之战云
+ 、临安遗恨、西行、丝路飞天、秦兵马俑幻想曲
+URL:https://www.kpcaf.org.tw/index.php?id=1284&index=2&lang=cht&option=modu
+ le&task=pageinfo
+END:VEVENT
+BEGIN:VEVENT
 UID:event-4a198f7233069d-202701152000@taitai2025.github.io
 DTSTAMP:20261207T095045Z
 DTSTART:20270115T120000Z
@@ -556,6 +595,20 @@ DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
 URL:https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/
 END:VEVENT
 BEGIN:VEVENT
+UID:event-d752c4fc410c39-202701171430@taitai2025.github.io
+DTSTAMP:20261208T065846Z
+DTSTART:20270117T063000Z
+SUMMARY:《好年》新年音乐会
+LOCATION:高雄 · 大东文化艺术中心
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n高雄市爱乐
+ 文化艺术基金会：https://www.kpcaf.org.tw/index.php?id=1275&index=5
+ &lang=cht&option=module&task=pageinfo\n节目选摘：龙腾虎跃、春
+ 节序曲、苍歌引、百鸟朝凤
+URL:https://www.kpcaf.org.tw/index.php?id=1275&index=5&lang=cht&option=modu
+ le&task=pageinfo
+END:VEVENT
+BEGIN:VEVENT
 UID:event-02db1a408260d4-202701232000@taitai2025.github.io
 DTSTAMP:20261207T095045Z
 DTSTART:20270123T120000Z
@@ -567,6 +620,20 @@ DESCRIPTION:官方信息最后核验：2026-12-07。仅记录开场时间
   · 音乐会一览：https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tan
  g.html
 URL:https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-72d14ab2864e7f-202701301930@taitai2025.github.io
+DTSTAMP:20261208T065846Z
+DTSTART:20270130T113000Z
+SUMMARY:2027香港青年中乐团周年音乐会「中乐珍选」
+LOCATION:香港 · 沙田大会堂演奏厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港康文署
+ 音乐事务处：https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/
+ musicnconcert/2027YCO.html\n节目选摘：丰年祭、在远山、童趣
+ 嬉游、江花红胜火、腾、贝壳的故事、陇上春潮
+URL:https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2
+ 027YCO.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3e0af73d326f70-202702271700@taitai2025.github.io

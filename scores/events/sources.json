@@ -248,6 +248,36 @@
       "name": "丝绸之路国际艺术交流中心 · 官方微博公告",
       "url": "https://www.sina.cn/news/detail/5368099010250373.html",
       "mode": "manual"
+    },
+    {
+      "id": "hkyco-annual-2027",
+      "name": "香港康文署音乐事务处",
+      "url": "https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2027YCO.html",
+      "mode": "manual"
+    },
+    {
+      "id": "kpcaf-shine5-2027",
+      "name": "高雄市爱乐文化艺术基金会",
+      "url": "https://www.kpcaf.org.tw/index.php?id=1284&index=2&lang=cht&option=module&task=pageinfo",
+      "mode": "manual"
+    },
+    {
+      "id": "kpcaf-good-year-2027",
+      "name": "高雄市爱乐文化艺术基金会",
+      "url": "https://www.kpcaf.org.tw/index.php?id=1275&index=5&lang=cht&option=module&task=pageinfo",
+      "mode": "manual"
+    },
+    {
+      "id": "kpcaf-musical-legacy-2026",
+      "name": "高雄市爱乐文化艺术基金会",
+      "url": "https://www.kpcaf.org.tw/index.php?id=1269&index=3&lang=cht&option=module&task=pageinfo",
+      "mode": "manual"
+    },
+    {
+      "id": "jscpa-suyun-huazhang-2027",
+      "name": "江苏大剧院 · 官方开票公告",
+      "url": "https://m.weibo.cn/2/detail/5363829875148034",
+      "mode": "manual"
     }
   ]
 }
