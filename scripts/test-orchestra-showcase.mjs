@@ -329,6 +329,18 @@ await check('contributed detail pages describe their orchestra and cover with ca
       assert.equal(entity.memberOf.name, profile.university);
       assert.equal(entity.image, webPage.primaryImageOfPage?.contentUrl);
       assert.equal(entity.sameAs, undefined, 'Contribution links may describe events or institutions');
+      const media = JSON.parse(fs.readFileSync(path.join(contributionDir, profile.orchestraSlug, 'media.json'), 'utf8')).media;
+      for (const image of page.all('#performances figure img')) {
+        const href = image.getAttribute('src');
+        const record = media.find(item => item.url === href || href === directory + 'contributions/' + profile.orchestraSlug + '/' + item.url);
+        assert.ok(record, href);
+        if (Number.isInteger(record.width) && Number.isInteger(record.height)) {
+          assert.equal(image.width, record.width);
+          assert.equal(image.height, record.height);
+        }
+        assert.ok(image.alt.trim());
+        assert.equal(image.parentElement.getAttribute('href'), href);
+      }
     } finally { await page.close(); }
   }
 });
@@ -437,6 +449,71 @@ await check('NPU submission keeps its provenance, uncertain founding date and ev
     }
     for (const link of s.all('a[href]')) assert.doesNotMatch(link.getAttribute('href'), /\.docx?(?:$|\?)/i, 'The original editable submission is not a public download');
   } finally { await s.close(); }
+});
+
+await check('keyboard focus cancels an automatic photo transfer during decode or dissolve', async () => {
+  const source = surface(directory + 'hzau-xinxian-orchestra/', {run: false});
+  const markup = source.q('[data-photo-story]').outerHTML;
+  await source.close();
+  const review = new JSDOM(markup, {runScripts: 'outside-only'});
+  const w = review.window;
+  const story = w.document.querySelector('[data-photo-story]');
+  const frames = [...story.querySelectorAll('[data-photo-frame]')];
+  const currentLink = frames[0].querySelector('a');
+  const toggle = story.querySelector('[data-photo-toggle]');
+  const next = story.querySelector('[data-photo-next]');
+  const timers = new Map();
+  let timerId = 0;
+  w.setTimeout = (callback, delay) => { timers.set(++timerId, {callback, delay}); return timerId; };
+  w.clearTimeout = id => timers.delete(id);
+  w.matchMedia = () => ({matches: false});
+  Object.defineProperty(w.document, 'hidden', {value: false});
+  const image = frames[1].querySelector('img');
+  Object.defineProperty(image, 'naturalWidth', {value: 700});
+  let decode;
+  image.decode = () => new Promise(resolve => { decode = resolve; });
+  function fire(delay) {
+    const job = [...timers].find(([, value]) => value.delay === delay);
+    assert.ok(job, 'Missing expected timer ' + delay);
+    timers.delete(job[0]);
+    job[1].callback();
+  }
+  function assertFirstPhotoFocused() {
+    assert.equal(story.dataset.photoPlayback, 'paused');
+    assert.equal(w.document.activeElement, currentLink);
+    assert.equal(frames[0].getAttribute('aria-hidden'), 'false');
+    assert.equal(frames[0].hasAttribute('inert'), false);
+    assert.equal(frames[1].classList.contains('is-entering'), false);
+    assert.equal(story.querySelector('[data-photo-count]').textContent, '1 / ' + frames.length);
+  }
+  try {
+    w.eval(script);
+    const interval = Number(story.dataset.photoInterval);
+    fire(interval);
+    currentLink.focus();
+    decode();
+    await yieldToEventLoop();
+    assertFirstPhotoFocused();
+
+    toggle.focus();
+    toggle.click();
+    fire(interval);
+    decode();
+    await yieldToEventLoop();
+    assert.ok(frames[1].classList.contains('is-entering'));
+    currentLink.focus();
+    assertFirstPhotoFocused();
+    assert.ok(![...timers.values()].some(({delay}) => delay === 1850));
+
+    next.focus();
+    next.click();
+    decode();
+    await yieldToEventLoop();
+    fire(1850);
+    assert.equal(story.querySelector('[data-photo-count]').textContent, '2 / ' + frames.length);
+    assert.equal(story.dataset.photoPlayback, 'paused');
+    assert.equal(w.document.activeElement, next);
+  } finally { review.window.close(); }
 });
 
 await check('gallery controls stop at either boundary and reveal the selected photo number', async () => {
