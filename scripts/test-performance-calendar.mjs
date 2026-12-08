@@ -103,7 +103,32 @@ w.Date=class extends RealDate {
 w.TextEncoder=TextEncoder;
 w.fetch=async()=>({ok:true,json:async()=>data});
 let blob=null;w.URL.createObjectURL=b=>{blob=b;return 'blob:test'};w.URL.revokeObjectURL=()=>{};w.HTMLAnchorElement.prototype.click=function(){};
+const subscriptionAddress = w.document.querySelector('#calendar-subscription-address');
+const subscriptionCopy = w.document.querySelector('#calendar-subscription-copy');
+const subscriptionFeedback = w.document.querySelector('#calendar-subscription-feedback');
+assert.equal(subscriptionAddress.value, 'https://taitai2025.github.io/scores/events/calendar.ics');
+assert.equal(subscriptionAddress.readOnly, true);
+assert.equal(subscriptionCopy.hidden, true);
+assert.equal(w.document.querySelector('[data-national-subscribe]').protocol, 'webcal:');
+let copied = null;
+let rejectCopy = false;
+Object.defineProperty(w.navigator, 'clipboard', {value: {
+  async writeText(value) {
+    if (rejectCopy) throw new Error('clipboard denied');
+    copied = value;
+  },
+}});
 w.eval(code);await new Promise(r=>setImmediate(r));
+assert.equal(subscriptionCopy.hidden, false);
+subscriptionCopy.click();
+await new Promise(r=>setImmediate(r));
+assert.equal(copied, subscriptionAddress.value);
+assert.match(subscriptionFeedback.textContent, /已复制/);
+rejectCopy = true;
+subscriptionCopy.click();
+await new Promise(r=>setImmediate(r));
+assert.equal(w.document.activeElement, subscriptionAddress);
+assert.match(subscriptionFeedback.textContent, /可手动复制/);
 const form=w.document.querySelector('#event-filters');
 const visible=()=>[...w.document.querySelectorAll('[data-event]')].filter(x=>!x.hidden);
 const change=(name,value)=>{form.elements.namedItem(name).value=value;form.elements.namedItem(name).dispatchEvent(new w.Event('input',{bubbles:true}));};
