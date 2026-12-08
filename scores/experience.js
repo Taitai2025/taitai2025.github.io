@@ -30,12 +30,16 @@
     const ids = new Set(), skipped = [];
     const items = [];
     for (const row of value.items) {
-      if (!row || typeof row.id !== 'string' || !byId.has(row.id)) { skipped.push(cleanText(row?.id, 100) || '未知条目'); continue; }
+      if (!row || typeof row.id !== 'string'
+          || (!byId.has(row.id) && !/^(?:work|open):[a-z0-9][a-z0-9-]{0,117}$/.test(row.id))) {
+        skipped.push(cleanText(row?.id, 100) || '未知条目');
+        continue;
+      }
       if (ids.has(row.id)) continue;
       ids.add(row.id);
       items.push({id: row.id, minutes: minuteValue(row.minutes), note: cleanText(row.note, 2000)});
     }
-    if (strict && value.items.length && !items.length) throw new Error('清单中的曲目在当前目录中都不存在。原有清单保持不变。');
+    if (strict && value.items.length && !items.length) throw new Error('这份清单没有格式有效的曲目条目。原有清单保持不变。');
     return {value: {schemaVersion: 1, title: cleanText(value.title, 80), date: validDate(value.date), notes: cleanText(value.notes, 2000), items}, skipped};
   }
   function read() {
@@ -43,7 +47,7 @@
       const raw = localStorage.getItem(KEY);
       if (!raw) return blank();
       const parsed = normalize(JSON.parse(raw));
-      if (parsed.skipped.length) queueMicrotask(() => notify(`有 ${parsed.skipped.length} 个旧目录条目暂不可用；可保留原备份供核对。`));
+      if (parsed.skipped.length) queueMicrotask(() => notify(`有 ${parsed.skipped.length} 个本地条目格式无效，未能载入。`));
       return parsed.value;
     } catch (_) {
       storageError = true;
@@ -123,6 +127,8 @@
     summary.replaceChildren(el('span', {}, `已选 ${plan.items.length} 个曲目版本`),
       el('span', {}, filled.length ? `已填时长合计 ${Math.round(total * 10) / 10} 分钟（${filled.length}/${plan.items.length} 项）` : '时长待填写'),
       el('span', {}, storageError ? '尚未写入浏览器，请导出备份' : '自动保存在本浏览器'));
+    const unavailable = plan.items.filter(item => !byId.has(item.id)).length;
+    if (unavailable) summary.append(el('span', {}, `${unavailable} 个目录暂不可用的版本已保留`));
     $('compare-plan').textContent = `比较所选版本（${selected.size}/4）`;
     $('compare-plan').disabled = selected.size < 2;
     for (const id of ['export-plan', 'export-plan-csv', 'print-plan']) $(id).disabled = !plan.items.length;
@@ -135,32 +141,48 @@
         el('p', {}, '在曲目卡片或详情页点击“加入选曲单”。这里会保留所选版本，并可比较编制、谱式和获取方式。'));
       const actions = el('div', {class: 'actions'}); actions.append(el('a', {href: '/scores/library/', class: 'button primary'}, '浏览已发布简谱'), el('a', {href: '/scores/open/', class: 'button'}, '寻找开放谱本')); empty.append(actions); container.append(empty);
     }
+    const focusItem = index => {
+      const next = container.querySelectorAll('.plan-item')[index];
+      (next?.querySelector('h3 a, h3[tabindex]') || container.querySelector('.empty-state a'))?.focus();
+    };
     plan.items.forEach((item, index) => {
-      const record = byId.get(item.id); if (!record) return;
+      const record = byId.get(item.id);
+      const title = record?.title || item.id;
       const article = el('article', {class: 'plan-item', 'data-plan-id': item.id});
       article.append(el('span', {class: 'plan-order', 'aria-label': `第 ${index + 1} 首`}, String(index + 1).padStart(2, '0')));
-      const body = el('div'); const h3 = el('h3'); h3.append(el('a', {href: record.url}, record.title)); body.append(h3);
-      body.append(el('p', {class: 'meta'}, `${record.ensemble} · ${record.kind}`), el('p', {class: 'meta'}, record.version));
-      const select = el('label', {class: 'plan-select'}); const checkbox = el('input', {type: 'checkbox'}); checkbox.checked = selected.has(item.id);
-      checkbox.addEventListener('change', () => {
-        if (checkbox.checked) {
-          if (selected.size >= 4) { checkbox.checked = false; return notify('每次最多比较四个版本。'); }
-          selected.add(item.id);
-        } else selected.delete(item.id);
-        updateSummary();
-      }); select.append(checkbox, document.createTextNode('加入本次比较')); body.append(select);
+      const body = el('div');
+      const heading = record ? el('h3') : el('h3', {tabindex: -1}, title);
+      body.append(heading);
+      if (record) {
+        heading.append(el('a', {href: record.url}, title));
+        body.append(el('p', {class: 'meta'}, `${record.ensemble} · ${record.kind}`), el('p', {class: 'meta'}, record.version));
+        const select = el('label', {class: 'plan-select'});
+        const checkbox = el('input', {type: 'checkbox'});
+        checkbox.checked = selected.has(item.id);
+        checkbox.addEventListener('change', () => {
+          if (checkbox.checked) {
+            if (selected.size >= 4) { checkbox.checked = false; return notify('每次最多比较四个版本。'); }
+            selected.add(item.id);
+          } else selected.delete(item.id);
+          updateSummary();
+        });
+        select.append(checkbox, document.createTextNode('加入本次比较'));
+        body.append(select);
+      } else {
+        body.append(el('p', {class: 'meta'}, '目录暂不可用，仍可查看和备份这项排练记录。'));
+      }
       const actions = el('div', {class: 'plan-row-actions'});
       for (const [label, step] of [['前移', -1], ['后移', 1]]) {
-        const b = el('button', {type: 'button', 'aria-label': `${label} ${record.title}`}, label); b.disabled = index + step < 0 || index + step >= plan.items.length;
-        b.addEventListener('click', () => { [plan.items[index], plan.items[index + step]] = [plan.items[index + step], plan.items[index]]; persist(); renderPlan(); container.querySelectorAll('.plan-item')[index + step]?.querySelector('h3 a')?.focus(); }); actions.append(b);
+        const b = el('button', {type: 'button', 'aria-label': `${label} ${title}`}, label); b.disabled = index + step < 0 || index + step >= plan.items.length;
+        b.addEventListener('click', () => { [plan.items[index], plan.items[index + step]] = [plan.items[index + step], plan.items[index]]; persist(); renderPlan(); focusItem(index + step); }); actions.append(b);
       }
-      const remove = el('button', {type: 'button', 'aria-label': `移除 ${record.title}`}, '移除');
-      remove.addEventListener('click', () => { toggle(item.id); const next = container.querySelectorAll('.plan-item')[Math.min(index, plan.items.length - 1)]; next?.querySelector('h3 a')?.focus(); }); actions.append(remove); body.append(actions); article.append(body);
+      const remove = el('button', {type: 'button', 'aria-label': `移除 ${title}`}, '移除');
+      remove.addEventListener('click', () => { toggle(item.id); focusItem(Math.min(index, plan.items.length - 1)); }); actions.append(remove); body.append(actions); article.append(body);
       const notes = el('div', {class: 'plan-annotation'}), minutesLabel = el('label', {}, '预计时长 / 分钟');
-      const minutes = el('input', {type: 'number', min: 0, max: 300, step: .1, placeholder: '待填', 'aria-label': `${record.title} 预计时长（分钟）`}); minutes.value = item.minutes;
+      const minutes = el('input', {type: 'number', min: 0, max: 300, step: .1, placeholder: '待填', 'aria-label': `${title} 预计时长（分钟）`}); minutes.value = item.minutes;
       minutes.addEventListener('input', () => { item.minutes = minuteValue(minutes.value); persist(); });
       minutes.addEventListener('change', () => { const val = minuteValue(minutes.value); if (minutes.value !== '' && val === '') notify('时长请填写 0 至 300 分钟。'); item.minutes = val; minutes.value = val; persist(); }); minutesLabel.append(minutes); notes.append(minutesLabel);
-      const noteLabel = el('label', {}, '排练备注'), note = el('textarea', {rows: 2, maxlength: 2000, placeholder: '节选乐章、缺席声部、待确认事项…', 'aria-label': `${record.title} 排练备注`}); note.value = item.note;
+      const noteLabel = el('label', {}, '排练备注'), note = el('textarea', {rows: 2, maxlength: 2000, placeholder: '节选乐章、缺席声部、待确认事项…', 'aria-label': `${title} 排练备注`}); note.value = item.note;
       note.addEventListener('input', () => { item.note = note.value; persist(); }); noteLabel.append(note); notes.append(noteLabel); article.append(notes); container.append(article);
     });
     updateSummary();
@@ -183,13 +205,20 @@
   }
   function csv() {
     const rows = [['曲序', '曲目', '编制或谱种', '版本', '时长分钟', '排练备注', '详情链接']];
-    plan.items.forEach((i, n) => { const r = byId.get(i.id); rows.push([n + 1, r.title, r.ensemble, r.version, i.minutes, i.note, 'https://taitai2025.github.io' + r.url]); });
+    plan.items.forEach((item, n) => {
+      const record = byId.get(item.id);
+      rows.push([n + 1, record?.title || item.id, record?.ensemble || '',
+        record?.version || '目录暂不可用', item.minutes, item.note,
+        record ? 'https://taitai2025.github.io' + record.url : '']);
+    });
     download(`国乐谱汇_选曲单_${fileDate()}.csv`, '\ufeff' + rows.map(row => row.map(csvCell).join(',')).join('\r\n') + '\r\n', 'text/csv;charset=utf-8');
   }
   function showImportPreview(imported, skipped) {
     const dialog = el('dialog', {class: 'comparison-dialog import-preview', 'aria-labelledby': 'import-heading'});
-    dialog.append(el('h2', {id: 'import-heading'}, '核对导入的选曲单'), el('p', {}, `${imported.title || '未命名选曲单'} · ${imported.items.length} 个可用版本`));
-    if (skipped.length) dialog.append(el('p', {class: 'callout'}, `${skipped.length} 个条目已不在当前目录中，将跳过。请保留原始文件以备核对。`));
+    dialog.append(el('h2', {id: 'import-heading'}, '核对导入的选曲单'), el('p', {}, `${imported.title || '未命名选曲单'} · ${imported.items.length} 个版本`));
+    const unavailable = imported.items.filter(item => !byId.has(item.id)).length;
+    if (unavailable) dialog.append(el('p', {class: 'callout'}, `${unavailable} 个版本在当前目录暂不可用，将一并保留时长和备注。`));
+    if (skipped.length) dialog.append(el('p', {class: 'callout'}, `${skipped.length} 个条目格式无效，将跳过。`));
     dialog.append(el('p', {}, '合并会保留当前顺序与备注，补入新的曲目。替换会使用导入的整份清单。'));
     const actions = el('div', {class: 'actions'});
     const finish = () => { dialog.close(); dialog.remove(); };

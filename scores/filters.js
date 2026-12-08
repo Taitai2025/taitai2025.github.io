@@ -37,7 +37,7 @@ if (filters) {
     formats: new Set(normalize(node.dataset.formats || '').split('|').filter(Boolean)),
     voice: canonicalVoice(node.dataset.search),
     files: [...node.querySelectorAll('[data-filename]')].map((file) => ({
-      node: file, name: normalize(file.dataset.filename), melody: file.dataset.melody,
+      node: file, name: canonicalVoice(file.dataset.filename), melody: file.dataset.melody,
     })),
     fileCount: node.querySelector('[data-voice-count]'),
   }));
@@ -61,7 +61,7 @@ if (filters) {
   };
   const fileWord = (word, entry, file) => {
     if (melodyTerms.has(word)) return file.melody === melodyTerms.get(word);
-    if (word.includes('‖')) return entry.voice.includes(word);
+    if (word.includes('‖')) return entry.voice.includes(word) || file.name.includes(word);
     return entry.searchable.includes(word) || file.name.includes(word);
   };
   const rememberFilters = () => {
