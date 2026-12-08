@@ -24,18 +24,44 @@ API = "https://api.github.com/repos/Taitai2025/taitai2025.github.io"
 RELEASE = "https://github.com/Taitai2025/taitai2025.github.io/releases/download"
 BRANCH = "refs/heads/score-pdf-files"
 MANIFEST = "scores/data/direct-parts.json"
+VERSIONED_INDEX = "scores/data/direct-parts"
 MIB = 1024 ** 2
 BATCH_LIMIT = 420 * MIB
 PUSH_MAX = 450 * MIB
 MAX_PDF = 100 * MIB
 TAG = r"minyue-jianpu-(?:\d{8}(?:-twelve)?|gb2025-[a-z]+(?:-[a-z]+)*-\d{8}-v[1-9]\d*)"
 HEX_DIGEST = re.compile(r"[a-f0-9]{64}")
+PDF_PATH = re.compile(rf"parts/([a-z0-9-]+)/({TAG})-[a-f0-9]{{16}}/(\d{{4}})\.pdf")
 USER_AGENT = "Taitai2025 score catalogue publication"
 
 
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def versioned_manifests(manifest):
+    """Keep the catalogue release tag in the URL used by each score page."""
+    editions = {}
+    for slug, rows in manifest.items():
+        for filename, record in rows.items():
+            match = PDF_PATH.fullmatch(record["path"])
+            require(match and match[1] == slug and int(match[3]),
+                    f"Unrecognized published PDF path for {slug}")
+            path = f"{VERSIONED_INDEX}/{slug}/{match[2]}.json"
+            editions.setdefault(path, {}).setdefault(slug, {})[filename] = record
+    return {path: (json.dumps(rows, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n").encode("utf-8")
+            for path, rows in editions.items()}
+
+
+def write_versioned_indexes(directory, manifest):
+    for path, content in versioned_manifests(manifest).items():
+        target = directory / path
+        if target.exists():
+            require(target.read_bytes() == content, f"Release index collision: {path}")
+        else:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(content)
 
 
 def fetch(url):
@@ -279,25 +305,42 @@ class AssetBranch:
         raise ValueError("Published PDF did not pass the raw host CORS and Range check")
 
     def publish_manifest(self, old_manifest, scratch):
-        if self.manifest == old_manifest:
-            return
         target = scratch / "direct-parts.json"
-        data = json.dumps(self.manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
-        target.write_text(data, encoding="utf-8")
-        self.set_blob(MANIFEST, self.git("hash-object", "-w", "--", str(target)))
-        self.pending += len(data.encode("utf-8"))
-        self.commit("Update direct score part manifest")
+        for path, content in versioned_manifests(self.manifest).items():
+            target.write_bytes(content)
+            oid = self.git("hash-object", "-w", "--", str(target))
+            if path in self.members:
+                require(self.members[path] == oid, f"Release index collision: {path}")
+            else:
+                self.set_blob(path, oid)
+                self.pending += len(content)
+        if self.manifest != old_manifest:
+            data = json.dumps(self.manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+            target.write_bytes(data.encode("utf-8"))
+            self.set_blob(MANIFEST, self.git("hash-object", "-w", "--", str(target)))
+            self.pending += target.stat().st_size
+        self.commit("Publish direct score part indexes")
 
 
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--slugs", default="", help="Comma-separated checked-in work slugs. Empty selects all.")
     parser.add_argument("--output", help="Write a local asset tree instead of pushing.")
+    parser.add_argument("--indexes-only", action="store_true",
+                        help="Backfill versioned indexes from the published legacy index; do not retrieve PDFs.")
     parser.add_argument("--root", default=Path(__file__).resolve().parents[1], type=Path,
                         help="Catalogue source checkout.")
     args = parser.parse_args()
     token = os.environ.get("SCORE_ASSET_PUSH_TOKEN", "")
     require(args.output or token, "A write token is required for GitHub publication")
+    if args.indexes_only:
+        require(not args.output and not args.slugs, "Index backfill operates on the existing asset branch")
+        with TemporaryDirectory(prefix="score-index-backfill-") as directory:
+            scratch = Path(directory)
+            branch = AssetBranch(scratch, token)
+            require(branch.manifest, "No existing published part index")
+            branch.publish_manifest(branch.manifest, scratch)
+        return
     selection = {slug.strip() for slug in args.slugs.split(",") if slug.strip()}
     works, expected = catalogue(args.root, selection)
     sources = release_sources(works)
@@ -344,9 +387,12 @@ def main():
             branch.manifest = manifest
             branch.publish_manifest(reset_manifest, Path(directory))
         else:
-            output = Path(args.output) / MANIFEST
+            destination = Path(args.output)
+            write_versioned_indexes(destination, manifest)
+            output = destination / MANIFEST
             output.parent.mkdir(parents=True, exist_ok=True)
-            output.write_text(json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
+            output.write_text(json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+                              encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

@@ -17,6 +17,7 @@ on:
       - 'scripts/*jiumeng*'
       - 'scripts/tests/test-jiumeng-*'
       - 'scripts/test-experience.mjs'
+      - 'scripts/test-part-pdf.mjs'
       - 'scripts/build-static.cjs'
       - 'package.json'
       - 'index.html'
@@ -43,6 +44,7 @@ on:
       - 'scripts/*jiumeng*'
       - 'scripts/tests/test-jiumeng-*'
       - 'scripts/test-experience.mjs'
+      - 'scripts/test-part-pdf.mjs'
       - 'scripts/build-static.cjs'
       - 'package.json'
       - 'index.html'
@@ -103,6 +105,8 @@ jobs:
               if path.suffix in {'.js', '.mjs'}:
                   subprocess.run(['node', '--check', str(path)], check=True)
           PY
+      - name: Check score preview and programme planner interactions
+        run: npm run check:scores:ui
       - name: Check orchestra archives and interactions
         run: npm run check:scores:orchestras
       - name: Check community and repertoire interactions
