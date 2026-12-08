@@ -49,3 +49,29 @@
 @media(max-width:30rem){.tool-filters{grid-template-columns:1fr;gap:0}}
 @media print{.site-header,.tool-footer,.tool-actions,.skip{display:none}.tool-panel{break-inside:avoid}.tool-shell{max-width:none}.tool-guide-grid{display:block}.tool-guide-grid .tool-panel{margin-block:.55rem}.tool-hero{padding:0!important;margin:0!important;background:none!important}}
 .fit-result summary .fit-score{display:block}
+
+@media print {
+  :root { background: #fff; }
+  .rehearsal-checklist-page .community-footer-links { display: none; }
+  .rehearsal-checklist-page #rehearsal-checklist {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: .6rem;
+  }
+  .rehearsal-checklist-page #rehearsal-checklist .tool-panel {
+    margin: 0;
+    padding: .65rem .75rem;
+    border-radius: .35rem;
+    background: #fff;
+  }
+  .rehearsal-checklist-page .tool-panel h2 {
+    font-size: 13pt;
+    margin-block: 0 .4rem;
+  }
+  .rehearsal-checklist-page .checklist {
+    gap: .4rem;
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+}
