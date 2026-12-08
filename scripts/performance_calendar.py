@@ -29,6 +29,11 @@ AGENT = 'GuoyueCalendar'
 UA = AGENT + '/1.0 (+https://taitai2025.github.io/scores/events/; weekly official metadata)'
 VOID = {'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
 KEYWORDS = re.compile(r'民[族乐樂]|國樂|国乐|中樂|中乐|管弦|絲竹|丝竹|二胡|古箏|古筝|琵琶|唢呐|嗩吶|胡琴')
+HKCO_SCHEDULE_CHANGE = re.compile(
+    r'(?:音[樂乐][會会]|演出|[節节]目|[場场]次)\s*(?:(?:因[^。！？；]{1,18}|已|[將将]|[確确]定)\s*)?'
+    r'(?:取消|延期|改期|停演)(?![規规][則则]|[須须]知)'
+)
+HKCO_SESSION_CHANGE = re.compile(r'[（(]\s*(?:已)?(?:取消|延期|改期|停演)\s*[）)]')
 CITY_VENUES = {
     '国家大剧院': '北京', '北京大学': '北京', '讲堂观众厅': '北京', '北京艺术中心': '北京',
     '香港': '香港', '荃灣': '香港', '荃湾': '香港', '臺北': '台北', '台北': '台北',
@@ -133,7 +138,10 @@ def parse_official(html, source):
         venue = fields.get('地點','')
         starts = parse_dates(date_text)
         body = title + ' ' + date_text + ' ' + venue
-        if '重奏' in fields.get('備註','') or '重奏' in fields.get('备注',''):
+        notes = ' '.join(fields.get(label, '') for label in ('備註', '备注'))
+        if HKCO_SCHEDULE_CHANGE.search(notes) or HKCO_SESSION_CHANGE.search(date_text):
+            raise ValueError('Official programme notice requires schedule review')
+        if '重奏' in notes:
             kind='民族室内乐'
         if '籌款晚會' in title:
             kind='国乐舞台与跨界'
@@ -298,8 +306,14 @@ def source_key(url):
 def event_source_key(row):
     return source_key(row['sourceUrl']), row.get('sourceEntry', '')
 
+def future_starts(row, cutoff):
+    return [start for value in row['starts'] if (start := datetime.fromisoformat(value)) > cutoff]
+
+
 def update_records(previous, sources, fetch, now):
     """Keep last good facts on errors; never promote a failed read to fresh."""
+    cutoff = snapshot_time(now)
+    latest_new_day = (cutoff + timedelta(days=180)).date()
     old={event_source_key(row):row.copy() for row in previous.get('events',[])}
     records=dict(old); report=[]; checked_urls=set()
     for source in sources:
@@ -307,8 +321,13 @@ def update_records(previous, sources, fetch, now):
         if source['mode']=='manual':
             manually_verified=[row for row in old.values() if row['sourceId']==source['id']]
             if manually_verified:
-                source_report['checkedAt']=max(row['verifiedAt'] for row in manually_verified)
-                source_report['eventsVerified']=sum(row['reviewState']=='source-verified' for row in manually_verified)
+                source_report['checkedAt'] = max(
+                    (row['verifiedAt'] for row in manually_verified), key=snapshot_time,
+                )
+                source_report['eventsVerified'] = sum(
+                    bool(future_starts(row, cutoff)) and not needs_review(row, cutoff.date())
+                    for row in manually_verified
+                )
             else:
                 source_report.pop('checkedAt')
             source_report['state']='manual-only';report.append(source_report);continue
@@ -316,7 +335,8 @@ def update_records(previous, sources, fetch, now):
             html,_=fetch(source['url'])
             urls=discover(html,source) if source['mode']=='discover' else [source['url']]
             # Recheck earlier retained detail URLs even if they leave the first page.
-            urls+= [r['sourceUrl'] for r in old.values() if r['sourceId']==source['id'] and any(s[:10]>=now[:10] for s in r['starts'])]
+            urls += [row['sourceUrl'] for row in old.values()
+                     if row['sourceId'] == source['id'] and future_starts(row, cutoff)]
             by_source={source_key(url):url for url in urls}
             source_report['detailCount']=len(by_source)
             for url in list(by_source.values())[:source.get('maxDetails',8)+8]:
@@ -329,9 +349,12 @@ def update_records(previous, sources, fetch, now):
                     parsed=parse_official(html,source)
                     if not parsed:
                         raise ValueError('No unambiguous title, full start date/time, domestic venue record; needs review')
-                    if key not in old and not any(s[:10]>=now[:10] for s in parsed['starts']):
+                    upcoming = future_starts(parsed, cutoff)
+                    if not upcoming:
+                        if key in old and future_starts(old[key], cutoff):
+                            raise ValueError('Official schedule no longer has future sessions; review the previous dates')
                         continue
-                    if key not in old and all(s[:10]>(datetime.fromisoformat(now)+timedelta(days=180)).date().isoformat() for s in parsed['starts']):
+                    if key not in old and all(start.astimezone(TZ).date() > latest_new_day for start in upcoming):
                         continue
                     before=old.get(key,{})
                     item={**parsed,'id':before.get('id',record_id(url)),'sourceId':source['id'],'sourceName':source['name'],'sourceUrl':before.get('sourceUrl',url),
@@ -346,16 +369,21 @@ def update_records(previous, sources, fetch, now):
                     records[key]=item;source_report['eventsVerified']+=1
                 except Exception as e:
                     source_report['errors'].append({'url':url,'reason':str(e)[:250]})
-                    if key in records:
+                    if key in records and future_starts(records[key], cutoff):
                         records[key]['lastAttemptAt']=now
                         records[key]['reviewState']='needs-review'
             source_report['state']='ok' if source_report['eventsVerified'] else 'no-verified-upcoming-record'
         except Exception as e:
             source_report['state']='unavailable';source_report['errors'].append({'url':source['url'],'reason':str(e)[:250]})
             for r in records.values():
-                if r['sourceId']==source['id']:
+                if r['sourceId']==source['id'] and future_starts(r, cutoff):
                     r['lastAttemptAt']=now;r['reviewState']='needs-review'
         report.append(source_report)
+    for source_report in report:
+        source_report['pastArchived'] = sum(
+            row['sourceId'] == source_report['id'] and not future_starts(row, cutoff)
+            for row in records.values()
+        )
     # Archive old records in data, while generated pages/exports show future dates.
     result={**previous,'schemaVersion':1,'lastRefreshAttemptAt':now,'events':sorted(records.values(),key=lambda r:(r['starts'][0],r['city'],r['id'])),'sources':report}
     return result

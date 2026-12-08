@@ -77,7 +77,7 @@ jobs:
           report=json.loads(Path('/tmp/calendar-refresh-report.json').read_text())
           lines=['This update reads the explicitly configured public official sources and regenerates the calendar snapshot.', '', 'Please review new productions, changed dates and source failures before merging. It does not auto-merge and it does not edit main directly.', '', f"Refresh attempted: {report['attemptedAt']}", f"Bounded HTTP reads: {report['httpRequests']}", '']
           for source in report['sources']:
-              lines.append(f"- {source['id']}: {source['state']}; {source['eventsVerified']} verified upcoming productions; {len(source['errors'])} deferred reads.")
+              lines.append(f"- {source['id']}: {source['state']}; {source['eventsVerified']} verified upcoming productions; {source['pastArchived']} past productions retained; {len(source['errors'])} deferred reads.")
           lines += ['', 'Failed reads retain the last successful verification date and are marked for review. The run artifact contains the factual refresh report. Calendar exports contain start times only; unknown end times are not invented.']
           Path('/tmp/calendar-pr-body.txt').write_text('\n'.join(lines)+'\n')
           PY
