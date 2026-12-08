@@ -327,9 +327,15 @@ def verify_catalogue():
         require(set(collection) == {'schemaVersion', 'records'} and collection['schemaVersion'] == 1,
                 'collection-index.json: unsupported schema')
         records = keyed(collection['records'], 'programme collection', field='id')
-        expected_ids = {'work:' + slug for slug in works} | {'open:' + slug for slug in opens}
-        require(set(records) == expected_ids, 'Programme collection differs from the current work and open-edition catalogues')
+        from licensed_arrangements import collection_records
+
+        licensed = keyed(collection_records(), 'licensed programme collection', field='id')
+        expected_ids = {'work:' + slug for slug in works} | {'open:' + slug for slug in opens} | set(licensed)
+        require(set(records) == expected_ids, 'Programme collection differs from the work, open-edition and licensed catalogues')
         for identifier, record in records.items():
+            if identifier in licensed:
+                require(record == licensed[identifier], f'{identifier}: stale licensed metadata, source or downloads')
+                continue
             fields(record, COLLECTION_FIELDS, identifier)
             prefix, slug = identifier.split(':', 1)
             require(record['slug'] == slug and nonempty(record.get('title')), f'{identifier}: wrong slug or title')
