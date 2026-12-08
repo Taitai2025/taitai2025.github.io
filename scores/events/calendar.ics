@@ -204,6 +204,23 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
 URL:https://ticketimg.syoperahouse.com/pic/theatre/edae76d03dc81ff1.jpg
 END:VEVENT
 BEGIN:VEVENT
+UID:event-15d9cac350388c-202612162000@taitai2025.github.io
+DTSTAMP:20261208T112609Z
+DTSTART:20261216T120000Z
+SUMMARY:粤奏乐青春（4）非琴不是筝·初闻满座惊——王尊
+ 毅阮咸独奏音乐会
+LOCATION:广州 · 星海音乐厅·室内乐演奏厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n广州星海音
+ 乐厅 · 官方场次公告：https://www.concerthall.com.cn/xinghaiconce
+ rt/index.html#/ticket/detail/22047\n节目选摘：酒狂、出水莲、
+ 天高云淡、北方民族生活素描：赛马（内蒙古）、驯鹿
+ （鄂温克）、渔歌（赫哲族）、冬猎（鄂伦春）、百万
+ 雄师过大江
+URL:https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail
+ /22047
+END:VEVENT
+BEGIN:VEVENT
 UID:event-afcacc3c26e5f0-202612181930@taitai2025.github.io
 DTSTAMP:20261129T211545Z
 DTSTART:20261218T113000Z
@@ -264,6 +281,21 @@ DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
  绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
  2026/11/23/ARTI1795401079115660.html
 URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-6c7be9a561ef05-202612191500@taitai2025.github.io
+DTSTAMP:20261208T112609Z
+DTSTART:20261219T070000Z
+SUMMARY:“音乐下午茶”：弦上山河·东西和鸣——南风琵
+ 琶室内乐团音乐会
+LOCATION:深圳 · 深圳音乐厅二楼金树大厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n深圳音乐厅
+  · 公开演出公告：https://www.szyyt.com/public/afternoon_1000005007
+ 59196.html\n节目选摘：龙船、春江花月夜、刘三姐、阳光
+ 照耀着塔什库尔干、阿斯图里亚斯的传说、送我一枝玫
+ 瑰花、悄然、天山之春
+URL:https://www.szyyt.com/public/afternoon_100000500759196.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-d24e1f825e1553-202612191900@taitai2025.github.io
@@ -583,6 +615,22 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
 URL:https://www.thepaper.cn/newsDetail_forward_34644466
 END:VEVENT
 BEGIN:VEVENT
+UID:event-b1b80632b250f2-202612312000@taitai2025.github.io
+DTSTAMP:20261208T112609Z
+DTSTART:20261231T120000Z
+SUMMARY:2027国乐盛典新年音乐会
+LOCATION:广州 · 星海音乐厅·交响乐演奏大厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n广州星海音
+ 乐厅 · 官方场次公告：https://www.concerthall.com.cn/xinghaiconce
+ rt/index.html#/ticket/detail/22095\n节目选摘：太阳、七彩之和
+ 、《风流梦》之“走马”、《梁祝》之“草亭结拜”、
+ 枫桥夜泊、云裳诉、查尔达斯、扬州小调、小河淌水、
+ 花儿为什么这么红、英雄、粤茶-娱乐升平
+URL:https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail
+ /22095
+END:VEVENT
+BEGIN:VEVENT
 UID:event-50643e61247482-202701011930@taitai2025.github.io
 DTSTAMP:20261208T070445Z
 DTSTART:20270101T113000Z
@@ -632,6 +680,22 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
  、临安遗恨、西行、丝路飞天、秦兵马俑幻想曲
 URL:https://www.kpcaf.org.tw/index.php?id=1284&index=2&lang=cht&option=modu
  le&task=pageinfo
+END:VEVENT
+BEGIN:VEVENT
+UID:event-17198b1c42b90a-202701132000@taitai2025.github.io
+DTSTAMP:20261208T112609Z
+DTSTART:20270113T120000Z
+SUMMARY:粤奏乐青春（5）欢欣鼓舞——陈仕杰打击乐独奏音
+ 乐会
+LOCATION:广州 · 星海音乐厅·室内乐演奏厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n广州星海音
+ 乐厅 · 官方场次公告：https://www.concerthall.com.cn/xinghaiconce
+ rt/index.html#/ticket/detail/22048\n节目选摘：源流、花板鼓、
+ 锦鸡出山、五木幻想曲、MIRA、冥想2号、三头兽、马林巴
+ 圣曲
+URL:https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail
+ /22048
 END:VEVENT
 BEGIN:VEVENT
 UID:event-4a198f7233069d-202701152000@taitai2025.github.io

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-08T18:42:54+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T19:26:09+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -409,6 +409,37 @@
       "reviewState": "source-verified"
     },
     {
+      "id": "event-15d9cac350388c",
+      "sourceId": "gz-xinghai-22047",
+      "sourceName": "广州星海音乐厅 · 官方场次公告",
+      "sourceUrl": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22047",
+      "title": "粤奏乐青春（4）非琴不是筝·初闻满座惊——王尊毅阮咸独奏音乐会",
+      "sourceTitle": "粤奏乐青春（4）非琴不是筝·初闻满座惊——王尊毅阮咸独奏音乐会",
+      "city": "广州",
+      "venue": "星海音乐厅·室内乐演奏厅",
+      "starts": [
+        "2026-12-16T20:00+08:00"
+      ],
+      "kind": "民族器乐专场",
+      "performer": "广东民族乐团、王尊毅",
+      "summary": "星海音乐厅公告列为公开售票，演出约 60 分钟。",
+      "programmeHighlights": [
+        "酒狂",
+        "出水莲",
+        "天高云淡",
+        "北方民族生活素描：赛马（内蒙古）、驯鹿（鄂温克）、渔歌（赫哲族）、冬猎（鄂伦春）",
+        "百万雄师过大江"
+      ],
+      "evidence": "2026-12-16T20:00+08:00 · 星海音乐厅·室内乐演奏厅；场馆正式场次及节目公告",
+      "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
+      "verifiedAt": "2026-12-08T19:26:09+08:00",
+      "lastAttemptAt": "2026-12-08T19:26:09+08:00",
+      "sourceSha256": "dfbe7586e755e707e147a0c8d9b1d43406d3c319963652491b6016132396cd27",
+      "verificationMethod": "official-page-manual",
+      "reviewState": "source-verified",
+      "sourceEntry": "22047"
+    },
+    {
       "id": "event-afcacc3c26e5f0",
       "sourceId": "ncpa-beijing-orchestra-dec-2026",
       "sourceName": "国家大剧院智慧管家 · 开票公告",
@@ -498,6 +529,39 @@
       "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
       "reviewState": "source-verified",
       "sourceEntry": "wan-qu-hua-zheng-hong"
+    },
+    {
+      "id": "event-6c7be9a561ef05",
+      "sourceId": "szyyt-nanfeng-pipa-2026-dec",
+      "sourceName": "深圳音乐厅 · 公开演出公告",
+      "sourceUrl": "https://www.szyyt.com/public/afternoon_100000500759196.html",
+      "title": "“音乐下午茶”：弦上山河·东西和鸣——南风琵琶室内乐团音乐会",
+      "sourceTitle": "“音乐下午茶”：弦上山河·东西和鸣——南风琵琶室内乐团音乐会",
+      "city": "深圳",
+      "venue": "深圳音乐厅二楼金树大厅",
+      "starts": [
+        "2026-12-19T15:00+08:00"
+      ],
+      "kind": "民族室内乐",
+      "performer": "南风琵琶室内乐团、胡妍璐",
+      "summary": "中山大学艺术学院师生的琵琶室内乐专场。公益演出凭实名预约的电子票入场，12 月 17 日 12:00 起可从深圳音乐厅微信公众号预约。",
+      "programmeHighlights": [
+        "龙船",
+        "春江花月夜",
+        "刘三姐",
+        "阳光照耀着塔什库尔干",
+        "阿斯图里亚斯的传说",
+        "送我一枝玫瑰花",
+        "悄然",
+        "天山之春"
+      ],
+      "evidence": "2026-12-19T15:00+08:00 · 深圳音乐厅二楼金树大厅；场馆正式场次及节目公告",
+      "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
+      "verifiedAt": "2026-12-08T19:26:09+08:00",
+      "lastAttemptAt": "2026-12-08T19:26:09+08:00",
+      "sourceSha256": "02557b28a338ae98f67c9a09e208fd3704b80eace2a74747a3cebb10eb516505",
+      "verificationMethod": "official-page-manual",
+      "reviewState": "source-verified"
     },
     {
       "title": "北京大学2027民族交响新年音乐会",
@@ -915,6 +979,44 @@
       "reviewState": "source-verified"
     },
     {
+      "id": "event-b1b80632b250f2",
+      "sourceId": "gz-xinghai-22095",
+      "sourceName": "广州星海音乐厅 · 官方场次公告",
+      "sourceUrl": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22095",
+      "title": "2027国乐盛典新年音乐会",
+      "sourceTitle": "2027国乐盛典新年音乐会",
+      "city": "广州",
+      "venue": "星海音乐厅·交响乐演奏大厅",
+      "starts": [
+        "2026-12-31T20:00+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "performer": "广东民族乐团、李复斌、梁玉嵘、黎骏声、王中山、邓建栋、尹飞",
+      "summary": "星海音乐厅公告列为公开售票，演出约 120 分钟。含 20 分钟中场。",
+      "programmeHighlights": [
+        "太阳",
+        "七彩之和",
+        "《风流梦》之“走马”",
+        "《梁祝》之“草亭结拜”",
+        "枫桥夜泊",
+        "云裳诉",
+        "查尔达斯",
+        "扬州小调",
+        "小河淌水",
+        "花儿为什么这么红",
+        "英雄",
+        "粤茶-娱乐升平"
+      ],
+      "evidence": "2026-12-31T20:00+08:00 · 星海音乐厅·交响乐演奏大厅；场馆正式场次及节目公告",
+      "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
+      "verifiedAt": "2026-12-08T19:26:09+08:00",
+      "lastAttemptAt": "2026-12-08T19:26:09+08:00",
+      "sourceSha256": "530f190988d6a5fa193a89b58b9b0a6cd28aaf6eada27dc75919b03f674e6dfb",
+      "verificationMethod": "official-page-manual",
+      "reviewState": "source-verified",
+      "sourceEntry": "22095"
+    },
+    {
       "title": "谭盾《太空·贝多芬》2027新年音乐会",
       "sourceTitle": "谭盾《太空·贝多芬》2027新年音乐会",
       "venue": "海心剧院",
@@ -1021,6 +1123,40 @@
         "丝路飞天",
         "秦兵马俑幻想曲"
       ]
+    },
+    {
+      "id": "event-17198b1c42b90a",
+      "sourceId": "gz-xinghai-22048",
+      "sourceName": "广州星海音乐厅 · 官方场次公告",
+      "sourceUrl": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22048",
+      "title": "粤奏乐青春（5）欢欣鼓舞——陈仕杰打击乐独奏音乐会",
+      "sourceTitle": "粤奏乐青春（5）欢欣鼓舞——陈仕杰打击乐独奏音乐会",
+      "city": "广州",
+      "venue": "星海音乐厅·室内乐演奏厅",
+      "starts": [
+        "2027-01-13T20:00+08:00"
+      ],
+      "kind": "民族器乐专场",
+      "performer": "广东民族乐团、陈仕杰",
+      "summary": "星海音乐厅公告列为公开售票，演出约 60 分钟。",
+      "programmeHighlights": [
+        "源流",
+        "花板鼓",
+        "锦鸡出山",
+        "五木幻想曲",
+        "MIRA",
+        "冥想2号",
+        "三头兽",
+        "马林巴圣曲"
+      ],
+      "evidence": "2027-01-13T20:00+08:00 · 星海音乐厅·室内乐演奏厅；场馆正式场次及节目公告",
+      "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
+      "verifiedAt": "2026-12-08T19:26:09+08:00",
+      "lastAttemptAt": "2026-12-08T19:26:09+08:00",
+      "sourceSha256": "1209558a72148d4a5132ffccad2c0373d34e77f99bae3529d74f041c90441476",
+      "verificationMethod": "official-page-manual",
+      "reviewState": "source-verified",
+      "sourceEntry": "22048"
     },
     {
       "title": "胡司令與掌門人",
@@ -1739,6 +1875,38 @@
     {
       "id": "tjyy8-junma-2026",
       "checkedAt": "2026-12-08T18:42:54+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "gz-xinghai-22047",
+      "checkedAt": "2026-12-08T19:26:09+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "gz-xinghai-22095",
+      "checkedAt": "2026-12-08T19:26:09+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "gz-xinghai-22048",
+      "checkedAt": "2026-12-08T19:26:09+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "szyyt-nanfeng-pipa-2026-dec",
+      "checkedAt": "2026-12-08T19:26:09+08:00",
       "state": "manual-only",
       "eventsVerified": 1,
       "pastArchived": 0,
