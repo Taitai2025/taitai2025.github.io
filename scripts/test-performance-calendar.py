@@ -144,4 +144,85 @@ class CalendarTests(unittest.TestCase):
                 self.assertEqual(pc.read_json(pc.AREA/'calendar.json')['asOf'],data['lastRefreshAttemptAt'][:10])
             finally:pc.AREA=original
 
+    def test_refresh_counts_future_sessions_by_instant_and_preserves_actual_archive(self):
+        day = '2026-12-08'
+        url = 'https://example.org/concert'
+        source = {'id':'test', 'name':'剧院', 'url':url, 'mode':'verify', 'adapter':'pinned',
+                  'anchors':['音乐会','江苏大剧院'], 'title':'音乐会', 'venue':'江苏大剧院',
+                  'dateSection':r'演出时间：(.+?) 演出地点'}
+        def fetch(schedule):
+            return lambda url: (
+                f'<p>音乐会 演出时间：{schedule} 演出地点：江苏大剧院</p>', '0'*64,
+            )
+
+        for now in (day + 'T16:00:00+08:00', day + 'T08:00:00Z'):
+            with self.subTest(now=now):
+                expired = fetch('2026年12月8日 14:30；2026年12月8日 16:00')
+                before = pc.update_records({}, [source], expired, day+'T12:00:00+08:00')
+                fresh = pc.update_records({}, [source], expired, now)
+                archived = pc.update_records(before, [source], expired, now)
+                self.assertEqual(fresh['events'], [])
+                self.assertEqual(archived['events'], before['events'])
+                self.assertEqual(archived['sources'][0]['eventsVerified'], 0)
+                self.assertEqual(archived['sources'][0]['pastArchived'], 1)
+                self.assertEqual(archived['sources'][0]['state'], 'no-verified-upcoming-record')
+                evening = fetch('2026年12月8日 16:00；2026年12月8日 20:00')
+                updated = pc.update_records(before, [source], evening, now)
+                self.assertEqual(updated['sources'][0]['eventsVerified'], 1)
+                ical = pc.ical(updated['events'], now)
+                self.assertNotIn('DTSTART:20261208T080000Z', ical)
+                self.assertIn('DTSTART:20261208T120000Z', ical)
+                rejected = pc.update_records(updated, [source], expired, now)
+                self.assertEqual(rejected['events'][0]['starts'], updated['events'][0]['starts'])
+                self.assertEqual(rejected['events'][0]['reviewState'], 'needs-review')
+
+    def test_weekly_listing_error_does_not_relabel_historical_events(self):
+        source = {'id':'test', 'url':'https://example.org/listing', 'mode':'discover'}
+        def programme(name, start):
+            return {'id':name, 'sourceId':'test', 'sourceUrl':'https://example.org/'+name,
+                    'city':'杭州', 'starts':[start], 'reviewState':'source-verified',
+                    'lastAttemptAt':'2026-12-01T11:30:00+08:00'}
+        before = [programme('previous','2026-12-01T19:00+08:00'),
+                  programme('future','2026-12-25T19:00+08:00')]
+        def failed(url):
+            raise OSError('unavailable')
+        result = pc.update_records({'events':before}, [source], failed, '2026-12-08T12:00+08:00')
+        self.assertEqual(result['events'][0], before[0])
+        self.assertEqual(result['events'][1]['reviewState'], 'needs-review')
+        self.assertEqual(result['sources'][0]['pastArchived'], 1)
+
+    def test_manual_count_checks_future_time_and_same_deadline_as_calendar(self):
+        source = {'id':'test', 'url':'https://example.org/notice', 'mode':'manual'}
+        template = {'sourceId':'test', 'sourceUrl':source['url'], 'reviewState':'source-verified',
+                    'city':'杭州'}
+        records = [
+            {**template, 'id':'past', 'sourceEntry':'past',
+             'starts':['2026-12-08T12:00+08:00'], 'verifiedAt':'2026-12-01T13:00+08:00'},
+            {**template, 'id':'stale', 'sourceEntry':'stale',
+             'starts':['2026-12-09T14:00+08:00'], 'verifiedAt':'2026-11-23T23:59+08:00'},
+            {**template, 'id':'fresh', 'sourceEntry':'fresh',
+             'starts':['2026-12-09T15:00+08:00'], 'verifiedAt':'2026-11-24T01:00+08:00'},
+        ]
+        result = pc.update_records({'events':records}, [source], None, '2026-12-08T12:00:00+08:00')
+        self.assertEqual(result['sources'][0]['eventsVerified'], 1)
+        self.assertEqual(result['sources'][0]['pastArchived'], 1)
+        self.assertEqual(result['events'], records)
+
+    def test_hkco_current_notice_is_checked_without_scanning_unrelated_copy(self):
+        html = '<h1>2020年的另一場演出已取消</h1><div id="ctitle"><h1>絲竹之聲</h1></div>'
+        def field(label, text):
+            return (f'<div class="concerts-detail-blk"><div class="cd-field">{label}</div>'
+                    f'<div class="cd-detail">{text}</div></div>')
+        date = '2026年12月18日晚上7:30pm'
+        html += field('地點', '香港文化中心音樂廳')
+        parsed = pc.parse_official(html + field('日期/時間', date) +
+                                   field('備註', '門票不得退款或改期。'), {'adapter':'hkco'})
+        self.assertEqual(parsed['starts'], ['2026-12-18T19:30+08:00'])
+        for schedule, notes in ((date, '本場音樂會因故取消，退款安排另行通知。'),
+                                (date + '（取消）', '')):
+            with self.subTest(schedule=schedule, notes=notes):
+                with self.assertRaisesRegex(ValueError, 'requires schedule review'):
+                    pc.parse_official(html + field('日期/時間', schedule) + field('備註', notes),
+                                      {'adapter':'hkco'})
+
 if __name__=='__main__':unittest.main()
