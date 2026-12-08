@@ -15,6 +15,38 @@ const adaptationVersion=assetVersion('assets/stardust/style/adaptation.css');
 fs.writeFileSync(path.join(root,styleEntry),read(styleEntry).replace(/adaptation\.css(?:\?v=[^'"\)]+)?/,'adaptation.css?v='+adaptationVersion));
 const dom = new JSDOM('<div id="mount-resume"></div><div id="mount-research"></div><div id="mount-meditations"></div>', {url:origin+'/',runScripts:'outside-only'});
 const w = dom.window;
+const sitemapNamespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
+const sitemapPath = path.join(root, 'sitemap.xml');
+const existed = fs.existsSync(sitemapPath);
+const parser = new w.DOMParser();
+const sitemap = parser.parseFromString(existed ? read('sitemap.xml') :
+  `<urlset xmlns="${sitemapNamespace}"/>`, 'application/xml');
+if (sitemap.documentElement.localName !== 'urlset' || sitemap.documentElement.namespaceURI !== sitemapNamespace) {
+  throw new Error('Invalid root sitemap');
+}
+const entries = document => [...document.getElementsByTagNameNS(sitemapNamespace, 'url')];
+const locationOf = entry => entry.getElementsByTagNameNS(sitemapNamespace, 'loc')[0]?.textContent;
+const knownUrls = new Map(entries(sitemap).map(entry => [locationOf(entry), entry]));
+const today = new Date().toISOString().slice(0, 10);
+const normalizedLines = text => text.replace(/\r\n/g, '\n');
+let sitemapChanged = !existed;
+
+// Profile builds can run on their own. Retain the score catalogue's sitemap
+// entries, and restore any that are missing from the existing root sitemap.
+if (fs.existsSync(path.join(root, 'scores/sitemap.xml'))) {
+  const scoreMap = parser.parseFromString(read('scores/sitemap.xml'), 'application/xml');
+  if (scoreMap.documentElement.localName !== 'urlset' || scoreMap.documentElement.namespaceURI !== sitemapNamespace) {
+    throw new Error('Invalid score sitemap');
+  }
+  for (const entry of entries(scoreMap)) {
+    const location = locationOf(entry);
+    if (!location || knownUrls.has(location)) continue;
+    const imported = sitemap.importNode(entry, true);
+    sitemap.documentElement.append('\n  ', imported);
+    knownUrls.set(location, imported);
+    sitemapChanged = true;
+  }
+}
 for (const file of ['Content/EN/resume_EN.js','Content/ZH/resume_ZH.js','Content/EN/meditations_EN.js','Content/ZH/meditations_ZH.js','Content/research.js','Functions/Research.js']) w.eval(read('assets/js/'+file));
 w.document.getElementById('resume').innerHTML = w.RESUME_ZH_INNER_HTML;
 w.document.getElementById('meditations').innerHTML = w.MEDITATIONS_ZH_INNER_HTML;
@@ -62,9 +94,39 @@ for (const page of pages) {
   }
   const schema={'@context':'https://schema.org','@graph':[person,{'@type':page.section==='resume'||page.section==='cover'?'ProfilePage':'CollectionPage','@id':canonical+'#webpage',url:canonical,name:page.title,description:page.description,inLanguage:['zh-CN','en'],mainEntity:{'@id':origin+'/#person'},isPartOf:{'@id':origin+'/#website'}},{'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'杨书泰 Shutai Yang 个人主页',publisher:{'@id':origin+'/#person'}}]};
   output=output.replace('<meta charset="UTF-8" />','<meta charset="UTF-8" />\n<base href="/">\n<meta name="robots" content="index, follow, max-image-preview:large">\n<script id="site-structured-data" type="application/ld+json">'+JSON.stringify(schema).replace(/</g,'\\u003c')+'</script>');
-  const dest=page.dir?path.join(root,page.dir):root;
-  fs.mkdirSync(dest,{recursive:true});fs.writeFileSync(path.join(dest,'index.html'),output.replace(/[\t ]+\r?$/gm,''));
+  const dest = page.dir ? path.join(root, page.dir) : root;
+  const item = path.join(dest, 'index.html');
+  const rendered = output.replace(/[\t ]+\r?$/gm, '');
+  const pageChanged = !fs.existsSync(item) || normalizedLines(fs.readFileSync(item, 'utf8')) !== normalizedLines(rendered);
+  if (pageChanged) {
+    fs.mkdirSync(dest, {recursive: true});
+    fs.writeFileSync(item, rendered);
+  }
+
+  let entry = knownUrls.get(canonical);
+  if (!entry) {
+    entry = sitemap.createElementNS(sitemapNamespace, 'url');
+    const loc = sitemap.createElementNS(sitemapNamespace, 'loc');
+    loc.textContent = canonical;
+    entry.append(loc);
+    sitemap.documentElement.append('\n  ', entry);
+    sitemapChanged = true;
+  }
+  if (pageChanged) {
+    let date = entry.getElementsByTagNameNS(sitemapNamespace, 'lastmod')[0];
+    if (!date) {
+      date = sitemap.createElementNS(sitemapNamespace, 'lastmod');
+      entry.append(date);
+    }
+    if (date.textContent !== today) {
+      date.textContent = today;
+      sitemapChanged = true;
+    }
+  }
 }
-fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+pages.map(p=>'  <url><loc>'+origin+'/'+(p.dir?p.dir+'/':'')+'</loc><lastmod>'+new Date().toISOString().slice(0,10)+'</lastmod></url>').join('\n')+'\n</urlset>\n');
+if (sitemapChanged) {
+  const serialized = new w.XMLSerializer().serializeToString(sitemap);
+  fs.writeFileSync(sitemapPath, '<?xml version="1.0" encoding="UTF-8"?>\n' + serialized + '\n');
+}
 console.log('Generated '+pages.length+' static entry pages from shared content.');
 dom.window.close();
