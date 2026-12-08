@@ -253,25 +253,57 @@
       "id": "hkyco-annual-2027",
       "name": "香港康文署音乐事务处",
       "url": "https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2027YCO.html",
-      "mode": "manual"
+      "mode": "verify",
+      "adapter": "lcsd-music-office",
+      "title": "2027香港青年中乐团周年音乐会「中乐珍选」",
+      "sourceTitle": "2027香港青年中乐团周年音乐会「中乐珍选」",
+      "venue": "沙田大会堂演奏厅",
+      "sourceVenue": "沙田大会堂演奏厅",
+      "performer": "香港青年中乐团",
+      "kind": "民族管弦乐",
+      "approvedProgrammeSha256": "cfaaea62eaf0fddbb459835bb22c2739a94473c5d4b0a665aecb52e13087cc32"
     },
     {
       "id": "kpcaf-shine5-2027",
       "name": "高雄市爱乐文化艺术基金会",
       "url": "https://www.kpcaf.org.tw/index.php?id=1284&index=2&lang=cht&option=module&task=pageinfo",
-      "mode": "manual"
+      "mode": "verify",
+      "adapter": "kpcaf",
+      "title": "就是爱炫5·华韵流彩",
+      "sourceTitle": "就是愛炫5－華韻流彩",
+      "venue": "大东文化艺术中心",
+      "sourceVenue": "大東文化藝術中心",
+      "performer": "高雄市国乐团附设青少年国乐团",
+      "kind": "民族管弦乐",
+      "approvedProgrammeSha256": "4575f405f4aa92354c20dacd3f21183cd672bf55a7cc8b247c216b5ea2c5476a"
     },
     {
       "id": "kpcaf-good-year-2027",
       "name": "高雄市爱乐文化艺术基金会",
       "url": "https://www.kpcaf.org.tw/index.php?id=1275&index=5&lang=cht&option=module&task=pageinfo",
-      "mode": "manual"
+      "mode": "verify",
+      "adapter": "kpcaf",
+      "title": "《好年》新年音乐会",
+      "sourceTitle": "《好年》新年音樂會",
+      "venue": "大东文化艺术中心",
+      "sourceVenue": "大東文化藝術中心",
+      "performer": "高雄市国乐团",
+      "kind": "民族管弦乐",
+      "approvedProgrammeSha256": "b0825dfb01c57047799df3f77a2a4aa932a17c99e019fbb194ac3a246bdfea95"
     },
     {
       "id": "kpcaf-musical-legacy-2026",
       "name": "高雄市爱乐文化艺术基金会",
       "url": "https://www.kpcaf.org.tw/index.php?id=1269&index=3&lang=cht&option=module&task=pageinfo",
-      "mode": "manual"
+      "mode": "verify",
+      "adapter": "kpcaf",
+      "title": "乐脉光流",
+      "sourceTitle": "樂脈光流",
+      "venue": "卫武营音乐厅",
+      "sourceVenue": "衛武營音樂廳",
+      "performer": "高雄市国乐团",
+      "kind": "民族管弦乐",
+      "approvedProgrammeSha256": "796b232fc5985f44286586f90d711bae39c8815d593f9c5e8e6990cbdb4bdf2a"
     },
     {
       "id": "jscpa-suyun-huazhang-2027",

@@ -225,4 +225,44 @@ class CalendarTests(unittest.TestCase):
                     pc.parse_official(html + field('日期/時間', schedule) + field('備註', notes),
                                       {'adapter':'hkco'})
 
+    def test_fixed_kaohsiung_programme_detects_changes_beyond_start_and_venue(self):
+        cfg = {
+            'adapter':'kpcaf', 'title':'《好年》新年音乐会', 'sourceTitle':'《好年》新年音樂會',
+            'venue':'大东文化艺术中心', 'sourceVenue':'大東文化藝術中心',
+        }
+        html = ('<main class="page-content"><h1 class="pagetitle">《好年》新年音樂會</h1>'
+                '<div class="post-meta"><span class="post-date">時間 : 2027/1/17 (日) 14:30</span>'
+                '<span class="post-category"><a href="#">地點 : 大東文化藝術中心</a></span></div>'
+                '<article class="blog-post standard-post"><div class="content pb--50 mb--35">'
+                '<p>【演出人員異動公告】擊樂獨奏：楊千儀。</p></div></article></main>')
+        root = pc.Document(html).root
+        cfg['approvedProgrammeSha256'] = pc.programme_digest(pc.kaohsiung_programme(root)[3])
+        record = pc.parse_official(html, cfg)
+        self.assertEqual(record['starts'], ['2027-01-17T14:30+08:00'])
+        self.assertEqual(record['city'], '高雄')
+        with self.assertRaisesRegex(ValueError, 'performer wording changed'):
+            pc.parse_official(html.replace('楊千儀', '另一位演出者'), cfg)
+        self.assertIsNone(pc.parse_official(html.replace('大東文化藝術中心','另一座劇院'), cfg))
+
+    def test_lcsd_confirms_the_title_url_year_and_exact_weekday(self):
+        url = 'https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2027YCO.html'
+        title = '2027香港青年中乐团周年音乐会'
+        cfg = {'adapter':'lcsd-music-office', 'url':url, 'sourceTitle':title, 'title':title,
+               'sourceVenue':'沙田大会堂演奏厅', 'venue':'沙田大会堂演奏厅'}
+        html = ('<main class="school_prog_inside" id="main">'
+                f'<h2 class="title">{title}</h2><table><tr><td><strong>1月30日（星期六）晚上7时30分'
+                '<br>沙田大会堂演奏厅</strong></td></tr></table>'
+                '<div class="training-nav-form content-tab"><div class="detail">门票12月30日发售</div>'
+                '<div class="detail">丰年祭。节目及表演者如有更改，恕不另行通知。</div>'
+                '<div class="detail">乐曲简介。</div><div class="detail">指挥。</div></div></main>')
+        cfg['approvedProgrammeSha256'] = pc.programme_digest(pc.lcsd_programme(pc.Document(html).root)[3])
+        row = pc.parse_official(html, cfg)
+        self.assertEqual(row['starts'], ['2027-01-30T19:30+08:00'])
+        self.assertEqual(row['city'], '香港')
+        self.assertEqual(pc.parse_official(html.replace('12月30日发售','即将发售'), cfg), row)
+        self.assertIsNone(pc.parse_official(html.replace('星期六', '星期日'), cfg))
+        self.assertIsNone(pc.parse_official(html, {**cfg,'url':url.replace('2027','2026')}))
+        with self.assertRaisesRegex(ValueError, 'requires schedule review'):
+            pc.parse_official(html.replace('<strong>', '<strong>本场音乐会因故取消。'), cfg)
+
 if __name__=='__main__':unittest.main()
