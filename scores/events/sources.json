@@ -435,6 +435,12 @@
       "mode": "recheck",
       "adapter": "shenzhen-known",
       "approvedProgrammeSha256": "b4a01f035e1266837f3702eb573dbe87d0f3783146567f9714dfeb58be096c25"
+    },
+    {
+      "id": "hubei-tourism-wuhan-jianghan-2026",
+      "name": "湖北旅游 · 公开演出公告",
+      "url": "https://weibo.com/ttarticle/p/show?id=2309405373453313638685",
+      "mode": "manual"
     }
   ]
 }

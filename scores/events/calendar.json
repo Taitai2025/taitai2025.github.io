@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-08",
-  "lastRefreshAttemptAt": "2026-12-08T19:26:09+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T21:08:30+08:00",
   "events": [
     {
       "id": "event-33841ff486659d",
@@ -151,6 +151,33 @@
       "lastAttemptAt": "2026-12-08T15:04:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "6ad853ad3fdc226ef242d69eff31f6b580b40825283567642d750b5307c55df4",
+      "reviewState": "source-verified"
+    },
+    {
+      "id": "event-badae2a7d59450",
+      "sourceId": "hubei-tourism-wuhan-jianghan-2026",
+      "sourceName": "湖北旅游 · 公开演出公告",
+      "sourceUrl": "https://weibo.com/ttarticle/p/show?id=2309405373453313638685",
+      "title": "《江汉潮声》交响组曲音乐会",
+      "sourceTitle": "江汉潮声",
+      "city": "武汉",
+      "venue": "武汉琴台音乐厅",
+      "starts": [
+        "2026-12-11T19:30+08:00"
+      ],
+      "kind": "民族器乐跨界",
+      "performer": "武汉爱乐乐团，指挥傅人长",
+      "summary": "九章交响组曲配有民族器乐独奏。马可演奏二胡、京胡，艾鹏飞演奏古琴，沈子钰演奏中提琴。",
+      "programmeHighlights": [
+        "序曲《长江汉江》",
+        "终曲《江汉潮声》"
+      ],
+      "evidence": "湖北旅游公开公告中的演出时间、场馆与演奏者。",
+      "firstVerifiedAt": "2026-12-08T21:02:24+08:00",
+      "verifiedAt": "2026-12-08T21:02:24+08:00",
+      "lastAttemptAt": "2026-12-08T21:02:24+08:00",
+      "sourceSha256": "133f13f4f20c92f52a16134aee4120c1c1da4fd9d3049cced95b6c806bbb3bdd",
+      "verificationMethod": "official-page-manual",
       "reviewState": "source-verified"
     },
     {
