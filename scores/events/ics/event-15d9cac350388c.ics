@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-15d9cac350388c-202612162000@taitai2025.github.io
+DTSTAMP:20261208T112609Z
+DTSTART:20261216T120000Z
+SUMMARY:粤奏乐青春（4）非琴不是筝·初闻满座惊——王尊
+ 毅阮咸独奏音乐会
+LOCATION:广州 · 星海音乐厅·室内乐演奏厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n广州星海音
+ 乐厅 · 官方场次公告：https://www.concerthall.com.cn/xinghaiconce
+ rt/index.html#/ticket/detail/22047\n节目选摘：酒狂、出水莲、
+ 天高云淡、北方民族生活素描：赛马（内蒙古）、驯鹿
+ （鄂温克）、渔歌（赫哲族）、冬猎（鄂伦春）、百万
+ 雄师过大江
+URL:https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail
+ /22047
+END:VEVENT
+END:VCALENDAR

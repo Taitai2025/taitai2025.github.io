@@ -388,6 +388,42 @@
       "name": "天津演艺网 · 剧场场次公告",
       "url": "https://www.tjyy8.com/show/detail/10772",
       "mode": "manual"
+    },
+    {
+      "id": "gz-xinghai-22047",
+      "name": "广州星海音乐厅 · 官方场次公告",
+      "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22047",
+      "mode": "manual",
+      "entryEvidence": "official-page-manual",
+      "entries": [
+        "22047"
+      ]
+    },
+    {
+      "id": "gz-xinghai-22095",
+      "name": "广州星海音乐厅 · 官方场次公告",
+      "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22095",
+      "mode": "manual",
+      "entryEvidence": "official-page-manual",
+      "entries": [
+        "22095"
+      ]
+    },
+    {
+      "id": "gz-xinghai-22048",
+      "name": "广州星海音乐厅 · 官方场次公告",
+      "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22048",
+      "mode": "manual",
+      "entryEvidence": "official-page-manual",
+      "entries": [
+        "22048"
+      ]
+    },
+    {
+      "id": "szyyt-nanfeng-pipa-2026-dec",
+      "name": "深圳音乐厅 · 公开演出公告",
+      "url": "https://www.szyyt.com/public/afternoon_100000500759196.html",
+      "mode": "manual"
     }
   ]
 }

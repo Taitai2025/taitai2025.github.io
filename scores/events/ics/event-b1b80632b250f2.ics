@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-b1b80632b250f2-202612312000@taitai2025.github.io
+DTSTAMP:20261208T112609Z
+DTSTART:20261231T120000Z
+SUMMARY:2027国乐盛典新年音乐会
+LOCATION:广州 · 星海音乐厅·交响乐演奏大厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n广州星海音
+ 乐厅 · 官方场次公告：https://www.concerthall.com.cn/xinghaiconce
+ rt/index.html#/ticket/detail/22095\n节目选摘：太阳、七彩之和
+ 、《风流梦》之“走马”、《梁祝》之“草亭结拜”、
+ 枫桥夜泊、云裳诉、查尔达斯、扬州小调、小河淌水、
+ 花儿为什么这么红、英雄、粤茶-娱乐升平
+URL:https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail
+ /22095
+END:VEVENT
+END:VCALENDAR
