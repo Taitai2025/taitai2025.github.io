@@ -966,6 +966,149 @@
     "priority": 0
   },
   {
+    "title": "竹石",
+    "slug": "zhushi",
+    "version": "2026-12-08 · 独立复核修订版 R4",
+    "note": "李博禅2017年作品Op.54，为竹笛与钢琴而作；全曲320小节，连续一部，不另虚设分乐章版。固定调中音1=C4，首调中音1=B♭3为编辑阅读参照；原谱未印调号。自由羽状梁、交叉楔形等图形按原有性质与明确编订读法保留，未擅定演奏奏数。",
+    "composer": "李博禅",
+    "ensemble": "竹笛与钢琴",
+    "tags": [
+      "竹石",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "竹笛",
+      "钢琴"
+    ],
+    "summary": "两个乐器各四式，共8份独立简谱、191音乐页；每份附4页编订说明，独立文件合计223页。完整简谱合订本196页，矢量五线总谱29页（25音乐页及4页说明），附MusicXML、可编辑工程与独立审查记录。",
+    "quality": "同一冻结版本的新独立内容与版面复核均通过，必改项为零；最终PDF保护前后保持谱面、字体、导航一致，完整ZIP逐成员回读核验。",
+    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025适用条款核对。R4修正32处小节边界谱号：18处同系统谱号置于前一小节线左侧，14处跨系统预告同时保留下一系统行首谱号；为谱号预留实际间距。源事件、音高、时值与MusicXML保持不变；保留已修正的钢琴速度、拍内谱号与竹笛自由段休止写法。模糊印迹采用有据的明确编订读法；实际独立审查覆盖范围和逐项证据随完整包保留。",
+    "creditSource": "署名、年份与作品号依据用户提供《竹石》原总谱：李博禅，2017，Op.54；为竹笛与钢琴而作。来源为久梦曲谱同步资料。",
+    "movements": [
+      "全曲（连续作品，第1—320小节）"
+    ],
+    "priority": 0,
+    "combined": [
+      {
+        "pages": 196,
+        "bytes": 4819409,
+        "sha256": "cfa2611f28d1513936cba72bbe0c8244be5ac0f1b7fdc7b31e916798dd57636c",
+        "label": "全套简谱分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zhushi-20261208-v1/zhushi-combined.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 6810949,
+        "sha256": "7a675a49ea6c24e635b9c7f2636db4c1268bc617351f1ee99b0b5b752bd22035",
+        "label": "全部独立简谱分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zhushi-20261208-v1/zhushi-parts-01.zip",
+        "count": 8
+      }
+    ],
+    "fullScores": [
+      {
+        "pages": 29,
+        "bytes": 2781215,
+        "sha256": "bc8b70a9352a88c80869430ba63ab1ec4c7e04ce7253d4249b591fa3bac1378a",
+        "label": "矢量五线谱总谱 · 含编订说明",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zhushi-20261208-v1/zhushi-staff-full-score.pdf"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 94579470,
+        "sha256": "9680fd72197a340c159335c231dbf1272026ee54099c3a519ea8d4f716373225",
+        "label": "完整交付 ZIP · 含 MusicXML、源码与独立审查",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zhushi-20261208-v1/zhushi-complete-protected.zip"
+      }
+    ],
+    "kind": "专业制谱",
+    "partCount": 8,
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。"
+  },
+  {
+    "title": "茶马（选段）",
+    "slug": "chama-xuanduan",
+    "version": "2026-12-08 · 独立复核修订版 R7",
+    "composer": "李博禅",
+    "ensemble": "板胡与民族室内乐 · 十个演奏部",
+    "note": "依据用户提供的60页总谱，保留原印63—122页、第1—185小节及十个演奏部。本选段连续，不另划分乐章。固定调1=C；首调1—63小节用1=A，64—185小节用1=D，均为明确的编辑读谱参照，五线谱保留原无调号写法。无定高打击乐使用谱位代号，不增造实际音高。水印区域采用逐项有证据的编订复原，详见配套说明。",
+    "tags": [
+      "茶马",
+      "选段",
+      "板胡独奏",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "竹笛",
+      "笙",
+      "琵琶",
+      "扬琴",
+      "大阮",
+      "古筝",
+      "打击乐",
+      "二胡",
+      "中胡"
+    ],
+    "summary": "十个演奏部各四式，共40份独立简谱、340音乐页；全部合订342页。附60音乐页矢量五线谱、61页含说明总谱、MusicXML、具体复原记录与独立审查资料。",
+    "quality": "同一冻结版本的新独立内容与版面复核均通过，必改项为零；46份演奏及说明PDF保护前后谱面一致，完整ZIP已逐成员回读核验。",
+    "contentReview": "R7将中胡及古筝三处第27小节定位数字上移12pt，保留颤音辅助降号、tr和波线。实际PDF只有三个数字定位操作改变，其余音乐字形、音高、时值与MusicXML保持R6。按GB/T 46845—2025、GB/T 46846—2025适用条款核对。R6恢复竹笛第92、104小节两枚断音点，明确第93至94、94至95小节滑音连接并移除重复入端图形，保留A♭4等原音高。原10641个源事件的音高、时值、声部与其余奏法保持；MusicXML仅六个音头的相关记号及编订出处变化。简谱同步至提示声部，五线谱重排31、32、35页；旧版跨行延音、弧线与谱号／拍号避让修订一并复核。实际独立覆盖范围、原图证据和各项闭合记录见完整包。",
+    "creditSource": "署名依据用户提供的《茶马（选段）》原总谱：李博禅，2016，作品第46号之二；原印刷页63—122。来源为久梦曲谱同步资料。",
+    "movements": [
+      "选段整体（连续部分，第1—185小节）"
+    ],
+    "priority": 0,
+    "combined": [
+      {
+        "pages": 342,
+        "bytes": 9550605,
+        "sha256": "ba3fe54d5cb59e77d892c9b9a62380b3d9ec29e3efe63d34224907af6083778f",
+        "label": "全套简谱分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chama-xuanduan-20261208-v1/chama-xuanduan-combined.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 13471322,
+        "sha256": "d603e953ac09c4dd8c042a3aba7f775c4f105e24cf4bd07122d1d91750b0c57b",
+        "label": "全部独立简谱分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chama-xuanduan-20261208-v1/chama-xuanduan-parts-01.zip",
+        "count": 40
+      }
+    ],
+    "fullScores": [
+      {
+        "pages": 61,
+        "bytes": 4976750,
+        "sha256": "c9278cbce779ba509648a41fc2d118faea004ca1000576175aba5c56ab0912cb",
+        "label": "矢量五线谱总谱 · 含编订说明",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chama-xuanduan-20261208-v1/chama-xuanduan-staff-full-score.pdf"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 119604436,
+        "sha256": "954139b29057923673e0a02ec837fa130ab184f6a2ecf673bc2737f21277330c",
+        "label": "完整交付 ZIP · 含 MusicXML、源码与独立审查",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chama-xuanduan-20261208-v1/chama-xuanduan-complete-protected.zip"
+      }
+    ],
+    "kind": "专业制谱",
+    "partCount": 40,
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。"
+  },
+  {
     "title": "山语·幻",
     "slug": "shanyu-huan",
     "version": "2026-12-08 · 独立复核修订版 R6",

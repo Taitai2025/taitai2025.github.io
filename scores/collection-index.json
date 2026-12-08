@@ -698,6 +698,58 @@
       ]
     },
     {
+      "id": "work:zhushi",
+      "slug": "zhushi",
+      "kind": "已发布简谱",
+      "title": "竹石",
+      "url": "/scores/work/zhushi/",
+      "composer": "李博禅",
+      "ensemble": "竹笛与钢琴",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-08 · 独立复核修订版 R4",
+      "partCount": 8,
+      "instruments": [],
+      "movements": [
+        "全曲（连续作品，第1—320小节）"
+      ],
+      "summary": "两个乐器各四式，共8份独立简谱、191音乐页；每份附4页编订说明，独立文件合计223页。完整简谱合订本196页，矢量五线总谱29页（25音乐页及4页说明），附MusicXML、可编辑工程与独立审查记录。",
+      "access": "需密码 · 联系维护者",
+      "quality": "同一冻结版本的新独立内容与版面复核均通过，必改项为零；最终PDF保护前后保持谱面、字体、导航一致，完整ZIP逐成员回读核验。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
+      "id": "work:chama-xuanduan",
+      "slug": "chama-xuanduan",
+      "kind": "已发布简谱",
+      "title": "茶马（选段）",
+      "url": "/scores/work/chama-xuanduan/",
+      "composer": "李博禅",
+      "ensemble": "板胡与民族室内乐 · 十个演奏部",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-08 · 独立复核修订版 R7",
+      "partCount": 40,
+      "instruments": [],
+      "movements": [
+        "选段整体（连续部分，第1—185小节）"
+      ],
+      "summary": "十个演奏部各四式，共40份独立简谱、340音乐页；全部合订342页。附60音乐页矢量五线谱、61页含说明总谱、MusicXML、具体复原记录与独立审查资料。",
+      "access": "需密码 · 联系维护者",
+      "quality": "同一冻结版本的新独立内容与版面复核均通过，必改项为零；46份演奏及说明PDF保护前后谱面一致，完整ZIP已逐成员回读核验。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "work:shanyu-huan",
       "slug": "shanyu-huan",
       "kind": "已发布简谱",
