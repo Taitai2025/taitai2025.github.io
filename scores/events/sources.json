@@ -352,6 +352,42 @@
       "name": "江苏大剧院官方微博",
       "url": "https://m.weibo.cn/2/detail/5372147306074144",
       "mode": "manual"
+    },
+    {
+      "id": "harbin-ice-season-folk-concert-2027",
+      "name": "哈尔滨市文广旅游局艺术处、哈尔滨演艺影视集团 · 排期公告（凤凰网刊载）",
+      "url": "https://hlj.ifeng.com/c/8y6lPcINyUj",
+      "mode": "manual"
+    },
+    {
+      "id": "hrbcm-folk-festival-2026-opening",
+      "name": "哈尔滨音乐学院民乐系 · 演出公告",
+      "url": "https://www.hrbcm.edu.cn/info/1052/11127.htm",
+      "mode": "manual"
+    },
+    {
+      "id": "hrbcm-folk-festival-2026-northeast",
+      "name": "哈尔滨音乐学院民乐系 · 演出公告",
+      "url": "https://www.hrbcm.edu.cn/info/1052/11128.htm",
+      "mode": "manual"
+    },
+    {
+      "id": "hrbcm-folk-festival-2026-guandong",
+      "name": "哈尔滨音乐学院民乐系 · 演出公告",
+      "url": "https://www.hrbcm.edu.cn/info/1052/11129.htm",
+      "mode": "manual"
+    },
+    {
+      "id": "hrbcm-folk-festival-2026-concertos",
+      "name": "哈尔滨音乐学院民乐系 · 演出公告",
+      "url": "https://www.hrbcm.edu.cn/info/1052/11130.htm",
+      "mode": "manual"
+    },
+    {
+      "id": "tjyy8-junma-2026",
+      "name": "天津演艺网 · 剧场场次公告",
+      "url": "https://www.tjyy8.com/show/detail/10772",
+      "mode": "manual"
     }
   ]
 }

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-302cc5c2e69388-202703261900@taitai2025.github.io
+DTSTAMP:20261208T103729Z
+DTSTART:20270326T110000Z
+SUMMARY:“冰雪华章·艺韵冰城”主题民族音乐会
+LOCATION:哈尔滨 · 哈尔滨歌剧院音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n哈尔滨市文
+ 广旅游局艺术处、哈尔滨演艺影视集团 · 排期公告（凤
+ 凰网刊载）：https://hlj.ifeng.com/c/8y6lPcINyUj
+URL:https://hlj.ifeng.com/c/8y6lPcINyUj
+END:VEVENT
+END:VCALENDAR
