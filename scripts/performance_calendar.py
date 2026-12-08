@@ -24,6 +24,7 @@ from urllib.robotparser import RobotFileParser
 ROOT = Path(__file__).resolve().parent.parent
 AREA = ROOT / 'scores/events'
 ROUTE = '/scores/events/'
+ARCHIVE_ROUTE = ROUTE + 'programmes/'
 TZ = timezone(timedelta(hours=8))
 AGENT = 'GuoyueCalendar'
 UA = AGENT + '/1.0 (+https://taitai2025.github.io/scores/events/; weekly official metadata)'
@@ -538,6 +539,49 @@ def ical(events, as_of, selected=None):
             lines+=['BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+stamp,'DTSTART:'+utc,'SUMMARY:'+ical_escape(item['title']),'LOCATION:'+ical_escape(item['city']+' · '+item['venue']),'DESCRIPTION:'+ical_escape(desc),'URL:'+item['sourceUrl'],'END:VEVENT']
     return '\r\n'.join(fold_ical(x) for x in [*lines,'END:VCALENDAR'])+'\r\n'
 
+def build_programme_archive(api, events, cutoff):
+    def announcement_card(event):
+        def text(value):
+            return escape(str(value), quote=True)
+
+        event_id = text(event['id'])
+        dates = ''.join(
+            f'<li><time datetime="{text(start)}">{text(start[:10])} · {text(start[11:16])}</time></li>'
+            for start in event['starts']
+        )
+        label = '售票方公告' if event.get('sourceChannel') == 'ticketing' else '官方公告'
+        state = '<p class="meta">上次复核发现此条需再次确认，请查看原公告。</p>' if event['reviewState'] == 'needs-review' else ''
+        programme = event.get('programmeHighlights', [])
+        highlights = f'<p>节目选摘 · {text("、".join(programme))}</p>' if programme else ''
+        summary = f'<p>{text(event["summary"])}</p>' if event.get('summary') else ''
+        return (
+            f'<article class="calendar-card calendar-archive-card" id="{event_id}" tabindex="-1" aria-labelledby="{event_id}-title">'
+            f'<div class="calendar-card-body"><h3 id="{event_id}-title"><a href="#{event_id}">{text(event["title"])}</a></h3>'
+            f'<p class="meta">{text(event["city"])} · {text(event["venue"])} · {text(event["kind"])}</p>'
+            f'<p>{text(event["performer"])}</p>{summary}'
+            f'<ul class="calendar-sessions" aria-label="公告中的开演时间">{dates}</ul>{highlights}{state}'
+            f'<p class="meta">{text(event["sourceName"])} · 核验记录 {text(event["verifiedAt"][:10])}</p>'
+            f'<p class="actions"><a class="button" href="{text(event["sourceUrl"])}" target="_blank" rel="noopener noreferrer">查看{label} <span aria-hidden="true">↗</span></a></p>'
+            '</div></article>'
+        )
+
+    upcoming, earlier = [], []
+    for event in sorted(events, key=lambda row: row['starts'][0], reverse=True):
+        entries = upcoming if any(datetime.fromisoformat(start) > cutoff for start in event['starts']) else earlier
+        entries.append(announcement_card(event))
+    intro = api.hero('按公告查节目资料', '国乐演出资料',
+                     '保存全国演出日历收录过的节目、公告时间和出处。节目标题有独立链接，场次过后也可回查来源。',
+                     f'<div class="hero-actions"><a class="button primary" href="{ROUTE}#calendar">返回近期演出</a></div>')
+    current = '<section class="shell"><h2>本次快照的近期公告</h2><div class="calendar-list">' + ''.join(upcoming) + '</div></section>' if upcoming else ''
+    older = '<section class="shell"><h2>较早公告</h2><div class="calendar-list">' + ''.join(earlier) + '</div></section>' if earlier else ''
+    note = ('<div class="calendar-page"><div class="shell"><p class="callout">'
+            '以下为公开公告记录，排序按最近一次站点更新快照。较早公告保留原定时间，实际举行情况以主办方后续消息为准。'
+            '预约与订阅请使用近期日历。</p></div>')
+    api.output(ARCHIVE_ROUTE, '国乐演出资料与官方公告',
+               '查阅全国国乐演出日历收录过的民乐演出、公告时间、演出场馆、节目选摘与原始来源。',
+               intro + note + current + older + '</div>', active=ROUTE, styles=('/scores/events/calendar.css',))
+
+
 def build(api, as_of=None):
     data=read_json(AREA/'data.json');sources=read_json(AREA/'sources.json')['sources'];validate(data,sources)
     # Committed snapshots must rebuild byte-for-byte on a different day. Only a
@@ -554,9 +598,10 @@ def build(api, as_of=None):
     count = sum(len(row['starts']) for row in visible)
     e=lambda x:escape(str(x),quote=True)
     intro=api.hero('去现场听中国声音','全国国乐演出日历','从乐团、场馆、主办方及售票方的公开公告中，精选民族管弦乐、国乐名家与跨界舞台。按城市和日期，安排下一次现场聆听。',
-        '<div class="hero-actions"><a class="button primary" href="#calendar">查演出</a><a class="button" data-national-subscribe href="webcal://taitai2025.github.io/scores/events/calendar.ics">订阅更新</a><a class="button" href="calendar.ics" download>下载全部 iCal</a><a class="button" href="#sources">查看来源与周更</a></div>')
+        f'<div class="hero-actions"><a class="button primary" href="#calendar">查演出</a><a class="button" data-national-subscribe href="webcal://taitai2025.github.io/scores/events/calendar.ics">订阅更新</a><a class="button" href="calendar.ics" download>下载全部 iCal</a><a class="button" href="{ARCHIVE_ROUTE}">查节目资料</a><a class="button" href="#sources">查看来源与周更</a></div>')
     intro+=f'<section class="shell"><div class="calendar-overview"><p><strong>{len(visible)} 台演出 · {count} 场 · {len(cities)} 个城市</strong><br>本次快照收录：{e("、".join(cities) or "等待官方公告")}。这是精选目录，持续补充全国各地场次。</p><p class="meta">最后一次更新尝试：<time datetime="{e(data.get("lastRefreshAttemptAt",""))}">{e(data.get("lastRefreshAttemptAt","")[:10])}</time>。逐条核验日期见卡片；读取失败会保留上次核验日期。</p></div><p class="callout">演出时间均为当地时间（UTC+8）。票价、余票、入场及变更请以官方页面为准；本站只整理观演信息，不代售门票。</p></section>'
     filters='<form hidden id="event-filters" class="calendar-filters" aria-label="筛选演出"><label>关键词<input name="q" type="search" placeholder="演出、曲目、乐团或场馆" maxlength="120"></label><label>城市<select name="city"><option value="">全国 · 全部城市</option>'+''.join(f'<option>{e(c)}</option>' for c in cities)+'</select></label><label>时间<select name="period"><option value="upcoming">即将上演</option><option value="7">未来 7 天</option><option value="30">未来 30 天</option><option value="month">本月</option><option value="next">下月</option><option value="custom">自选日期</option></select></label><label>从<input name="from" type="date"></label><label>至<input name="to" type="date"></label><label>形式<select name="kind"><option value="">全部形式</option>'+''.join(f'<option>{e(k)}</option>' for k in sorted(set(r['kind'] for r in visible)))+'</select></label><label>核验<select name="freshness"><option value="">全部记录</option><option value="fresh">14 天内已核验</option><option value="review">需再次核对</option></select></label><div class="calendar-filter-actions"><button type="reset" class="button">清除筛选</button><button type="button" class="button" id="export-filtered">导出筛选结果 iCal</button></div></form>'
+    source_metadata = {source['id']: source for source in sources}
     cards=[]
     for r in visible:
         starts = r['starts']
@@ -567,7 +612,9 @@ def build(api, as_of=None):
         label = '待再次核对' if stale else current_label
         sessions=''.join(f'<li><time datetime="{e(s)}">{e(s[:10])} · {e(s[11:16])}</time></li>' for s in starts)
         highlights=r.get('programmeHighlights',[])
-        search=' '.join([r['title'],r['city'],r['venue'],r['performer'],r['kind'],*highlights])
+        source_venue = source_metadata[r['sourceId']].get('sourceVenue', '')
+        search = ' '.join(filter(None, [r['title'], r.get('sourceTitle'), r['city'], r['venue'],
+                                       source_venue, r['performer'], r['kind'], *highlights]))
         attrs=f'data-event="{e(r["id"])}" data-city="{e(r["city"])}" data-kind="{e(r["kind"])}" data-verified="{e(r["verifiedAt"][:10])}" data-review="{e(r["reviewState"])}" data-source-channel="{e(source_channel)}" data-starts="{e(json.dumps(starts))}" data-search="{e(search)}"'
         stamp=f'<div class="calendar-date"><span>{e(first[5:7])}月</span><strong>{e(first[8:10])}</strong><small>{e(r["city"])}</small></div>'
         details=f'<p class="meta">{e(r["venue"])}</p>'+(f'<p>{e(r["performer"])}</p>' if r['performer'] else '')+(f'<p>{e(r["summary"])}</p>' if r.get('summary') else '')
@@ -579,7 +626,7 @@ def build(api, as_of=None):
         if not stale:
             export_link = f'<a class="button" href="ics/{e(r["id"])}.ics" data-calendar-download download>下载本节目全部场次</a>' + review_note
         details_label = '查看售票方公告' if source_channel == 'ticketing' else '查看官方详情'
-        cards.append(f'<article class="calendar-card" {attrs}>{stamp}<div class="calendar-card-body"><div class="tags"><span class="pill">{e(r["kind"])}</span><span class="pill calendar-check">{label}</span></div><h2><a href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{e(r["title"])}</a></h2>{details}{schedule}<p class="meta">{e(r["sourceName"])} · 核验 {e(r["verifiedAt"][:10])}</p><div class="actions"><a class="button" href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{details_label} <span aria-hidden="true">↗</span></a>{export_link}</div></div></article>')
+        cards.append(f'<article class="calendar-card" {attrs}>{stamp}<div class="calendar-card-body"><div class="tags"><span class="pill">{e(r["kind"])}</span><span class="pill calendar-check">{label}</span></div><h2><a href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{e(r["title"])}</a></h2>{details}{schedule}<p class="meta">{e(r["sourceName"])} · 核验 {e(r["verifiedAt"][:10])}</p><div class="actions"><a class="button" href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{details_label} <span aria-hidden="true">↗</span></a><a class="button" data-programme-link href="{ARCHIVE_ROUTE}#{e(r["id"])}">节目资料</a>{export_link}</div></div></article>')
     body=intro+f'<section class="shell" id="calendar"><h2 class="calendar-heading">近期现场</h2>{filters}<p id="event-status" role="status" aria-live="polite">共 {len(visible)} 台演出，{count} 场。</p><div id="event-list" class="calendar-list">'+''.join(cards)+'</div><p id="event-empty" class="callout" hidden>这个范围暂未收录场次。试试其他日期，或推荐一条官方演出线索。</p><noscript><p class="callout">当前展示已生成页面中的场次。启用 JavaScript 可按城市、日期筛选并自动隐藏过期日期；也可直接查看各卡片的原始公告。</p></noscript></section>'
     rows=[]
     attempts={r['id']:r for r in data.get('sources',[])}
@@ -605,7 +652,8 @@ def build(api, as_of=None):
         (AREA/'ics'/f'{r["id"]}.ics').write_bytes(ical([r],snapshot).encode('utf-8'))
     # Safe JSON is a public metadata download and supports client-side export.
     write_json(AREA/'calendar.json',{'schemaVersion':1,'asOf':as_of,'lastRefreshAttemptAt':data.get('lastRefreshAttemptAt'),'events':visible})
-    return [ROUTE]
+    build_programme_archive(api, data['events'], cutoff)
+    return [ROUTE, ARCHIVE_ROUTE]
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

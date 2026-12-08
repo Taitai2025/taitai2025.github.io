@@ -7,6 +7,8 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const html=readFileSync(path.join(root,'scores/events/index.html'),'utf8');
 const code=readFileSync(path.join(root,'scores/events/calendar.js'),'utf8');
 const published=JSON.parse(readFileSync(path.join(root,'scores/events/calendar.json'),'utf8'));
+const archive = readFileSync(path.join(root,'scores/events/programmes/index.html'),'utf8');
+const archiveData = JSON.parse(readFileSync(path.join(root,'scores/events/data.json'),'utf8'));
 const errors=[];const vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e.message));
 const dom=new JSDOM(html,{url:'https://taitai2025.github.io/scores/events/',runScripts:'outside-only',virtualConsole:vc});
 const w=dom.window, RealDate=Date;
@@ -14,6 +16,19 @@ const w=dom.window, RealDate=Date;
 // First check that the published page and download metadata describe the same
 // snapshot. Exercise clock boundaries against fixed programmes, since a weekly
 // refresh will advance verification dates and remove completed programmes.
+const archiveDom = new JSDOM(archive);
+const archiveDocument = archiveDom.window.document;
+assert.equal(archiveDocument.querySelector('link[rel="canonical"]').href,
+  'https://taitai2025.github.io/scores/events/programmes/');
+assert.equal(archiveDocument.querySelectorAll('.calendar-archive-card[id]').length, archiveData.events.length);
+for (const event of archiveData.events) {
+  const card = archiveDocument.getElementById(event.id);
+  assert.ok(card, event.title);
+  assert.equal(card.querySelector('h3').textContent, event.title);
+  assert.equal(card.querySelector('.actions a').href, event.sourceUrl);
+  assert.deepEqual([...card.querySelectorAll('time')].map(time => time.dateTime), event.starts);
+}
+archiveDom.window.close();
 const publishedCards = [...w.document.querySelectorAll('[data-event]')];
 assert.deepEqual(publishedCards.map(card => card.dataset.event), published.events.map(event => event.id));
 for (const [index, card] of publishedCards.entries()) {
@@ -21,6 +36,9 @@ for (const [index, card] of publishedCards.entries()) {
   assert.deepEqual(JSON.parse(card.dataset.starts), event.starts);
   assert.equal(card.dataset.verified, event.verifiedAt.slice(0, 10));
   assert.equal(card.dataset.review, event.reviewState);
+  if (event.sourceTitle) assert.ok(card.dataset.search.includes(event.sourceTitle), event.title);
+  assert.equal(card.querySelector('[data-programme-link]').getAttribute('href'),
+    '/scores/events/programmes/#' + event.id);
   assert.equal(card.dataset.sourceChannel, event.sourceChannel ?? 'organizer');
 }
 
@@ -45,7 +63,7 @@ w.document.querySelector('#event-list').innerHTML = data.events.map(event => {
   return '<article data-starts=\'' + JSON.stringify(event.starts) + '\' data-event="' + event.id
     + '" data-city="' + event.city + '" data-source-channel="' + event.sourceChannel
     + '" data-verified="' + event.verifiedAt.slice(0, 10) + '" data-review="' + event.reviewState
-    + '" data-kind="' + event.kind + '" data-search="' + event.title + ' ' + event.performer
+    + '" data-kind="' + event.kind + '" data-search="' + event.title + ' ' + event.performer + ' ' + event.city
     + '"><div class="calendar-date"><span></span><strong></strong></div><span class="calendar-check"></span>'
     + '<h2>' + event.title + '</h2><p>' + event.performer + '</p><ul class="calendar-sessions">'
     + sessions + '</ul><a href="ics/' + event.id + '.ics" data-calendar-download download>下载本节目全部场次</a>'
@@ -71,6 +89,8 @@ assert.equal(form.hidden,false);
 assert.equal(visible().length,data.events.length);
 change('city','北京');assert(visible().length>0);assert(visible().every(x=>x.dataset.city==='北京'));
 change('q','长乐未央');assert.equal(visible().length,1);assert(visible()[0].textContent.includes('中央民族乐团'));
+change('q','北京　《长乐未央》');assert.deepEqual(visible().map(card=>card.dataset.event),['fixture-central']);
+change('q','长乐未央 北京');assert.deepEqual(visible().map(card=>card.dataset.event),['fixture-central']);
 change('q','definitely-no-concert');assert.equal(visible().length,0);assert.equal(w.document.querySelector('#event-empty').hidden,false);
 change('q','');change('city','');change('period','custom');change('from','2026-12-18');change('to','2026-12-18');
 assert(visible().every(x=>JSON.parse(x.dataset.starts).some(s=>s.startsWith('2026-12-18'))));
