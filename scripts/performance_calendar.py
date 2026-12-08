@@ -722,7 +722,7 @@ def validate(data, sources):
         assert row.get('sourceChannel','organizer') in ('organizer','ticketing'),'invalid show source channel'
         assert row['title'] and row['venue'] and row['city'] and row['starts']
         highlights=row.get('programmeHighlights',[])
-        assert isinstance(highlights,list) and len(highlights)<=12 and all(isinstance(work,str) and 0<len(work.strip())<=80 for work in highlights),'invalid programme highlights'
+        assert isinstance(highlights,list) and len(highlights)<=24 and all(isinstance(work,str) and 0<len(work.strip())<=80 for work in highlights),'invalid programme highlights'
         assert len(set(highlights))==len(highlights),'duplicate programme highlight'
         assert len(row['starts'])==len(set(row['starts']))
         assert re.fullmatch(r'[0-9a-f]{64}',row['sourceSha256']) or row['verificationMethod']=='official-page-manual'

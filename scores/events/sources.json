@@ -495,6 +495,18 @@
       "mode": "recheck",
       "adapter": "taoyuan-known",
       "approvedProgrammeSha256": "551fc771e858cd5df4c96af7c5c0fac7e32bb7c6a43843125d91fcf0530445b6"
+    },
+    {
+      "id": "beilun-folk-songs-2026",
+      "name": "秀动 · 北仑文化中心大剧院具体场次公告",
+      "url": "https://www.showstart.com/event/313769",
+      "mode": "manual"
+    },
+    {
+      "id": "yuyao-folk-songs-2026",
+      "name": "票牛 · 余姚大剧院具体场次公告",
+      "url": "https://www.piaoniu.com/activity/788429",
+      "mode": "manual"
     }
   ]
 }
