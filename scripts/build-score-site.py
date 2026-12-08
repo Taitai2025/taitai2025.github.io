@@ -262,11 +262,16 @@ def voice_section(w, variants, search_aliases=None):
     if not grouped:
         return ''
     lines=[]
+    example=''
     for entry in w['roster']:
         label=entry['label']
         files=grouped.pop(label,[])
         if not files:
             continue
+        if not example or label == '高音笙':
+            example_format = next((name for name in ('首调', '固定调', '五线谱')
+                                   if any(name in item['filename'] for item in files)), '')
+            example = ' '.join(filter(None, (label, example_format)))
         lookup=' '.join([label,*instrument_terms(entry['instruments'], search_aliases)])
         optional=' · 可选' if entry['kind']=='optional' else ' · 备用' if entry['kind']=='reserve' else ' · 原合谱参考' if entry['kind']=='reference' else ''
         items=''.join(
@@ -276,7 +281,11 @@ def voice_section(w, variants, search_aliases=None):
         )
         lines.append(f'<details class="voice-list"{filter_attr(lookup)}><summary>{escape(label)} <small><span data-voice-count>{len(files)}</span> 份{optional}</small></summary><ul>{items}</ul></details>')
     assert not grouped, f'Rebuild scores/tools/rosters.json for {w["slug"]}'
-    search='<form hidden class="tools" data-filters><label class="field">筛选文件<input type="search" maxlength="180" placeholder="如高音笙 首调，多个关键词用空格分开"></label><p class="filtered-count" data-filter-status role="status"></p></form>'
+    example = escape(example, quote=True)
+    search=f'<form hidden class="tools" data-filters><label class="field">筛选文件<input type="search" maxlength="180" placeholder="如 {example}"></label><p class="filtered-count" data-filter-status role="status"></p></form>'
+    availability = ('<div class="actions" data-part-link-state hidden>'
+                    '<span class="meta" data-part-link-message role="status"></span>'
+                    '<button class="button" type="button" data-part-link-retry hidden>重试分谱链接</button></div>')
     links=anchor('/scores/instruments/','全库乐器索引')+' · '+anchor(get_details(w)+'#files','下载本曲全集')
     release_tags=escape(' '.join(dict.fromkeys(urlparse(p['url']).path.split('/')[-2] for p in w['parts'])),quote=True)
     preview='''<template data-part-pdf-preview>
@@ -287,7 +296,7 @@ def voice_section(w, variants, search_aliases=None):
 <iframe title="分谱 PDF 预览" hidden></iframe>
 </dialog>
 </template>'''
-    return f'<section class="shell" id="voices" data-part-work="{escape(w["slug"],quote=True)}" data-part-tags="{release_tags}"><h2>分谱文件索引</h2><p class="meta">展开声部可核对文件名和实际页数。已发布单件链接的分谱可直接打开 PDF。兼奏、备用和不同谱式分别显示，PDF 使用该版本原有口令。</p>{search}<div class="voice-index">{"".join(lines)}</div><p hidden data-filter-empty class="callout">没有匹配文件。试试乐器原名、简谱版本或乐章。</p><p class="actions">{links}</p>{preview}</section>'
+    return f'<section class="shell" id="voices" data-part-work="{escape(w["slug"],quote=True)}" data-part-tags="{release_tags}"><h2>分谱文件索引</h2><p class="meta">展开声部可核对文件名和实际页数。已发布单件链接的分谱可直接打开 PDF。兼奏、备用和不同谱式分别显示，PDF 使用该版本原有口令。</p>{search}{availability}<div class="voice-index">{"".join(lines)}</div><p hidden data-filter-empty class="callout">没有匹配文件。试试乐器原名、简谱版本或乐章。</p><p class="actions">{links}</p>{preview}</section>'
 
 def instruments_page(works, families, search_aliases, licensed=()):
     library={}
