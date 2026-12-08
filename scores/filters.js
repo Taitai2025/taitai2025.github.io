@@ -6,7 +6,7 @@ if (filters) {
   const groups = [...document.querySelectorAll('[data-filter-group]')];
   const status = document.querySelector('[data-filter-status]');
   const empty = document.querySelector('[data-filter-empty]');
-  const normalize = (value) => value.normalize('NFKC').toLocaleLowerCase().replace(/[《》·•・]/g, '');
+  const normalize = (value) => value.normalize('NFKC').toLocaleLowerCase().replace(/[《》「」『』“”‘’"'·•・]/g, '');
   const romanNumbers = new Map([
     ['i', '1'], ['ii', '2'], ['iii', '3'], ['iv', '4'], ['v', '5'], ['vi', '6'],
     ['vii', '7'], ['viii', '8'], ['ix', '9'], ['x', '10'], ['xi', '11'], ['xii', '12'],
@@ -15,6 +15,26 @@ if (filters) {
     /(\p{Script=Han})\s*(i{1,3}|iv|vi{0,3}|ix|xi{0,2}|[1-9]\d*)(?![a-z\d])/gu,
     (_, name, number) => `${name}‖${romanNumbers.get(number) ?? number}‖`,
   );
+  const voiceNumber = '(?:[1-9][0-9]{0,2}|xii|xi|ix|viii|vii|vi|iv|iii|ii|x|v|i)';
+  const combinedVoice = new RegExp(String.raw`^(.+?\p{Script=Han})[\s_]*(${voiceNumber}(?:\s*[-–—/,、]\s*${voiceNumber})+)(?=$|[\s_(])`, 'u');
+  // Expand explicit or short-range combined labels without guessing from filenames.
+  const combinedVoiceAliases = (label) => {
+    const match = normalize(label).match(combinedVoice);
+    if (!match) return [];
+    const pieces = match[2].split(/\s*([-–—/,、])\s*/u);
+    const readNumber = (value) => Number(romanNumbers.get(value) ?? value);
+    const numbers = new Set([readNumber(pieces[0])]);
+    for (let index = 1; index < pieces.length; index += 2) {
+      const previous = readNumber(pieces[index - 1]);
+      const next = readNumber(pieces[index + 1]);
+      numbers.add(next);
+      // Bound ranges so malformed metadata cannot expand an arbitrary sequence.
+      if (/[-–—]/u.test(pieces[index]) && next > previous && next - previous <= 12) {
+        for (let value = previous + 1; value < next; value += 1) numbers.add(value);
+      }
+    }
+    return [...numbers].map((number) => canonicalVoice(`${match[1]}${number}`));
+  };
   const melodyTerms = new Map([
     ['主旋律备用', 'reserve'], ['带主旋律提示', 'with'], ['带主旋律', 'with'],
     ['不带主旋律提示', 'without'], ['不带主旋律', 'without'],
@@ -36,17 +56,21 @@ if (filters) {
     const value = params.get(selector.name);
     if (value && [...selector.options].some((option) => option.value === value)) selector.value = value;
   }
-  const entries = items.map((node) => ({
-    node,
-    searchable: normalize(node.dataset.search),
-    title: normalize(node.dataset.workTitle || '').split(/[（(｜|]/u)[0],
-    formats: new Set(normalize(node.dataset.formats || '').split('|').filter(Boolean)),
-    voice: canonicalVoice(node.dataset.search),
-    files: [...node.querySelectorAll('[data-filename]')].map((file) => ({
-      node: file, name: canonicalVoice(file.dataset.filename), melody: file.dataset.melody,
-    })),
-    fileCount: node.querySelector('[data-voice-count]'),
-  }));
+  const entries = items.map((node) => {
+    const fileCount = node.querySelector('[data-voice-count]');
+    const label = fileCount ? node.querySelector('summary')?.firstChild?.textContent.trim() || '' : '';
+    return {
+      node,
+      searchable: normalize(node.dataset.search),
+      title: normalize(node.dataset.workTitle || '').split(/[（(｜|]/u)[0],
+      formats: new Set(normalize(node.dataset.formats || '').split('|').filter(Boolean)),
+      voice: [canonicalVoice(node.dataset.search), ...combinedVoiceAliases(label)].join(' '),
+      files: [...node.querySelectorAll('[data-filename]')].map((file) => ({
+        node: file, name: canonicalVoice(file.dataset.filename), melody: file.dataset.melody,
+      })),
+      fileCount,
+    };
+  });
   const fileMode = Boolean(entries[0]?.fileCount);
   const formats = [...new Set([
     ...formatAliases.keys(), ...entries.flatMap((entry) => [...entry.formats]),
