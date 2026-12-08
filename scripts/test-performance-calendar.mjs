@@ -103,7 +103,11 @@ w.Date=class extends RealDate {
   static now() { return RealDate.parse(wallTime); }
 };
 w.TextEncoder=TextEncoder;
-w.fetch=async()=>({ok:true,json:async()=>data});
+let metadataAttempts = 0;
+w.fetch = async () => {
+  metadataAttempts += 1;
+  return metadataAttempts === 1 ? {ok: false} : {ok: true, json: async () => data};
+};
 let blob=null;w.URL.createObjectURL=b=>{blob=b;return 'blob:test'};w.URL.revokeObjectURL=()=>{};w.HTMLAnchorElement.prototype.click=function(){};
 const subscriptionAddress = w.document.querySelector('#calendar-subscription-address');
 const subscriptionCopy = w.document.querySelector('#calendar-subscription-copy');
@@ -121,6 +125,21 @@ Object.defineProperty(w.navigator, 'clipboard', {value: {
   },
 }});
 w.eval(code);await new Promise(r=>setImmediate(r));
+const retry = w.document.querySelector('#calendar-export-retry');
+const retryFeedback = w.document.querySelector('#calendar-export-feedback');
+const filteredDownload = w.document.querySelector('#export-filtered');
+assert.equal(metadataAttempts, 1);
+assert.equal(retry.hidden, false);
+assert.equal(retryFeedback.hidden, false);
+assert.equal(filteredDownload.disabled, true);
+retry.focus();
+retry.click();
+await new Promise(r=>setImmediate(r));
+assert.equal(metadataAttempts, 2);
+assert.equal(retry.hidden, true);
+assert.equal(retryFeedback.hidden, true);
+assert.equal(filteredDownload.disabled, false);
+assert.equal(w.document.activeElement, filteredDownload);
 assert.equal(subscriptionCopy.hidden, false);
 subscriptionCopy.click();
 await new Promise(r=>setImmediate(r));

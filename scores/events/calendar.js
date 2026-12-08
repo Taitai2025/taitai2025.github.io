@@ -26,6 +26,8 @@
   const status = document.querySelector('#event-status');
   const empty = document.querySelector('#event-empty');
   const exportButton = document.querySelector('#export-filtered');
+  const exportRetry = document.querySelector('#calendar-export-retry');
+  const exportFeedback = document.querySelector('#calendar-export-feedback');
   const calendarDay = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' });
   const iso = date => date.toISOString().slice(0, 10);
   const add = (d, days) => { const x = new Date(`${d}T00:00:00Z`); x.setUTCDate(x.getUTCDate() + days); return iso(x); };
@@ -212,5 +214,40 @@
   form.addEventListener('submit', event => event.preventDefault());
   exportButton.addEventListener('click', exportIcs);
   apply();
-  fetch('/scores/events/calendar.json', { credentials: 'omit', cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('metadata unavailable'); return r.json(); }).then(data => { eventsById = new Map(data.events.map(event => [event.id, event])); apply(); }).catch(() => { exportButton.disabled = true; exportButton.title = '筛选导出暂不可用，可查看节目卡片上的日历快照。'; });
+  let loadingExport = false;
+  async function loadExportData() {
+    if (loadingExport) return;
+    loadingExport = true;
+    const retryHadFocus = document.activeElement === exportRetry;
+    exportRetry.disabled = true;
+    if (!exportRetry.hidden) exportFeedback.textContent = '正在重新读取日历数据。';
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12000);
+    try {
+      const response = await fetch('/scores/events/calendar.json', {credentials: 'omit', cache: 'no-cache', signal: controller.signal});
+      if (!response.ok) throw new Error('metadata unavailable');
+      const data = await response.json();
+      eventsById = new Map(data.events.map(event => [event.id, event]));
+      apply();
+      exportRetry.hidden = true;
+      exportFeedback.hidden = true;
+    } catch {
+      eventsById = null;
+      exportButton.disabled = true;
+      exportRetry.hidden = false;
+      exportFeedback.hidden = false;
+      exportFeedback.textContent = '暂时无法读取筛选及单场导出所需的数据。可重试，或使用节目卡片上的日历下载。';
+    } finally {
+      clearTimeout(timeout);
+      loadingExport = false;
+      exportRetry.disabled = false;
+      if (retryHadFocus) {
+        if (!exportRetry.hidden) exportRetry.focus();
+        else if (!exportButton.disabled) exportButton.focus();
+        else form.elements.q.focus();
+      }
+    }
+  }
+  exportRetry.addEventListener('click', loadExportData);
+  loadExportData();
 })();
