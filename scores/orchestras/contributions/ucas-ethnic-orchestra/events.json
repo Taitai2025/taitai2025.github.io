@@ -263,6 +263,11 @@
         {
           "label": "校团委转载乐团演出回顾",
           "url": "https://youth.ucas.ac.cn/index.php/en/banner/3919-20250702-2"
+        },
+        {
+          "label": "中国科学院大学：韶华绘梦专场原始海报",
+          "url": "https://www.ucas.ac.cn/xyhd/c4964188ba464af5bfe02c477f7d958b.htm",
+          "publishedOn": "2025-06-10"
         }
       ],
       "mediaIds": []
@@ -634,6 +639,22 @@
         },
         {
           "title": "龙猫"
+        },
+        {
+          "title": "冰与火之歌",
+          "note": "《权力的游戏》主题曲，报道记载改编为四重奏协奏曲"
+        },
+        {
+          "title": "森林狂想曲",
+          "note": "中场兴趣班节目"
+        },
+        {
+          "title": "北京一夜",
+          "note": "中场兴趣班节目"
+        },
+        {
+          "title": "大鱼",
+          "note": "中场兴趣班节目"
         }
       ],
       "sourceLinks": [
@@ -643,7 +664,8 @@
           "publishedOn": "2018-06-28"
         }
       ],
-      "mediaIds": []
+      "mediaIds": [],
+      "sourceNote": "节选包含报道明确提到的演出与中场节目，按资料整理。"
     },
     {
       "id": "ucas-ethnic-orchestra-2017-zhongxia-qing",
@@ -848,6 +870,22 @@
         },
         {
           "title": "临安遗恨"
+        },
+        {
+          "title": "女儿情",
+          "note": "笛子班汇报演出"
+        },
+        {
+          "title": "欢乐颂",
+          "note": "小提琴班汇报演出"
+        },
+        {
+          "title": "小小竹排",
+          "note": "古筝班汇报演出"
+        },
+        {
+          "title": "雨碎江南",
+          "note": "箫班汇报演出"
         }
       ],
       "sourceLinks": [
@@ -858,7 +896,63 @@
         }
       ],
       "mediaIds": [],
-      "utcOffset": "+08:00"
+      "utcOffset": "+08:00",
+      "sourceNote": "节选同时参考学校报道的正文及图注，包含兴趣班节目。"
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2010-iwsmt-concert",
+      "title": "中国科学院研究生院民族管弦乐队民族音乐演奏会",
+      "date": "2010-10-20",
+      "dateLabel": "2010年10月20日晚",
+      "time": null,
+      "city": "北京",
+      "venue": "翠明庄宾馆会议厅",
+      "status": "completed",
+      "description": "乐队应国际研讨会承办方邀请，以合奏、器乐组合与独奏呈现一整场民族音乐会。邓广惠改编配器并指挥《红楼梦组曲》，演出以《喜洋洋》结束，随后加演《友谊地久天长》。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "苏堤漫步",
+          "note": "开场"
+        },
+        {
+          "title": "彩云追月",
+          "note": "合奏"
+        },
+        {
+          "title": "红楼梦组曲",
+          "note": "邓广惠改编配器并指挥；报道提及三个乐章，但未列乐章名"
+        },
+        {
+          "title": "火把节之夜",
+          "note": "中阮独奏"
+        },
+        {
+          "title": "彝族舞曲",
+          "note": "古筝与琵琶合奏"
+        },
+        {
+          "title": "喜洋洋",
+          "note": "结束曲"
+        },
+        {
+          "title": "友谊地久天长",
+          "note": "即兴加演"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "校团委：民族音乐演奏会回顾",
+          "url": "https://youth.ucas.edu.cn/index.php/zh-cn/stsk/stkx/1643-"
+        },
+        {
+          "label": "中科院高能所：研讨会在京举行",
+          "url": "https://ihep.cas.cn/xwdt2022/gnxw/hotnews/2010/202105/t20210518_6019413.html",
+          "publishedOn": "2010-11-08"
+        }
+      ],
+      "sourceNote": "演出日期、场地及曲目据校团委回顾。高能所报道另确认研讨会于2010年10月18日至22日在北京举行。曲目按报道叙述整理，含返场；报道有未逐一列出的器乐组合节目，故不标为完整节目单。不将本场计入“仲夏清韵”的届数。",
+      "mediaIds": []
     }
   ]
 }

@@ -306,6 +306,126 @@
       "mediaIds": []
     },
     {
+      "time": null,
+      "city": "武汉",
+      "status": "completed",
+      "programmeStatus": "selection",
+      "programmeIsSinglePerformance": true,
+      "mediaIds": [],
+      "id": "hzau-xinxian-orchestra-2021-egypt-exchange",
+      "title": "与埃及本哈大学生乐团民族音乐交流会",
+      "date": "2021-04-08",
+      "dateLabel": "2021年4月8日晚",
+      "venue": "华中农业大学学生综合服务大楼218",
+      "description": "华中农业大学民乐团与埃及本哈大学生乐团通过网络直播交流。报道明确记载本校民乐团的器乐独奏展示与合奏，以下仅整理华中农大一方的有名曲目，不含埃及乐团节目。",
+      "programme": [
+        {
+          "title": "新番羽调绿腰",
+          "note": "琵琶；曲名逐字保留官方报道写法，尚未取得原节目单进一步校核。"
+        },
+        {
+          "title": "赛马",
+          "note": "二胡。"
+        },
+        {
+          "title": "三五七",
+          "note": "竹笛。"
+        },
+        {
+          "title": "Desposito",
+          "note": "竹笛演奏；英文标题按官方报道原文保留，尚未据原节目单校核。"
+        },
+        {
+          "title": "凯旋进行曲",
+          "note": "歌剧《阿依达》片段，竹笛演奏；不计为完整歌剧演出。"
+        },
+        {
+          "title": "临安遗恨",
+          "note": "古筝。"
+        },
+        {
+          "title": "彝族舞曲",
+          "note": "古筝。"
+        },
+        {
+          "title": "喜洋洋",
+          "note": "合奏。"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "我校与埃及本哈大学生乐团联合举办民族音乐交流会",
+          "url": "https://news.hzau.edu.cn/info/1013/8506.htm",
+          "publishedOn": "2021-04-09"
+        }
+      ],
+      "sourceNote": "按学校南湖新闻网演出报道摘录，为多曲目文化交流演出；8条为本校一方的有名称节目或片段，不等于完整原始节目单。报道记载活动于4月8日晚举行，未写准确开始时间。"
+    },
+    {
+      "time": null,
+      "city": "武汉",
+      "status": "completed",
+      "programmeStatus": "selection",
+      "programmeIsSinglePerformance": true,
+      "mediaIds": [],
+      "id": "hzau-xinxian-orchestra-2021-pakistan-exchange",
+      "title": "与巴基斯坦学生线上艺术交流演出",
+      "date": "2021-03-05",
+      "dateLabel": "2021年3月5日晚",
+      "venue": "华中农业大学综合楼218会议室",
+      "description": "学校民乐团面向巴基斯坦高中生和大学生开展线上艺术交流与志愿服务，线上线下约30名音乐爱好者参加。节目包含乐器介绍、独奏和曲目片段；以下只列官方报道明确命名的本团器乐节目。",
+      "programme": [
+        {
+          "title": "十面埋伏",
+          "note": "琵琶。"
+        },
+        {
+          "title": "春雨",
+          "note": "琵琶。"
+        },
+        {
+          "title": "流浪者之歌",
+          "note": "二胡。"
+        },
+        {
+          "title": "大鱼",
+          "note": "二胡。"
+        },
+        {
+          "title": "兰花花",
+          "note": "二胡。"
+        },
+        {
+          "title": "三五七",
+          "note": "竹笛片段；报道说竹笛展示共五首片段，仅命名其中三首。"
+        },
+        {
+          "title": "牧民新歌",
+          "note": "竹笛片段。"
+        },
+        {
+          "title": "amazing grace",
+          "note": "竹笛片段；英文大小写按报道保留。"
+        },
+        {
+          "title": "流",
+          "note": "中阮。"
+        },
+        {
+          "title": "西部畅想曲",
+          "note": "古筝；按报道用名保留。"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "品传统乐器之雅，谱艺术交流之歌——我校与巴基斯坦学生线上艺术交流活动举行",
+          "url": "https://tw.hzau.edu.cn/info/1081/16431.htm",
+          "publishedOn": "2021-03-08"
+        }
+      ],
+      "sourceNote": "按学校团委报道整理，为民乐团多曲目交流演出，非独立音乐厅专场。10条包含明确标注的曲目片段；报道未写名的两首竹笛片段、巴基斯坦乐器Rubab节目及声乐合作不补造标题、不计入本团曲目。"
+    },
+    {
       "id": "hzau-xinxian-orchestra-2017-shanshui",
       "title": "“山水有馀音”心弦民乐团专场音乐会",
       "date": "2017-05-06",

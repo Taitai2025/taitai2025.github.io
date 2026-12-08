@@ -43,6 +43,47 @@ URL:https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
  hzau-xinxian-orchestra-2017-shanshui
 END:VEVENT
 BEGIN:VEVENT
+UID:hzau-xinxian-orchestra-2021-pakistan-exchange@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20210305
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:与巴基斯坦学生线上艺术交流演出
+LOCATION:武汉 · 华中农业大学综合楼218会议室
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：十面埋伏、春雨、流浪者之歌、大鱼、兰花花、
+ 三五七、牧民新歌、amazing grace、流、西部畅想曲\n乐团
+ ：华中农业大学心弦民乐团\n公开来源：https://tw.hzau.edu.c
+ n/info/1081/16431.htm\n按学校团委报道整理，为民乐团多曲目
+ 交流演出，非独立音乐厅专场。10条包含明确标注的曲目
+ 片段；报道未写名的两首竹笛片段、巴基斯坦乐器Rubab节
+ 目及声乐合作不补造标题、不计入本团曲目。\n乐团档案
+ ：https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
+ hzau-xinxian-orchestra-2021-pakistan-exchange
+URL:https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
+ hzau-xinxian-orchestra-2021-pakistan-exchange
+END:VEVENT
+BEGIN:VEVENT
+UID:hzau-xinxian-orchestra-2021-egypt-exchange@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20210408
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:与埃及本哈大学生乐团民族音乐交流会
+LOCATION:武汉 · 华中农业大学学生综合服务大楼218
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：新番羽调绿腰、赛马、三五七、Desposito、凯旋进
+ 行曲、临安遗恨、彝族舞曲、喜洋洋\n乐团：华中农业大
+ 学心弦民乐团\n公开来源：https://news.hzau.edu.cn/info/1013/8506
+ .htm\n按学校南湖新闻网演出报道摘录，为多曲目文化交
+ 流演出；8条为本校一方的有名称节目或片段，不等于完
+ 整原始节目单。报道记载活动于4月8日晚举行，未写准确
+ 开始时间。\n乐团档案：https://taitai2025.github.io/scores/orches
+ tras/hzau-xinxian-orchestra/#hzau-xinxian-orchestra-2021-egypt-exchange
+URL:https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
+ hzau-xinxian-orchestra-2021-egypt-exchange
+END:VEVENT
+BEGIN:VEVENT
 UID:hzau-xinxian-orchestra-2022-shishanzhimeng@taitai2025.github.io
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20220618
