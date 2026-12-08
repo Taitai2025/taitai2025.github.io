@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-08T22:57:14+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T23:36:19+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -561,6 +561,45 @@
       "reviewState": "source-verified"
     },
     {
+      "sourceId": "beilun-folk-songs-2026",
+      "sourceName": "秀动 · 北仑文化中心大剧院具体场次公告",
+      "sourceUrl": "https://www.showstart.com/event/313769",
+      "title": "中央民族乐团《跟着民歌去旅行》民族器乐音乐会 · 北仑场",
+      "sourceTitle": "中央民族乐团《跟着民歌去旅行》",
+      "city": "宁波",
+      "venue": "北仑文化中心大剧院·小剧场",
+      "starts": [
+        "2026-12-18T19:30+08:00"
+      ],
+      "performer": "中央民族乐团",
+      "kind": "民族室内乐",
+      "summary": "民族器乐专场。售票公告所附节目单列出 13 首曲目。",
+      "programmeHighlights": [
+        "十面埋伏",
+        "牧歌",
+        "山村小景",
+        "扬鞭催马运粮忙",
+        "玫瑰印象",
+        "青春舞曲",
+        "美丽的摩洛哥",
+        "乐上行",
+        "姑苏行",
+        "洪湖主题随想曲",
+        "永恒的胜利",
+        "铁匠波尔卡",
+        "朱砂痣"
+      ],
+      "evidence": "秀动具体原页正文明确2026年12月18日周五19:30、北仑文化中心大剧院小剧场；原页长图提供13首节目单。",
+      "sourceChannel": "ticketing",
+      "verificationMethod": "ticketing-page-and-linked-image-manual",
+      "reviewState": "source-verified",
+      "verifiedAt": "2026-12-08T23:28:32+08:00",
+      "firstVerifiedAt": "2026-12-08T23:28:32+08:00",
+      "lastAttemptAt": "2026-12-08T23:28:32+08:00",
+      "sourceSha256": "8602c143794b742f43e935ae0285045d33b19594ee44ddad530976a9eb27c0e5",
+      "id": "event-729e4700e87e8b"
+    },
+    {
       "title": "HKCO4U — 薪火相傳",
       "sourceTitle": "HKCO4U — 薪火相傳",
       "venue": "香港文化中心劇場",
@@ -890,6 +929,43 @@
       "verificationMethod": "official-page-parser",
       "sourceSha256": "4609d505b858e90a185c5ffc81b7ed1e2631f93ede780e996d96fe86a917480e",
       "reviewState": "source-verified"
+    },
+    {
+      "sourceId": "yuyao-folk-songs-2026",
+      "sourceName": "票牛 · 余姚大剧院具体场次公告",
+      "sourceUrl": "https://www.piaoniu.com/activity/788429",
+      "title": "中央民族乐团《跟着民歌去旅行》民族器乐音乐会 · 余姚场",
+      "sourceTitle": "[宁波]中央民族乐团《跟着民歌去旅行》民族器乐音乐会",
+      "city": "宁波",
+      "venue": "余姚大剧院",
+      "starts": [
+        "2026-12-26T19:30+08:00"
+      ],
+      "performer": "中央民族乐团",
+      "kind": "民族室内乐",
+      "summary": "民族器乐专场。导赏图提到全场 13 首，列出的 11 首为节目选摘，演出顺序以现场为准。",
+      "programmeHighlights": [
+        "牧歌",
+        "玫瑰印象",
+        "姑苏行",
+        "洪湖主题随想曲",
+        "十面埋伏",
+        "扬鞭催马运粮忙",
+        "美丽的摩洛哥",
+        "铁匠波尔卡",
+        "永恒的胜利",
+        "乐上行",
+        "朱砂痣"
+      ],
+      "evidence": "票牛具体场次正文及原附余姚剧院标识海报均明确2026年12月26日19:30；节目图称13首并逐名列出11首节选。",
+      "sourceChannel": "ticketing",
+      "verificationMethod": "ticketing-page-and-linked-image-manual",
+      "reviewState": "source-verified",
+      "verifiedAt": "2026-12-08T23:28:32+08:00",
+      "firstVerifiedAt": "2026-12-08T23:28:32+08:00",
+      "lastAttemptAt": "2026-12-08T23:28:32+08:00",
+      "sourceSha256": "06ed0aa582d1650dfe297fb7508274a977124d5c300920ad223449896b45ffbc",
+      "id": "event-5116ba198b6bb5"
     },
     {
       "title": "乐脉光流",
@@ -2274,6 +2350,22 @@
       "errors": [],
       "state": "ok",
       "pastArchived": 0
+    },
+    {
+      "id": "beilun-folk-songs-2026",
+      "checkedAt": "2026-12-08T23:28:32+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "yuyao-folk-songs-2026",
+      "checkedAt": "2026-12-08T23:28:32+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
     }
   ]
 }

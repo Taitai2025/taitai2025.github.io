@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-5116ba198b6bb5-202612261930@taitai2025.github.io
+DTSTAMP:20261208T152832Z
+DTSTART:20261226T113000Z
+SUMMARY:中央民族乐团《跟着民歌去旅行》民族器乐音乐会 
+ · 余姚场
+LOCATION:宁波 · 余姚大剧院
+DESCRIPTION:售票方公告最后核验：2026-12-08。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n票牛 · 
+ 余姚大剧院具体场次公告：https://www.piaoniu.com/activity/78842
+ 9\n节目选摘：牧歌、玫瑰印象、姑苏行、洪湖主题随想
+ 曲、十面埋伏、扬鞭催马运粮忙、美丽的摩洛哥、铁匠
+ 波尔卡、永恒的胜利、乐上行、朱砂痣
+URL:https://www.piaoniu.com/activity/788429
+END:VEVENT
+END:VCALENDAR
