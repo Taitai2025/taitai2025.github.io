@@ -16,7 +16,7 @@ const sha256 = createHash('sha256').update(example).digest('hex');
 const settle = () => new Promise(resolve => setTimeout(resolve, 20));
 
 function setup({manifestStatus = 200, indexStatus = 200, pdfViewerEnabled = true,
-  rejectPDF = false, corruptPDF = false, tag = 'minyue-jianpu-20261127'} = {}) {
+  rejectPDF = false, corruptPDF = false, compact = false, tag = 'minyue-jianpu-20261127'} = {}) {
   const dom = new JSDOM(page, {
     url: 'https://taitai2025.github.io/scores/work/huahaoyueyuan/',
     runScripts: 'outside-only',
@@ -38,6 +38,7 @@ function setup({manifestStatus = 200, indexStatus = 200, pdfViewerEnabled = true
   };
   const stats = {calls: [], revoked: [], blob: null};
   Object.defineProperty(window.navigator, 'pdfViewerEnabled', {value: pdfViewerEnabled});
+  window.matchMedia = () => ({matches: compact});
   Object.defineProperty(window.crypto, 'subtle', {value: webcrypto.subtle});
   window.HTMLDialogElement.prototype.showModal = function () { this.open = true; };
   window.URL.createObjectURL = blob => {
@@ -89,6 +90,7 @@ test('uses a PDF Blob for the native viewer, preserving bytes and filename', asy
   assert.equal(dialog.querySelector('[data-part-pdf-download]').download, valid.dataset.filename);
   assert.equal(dialog.querySelector('[data-part-pdf-new-tab]').href, iframe.src);
   assert.equal(dialog.querySelector('input'), null);
+  dialog.open = false;
   dialog.dispatchEvent(new window.Event('close'));
   assert.deepEqual(stats.revoked, ['blob:https://taitai2025.github.io/test-pdf']);
   dom.window.close();
@@ -108,7 +110,7 @@ test('preserves the original download when fetch fails or bytes differ', async (
   }
 });
 
-test('retains the direct link if a mobile browser lacks a native PDF viewer', async () => {
+test('retains the direct link outside compact mode if the browser lacks a native PDF viewer', async () => {
   const {dom, window, valid, stats} = setup({pdfViewerEnabled: false});
   await settle();
   const event = new window.MouseEvent('click', {bubbles: true, cancelable: true});
@@ -116,6 +118,28 @@ test('retains the direct link if a mobile browser lacks a native PDF viewer', as
   assert.equal(event.defaultPrevented, false);
   assert.equal(window.document.querySelector('dialog'), null);
   assert.equal(stats.calls.length, 1);
+  dom.window.close();
+});
+
+test('compact mode preserves both original-file actions when the local reader fails to load', async () => {
+  const {dom, window, valid, stats} = setup({compact: true, pdfViewerEnabled: false});
+  await settle();
+  const event = new window.MouseEvent('click', {bubbles: true, cancelable: true});
+  valid.querySelector('a').dispatchEvent(event);
+  assert.equal(event.defaultPrevented, true);
+  await settle();
+  const dialog = window.document.querySelector('dialog');
+  assert.equal(dialog.open, true);
+  assert.equal(dialog.querySelector('iframe').hidden, true);
+  assert.equal(dialog.querySelector('input'), null);
+  assert.match(dialog.querySelector('#part-pdf-status').textContent, /无法在线预览/);
+  const download = dialog.querySelector('[data-part-pdf-download]');
+  assert.equal(download.download, valid.dataset.filename);
+  assert.equal(dialog.querySelector('[data-part-pdf-new-tab]').href, download.href);
+  assert.equal(stats.blob.type, 'application/pdf');
+  dialog.open = false;
+  dialog.dispatchEvent(new window.Event('close'));
+  assert.deepEqual(stats.revoked, [download.href]);
   dom.window.close();
 });
 

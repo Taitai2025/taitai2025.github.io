@@ -13,21 +13,26 @@
   let dialog;
   let objectUrl;
   let request;
+  const compactViewer = () => window.matchMedia?.('(max-width: 40rem)').matches === true;
 
   function resetPreview() {
     request?.abort();
+    request = undefined;
     if (dialog) dialog.querySelector('iframe').removeAttribute('src');
     if (objectUrl) URL.revokeObjectURL(objectUrl);
     objectUrl = undefined;
   }
 
-  async function showPreview(link, record) {
+  async function showPreview(link, record, useLocalReader) {
     if (!dialog) {
       index.append(template.content.cloneNode(true));
       dialog = index.querySelector('dialog');
-      dialog.addEventListener('close', resetPreview);
+      dialog.addEventListener('close', () => {
+        if (!dialog.open) resetPreview();
+      });
     }
     if (dialog.open) return;
+    resetPreview();
     const title = dialog.querySelector('#part-pdf-title');
     const status = dialog.querySelector('#part-pdf-status');
     const frame = dialog.querySelector('iframe');
@@ -60,13 +65,25 @@
       if (controller.signal.aborted) return;
 
       objectUrl = URL.createObjectURL(new Blob([bytes], {type: 'application/pdf'}));
-      frame.src = objectUrl;
-      frame.hidden = false;
       download.href = objectUrl;
       download.download = record.filename;
       newTab.href = objectUrl;
       newTab.hidden = false;
-      status.textContent = '如浏览器提示，请输入该版原有 PDF 口令。';
+      if (useLocalReader) {
+        status.textContent = '正在准备手机预览…';
+        try {
+          const { previewMobilePdf } = await import('/scores/part-pdf-mobile.mjs');
+          if (controller.signal.aborted) return;
+          await previewMobilePdf(dialog, bytes, controller.signal, status, record.pages);
+        } catch {
+          if (controller.signal.aborted) return;
+          status.textContent = '此浏览器暂时无法在线预览。可以在新标签页打开原 PDF，或下载后使用原口令。';
+        }
+      } else {
+        frame.src = objectUrl;
+        frame.hidden = false;
+        status.textContent = '如浏览器提示，请输入该版原有 PDF 口令。';
+      }
     } catch (error) {
       if (controller.signal.aborted) return;
       status.textContent = '暂时无法在线查看。下载后可用原有口令打开。';
@@ -75,12 +92,13 @@
 
   index.addEventListener('click', event => {
     const link = event.target.closest('[data-part-pdf-link]');
-    if (!link || !records.has(link) || !navigator.pdfViewerEnabled || !crypto.subtle
-      || typeof HTMLDialogElement.prototype.showModal !== 'function'
+    const useLocalReader = compactViewer();
+    if (!link || !records.has(link) || (!useLocalReader && !navigator.pdfViewerEnabled) || !crypto.subtle
+      || typeof window.HTMLDialogElement?.prototype.showModal !== 'function'
       || event.defaultPrevented || event.button !== 0 || event.ctrlKey
       || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    void showPreview(link, records.get(link));
+    void showPreview(link, records.get(link), useLocalReader);
   });
 
   async function readParts(path, versioned = false) {
