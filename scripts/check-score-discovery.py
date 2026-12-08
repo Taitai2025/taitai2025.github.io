@@ -21,6 +21,8 @@ class Page(HTMLParser):
         self.hrefs = []
         self.canonicals = []
         self.robots = ""
+        self.skip_links = []
+        self.focusable_main = set()
         self.feed(text)
 
     def handle_starttag(self, tag, attrs):
@@ -30,6 +32,10 @@ class Page(HTMLParser):
             self.base = urljoin(self.url, href)
         elif tag == "a" and href:
             self.hrefs.append(href)
+            if "skip" in data.get("class", "").split():
+                self.skip_links.append(href)
+        elif tag == "main" and data.get("id") and data.get("tabindex") == "-1":
+            self.focusable_main.add(data["id"])
         elif tag == "link" and data.get("rel") == "canonical" and href:
             self.canonicals.append(href)
         elif tag == "meta" and data.get("name") == "robots":
@@ -104,6 +110,12 @@ def verify(root, live):
     for url in sorted(expected):
         if pages[url].canonicals != [url]:
             raise ValueError(f"{url} must have exactly one self-referencing canonical")
+    # These four guides are maintained as static HTML outside the shared page layout.
+    for guide in ("", "permissions/", "rehearsal/", "repertoire/"):
+        url = SCORE_HOME + "guides/" + guide
+        page = pages[url]
+        if page.skip_links != ["#main"] or "main" not in page.focusable_main:
+            raise ValueError(f"{url} needs a keyboard skip link to a focusable main landmark")
     home = Page(ORIGIN + "/", read("index.html"))
     if SCORE_HOME not in home.links():
         raise ValueError("The personal home needs a static score-site link")
