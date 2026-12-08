@@ -34,7 +34,7 @@
     return state !== 'source-verified' || !Number.isFinite(age) || age > 14;
   }
   const names = ['q', 'city', 'period', 'from', 'to', 'kind', 'freshness'];
-  let matches = new Map(), metadata = null;
+  let matches = new Map(), eventsById = null;
   let clockTimer = null;
   const parameters = new URLSearchParams(location.search);
   for (const name of names) {
@@ -107,7 +107,13 @@
           exportable += dates.length;
         }
       }
-      for (const time of card.querySelectorAll('.calendar-sessions time')) time.parentElement.hidden = !dates.includes(time.dateTime);
+      for (const time of card.querySelectorAll('.calendar-sessions time')) {
+        const entry = time.parentElement;
+        const inRange = dates.includes(time.dateTime);
+        entry.hidden = !inRange;
+        const save = entry.querySelector('[data-calendar-session]');
+        if (save) save.hidden = !inRange || stale || !eventsById?.get(card.dataset.event)?.starts.includes(time.dateTime);
+      }
       const summary = card.querySelector('details > summary');
       if (summary) summary.textContent = `查看匹配的 ${dates.length} 个场次`;
       if (visible) {
@@ -127,7 +133,7 @@
     const reversed = from > to;
     status.textContent = reversed ? '起始日期晚于结束日期，请调整日期范围。' : `找到 ${shows} 台演出，${sessions} 场 · 时间均为 UTC+8。`;
     empty.hidden = shows > 0 || reversed;
-    exportButton.disabled = !metadata || exportable === 0 || reversed;
+    exportButton.disabled = !eventsById || exportable === 0 || reversed;
     if (sessions > exportable) status.textContent += ` ${sessions - exportable} 场待核验，暂不导出。`;
     const query = new URLSearchParams();
     for (const name of names) { const value = form.elements.namedItem(name).value; if (value && !(name === 'period' && value === 'upcoming')) query.set(name, value); }
@@ -138,15 +144,13 @@
   const escapeIcs = value => String(value).replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/;/g, '\\;').replace(/,/g, '\\,');
   const stamp = value => new Date(value).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
   const fold = line => { const result = []; let current = ''; for (const char of line) { if (new TextEncoder().encode(current + char).length > 75) { result.push(current); current = ` ${char}`; } else current += char; } result.push(current); return result.join('\r\n'); };
-  function exportIcs() {
-    if (!metadata) return;
-    const today = apply();
-    if (exportButton.disabled) return;
-    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Guoyue//Official Performance Calendar//ZH', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:国乐演出筛选结果'];
+  function downloadIcs(selection, today, title, filename) {
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Guoyue//Official Performance Calendar//ZH', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', `X-WR-CALNAME:${escapeIcs(title)}`];
     let count = 0;
-    for (const event of metadata.events) {
-      if (needsReview(event.reviewState, event.verifiedAt.slice(0, 10), today)) continue;
-      for (const start of matches.get(event.id) || []) {
+    for (const [id, starts] of selection) {
+      const event = eventsById?.get(id);
+      if (!event || needsReview(event.reviewState, event.verifiedAt.slice(0, 10), today)) continue;
+      for (const start of starts) {
         if (!event.starts.includes(start)) continue;
         count++;
         const highlights = event.programmeHighlights?.length ? `\n节目选摘：${event.programmeHighlights.join('、')}` : '';
@@ -159,9 +163,31 @@
     lines.push('END:VCALENDAR');
     const blob = new Blob([`${lines.map(fold).join('\r\n')}\r\n`], { type: 'text/calendar;charset=utf-8' });
     const url = URL.createObjectURL(blob), a = document.createElement('a');
-    a.href = url; a.download = `guoyue-performances-${today}.ics`; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    a.href = url;
+    a.download = filename;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
     status.textContent = `已导出 ${count} 个已核验场次。日历文件不会自动同步变更。`;
   }
+  function exportIcs() {
+    const today = apply();
+    if (!exportButton.disabled) downloadIcs(matches, today, '国乐演出筛选结果', `guoyue-performances-${today}.ics`);
+  }
+  list.addEventListener('click', event => {
+    const save = event.target.closest('button[data-calendar-session]');
+    if (!save) return;
+    const card = save.closest('[data-event]');
+    const id = card.dataset.event;
+    const start = save.dataset.calendarSession;
+    const today = apply();
+    if (card.dataset.stale === 'true') {
+      status.textContent = '这台演出需要再次核验，暂不下载场次日历。请先查看原始公告。';
+      return;
+    }
+    if (!matches.get(id)?.includes(start)) return;
+    downloadIcs(new Map([[id, [start]]]), today, '国乐演出单场日历',
+      `guoyue-${id}-${start.slice(0, 16).replace(/\D/g, '')}.ics`);
+  });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) stopClockRefresh();
     else apply();
@@ -186,5 +212,5 @@
   form.addEventListener('submit', event => event.preventDefault());
   exportButton.addEventListener('click', exportIcs);
   apply();
-  fetch('/scores/events/calendar.json', { credentials: 'omit', cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('metadata unavailable'); return r.json(); }).then(data => { metadata = data; apply(); }).catch(() => { exportButton.disabled = true; exportButton.title = '筛选导出暂不可用，可查看节目卡片上的日历快照。'; });
+  fetch('/scores/events/calendar.json', { credentials: 'omit', cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error('metadata unavailable'); return r.json(); }).then(data => { eventsById = new Map(data.events.map(event => [event.id, event])); apply(); }).catch(() => { exportButton.disabled = true; exportButton.title = '筛选导出暂不可用，可查看节目卡片上的日历快照。'; });
 })();
