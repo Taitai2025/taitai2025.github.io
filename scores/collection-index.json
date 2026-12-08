@@ -698,6 +698,34 @@
       ]
     },
     {
+      "id": "work:shanyu-huan",
+      "slug": "shanyu-huan",
+      "kind": "已发布简谱",
+      "title": "山语·幻",
+      "url": "/scores/work/shanyu-huan/",
+      "composer": "戚浩笛",
+      "ensemble": "民族室内乐六重奏",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-08 · 独立复核修订版 R6",
+      "partCount": 24,
+      "instruments": [
+        "箫"
+      ],
+      "movements": [
+        "全曲（连续作品，第1—137小节）"
+      ],
+      "summary": "六个演奏部各四版，共24份独立简谱、148音乐页；全部合订150页。附16音乐页矢量五线谱、17页含说明总谱、MusicXML及编订与独立审查资料。",
+      "access": "需密码 · 联系维护者",
+      "quality": "同一版本的新独立内容与版面复核均通过，必改项为零；30份演奏与说明PDF保护前后谱面一致，完整ZIP已逐成员回读核验。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "work:xieyi-shanshui",
       "slug": "xieyi-shanshui",
       "kind": "已发布简谱",
