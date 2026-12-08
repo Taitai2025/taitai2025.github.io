@@ -485,7 +485,7 @@ def detail_body(item):
     for record in item['timeline']:
         url, label = record_source(item, record['source'])
         archive_id = record.get('id')
-        target = f' id="{e(archive_id)}"' if archive_id else ''
+        target = f' id="{e(archive_id)}" style="scroll-margin-top:9rem"' if archive_id else ''
         programmes = ''
         if archive_id:
             query = urlencode({'orchestra':item['slug'], 'q':record['title']})
