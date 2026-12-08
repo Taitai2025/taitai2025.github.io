@@ -5,6 +5,8 @@
   if (!form) return;
   const list = document.querySelector('#event-list');
   const cards = [...list.querySelectorAll('[data-event]')];
+  const normalize = value => value.normalize('NFKC').toLocaleLowerCase().replace(/[《》「」“”·]/gu, '').trim();
+  const keywords = new Map(cards.map(card => [card, normalize(card.dataset.search)]));
   const status = document.querySelector('#event-status');
   const empty = document.querySelector('#event-empty');
   const exportButton = document.querySelector('#export-filtered');
@@ -32,7 +34,8 @@
     return [from < today ? today : from, to];
   }
   function apply() {
-    const q = form.elements.q.value.trim().toLocaleLowerCase(), city = form.elements.city.value, kind = form.elements.kind.value, freshness = form.elements.freshness.value;
+    const terms = normalize(form.elements.q.value).split(/\s+/u).filter(Boolean);
+    const city = form.elements.city.value, kind = form.elements.kind.value, freshness = form.elements.freshness.value;
     const now = new Date();
     const today = calendarDay.format(now);
     const [from, to] = interval(today);
@@ -52,7 +55,7 @@
       const dates = JSON.parse(card.dataset.starts)
         .filter(start => Date.parse(start) > now.getTime() && start.slice(0, 10) >= from && start.slice(0, 10) <= to)
         .sort();
-      const visible = dates.length && (!q || card.dataset.search.toLocaleLowerCase().includes(q)) && (!city || card.dataset.city === city) && (!kind || card.dataset.kind === kind) && (!freshness || (freshness === 'fresh' ? !stale : stale));
+      const visible = dates.length && terms.every(term => keywords.get(card).includes(term)) && (!city || card.dataset.city === city) && (!kind || card.dataset.kind === kind) && (!freshness || (freshness === 'fresh' ? !stale : stale));
       card.hidden = !visible;
       if (visible) {
         shows++;
