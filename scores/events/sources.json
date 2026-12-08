@@ -206,6 +206,36 @@
       "name": "秀动 · 烟台大剧院场次",
       "url": "https://www.showstart.com/event/316182",
       "mode": "manual"
+    },
+    {
+      "id": "beijing-culture-list-2026-dec13-stage-giants",
+      "name": "北京市文化和旅游局 · 当周演出信息",
+      "url": "https://whlyj.beijing.gov.cn/spxx/content/202305/t20230519_3108207.html",
+      "mode": "manual"
+    },
+    {
+      "id": "ncpa-guoyun-youzhang-new-year-2027",
+      "name": "国家大剧院智慧管家 · 官方票务公告",
+      "url": "https://www.sina.cn/news/detail/5369916536128262.html",
+      "mode": "manual"
+    },
+    {
+      "id": "bpac-ccmusic-new-year-2027",
+      "name": "国家大剧院智慧管家 · 北京艺术中心官方票务公告",
+      "url": "https://www.sina.cn/news/detail/5369916517519763.html",
+      "mode": "manual"
+    },
+    {
+      "id": "langfang-guangbo-new-year-2027",
+      "name": "丝绸之路国际艺术交流中心 · 官方微博公告",
+      "url": "https://www.sina.cn/news/detail/5361938419680151.html",
+      "mode": "manual"
+    },
+    {
+      "id": "rizhao-chuguang-tianlai-new-year-2027",
+      "name": "山东海洋文旅 · 主办方公告（澎湃号转载）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34644466",
+      "mode": "manual"
     }
   ]
 }
