@@ -241,7 +241,20 @@
       "id": "zzuniv-henan-fenghua-guoyun-2026",
       "name": "郑州大学 · 校园演出通知",
       "url": "https://www.zzu.edu.cn/info/1442/89603.htm",
-      "mode": "manual"
+      "mode": "verify",
+      "adapter": "pinned",
+      "title": "“风华国韵”河南民族乐团专场音乐会",
+      "venue": "郑州大学主校区·中心体育馆",
+      "performer": "河南民族乐团",
+      "kind": "民族管弦乐",
+      "maxDetails": 1,
+      "anchors": [
+        "郑州大学关于开展2027年迎新年系列文化活动的通知",
+        "信息来源：郑州大学精神文明建设指导委员会",
+        "（二）“高雅艺术进校园”——“风华国韵”河南民族乐团专场音乐会",
+        "承办单位：党委宣传部"
+      ],
+      "dateSection": "^(?!.*(?:取消|延期|改期|停演|暂停|暫停|变更|變更|调整|調整)).*?（二）“高雅艺术进校园”——“风华国韵”河南民族乐团专场音乐会\\s+时间[:：]\\s*((?:20\\d{2})年\\d{1,2}月\\d{1,2}日\\s*\\d{1,2}:\\d{2})\\s+地点[:：]\\s*主校区中心体育馆\\s+承办单位[:：]\\s*党委宣传部\\s+协办单位[:：].*?（三）"
     },
     {
       "id": "langfang-suzhou-shuiyun-new-year-2027",
@@ -309,6 +322,12 @@
       "id": "jscpa-suyun-huazhang-2027",
       "name": "江苏大剧院 · 官方开票公告",
       "url": "https://m.weibo.cn/2/detail/5363829875148034",
+      "mode": "manual"
+    },
+    {
+      "id": "chengdu-yongling-tianzi-xuntang-2026",
+      "url": "https://m.weibo.cn/2/detail/5372440129573028",
+      "name": "成都永陵博物馆 · 官方微博演出预告",
       "mode": "manual"
     }
   ]

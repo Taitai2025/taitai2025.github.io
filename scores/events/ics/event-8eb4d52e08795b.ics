@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-8eb4d52e08795b-202612121930@taitai2025.github.io
+DTSTAMP:20261208T081133Z
+DTSTART:20261212T113000Z
+SUMMARY:《寻唐记》天姿国乐四季音乐会·冬之藏
+LOCATION:成都 · 四川交响音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n成都永陵博
+ 物馆 · 官方微博演出预告：https://m.weibo.cn/2/detail/537244012
+ 9573028
+URL:https://m.weibo.cn/2/detail/5372440129573028
+END:VEVENT
+END:VCALENDAR

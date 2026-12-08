@@ -265,4 +265,21 @@ class CalendarTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'requires schedule review'):
             pc.parse_official(html.replace('<strong>', '<strong>本场音乐会因故取消。'), cfg)
 
+    def test_zzu_schedule_only_verifies_the_selected_concert_section(self):
+        config = next(source for source in pc.read_json(pc.AREA/'sources.json')['sources']
+                      if source['id'] == 'zzuniv-henan-fenghua-guoyun-2026')
+        html = ('<article>郑州大学关于开展2027年迎新年系列文化活动的通知 '
+                '信息来源：郑州大学精神文明建设指导委员会 '
+                '（一）其他迎新活动 时间：2030年12月20日19:30 '
+                '（二）“高雅艺术进校园”——“风华国韵”河南民族乐团专场音乐会 '
+                '时间：2026年12月22日19:00 地点：主校区中心体育馆 承办单位：党委宣传部 '
+                '协办单位：艺术教育中心 （三）另一活动 时间：2026年12月25日15:30 </article>')
+        row = pc.parse_official(html, config)
+        self.assertEqual(row['city'], '郑州')
+        self.assertEqual(row['starts'], ['2026-12-22T19:00+08:00'])
+        for invalid in (html.replace('主校区中心体育馆', '其他校区场馆'),
+                        html.replace('2026年12月22日19:00', '时间待定'),
+                        html.replace('协办单位：艺术教育中心', '协办单位：艺术教育中心。本场演出取消。')):
+            self.assertIsNone(pc.parse_official(invalid, config))
+
 if __name__=='__main__':unittest.main()
