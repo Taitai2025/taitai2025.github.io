@@ -470,7 +470,9 @@
       "id": "taiwan-nco-cultural-events",
       "name": "臺灣國樂團／文化部藝文活動平台",
       "url": "https://event.culture.tw/mocweb/reg/NCFTA/Detail.init.ctr?actId=65113",
-      "mode": "manual"
+      "mode": "recheck",
+      "adapter": "taipei-known",
+      "approvedProgrammeSha256": "60b10cf269966e9a223b107e828822f694a6158ccd1b6abdfd1878333afca0a6"
     },
     {
       "id": "young-theatre-official-social-zodiac",
@@ -482,13 +484,17 @@
       "id": "taoyuan-orchestra-spring-2027",
       "name": "桃園市國樂團官方演出详情",
       "url": "https://tyuco.taoyuancf.org.tw/Event/Detail/451",
-      "mode": "manual"
+      "mode": "recheck",
+      "adapter": "taoyuan-known",
+      "approvedProgrammeSha256": "f03fb76c5d955b0f7c68a9429b4ea607b1b42814bc2acc99d1cd593a22b52762"
     },
     {
       "id": "taoyuan-orchestra-young-stars-2027",
       "name": "桃園市國樂團官方演出详情",
       "url": "https://tyuco.taoyuancf.org.tw/Event/Detail/452",
-      "mode": "manual"
+      "mode": "recheck",
+      "adapter": "taoyuan-known",
+      "approvedProgrammeSha256": "551fc771e858cd5df4c96af7c5c0fac7e32bb7c6a43843125d91fcf0530445b6"
     }
   ]
 }

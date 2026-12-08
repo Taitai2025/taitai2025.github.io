@@ -403,6 +403,11 @@ XINGHAI_DETAIL = f'https://{XINGHAI_HOST}/thvendor/ticket/program/getProgramById
 XINGHAI_PAGE = f'https://{XINGHAI_HOST}/xinghaiconcert/index.html#/ticket/detail/'
 SHENZHEN_HOST = 'www.szyyt.com'
 SHENZHEN_PAGE = f'https://{SHENZHEN_HOST}/public/afternoon_'
+TAIPEI_PERFORMANCE = 'https://event.culture.tw/mocweb/reg/NCFTA/Detail.init.ctr?actId=65113'
+TAOYUAN_PERFORMANCES = {
+    'https://tyuco.taoyuancf.org.tw/Event/Detail/451',
+    'https://tyuco.taoyuancf.org.tw/Event/Detail/452',
+}
 
 
 def approved_regional_identity(source):
@@ -414,12 +419,71 @@ def approved_regional_identity(source):
     elif source.get('adapter') == 'shenzhen-known':
         if re.fullmatch(re.escape(SHENZHEN_PAGE) + r'[1-9]\d{0,19}\.html', source['url']) and not source.get('entries'):
             return ''
+    elif source.get('adapter') == 'taipei-known':
+        if source['url'] == TAIPEI_PERFORMANCE and not source.get('entries'):
+            return ''
+    elif source.get('adapter') == 'taoyuan-known':
+        if source['url'] in TAOYUAN_PERFORMANCES and not source.get('entries'):
+            return ''
     raise ValueError('Official programme identifier or page is outside the configured source scope')
+
+
+def taipei_observation(document):
+    group = document.find(lambda node: node.has('programDetailGroup'))
+    schedules = [node for node in group.walk() if node.has('programCardRow_1')] if group else []
+    if len(schedules) != 1:
+        raise ValueError('Official page no longer has exactly one performance schedule')
+    metadata = schedules[0]
+    title_boxes = [node for node in metadata.walk() if node.has('programTitleList')]
+    title_box = title_boxes[0] if len(title_boxes) == 1 else None
+    location = group.find(lambda node: node.has('programicon_05')) if group else None
+    accordion = group.find(lambda node: node.attrs.get('id') == 'collapseOne') if group else None
+    programme = accordion.find(lambda node: node.has('html')) if accordion else None
+    if not title_box or not location or not programme:
+        raise ValueError('Official page has no clearly identified performance, venue or programme')
+    entries = [child for child in title_box.children if isinstance(child, Node)
+               and child.tag == 'div' and child.find(lambda part: part.has('t_r'))]
+    if len(entries) != 1:
+        raise ValueError('Official page no longer has one titled performance slot')
+    item = entries[0]
+    intervals = [child.text() for child in item.walk() if child.has('t_r')]
+    if len(intervals) != 1:
+        raise ValueError('Official page no longer provides a single start interval')
+    interval = intervals[0]
+    title = clean(item.text().removesuffix(interval))
+    venue = re.sub(r'^場\s*地\s*[:：]?\s*', '', location.text())
+    # The schedule row contains both start and end. Only the first instant is an opening.
+    start = re.split(r'[~～]', interval, maxsplit=1)[0]
+    if not re.fullmatch(r'20\d{2}/\d{2}/\d{2}\s+\d{1,2}:\d{2}', start.strip()):
+        raise ValueError('Official event has no unambiguous opening time')
+    return title, venue, parse_dates(start), [programme]
+
+
+def taoyuan_observation(document):
+    performance = document.find(lambda node: node.tag == 'section' and node.has('section1500')
+                                and node.find(lambda child: child.has('stickyInfo')))
+    metadata = performance.find(lambda node: node.has('stickyInfo')) if performance else None
+    programme = performance.find(lambda node: node.has('editor')) if performance else None
+    if not metadata or not programme:
+        raise ValueError('Official page has no clearly identified schedule and programme')
+    date_and_time = re.fullmatch(r'(20\d{2}\.\d{2}\.\d{2})\s+[一二三四五六日天]\s+(\d{1,2}:\d{2})',
+                                 text_of(metadata, 'date'))
+    if not date_and_time:
+        raise ValueError('Official event has no unambiguous opening time')
+    title = text_of(performance, tag='h2')
+    venue = text_of(metadata, cls='place', tag='div')
+    venue = re.sub(r'^場地\s*[:：]?\s*', '', venue)
+    return title, venue, parse_dates(' '.join(date_and_time.groups())), [programme]
 
 
 def regional_observation(body, source):
     entry = approved_regional_identity(source)
-    if entry:
+    adapter = source['adapter']
+    if adapter == 'taipei-known':
+        title, venue, starts, details = taipei_observation(Document(body).root)
+    elif adapter == 'taoyuan-known':
+        title, venue, starts, details = taoyuan_observation(Document(body).root)
+    elif entry:
         response = json.loads(body)
         if response.get('success') is not True or response.get('errcode') != '0000':
             raise ValueError('Venue API did not return a public performance')
@@ -455,7 +519,8 @@ def regional_observation(body, source):
         details = [metadata, programme]
     if not 0 < len(title) <= 200 or not 0 < len(venue) <= 100 or len(starts) != 1 or not details[0].text():
         raise ValueError('Official programme no longer provides one clear start, title, venue and detail block')
-    if HKCO_SCHEDULE_CHANGE.search(details[-1].text()) or HKCO_SESSION_CHANGE.search(details[-1].text()):
+    status = ' '.join([title, details[-1].text()])
+    if HKCO_SCHEDULE_CHANGE.search(status) or HKCO_SESSION_CHANGE.search(status):
         raise ValueError('Official notice contains a possible cancellation or schedule change')
     return {'title':title, 'venue':venue, 'starts':starts, 'programmeSha256':programme_digest(details)}
 
@@ -502,6 +567,21 @@ def event_source_key(row):
 
 def future_starts(row, cutoff):
     return [start for value in row['starts'] if (start := datetime.fromisoformat(value)) > cutoff]
+
+
+def carry_session_revisions(before, current, cutoff):
+    previous_starts = before.get('starts', [])
+    new_starts = current['starts']
+    existing = before.get('sessionRevisions', {})
+    revisions = {start: existing[start] for start in new_starts if start in existing}
+    if len(previous_starts) == len(new_starts) == 1:
+        old, new = previous_starts[0], new_starts[0]
+        if (old != new and old[:10] == new[:10] and datetime.fromisoformat(old) > cutoff
+                and all(before.get(key) == current.get(key) for key in ('title', 'venue'))):
+            prior = existing.get(old, {})
+            revisions[new] = {'uidStart': prior.get('uidStart', old),
+                              'sequence': prior.get('sequence', 0) + 1}
+    return revisions
 
 
 def update_records(previous, sources, fetch, now, *, post=None):
@@ -560,21 +640,44 @@ def update_records(previous, sources, fetch, now, *, post=None):
                     item={**parsed,'id':before.get('id',record_id(url)),'sourceId':source['id'],'sourceName':source['name'],'sourceUrl':before.get('sourceUrl',url),
                           'firstVerifiedAt':before.get('firstVerifiedAt',now),'verifiedAt':now,'lastAttemptAt':now,
                           'verificationMethod':'official-page-parser','sourceSha256':digest,'reviewState':'source-verified'}
-                    # Curated summaries can become inaccurate after a schedule or
-                    # title change. Only retain them while these source facts agree.
-                    if all(before.get(k)==item.get(k) for k in ('title','venue','starts')):
-                        for field in ('summary','programmeHighlights'):
-                            if before.get(field):
-                                item[field]=before[field]
                     if 'sourceChannel' not in item and before.get('sourceChannel'):
                         item['sourceChannel'] = before['sourceChannel']
+                    revisions = carry_session_revisions(before, item, cutoff)
+                    previous_starts = set(before.get('starts', []))
+                    observed_starts = set(item['starts'])
+                    removed = previous_starts - observed_starts
+                    added = observed_starts - previous_starts
+                    losing_future = any(datetime.fromisoformat(start) > cutoff for start in removed)
+                    mapped_single_reschedule = len(removed) == len(added) == 1 and added <= revisions.keys()
+                    replaced_schedule = bool(added and not (previous_starts & observed_starts))
+                    if removed and (replaced_schedule or losing_future) and not mapped_single_reschedule:
+                        source_report.setdefault('scheduleReview', []).append({
+                            'eventId': before['id'], 'approvedStarts': before['starts'], 'observedStarts': item['starts'],
+                            'sourceSha256': digest,
+                        })
+                        records[key] = {**before, 'lastAttemptAt': now, 'reviewState': 'needs-review'}
+                        continue
+                    if removed and not losing_future:
+                        # Some venues remove past showtimes while another date is still on sale.
+                        item['starts'] = sorted(set(item['starts']) | removed)
+                        revisions = carry_session_revisions(before, item, cutoff)
+                    # Curated summaries still apply when the official programme identity and schedule match.
+                    if all(before.get(key) == item.get(key) for key in ('title', 'venue', 'starts')):
+                        for field in ('summary', 'programmeHighlights'):
+                            if before.get(field):
+                                item[field] = before[field]
+                    if revisions:
+                        item['sessionRevisions'] = revisions
                     records[key]=item;source_report['eventsVerified']+=1
                 except Exception as e:
                     source_report['errors'].append({'url':url,'reason':str(e)[:250]})
                     if key in records and future_starts(records[key], cutoff):
                         records[key]['lastAttemptAt']=now
                         records[key]['reviewState']='needs-review'
-            source_report['state']='ok' if source_report['eventsVerified'] else 'no-verified-upcoming-record'
+            if source_report.get('scheduleReview'):
+                source_report['state'] = 'source-changed'
+            else:
+                source_report['state'] = 'ok' if source_report['eventsVerified'] else 'no-verified-upcoming-record'
         except Exception as e:
             source_report['state']='unavailable';source_report['errors'].append({'url':source['url'],'reason':str(e)[:250]})
             for r in records.values():
@@ -626,6 +729,17 @@ def validate(data, sources):
         datetime.fromisoformat(row['verifiedAt'])
         for start in row['starts']:
             assert datetime.fromisoformat(start).utcoffset()==timedelta(hours=8)
+        revisions = row.get('sessionRevisions', {})
+        assert isinstance(revisions, dict) and revisions.keys() <= set(row['starts']), 'revision must reference a current start'
+        for revision in revisions.values():
+            assert isinstance(revision, dict) and revision.keys() == {'uidStart', 'sequence'}, 'invalid session revision'
+            seed = revision['uidStart']
+            assert isinstance(seed, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+08:00', seed), 'invalid session UID seed'
+            assert datetime.fromisoformat(seed).utcoffset() == TZ.utcoffset(None)
+            sequence = revision['sequence']
+            assert type(sequence) is int and 1 <= sequence <= 2147483647, 'invalid session sequence'
+        seeds = [revisions.get(start, {}).get('uidStart', start)[:16] for start in row['starts']]
+        assert len(seeds) == len(set(seeds)), 'duplicate session UID'
 
 def ical_escape(value):
     return value.replace('\\','\\\\').replace('\n','\\n').replace(';','\\;').replace(',','\\,')
@@ -658,12 +772,18 @@ def ical(events, as_of, selected=None):
                 continue
             stamp=datetime.fromisoformat(item['verifiedAt']).astimezone(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
             utc=datetime.fromisoformat(start).astimezone(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
-            uid=item['id']+'-'+re.sub(r'\D','',start[:16])+'@taitai2025.github.io'
+            revision = item.get('sessionRevisions', {}).get(start, {})
+            uid_start = revision.get('uidStart', start)
+            uid=item['id']+'-'+re.sub(r'\D','',uid_start[:16])+'@taitai2025.github.io'
             source_label='售票方公告最后核验' if item.get('sourceChannel')=='ticketing' else '官方信息最后核验'
             desc=source_label+'：'+item['verifiedAt'][:10]+'。仅记录开场时间，结束时间未填。以主办方最新通知为准。\n'+item['sourceName']+'：'+item['sourceUrl']
             if item.get('programmeHighlights'):
                 desc+='\n节目选摘：'+'、'.join(item['programmeHighlights'])
-            lines+=['BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+stamp,'DTSTART:'+utc,'SUMMARY:'+ical_escape(item['title']),'LOCATION:'+ical_escape(item['city']+' · '+item['venue']),'DESCRIPTION:'+ical_escape(desc),'URL:'+item['sourceUrl'],'END:VEVENT']
+            lines += ['BEGIN:VEVENT', 'UID:'+uid, 'DTSTAMP:'+stamp, 'DTSTART:'+utc]
+            if revision:
+                lines.append(f'SEQUENCE:{revision["sequence"]}')
+            lines += ['SUMMARY:'+ical_escape(item['title']), 'LOCATION:'+ical_escape(item['city']+' · '+item['venue']),
+                      'DESCRIPTION:'+ical_escape(desc), 'URL:'+item['sourceUrl'], 'END:VEVENT']
     return '\r\n'.join(fold_ical(x) for x in [*lines,'END:VCALENDAR'])+'\r\n'
 
 def build_programme_archive(api, events, cutoff):

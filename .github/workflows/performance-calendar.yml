@@ -80,6 +80,10 @@ jobs:
           for source in report['sources']:
               lines.append(f"- {source['id']}: {source['state']}; {source['eventsVerified']} verified upcoming productions; {source['pastArchived']} past productions retained; {len(source['errors'])} deferred reads.")
           proposals = [source['proposal'] for source in report['sources'] if 'proposal' in source]
+          proposals.extend(
+              {'eventId': review['eventId'], 'changedFields': ['starts']}
+              for source in report['sources'] for review in source.get('scheduleReview', [])
+          )
           if proposals:
               lines.extend(['', f'{len(proposals)} configured programmes have a potential change. The published facts are retained in this snapshot.'])
               for proposal in proposals:

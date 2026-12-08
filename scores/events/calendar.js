@@ -158,7 +158,12 @@
         const highlights = event.programmeHighlights?.length ? `\n节目选摘：${event.programmeHighlights.join('、')}` : '';
         const sourceLabel = event.sourceChannel === 'ticketing' ? '售票方公告最后核验' : '官方信息最后核验';
         const description = `${sourceLabel}：${event.verifiedAt.slice(0, 10)}。仅记录开场时间。以主办方最新公告为准。\n${event.sourceName}：${event.sourceUrl}${highlights}`;
-        lines.push('BEGIN:VEVENT', `UID:${event.id}-${start.slice(0, 16).replace(/\D/g, '')}@taitai2025.github.io`, `DTSTAMP:${stamp(event.verifiedAt)}`, `DTSTART:${stamp(start)}`, `SUMMARY:${escapeIcs(event.title)}`, `LOCATION:${escapeIcs(`${event.city} · ${event.venue}`)}`, `DESCRIPTION:${escapeIcs(description)}`, `URL:${event.sourceUrl}`, 'END:VEVENT');
+        const revision = event.sessionRevisions?.[start];
+        const uidStart = revision?.uidStart ?? start;
+        const uid = event.id + '-' + uidStart.slice(0, 16).replace(/\D/g, '') + '@taitai2025.github.io';
+        lines.push('BEGIN:VEVENT', 'UID:' + uid, 'DTSTAMP:' + stamp(event.verifiedAt), 'DTSTART:' + stamp(start));
+        if (revision) lines.push('SEQUENCE:' + revision.sequence);
+        lines.push(`SUMMARY:${escapeIcs(event.title)}`, `LOCATION:${escapeIcs(`${event.city} · ${event.venue}`)}`, `DESCRIPTION:${escapeIcs(description)}`, `URL:${event.sourceUrl}`, 'END:VEVENT');
       }
     }
     if (!count) { status.textContent = '筛选结果均待复核，暂不导出。请先查看官方详情。'; return; }

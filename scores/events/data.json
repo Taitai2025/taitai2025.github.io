@@ -2199,8 +2199,8 @@
     {
       "id": "taiwan-nco-cultural-events",
       "checkedAt": "2026-12-08T21:56:32+08:00",
-      "state": "manual-only",
-      "eventsVerified": 1,
+      "state": "not-run",
+      "eventsVerified": 0,
       "pastArchived": 0,
       "errors": []
     },
@@ -2215,16 +2215,16 @@
     {
       "id": "taoyuan-orchestra-spring-2027",
       "checkedAt": "2026-12-08T21:56:32+08:00",
-      "state": "manual-only",
-      "eventsVerified": 1,
+      "state": "not-run",
+      "eventsVerified": 0,
       "pastArchived": 0,
       "errors": []
     },
     {
       "id": "taoyuan-orchestra-young-stars-2027",
       "checkedAt": "2026-12-08T21:56:32+08:00",
-      "state": "manual-only",
-      "eventsVerified": 1,
+      "state": "not-run",
+      "eventsVerified": 0,
       "pastArchived": 0,
       "errors": []
     }
