@@ -3885,6 +3885,164 @@
       "quality": "来源及谱种已登记",
       "rehearsal": "移植或改编需另行准备",
       "variants": []
+    },
+    {
+      "id": "licensed:dream-space",
+      "slug": "dream-space",
+      "kind": "非商业授权简谱",
+      "title": "梦空间",
+      "url": "/scores/arrangements/licensed/dream-space/",
+      "composer": "麥文泰（Mun-Thye Mak）",
+      "ensemble": "四重奏",
+      "format": "简谱分谱",
+      "version": "本站简谱 · 作品号 18/01-19",
+      "partCount": 96,
+      "fileSummary": "96 份独立分谱（16 份全曲、80 份分段）",
+      "instruments": [
+        "大笛",
+        "中胡",
+        "大提琴",
+        "低音提琴"
+      ],
+      "instrumentLinks": {
+        "大笛": "/scores/arrangements/licensed/dream-space/#part-dizi",
+        "中胡": "/scores/arrangements/licensed/dream-space/#part-zhonghu",
+        "大提琴": "/scores/arrangements/licensed/dream-space/#part-cello",
+        "低音提琴": "/scores/arrangements/licensed/dream-space/#part-contrabass"
+      },
+      "movements": [],
+      "summary": "D 大笛、中胡、大提琴、低音提琴。79 小节，附五段分谱；分段谱随 ZIP 提供。",
+      "access": "本站直接下载 · CC BY-NC 4.0（署名、非商业）",
+      "quality": "文件清单与 SHA-256 已核对；谱面校对记录见作品页",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "固定调 1=C · 带旋律提示",
+        "首调 1=D · 带旋律提示",
+        "固定调 1=C · 无旋律提示",
+        "首调 1=D · 无旋律提示"
+      ],
+      "sourceLinks": [
+        {
+          "label": "作曲者曲目目录",
+          "url": "https://thelaptop.info/music/compositions.html"
+        },
+        {
+          "label": "作曲者原谱",
+          "url": "https://thelaptop.info/music/music/18_01-19/18_01-19.pdf"
+        }
+      ],
+      "license": {
+        "label": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "downloads": [
+        {
+          "label": "简谱合订 PDF",
+          "url": "/scores/arrangements/licensed/dream-space/dream-space-book.pdf"
+        },
+        {
+          "label": "独立谱与合订 ZIP",
+          "url": "/scores/arrangements/licensed/dream-space/dream-space-jianpu.zip"
+        }
+      ]
+    },
+    {
+      "id": "licensed:triumphal-march",
+      "slug": "triumphal-march",
+      "kind": "非商业授权简谱",
+      "title": "凯旋曲",
+      "url": "/scores/arrangements/licensed/triumphal-march/",
+      "composer": "麥文泰（Mun-Thye Mak）",
+      "ensemble": "独奏旋律",
+      "format": "独奏简谱",
+      "version": "本站简谱 · 作品号 17/09-18",
+      "partCount": 2,
+      "fileSummary": "2 份独奏简谱（固定调、首调）",
+      "instruments": [],
+      "instrumentLinks": {},
+      "movements": [],
+      "summary": "63 小节的单条独奏旋律，提供固定调和首调。未登记特定乐器声部。",
+      "access": "本站直接下载 · CC BY-NC 4.0（署名、非商业）",
+      "quality": "文件清单与 SHA-256 已核对；谱面校对记录见作品页",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "固定调 1=C",
+        "首调 1=G → 1=C"
+      ],
+      "sourceLinks": [
+        {
+          "label": "作曲者曲目目录",
+          "url": "https://thelaptop.info/music/compositions.html"
+        },
+        {
+          "label": "作曲者原谱",
+          "url": "https://thelaptop.info/music/music/17_09-18.pdf"
+        }
+      ],
+      "license": {
+        "label": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "downloads": [
+        {
+          "label": "简谱合订 PDF",
+          "url": "/scores/arrangements/licensed/triumphal-march/triumphal-march-book.pdf"
+        },
+        {
+          "label": "独立谱与合订 ZIP",
+          "url": "/scores/arrangements/licensed/triumphal-march/triumphal-march-jianpu.zip"
+        }
+      ]
+    },
+    {
+      "id": "licensed:summer-holiday",
+      "slug": "summer-holiday",
+      "kind": "非商业授权简谱",
+      "title": "暑假",
+      "url": "/scores/arrangements/licensed/summer-holiday/",
+      "composer": "麥文泰（Mun-Thye Mak）",
+      "ensemble": "旋律谱（可附原和弦）",
+      "format": "旋律简谱",
+      "version": "本站简谱 · 作品号 16/05-10",
+      "partCount": 4,
+      "fileSummary": "4 份旋律简谱（两种调法，各有附和弦或单行版本）",
+      "instruments": [],
+      "instrumentLinks": {},
+      "movements": [],
+      "summary": "42 小节。保留原和弦及反复导航；附和弦版没有另配伴奏声部。",
+      "access": "本站直接下载 · CC BY-NC 4.0（署名、非商业）",
+      "quality": "文件清单与 SHA-256 已核对；谱面校对记录见作品页",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "固定调 1=C · 附原谱和弦",
+        "首调 1=G · 附原谱和弦",
+        "固定调 1=C · 旋律单行",
+        "首调 1=G · 旋律单行"
+      ],
+      "sourceLinks": [
+        {
+          "label": "作曲者曲目目录",
+          "url": "https://thelaptop.info/music/compositions.html"
+        },
+        {
+          "label": "作曲者原谱",
+          "url": "https://thelaptop.info/music/music/16_05-10.pdf"
+        }
+      ],
+      "license": {
+        "label": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "downloads": [
+        {
+          "label": "简谱合订 PDF",
+          "url": "/scores/arrangements/licensed/summer-holiday/summer-holiday-book.pdf"
+        },
+        {
+          "label": "独立谱与合订 ZIP",
+          "url": "/scores/arrangements/licensed/summer-holiday/summer-holiday-jianpu.zip"
+        }
+      ]
     }
   ]
 }

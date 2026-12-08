@@ -5,6 +5,7 @@ import json
 import re
 from urllib.parse import urlencode
 import score_community
+import licensed_arrangements
 
 
 def build_experience(api, works, opens, sources):
@@ -29,6 +30,7 @@ def build_experience(api, works, opens, sources):
             'summary': work.get('details', ''), 'access': '到原站获取',
             'quality': '来源及谱种已登记', 'rehearsal': '移植或改编需另行准备', 'variants': [],
         })
+    records.extend(licensed_arrangements.collection_records())
     (api.SCORES / 'collection-index.json').write_text(json.dumps({'schemaVersion': 1, 'records': records}, ensure_ascii=False, indent=2) + '\n')
 
     def link(url, text, cls=''):
