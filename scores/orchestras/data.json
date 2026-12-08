@@ -478,6 +478,13 @@
       ],
       "timeline": [
         {
+          "id": "event-npu-2023-nanshanzhisheng",
+          "date": "2023.12.29 晚",
+          "title": "2024“南山之声”新年音乐会",
+          "copy": "学校艺术教育中心在南山艺堂举办，张进军指挥。民乐与交响各演半场，学校报道列出民乐队演奏的四首作品。",
+          "source": "news2024-nanshan"
+        },
+        {
           "date": "2024.12 · 学校报道",
           "title": "“樂见南山”2025 新年音乐会",
           "copy": "学校艺术教育中心主办，民乐队与交响乐队在南山艺堂登台。学校于 2024 年 12 月 29 日发布报道；音乐会名称使用 2025 新年。",
@@ -659,6 +666,12 @@
             "id": "news2024",
             "url": "https://ysjyzx.nwpu.edu.cn/info/1064/7012.htm",
             "label": "2024“南山之声”新年音乐会圆满落幕",
+            "publicationDate": "2024-01-03"
+          },
+          {
+            "id": "news2024-nanshan",
+            "label": "西北工业大学艺术教育中心报道｜2024“南山之声”新年音乐会",
+            "url": "https://ysjyzx.nwpu.edu.cn/info/1064/7012.htm",
             "publicationDate": "2024-01-03"
           }
         ],

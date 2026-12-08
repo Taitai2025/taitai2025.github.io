@@ -10,7 +10,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
-from urllib.parse import quote, urlparse
+from urllib.parse import quote, urlencode, urlparse
 import orchestra_archive
 import orchestra_contributions
 
@@ -157,6 +157,10 @@ def load_data(path=DATA, *, check_assets=True):
             require(isinstance(record.get('page'), int) and 1 <= record['page'] <= entry['documents'][record['document']]['pages'], f'{slug}: invalid evidence page')
         for record in entry.get('honors', []):
             require(record.get('title') and record.get('copy') and record.get('document') in entry.get('documents', {}), f'{slug}: incomplete honor evidence')
+        timeline_ids = [record['id'] for record in entry['timeline'] if 'id' in record]
+        require(len(timeline_ids) == len(set(timeline_ids)) and
+                all(re.fullmatch(r'event-[a-z0-9]+(?:-[a-z0-9]+)*', value) for value in timeline_ids),
+                f'{slug}: invalid or duplicate timeline anchor')
         for record in entry['timeline']:
             require(record.get('source') in {key for key in ('article', 'submission') if sources.get(key)} | {'anniversary', *entry.get('documents', {}), *reference_ids}, f'{slug}: unknown timeline source')
         require(sources.get('note') and sources.get('outlook'), f'{slug}: incomplete source notes')
@@ -480,7 +484,13 @@ def detail_body(item):
     timeline = []
     for record in item['timeline']:
         url, label = record_source(item, record['source'])
-        timeline.append(f'<li><span class="orchestra-timeline-date">{e(record["date"])}</span><h3>{e(record["title"])}</h3><p>{e(record["copy"])}</p>{link(url, label, "orchestra-source-link", external=url.startswith("https://"))}</li>')
+        archive_id = record.get('id')
+        target = f' id="{e(archive_id)}" style="scroll-margin-top:9rem"' if archive_id else ''
+        programmes = ''
+        if archive_id:
+            query = urlencode({'orchestra':item['slug'], 'q':record['title']})
+            programmes = link('/scores/repertoire-index/?' + query, '查看当场曲目', 'orchestra-source-link')
+        timeline.append(f'<li{target}><span class="orchestra-timeline-date">{e(record["date"])}</span><h3>{e(record["title"])}</h3><p>{e(record["copy"])}</p>{link(url, label, "orchestra-source-link", external=url.startswith("https://"))}{programmes}</li>')
     if archive:
         timeline = []
         for record in archive['history']:

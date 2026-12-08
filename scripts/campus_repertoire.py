@@ -88,7 +88,17 @@ def collect(root, contributions=None):
     for entry in additions:
         if entry['orchestra'] not in orchestras or not entry['items'] or not entry['source'].startswith('https://'):
             raise ValueError(f'Programme requires a known orchestra, a source and recorded works: {entry["event"]}')
-        programmes.append({**entry, 'status': 'selection'})
+        programme = {**entry, 'status': 'selection'}
+        if anchor := entry.get('detailAnchor'):
+            slug = entry['orchestra']
+            identity = normalized_title(entry['event'])
+            matches = [row for row in orchestras[slug]['timeline']
+                       if row.get('id') == anchor and normalized_title(row['title']) == identity]
+            if len(matches) != 1 or not re.fullmatch(r'event-[a-z0-9]+(?:-[a-z0-9]+)*', anchor):
+                raise ValueError(f'Programme needs one matching showcase record: {entry["event"]}')
+            programme['additionalSources'] = [{'url': f'/scores/orchestras/{slug}/#{anchor}',
+                                                'label': '本团同场记录'}]
+        programmes.append(programme)
     if contributions:
         add_contributions(orchestras, programmes, contributions)
     programmes = [row for row in programmes

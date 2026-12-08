@@ -386,7 +386,7 @@
       "dateLabel": "2023-06-18",
       "time": null,
       "city": "北京",
-      "venue": "中国科学院大学玉泉路校区",
+      "venue": "中国科学院大学玉泉路校区礼堂（校团委演出公告）",
       "status": "completed",
       "description": "校团委的毕业季展演回顾确认本场演出共十首，链接中提供现场照片。",
       "programmeStatus": "not-announced",
@@ -395,11 +395,82 @@
         {
           "label": "国科大新闻网毕业季展演报道",
           "url": "https://news.ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm"
+        },
+        {
+          "label": "校团委：2023专场通知与公告节目单",
+          "url": "https://onestop.ucas.ac.cn/home/infob/02c2fc72-5455-4acc-b56a-904b6ffbc3a8/2",
+          "publishedOn": "2023-06-16"
         }
       ],
       "mediaIds": [
         "ucas-ethnic-orchestra-2023-stage"
-      ]
+      ],
+      "sourceNote": "校团委事先公告列出18:30开场及十首节目。"
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2022-zhongxia-xinhuo",
+      "title": "仲夏清韵·薪火相传",
+      "date": "2022-07-02",
+      "dateLabel": "2022-07-02",
+      "time": null,
+      "city": "北京",
+      "venue": "线上音乐会",
+      "status": "completed",
+      "description": "校团委主办，乐团与学生会承办的“仲夏清韵”第十三场专场，以线上形式汇集各校区团员的合奏、重奏与独奏作品。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "春江花月夜",
+          "note": "开场"
+        },
+        {
+          "title": "茉莉花"
+        },
+        {
+          "title": "沙漠玫瑰"
+        },
+        {
+          "title": "乱红"
+        },
+        {
+          "title": "青花瓷"
+        },
+        {
+          "title": "四季·春",
+          "composer": "维瓦尔第",
+          "note": "小提琴协奏"
+        },
+        {
+          "title": "花之圆舞曲",
+          "note": "四手联弹"
+        },
+        {
+          "title": "六月——船歌"
+        },
+        {
+          "title": "弦乐四重奏 Op.18 No.4",
+          "composer": "贝多芬",
+          "note": "第一乐章"
+        },
+        {
+          "title": "第二圆舞曲",
+          "composer": "肖斯塔科维奇",
+          "note": "包含竹笛、笙、圆号、琵琶、二胡和钢琴的混编"
+        },
+        {
+          "title": "赛马",
+          "note": "二胡独奏，结束曲"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "国科大新闻网：薪火相传线上专场回顾",
+          "url": "https://news.ucas.edu.cn/xydt/f4945a417b1f49bdb9b1c35de525c77b.htm",
+          "publishedOn": "2022-07-15"
+        }
+      ],
+      "sourceNote": "演出日期与11首曲目据校团委演后报道，按正文叙述次序整理。报道概称十余首，未据此将整理列表标为独立完整节目单。7月15日为报道日期，非演出日期。",
+      "mediaIds": []
     },
     {
       "id": "ucas-ethnic-orchestra-2020-graduation",
