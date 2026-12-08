@@ -33,7 +33,7 @@
     const items = [];
     for (const row of value.items) {
       if (!row || typeof row.id !== 'string'
-          || (!byId.has(row.id) && !/^(?:work|open):[a-z0-9][a-z0-9-]{0,117}$/.test(row.id))) {
+          || (!byId.has(row.id) && !/^(?:work|open|licensed):[a-z0-9][a-z0-9-]{0,117}$/.test(row.id))) {
         skipped.push(cleanText(row?.id, 100) || '未知条目');
         continue;
       }
@@ -100,6 +100,17 @@
     button.addEventListener('click', () => toggle(record.id));
     return button;
   }
+  function recordLinks(record) {
+    const links = [...(record.sourceLinks || []), ...(record.license ? [record.license] : []), ...(record.downloads || [])];
+    return links.filter(link => {
+      if (!link || typeof link.label !== 'string' || typeof link.url !== 'string') return false;
+      try {
+        const url = new URL(link.url, location.origin);
+        const local = link.url.startsWith('/scores/') && url.origin === location.origin;
+        return (local || url.protocol === 'https:') && !url.username && !url.password;
+      } catch (_) { return false; }
+    });
+  }
   function decorate() {
     document.querySelectorAll('.card,.edition-card').forEach(card => {
       const a = card.querySelector('h3 a');
@@ -158,6 +169,15 @@
       if (record) {
         heading.append(el('a', {href: record.url}, title));
         body.append(el('p', {class: 'meta'}, `${record.ensemble} · ${record.kind}`), el('p', {class: 'meta'}, record.version));
+        const links = recordLinks(record);
+        if (links.length) {
+          body.append(el('p', {class: 'meta'}, `${record.format} · ${record.access}`));
+          const detail = el('details', {class: 'plan-sources'});
+          detail.append(el('summary', {}, '原谱、许可与下载'));
+          const list = el('ul');
+          for (const link of links) { const row = el('li'); row.append(el('a', {href: link.url}, link.label)); list.append(row); }
+          detail.append(list); body.append(detail);
+        }
         const select = el('label', {class: 'plan-select'});
         const checkbox = el('input', {type: 'checkbox'});
         checkbox.checked = selected.has(item.id);
@@ -196,7 +216,7 @@
     const tr = el('tr'); tr.append(el('th', {scope: 'col'}, '对照项目'));
     for (const record of chosen) { const th = el('th', {scope: 'col'}); th.append(el('a', {href: record.url}, record.title)); tr.append(th); }
     const head = el('thead'); head.append(tr); table.append(head); const body = el('tbody');
-    const fields = [['编制 / 谱种', r => r.ensemble], ['署名', r => r.composer], ['版本', r => r.version], ['文件', r => r.partCount === null ? '按原站谱本与卷册取用' : `${r.partCount} 份独立分谱文件`], ['记谱版本', r => r.variants.length ? r.variants.join('、') : r.format], ['乐章', r => r.movements.length ? r.movements.join('、') : '参见具体谱本'], ['已登记乐器', r => r.instruments.length ? r.instruments.join('、') : '见原谱编制'], ['获取方式', r => r.access], ['核验记录', r => r.quality], ['排练情况', r => r.rehearsal]];
+    const fields = [['编制 / 谱种', r => r.ensemble], ['署名', r => r.composer], ['版本', r => r.version], ['文件', r => r.fileSummary || (r.partCount === null ? '按原站谱本与卷册取用' : `${r.partCount} 份独立分谱文件`)], ['记谱版本', r => r.variants.length ? r.variants.join('、') : r.format], ['乐章', r => r.movements.length ? r.movements.join('、') : '参见具体谱本'], ['已登记乐器', r => r.instruments.length ? r.instruments.join('、') : '见原谱编制'], ['获取方式', r => r.access], ['核验记录', r => r.quality], ['排练情况', r => r.rehearsal]];
     for (const [label, readValue] of fields) { const row = el('tr'); row.append(el('th', {scope: 'row'}, label)); chosen.forEach(record => row.append(el('td', {}, readValue(record)))); body.append(row); }
     table.append(body); $('comparison-content').replaceChildren(table); $('compare-dialog').showModal(); $('close-comparison').focus();
   }
@@ -206,12 +226,14 @@
     return '"' + text.replaceAll('"', '""') + '"';
   }
   function csv() {
-    const rows = [['曲序', '曲目', '编制或谱种', '版本', '时长分钟', '排练备注', '详情链接']];
+    const rows = [['曲序', '曲目', '编制或谱种', '版本', '时长分钟', '排练备注', '详情链接', '谱式', '获取与许可', '来源与下载入口']];
     plan.items.forEach((item, n) => {
       const record = byId.get(item.id);
       rows.push([n + 1, record?.title || item.id, record?.ensemble || '',
         record?.version || '目录暂不可用', item.minutes, item.note,
-        record ? 'https://taitai2025.github.io' + record.url : '']);
+        record ? 'https://taitai2025.github.io' + record.url : '',
+        record?.variants?.join('、') || record?.format || '', record?.access || '',
+        record ? recordLinks(record).map(link => `${link.label}: ${new URL(link.url, 'https://taitai2025.github.io').href}`).join('\n') : '']);
     });
     download(`国乐谱汇_选曲单_${fileDate()}.csv`, '\ufeff' + rows.map(row => row.map(csvCell).join(',')).join('\r\n') + '\r\n', 'text/csv;charset=utf-8');
   }

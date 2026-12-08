@@ -289,12 +289,16 @@ def voice_section(w, variants, search_aliases=None):
 </template>'''
     return f'<section class="shell" id="voices" data-part-work="{escape(w["slug"],quote=True)}" data-part-tags="{release_tags}"><h2>分谱文件索引</h2><p class="meta">展开声部可核对文件名和实际页数。已发布单件链接的分谱可直接打开 PDF。兼奏、备用和不同谱式分别显示，PDF 使用该版本原有口令。</p>{search}<div class="voice-index">{"".join(lines)}</div><p hidden data-filter-empty class="callout">没有匹配文件。试试乐器原名、简谱版本或乐章。</p><p class="actions">{links}</p>{preview}</section>'
 
-def instruments_page(works, families, search_aliases):
+def instruments_page(works, families, search_aliases, licensed=()):
     library={}
     for work in works:
         canonicals={name for line in work['roster'] for name in line['instruments']}
         for name in canonicals:
-            library.setdefault(name,[]).append(work)
+            library.setdefault(name,[]).append({'title':work['title'],
+                'url':get_details(work)+'?'+urlencode({'q':name})+'#voices'})
+    for record in licensed:
+        for name,url in record.get('instrumentLinks',{}).items():
+            library.setdefault(name,[]).append({'title':record['title'],'url':url,'kind':record['kind']})
     cards=[]
     categories={}
     for family,names in families.items():
@@ -305,8 +309,8 @@ def instruments_page(works, families, search_aliases):
             categories[name]=family
             rows=[]
             for w in group:
-                url=get_details(w)+'?'+urlencode({'q':name})+'#voices'
-                rows.append('<li>'+anchor(url,w['title'])+'</li>')
+                label=w['title']+(' · '+w['kind'] if w.get('kind') else '')
+                rows.append('<li>'+anchor(w['url'],label)+'</li>')
             lookup=' '.join([*instrument_terms([name], search_aliases),family,*(w['title'] for w in group)])
             cards.append(f'<article class="card"{filter_attr(lookup,family)}><h3>{escape(name)}</h3><p class="meta">{escape(family)} · {len(group)} 个曲目版本</p><ul class="compact-list">{"".join(rows)}</ul></article>')
     assert set(categories)==set(library)
@@ -528,7 +532,7 @@ def main():
     edition_data, publication = score_publication.read(works)
     search_aliases=roster_data.get('searchAliases',{})
     work_pages(works,parts,publication,search_aliases)
-    instruments_page(works,roster_data['families'],search_aliases)
+    instruments_page(works,roster_data['families'],search_aliases,licensed_arrangements.collection_records())
     open_pages(opens)
     licensed_arrangements.build(sys.modules[__name__])
     source_page(sources)

@@ -67,7 +67,7 @@ def summer_card(api, scope=ACCESS):
     return api.card('暑假',desc,SUMMER,badges=('CC BY-NC 4.0',),meta='旋律谱 · 4 份独立简谱',attrs=attrs)
 
 
-def single_voice_downloads(api,route,measures,modes):
+def checked_single_edition(route,measures,modes):
     slug=route.strip('/').split('/')[-1]
     edition=json.loads((ROOT/route.lstrip('/')/'edition.json').read_text(encoding='utf-8'))
     if edition['license']!='https://creativecommons.org/licenses/by-nc/4.0/' or edition['measures']!=measures:
@@ -76,13 +76,61 @@ def single_voice_downloads(api,route,measures,modes):
         raise ValueError(f'Score editions are incomplete or out of order for {slug}')
     verified_file(route+slug+'-book.pdf',edition['book_sha256'],'pdf')
     verified_file(route+slug+'-jianpu.zip',edition['zip_sha256'],'zip')
+    for row in edition['scores']:
+        verified_file(route+row['path'],row['sha256'],'pdf')
+    return edition
+
+
+def collection_records():
+    """Index only existing licensed downloads; keep protected-work counts separate."""
+    quartet=checked_edition()
+    march=checked_single_edition(MARCH,63,('fixed','movable'))
+    summer=checked_single_edition(SUMMER,42,('fixed-chords','movable-chords','fixed','movable'))
+    specs=(
+        (WORK,'梦空间','18/01-19','四重奏','简谱分谱',quartet,
+         '96 份独立分谱（16 份全曲、80 份分段）',
+         'D 大笛、中胡、大提琴、低音提琴。79 小节，附五段分谱；分段谱随 ZIP 提供。'),
+        (MARCH,'凯旋曲','17/09-18','独奏旋律','独奏简谱',march,
+         '2 份独奏简谱（固定调、首调）',
+         '63 小节的单条独奏旋律，提供固定调和首调。未登记特定乐器声部。'),
+        (SUMMER,'暑假','16/05-10','旋律谱（可附原和弦）','旋律简谱',summer,
+         '4 份旋律简谱（两种调法，各有附和弦或单行版本）',
+         '42 小节。保留原和弦及反复导航；附和弦版没有另配伴奏声部。'),
+    )
+    records=[]
+    for route,title,opus,ensemble,notation,edition,file_summary,summary in specs:
+        slug=route.strip('/').split('/')[-1]
+        rows=edition.get('full_parts',edition.get('scores',[]))
+        instruments=list(dict.fromkeys(row['part'] for row in rows if 'part' in row))
+        part_links={row['part']:route+'#part-'+row['part_slug'] for row in rows if 'part' in row}
+        records.append({
+            'id':'licensed:'+slug,'slug':slug,'kind':ACCESS,'title':title,'url':route,
+            'composer':'麥文泰（Mun-Thye Mak）','ensemble':ensemble,'format':notation,
+            'version':'本站简谱 · 作品号 '+opus,'partCount':edition.get('parts_count',len(rows)),
+            'fileSummary':file_summary,'instruments':instruments,'instrumentLinks':part_links,
+            'movements':[],'summary':summary,
+            'access':'本站直接下载 · CC BY-NC 4.0（署名、非商业）',
+            'quality':'文件清单与 SHA-256 已核对；谱面校对记录见作品页',
+            'rehearsal':'尚未登记实际试奏',
+            'variants':list(dict.fromkeys(row.get('mode',row.get('label')) for row in rows)),
+            'sourceLinks':[{'label':'作曲者曲目目录','url':edition['source_page']},
+                           {'label':'作曲者原谱','url':edition['original_score']}],
+            'license':{'label':'CC BY-NC 4.0','url':edition['license']},
+            'downloads':[{'label':'简谱合订 PDF','url':route+slug+'-book.pdf'},
+                         {'label':'独立谱与合订 ZIP','url':route+slug+'-jianpu.zip'}],
+        })
+    return records
+
+
+def single_voice_downloads(api,route,measures,modes):
+    slug=route.strip('/').split('/')[-1]
+    edition=checked_single_edition(route,measures,modes)
     book=api.anchor(route+slug+'-book.pdf',f'打开合订 PDF · {edition["book_pages"]} 页','button primary')
     zipped=api.anchor(route+slug+'-jianpu.zip','下载独立谱与合订 ZIP','button')
     source=api.anchor(edition['original_score'],'查看作曲者原谱','button')
     actions='<div class="hero-actions">'+book+zipped+source+'</div>'
     scores=[]
     for row in edition['scores']:
-        verified_file(route+row['path'],row['sha256'],'pdf')
         pages=row['pages']
         side='左' if row['first_page_side']=='left' else '右'
         scores.append(f'<li>{api.anchor(route+row["path"],row["label"])} <small>{pages} 页 · {side}页起</small></li>')
@@ -143,7 +191,8 @@ def build(api):
         link=api.anchor(WORK+row['path'],version)
         side='左' if row['first_page_side']=='left' else '右'
         grouped[row['part']].append(f'<li>{link} <small>{row["pages"]} 页 · {side}页起</small></li>')
-    cards=[f'<article class="card"><h3>{escape(part)}</h3><ul>{"".join(grouped[part])}</ul></article>' for part in PARTS]
+    part_slugs={row['part']:row['part_slug'] for row in edition['full_parts']}
+    cards=[f'<article class="card" id="part-{escape(part_slugs[part],quote=True)}"><h3>{escape(part)}</h3><ul>{"".join(grouped[part])}</ul></article>' for part in PARTS]
     detail+=api.block('全曲独立分谱',api.grid(cards)+'<p>意识、潜意识、无意识、意识过渡、回意识的单段分谱随上方 ZIP 一同提供。低音提琴沿用原记谱，实际低八度。</p>')
     terms='原作 © 2018–2026 Mun-Thye Mak。国乐同台进行简谱转写、版式编辑并加上取自原作的旋律提示，使用署名—非商业性使用 4.0 国际许可。引用或分发时保留原作署名与改动说明。商业使用请向权利人另行取得许可。'
     catalogue=api.anchor(edition['source_page'],'作曲者曲目及原分谱')
