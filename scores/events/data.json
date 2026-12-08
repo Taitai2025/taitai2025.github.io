@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-08T21:36:30+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T22:01:26+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -1307,6 +1307,36 @@
       "reviewState": "source-verified"
     },
     {
+      "sourceName": "臺灣國樂團／文化部藝文活動平台",
+      "sourceUrl": "https://event.culture.tw/mocweb/reg/NCFTA/Detail.init.ctr?actId=65113",
+      "title": "臺灣國樂團《聲動．無界》",
+      "sourceTitle": "臺灣國樂團《聲動．無界》",
+      "performer": "臺灣國樂團；指揮許瀞心；顏挺、許妙伊、萬蓉喬",
+      "venue": "臺灣戲曲中心大表演廳",
+      "city": "台北",
+      "starts": [
+        "2027-01-16T14:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "summary": "五部作品的民族管弦乐专场，含打击协奏曲、琵琶与二胡双协奏曲，以及关廼忠第四交响乐台湾首演。",
+      "evidence": "官方活动页列明2027/01/16 14:30、臺灣戲曲中心大表演廳，并逐项列出五部作品与演出团队。",
+      "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
+      "verifiedAt": "2026-12-08T21:56:32+08:00",
+      "lastAttemptAt": "2026-12-08T21:56:32+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "9d08891dad66ca6ae79cbee1d6ac8578d23a5a3f2f43a6f39cf0ff8eea72ee21",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "風馳",
+        "甦夢曦鳴",
+        "嫁魅",
+        "園影",
+        "第四交響樂"
+      ],
+      "sourceId": "taiwan-nco-cultural-events",
+      "id": "event-74e331aa824787"
+    },
+    {
       "id": "event-9fb33e86f5caa8",
       "sourceId": "ncpa-beijing-arts-weekend-2026-27",
       "sourceName": "国家大剧院 · 北京艺术中心河畔时光",
@@ -1381,6 +1411,31 @@
       "reviewState": "source-verified"
     },
     {
+      "sourceName": "国家大剧院 · 北京艺术中心河畔时光",
+      "sourceUrl": "https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/",
+      "title": "国韵春潮——北京民族乐团新春音乐会",
+      "sourceTitle": "国韵春潮——北京民族乐团新春音乐会",
+      "performer": "北京民族乐团玖乐室内乐组合",
+      "venue": "北京艺术中心·小剧场",
+      "city": "北京",
+      "starts": [
+        "2027-01-30T14:30+08:00"
+      ],
+      "kind": "民族室内乐",
+      "summary": "河畔时光周末音乐会系列，由北京民族乐团玖乐室内乐组合演出。",
+      "evidence": "国家大剧院官方系列页列明2027/01/30 14:30、北京艺术中心-小剧场及演出组合。",
+      "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
+      "verifiedAt": "2026-12-08T21:56:32+08:00",
+      "lastAttemptAt": "2026-12-08T21:56:32+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "54da321c9b0173143287d60e30481776464312618828dbc4416fe4f287ed605b",
+      "reviewState": "source-verified",
+      "programmeHighlights": [],
+      "sourceEntry": "jiuyue-newyear-2027",
+      "sourceId": "ncpa-beijing-arts-weekend-2026-27",
+      "id": "event-14d7e8cadb4b5d"
+    },
+    {
       "title": "2027香港青年中乐团周年音乐会「中乐珍选」",
       "sourceTitle": "2027香港青年中乐团周年音乐会「中乐珍选」",
       "venue": "沙田大会堂演奏厅",
@@ -1411,6 +1466,30 @@
         "贝壳的故事",
         "陇上春潮"
       ]
+    },
+    {
+      "sourceName": "YOUNG剧场官方微博／新浪公开正文",
+      "sourceUrl": "https://www.sina.cn/news/detail/5368747024976387.html",
+      "title": "上海民族乐团新春音乐会《国乐中的十二生肖》",
+      "sourceTitle": "上海民族乐团新春音乐会《国乐中的十二生肖》",
+      "performer": "上海民族乐团",
+      "venue": "YOUNG剧场·主剧场",
+      "city": "上海",
+      "starts": [
+        "2027-02-11T14:00+08:00"
+      ],
+      "kind": "国乐舞台与跨界",
+      "summary": "以十二生肖为主题的十二部委约原创民乐作品，结合多媒体水墨角色呈现。公开售票的公益音乐会。",
+      "evidence": "页面署名及认证为YOUNG剧场官方微博，列明2027年2月11日14:00、主剧场、12部作品及公益场票价。",
+      "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
+      "verifiedAt": "2026-12-08T21:56:32+08:00",
+      "lastAttemptAt": "2026-12-08T21:56:32+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "72d098c1a8e224c2ddfef11ff31e9d2bb17723adf1786a9a7b9805623a448e58",
+      "reviewState": "source-verified",
+      "programmeHighlights": [],
+      "sourceId": "young-theatre-official-social-zodiac",
+      "id": "event-d6aa7854971bc1"
     },
     {
       "title": "丝路雅韵•《花好月圆》 新春民族管弦音乐会",
@@ -1503,6 +1582,30 @@
       "lastAttemptAt": "2026-12-08T17:40:48+08:00"
     },
     {
+      "sourceName": "桃園市國樂團官方演出详情",
+      "sourceUrl": "https://tyuco.taoyuancf.org.tw/Event/Detail/451",
+      "title": "《和鳴・迎春》桃園市國樂團新春音樂會",
+      "sourceTitle": "《和鳴・迎春》桃園市國樂團新春音樂會",
+      "performer": "桃園市國樂團；日本太鼓陽介；莊于瑢、林裕朋、陳冠宏",
+      "venue": "中壢藝術館音樂廳",
+      "city": "桃园",
+      "starts": [
+        "2027-02-20T19:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "summary": "传统经典与新作交织的新春专场，包含太鼓与国乐合作以及大提琴、唢呐协奏。",
+      "evidence": "乐团演出详情页主信息列明2027.02.20、19:30、中壢藝術館音樂廳；官方乐季公告亦一致。",
+      "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
+      "verifiedAt": "2026-12-08T21:56:32+08:00",
+      "lastAttemptAt": "2026-12-08T21:56:32+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "3b2df61932dd32e7b06b6358896519e7832bb67cacdbb283bc28d427bb462793",
+      "reviewState": "source-verified",
+      "programmeHighlights": [],
+      "sourceId": "taoyuan-orchestra-spring-2027",
+      "id": "event-35863c178bf110"
+    },
+    {
       "title": "心樂集 — 青蔥篇",
       "sourceTitle": "心樂集 — 青蔥篇",
       "venue": "香港中樂團演奏廳",
@@ -1568,6 +1671,30 @@
       "verificationMethod": "official-page-manual",
       "sourceSha256": "",
       "reviewState": "source-verified"
+    },
+    {
+      "sourceName": "桃園市國樂團官方演出详情",
+      "sourceUrl": "https://tyuco.taoyuancf.org.tw/Event/Detail/452",
+      "title": "《青鋒初鳴》桃園之星·芽綠迎風 VIII",
+      "sourceTitle": "《青鋒初鳴》桃園之星·芽綠迎風 VIII",
+      "performer": "桃園市國樂團；指揮詹秉翔；游姝昱、郭韋君、蔡忠祈、蕭士欣",
+      "venue": "中壢藝術館音樂廳",
+      "city": "桃园",
+      "starts": [
+        "2027-03-28T14:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "summary": "桃園之星系列青年演奏家专场，包含二胡、古筝演奏与双阮协奏。",
+      "evidence": "官方独立详情列明2027.03.28、14:30、中壢藝術館音樂廳，官方乐季与主办方OPENTIX详情交叉一致。",
+      "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
+      "verifiedAt": "2026-12-08T21:56:32+08:00",
+      "lastAttemptAt": "2026-12-08T21:56:32+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "9d7836b2fd2aa67979af2cb02469a1fe96a56b5d3a46f09e2821145ad5d870a7",
+      "reviewState": "source-verified",
+      "programmeHighlights": [],
+      "sourceId": "taoyuan-orchestra-young-stars-2027",
+      "id": "event-df436c6f4fb045"
     }
   ],
   "sources": [
@@ -1753,7 +1880,7 @@
       "url": "https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/",
       "mode": "manual",
       "checkedAt": "2026-11-30T07:41:58+08:00",
-      "eventsVerified": 2,
+      "eventsVerified": 3,
       "errors": [],
       "state": "manual-only",
       "pastArchived": 0
@@ -2066,6 +2193,38 @@
       "checkedAt": "2026-12-08T21:36:30+08:00",
       "state": "manual-only",
       "eventsVerified": 2,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "taiwan-nco-cultural-events",
+      "checkedAt": "2026-12-08T21:56:32+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "young-theatre-official-social-zodiac",
+      "checkedAt": "2026-12-08T21:56:32+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "taoyuan-orchestra-spring-2027",
+      "checkedAt": "2026-12-08T21:56:32+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "taoyuan-orchestra-young-stars-2027",
+      "checkedAt": "2026-12-08T21:56:32+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
       "pastArchived": 0,
       "errors": []
     }

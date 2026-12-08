@@ -179,7 +179,8 @@
       "mode": "manual",
       "entries": [
         "minzu-university",
-        "broadcast-orchestra"
+        "broadcast-orchestra",
+        "jiuyue-newyear-2027"
       ],
       "entryEvidence": "official-page-manual"
     },
@@ -464,6 +465,30 @@
         "2026-12-19-wang-xi"
       ],
       "entryEvidence": "official-page-manual"
+    },
+    {
+      "id": "taiwan-nco-cultural-events",
+      "name": "臺灣國樂團／文化部藝文活動平台",
+      "url": "https://event.culture.tw/mocweb/reg/NCFTA/Detail.init.ctr?actId=65113",
+      "mode": "manual"
+    },
+    {
+      "id": "young-theatre-official-social-zodiac",
+      "name": "YOUNG剧场官方微博／新浪公开正文",
+      "url": "https://www.sina.cn/news/detail/5368747024976387.html",
+      "mode": "manual"
+    },
+    {
+      "id": "taoyuan-orchestra-spring-2027",
+      "name": "桃園市國樂團官方演出详情",
+      "url": "https://tyuco.taoyuancf.org.tw/Event/Detail/451",
+      "mode": "manual"
+    },
+    {
+      "id": "taoyuan-orchestra-young-stars-2027",
+      "name": "桃園市國樂團官方演出详情",
+      "url": "https://tyuco.taoyuancf.org.tw/Event/Detail/452",
+      "mode": "manual"
     }
   ]
 }
