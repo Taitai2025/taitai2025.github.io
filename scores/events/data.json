@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-11-30T17:52:29+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T14:10:45+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -44,10 +44,10 @@
       "sourceName": "沈阳音乐学院 · 艺术实践中心",
       "sourceUrl": "https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "6f8d40e8c47f90415c8d993e5c8c9195daf9f6398f8d31038c17fe662ab27b4b",
+      "sourceSha256": "e712c9c59f2f529fe453e70471cfb99199ad000bd4b3b021cfac42d128a6282f",
       "reviewState": "source-verified"
     },
     {
@@ -147,8 +147,8 @@
       "sourceName": "中央民族乐团 · 演出预告",
       "sourceUrl": "https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55a4029883576b0b2d94793.shtml",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "6ad853ad3fdc226ef242d69eff31f6b580b40825283567642d750b5307c55df4",
       "reviewState": "source-verified"
@@ -249,6 +249,29 @@
       "sourceEntry": "minzu-university"
     },
     {
+      "sourceId": "beijing-culture-list-2026-dec13-stage-giants",
+      "sourceName": "北京市文化和旅游局 · 当周演出信息",
+      "sourceUrl": "https://whlyj.beijing.gov.cn/spxx/content/202305/t20230519_3108207.html",
+      "title": "“舞台巨人”经典民族管弦乐作品音乐会",
+      "starts": [
+        "2026-12-13T19:30+08:00"
+      ],
+      "performer": "中国广播民族乐团",
+      "city": "北京",
+      "venue": "国家大剧院·音乐厅",
+      "kind": "民族管弦乐",
+      "summary": "列于北京市文化和旅游局 12 月 7 日至 13 日演出信息第 221 项。",
+      "id": "event-070b87cf67278e",
+      "sourceTitle": "“舞台巨人”经典民族管弦乐作品音乐会",
+      "evidence": "2026-12-13T19:30+08:00 · 国家大剧院·音乐厅",
+      "firstVerifiedAt": "2026-12-08T14:10:45+08:00",
+      "verifiedAt": "2026-12-08T14:10:45+08:00",
+      "lastAttemptAt": "2026-12-08T14:10:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
+    },
+    {
       "id": "event-afcacc3c26e5f0",
       "sourceId": "ncpa-beijing-orchestra-dec-2026",
       "sourceName": "国家大剧院智慧管家 · 开票公告",
@@ -310,10 +333,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Passing-The-Torch.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "e3ac65e61168f0b361ff5a40775160b286974513885e584c752edcd07934d0c1",
+      "sourceSha256": "9b506025323eb5eb4cae9ff1624ef950633f54416bca5c7b909e455a2c6e9201",
       "reviewState": "source-verified"
     },
     {
@@ -355,8 +378,8 @@
       "sourceName": "北京大学百周年纪念讲堂 · 音乐",
       "sourceUrl": "https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd704b4840eb99919e8f788aa5eb.htm",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "40b9c902d5769a589d742028be2764fc420984798e56e05284cb39341116bc25",
       "reviewState": "source-verified",
@@ -416,6 +439,29 @@
       "reviewState": "source-verified"
     },
     {
+      "sourceId": "ncpa-guoyun-youzhang-new-year-2027",
+      "sourceName": "国家大剧院智慧管家 · 官方票务公告",
+      "sourceUrl": "https://www.sina.cn/news/detail/5369916536128262.html",
+      "title": "“国韵悠长”2027民族管弦乐新年音乐会",
+      "starts": [
+        "2026-12-23T19:30+08:00"
+      ],
+      "performer": "苏州民族管弦乐团",
+      "city": "北京",
+      "venue": "国家大剧院·音乐厅",
+      "kind": "民族管弦乐",
+      "sourceChannel": "ticketing",
+      "id": "event-d4ff5c9ae7bca7",
+      "sourceTitle": "“国韵悠长”2027民族管弦乐新年音乐会",
+      "evidence": "2026-12-23T19:30+08:00 · 国家大剧院·音乐厅",
+      "firstVerifiedAt": "2026-12-08T14:10:45+08:00",
+      "verifiedAt": "2026-12-08T14:10:45+08:00",
+      "lastAttemptAt": "2026-12-08T14:10:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
+    },
+    {
       "title": "张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会",
       "sourceTitle": "张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会",
       "venue": "澳门伦敦人综艺馆",
@@ -440,10 +486,33 @@
       "sourceName": "澳门伦敦人 · 官方演出公告",
       "sourceUrl": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "ca8324d3b01d4d969a4cfba885ed0662af6902b6c5758ba7f670639baea3b62e",
+      "reviewState": "source-verified"
+    },
+    {
+      "sourceId": "bpac-ccmusic-new-year-2027",
+      "sourceName": "国家大剧院智慧管家 · 北京艺术中心官方票务公告",
+      "sourceUrl": "https://www.sina.cn/news/detail/5369916517519763.html",
+      "title": "“国乐新章 万象迎春”中国音乐学院民族乐团新年音乐会",
+      "starts": [
+        "2026-12-26T14:30+08:00"
+      ],
+      "performer": "中国音乐学院民族乐团",
+      "city": "北京",
+      "venue": "北京艺术中心·音乐厅",
+      "kind": "民族管弦乐",
+      "sourceChannel": "ticketing",
+      "id": "event-2495a37efb4629",
+      "sourceTitle": "“国乐新章 万象迎春”中国音乐学院民族乐团新年音乐会",
+      "evidence": "2026-12-26T14:30+08:00 · 北京艺术中心·音乐厅",
+      "firstVerifiedAt": "2026-12-08T14:10:45+08:00",
+      "verifiedAt": "2026-12-08T14:10:45+08:00",
+      "lastAttemptAt": "2026-12-08T14:10:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
       "reviewState": "source-verified"
     },
     {
@@ -462,10 +531,10 @@
       "sourceName": "台北市立国乐团 · 官方演出信息",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E25D586D5E5D&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "cdc485fd5d736876adaea67936b4ef4ac46a6db2aaa58ba0c768da67f6d62412",
+      "sourceSha256": "f607ba9733c7dddc5e1bf8026fc69ad669261ab935fcd87ab3f56af5580387f2",
       "reviewState": "source-verified"
     },
     {
@@ -530,6 +599,59 @@
       "summary": "节目依售票页公布，包括竹笛协奏《楚颂》、古筝协奏《如是》与《太阳颂》。"
     },
     {
+      "sourceId": "langfang-guangbo-new-year-2027",
+      "sourceName": "丝绸之路国际艺术交流中心 · 官方微博公告",
+      "sourceUrl": "https://www.sina.cn/news/detail/5361938419680151.html",
+      "title": "大型民族交响戏剧《山河如愿》",
+      "starts": [
+        "2026-12-31T19:30+08:00"
+      ],
+      "performer": "中国广播民族乐团",
+      "city": "廊坊",
+      "venue": "丝绸之路国际艺术交流中心·歌剧厅",
+      "kind": "国乐舞台与跨界",
+      "summary": "中国广播民族乐团 2027 新年音乐会，结合民族管弦乐、戏剧、合唱与朗诵。",
+      "id": "event-fa9bb52bb9891e",
+      "sourceTitle": "大型民族交响戏剧《山河如愿》",
+      "evidence": "2026-12-31T19:30+08:00 · 丝绸之路国际艺术交流中心·歌剧厅",
+      "firstVerifiedAt": "2026-12-08T14:10:45+08:00",
+      "verifiedAt": "2026-12-08T14:10:45+08:00",
+      "lastAttemptAt": "2026-12-08T14:10:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
+    },
+    {
+      "sourceId": "rizhao-chuguang-tianlai-new-year-2027",
+      "sourceName": "山东海洋文旅 · 主办方公告（澎湃号转载）",
+      "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34644466",
+      "title": "2027“初光天籁”迎新音乐会",
+      "starts": [
+        "2026-12-31T19:30+08:00"
+      ],
+      "performer": "中国煤矿文工团民乐团",
+      "city": "日照",
+      "venue": "日照市文博中心南区（原会展中心）",
+      "kind": "民族管弦乐",
+      "summary": "主办方公告标注 12 月 18 日 12:00 开票。",
+      "programmeHighlights": [
+        "春节序曲",
+        "我的祖国",
+        "百鸟朝凤",
+        "瑶族舞曲",
+        "太阳颂（选段）"
+      ],
+      "id": "event-5477d3cde4cf2d",
+      "sourceTitle": "2027“初光天籁”迎新音乐会",
+      "evidence": "2026-12-31T19:30+08:00 · 日照市文博中心南区（原会展中心）",
+      "firstVerifiedAt": "2026-12-08T14:10:45+08:00",
+      "verifiedAt": "2026-12-08T14:10:45+08:00",
+      "lastAttemptAt": "2026-12-08T14:10:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
+    },
+    {
       "title": "谭盾《太空·贝多芬》2027新年音乐会",
       "sourceTitle": "谭盾《太空·贝多芬》2027新年音乐会",
       "venue": "海心剧院",
@@ -545,8 +667,8 @@
       "sourceName": "上海普陀文旅 · 海心剧院演出公告",
       "sourceUrl": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
       "firstVerifiedAt": "2026-11-30T03:17:05+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
       "reviewState": "source-verified"
@@ -624,10 +746,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Commander-Hu.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "2ae694423ee12cf814a55909f888f5ac73b6dc02a290813b6b78a11745051997",
+      "sourceSha256": "d89f3c7229f0e9010eba1e228159883b06fef7fc0c952594d9c1c63974223038",
       "reviewState": "source-verified"
     },
     {
@@ -669,10 +791,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "28fdc472ba7d46cb55cfb2b5b73de522b4ad061498940cdbd31066de487ed441",
+      "sourceSha256": "4a8388c33dfc6eedb97bf99b5978c5b1c18df8f3f8afbfe8f6f0dce29cc6d309",
       "reviewState": "source-verified"
     },
     {
@@ -691,10 +813,32 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Musics-From-The-Heart---Budding-Composers.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-11-30T17:52:29+08:00",
-      "lastAttemptAt": "2026-11-30T17:52:29+08:00",
+      "verifiedAt": "2026-12-07T17:50:45+08:00",
+      "lastAttemptAt": "2026-12-07T17:50:45+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "c9dfdb722e06e18671ae4bfa8e2aadc59ff74b8714cda03e02ed5e00e975a99e",
+      "reviewState": "source-verified"
+    },
+    {
+      "title": "中樂清唱劇《帝女花》 為中樂團、旁白及六位歌者而作",
+      "sourceTitle": "中樂清唱劇《帝女花》 為中樂團、旁白及六位歌者而作",
+      "venue": "香港文化中心音樂廳",
+      "city": "香港",
+      "starts": [
+        "2027-03-05T20:00+08:00"
+      ],
+      "performer": "香港中乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2027-03-05T20:00+08:00 · 香港文化中心音樂廳",
+      "id": "event-388588ea28cafc",
+      "sourceId": "hkco",
+      "sourceName": "香港中乐团 · 音乐会一览",
+      "sourceUrl": "https://www.hkco.org/tc/Concerts/The-Flower-Princess.html",
+      "firstVerifiedAt": "2026-12-07T17:50:45+08:00",
+      "verifiedAt": "2026-12-08T14:10:45+08:00",
+      "lastAttemptAt": "2026-12-08T14:10:45+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "2ac5112579e648aecdc69526a0bc0b73303f17724792389e728250e26dba9acf",
       "reviewState": "source-verified"
     }
   ],
@@ -703,7 +847,7 @@
       "id": "cnto",
       "url": "https://www.cnto.net.cn/ccno/ycyg/yanchuzixun_list.shtml",
       "mode": "discover",
-      "checkedAt": "2026-11-30T17:52:29+08:00",
+      "checkedAt": "2026-12-07T17:50:45+08:00",
       "eventsVerified": 1,
       "errors": [
         {
@@ -734,7 +878,7 @@
       "id": "pku",
       "url": "https://hall.pku.edu.cn/hdgp/zxyc/l/index.htm",
       "mode": "discover",
-      "checkedAt": "2026-11-30T17:52:29+08:00",
+      "checkedAt": "2026-12-07T17:50:45+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -744,7 +888,7 @@
       "id": "hkco",
       "url": "https://www.hkco.org/tc/Concerts/Events.html",
       "mode": "discover",
-      "checkedAt": "2026-11-30T17:52:29+08:00",
+      "checkedAt": "2026-12-07T17:50:45+08:00",
       "eventsVerified": 5,
       "errors": [
         {
@@ -783,7 +927,7 @@
       "id": "tco",
       "url": "https://www.tco.gov.taipei/",
       "mode": "discover",
-      "checkedAt": "2026-11-30T17:52:29+08:00",
+      "checkedAt": "2026-12-07T17:50:45+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -793,7 +937,7 @@
       "id": "londoner",
       "url": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
       "mode": "verify",
-      "checkedAt": "2026-11-30T17:52:29+08:00",
+      "checkedAt": "2026-12-07T17:50:45+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -803,7 +947,7 @@
       "id": "sycm",
       "url": "https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1",
       "mode": "verify",
-      "checkedAt": "2026-11-30T17:52:29+08:00",
+      "checkedAt": "2026-12-07T17:50:45+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -858,7 +1002,7 @@
       "id": "shanghai-putuo-tan-dun",
       "url": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
       "mode": "verify",
-      "checkedAt": "2026-11-30T17:52:29+08:00",
+      "checkedAt": "2026-12-07T17:50:45+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -905,6 +1049,51 @@
       "url": "https://www.showstart.com/event/316182",
       "mode": "manual",
       "checkedAt": "2026-12-01T00:36:43+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only"
+    },
+    {
+      "id": "beijing-culture-list-2026-dec13-stage-giants",
+      "url": "https://whlyj.beijing.gov.cn/spxx/content/202305/t20230519_3108207.html",
+      "mode": "manual",
+      "checkedAt": "2026-12-08T14:10:45+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only"
+    },
+    {
+      "id": "ncpa-guoyun-youzhang-new-year-2027",
+      "url": "https://www.sina.cn/news/detail/5369916536128262.html",
+      "mode": "manual",
+      "checkedAt": "2026-12-08T14:10:45+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only"
+    },
+    {
+      "id": "bpac-ccmusic-new-year-2027",
+      "url": "https://www.sina.cn/news/detail/5369916517519763.html",
+      "mode": "manual",
+      "checkedAt": "2026-12-08T14:10:45+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only"
+    },
+    {
+      "id": "langfang-guangbo-new-year-2027",
+      "url": "https://www.sina.cn/news/detail/5361938419680151.html",
+      "mode": "manual",
+      "checkedAt": "2026-12-08T14:10:45+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only"
+    },
+    {
+      "id": "rizhao-chuguang-tianlai-new-year-2027",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34644466",
+      "mode": "manual",
+      "checkedAt": "2026-12-08T14:10:45+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "manual-only"

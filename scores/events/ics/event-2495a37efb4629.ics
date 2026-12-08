@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-2495a37efb4629-202612261430@taitai2025.github.io
+DTSTAMP:20261208T061045Z
+DTSTART:20261226T063000Z
+SUMMARY:“国乐新章 万象迎春”中国音乐学院民族乐团新年
+ 音乐会
+LOCATION:北京 · 北京艺术中心·音乐厅
+DESCRIPTION:售票方公告最后核验：2026-12-08。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n国家大剧
+ 院智慧管家 · 北京艺术中心官方票务公告：https://www.sina
+ .cn/news/detail/5369916517519763.html
+URL:https://www.sina.cn/news/detail/5369916517519763.html
+END:VEVENT
+END:VCALENDAR
