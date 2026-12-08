@@ -1,0 +1,1174 @@
+{
+  "slug": "caiyun-zhuiyue",
+  "tag": "minyue-jianpu-gb2025-caiyun-zhuiyue-20261208-v1",
+  "title": "彩云追月（第二稿）· 简谱与矢量总谱独立复核版",
+  "body": "任光作曲、彭修文改编《彩云追月》第二稿（1996年2月12日），据指定的彭修文作品集第108项总谱转录。\n\n19种乐器 × 固定调／首调 × 带／不带主旋律提示，共76份独立简谱（179页）；另附181页分谱合订本、12页矢量五线谱总谱。单曲连续67小节，不另造分乐章版本。完整交付包含可编辑MusicXML、原谱处理说明、最终候选冻结清单与独立内容、排版审查记录。\n\n简谱及五线谱分别核对GB/T 46845—2025、GB/T 46846—2025的适用条款；排版采用紧凑行距，并将各行含末行对齐右边界。修订和审查绑定本版具体文件，不作官方认证声明。\n\n附件沿用本站既有密码查阅方式；原作品及原谱权利归相应权利人。",
+  "candidate_freeze_sha256": "b3c419bceeada7556829cf9a86fe7c322ffac56831dfcedd8cbe131b116860c8",
+  "content_review_sha256": "307c6328e701389a40ea8adfd0da3d63b45e5e5f3076dc1cbf085ac2cf30ba56",
+  "layout_review_sha256": "c596e27ad30067df6a4f28b66b9e6da8ec85d7f0fad135b979b332db2292006b",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "part_count": 76,
+  "parts": [
+    {
+      "part": "dizi_short",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_短膜笛_固定调_带主旋律.pdf",
+      "bytes": 173460,
+      "sha256": "997a3021194c7d14a576c6248891d73106f0e5d2c68874a4ca41b05d17842ab0"
+    },
+    {
+      "part": "dizi_long",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_长膜笛_固定调_带主旋律.pdf",
+      "bytes": 175236,
+      "sha256": "f13baad356a360f9544e006777929c33e7418891a9315142daae0936eb199da3"
+    },
+    {
+      "part": "xindi",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_新笛_固定调_带主旋律.pdf",
+      "bytes": 182727,
+      "sha256": "a9edf3145223cc6de56fc8b6bea803296d4e3a8d8519738b4f1e5553a5c1f164"
+    },
+    {
+      "part": "sheng_high",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 4,
+      "movement": null,
+      "filename": "彩云追月_高音笙_固定调_带主旋律.pdf",
+      "bytes": 184352,
+      "sha256": "4d33d1200c2b1d2cb37bdaae4bcec1191b981ce88752605412d6b7c02c979b0d"
+    },
+    {
+      "part": "sheng_mid",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 4,
+      "movement": null,
+      "filename": "彩云追月_中音笙_固定调_带主旋律.pdf",
+      "bytes": 192883,
+      "sha256": "86acd57670e25a9853887f89103499284061a6569e5b091ec089f72ae9093bb1"
+    },
+    {
+      "part": "suona_low",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_低音喉管_固定调_带主旋律.pdf",
+      "bytes": 183542,
+      "sha256": "5ac46cb9503b5feacdbbfd556fea5ab749dd5f5d08dda7b9854c354e1e33c613"
+    },
+    {
+      "part": "yangqin",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_扬琴_固定调_带主旋律.pdf",
+      "bytes": 197468,
+      "sha256": "d389247a65a95a2f9232bb6e542b8b4ebcb3304c42e92e4a9a571a9b4f2ccba6"
+    },
+    {
+      "part": "liuqin",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_柳琴_固定调_带主旋律.pdf",
+      "bytes": 182782,
+      "sha256": "840c6031ba65590f547fcb36a589991e917c0a555f30ebb4adca45544e19370a"
+    },
+    {
+      "part": "pipa",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_琵琶_固定调_带主旋律.pdf",
+      "bytes": 182782,
+      "sha256": "f62665fe2995c1343c2c34e6dd01c974aa1736da2a6689c35436234ad519bf2c"
+    },
+    {
+      "part": "zhongruan",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_中阮_固定调_带主旋律.pdf",
+      "bytes": 192935,
+      "sha256": "9fa05195c7191f513943d5d93d7855d1b9212d8fa8e7d0f6b1d42a19a1614d8a"
+    },
+    {
+      "part": "daruan",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_大阮_固定调_带主旋律.pdf",
+      "bytes": 188174,
+      "sha256": "81ee3412745a1d560a488e4c02f4d50ce5af1b3167e690bf2bcfe54c2b83d178"
+    },
+    {
+      "part": "cymbal",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_吊钹_固定调_带主旋律.pdf",
+      "bytes": 169163,
+      "sha256": "0e5f724cd7943144082764768cde223d9073093aa8545bd6f12d3d3194bdb751"
+    },
+    {
+      "part": "woodfish_small",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_小木鱼_固定调_带主旋律.pdf",
+      "bytes": 170192,
+      "sha256": "9b4eed77bccd9aef86fe82c04e7213bf7ec008d4b2db0539c97151e07a519c12"
+    },
+    {
+      "part": "woodfish_big",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_大木鱼_固定调_带主旋律.pdf",
+      "bytes": 174224,
+      "sha256": "a6fa22660e9c866f45c94da2097eca84446e5427657612e6eec530ad7beca023"
+    },
+    {
+      "part": "gaohu",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_高胡_固定调_带主旋律.pdf",
+      "bytes": 183188,
+      "sha256": "c6ca422d6412ac0323d7b2fcdd3ae988cb91c2ff11fc6899ccdaa6bff4127962"
+    },
+    {
+      "part": "erhu",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_二胡_固定调_带主旋律.pdf",
+      "bytes": 181076,
+      "sha256": "176fb296e55643a281ea2b06baab911e4a70e412d7d12573d580f9a8518504b1"
+    },
+    {
+      "part": "zhonghu",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_中胡_固定调_带主旋律.pdf",
+      "bytes": 182466,
+      "sha256": "30c70253d0036a8df054fafa8c273a746058ad620bb2d2ac9484e8445649eabc"
+    },
+    {
+      "part": "matou_low",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_大马头琴_固定调_带主旋律.pdf",
+      "bytes": 183160,
+      "sha256": "444965f11b149e180e52ab87d15cd90788df6cfb179b5506c9f90b81ed7cc01e"
+    },
+    {
+      "part": "matou_bass",
+      "mode": "fixed",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_低音马头琴_固定调_带主旋律.pdf",
+      "bytes": 182685,
+      "sha256": "83e687632b65d607d15497a4f12d1c6ef4e8ea5a93f8448e3be9342efdfa7371"
+    },
+    {
+      "part": "dizi_short",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_短膜笛_首调_带主旋律.pdf",
+      "bytes": 149902,
+      "sha256": "14d241670e3d0854b8aa6b0573c6225fde4aeb19f28df43d6907d1568905c8c8"
+    },
+    {
+      "part": "dizi_long",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_长膜笛_首调_带主旋律.pdf",
+      "bytes": 151823,
+      "sha256": "73d3bacc24e9716d6e60fffa57dc227cacfc9836f40ede9849824e6384f59861"
+    },
+    {
+      "part": "xindi",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_新笛_首调_带主旋律.pdf",
+      "bytes": 179314,
+      "sha256": "f730fbc476798eebd6b7ee0e106ed4b9102e86be479a5dab5d0912b98facfb74"
+    },
+    {
+      "part": "sheng_high",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_高音笙_首调_带主旋律.pdf",
+      "bytes": 177863,
+      "sha256": "200eb3140af8b6d2af42312ed6231e127dc5253a266c4fee69e1cce24d564f8b"
+    },
+    {
+      "part": "sheng_mid",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 4,
+      "movement": null,
+      "filename": "彩云追月_中音笙_首调_带主旋律.pdf",
+      "bytes": 170734,
+      "sha256": "7d643400cb99ba35a45887814feb19564701a399b1540b8181230b88e02dd3d6"
+    },
+    {
+      "part": "suona_low",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_低音喉管_首调_带主旋律.pdf",
+      "bytes": 161041,
+      "sha256": "8c0fc5f97d00c4d3bf65fe0d25fdc3227482d3d8c7dc2c9a62ce4fc3509f507e"
+    },
+    {
+      "part": "yangqin",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_扬琴_首调_带主旋律.pdf",
+      "bytes": 192247,
+      "sha256": "c4a92dcf0eb3c103d9fdb8b6bc92cc2ec7fb1f28a3944d9a6283d59a1b6a9298"
+    },
+    {
+      "part": "liuqin",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_柳琴_首调_带主旋律.pdf",
+      "bytes": 157752,
+      "sha256": "7b2dd893ebb8a63a2e8df73a6ea9623da6a1ac973984982ea6f67bbf2f3dd343"
+    },
+    {
+      "part": "pipa",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_琵琶_首调_带主旋律.pdf",
+      "bytes": 157953,
+      "sha256": "601faf4498cca8aa5b254c07136457d28d76c0a566abbc7ff30c1627cabaec9e"
+    },
+    {
+      "part": "zhongruan",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_中阮_首调_带主旋律.pdf",
+      "bytes": 169394,
+      "sha256": "4d98e57d05b15f0b626b5b5fd3bd276a094cbcb1f1f3252ac69fc200f31972fd"
+    },
+    {
+      "part": "daruan",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_大阮_首调_带主旋律.pdf",
+      "bytes": 164601,
+      "sha256": "d9637185e0915ee0885dda18c551f7f4d501d0ff380043cab3fc6c2114f979b3"
+    },
+    {
+      "part": "cymbal",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_吊钹_首调_带主旋律.pdf",
+      "bytes": 145814,
+      "sha256": "950bbfacf70c60fc3bb40ab5b36852ed5d7cbc9831baeb4b61b6dbce3f452e21"
+    },
+    {
+      "part": "woodfish_small",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_小木鱼_首调_带主旋律.pdf",
+      "bytes": 146183,
+      "sha256": "533ac899b359fdd37d927d4faca38e41504a9a0386d56a8956a1d7aac7193ecc"
+    },
+    {
+      "part": "woodfish_big",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_大木鱼_首调_带主旋律.pdf",
+      "bytes": 149527,
+      "sha256": "4c88b5f8ec568ab382a7faec9061410735013ef9da139a8a2c38a80d91db67e6"
+    },
+    {
+      "part": "gaohu",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_高胡_首调_带主旋律.pdf",
+      "bytes": 158399,
+      "sha256": "7ddcfe4e0d60a656b6bb528b10b4f89df86d348ed33c91bd24e16c914c1b3da5"
+    },
+    {
+      "part": "erhu",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_二胡_首调_带主旋律.pdf",
+      "bytes": 176863,
+      "sha256": "1bd334921c33bfb9eb758e1957b4a19c03ed98d61ffe52a66c504094771b1e7b"
+    },
+    {
+      "part": "zhonghu",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_中胡_首调_带主旋律.pdf",
+      "bytes": 159949,
+      "sha256": "567e4ce4d4880667f133c3a1285c03e17e7300d5928d15b44c26c26cd151d72b"
+    },
+    {
+      "part": "matou_low",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_大马头琴_首调_带主旋律.pdf",
+      "bytes": 160242,
+      "sha256": "8a405f3554adde054f8a8582b560067e705e5ad93fbf5cca1fc6e718a409ab95"
+    },
+    {
+      "part": "matou_bass",
+      "mode": "movable",
+      "with_melody": true,
+      "pages": 3,
+      "movement": null,
+      "filename": "彩云追月_低音马头琴_首调_带主旋律.pdf",
+      "bytes": 158536,
+      "sha256": "a82c5d722021b4e9a8010694e659f297e75fff1738f8b9284c0bbcf4c66685b6"
+    },
+    {
+      "part": "dizi_short",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_短膜笛_固定调_不带主旋律.pdf",
+      "bytes": 139520,
+      "sha256": "dcdc9cf4dc3ab3e3016868da3aaf909d21b5312ef5295b3584116e2c159a1a1b"
+    },
+    {
+      "part": "dizi_long",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_长膜笛_固定调_不带主旋律.pdf",
+      "bytes": 141267,
+      "sha256": "5bc6223c2302f486b56343098d14e662a497cd4183c033ccd34e5c396297ce2d"
+    },
+    {
+      "part": "xindi",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_新笛_固定调_不带主旋律.pdf",
+      "bytes": 149636,
+      "sha256": "11ba83e9d26aa0549a3d16513e080ea027760480c340db153749dfd973a958fc"
+    },
+    {
+      "part": "sheng_high",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_高音笙_固定调_不带主旋律.pdf",
+      "bytes": 150564,
+      "sha256": "fe78f4c7cfc10d6e0d4553b3968e1ce9af9283a97205da6276bc5e405e96f0e7"
+    },
+    {
+      "part": "sheng_mid",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_中音笙_固定调_不带主旋律.pdf",
+      "bytes": 158085,
+      "sha256": "803a71c8b9ae80f76c09c5548c5c5e5ac9897e225c9564985a6cb0ff3e6359b9"
+    },
+    {
+      "part": "suona_low",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_低音喉管_固定调_不带主旋律.pdf",
+      "bytes": 150404,
+      "sha256": "3d57472042890917b5104178872de0675be093ffc7f38e9029c35f4a0dbd7337"
+    },
+    {
+      "part": "yangqin",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_扬琴_固定调_不带主旋律.pdf",
+      "bytes": 163621,
+      "sha256": "e6285b66d54024b026dfde1ae5e026affe8aebd2fae2d96c9494f35e85d67d40"
+    },
+    {
+      "part": "liuqin",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_柳琴_固定调_不带主旋律.pdf",
+      "bytes": 147424,
+      "sha256": "be32ef79e7c27ef7675bb9f962bcfbd8b25677b27408822a1c334d0ff631d4e1"
+    },
+    {
+      "part": "pipa",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_琵琶_固定调_不带主旋律.pdf",
+      "bytes": 147376,
+      "sha256": "9917f4429fa39d0483ed9d025d62a397006154271c118d0fe758218f525abc6a"
+    },
+    {
+      "part": "zhongruan",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_中阮_固定调_不带主旋律.pdf",
+      "bytes": 160021,
+      "sha256": "21f77755a699bfd6b141bbfeae7618c06699dfae6a31295b470ec2f409737875"
+    },
+    {
+      "part": "daruan",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_大阮_固定调_不带主旋律.pdf",
+      "bytes": 154389,
+      "sha256": "ac8093f5f365ae8b5c155cf5e9e09a7ead40893f21b92675790077ead8feb238"
+    },
+    {
+      "part": "cymbal",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_吊钹_固定调_不带主旋律.pdf",
+      "bytes": 113566,
+      "sha256": "6826212c33362457b7ae238054bcfd842c709b8a50b410f719f5f9c6b0ab6a2c"
+    },
+    {
+      "part": "woodfish_small",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_小木鱼_固定调_不带主旋律.pdf",
+      "bytes": 114703,
+      "sha256": "af37000756f69f01eecfe9d212e5ed3aa94005fa89fd29cdb8dea925a5541012"
+    },
+    {
+      "part": "woodfish_big",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_大木鱼_固定调_不带主旋律.pdf",
+      "bytes": 117967,
+      "sha256": "8767347d677dfb3178633496ea42ca351ae41db2cf6141fcf70005f2d5cfdc91"
+    },
+    {
+      "part": "gaohu",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_高胡_固定调_不带主旋律.pdf",
+      "bytes": 150356,
+      "sha256": "b1fabcfa6d0ed96aae44f2ff9076621e771ae197a7e0b370c03712d1ad5940aa"
+    },
+    {
+      "part": "erhu",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_二胡_固定调_不带主旋律.pdf",
+      "bytes": 147300,
+      "sha256": "2c6f5ca61ecbb7768cde7e78c1b098f47f4ce717e43556303dd6019f5ac25362"
+    },
+    {
+      "part": "zhonghu",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_中胡_固定调_不带主旋律.pdf",
+      "bytes": 150180,
+      "sha256": "b6b3ed698fca6f554da225f97f75010c362e66bc35e317130968ee1f674ca50c"
+    },
+    {
+      "part": "matou_low",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_大马头琴_固定调_不带主旋律.pdf",
+      "bytes": 149460,
+      "sha256": "ad862f314cdbb1ff1391ac2797623a6be740f4ef594798f6ed61277750e6e161"
+    },
+    {
+      "part": "matou_bass",
+      "mode": "fixed",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_低音马头琴_固定调_不带主旋律.pdf",
+      "bytes": 148569,
+      "sha256": "081f6bd55ed170a5007ecfcd969b87969db6f1e18fcb8f93a010c1f6f23e0321"
+    },
+    {
+      "part": "dizi_short",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_短膜笛_首调_不带主旋律.pdf",
+      "bytes": 117840,
+      "sha256": "208a7a8fd90e23ba7caa39e04242701902b5963f80f13c65252f36ef5506939c"
+    },
+    {
+      "part": "dizi_long",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_长膜笛_首调_不带主旋律.pdf",
+      "bytes": 119971,
+      "sha256": "1ce9c8ad5d447af8c00d8a03df2d0fd4176c13be210d10c982e5d702de8779f4"
+    },
+    {
+      "part": "xindi",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_新笛_首调_不带主旋律.pdf",
+      "bytes": 147892,
+      "sha256": "265706e2a21ea0f08dce6126129489b03bd3e1d08b17f39e4f4666f7fe68d1ac"
+    },
+    {
+      "part": "sheng_high",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_高音笙_首调_不带主旋律.pdf",
+      "bytes": 146931,
+      "sha256": "4303057bfd2704a2e8d98e59a8036779de05133b91a55bf8e45c555985e208ec"
+    },
+    {
+      "part": "sheng_mid",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_中音笙_首调_不带主旋律.pdf",
+      "bytes": 137765,
+      "sha256": "0e73f9001fdd04fbf00a3688ee44d97b97943bcfda87d3059ea7bfc6a173bf1d"
+    },
+    {
+      "part": "suona_low",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_低音喉管_首调_不带主旋律.pdf",
+      "bytes": 129380,
+      "sha256": "cf8279b0e88dabab3804ed42c6399ba8ab1bcee5d1f7b7a55786794aa2785217"
+    },
+    {
+      "part": "yangqin",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_扬琴_首调_不带主旋律.pdf",
+      "bytes": 159893,
+      "sha256": "a71624cb8cb804e41ada713c522a9e85dca3bbf0cad5e29d2dae60961cba3f4a"
+    },
+    {
+      "part": "liuqin",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_柳琴_首调_不带主旋律.pdf",
+      "bytes": 124576,
+      "sha256": "28df985eb0f8c7b999f45157a219ffc16222c04afbf32d08961e9d14a3aaf8a2"
+    },
+    {
+      "part": "pipa",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_琵琶_首调_不带主旋律.pdf",
+      "bytes": 124624,
+      "sha256": "5933aff124e52c530e0c61f8ab26e35429c040d602e98d854d9dae375291d8e1"
+    },
+    {
+      "part": "zhongruan",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_中阮_首调_不带主旋律.pdf",
+      "bytes": 138501,
+      "sha256": "170098413c2fbccfbdda6bfefaf00a0b67ab89c368f7cb5f5aabd09a5ef7ccbd"
+    },
+    {
+      "part": "daruan",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_大阮_首调_不带主旋律.pdf",
+      "bytes": 132661,
+      "sha256": "9cb33fcc5224d4dc6e692979e19ea9fe41620e06a6c8fa0ae5cb8bdc5bc3fa18"
+    },
+    {
+      "part": "cymbal",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_吊钹_首调_不带主旋律.pdf",
+      "bytes": 113359,
+      "sha256": "042ac740e3c39532da680b7789099955478a1ed16c25673470bb61a2dbf0e918"
+    },
+    {
+      "part": "woodfish_small",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_小木鱼_首调_不带主旋律.pdf",
+      "bytes": 114479,
+      "sha256": "93593fa20dde6356fdbc10d4572bd9c5fd6dd682a6610427eacce0fe6b5d4d55"
+    },
+    {
+      "part": "woodfish_big",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 1,
+      "movement": null,
+      "filename": "彩云追月_大木鱼_首调_不带主旋律.pdf",
+      "bytes": 117727,
+      "sha256": "e8e5fe6c33f21a1feb60455e751e3972914671a65f36163da3cfb418069eabd6"
+    },
+    {
+      "part": "gaohu",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_高胡_首调_不带主旋律.pdf",
+      "bytes": 127333,
+      "sha256": "8b320a931b55d9f55e9241762a9283a8f243234bd30b97fbb4d364a1d480adc6"
+    },
+    {
+      "part": "erhu",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_二胡_首调_不带主旋律.pdf",
+      "bytes": 145076,
+      "sha256": "1dcc11c51308361af3aef66721b9ab344e65507da0ad59b02879ea955c84acad"
+    },
+    {
+      "part": "zhonghu",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_中胡_首调_不带主旋律.pdf",
+      "bytes": 129492,
+      "sha256": "d8f81c49b8b89927f19812ab81d96d34ce712d95b9ef7cda20ada87517004273"
+    },
+    {
+      "part": "matou_low",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_大马头琴_首调_不带主旋律.pdf",
+      "bytes": 128324,
+      "sha256": "275c2fedb16fcaf65d569a52967cf71e58e0d4edd8403f32ad695d5bd8d67acd"
+    },
+    {
+      "part": "matou_bass",
+      "mode": "movable",
+      "with_melody": false,
+      "pages": 2,
+      "movement": null,
+      "filename": "彩云追月_低音马头琴_首调_不带主旋律.pdf",
+      "bytes": 127204,
+      "sha256": "73b0f7587fad2bb7ad9e4fb108ee2f3c03d6a430196c13aa2de9e419922aa0f4"
+    }
+  ],
+  "complete_member_count": 223,
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "assets": [
+    {
+      "name": "caiyun-zhuiyue-combined.pdf",
+      "bytes": 3988631,
+      "sha256": "0f76472c656112b2f600331405241bd8fd82fc9d246395fa95ee9363c2fe997e",
+      "pages": 181,
+      "chunks": [
+        {
+          "path": "chunks/caiyun-zhuiyue-combined.pdf/0001.b64",
+          "bytes": 699053,
+          "sha256": "49316672f1e6be93151320d272db4ec08ef8848c39407d8ab508b8389194667b"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-combined.pdf/0002.b64",
+          "bytes": 699053,
+          "sha256": "12563179c779554305921291f58df31b651381e4e8158ddb22f78fef6c15217a"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-combined.pdf/0003.b64",
+          "bytes": 699053,
+          "sha256": "832adad57b729738f0c65d1988a102a71a15855c463707e8e1f48fb1e07b99c5"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-combined.pdf/0004.b64",
+          "bytes": 699053,
+          "sha256": "52b53d8155f11b9f886da4f77455a17b8ecfcab1d34cf755e9b0755f392f3948"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-combined.pdf/0005.b64",
+          "bytes": 699053,
+          "sha256": "421f5b28893281338582f96372586dff6dd119e6f423287d9104fa9b5135ac6a"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-combined.pdf/0006.b64",
+          "bytes": 699053,
+          "sha256": "be34406bf872954d52b8e51bcd025fd26595a6861669c9e344f85935f1c71145"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-combined.pdf/0007.b64",
+          "bytes": 699053,
+          "sha256": "757671e48c1f4cc2af0cd8c2a5e7f2cbdbc2c1273913136c09a3f0e95944c0a1"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-combined.pdf/0008.b64",
+          "bytes": 424821,
+          "sha256": "4928f05c43846fef673ebd5274b31606a30e604b71991d64e6ca712705dc97b6"
+        }
+      ]
+    },
+    {
+      "name": "caiyun-zhuiyue-staff-full-score.pdf",
+      "bytes": 1716149,
+      "sha256": "71797d24a37f5b7eaeec87629b6b7981d9298b849499a68aa6f885a4e523a62d",
+      "pages": 12,
+      "chunks": [
+        {
+          "path": "chunks/caiyun-zhuiyue-staff-full-score.pdf/0001.b64",
+          "bytes": 699053,
+          "sha256": "0749c4fa831b1a062bf6c0f349ca5e75bd45a2aae0d48328e0cf9bc062b5d9e7"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-staff-full-score.pdf/0002.b64",
+          "bytes": 699053,
+          "sha256": "6fad560ac8039e5127a5d595d303ffde863e18a03d41a040921fe3171eb6f3e1"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-staff-full-score.pdf/0003.b64",
+          "bytes": 699053,
+          "sha256": "66be06fd371e33ceb299c03aeab31b948e77fb9c564fe45be31e36e2fa489c5e"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-staff-full-score.pdf/0004.b64",
+          "bytes": 191049,
+          "sha256": "01c7dc3185459a54451038ce6e628ae5f144ddbee359da1d149898112230276d"
+        }
+      ]
+    },
+    {
+      "name": "caiyun-zhuiyue-parts-01.zip",
+      "bytes": 11270299,
+      "sha256": "a6a3097a662b1decb0d48f9de8e6ca87373f6774995be6d25fa1d5d07356e25a",
+      "chunks": [
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0001.b64",
+          "bytes": 699053,
+          "sha256": "84bba3a9ab34d67dba3e4e3bb0276cb0f8352af53812db75f28528342c5edf7e"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0002.b64",
+          "bytes": 699053,
+          "sha256": "b84b4dd428123de6d37fa1bf6a551ccc4976bb92adc0f6774f9f4e1da92d790f"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0003.b64",
+          "bytes": 699053,
+          "sha256": "c9aa495e3f9f1826eebb59bb4e96bbefc9492f41d6f2760d9bcafced46af288f"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0004.b64",
+          "bytes": 699053,
+          "sha256": "f74c23191a69d0d6924be646aaf678d4acdeab71b168771203df097c420cabe0"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0005.b64",
+          "bytes": 699053,
+          "sha256": "c5f2cda686c0edb52b42da82702917d22146e2246d2fbb6396ebf408271d0425"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0006.b64",
+          "bytes": 699053,
+          "sha256": "80ee7b67dc6f97777560be330a0e8aac64ff54f64ecfe5e8d78fb088cd6c5c4d"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0007.b64",
+          "bytes": 699053,
+          "sha256": "e68c1d44d08f85bbf88816ac8eea9cbcde383e80f60ac91717900fbf6cfa82f1"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0008.b64",
+          "bytes": 699053,
+          "sha256": "950da0eee141a917daee65738ecaad41f9abec09c85c955c3a33956b26fd74f5"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0009.b64",
+          "bytes": 699053,
+          "sha256": "92816c698eeea90245ccf0bd148be8ffd2fa5896aa6e9c4c37695962f427078b"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0010.b64",
+          "bytes": 699053,
+          "sha256": "c89e4574e18c2fbd76523c1c583414ad81b381629df0c58dec59595ca6e60a47"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0011.b64",
+          "bytes": 699053,
+          "sha256": "7077f7efaa89c0efdea0687c95fe97f8e4438c46c76e0a97fddc67e890e13d59"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0012.b64",
+          "bytes": 699053,
+          "sha256": "1a41532827d9bbae66b41865584634db6bffcab45cd74a4e1e780499d330a3a1"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0013.b64",
+          "bytes": 699053,
+          "sha256": "391143991a8754dce1c9e381d38a8c979ca3dd73d7963e9effd4c8522a4cae8f"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0014.b64",
+          "bytes": 699053,
+          "sha256": "4d1a2b5c24241a4b7f43dccf3133997fdde7ea226f2d725e12ea3d3e7a800892"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0015.b64",
+          "bytes": 699053,
+          "sha256": "8afe664c0d0871ee9e651482df1e94f33b8c2cf719d666aafd0d721c12d182b7"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0016.b64",
+          "bytes": 699053,
+          "sha256": "eb57e4d0ca06c9aaa83488439c16c2afad53f5cc01124e4b6a725a3f3e6fe7ec"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0017.b64",
+          "bytes": 699053,
+          "sha256": "06d36aca0cbbc88e301f43c38f73a18c53933d7c37e6f10f5715686cabdd1951"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0018.b64",
+          "bytes": 699053,
+          "sha256": "b39589eec59b59d73a90ffbab0e1857f0ea369b875a1b1e8a1d73d1b33a04304"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0019.b64",
+          "bytes": 699053,
+          "sha256": "da5eb9d96bc5bae23f253f042542f73e0a177466684950865d22de489e3cb556"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0020.b64",
+          "bytes": 699053,
+          "sha256": "3d157b25d39982898d0662f11a289cf76f8187cbdb13829d1dd309ea555bb5d0"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0021.b64",
+          "bytes": 699053,
+          "sha256": "e8f15fa5d9fc27b8553578d432fc279124ed408cb112f83c27a10da808f93a4b"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-parts-01.zip/0022.b64",
+          "bytes": 347005,
+          "sha256": "839ce2106ad0f1e6530c23654ee00048c729cb4a7d9d229f837d5f7d09d8a517"
+        }
+      ]
+    },
+    {
+      "name": "caiyun-zhuiyue-complete-protected.zip",
+      "bytes": 20338366,
+      "sha256": "02d063f554fc5e7c226a1b30c430c39fd6c5981f05c973741e8f008d33f0e27a",
+      "chunks": [
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0001.b64",
+          "bytes": 699053,
+          "sha256": "3cd088b1bceda6f0d510bbe8a70b74ddfd34e44bcb19174d896dfeb5c7b59faa"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0002.b64",
+          "bytes": 699053,
+          "sha256": "0ef8bd9ccd0b0abb8d57492a9b97590f7bc0d3f6963f1cf51d73346e634bc7b0"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0003.b64",
+          "bytes": 699053,
+          "sha256": "897678de9ecea95f68c28c1107e2dc863c8eead287421ada271a2e5029c77bcc"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0004.b64",
+          "bytes": 699053,
+          "sha256": "f23f8a1e4ed85db8408ee8f306b4c4b9adbc388c6e12eaecd93bd954dad2497e"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0005.b64",
+          "bytes": 699053,
+          "sha256": "2c0fbe627e59cf6949a5a276781dcbae36b462f9adb78857d93135fdc3fc81cd"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0006.b64",
+          "bytes": 699053,
+          "sha256": "73c64399797ace85d6f0d787cdc840df9918bd2688223640c5f87339e35e2705"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0007.b64",
+          "bytes": 699053,
+          "sha256": "d51b0f5def6534675eb81e83e6aa4246e4a6c2be2bc1321728e4a5ff4af43e73"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0008.b64",
+          "bytes": 699053,
+          "sha256": "3d6b068d194e3a0a3233c0fa5c039a96cae548c0bfcc63b2615eb8d22ace603c"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0009.b64",
+          "bytes": 699053,
+          "sha256": "580b6e257c022a7307ad3089719fdb64a38d42080a74092afd320f250613df78"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0010.b64",
+          "bytes": 699053,
+          "sha256": "7f43fa8972a343c2868e1351ab15aacf79f631f5bb028dd20529c6b051a57471"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0011.b64",
+          "bytes": 699053,
+          "sha256": "40042fe275e2fca92b77c952565eb242900eca4872e7689d5643c641b2556df7"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0012.b64",
+          "bytes": 699053,
+          "sha256": "c90ac54f9ee631bbf68c3d200359b16d26104bfcf489a420c6c3b39d1391c3be"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0013.b64",
+          "bytes": 699053,
+          "sha256": "69db8bcbf4d04c2dcd7fd427f6cd468748ff0eaa5a5ed11d09668ef30d23d6c4"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0014.b64",
+          "bytes": 699053,
+          "sha256": "61188f72b88791b90d3ce4d7c6def0390fc0655079bdc81372dde2007452d176"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0015.b64",
+          "bytes": 699053,
+          "sha256": "53aa1c0b55f97474d0e47e13d32499e61ff4cd14119b274cc29681e2aff5a811"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0016.b64",
+          "bytes": 699053,
+          "sha256": "61a2bca91a4a04749928c43fee3b82df5e48bcf10ef76ec90e1832cb9e7d8fb3"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0017.b64",
+          "bytes": 699053,
+          "sha256": "fee010764825b1ed3170357eb4175cab5405c680bfa831239f387aa562e398a5"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0018.b64",
+          "bytes": 699053,
+          "sha256": "de22b6150e4276edfdbb4e237bc93e025c19af342eeb056ee92355694bbaf54f"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0019.b64",
+          "bytes": 699053,
+          "sha256": "317ce62f981f2e561f84d794711d8857e87387b417c471a18fa67ad5d9847d6a"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0020.b64",
+          "bytes": 699053,
+          "sha256": "d5e25444eae714fe818c15c6e4d11078dc0d733aa733921cfcfcb3d1c236a5ff"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0021.b64",
+          "bytes": 699053,
+          "sha256": "e487e23a496464f81f58e7be7d9c0f3f64739ba29915c7847d2af10a02efa6c8"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0022.b64",
+          "bytes": 699053,
+          "sha256": "95de5a6778154fa7a6cc0ff445339a4dbd3a42ef04f232c0215005f34617efac"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0023.b64",
+          "bytes": 699053,
+          "sha256": "00ce5e64087d7e07bfd3649429769c3dfe263bc1818f70523f267ed52d13bdbe"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0024.b64",
+          "bytes": 699053,
+          "sha256": "b081951aef3933e8f0e87489cc627add0a25d83967a700f25685913725b5b43c"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0025.b64",
+          "bytes": 699053,
+          "sha256": "1ee4d076533931a91d2b3b504928ef762991967e5e8d97c1eae246ecb69c15dc"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0026.b64",
+          "bytes": 699053,
+          "sha256": "3d6123a2650a8453c9dfd939892ac561a0303709422674b579b6f217f860ba5c"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0027.b64",
+          "bytes": 699053,
+          "sha256": "98cdff02d8ab14c409dbc2dcefe1d849eea23a77bdb008164c4f3290bbb78971"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0028.b64",
+          "bytes": 699053,
+          "sha256": "6ad50d18eca4ab7f918f5ff81c660f0ac22485c23edde0194abb9f0a455efd61"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0029.b64",
+          "bytes": 699053,
+          "sha256": "5ebe94a3ea845a6310eb2b171d0c593c3ad0756e9135f64287733c94eacab89c"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0030.b64",
+          "bytes": 699053,
+          "sha256": "9989bbdd047c86ee18b9c83ee019660c1a1151b9b098e235aea9daf305a47a4f"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0031.b64",
+          "bytes": 699053,
+          "sha256": "361b696eba51b728d4ebf7aaec94c6760259a815f8cfe57f820c5b20716d77c3"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0032.b64",
+          "bytes": 699053,
+          "sha256": "a860e066205250a3d59fe972639dda47048b14ecbaac30bc4c58499f9ff734ad"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0033.b64",
+          "bytes": 699053,
+          "sha256": "d207ea03b14f29ef82d6abbcdbf09dad72e7011e2a24203fd6e487766706676d"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0034.b64",
+          "bytes": 699053,
+          "sha256": "6b64ef6d4bdfa16b5a80ae8f843b0ecee9b7ef1f1a53622c9f49bc984db4750a"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0035.b64",
+          "bytes": 699053,
+          "sha256": "1350504f03e36417bfb4e8794a634d184be2afba028f439af561e87fb678d8ca"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0036.b64",
+          "bytes": 699053,
+          "sha256": "0db5df528130956d470e644ca42886cceff8e9a16742378c900f91cfd8a1e083"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0037.b64",
+          "bytes": 699053,
+          "sha256": "f3db2467272faae0191e5becba29172da2261ec56f4d44f37ae2bc7ae6bc4973"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0038.b64",
+          "bytes": 699053,
+          "sha256": "b7ceaf7e1014134d010cadae0187f5e4e3298c21b8b71c4b8df70ad55fbfe7dd"
+        },
+        {
+          "path": "chunks/caiyun-zhuiyue-complete-protected.zip/0039.b64",
+          "bytes": 553897,
+          "sha256": "893c4671b01bcf639fc3705aad48ae397289340bc21ae9904185fa2ae0b1a1bb"
+        }
+      ]
+    }
+  ]
+}
