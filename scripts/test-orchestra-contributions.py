@@ -87,10 +87,15 @@ class ContributionTests(unittest.TestCase):
                     'publicDisplayApproved':True,'eventIds':[eid],'width':1200,'height':800}]
         self.write(base,p,e,m)
         record=c.load_all(root)['test-orchestra']
-        api=SimpleNamespace(BASE='https://example.edu')
+        api=SimpleNamespace(BASE='https://example.edu',TITLE='测试社区')
         with patch.object(showcase,'emit') as emit:
             showcase.emit_contribution_detail(api,'test-orchestra',record)
-        _, route, _, _, html, _, hero = emit.call_args.args
+        _, route, _, _, html, schema, hero = emit.call_args.args
+        self.assertIn('<a href="/scores/">测试社区</a>',html)
+        page, group, trail = schema['@graph']
+        self.assertEqual(page['name'],'测试夹具乐团｜测试社区')
+        self.assertEqual(group['name'],'测试夹具乐团')
+        self.assertEqual(trail['itemListElement'][0]['name'],'测试社区')
         self.assertEqual(route,'/scores/orchestras/test-orchestra/')
         self.assertEqual(hero['src'],'https://example.edu/stage.webp')
         self.assertIn('class="orchestra-detail-hero"',html)
