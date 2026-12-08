@@ -69,9 +69,13 @@ def site_functions(api):
     """Use the actual changed renderers; unrelated navigation/build modules stay unloaded."""
     source = ROOT / 'scripts/build-score-site.py'
     names = {'work_pages', 'open_pages', 'file_section', 'voice_section', 'get_details',
-             'get_open', 'open_metadata', 'open_download_label', 'fact_list'}
+             'get_open', 'open_metadata', 'open_download_label', 'fact_list', 'full_score_label'}
     parsed = ast.parse(source.read_text(encoding='utf-8'), filename=str(source))
-    selected = ast.Module(body=[node for node in parsed.body if isinstance(node, ast.FunctionDef) and node.name in names], type_ignores=[])
+    nodes = [node for node in parsed.body if isinstance(node, ast.FunctionDef) and node.name in names]
+    nodes.extend(node for node in parsed.body if isinstance(node, ast.Assign) and
+                 any(isinstance(target, ast.Name) and target.id == 'LIBRARY_SECTION_EXCLUSIONS'
+                     for target in node.targets))
+    selected = ast.Module(body=nodes, type_ignores=[])
     module = types.ModuleType('_score_rights_render_test')
     module.__dict__.update(escape=escape, urlparse=urlparse, sys=sys, score_publication=publication,
                           score_community=types.SimpleNamespace(access_notice=lambda *args: ''),
@@ -90,6 +94,15 @@ class RightsDisplayTests(unittest.TestCase):
         cls.works = json.loads((ROOT / 'scores/data/works.json').read_text(encoding='utf-8'))
         cls.data, cls.by_work = publication.read(cls.works)
         cls.opens = json.loads((ROOT / 'scores/data/sources.json').read_text(encoding='utf-8'))['openScores']
+
+    def test_score_facts_distinguish_movements_and_editorial_rehearsal_sections(self):
+        cases = {'sichou-zhilu': '全曲与排练分段', 'wode-zuguo': '全曲与排练分段', 'taiyang-song': '乐章'}
+        for slug, label in cases.items():
+            with self.subTest(work=slug):
+                page = (ROOT / 'scores/work' / slug / 'index.html').read_text(encoding='utf-8')
+                self.assertIn('<dt>' + label + '</dt>', page)
+                if label != '乐章':
+                    self.assertNotIn('<dt>乐章</dt>', page)
 
     def test_unknown_does_not_invent_publication_or_reuse_permission(self):
         page = publication.work_evidence(PageApi(), [])

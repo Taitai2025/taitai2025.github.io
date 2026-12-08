@@ -212,3 +212,10 @@ section.home-section{padding-block:3.1rem}
 .part-pdf-dialog iframe{display:block;width:100%;height:min(70dvh,52rem);border:1px solid var(--line)}
 .part-pdf-dialog iframe[hidden]{display:none}
 @media print{.part-pdf-link,.part-pdf-dialog{display:none!important}}
+
+@media (max-width: 40rem) {
+  .site-header .nav:has(.campus-nav-more[open]) {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+}
