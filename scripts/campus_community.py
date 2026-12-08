@@ -46,12 +46,12 @@ def share():
     fields += f('公开来源链接','公开来源链接',required=True,rows=2,maximum=1600,placeholder='原站、学校、乐团或主办方的公开页面；多个链接可分行填写')
     fields += f('内容简介与适用场景','内容简介',required=True,rows=4,maximum=2400,placeholder='它能帮助谁？演出请补充城市、时间、场地及官方观演入口；勘误请写版本、声部和小节。')
     fields += f('来源、署名与分享范围','来源与分享范围',required=True,rows=3,maximum=1200,placeholder='注明作者或机构、资料类型与使用说明。分享原站链接即可；自有资料请说明可公开范围。')
-    fields += f('回复方式（仅发送给维护者，可选）','回复方式',maximum=240,placeholder='邮箱或其他方便联系你的方式')
+    fields += f('回复方式（仅发送给维护者，可选）','回复方式',maximum=240,placeholder='邮箱或其他方便联系你的方式',private=True)
     fields += '<label class="community-confirm"><input type="checkbox" name="来源确认" value="已确认公开来源与分享范围" required><span>我已说明资料出处与分享范围，确认所填链接可以公开访问。</span></label>'
     template = '分享类型：\n标题：\n公开来源链接：\n内容简介与适用场景：\n来源、署名与分享范围：\n回复方式（可选）：\n'
     mail = score_community.mailto(BRAND+' · 资源分享与交流',template)
     return '''<div class="campus-page"><section class="campus-banner compact"><div class="shell"><h1>曲谱资料与投稿</h1><p class="campus-lede">公开谱源、教学方法、校园演出，或一个有据可查的小修正。保留原作者与原站，让其他人能够继续核对。</p><div class="actions">'''+a(NEW_TOPIC+'?category=show-and-tell','直接到 GitHub 发起分享 ↗','button primary')+a(mail,'直接用邮件投稿','button')+'''</div></div></section><section class="shell campus-share-grid"><div>
-    <form id="share-draft" class="community-form" data-community-draft="资源分享与交流" data-recipient="'''+e(recipient)+'''" action="#share-draft"><fieldset disabled><legend>先整理一份分享草稿</legend><p>内容只在当前页面整理。核对后可复制到公开讨论，或打开邮件应用发送给维护者。</p>'''+fields+'''<button hidden class="button primary" type="submit" data-draft-submit>整理分享草稿</button></fieldset>'''+score_community.draft_output()+'''</form><noscript><p>可直接使用上方邮件入口，或下载下方模板填写后发送。</p></noscript>
+    <form id="share-draft" class="community-form" data-community-draft="资源分享与交流" data-recipient="'''+e(recipient)+'''" action="#share-draft"><fieldset disabled><legend>先整理一份分享草稿</legend><p>内容只在当前页面整理。公开草稿会去掉下方单独填写的回复方式。给维护者的邮件正文会保留这一项。</p>'''+fields+'''<button hidden class="button primary" type="submit" data-draft-submit>整理分享草稿</button></fieldset>'''+score_community.draft_output(public=True)+'''</form><noscript><p>可直接使用上方邮件入口，或下载下方模板填写后发送。</p></noscript>
     </div><aside class="campus-share-aside"><h2>分享前，带上这些信息</h2><ol><li>让标题清楚、具体。</li><li>优先使用作者、学校、乐团与出版机构的原始入口。</li><li>说明是完整资料、节选、预告还是经验记录。</li><li>演出安排以主办方最新公告为准。</li></ol><p>公开讨论中使用昵称即可。私人联系方式、非公开谱件与打开密码，请通过原约定的私下渠道沟通。</p>'''+a('/scores/community/share-template.txt','下载 TXT 分享模板','button')+'''<p class="campus-note">'''+a('/scores/contact/','邮箱、微信与 QQ')+''' · '''+a('/scores/community/participate/','了解整理与收录')+'''</p></aside></section><section class="shell"><div class="campus-callout"><div><h2>希望大家一起讨论？</h2><p>整理草稿后，复制到 GitHub Discussions。其他人可以在同一话题下继续补充，维护者再核对适合收录的内容。</p></div>'''+a(NEW_TOPIC,'打开新话题 ↗','button primary')+'''</div></section></div>'''
 
 def participate():
@@ -126,7 +126,7 @@ def build(api, contributions):
         api.output(route,title,description,body,active='/scores/community/',script=score_community.asset_url('community.js'),
                    extra_script=asset_url('forum.js') if is_forum else '', styles=(asset_url('forum.css'),) if is_forum else (),
                    schema={'@context':'https://schema.org','@type':'WebPage','name':title,'url':api.BASE+route,'inLanguage':'zh-CN'})
-    template=BRAND+' · 资源分享与交流\n\n分享类型：\n标题：\n公开来源链接：\n内容简介与适用场景：\n来源、署名与分享范围：\n回复方式（可选）：\n\n请将草稿粘贴到 GitHub Discussions，或发送至 '+score_community.config()['email']+'。\n公开讨论中请勿附私人联系方式、非公开资料或打开密码。\n'
+    template=BRAND+' · 资源分享与交流\n\n分享类型：\n标题：\n公开来源链接：\n内容简介与适用场景：\n来源、署名与分享范围：\n回复方式（可选）：\n\n请将草稿粘贴到 GitHub Discussions，或发送至 '+score_community.config()['email']+'。\n填写回复方式仅供邮件投稿。公开讨论中请勿附私人联系方式、非公开资料或打开密码。\n'
     (api.SCORES/'community/share-template.txt').write_text(template,encoding='utf-8',newline='\n')
     showcase = ROOT / 'scores/orchestras'
     photo_script = '/scores/orchestras/showcase.js?v=' + sha256((showcase / 'showcase.js').read_bytes()).hexdigest()[:12]
