@@ -14,6 +14,7 @@ const origin = 'https://taitai2025.github.io';
 const contact = '/scores/contact/';
 const intake = '/scores/orchestras/submit/';
 const support = '/scores/support/';
+const share = '/scores/community/share/';
 const updates = '/scores/updates/';
 const code = fs.readFileSync(path.join(root, 'scores/community/community.js'), 'utf8');
 const cooperationCode = fs.readFileSync(path.join(root, 'scores/tools/drafts.js'), 'utf8');
@@ -220,6 +221,48 @@ await check('a complete orchestra intake produces an inspectable draft without c
   assert.deepEqual(s.outbound, []);
   assert.deepEqual(s.storageWrites, []);
   assert.deepEqual(s.errors, []);
+});
+
+await check('resource sharing keeps an optional reply out of public preview, clipboard and TXT', async () => {
+  const s = surface(share);
+  const reply = 'private-test@example.org';
+  for (const [name, value] of Object.entries({
+    '作品名称': '民乐教学资源', '公开来源链接': 'https://example.edu/resources',
+    '内容简介': '排练导引', '来源与分享范围': '学校官网', '回复方式': reply,
+  })) s.set(name, value);
+  s.set('来源确认', true, 'change');
+  s.submit();
+  const publicText = s.q('[data-draft-text]').value;
+  assert.match(publicText, /民乐教学资源/);
+  assert.ok(!publicText.includes(reply));
+  assert.doesNotMatch(publicText, /回复方式/);
+  s.q('[data-copy-draft]').click();
+  await tick();
+  assert.deepEqual(s.copied, [publicText]);
+  s.q('[data-download-draft]').click();
+  const txt = await s.downloads[0].blob.text();
+  assert.equal(txt, publicText + '\n');
+  assert.match(new URL(s.q('[data-draft-mail]').href).searchParams.get('body'), /private-test@example\.org/);
+  assert.equal(s.q('[data-draft-private]').open, false);
+
+  s.set('内容简介', '民乐排练安排与舞台配合。'.repeat(80));
+  assert.equal(s.q('[data-draft-private-text]').value, '');
+  assert.equal(s.q('[data-draft-mail]').hasAttribute('href'), false);
+  s.submit();
+  assert.equal(new URL(s.q('[data-draft-mail]').href).searchParams.has('body'), false);
+  assert.match(s.q('[data-draft-private-text]').value, /private-test@example\.org/);
+  s.q('[data-draft-private]').open = true;
+  s.q('[data-copy-private-draft]').click();
+  await tick();
+  assert.equal(s.copied.at(-1), s.q('[data-draft-private-text]').value);
+  assert.ok(!s.q('[data-draft-text]').value.includes(reply));
+  s.form.reset();
+  assert.equal(s.q('[data-draft-result]').hidden, true);
+  assert.equal(s.q('[data-draft-private]').open, false);
+  assert.equal(s.q('[data-draft-private-text]').value, '');
+  assert.equal(s.q('[data-draft-mail]').hasAttribute('href'), false);
+  assert.deepEqual(s.outbound, []);
+  assert.deepEqual(s.storageWrites, []);
 });
 
 await check('a short score request opens a correctly addressed email draft containing the visible text', () => {

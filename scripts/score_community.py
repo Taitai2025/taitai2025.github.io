@@ -60,15 +60,27 @@ def support_strip():
     return '''<section class="shell"><div class="community-support-strip"><div><p class="eyebrow">让整理与分享继续</p><h2>一起把国乐谱汇留在这里</h2><p>一条勘误、一份乐团故事，或一次自愿打赏，都是对持续维护的支持。</p></div><div class="actions"><a class="button" href="/scores/contact/">联系维护者</a><a class="button primary" href="/scores/support/">支持这个站点</a></div></div></section>'''
 
 
-def field(label, name, *, required=False, rows=0, maximum=200, placeholder='', kind='text'):
+def field(label, name, *, required=False, rows=0, maximum=200, placeholder='', kind='text', private=False):
     attrs = f'name="{e(name)}" maxlength="{maximum}"' + (' required' if required else '')
+    if private:
+        attrs += ' data-private-draft'
     prompt = f' placeholder="{e(placeholder)}"' if placeholder else ''
     element = f'<textarea {attrs} rows="{rows}"{prompt}></textarea>' if rows else f'<input type="{kind}" {attrs}{prompt}>'
     return f'<label class="community-field"><span>{e(label)}{(" <span class=community-required>必填</span>" if required else "")}</span>{element}</label>'
 
 
-def draft_output():
-    return '''<div class="community-draft" data-draft-result hidden><h3>核对草稿后，再选择发送方式</h3><label class="community-field"><span>可复制的资料草稿</span><textarea rows="13" readonly data-draft-text></textarea></label><div class="actions"><button type="button" class="button" data-copy-draft>复制草稿</button><button type="button" class="button" data-download-draft>下载 TXT 草稿</button><a class="button primary" data-draft-mail>在邮件应用中打开</a></div><p class="community-small" data-draft-mail-note></p></div><p class="community-status" data-draft-status role="status" aria-live="polite"></p>'''
+def draft_output(*, public=False):
+    draft_label = '可复制到公开讨论的草稿' if public else '可复制的资料草稿'
+    copy_label = '复制公开草稿' if public else '复制草稿'
+    download_label = '下载公开草稿 TXT' if public else '下载 TXT 草稿'
+    private_output = (
+        '<details data-draft-private hidden><summary>查看给维护者的邮件正文</summary>'
+        '<label class="community-field"><span>邮件正文（含回复方式）</span>'
+        '<textarea rows="13" readonly data-draft-private-text></textarea></label>'
+        '<button type="button" class="button" data-copy-private-draft>复制邮件正文</button></details>'
+        if public else ''
+    )
+    return f'''<div class="community-draft" data-draft-result hidden><h3>核对草稿后，再选择发送方式</h3><label class="community-field"><span>{draft_label}</span><textarea rows="13" readonly data-draft-text></textarea></label><div class="actions"><button type="button" class="button" data-copy-draft>{copy_label}</button><button type="button" class="button" data-download-draft>{download_label}</button><a class="button primary" data-draft-mail>在邮件应用中打开</a></div><p class="community-small" data-draft-mail-note></p>{private_output}</div><p class="community-status" data-draft-status role="status" aria-live="polite"></p>'''
 
 
 def intake_body():
