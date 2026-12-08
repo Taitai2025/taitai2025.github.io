@@ -126,12 +126,15 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
         metadata += ''.join(f'<meta property="og:{key}" content="{escape(str(value), quote=True)}">' for key, value in props.items())
         metadata += '<meta name="twitter:card" content="summary_large_image">'
     alternates = ''
+    early_style = ''
     if route in ('/scores/', '/scores/en/'):
+        # Keep the supplied photograph dimensions from widening the initial mobile layout.
+        early_style = '<style>main img{max-width:100%;height:auto}</style>'
         for code, path in (('zh-CN', '/scores/'), ('en', '/scores/en/'), ('x-default', '/scores/')):
             alternates += f'<link rel="alternate" hreflang="{code}" href="{BASE}{path}">'
     skip_text = 'Skip to content' if lang == 'en' else '跳到正文'
     html = f"""<!doctype html>
-<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(final_title)}</title>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{early_style}<title>{escape(final_title)}</title>
 <meta name="description" content="{escape(desc,quote=True)}"><link rel="canonical" href="{canonical}">{alternates}{metadata}{robots}<link rel="icon" href="/scores/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/scores/style.css"><link rel="stylesheet" href="/scores/experience.css"><link rel="stylesheet" href="{score_community.asset_url('community.css')}"><link rel="stylesheet" href="{campus_community.asset_url('campus.css')}">{page_styles}{data}{js}<script src="/scores/experience.js" defer></script><script src="{campus_community.asset_url('campus-nav.js')}" defer></script></head>
 <body><a class="skip" href="#main">{skip_text}</a>{head_links(active or route, lang)}<main id="main">{body}</main>
 {footer_links(lang)}</body></html>
@@ -318,7 +321,13 @@ def work_pages(works, parts, publication, search_aliases=None):
         h=hero(w['ensemble'],w['title']+score_label,w['summary'],f'<div class="hero-actions">{anchor(route+"#files","查看文件","button primary")}{anchor(route+"#voices","按声部找分谱","button")}</div>')
         variants=parts.get(w['slug'],[])
         versions=w['variants']
-        detail=f'<section class="shell"><div class="cards two"><article class="card"><h2>谱件信息</h2>{fact_list([("曲目",w["title"]),("作曲与编曲",w["composer"] or "署名待补录"),("编制",w["ensemble"]),("现行版本",w["version"]),("乐章", "、".join(w.get("movements",[]))),("分谱",str(w["partCount"])+" 份"),("谱面", "、".join(versions))])}<p class="meta">分谱数量包含不同乐章、谱式和提示版本，不代表声部或演奏员人数。</p></article><article class="card"><h2>制谱与使用</h2>{fact_list([("文件核验",w["quality"]),("内容校勘",w.get("contentReview","验收记录待整理")),("制谱权利",w["rights"]),("实际排练", w.get("rehearsal","尚未登记试奏记录")),("修订说明",w["note"])])}<p class="meta">保留原交付版本名称；文件核验、内容校勘与实际试奏分别记录。</p></article></div></section>'
+        sections=w.get('movements',[])
+        has_rehearsal_sections=any(section.startswith('排练分段') for section in sections)
+        section_label='乐章'
+        if has_rehearsal_sections:
+            has_movements=any(not section.startswith(LIBRARY_SECTION_EXCLUSIONS) for section in sections)
+            section_label='乐章与排练分段' if has_movements else '全曲与排练分段'
+        detail=f'<section class="shell"><div class="cards two"><article class="card"><h2>谱件信息</h2>{fact_list([("曲目",w["title"]),("作曲与编曲",w["composer"] or "署名待补录"),("编制",w["ensemble"]),("现行版本",w["version"]),(section_label, "、".join(sections)),("分谱",str(w["partCount"])+" 份"),("谱面", "、".join(versions))])}<p class="meta">分谱按实际文件计数。同一声部可能有不同乐章、排练分段、谱式或提示版本。</p></article><article class="card"><h2>制谱与使用</h2>{fact_list([("文件核验",w["quality"]),("内容校勘",w.get("contentReview","验收记录待整理")),("制谱权利",w["rights"]),("实际排练", w.get("rehearsal","尚未登记试奏记录")),("修订说明",w["note"])])}<p class="meta">保留原交付版本名称；文件核验、内容校勘与实际试奏分别记录。</p></article></div></section>'
         roster=voice_section(w, variants, search_aliases)
         package_note=('完整交付包与 PDF 使用相同的查阅口令。' if w.get('packages') else
             '完整交付 ZIP 可直接解压。' if w.get('complete') else '')

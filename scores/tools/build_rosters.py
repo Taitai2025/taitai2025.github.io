@@ -228,8 +228,20 @@ for _name in ["双镲", "小鼓"]:
         FAMILIES["打击乐"] += " " + _name
 
 
+# These release filenames prefix the unchanged source voice with the title.
+WORK_FILE_TITLE_PREFIXES = {"zhushi": "竹石_", "chama-xuanduan": "茶马（选段）_"}
+WORK_SOURCE_GROUPS.update({
+    "zhushi": {"竹笛": (["笛"], [])},
+    "chama-xuanduan": {"竹笛": (["笛"], []), "板胡独奏": (["板胡"], [])},
+})
+if "板胡" not in FAMILIES["弦乐与低音"].split():
+    FAMILIES["弦乐与低音"] += " 板胡"
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
+    if prefix := WORK_FILE_TITLE_PREFIXES.get(slug):
+        stem = stem.removeprefix(prefix)
     if slug == "jiangjun-ling-limo":
         stem = re.sub(r"^(?:bangdi|qudi|sheng|yangqin|pipa|zhongruan|zheng|dagu|erhu[12])_", "", stem)
     if slug in RECOVERED_SCORE_SLUGS:
