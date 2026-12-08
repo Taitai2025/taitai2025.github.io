@@ -185,8 +185,8 @@
     },
     {
       "id": "chongqing-orchestra-new-year-2027",
-      "name": "重庆大剧院场次 · 秀动售票页",
-      "url": "https://www.showstart.com/event/316547",
+      "name": "重庆演艺集团 · 官方微博演出公告",
+      "url": "https://www.sina.cn/news/detail/5370888322550212.html",
       "mode": "manual"
     },
     {
@@ -235,6 +235,18 @@
       "id": "rizhao-chuguang-tianlai-new-year-2027",
       "name": "山东海洋文旅 · 主办方公告（澎湃号转载）",
       "url": "https://www.thepaper.cn/newsDetail_forward_34644466",
+      "mode": "manual"
+    },
+    {
+      "id": "zzuniv-henan-fenghua-guoyun-2026",
+      "name": "郑州大学 · 校园演出通知",
+      "url": "https://www.zzu.edu.cn/info/1442/89603.htm",
+      "mode": "manual"
+    },
+    {
+      "id": "langfang-suzhou-shuiyun-new-year-2027",
+      "name": "丝绸之路国际艺术交流中心 · 官方微博公告",
+      "url": "https://www.sina.cn/news/detail/5368099010250373.html",
       "mode": "manual"
     }
   ]

@@ -27,6 +27,8 @@ for (const [index, card] of publishedCards.entries()) {
 const programmes = [
   ['central', '长乐未央', '北京', '中央民族乐团', ['2026-12-11T19:30+08:00']],
   ['torch', '薪火相傳', '香港', '香港中樂團', ['2026-12-18T20:00+08:00', '2026-12-19T17:00+08:00']],
+  ['bay', '南风雅乐', '香港', '香港中樂團', ['2026-12-18T21:00+08:00']],
+  ['next-afternoon', '明日下午场', '北京', '测试乐团', ['2026-12-19T14:30+08:00']],
   ['henan', '浩浩中原', '乌鲁木齐', '河南民族乐团', ['2026-12-03T21:00+08:00']],
   ['chengdu', '乐舞盛世', '成都', '成都民族乐团', ['2026-12-10T19:30+08:00'], 'ticketing'],
   ['chongqing', '重庆民族乐团新年音乐会', '重庆', '重庆民族乐团', ['2026-12-27T19:30+08:00'], 'ticketing'],
@@ -162,6 +164,16 @@ assert.equal(exporter.disabled, true);
 blob = null;
 exporter.click();
 assert.equal(blob, null);
+// After a first session starts, sort cards by each programme's next session.
+wallTime = '2026-12-18T12:30:00Z';
+form.reset();
+await new Promise(resolve => w.setTimeout(resolve, 0));
+assert.deepEqual(visible().slice(0, 3).map(item => item.dataset.event),
+  ['fixture-bay', 'fixture-next-afternoon', 'fixture-torch']);
+assert.equal(card('fixture-torch').querySelector('.calendar-date strong').textContent, '19');
+change('from', '2026-12-19'); change('to', '2026-12-19');
+assert.deepEqual(visible().map(item => item.dataset.event),
+  ['fixture-next-afternoon', 'fixture-torch']);
 assert.equal(errors.length,0,errors.join('\n'));
 dom.window.close();
 console.log('Calendar UI: filters, source labels, same-day cutoff, stale imports including midnight download clicks, and program vs filtered downloads passed (offline DOM).');
