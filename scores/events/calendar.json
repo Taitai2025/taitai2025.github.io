@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-08",
-  "lastRefreshAttemptAt": "2026-12-08T14:58:46+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T15:37:47+08:00",
   "events": [
     {
       "id": "event-f0e0c736ed959b",
@@ -520,27 +520,27 @@
       "reviewState": "source-verified"
     },
     {
+      "title": "乐脉光流",
+      "sourceTitle": "樂脈光流",
+      "venue": "卫武营音乐厅",
+      "city": "高雄",
+      "starts": [
+        "2026-12-27T14:30+08:00"
+      ],
+      "performer": "高雄市国乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-27T14:30+08:00 · 卫武营音乐厅",
       "id": "event-842024a3bb2f59",
       "sourceId": "kpcaf-musical-legacy-2026",
       "sourceName": "高雄市爱乐文化艺术基金会",
       "sourceUrl": "https://www.kpcaf.org.tw/index.php?id=1269&index=3&lang=cht&option=module&task=pageinfo",
-      "title": "乐脉光流",
-      "sourceTitle": "乐脉光流",
-      "city": "高雄",
-      "venue": "卫武营音乐厅",
-      "performer": "高雄市国乐团",
-      "kind": "民族管弦乐",
-      "starts": [
-        "2026-12-27T14:30+08:00"
-      ],
-      "evidence": "2026-12-27T14:30+08:00 · 卫武营音乐厅",
-      "summary": "郭哲诚执棒，演出其退休前的最后一场音乐会。",
       "firstVerifiedAt": "2026-12-08T14:58:46+08:00",
-      "verifiedAt": "2026-12-08T14:58:46+08:00",
-      "lastAttemptAt": "2026-12-08T14:58:46+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "",
+      "verifiedAt": "2026-12-08T15:37:47+08:00",
+      "lastAttemptAt": "2026-12-08T15:37:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "ae3ba3b35d890763341500c87824e5d0a539bb619ff82e5daf8df3aa2393d2fb",
       "reviewState": "source-verified",
+      "summary": "郭哲诚执棒，演出其退休前的最后一场音乐会。",
       "programmeHighlights": [
         "出塞",
         "洛神（选段）",
@@ -763,27 +763,27 @@
       "reviewState": "source-verified"
     },
     {
+      "title": "就是爱炫5·华韵流彩",
+      "sourceTitle": "就是愛炫5－華韻流彩",
+      "venue": "大东文化艺术中心",
+      "city": "高雄",
+      "starts": [
+        "2027-01-10T15:00+08:00"
+      ],
+      "performer": "高雄市国乐团附设青少年国乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-10T15:00+08:00 · 大东文化艺术中心",
       "id": "event-77e5fd6c7351e2",
       "sourceId": "kpcaf-shine5-2027",
       "sourceName": "高雄市爱乐文化艺术基金会",
       "sourceUrl": "https://www.kpcaf.org.tw/index.php?id=1284&index=2&lang=cht&option=module&task=pageinfo",
-      "title": "就是爱炫5·华韵流彩",
-      "sourceTitle": "就是爱炫5·华韵流彩",
-      "city": "高雄",
-      "venue": "大东文化艺术中心",
-      "performer": "高雄市国乐团附设青少年国乐团",
-      "kind": "民族管弦乐",
-      "starts": [
-        "2027-01-10T15:00+08:00"
-      ],
-      "evidence": "2027-01-10T15:00+08:00 · 大东文化艺术中心",
-      "summary": "李英指挥，青年独奏者与青少年国乐团合演。",
       "firstVerifiedAt": "2026-12-08T14:58:46+08:00",
-      "verifiedAt": "2026-12-08T14:58:46+08:00",
-      "lastAttemptAt": "2026-12-08T14:58:46+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "",
+      "verifiedAt": "2026-12-08T15:37:47+08:00",
+      "lastAttemptAt": "2026-12-08T15:37:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "5b31006e99c7c93accf5d7e9fa646a71de11912adf08f619115b429b35b99ef2",
       "reviewState": "source-verified",
+      "summary": "李英指挥，青年独奏者与青少年国乐团合演。",
       "programmeHighlights": [
         "英雄路之战云",
         "临安遗恨",
@@ -839,27 +839,27 @@
       "sourceEntry": "broadcast-orchestra"
     },
     {
+      "title": "《好年》新年音乐会",
+      "sourceTitle": "《好年》新年音樂會",
+      "venue": "大东文化艺术中心",
+      "city": "高雄",
+      "starts": [
+        "2027-01-17T14:30+08:00"
+      ],
+      "performer": "高雄市国乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-17T14:30+08:00 · 大东文化艺术中心",
       "id": "event-d752c4fc410c39",
       "sourceId": "kpcaf-good-year-2027",
       "sourceName": "高雄市爱乐文化艺术基金会",
       "sourceUrl": "https://www.kpcaf.org.tw/index.php?id=1275&index=5&lang=cht&option=module&task=pageinfo",
-      "title": "《好年》新年音乐会",
-      "sourceTitle": "《好年》新年音乐会",
-      "city": "高雄",
-      "venue": "大东文化艺术中心",
-      "performer": "高雄市国乐团",
-      "kind": "民族管弦乐",
-      "starts": [
-        "2027-01-17T14:30+08:00"
-      ],
-      "evidence": "2027-01-17T14:30+08:00 · 大东文化艺术中心",
-      "summary": "邱誓舷指挥。主办方已确认《龙腾虎跃》的击乐独奏改由杨千仪担任。",
       "firstVerifiedAt": "2026-12-08T14:58:46+08:00",
-      "verifiedAt": "2026-12-08T14:58:46+08:00",
-      "lastAttemptAt": "2026-12-08T14:58:46+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "",
+      "verifiedAt": "2026-12-08T15:37:47+08:00",
+      "lastAttemptAt": "2026-12-08T15:37:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "854f1155d69d549fc01933dd9bfc08be2fb5866febd004743ab0c2ac25e21ccd",
       "reviewState": "source-verified",
+      "summary": "邱誓舷指挥。主办方已确认《龙腾虎跃》的击乐独奏改由杨千仪担任。",
       "programmeHighlights": [
         "龙腾虎跃",
         "春节序曲",
@@ -890,27 +890,27 @@
       "reviewState": "source-verified"
     },
     {
+      "title": "2027香港青年中乐团周年音乐会「中乐珍选」",
+      "sourceTitle": "2027香港青年中乐团周年音乐会「中乐珍选」",
+      "venue": "沙田大会堂演奏厅",
+      "city": "香港",
+      "starts": [
+        "2027-01-30T19:30+08:00"
+      ],
+      "performer": "香港青年中乐团",
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-30T19:30+08:00 · 沙田大会堂演奏厅",
       "id": "event-72d14ab2864e7f",
       "sourceId": "hkyco-annual-2027",
       "sourceName": "香港康文署音乐事务处",
       "sourceUrl": "https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2027YCO.html",
-      "title": "2027香港青年中乐团周年音乐会「中乐珍选」",
-      "sourceTitle": "2027香港青年中乐团周年音乐会「中乐珍选」",
-      "city": "香港",
-      "venue": "沙田大会堂演奏厅",
-      "performer": "香港青年中乐团",
-      "kind": "民族管弦乐",
-      "starts": [
-        "2027-01-30T19:30+08:00"
-      ],
-      "evidence": "2027-01-30T19:30+08:00 · 沙田大会堂演奏厅",
-      "summary": "郭健明、张伟锋指挥，选演音乐事务处历年委约作品，并首演陈诺谦《童趣嬉游》。",
       "firstVerifiedAt": "2026-12-08T14:58:46+08:00",
-      "verifiedAt": "2026-12-08T14:58:46+08:00",
-      "lastAttemptAt": "2026-12-08T14:58:46+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "",
+      "verifiedAt": "2026-12-08T15:37:47+08:00",
+      "lastAttemptAt": "2026-12-08T15:37:47+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "647570a843a8bae22055c37a25b4ff3c258229ba04723b81b159094d4dc02048",
       "reviewState": "source-verified",
+      "summary": "郭健明、张伟锋指挥，选演音乐事务处历年委约作品，并首演陈诺谦《童趣嬉游》。",
       "programmeHighlights": [
         "丰年祭",
         "在远山",

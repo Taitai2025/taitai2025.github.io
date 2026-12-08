@@ -42,6 +42,7 @@ CITY_VENUES = {
     '广州': '广州', '深圳': '深圳', '成都': '成都', '重庆': '重庆', '天津': '天津',
     '杭州': '杭州', '武汉': '武汉', '西安': '西安', '宁波': '宁波', '长沙': '长沙',
     '乌鲁木齐': '乌鲁木齐', '新疆艺术剧院剧场': '乌鲁木齐', '伊犁大剧院': '伊宁',
+    '大东文化艺术中心': '高雄', '卫武营音乐厅': '高雄', '沙田大会堂演奏厅': '香港',
 }
 
 def read_json(path):
@@ -122,6 +123,73 @@ def parse_dates(value):
 def city_for(venue):
     return next((city for token,city in CITY_VENUES.items() if token in venue), '')
 
+def programme_digest(blocks):
+    payload = json.dumps([block.text() for block in blocks], ensure_ascii=False,
+                         separators=(',', ':')).encode('utf-8')
+    return sha256(payload).hexdigest()
+
+
+def kaohsiung_programme(root):
+    main = root.find(lambda node: node.tag == 'main' and node.has('page-content'))
+    if not main:
+        return '', '', '', []
+    title = text_of(main, tag='h1', cls='pagetitle')
+    meta = main.find(lambda node: node.has('post-meta'))
+    article = main.find(lambda node: node.tag == 'article' and node.has('standard-post'))
+    if not meta or not article:
+        return '', '', '', []
+    body = article.find(lambda node: node.tag == 'div' and node.has('content') and node.has('pb--50'))
+    venue = re.fullmatch(r'地[點点]\s*[:：]\s*(.+)', text_of(meta, 'post-category'))
+    if not body or not venue:
+        return '', '', '', []
+    return title, text_of(meta, 'post-date'), venue[1], [body]
+
+
+def lcsd_programme(root):
+    main = root.find(lambda node: node.tag == 'main' and node.has('school_prog_inside')
+                     and node.attrs.get('id') == 'main')
+    if not main:
+        return '', '', '', []
+    title = text_of(main, tag='h2', cls='title')
+    schedule = main.find(lambda node: node.tag == 'table')
+    tabs = main.find(lambda node: node.has('training-nav-form') and node.has('content-tab'))
+    if not schedule or not tabs:
+        return '', '', '', []
+    if HKCO_SCHEDULE_CHANGE.search(schedule.text()):
+        raise ValueError('Official programme notice requires schedule review')
+    date_and_venue = text_of(schedule, tag='strong')
+    content = re.fullmatch(
+        r'(\d{1,2}月\d{1,2}日\s*[（(]星期[一二三四五六日][）)]\s*'
+        r'(?:上午|下午|晚上)\s*\d{1,2}[时時]\d{1,2}分)\s+(.+)', date_and_venue,
+    )
+    details = [node for node in tabs.walk() if node.has('detail')]
+    if not content or len(details) != 4:
+        return '', '', '', []
+    return title, content[1], content[2], [details[1], details[3]]
+
+
+def lcsd_start(text, title, url):
+    year = re.match(r'^(20\d{2})', title)
+    path = re.fullmatch(
+        r'/sc/mo/activities/traineesevents/musicnconcert/(20\d{2})YCO\.html',
+        urlparse(url).path,
+    )
+    schedule = re.fullmatch(
+        r'(\d{1,2})月(\d{1,2})日\s*[（(]星期([一二三四五六日])[）)]\s*'
+        r'(上午|下午|晚上)\s*(\d{1,2})[时時](\d{1,2})分', text,
+    )
+    if not year or not path or year[1] != path[1] or not schedule:
+        return []
+    hour = int(schedule[5])
+    if not 1 <= hour <= 12:
+        return []
+    start = datetime(int(year[1]), int(schedule[1]), int(schedule[2]),
+                     hour % 12 + (0 if schedule[4] == '上午' else 12), int(schedule[6]), tzinfo=TZ)
+    if '一二三四五六日'[start.weekday()] != schedule[3]:
+        return []
+    return [start.isoformat(timespec='minutes')]
+
+
 def parse_official(html, source):
     """Extract a small factual record from a supported official detail template."""
     root = Document(html).root
@@ -186,6 +254,19 @@ def parse_official(html, source):
         starts = parse_dates(body.split('票價')[0])
         m = re.search(r'(臺北[^。]{1,35}(?:廳|院)|台北[^。]{1,35}(?:厅|院))\s*票價',body)
         venue = m[1] if m else ''
+    elif adapter in ('kpcaf', 'lcsd-music-office'):
+        extractor = kaohsiung_programme if adapter == 'kpcaf' else lcsd_programme
+        source_title, schedule, source_venue, details = extractor(root)
+        if (source_title != source['sourceTitle'] or source_venue != source['sourceVenue']
+                or not details):
+            return None
+        if programme_digest(details) != source['approvedProgrammeSha256']:
+            raise ValueError('Official programme or performer wording changed; review before renewing verification')
+        title, venue = source['title'], source['venue']
+        starts = (parse_dates(schedule) if adapter == 'kpcaf'
+                  else lcsd_start(schedule, source_title, source['url']))
+        if len(starts) != 1:
+            return None
     elif adapter == 'pinned':
         body = root.text()
         # Pinned public posts must keep the exact title/venue/date anchors.
