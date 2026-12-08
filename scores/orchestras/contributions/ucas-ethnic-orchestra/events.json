@@ -479,6 +479,195 @@
       "mediaIds": []
     },
     {
+      "id": "ucas-ethnic-orchestra-2019-zhongxia-chizi",
+      "title": "仲夏清韵·赤子之心",
+      "date": "2019-06-30",
+      "dateLabel": "2019-06-30",
+      "time": null,
+      "city": "北京",
+      "venue": "雁栖湖校区",
+      "status": "completed",
+      "description": "“仲夏清韵”系列第十场。全团合奏与兴趣班小节目分三个部分安排，最后与现场观众合唱。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "云南音诗·火把节"
+        },
+        {
+          "title": "Summer"
+        },
+        {
+          "title": "我的祖国"
+        },
+        {
+          "title": "喜讯"
+        },
+        {
+          "title": "梁祝",
+          "note": "乐团改编，小提琴与曲笛协奏"
+        },
+        {
+          "title": "绒花"
+        },
+        {
+          "title": "穿越时空的思念"
+        },
+        {
+          "title": "印象国乐·大曲"
+        },
+        {
+          "title": "我和我的祖国"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "中国科学院大学 · 演出报道",
+          "url": "https://news.ucas.ac.cn/xydt/ca41e1b1315e45759c1df076e6e0b8de.htm",
+          "publishedOn": "2019-07-03"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2018-zhongxia-xianzhu",
+      "title": "仲夏清韵·弦柱华年",
+      "date": "2018-06-24",
+      "dateLabel": "2018-06-24",
+      "time": null,
+      "city": "北京",
+      "venue": "雁栖湖校区礼堂",
+      "status": "completed",
+      "description": "“仲夏清韵”系列第九场，献礼校庆四十周年。节目跨及民族管弦乐、影视与动画配乐。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "Viva la Vida"
+        },
+        {
+          "title": "北京喜讯到边寨"
+        },
+        {
+          "title": "穿越时空的思念"
+        },
+        {
+          "title": "幽灵公主"
+        },
+        {
+          "title": "末代皇帝"
+        },
+        {
+          "title": "辛德勒的名单"
+        },
+        {
+          "title": "茉莉花"
+        },
+        {
+          "title": "龙猫"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "中国科学院大学 · 演出报道",
+          "url": "https://news.ucas.ac.cn/xydt/776f065817634bd5af20121e77db948c.htm",
+          "publishedOn": "2018-06-28"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2017-zhongxia-qing",
+      "title": "仲夏清韵·情之何所起",
+      "date": "2017-06-18",
+      "dateLabel": "2017-06-18",
+      "time": null,
+      "city": "北京",
+      "venue": "雁栖湖校区千人礼堂",
+      "status": "completed",
+      "description": "“仲夏清韵”系列第八场。乐团把四首协奏曲与影视音乐编入同一场毕业季专场。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "英姿飒爽犹酣战"
+        },
+        {
+          "title": "红颜劫"
+        },
+        {
+          "title": "汨罗江幻想曲",
+          "note": "古筝协奏曲节选"
+        },
+        {
+          "title": "火把节之夜",
+          "note": "中阮协奏"
+        },
+        {
+          "title": "乔家大院",
+          "note": "第三乐章《爱情》，二胡协奏"
+        },
+        {
+          "title": "末代皇帝"
+        },
+        {
+          "title": "梁祝",
+          "note": "小提琴与竹笛协奏，《化蝶》"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "中国科学院大学 · 演出报道",
+          "url": "https://news.ucas.ac.cn/xydt/ff297fc4b2f749a0828d98a1e47342d9.htm",
+          "publishedOn": "2017-06-26"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2016-tenth-anniversary",
+      "title": "国科大民族管弦乐团十周年音乐会",
+      "date": "2016-12-18",
+      "dateLabel": "2016-12-18",
+      "time": null,
+      "city": "北京",
+      "venue": "玉泉路校区礼堂",
+      "status": "completed",
+      "description": "乐团成立十周年专场由李野与薛向荣共同指挥。演出跨越民族音乐与影视配乐，老团员与在团成员同台演奏。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "英姿飒爽犹酣战"
+        },
+        {
+          "title": "喜洋洋"
+        },
+        {
+          "title": "流光飞舞"
+        },
+        {
+          "title": "The End?"
+        },
+        {
+          "title": "红楼梦组曲"
+        },
+        {
+          "title": "白鹤飞"
+        },
+        {
+          "title": "末代皇帝"
+        },
+        {
+          "title": "青花瓷"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "中国科学院大学 · 演出报道",
+          "url": "https://youth.ucas.ac.cn/index.php/en/xxwh/3121-2017-02-27-08-42-44",
+          "publishedOn": "2017-02-27"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
       "id": "ucas-ethnic-orchestra-2015-new-year",
       "title": "过程所新年专场音乐会",
       "date": "2015-12-30",
@@ -539,6 +728,66 @@
         }
       ],
       "mediaIds": []
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2015-zhongxia-time-travel",
+      "title": "仲夏清韵·穿乐时空",
+      "date": "2015-06-27",
+      "dateLabel": "2015-06-27",
+      "time": "19:00",
+      "city": "北京",
+      "venue": "中国科学院大学礼堂（校区未注明）",
+      "status": "completed",
+      "description": "校团委主办、民族管弦乐队承办。晚会从全团合奏展开，也为兴趣班、重奏小组和各乐器独奏留出舞台。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "大王",
+          "note": "李野为乐队改编"
+        },
+        {
+          "title": "红颜劫"
+        },
+        {
+          "title": "大浪淘沙"
+        },
+        {
+          "title": "瑶族舞曲"
+        },
+        {
+          "title": "二泉映月"
+        },
+        {
+          "title": "夕阳箫鼓"
+        },
+        {
+          "title": "卷珠帘"
+        },
+        {
+          "title": "烟花易冷"
+        },
+        {
+          "title": "扬鞭催马运粮忙"
+        },
+        {
+          "title": "葡萄熟了"
+        },
+        {
+          "title": "山歌"
+        },
+        {
+          "title": "临安遗恨"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "中国科学院大学 · 演出报道",
+          "url": "https://news.ucas.edu.cn/xydt/53ad863df60044c6a147ecce6bbd4d0f.htm",
+          "publishedOn": "2015-07-06"
+        }
+      ],
+      "mediaIds": [],
+      "utcOffset": "+08:00"
     }
   ]
 }

@@ -4,6 +4,24 @@ CALSCALE:GREGORIAN
 PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
 X-WR-CALNAME:国乐同台 · 各校演出
 BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2015-zhongxia-time-travel@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART:20150627T110000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·穿乐时空
+LOCATION:北京 · 中国科学院大学礼堂（校区未注明）
+DESCRIPTION:演出信息以原公告为准。\n节目：大王、红颜劫
+ 、大浪淘沙、瑶族舞曲、二泉映月、夕阳箫鼓、卷珠帘
+ 、烟花易冷、扬鞭催马运粮忙、葡萄熟了、山歌、临安
+ 遗恨\n乐团：中国科学院大学民族管弦乐团\n公开来源：h
+ ttps://news.ucas.edu.cn/xydt/53ad863df60044c6a147ecce6bbd4d0f.htm\n乐团
+ 档案：https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orches
+ tra/#ucas-ethnic-orchestra-2015-zhongxia-time-travel
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2015-zhongxia-time-travel
+END:VEVENT
+BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2015-new-year@taitai2025.github.io
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20151230
@@ -21,6 +39,78 @@ DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
  s/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2015-new-year
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2015-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2016-tenth-anniversary@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20161218
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:国科大民族管弦乐团十周年音乐会
+LOCATION:北京 · 玉泉路校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：英姿飒爽犹酣战、喜洋洋、流光飞舞、The End?、红
+ 楼梦组曲、白鹤飞、末代皇帝、青花瓷\n乐团：中国科学
+ 院大学民族管弦乐团\n公开来源：https://youth.ucas.ac.cn/index
+ .php/en/xxwh/3121-2017-02-27-08-42-44\n乐团档案：https://taitai2025.g
+ ithub.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-20
+ 16-tenth-anniversary
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2016-tenth-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2017-zhongxia-qing@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20170618
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·情之何所起
+LOCATION:北京 · 雁栖湖校区千人礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：英姿飒爽犹酣战、红颜劫、汨罗江幻想曲、火把
+ 节之夜、乔家大院、末代皇帝、梁祝\n乐团：中国科学院
+ 大学民族管弦乐团\n公开来源：https://news.ucas.ac.cn/xydt/ff29
+ 7fc4b2f749a0828d98a1e47342d9.htm\n乐团档案：https://taitai2025.github
+ .io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2017-zh
+ ongxia-qing
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2017-zhongxia-qing
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2018-zhongxia-xianzhu@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20180624
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·弦柱华年
+LOCATION:北京 · 雁栖湖校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：Viva la Vida、北京喜讯到边寨、穿越时空的思念、
+ 幽灵公主、末代皇帝、辛德勒的名单、茉莉花、龙猫\n乐
+ 团：中国科学院大学民族管弦乐团\n公开来源：https://news
+ .ucas.ac.cn/xydt/776f065817634bd5af20121e77db948c.htm\n乐团档案：http
+ s://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-eth
+ nic-orchestra-2018-zhongxia-xianzhu
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2018-zhongxia-xianzhu
+END:VEVENT
+BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2019-zhongxia-chizi@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20190630
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·赤子之心
+LOCATION:北京 · 雁栖湖校区
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：云南音诗·火把节、Summer、我的祖国、喜讯、梁祝
+ 、绒花、穿越时空的思念、印象国乐·大曲、我和我的祖
+ 国\n乐团：中国科学院大学民族管弦乐团\n公开来源：http
+ s://news.ucas.ac.cn/xydt/ca41e1b1315e45759c1df076e6e0b8de.htm\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra
+ /#ucas-ethnic-orchestra-2019-zhongxia-chizi
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2019-zhongxia-chizi
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2019-new-year@taitai2025.github.io
