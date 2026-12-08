@@ -17,7 +17,7 @@ const ids = records.map(record => record.id);
 const tick = () => new Promise(resolve => setImmediate(resolve));
 const sample = (count = 2) => ({schemaVersion: 1, title: '春季音乐会候选', date: '2027-03-06', notes: '先排困难段落。', items: ids.slice(0, count).map((id, index) => ({id, minutes: String(3 + index), note: `第 ${index + 1} 首备注`}))});
 
-async function surface({page = 'planner', initial = null, offline = false} = {}) {
+async function surface({page = 'planner', initial = null, offline = false, omitted = []} = {}) {
   const html = fs.readFileSync(path.join(root, `scores/${page}/index.html`), 'utf8');
   const console = new VirtualConsole();
   const errors = [];
@@ -33,7 +33,10 @@ async function surface({page = 'planner', initial = null, offline = false} = {})
   w.HTMLDialogElement.prototype.showModal = function () { this.setAttribute('open', ''); };
   w.HTMLDialogElement.prototype.close = function () { this.removeAttribute('open'); };
   w.print = () => { printed += 1; };
-  w.fetch = async () => { if (offline) throw new Error('offline'); return {ok: true, json: async () => catalogue}; };
+  w.fetch = async () => {
+    if (offline) throw new Error('offline');
+    return {ok: true, json: async () => ({...catalogue, records: catalogue.records.filter(r => !omitted.includes(r.id))})};
+  };
   if (initial !== null) w.localStorage.setItem(KEY, typeof initial === 'string' ? initial : JSON.stringify(initial));
   w.eval(code);
   await tick();
@@ -216,6 +219,37 @@ await check('catalogue network failure gives a visible explanation and leaves lo
     assert.match(s.q('#plan-list').textContent, /暂时未能加载/);
     assert.deepEqual(s.saved(), initial);
     assert.equal(s.q('#compare-plan').disabled, true);
+  } finally { s.close(); }
+});
+
+await check('keeps an unavailable version and its notes while editing, exporting and importing', async () => {
+  const initial = sample(2);
+  const missing = initial.items[0].id;
+  const s = await surface({initial, omitted: [missing]});
+  try {
+    assert.match(s.q('#plan-summary').textContent, /1 个目录暂不可用的版本已保留/);
+    const row = s.all('.plan-item')[0];
+    assert.match(row.textContent, /目录暂不可用/);
+    assert.equal(row.querySelector('.plan-select'), null);
+    assert.equal(row.querySelector('textarea').value, initial.items[0].note);
+    s.type('#plan-title', '下次排练计划');
+    assert.deepEqual(s.saved().items, initial.items);
+    s.q('#export-plan').click();
+    const exported = JSON.parse(await s.downloads.at(-1).blob.text());
+    assert.deepEqual(exported.items, initial.items);
+    s.q('#export-plan-csv').click();
+    const csv = await s.downloads.at(-1).blob.text();
+    assert.ok(csv.includes(initial.items[0].note));
+    assert.ok(csv.includes(missing));
+    await s.importFile({...exported, title: '恢复旧备份'});
+    assert.match(s.q('.import-preview').textContent, /一并保留时长和备注/);
+    s.all('.import-preview button').find(button => button.textContent === '替换当前清单').click();
+    assert.deepEqual(s.saved().items, initial.items);
+    const restored = await surface({initial: s.saved()});
+    try {
+      assert.ok(restored.q('.plan-item h3 a'), 'The exact recorded version reappears after the catalogue recovers');
+      assert.equal(restored.q('.plan-item textarea').value, initial.items[0].note);
+    } finally { restored.close(); }
   } finally { s.close(); }
 });
 
