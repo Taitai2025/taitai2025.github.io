@@ -205,6 +205,9 @@
     async function ready(image) {
       if (!image) throw new Error('Missing image');
       image.loading = 'eager';
+      if (!image.hasAttribute('src') && image.dataset.photoSrc) {
+        image.src = image.dataset.photoSrc;
+      }
       if (typeof image.decode === 'function') {
         let decodeTimeout;
         try {
