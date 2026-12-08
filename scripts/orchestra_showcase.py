@@ -259,7 +259,7 @@ def emit(api, route, title, description, body, schema, photo):
 def contribution_panel(*, compact=False):
     pilot=bool(json.loads(DATA.read_text(encoding='utf-8')).get('pilotOnly'))
     title='补充本团资料' if pilot else '分享你们的乐团'
-    intro='中科大、西工大和国科大的乐团成员可在工作台补充本团介绍、演出和节目资料。' if pilot else '欢迎世界各地的高校民族乐团分享自己的故事，提交的资料经核对后收录。'
+    intro='已收录乐团的成员可补充本团介绍、演出和节目资料，由维护者核对后更新。' if pilot else '欢迎世界各地的高校民族乐团分享自己的故事，提交的资料经核对后收录。'
     requirements = '' if compact else '''<ol class="orchestra-intake-list">
     <li><span>01</span><div><h3>一份有出处的介绍</h3><p>正式名称、所属高校、城市、成立时间与日常活动；易变化的数据请注明统计时点。</p></div></li>
     <li><span>02</span><div><h3>几张真实的乐团照片</h3><p>演出、排练或校园生活均可。说明图注、时间、出处及可公开展示的范围。</p></div></li>
@@ -293,7 +293,7 @@ def contribution_photo(slug, record, media):
     event = next((event for event in record['events'] if event['id'] in media['eventIds']), None)
     return {'src': orchestra_contributions.media_url(slug, media), 'caption': media['caption'],
             'alt': media['caption'], 'width': media['width'], 'height': media['height'],
-            'fit': 'contain', 'sourceUrl': media['sourceUrl'],
+            'fit': 'contain', 'sourceUrl': media['sourceUrl'], 'sourceLabel': media['credit'],
             'dateLabel': event['dateLabel'] if event else ''}
 
 
@@ -528,14 +528,24 @@ def emit_contribution_detail(api, slug, record):
     hero_photo = photos[0] if photos else None
     item = {'slug': slug, 'shortName': short_name}
     photo_story = photo_story_html(
-        [(item, photo) for photo in photos], identifier=slug + '-hero-photographs',
+        [(item, photo) for photo in photos[:3]], identifier=slug + '-hero-photographs',
         label=short_name + ' 演出照片', extra_class='orchestra-hero-photo',
     ) if photos else ''
-    jump_links = [('#member-contribution', '乐团介绍')]
+    jump_links = [('#member-contribution', '乐团故事')]
     if record['events']:
-        jump_links.append(('#performances', '演出与节目'))
+        jump_links.append(('#performances', '历年演出'))
+    if profile.get('honors'):
+        jump_links.append(('#honors', '获奖记录'))
+    if photos:
+        jump_links.append(('#photographs', '活动相册'))
+    if profile.get('videoLinks'):
+        jump_links.append(('#videos', '演出回看'))
     jump_links.append(('#sources', '参与与来源'))
     primary, label = jump_links[1] if record['events'] else jump_links[0]
+    gallery = gallery_html({
+        **item, 'gallery': photos, 'galleryTitle': '舞台与校园的真实片段',
+        'galleryNote': '图注保留资料所能确认的日期。有关原始出处和展示范围，请查看活动记录及来源。',
+    }) if photos else ''
     nav = ''.join(link(href, title) for href, title in jump_links)
     monogram_class = ' orchestra-monogram-long' if len(short_name) > 4 else ''
     crumbs = [('高校乐团风采', DIRECTORY), (short_name, '')]
@@ -545,7 +555,7 @@ def emit_contribution_detail(api, slug, record):
     <p class="orchestra-detail-lede">{e(profile['summary'])}</p><div class="actions"><a class="button orchestra-hero-button" href="{primary}">查看{e(label)} <span aria-hidden="true">↓</span></a>{link('#sources', '了解资料出处', 'button')}</div>
     {photo_story}</div></section>
     <div class="orchestra-jump"><nav class="shell" aria-label="本页章节">{nav}</nav></div>
-    {orchestra_contributions.detail_section(record, include_summary=False, standalone=True)}</div>"""
+    {orchestra_contributions.detail_section(record, include_summary=False, standalone=True, gallery=gallery)}</div>"""
     page = {'@type': 'WebPage', 'url': api.BASE + route, 'name': name,
             'description': profile['summary'], 'inLanguage': 'zh-CN'}
     if hero_photo:
@@ -575,7 +585,7 @@ def build_showcase(api, contributions=None):
         item['_contribution'] = record
     archive_routes = []
     base = api.BASE
-    status='中科大、西工大和国科大参与首批共建试运行。' if pilot else f'当前收录 {len(listed_groups)} 支乐团，面向全球高校持续征集。'
+    status=f'共建试运行 · 当前收录 {len(listed_groups)} 支乐团。' if pilot else f'当前收录 {len(listed_groups)} 支乐团，面向全球高校持续征集。'
     directory_description='浏览高校民族乐团的演出照片、音乐会回看与资料出处。'+status
     directory_schema = {
         '@context': 'https://schema.org',

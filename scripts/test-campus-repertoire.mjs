@@ -52,12 +52,12 @@ test('keyword, orchestra and year compose, keep programme context and support re
   } finally { window.close(); }
 });
 
-test('the index contains the three pilot orchestras and keeps each published programme source', () => {
+test('the index contains the four pilot orchestras and keeps each published programme source', () => {
   const window=openPage();
   try {
     const d=window.document;
     const cards=[...d.querySelectorAll('[data-repertoire-card]')];
-    assert.deepEqual([...new Set(cards.map(card=>card.dataset.orchestra))].sort(),['npu-folk-orchestra','ucas-ethnic-orchestra','ustc-nmou']);
+    assert.deepEqual([...new Set(cards.map(card=>card.dataset.orchestra))].sort(),['hzau-xinxian-orchestra','npu-folk-orchestra','ucas-ethnic-orchestra','ustc-nmou']);
     assert.ok(cards.every(card=>card.querySelector('.repertoire-card-footer a[href]')));
     assert.ok(cards.find(card=>/青风抚乐/.test(card.textContent))?.querySelector('[data-repertoire-song*="湘西风情"]'));
     const titles=cards.map(card=>card.querySelector('summary strong').textContent);

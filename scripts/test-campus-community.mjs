@@ -26,7 +26,8 @@ test('community front door retains working search, catalogue, planner and actual
     assert.equal(d.querySelectorAll('.campus-four').length,1);
     assert.ok(d.querySelectorAll('.campus-editions a[href^="/scores/work/"]').length>=3);
     assert.ok(d.querySelector('.campus-hero-photo img[width][height][alt]'));
-    assert.equal(d.querySelectorAll('.campus-hero-photo [data-photo-frame]').length,3);
+    assert.equal(d.querySelectorAll('.campus-hero-photo [data-photo-frame]').length,4);
+    assert.ok(d.querySelector('.campus-hero-photo [data-photo-frame]:nth-child(4) a[href="/scores/orchestras/hzau-xinxian-orchestra/"]'));
     assert.ok(d.querySelector('.campus-hero-photo [data-photo-frame]:nth-child(3) a[href="/scores/orchestras/ucas-ethnic-orchestra/"]'));
     assert.ok(d.querySelector('.campus-hero-photo [data-photo-controls][hidden]'));
   }finally{dom.window.close();}
