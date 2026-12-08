@@ -17,7 +17,7 @@ import re
 import sys
 import time
 from urllib.error import HTTPError, URLError
-from urllib.parse import parse_qsl, urljoin, urlparse
+from urllib.parse import parse_qsl, urlencode, urljoin, urlparse
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.robotparser import RobotFileParser
 
@@ -44,7 +44,7 @@ CITY_VENUES = {
     '杭州': '杭州', '武汉': '武汉', '西安': '西安', '宁波': '宁波', '长沙': '长沙',
     '乌鲁木齐': '乌鲁木齐', '新疆艺术剧院剧场': '乌鲁木齐', '伊犁大剧院': '伊宁',
     '大东文化艺术中心': '高雄', '卫武营音乐厅': '高雄', '沙田大会堂演奏厅': '香港',
-    '郑州大学': '郑州',
+    '郑州大学': '郑州', '星海音乐厅': '广州',
 }
 
 def read_json(path):
@@ -326,6 +326,8 @@ class CalendarRedirects(HTTPRedirectHandler):
     def __init__(self, host):
         self.host=host
     def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if req.get_method() != 'GET':
+            raise ValueError('The fixed venue programme request may not redirect')
         p=urlparse(newurl)
         if p.scheme!='https' or p.hostname!=self.host or p.username or p.password:
             raise ValueError('Redirect outside the configured official host')
@@ -334,25 +336,27 @@ class CalendarRedirects(HTTPRedirectHandler):
 class OfficialFetcher:
     def __init__(self):
         self.robots={}; self.last_request={}; self.cache={}; self.requests=0
-    def _get(self,url,host):
+    def _get(self,url,host, *, form=None, extra_headers=None):
         if self.requests>=80:
             raise ValueError('Request budget reached')
         wait=1.1-(time.monotonic()-self.last_request.get(host,0))
         if wait>0:
             time.sleep(wait)
         self.requests+=1; self.last_request[host]=time.monotonic()
-        with build_opener(CalendarRedirects(host)).open(Request(url,headers={'User-Agent':UA,'Accept':'text/html,text/plain;q=0.9'}),timeout=15) as response:
+        accept = 'application/json' if form is not None else 'text/html,text/plain;q=0.9'
+        headers = {'User-Agent':UA, 'Accept':accept, **(extra_headers or {})}
+        request = Request(url, data=form, headers=headers)
+        with build_opener(CalendarRedirects(host)).open(request,timeout=15) as response:
             raw=response.read(2_000_001)
             if len(raw)>2_000_000:
                 raise ValueError('Official response exceeds 2 MB budget')
             kind=response.headers.get_content_type()
-            if kind not in ('text/html','text/plain','application/xhtml+xml'):
+            allowed = ('application/json','text/plain') if form is not None else ('text/html','text/plain','application/xhtml+xml')
+            if kind not in allowed:
                 raise ValueError('Unexpected official response type: '+kind)
             encoding=response.headers.get_content_charset() or 'utf-8'
             return raw.decode(encoding,errors='replace'),sha256(raw).hexdigest()
-    def get(self,url):
-        if url in self.cache:
-            return self.cache[url]
+    def _approved_host(self,url):
         p=urlparse(url); host=p.hostname
         if p.scheme!='https' or not host or p.username or p.password:
             raise ValueError('Only configured public HTTPS sources are permitted')
@@ -375,7 +379,114 @@ class OfficialFetcher:
         wait=delay-(time.monotonic()-self.last_request.get(host,0))
         if wait>0:
             time.sleep(wait)
-        result=self._get(url,host);self.cache[url]=result;return result
+        return host
+
+    def get(self, url):
+        if url not in self.cache:
+            self.cache[url] = self._get(url, self._approved_host(url))
+        return self.cache[url]
+
+    def regional_post(self, source):
+        entry = approved_regional_identity(source)
+        if not entry:
+            raise ValueError('The venue programme API is only used for approved Xinghai programme IDs')
+        key = XINGHAI_DETAIL, entry
+        if key not in self.cache:
+            body = urlencode({'programId':entry}).encode('ascii')
+            headers = {'Content-Type':'application/x-www-form-urlencoded', 'cmpappkey':'XHwebsite',
+                       'sourcepage':'/xinghaiconcert/index.html#/ticket/list'}
+            self.cache[key] = self._get(XINGHAI_DETAIL, self._approved_host(XINGHAI_DETAIL), form=body, extra_headers=headers)
+        return self.cache[key]
+
+XINGHAI_HOST = 'www.concerthall.com.cn'
+XINGHAI_DETAIL = f'https://{XINGHAI_HOST}/thvendor/ticket/program/getProgramById.xhtml'
+XINGHAI_PAGE = f'https://{XINGHAI_HOST}/xinghaiconcert/index.html#/ticket/detail/'
+SHENZHEN_HOST = 'www.szyyt.com'
+SHENZHEN_PAGE = f'https://{SHENZHEN_HOST}/public/afternoon_'
+
+
+def approved_regional_identity(source):
+    if source.get('adapter') == 'xinghai-known':
+        entry = source.get('programId', '')
+        if (isinstance(entry, str) and re.fullmatch(r'[1-9]\d{0,8}', entry)
+                and source['url'] == XINGHAI_PAGE + entry and source.get('entries') == [entry]):
+            return entry
+    elif source.get('adapter') == 'shenzhen-known':
+        if re.fullmatch(re.escape(SHENZHEN_PAGE) + r'[1-9]\d{0,19}\.html', source['url']) and not source.get('entries'):
+            return ''
+    raise ValueError('Official programme identifier or page is outside the configured source scope')
+
+
+def regional_observation(body, source):
+    entry = approved_regional_identity(source)
+    if entry:
+        response = json.loads(body)
+        if response.get('success') is not True or response.get('errcode') != '0000':
+            raise ValueError('Venue API did not return a public performance')
+        item = response['data']
+        if str(item.get('id')) != entry:
+            raise ValueError('Official response does not match the configured programme identifier')
+        if (item.get('status'), item.get('releaseFlag'), item.get('closed')) != ('Y','Y','N'):
+            raise ValueError('Official programme status is no longer the approved public performance')
+        title = clean(item['fullCnName'])
+        venue = clean(item['stadiumName']) + '·' + clean(item['venueName'])
+        if not venue.startswith('星海音乐厅·') or len(venue) < 8:
+            raise ValueError('Official response no longer identifies the approved venue')
+        starts = parse_dates(item['startTime'])
+        details = [Document(item['showContent']).root, Document(item.get('visitingNotice') or '').root]
+    else:
+        document = Document(body).root
+        show = document.find(lambda node: node.has('performanceShow'))
+        metadata = show.find(lambda node: node.has('msgList')) if show else None
+        programme = document.find(lambda node: node.has('tabContent2') and node.has('content'))
+        if not metadata or not programme or not programme.text():
+            raise ValueError('No official programme and schedule containers in the venue page')
+        fields = {}
+        for row in metadata.walk():
+            if row.tag == 'li' and (match := re.fullmatch(r'(演出|主办|时间|地点|票价)\s*[:：]\s*(.+)', row.text())):
+                if match[1] in fields:
+                    raise ValueError('Official presentation lists more than one schedule or venue field')
+                fields[match[1]] = match[2]
+        title = text_of(show, tag='h1') or text_of(show, tag='h2') or text_of(document, tag='title')
+        venue = fields.get('地点', '')
+        if not venue.startswith('深圳音乐厅'):
+            raise ValueError('Official response no longer identifies the approved venue')
+        starts = parse_dates(fields.get('时间', ''))
+        details = [metadata, programme]
+    if not 0 < len(title) <= 200 or not 0 < len(venue) <= 100 or len(starts) != 1 or not details[0].text():
+        raise ValueError('Official programme no longer provides one clear start, title, venue and detail block')
+    if HKCO_SCHEDULE_CHANGE.search(details[-1].text()) or HKCO_SESSION_CHANGE.search(details[-1].text()):
+        raise ValueError('Official notice contains a possible cancellation or schedule change')
+    return {'title':title, 'venue':venue, 'starts':starts, 'programmeSha256':programme_digest(details)}
+
+
+def recheck_regional(source, prior, report, fetch, post, now, cutoff):
+    if prior is None:
+        raise ValueError('A regional recheck must refer to one previously published programme')
+    if not future_starts(prior, cutoff):
+        report['state'] = 'no-verified-upcoming-record'
+        return prior
+    record = {**prior, 'lastAttemptAt':now, 'reviewState':'needs-review'}
+    try:
+        entry = approved_regional_identity(source)
+        body, digest = post(source) if entry else fetch(source['url'])
+        observed = regional_observation(body,source)
+        approved = {key:prior[key] for key in ('title','venue','starts')}
+        approved['programmeSha256'] = source['approvedProgrammeSha256']
+        changes = [key for key in approved if approved[key] != observed[key]]
+        if changes:
+            report['state'] = 'source-changed'
+            report['proposal'] = {'eventId':prior['id'], 'changedFields':changes,
+                                  'approved':approved, 'observed':observed, 'sourceSha256':digest}
+            return record
+        report['state'] = 'ok'
+        report['eventsVerified'] = 1
+        return {**record,'verifiedAt':now,'reviewState':'source-verified','sourceSha256':digest}
+    except (OSError, ValueError, TypeError, KeyError, AttributeError) as error:
+        report['state'] = 'unavailable'
+        report['errors'].append({'url':source['url'],'reason':str(error)[:250]})
+        return record
+
 
 def record_id(url, entry=''):
     key = url + '#' + entry if entry else url
@@ -393,7 +504,7 @@ def future_starts(row, cutoff):
     return [start for value in row['starts'] if (start := datetime.fromisoformat(value)) > cutoff]
 
 
-def update_records(previous, sources, fetch, now):
+def update_records(previous, sources, fetch, now, *, post=None):
     """Keep last good facts on errors; never promote a failed read to fresh."""
     cutoff = snapshot_time(now)
     latest_new_day = (cutoff + timedelta(days=180)).date()
@@ -401,6 +512,12 @@ def update_records(previous, sources, fetch, now):
     records=dict(old); report=[]; checked_urls=set()
     for source in sources:
         source_report={'id':source['id'],'url':source['url'],'mode':source['mode'],'checkedAt':now,'eventsVerified':0,'errors':[]}
+        if source['mode'] == 'recheck':
+            entry = approved_regional_identity(source)
+            key = (source_key(source['url']), entry)
+            records[key] = recheck_regional(source, old.get(key), source_report, fetch, post, now, cutoff)
+            report.append(source_report)
+            continue
         if source['mode']=='manual':
             manually_verified=[row for row in old.values() if row['sourceId']==source['id']]
             if manually_verified:
@@ -449,6 +566,8 @@ def update_records(previous, sources, fetch, now):
                         for field in ('summary','programmeHighlights'):
                             if before.get(field):
                                 item[field]=before[field]
+                    if 'sourceChannel' not in item and before.get('sourceChannel'):
+                        item['sourceChannel'] = before['sourceChannel']
                     records[key]=item;source_report['eventsVerified']+=1
                 except Exception as e:
                     source_report['errors'].append({'url':url,'reason':str(e)[:250]})
@@ -473,6 +592,14 @@ def update_records(previous, sources, fetch, now):
 
 def validate(data, sources):
     descriptors={s['id']:s for s in sources};seen=set();seen_sources=set()
+    assert len(descriptors) == len(sources), 'duplicate calendar source identifier'
+    for descriptor in sources:
+        if descriptor['mode'] == 'recheck':
+            approved_regional_identity(descriptor)
+            assert re.fullmatch(r'[0-9a-f]{64}', descriptor['approvedProgrammeSha256']), 'missing approved programme digest'
+            matches = [row for row in data['events'] if row['sourceId'] == descriptor['id']]
+            assert len(matches) == 1, 'a recheck must refer to one already published programme'
+            assert matches[0].get('sourceEntry','') == approved_regional_identity(descriptor), 'recheck programme identifier mismatch'
     for row in data['events']:
         assert row['id'] not in seen,'duplicate event ID';seen.add(row['id'])
         assert row['sourceId'] in descriptors,'unknown source'
@@ -482,7 +609,7 @@ def validate(data, sources):
         assert row['sourceUrl'].startswith('https://')
         entry=row.get('sourceEntry','')
         if source.get('entries') or entry:
-            assert source['mode']=='manual' and entry in source.get('entries',[]),'unknown program on a shared source'
+            assert source['mode'] in ('manual','recheck') and entry in source.get('entries',[]),'unknown program on a shared source'
             method=source.get('entryEvidence','official-poster-manual')
             assert method in ('official-poster-manual','official-page-manual'),'unsupported evidence for a shared source'
             assert row['verificationMethod']==method and re.fullmatch(r'[0-9a-f]{64}',row['sourceSha256']),'shared program needs a verified organizer announcement'
@@ -551,6 +678,8 @@ def build_programme_archive(api, events, cutoff):
         )
         label = '售票方公告' if event.get('sourceChannel') == 'ticketing' else '官方公告'
         state = '<p class="meta">上次复核发现此条需再次确认，请查看原公告。</p>' if event['reviewState'] == 'needs-review' else ''
+        if not state and future_starts(event,cutoff) and needs_review(event,cutoff.date()):
+            state = '<p class="meta">这台演出仍在日历快照的未来范围，已超过 14 天未复核。请查看原公告。</p>'
         programme = event.get('programmeHighlights', [])
         highlights = f'<p>节目选摘 · {text("、".join(programme))}</p>' if programme else ''
         summary = f'<p>{text(event["summary"])}</p>' if event.get('summary') else ''
@@ -632,8 +761,8 @@ def build(api, as_of=None):
     attempts={r['id']:r for r in data.get('sources',[])}
     for s in sources:
         run=attempts.get(s['id'],{});state=run.get('state','not-run')
-        mode={'discover':'每周读取官方列表与详情','verify':'每周复核已收录官方页','manual':'人工核验公开公告'}[s['mode']]
-        status={'ok':'本次取得可核验场次','manual-only':'人工补充','no-verified-upcoming-record':'本次未取得明确的未来场次','unavailable':'本次未能读取；保留旧核验日期','not-run':'尚未运行'}.get(state,state)
+        mode={'discover':'每周读取官方列表与详情','verify':'每周复核已收录官方页','manual':'人工核验公开公告','recheck':'每周复核已收录节目'}[s['mode']]
+        status={'ok':'本次取得可核验场次','manual-only':'人工补充','no-verified-upcoming-record':'本次未取得明确的未来场次','unavailable':'本次未能读取；保留旧核验日期','source-changed':'官方公告有变化，等待人工核对','not-run':'尚未运行'}.get(state,state)
         rows.append(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["name"])}</a><span>{mode} · {status}</span></li>')
     body+='<section class="shell" id="sources"><h2>从哪里来，怎样更新</h2><p>收录有明确日期、时间、场馆及公开出处的公告，优先大型专业民族乐团、院校国乐专场和国乐名家演出。跨界节目及售票方来源均有标注。每周一北京时间 09:20 尝试读取设为周更的来源，新场次与变更经审核后发布。</p><ul class="calendar-sources">'+''.join(rows)+'</ul><p>页面按当前日期提示超过 14 天未成功复核的条目，暂停这些条目的节目卡片下载与筛选导出，并隐藏已经开场的场次。节目卡片下载包含该节目在最近发布快照里的全部场次；筛选导出只包含当前范围内尚未开场、且已核验的场次。“订阅更新”和“下载全部 iCal”使用最近发布的静态快照，不会随网页时钟自动变化；只有重新核验、生成并发布后，订阅内容才会更新。待核验场次可能在后续发布的快照中暂时移除。日历应用按自身刷新频率读取已发布快照。</p><p class="meta">来源页面的文字、海报和演出录像归相关权利人所有。本站整理演出事实、提供原公告链接。</p></section>'
     body+='<section class="shell" id="submit"><h2>推荐一场值得听的国乐现场</h2><p>提供官方演出链接、城市、场馆及开演时间即可。收到线索后，会对照主办方或场馆公告核实。</p><p class="actions"><a class="button primary" href="/scores/community/share/?type=event#share-draft">推荐演出线索</a></p></section>'
@@ -664,7 +793,8 @@ def main():
     sources=read_json(AREA/'sources.json')['sources'];data=read_json(AREA/'data.json')
     if args.refresh:
         now=datetime.now(TZ).isoformat(timespec='seconds')
-        fetcher=OfficialFetcher();data=update_records(data,sources,fetcher.get,now);validate(data,sources);write_json(AREA/'data.json',data)
+        validate(data,sources)
+        fetcher=OfficialFetcher();data=update_records(data,sources,fetcher.get,now,post=fetcher.regional_post);validate(data,sources);write_json(AREA/'data.json',data)
         if args.report:
             write_json(args.report,{'attemptedAt':now,'httpRequests':fetcher.requests,'sources':data['sources'],'totalEvents':len(data['events'])})
         print(f'Official refresh: {len(data["events"])} retained productions; {fetcher.requests} bounded HTTP reads. See per-source report.')

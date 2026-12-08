@@ -3,6 +3,7 @@
 import copy
 from datetime import datetime, timedelta
 import importlib.util
+import json
 from pathlib import Path
 import sys
 import tempfile
@@ -281,5 +282,130 @@ class CalendarTests(unittest.TestCase):
                         html.replace('2026年12月22日19:00', '时间待定'),
                         html.replace('协办单位：艺术教育中心', '协办单位：艺术教育中心。本场演出取消。')):
             self.assertIsNone(pc.parse_official(invalid, config))
+
+class RegionalRecheckTests(unittest.TestCase):
+    now = '2026-12-15T12:00:00+08:00'
+    earlier = '2026-12-08T19:00:00+08:00'
+
+    def xinghai(self, entry):
+        source = {'id':'xinghai-'+entry,'url':pc.XINGHAI_PAGE+entry,'mode':'recheck',
+                  'name':'官方场馆','adapter':'xinghai-known','entries':[entry],'programId':entry,
+                  'entryEvidence':'official-page-manual'}
+        raw = {'success':True,'errcode':'0000','data':{'id':int(entry),'fullCnName':'阮咸独奏音乐会',
+               'stadiumName':'星海音乐厅','venueName':'室内乐演奏厅','startTime':'2026-12-20 20:00:00',
+               'endTime':'2026-12-20 21:59:59','status':'Y','releaseFlag':'Y','closed':'N',
+               'showContent':'<article><p>演奏者甲</p><ul><li>测试曲目</li></ul></article>'}}
+        observed = pc.regional_observation(json.dumps(raw),source)
+        source['approvedProgrammeSha256'] = observed.pop('programmeSha256')
+        row = {**observed,'sourceId':source['id'],'sourceUrl':source['url'],'sourceEntry':entry,
+               'sourceSha256':'4'*64,'verificationMethod':'official-page-manual','sourceName':'官方场馆',
+               'summary':'保留人工说明。','programmeHighlights':['测试曲目'],'performer':'演奏者甲','sourceChannel':'ticketing',
+               'kind':'民族器乐专场','city':'广州','reviewState':'source-verified','verifiedAt':self.earlier,
+               'id':pc.record_id(source['url'],entry)}
+        return source,row,raw
+
+    def test_post_results_are_scoped_to_one_known_id_and_preserve_approved_labels(self):
+        left,left_row,first = self.xinghai('22047')
+        right,right_row,second = self.xinghai('22048')
+        self.assertEqual(pc.source_key(left['url']), pc.source_key(right['url']))
+        calls = []
+        def post(source):
+            calls.append(source['programId'])
+            return json.dumps(first if source is left else second),'6'*64
+        def fetch(_): self.fail('Xinghai schedule details use the bounded POST source')
+        updated = pc.update_records({'events':[left_row,right_row]},[left,right],fetch,self.now,post=post)
+        self.assertEqual(calls,['22047','22048'])
+        self.assertEqual(len(updated['events']),2)
+        pc.validate(updated,[left,right])
+        for row in updated['events']:
+            self.assertEqual(row['verifiedAt'],self.now)
+            self.assertEqual(row['sourceChannel'],'ticketing')
+            self.assertEqual(row['programmeHighlights'],['测试曲目'])
+        self.assertIn('售票方公告最后核验',pc.ical(updated['events'],self.now))
+
+    def test_moved_time_and_changed_programme_remain_unpublished_observations(self):
+        source,prior,raw = self.xinghai('22047')
+        raw['data']['startTime'] = '2026-12-20 20:30:00'
+        raw['data']['showContent'] = '<p>演奏者乙 · 新节目</p>'
+        result = pc.update_records({'events':[prior]},[source],None,self.now,post=lambda cfg:(json.dumps(raw),'7'*64))
+        item, = result['events']
+        self.assertEqual(item['verifiedAt'],self.earlier)
+        self.assertEqual(item['lastAttemptAt'],self.now)
+        self.assertEqual(item['starts'], ['2026-12-20T20:00+08:00'])
+        self.assertEqual(item['sourceSha256'],'4'*64)
+        self.assertEqual(item['reviewState'],'needs-review')
+        self.assertNotIn('BEGIN:VEVENT',pc.ical([item],self.now))
+        report, = result['sources']
+        self.assertEqual(report['state'],'source-changed')
+        self.assertEqual(report['proposal']['changedFields'],['starts','programmeSha256'])
+        self.assertEqual(report['proposal']['observed']['starts'],['2026-12-20T20:30+08:00'])
+        self.assertEqual(report['proposal']['approved']['starts'],prior['starts'])
+        self.assertNotIn('新节目',json.dumps(report,ensure_ascii=False))
+
+    def test_identity_mismatches_closure_and_failed_network_do_not_renew(self):
+        source,prior,raw = self.xinghai('22047')
+        def unavailable(_): raise OSError('offline')
+        for post in (unavailable, lambda _:('not JSON','5'*64),
+                     lambda _:(json.dumps({**raw,'data':{**raw['data'],'id':22048}}),'5'*64),
+                     lambda _:(json.dumps({**raw,'data':{**raw['data'],'closed':'Y'}}),'5'*64)):
+            with self.subTest(post=post):
+                result = pc.update_records({'events':[prior]},[source],None,self.now,post=post)
+                row, = result['events']
+                self.assertEqual(row['verifiedAt'],self.earlier)
+                self.assertEqual(row['starts'],prior['starts'])
+                self.assertEqual(row['reviewState'],'needs-review')
+                self.assertEqual(result['sources'][0]['state'],'unavailable')
+                self.assertEqual(result['sources'][0]['eventsVerified'],0)
+        with self.assertRaisesRegex(ValueError,'outside'):
+            pc.approved_regional_identity({**source,'url':pc.XINGHAI_PAGE+'22048'})
+        later = pc.update_records({'events':[prior]},[source],None,'2026-12-24',post=lambda _:self.fail('Do not poll completed dates'))
+        self.assertEqual(later['events'],[prior])
+
+    def test_shenzhen_uses_only_performance_time_and_detects_changed_programme(self):
+        source = {'id':'shenzhen','url':pc.SHENZHEN_PAGE+'100000500759196.html','mode':'recheck',
+                  'adapter':'shenzhen-known'}
+        html = ('<title>琵琶室内乐音乐会</title><div class="performanceShow"><div class="msgList"><ul>'
+                '<li>演出：师生组合</li><li>地点：深圳音乐厅二楼金树大厅</li>'
+                '<li>时间：2026年12月19日 (星期六) 15:00</li></ul></div></div>'
+                '<div class="tabContent2 content"><p>2026年12月17日 12:00 开票，2026年12月19日14:20检票</p>'
+                '<p>节目：第一首曲目</p></div>')
+        result = pc.regional_observation(html,source)
+        self.assertEqual(result['starts'],['2026-12-19T15:00+08:00'])
+        changed = pc.regional_observation(html.replace('第一首曲目','另一首曲目'),source)
+        self.assertNotEqual(changed['programmeSha256'],result['programmeSha256'])
+        with self.assertRaisesRegex(ValueError,'one clear start'):
+            pc.regional_observation(html.replace('2026年12月19日 (星期六) 15:00','时间待定'),source)
+
+    def test_post_transport_keys_by_id_and_blocks_redirects(self):
+        from unittest.mock import patch
+        from urllib.request import Request
+
+        fetcher = pc.OfficialFetcher()
+        left,_,_ = self.xinghai('22047')
+        right,_,_ = self.xinghai('22048')
+        with patch.object(fetcher,'_approved_host',return_value=pc.XINGHAI_HOST), patch.object(fetcher,'_get',return_value=('{}','6'*64)) as network:
+            fetcher.regional_post(left)
+            fetcher.regional_post(right)
+            fetcher.regional_post(left)
+        self.assertEqual([call.kwargs['form'] for call in network.call_args_list],[b'programId=22047',b'programId=22048'])
+        with self.assertRaisesRegex(ValueError,'may not redirect'):
+            pc.CalendarRedirects(pc.XINGHAI_HOST).redirect_request(Request(pc.XINGHAI_DETAIL,data=b'programId=22047'),
+                None,302,'Found',{},pc.XINGHAI_DETAIL)
+
+    def test_long_term_page_flags_only_future_expired_verifications(self):
+        class PublicPage:
+            def hero(self,*args): return ''
+            def output(self,path,title,description,body,**kwargs): self.body = body
+        _, future, _ = self.xinghai('22047')
+        future = {**future,'starts':['2027-01-06T20:00+08:00']}
+        _, past, _ = self.xinghai('22048')
+        page = PublicPage()
+        pc.build_programme_archive(page,[past,future],pc.snapshot_time('2026-12-25'))
+        upcoming_body,earlier_body = page.body.split('<h2>较早公告</h2>')
+        self.assertIn(future['id'],upcoming_body)
+        self.assertIn('已超过 14 天未复核',upcoming_body)
+        self.assertIn(past['id'],earlier_body)
+        self.assertNotIn('已超过 14 天未复核',earlier_body)
+
 
 if __name__=='__main__':unittest.main()

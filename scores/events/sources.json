@@ -393,37 +393,48 @@
       "id": "gz-xinghai-22047",
       "name": "广州星海音乐厅 · 官方场次公告",
       "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22047",
-      "mode": "manual",
+      "mode": "recheck",
       "entryEvidence": "official-page-manual",
       "entries": [
         "22047"
-      ]
+      ],
+      "adapter": "xinghai-known",
+      "programId": "22047",
+      "approvedProgrammeSha256": "c2bb08fcfbfc2e35d08359f833824389e2130751de30b885a9327c90f00352bb"
     },
     {
       "id": "gz-xinghai-22095",
       "name": "广州星海音乐厅 · 官方场次公告",
       "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22095",
-      "mode": "manual",
+      "mode": "recheck",
       "entryEvidence": "official-page-manual",
       "entries": [
         "22095"
-      ]
+      ],
+      "adapter": "xinghai-known",
+      "programId": "22095",
+      "approvedProgrammeSha256": "9d7d544fb0cdadf4b67f9cce9948e613b731fc7a3accdfaa978714ebe61b05c2"
     },
     {
       "id": "gz-xinghai-22048",
       "name": "广州星海音乐厅 · 官方场次公告",
       "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22048",
-      "mode": "manual",
+      "mode": "recheck",
       "entryEvidence": "official-page-manual",
       "entries": [
         "22048"
-      ]
+      ],
+      "adapter": "xinghai-known",
+      "programId": "22048",
+      "approvedProgrammeSha256": "b974be2b24c40001163eb69e37471a430bd4e4e4d7c129bac900e885397fdbdf"
     },
     {
       "id": "szyyt-nanfeng-pipa-2026-dec",
       "name": "深圳音乐厅 · 公开演出公告",
       "url": "https://www.szyyt.com/public/afternoon_100000500759196.html",
-      "mode": "manual"
+      "mode": "recheck",
+      "adapter": "shenzhen-known",
+      "approvedProgrammeSha256": "b4a01f035e1266837f3702eb573dbe87d0f3783146567f9714dfeb58be096c25"
     }
   ]
 }
