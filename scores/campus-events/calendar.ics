@@ -4,6 +4,25 @@ CALSCALE:GREGORIAN
 PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
 X-WR-CALNAME:国乐同台 · 各校演出
 BEGIN:VEVENT
+UID:hzau-xinxian-orchestra-2014-qinse@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20141205
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“琴瑟在御”民乐团专场演出
+LOCATION:武汉 · 华中农业大学大学生活动中心舞厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：精忠报国、林冲夜奔、雨碎江南、枉凝眉、卡农
+ 、小情歌\n乐团：华中农业大学心弦民乐团\n公开来源：h
+ ttps://news.hzau.edu.cn/info/1013/10013.htm\n节目依据学校新闻报
+ 道摘录，非原始完整节目单；原文团体称“校大学生艺
+ 术团民乐团”，未写“心弦”简称。\n乐团档案：https://t
+ aitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#hzau-xinxian
+ -orchestra-2014-qinse
+URL:https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
+ hzau-xinxian-orchestra-2014-qinse
+END:VEVENT
+BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2015-zhongxia-time-travel@taitai2025.github.io
 DTSTAMP:20261208T000000Z
 DTSTART:20150627T110000Z
@@ -57,6 +76,26 @@ DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
  16-tenth-anniversary
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2016-tenth-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:hzau-xinxian-orchestra-2017-shanshui@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART:20170506T110000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“山水有馀音”心弦民乐团专场音乐会
+LOCATION:武汉 · 华中农业大学大学生活动中心剧场
+DESCRIPTION:演出信息以原公告为准。\n节目：敦煌、达姆达
+ 姆、红颜旧、山行、战马奔腾、阳光照耀着塔什库尔干
+ 、云之南、塔塔尔族舞曲、送我一支玫瑰花、牵丝戏、
+ 瑶族舞曲\n乐团：华中农业大学心弦民乐团\n公开来源：h
+ ttps://news.hzau.edu.cn/info/1013/8893.htm\n收录报道明确记载的正
+ 式器乐节目。中场“听音识曲”中的《凉凉》片段与嘉
+ 宾《惊鸿舞》另见原报道，未计入器乐曲目数。\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestr
+ a/#hzau-xinxian-orchestra-2017-shanshui
+URL:https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
+ hzau-xinxian-orchestra-2017-shanshui
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2017-zhongxia-qing@taitai2025.github.io
@@ -131,6 +170,26 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2019-new-year
 END:VEVENT
 BEGIN:VEVENT
+UID:hzau-xinxian-orchestra-2022-shishanzhimeng@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20220618
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“狮山之梦”民乐专场音乐会
+LOCATION:武汉 · 华中农业大学大学生活动中心剧场
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：琉月、赶花会、红高粱随想曲、好汉歌、茅屋为
+ 秋风所破歌、鼓上飞舞、霍拉舞曲、匈牙利舞曲第五号
+ 、幽谷、绿洲、花好月圆\n乐团：华中农业大学心弦民乐
+ 团\n公开来源：https://news.hzau.edu.cn/info/1013/7940.htm\n为多支
+ 校内乐团合作的民乐专场。曲目按学校报道列出，保留
+ 报道用名，不把《红高粱随想曲》改成其他年份节目名
+ 。\n乐团档案：https://taitai2025.github.io/scores/orchestras/hzau-xi
+ nxian-orchestra/#hzau-xinxian-orchestra-2022-shishanzhimeng
+URL:https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
+ hzau-xinxian-orchestra-2022-shishanzhimeng
+END:VEVENT
+BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2023-zhongxia@taitai2025.github.io
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20230618
@@ -164,6 +223,29 @@ DESCRIPTION:演出信息以原公告为准。\n节目：牛斗虎、彩云
  ethnic-orchestra-2024-new-year
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2024-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:hzau-xinxian-orchestra-2024-spring-anniversary@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20240406
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“草荑风更清，莺啼景愈明”建团二十周年春季音
+ 乐会
+LOCATION:武汉 · 华中农业大学大学生活动中心剧场
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：幸福结、苏堤春晓、红楼梦、春到清江、敖包相
+ 会、上春山、阿尔罕布拉宫的回忆、幽谷、听松、牡丹
+ 亭·游园、茉莉芬芳、瑶族舞曲、春到湘江、千里之外、
+ 传奇、新赛马、茉莉花、花好月圆\n乐团：华中农业大学
+ 心弦民乐团\n公开来源：https://news.hzau.edu.cn/info/1013/16149.h
+ tm\n曲目依据学校演出报道，未取得原始节目单；《红楼
+ 梦》按报道原名收录，不补写组曲或乐章。《花好月圆
+ 》为返场。\n乐团档案：https://taitai2025.github.io/scores/orches
+ tras/hzau-xinxian-orchestra/#hzau-xinxian-orchestra-2024-spring-anniversar
+ y
+URL:https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
+ hzau-xinxian-orchestra-2024-spring-anniversary
 END:VEVENT
 BEGIN:VEVENT
 UID:hzau-xinxian-orchestra-2024-zhaohua@taitai2025.github.io
