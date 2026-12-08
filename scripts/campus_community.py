@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from urllib.parse import urlencode
 import orchestra_showcase
+import orchestra_contributions
 import campus_forum
 import score_community
 
@@ -96,7 +97,23 @@ def home(api, contributions):
     body += '<section class="shell"><div class="campus-callout"><div><h2>补充你们的乐团资料</h2><p>各团可整理和补充自己的介绍、演出、海报及节目单。维护者核对来源后统一发布。</p></div><div class="actions">'+a('/scores/orchestras/contribution-guide.md','查看资料征集说明','button')+a('/scores/community/share/','分享资料和排练经验','button primary')+'</div></div></section></div>'
     return body
 
-def english_home():
+def english_ensemble_links(api, contributions):
+    """Use the same published profiles as the Chinese directory, without a second roster."""
+    showcase=json.loads((api.SCORES/'orchestras/data.json').read_text(encoding='utf-8'))
+    profiles={item['slug']:item for item in showcase['orchestras']}
+    published=orchestra_contributions.publication_records(api.REPO,records=contributions)
+    for slug,record in published.items():
+        if slug not in profiles and record['profile']['state']=='ready':
+            profiles[slug]=record['profile']
+    cards=[]
+    for slug,profile in profiles.items():
+        english=f'<p lang="en">{e(profile["englishName"])}</p>' if profile.get('englishName') else ''
+        cards.append(f'<article class="card"><h3><a href="/scores/orchestras/{e(slug)}/" lang="zh-CN" hreflang="zh-CN">{e(profile["name"])}</a></h3>{english}<p lang="zh-CN">{e(profile["city"])}</p><p class="meta">Profile in Chinese</p></article>')
+    return '<div class="cards two" data-english-ensembles>'+''.join(cards)+'</div>'
+
+
+def english_home(api, contributions):
+    recipient=score_community.config()['email']
     mail = score_community.mailto(
         'Guoyue Together | University ensemble submission',
         'Ensemble and university:\nCity and country or region:\nOfficial website or public page:\n'
@@ -109,12 +126,18 @@ def english_home():
     <p class="campus-lede">We welcome Chinese orchestras, chamber groups and ensembles that play Chinese and Western instruments together. Share what you play, how you rehearse and where your next concert will be.</p>
     <div class="actions">{a('#join','Contribute as an ensemble','button primary')}{a(DISCUSSIONS,'Open the discussion forum ↗','button')}</div>
     </div><aside class="campus-frontdesk"><a href="/scores/orchestras/"><div><strong>Meet the orchestras</strong><p>Profiles, photographs and performance archives (Chinese)</p></div><span aria-hidden="true">↗</span></a>
-    <a href="/scores/campus-events/"><div><strong>Campus concerts</strong><p>Concert listings submitted by ensembles (Chinese)</p></div><span aria-hidden="true">↗</span></a>
-    <a href="/scores/library/"><div><strong>Guoyue Score Library</strong><p>Parts, repertoire and original sources (Chinese)</p></div><span aria-hidden="true">↗</span></a></aside></div></section>
+    <a href="/scores/events/" hreflang="zh-CN"><div><strong>Concert calendar</strong><p>Selected major Chinese-music concerts (Chinese). Listed times are local, UTC+8.</p></div><span aria-hidden="true">↗</span></a>
+    <a href="/scores/campus-events/" hreflang="zh-CN"><div><strong>Campus notices and archives</strong><p>Ensemble announcements and past performances (Chinese). Check each record for its date and time zone.</p></div><span aria-hidden="true">↗</span></a></aside></div></section>
+    <section class="shell"><h2>Find scores for your ensemble</h2><div class="campus-three" data-english-score-paths>
+    <article><h3><a href="/scores/arrangements/licensed/" hreflang="zh-CN">Licensed numbered-notation scores</a></h3><p>Download numbered-notation (jianpu) editions with source and licence details (Chinese). Follow each edition’s stated terms.</p></article>
+    <article><h3><a href="/scores/open/" hreflang="zh-CN">Open and historical score sources</a></h3><p>Find original editions at their source institutions (Chinese). Check the specific edition, licence and access conditions on the original site.</p></article>
+    <article><h3><a href="/scores/library/" hreflang="zh-CN">Professional score catalogue</a></h3><p>Browse versions and instrument parts (Chinese). The PDFs require an access password; contact the maintainer to arrange access.</p></article>
+    </div></section>
+    <section class="shell"><h2>Ensembles in the directory</h2><p>Names and cities are shown as supplied; all profile pages are in Chinese.</p>{english_ensemble_links(api, contributions)}</section>
     <section class="shell campus-guide" id="join"><article><h2>Contribute as an ensemble</h2><ol class="campus-steps"><li><strong>Introduce your ensemble</strong><p>Send your university, ensemble name, city and country or region, a short description and a public link. English and Chinese submissions are welcome.</p></li>
     <li><strong>Share a concert or programme</strong><p>Include your local date, time zone, venue, programme and a public event link. For images or files, include the photographer or author and permission for public display.</p></li>
     <li><strong>Keep your page current</strong><p>Send new concert notices, programme details or edits to the site owner. A maintainer checks the information and publishes updates.</p></li></ol></article>
-    <aside><h2>Submission options</h2><div class="actions">{a(mail,'Submit by email','button primary')}{a('/scores/orchestras/contribution-guide.md','Read the submission guide (Chinese)','button')}</div><p class="campus-note">The main catalogue and community guides are currently in Chinese. You can send your ensemble’s information in English using the email template here.</p></aside></section></div>'''
+    <aside><h2>Submission options</h2><div class="actions">{a(mail,'Submit by email','button primary')}{a('/scores/orchestras/contribution-guide.md','Read the submission guide (Chinese)','button')}</div><p class="campus-note">If your mail app does not open, copy this email address: <a href="mailto:{e(recipient)}" data-english-email>{e(recipient)}</a>.</p><p class="campus-note">The main catalogue and community guides are currently in Chinese. You can send your ensemble’s information in English using the email template here.</p></aside></section></div>'''
 
 def build(api, contributions):
     for route,title,description,body in [
@@ -133,5 +156,5 @@ def build(api, contributions):
     photo_css = '/scores/orchestras/showcase.css?v=' + sha256((showcase / 'showcase.css').read_bytes()).hexdigest()[:12]
     api.output('/scores/','高校民族乐团社区 · 民乐总谱与简谱','国乐同台面向高校民族乐团、民乐重奏团和混编乐团。查找民族管弦乐总谱、简谱分谱、全国民乐演出和历年节目单，浏览各校乐团档案，交流选曲与排练经验。',home(api, contributions),script='/scores/legacy-links.js',extra_script=photo_script,styles=(photo_css,),schema={'@context':'https://schema.org','@type':'WebSite','name':BRAND,'alternateName':ENGLISH_BRAND,'url':api.BASE+'/scores/','inLanguage':['zh-CN','en']},
                social_image=('/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp', '中国科学技术大学学生民族乐团在合肥大剧院演出', 1800, 1201))
-    api.output('/scores/en/','Chinese orchestral scores and university ensembles','Find Chinese orchestra scores, numbered-notation parts, concert listings and university ensemble profiles. A community for Chinese orchestras, chamber groups and mixed ensembles worldwide.',english_home(),lang='en',schema={'@context':'https://schema.org','@type':'WebPage','name':ENGLISH_BRAND,'url':api.BASE+'/scores/en/','inLanguage':'en'},
+    api.output('/scores/en/','Chinese orchestral scores and university ensembles','Find Chinese orchestra scores, numbered-notation parts, concert listings and university ensemble profiles. A community for Chinese orchestras, chamber groups and mixed ensembles worldwide.',english_home(api,contributions),lang='en',schema={'@context':'https://schema.org','@type':'WebPage','name':ENGLISH_BRAND,'url':api.BASE+'/scores/en/','inLanguage':'en'},
                social_image=('/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp', 'University of Science and Technology of China student orchestra performing at Hefei Grand Theatre', 1800, 1201))

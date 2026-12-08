@@ -41,6 +41,53 @@ test('English welcome has its own language and contribution paths',()=>{
     assert.match(d.querySelector('#join a[href^="mailto:"]').href,/time%20zone|time\+zone/);
   }finally{dom.window.close();}
 });
+test('English score and concert paths distinguish access, language and local time',()=>{
+  const dom=page('/scores/en/');try{
+    const d=dom.window.document;
+    for(const href of ['/scores/arrangements/licensed/','/scores/open/','/scores/library/','/scores/events/','/scores/campus-events/']){
+      const link=d.querySelector(`main a[href="${href}"]`);
+      assert.ok(link,href);assert.equal(link.hreflang,'zh-CN');
+      const copy=link.closest('article')?.textContent||link.textContent;
+      assert.match(copy,/Chinese/,href);
+    }
+    assert.match(d.querySelector('[data-english-score-paths] a[href="/scores/arrangements/licensed/"]').closest('article').textContent,/licence|terms/);
+    assert.match(d.querySelector('[data-english-score-paths] a[href="/scores/open/"]').closest('article').textContent,/original site/);
+    assert.match(d.querySelector('[data-english-score-paths] a[href="/scores/library/"]').closest('article').textContent,/password/);
+    assert.match(d.querySelector('main a[href="/scores/events/"]').textContent,/UTC\+8/);
+    assert.match(d.querySelector('main a[href="/scores/campus-events/"]').textContent,/archives|past performances/);
+    const email=JSON.parse(fs.readFileSync(path.join(root,'scores/community/config.json'),'utf8')).email;
+    const fallback=d.querySelector('[data-english-email]');
+    assert.equal(fallback.textContent,email);assert.equal(fallback.getAttribute('href'),'mailto:'+email);
+    const template=new URL(d.querySelector('#join a[href^="mailto:"]').href);
+    assert.equal(template.pathname,email);
+    assert.match(template.searchParams.get('body'),/time zone/);
+    assert.match(template.searchParams.get('body'),/permissions/);
+  }finally{dom.window.close();}
+});
+
+test('English ensemble shortcuts follow the published roster and reuse supplied names',()=>{
+  const settings=JSON.parse(fs.readFileSync(path.join(root,'scores/orchestras/data.json'),'utf8'));
+  const expected=new Map(settings.orchestras.map(profile=>[profile.slug,profile]));
+  const directory=path.join(root,'scores/orchestras/contributions');
+  const slugs=settings.pilotOnly?settings.pilotContributions||[]:fs.readdirSync(directory,{withFileTypes:true}).filter(entry=>entry.isDirectory()).map(entry=>entry.name);
+  for(const slug of slugs){
+    const file=path.join(directory,slug,'profile.json');if(!fs.existsSync(file))continue;
+    const profile=JSON.parse(fs.readFileSync(file,'utf8'));
+    if(profile.state==='ready'&&!expected.has(slug))expected.set(slug,profile);
+  }
+  const dom=page('/scores/en/');try{
+    const links=[...dom.window.document.querySelectorAll('[data-english-ensembles] h3 a')];
+    assert.deepEqual(links.map(link=>link.getAttribute('href')),[...expected.keys()].map(slug=>`/scores/orchestras/${slug}/`));
+    for(const [slug,profile]of expected){
+      const link=links.find(link=>link.getAttribute('href')===`/scores/orchestras/${slug}/`);
+      assert.equal(link.textContent,profile.name);assert.equal(link.lang,'zh-CN');assert.equal(link.hreflang,'zh-CN');
+      const card=link.closest('article');assert.equal(card.querySelector('p[lang="zh-CN"]').textContent,profile.city);
+      assert.equal(card.querySelector('p[lang="en"]')?.textContent||'',profile.englishName||'');
+      assert.match(card.textContent,/Profile in Chinese/);
+    }
+  }finally{dom.window.close();}
+});
+
 test('score publication, availability and permission have distinct sourced labels',()=>{
   const catalogue=page('/scores/sources/publication/');
   const published=page('/scores/work/guhuai-xungen/');

@@ -29,6 +29,28 @@ for (const event of archiveData.events) {
   assert.deepEqual([...card.querySelectorAll('time')].map(time => time.dateTime), event.starts);
 }
 archiveDom.window.close();
+const archiveFilter = new JSDOM(archive, {url:'https://taitai2025.github.io/scores/events/programmes/',runScripts:'outside-only'});
+try {
+  const {window} = archiveFilter;
+  const doc = window.document;
+  window.eval(readFileSync(path.join(root,'scores/filters.js'),'utf8'));
+  const form = doc.querySelector('#programme-find');
+  const visible = () => [...doc.querySelectorAll('[data-entry]:not([hidden])')];
+  const update = (input,value) => { input.value=value; input.dispatchEvent(new window.Event('input',{bubbles:true})); };
+  const keyword = form.querySelector('input[type="search"]');
+  assert.equal(visible().length,archiveData.events.length);
+  const harbin = archiveData.events.find(event=>event.title.includes('东北印象'));
+  update(keyword,'哈尔滨 东北印象');
+  assert.deepEqual(visible().map(card=>card.id),[harbin.id]);
+  update(form.elements.namedItem('city'),'深圳');
+  assert.equal(visible().length,0);
+  assert.ok([...doc.querySelectorAll('[data-filter-group]')].every(section=>section.hidden));
+  assert.equal(doc.querySelector('[data-filter-empty]').hidden,false);
+  form.reset();
+  await new Promise(resolve=>window.setTimeout(resolve,0));
+  assert.equal(visible().length,archiveData.events.length);
+  assert.equal(window.location.search,'');
+} finally { archiveFilter.window.close(); }
 const publishedCards = [...w.document.querySelectorAll('[data-event]')];
 assert.deepEqual(publishedCards.map(card => card.dataset.event), published.events.map(event => event.id));
 for (const [index, card] of publishedCards.entries()) {
