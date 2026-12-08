@@ -767,7 +767,14 @@ def build(api, as_of=None):
         source_channel = r.get('sourceChannel', 'organizer')
         current_label = '售票方公告已核验' if source_channel == 'ticketing' else '官方来源已核验'
         label = '待再次核对' if stale else current_label
-        sessions=''.join(f'<li><time datetime="{e(s)}">{e(s[:10])} · {e(s[11:16])}</time></li>' for s in starts)
+        sessions = ''
+        for start in starts:
+            session_label = f'{start[:10]} · {start[11:16]}'
+            control = ''
+            if len(starts) > 1:
+                control = (f'<button class="calendar-session-save" type="button" data-calendar-session="{e(start)}" '
+                           f'aria-label="下载 {e(session_label)} 这场的日历" hidden>下载这场</button>')
+            sessions += f'<li><time datetime="{e(start)}">{e(session_label)}</time>{control}</li>' 
         highlights=r.get('programmeHighlights',[])
         source_venue = source_metadata[r['sourceId']].get('sourceVenue', '')
         search = ' '.join(filter(None, [r['title'], r.get('sourceTitle'), r['city'], r['venue'],
@@ -792,7 +799,7 @@ def build(api, as_of=None):
         mode={'discover':'每周读取官方列表与详情','verify':'每周复核已收录官方页','manual':'人工核验公开公告','recheck':'每周复核已收录节目'}[s['mode']]
         status={'ok':'本次取得可核验场次','manual-only':'人工补充','no-verified-upcoming-record':'本次未取得明确的未来场次','unavailable':'本次未能读取；保留旧核验日期','source-changed':'官方公告有变化，等待人工核对','not-run':'尚未运行'}.get(state,state)
         rows.append(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["name"])}</a><span>{mode} · {status}</span></li>')
-    body+='<section class="shell" id="sources"><h2>从哪里来，怎样更新</h2><p>收录有明确日期、时间、场馆及公开出处的公告，优先大型专业民族乐团、院校国乐专场和国乐名家演出。跨界节目及售票方来源均有标注。每周一北京时间 09:20 尝试读取设为周更的来源，新场次与变更经审核后发布。</p><ul class="calendar-sources">'+''.join(rows)+'</ul><p>页面按当前日期提示超过 14 天未成功复核的条目，暂停这些条目的节目卡片下载与筛选导出，并隐藏已经开场的场次。节目卡片下载包含该节目在最近发布快照里的全部场次；筛选导出只包含当前范围内尚未开场、且已核验的场次。“订阅更新”和“下载全部 iCal”使用最近发布的静态快照，不会随网页时钟自动变化；只有重新核验、生成并发布后，订阅内容才会更新。待核验场次可能在后续发布的快照中暂时移除。日历应用按自身刷新频率读取已发布快照。</p><p class="meta">来源页面的文字、海报和演出录像归相关权利人所有。本站整理演出事实、提供原公告链接。</p></section>'
+    body+='<section class="shell" id="sources"><h2>从哪里来，怎样更新</h2><p>收录有明确日期、时间、场馆及公开出处的公告，优先大型专业民族乐团、院校国乐专场和国乐名家演出。跨界节目及售票方来源均有标注。每周一北京时间 09:20 尝试读取设为周更的来源，新场次与变更经审核后发布。</p><ul class="calendar-sources">'+''.join(rows)+'</ul><p>页面按当前日期提示超过 14 天未成功复核的条目，暂停这些条目的节目卡片下载与筛选导出，并隐藏已经开场的场次。节目卡片的整份下载使用最近发布的全部场次。多场次节目可下载其中一场，筛选导出则汇总当前范围内尚未开场且已核验的场次。“订阅更新”和“下载全部 iCal”使用最近发布的静态快照，不会随网页时钟自动变化；只有重新核验、生成并发布后，订阅内容才会更新。待核验场次可能在后续发布的快照中暂时移除。日历应用按自身刷新频率读取已发布快照。</p><p class="meta">来源页面的文字、海报和演出录像归相关权利人所有。本站整理演出事实、提供原公告链接。</p></section>'
     body+='<section class="shell" id="submit"><h2>推荐一场值得听的国乐现场</h2><p>提供官方演出链接、城市、场馆及开演时间即可。收到线索后，会对照主办方或场馆公告核实。</p><p class="actions"><a class="button primary" href="/scores/community/share/?type=event#share-draft">推荐演出线索</a></p></section>'
     # The shared output helper keeps canonical/navigation/sitemap consistent.
     api.output(ROUTE,'全国国乐演出日历','按城市、日期查找有官方来源的民族管弦乐、国乐名家与跨界演出，查看核验日期并下载 iCal。',body,active=ROUTE,script='/scores/events/calendar.js',styles=('/scores/events/calendar.css',))

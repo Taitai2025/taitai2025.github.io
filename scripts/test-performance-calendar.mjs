@@ -81,7 +81,9 @@ const data = {events: programmes.map(([slug, title, city, performer, starts, sou
   sourceName: '测试公告', sourceUrl: 'https://example.org/calendar/' + slug,
 }))};
 w.document.querySelector('#event-list').innerHTML = data.events.map(event => {
-  const sessions = event.starts.map(start => '<li><time datetime="' + start + '">' + start + '</time></li>').join('');
+  const sessions = event.starts.map(start => '<li><time datetime="' + start + '">' + start + '</time>'
+    + (event.starts.length > 1 ? '<button type="button" data-calendar-session="' + start + '" hidden>下载这场</button>' : '')
+    + '</li>').join('');
   return '<article data-starts=\'' + JSON.stringify(event.starts) + '\' data-event="' + event.id
     + '" data-city="' + event.city + '" data-source-channel="' + event.sourceChannel
     + '" data-verified="' + event.verifiedAt.slice(0, 10) + '" data-review="' + event.reviewState
@@ -199,6 +201,18 @@ exporter.click();
 const single = await readBlob();
 assert.equal((single.match(/^BEGIN:VEVENT/gm) || []).length, 1);
 assert.match(single, /^DTSTART:20270101T120000Z/m);
+const firstSession = macao.querySelector('[data-calendar-session]');
+const secondSession = macao.querySelectorAll('[data-calendar-session]')[1];
+assert.equal(firstSession.hidden, false);
+assert.equal(secondSession.hidden, true);
+blob = null;
+secondSession.click();
+assert.equal(blob, null);
+firstSession.click();
+const chosenSession = await readBlob();
+assert.equal((chosenSession.match(/^BEGIN:VEVENT/gm) || []).length, 1);
+assert.match(chosenSession, /^DTSTART:20270101T120000Z/m);
+assert.match(chosenSession, /^X-WR-CALNAME:国乐演出单场日历/m);
 
 wallTime = '2026-12-14T15:59:59Z';
 change('freshness', 'fresh');
@@ -220,6 +234,10 @@ wallTime = '2026-12-14T16:00:00Z';
 // No filter change or page reload: the download click must recheck the clock.
 assert.equal(programFile.hidden, false);
 assert.equal(programDownloadPrevented(), true);
+blob = null;
+firstSession.click();
+assert.equal(blob, null);
+assert.equal(firstSession.hidden, true);
 assert.equal(programFile.hidden, true);
 assert.equal(badge(macao), '待再次核对');
 assert.match(w.document.querySelector('#event-status').textContent, /需要再次核验/);
