@@ -681,10 +681,14 @@ def build_programme_archive(api, events, cutoff):
         if not state and future_starts(event,cutoff) and needs_review(event,cutoff.date()):
             state = '<p class="meta">这台演出仍在日历快照的未来范围，已超过 14 天未复核。请查看原公告。</p>'
         programme = event.get('programmeHighlights', [])
+        years = '|'.join(sorted({start[:4] for start in event['starts']}))
+        search = ' '.join(filter(None, [event['title'], event.get('sourceTitle'), event['city'], event['venue'],
+                                       event['performer'], event['kind'], *programme, *event['starts']]))
+        controls = f'data-entry data-city="{text(event["city"])}" data-year="{years}" data-search="{text(search)}"'
         highlights = f'<p>节目选摘 · {text("、".join(programme))}</p>' if programme else ''
         summary = f'<p>{text(event["summary"])}</p>' if event.get('summary') else ''
         return (
-            f'<article class="calendar-card calendar-archive-card" id="{event_id}" tabindex="-1" aria-labelledby="{event_id}-title">'
+            f'<article class="calendar-card calendar-archive-card" id="{event_id}" tabindex="-1" aria-labelledby="{event_id}-title" {controls}>'
             f'<div class="calendar-card-body"><h3 id="{event_id}-title"><a href="#{event_id}">{text(event["title"])}</a></h3>'
             f'<p class="meta">{text(event["city"])} · {text(event["venue"])} · {text(event["kind"])}</p>'
             f'<p>{text(event["performer"])}</p>{summary}'
@@ -701,14 +705,25 @@ def build_programme_archive(api, events, cutoff):
     intro = api.hero('按公告查节目资料', '国乐演出资料',
                      '保存全国演出日历收录过的节目、公告时间和出处。节目标题有独立链接，场次过后也可回查来源。',
                      f'<div class="hero-actions"><a class="button primary" href="{ROUTE}#calendar">返回近期演出</a></div>')
-    current = '<section class="shell"><h2>本次快照的近期公告</h2><div class="calendar-list">' + ''.join(upcoming) + '</div></section>' if upcoming else ''
-    older = '<section class="shell"><h2>较早公告</h2><div class="calendar-list">' + ''.join(earlier) + '</div></section>' if earlier else ''
+    current = '<section class="shell" data-filter-group><h2>本次快照的近期公告</h2><div class="calendar-list">' + ''.join(upcoming) + '</div></section>' if upcoming else ''
+    older = '<section class="shell" data-filter-group><h2>较早公告</h2><div class="calendar-list">' + ''.join(earlier) + '</div></section>' if earlier else ''
+    cities = sorted({event['city'] for event in events})
+    years = sorted({start[:4] for event in events for start in event['starts']}, reverse=True)
+    city_options = ''.join(f'<option>{escape(city)}</option>' for city in cities)
+    year_options = ''.join(f'<option value="{year}">{year} 年</option>' for year in years)
+    filters = (f'<form hidden data-filters role="search" id="programme-find" class="calendar-filters" aria-label="筛选节目资料">'
+               f'<label>关键词<input type="search" maxlength="180" placeholder="曲目、乐团、节目或场馆"></label>'
+               f'<label>城市<select name="city"><option value="">全部城市</option>{city_options}</select></label>'
+               f'<label>年份<select name="year"><option value="">全部年份</option>{year_options}</select></label>'
+               '<div class="calendar-filter-actions"><button type="reset" class="button">清除筛选</button></div>'
+               '</form><p class="filtered-count" role="status" data-filter-status></p>'
+               '<p class="callout" hidden data-filter-empty>没有找到匹配的节目。试试其他曲名、城市或年份。</p>')
     note = ('<div class="calendar-page"><div class="shell"><p class="callout">'
             '以下为公开公告记录，排序按最近一次站点更新快照。较早公告保留原定时间，实际举行情况以主办方后续消息为准。'
-            '预约与订阅请使用近期日历。</p></div>')
+            '预约与订阅请使用近期日历。</p>' + filters + '</div>')
     api.output(ARCHIVE_ROUTE, '国乐演出资料与官方公告',
                '查阅全国国乐演出日历收录过的民乐演出、公告时间、演出场馆、节目选摘与原始来源。',
-               intro + note + current + older + '</div>', active=ROUTE, styles=('/scores/events/calendar.css',))
+               intro + note + current + older + '</div>', active=ROUTE, script='/scores/filters.js', styles=('/scores/events/calendar.css',))
 
 
 def build(api, as_of=None):

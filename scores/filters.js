@@ -3,6 +3,7 @@ if (filters) {
   const search = filters.querySelector('input[type="search"]');
   const selectors = [...filters.querySelectorAll('select[name]')];
   const items = [...document.querySelectorAll('[data-entry]')];
+  const groups = [...document.querySelectorAll('[data-filter-group]')];
   const status = document.querySelector('[data-filter-status]');
   const empty = document.querySelector('[data-filter-empty]');
   const normalize = (value) => value.normalize('NFKC').toLocaleLowerCase().replace(/[《》·•・]/g, '');
@@ -118,6 +119,7 @@ if (filters) {
       ? `共 ${count} 个声部，${visibleFiles} 份匹配文件`
       : `显示 ${count} / ${items.length} 项`;
     if (empty) empty.hidden = count > 0;
+    for (const group of groups) group.hidden = !group.querySelector('[data-entry]:not([hidden])');
     if (remember) rememberFilters();
   };
   filters.addEventListener('submit', (event) => { event.preventDefault(); refresh(true); });
