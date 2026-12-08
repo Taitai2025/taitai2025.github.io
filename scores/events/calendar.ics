@@ -786,6 +786,19 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
 URL:https://www.hkco.org/tc/Concerts/Commander-Hu.html
 END:VEVENT
 BEGIN:VEVENT
+UID:event-74e331aa824787-202701161430@taitai2025.github.io
+DTSTAMP:20261208T135632Z
+DTSTART:20270116T063000Z
+SUMMARY:臺灣國樂團《聲動．無界》
+LOCATION:台北 · 臺灣戲曲中心大表演廳
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺灣國樂團
+ ／文化部藝文活動平台：https://event.culture.tw/mocweb/reg/NCFTA
+ /Detail.init.ctr?actId=65113\n节目选摘：風馳、甦夢曦鳴、嫁
+ 魅、園影、第四交響樂
+URL:https://event.culture.tw/mocweb/reg/NCFTA/Detail.init.ctr?actId=65113
+END:VEVENT
+BEGIN:VEVENT
 UID:event-9fb33e86f5caa8-202701171430@taitai2025.github.io
 DTSTAMP:20261129T234158Z
 DTSTART:20270117T063000Z
@@ -825,6 +838,18 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
 URL:https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html
 END:VEVENT
 BEGIN:VEVENT
+UID:event-14d7e8cadb4b5d-202701301430@taitai2025.github.io
+DTSTAMP:20261208T135632Z
+DTSTART:20270130T063000Z
+SUMMARY:国韵春潮——北京民族乐团新春音乐会
+LOCATION:北京 · 北京艺术中心·小剧场
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n国家大剧院
+  · 北京艺术中心河畔时光：https://www.chncpa.org/yshd/yshd_7376
+ /hpsgzmyyh/
+URL:https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/
+END:VEVENT
+BEGIN:VEVENT
 UID:event-72d14ab2864e7f-202701301930@taitai2025.github.io
 DTSTAMP:20261208T073747Z
 DTSTART:20270130T113000Z
@@ -837,6 +862,18 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
  嬉游、江花红胜火、腾、贝壳的故事、陇上春潮
 URL:https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2
  027YCO.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-d6aa7854971bc1-202702111400@taitai2025.github.io
+DTSTAMP:20261208T135632Z
+DTSTART:20270211T060000Z
+SUMMARY:上海民族乐团新春音乐会《国乐中的十二生肖》
+LOCATION:上海 · YOUNG剧场·主剧场
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\nYOUNG剧场官
+ 方微博／新浪公开正文：https://www.sina.cn/news/detail/536874702
+ 4976387.html
+URL:https://www.sina.cn/news/detail/5368747024976387.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-8d42bbebeabc1a-202702111930@taitai2025.github.io
@@ -878,6 +915,17 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
 URL:https://m.weibo.cn/2/detail/5372147306074144
 END:VEVENT
 BEGIN:VEVENT
+UID:event-35863c178bf110-202702201930@taitai2025.github.io
+DTSTAMP:20261208T135632Z
+DTSTART:20270220T113000Z
+SUMMARY:《和鳴・迎春》桃園市國樂團新春音樂會
+LOCATION:桃园 · 中壢藝術館音樂廳
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n桃園市國樂
+ 團官方演出详情：https://tyuco.taoyuancf.org.tw/Event/Detail/451
+URL:https://tyuco.taoyuancf.org.tw/Event/Detail/451
+END:VEVENT
+BEGIN:VEVENT
 UID:event-3e0af73d326f70-202702271700@taitai2025.github.io
 DTSTAMP:20261208T070445Z
 DTSTART:20270227T090000Z
@@ -914,5 +962,16 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
  广旅游局艺术处、哈尔滨演艺影视集团 · 排期公告（凤
  凰网刊载）：https://hlj.ifeng.com/c/8y6lPcINyUj
 URL:https://hlj.ifeng.com/c/8y6lPcINyUj
+END:VEVENT
+BEGIN:VEVENT
+UID:event-df436c6f4fb045-202703281430@taitai2025.github.io
+DTSTAMP:20261208T135632Z
+DTSTART:20270328T063000Z
+SUMMARY:《青鋒初鳴》桃園之星·芽綠迎風 VIII
+LOCATION:桃园 · 中壢藝術館音樂廳
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n桃園市國樂
+ 團官方演出详情：https://tyuco.taoyuancf.org.tw/Event/Detail/452
+URL:https://tyuco.taoyuancf.org.tw/Event/Detail/452
 END:VEVENT
 END:VCALENDAR
