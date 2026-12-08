@@ -119,6 +119,8 @@ class CalendarTests(unittest.TestCase):
         data=pc.read_json(pc.AREA/'data.json');pc.validate(data,pc.read_json(pc.AREA/'sources.json')['sources'])
         self.assertGreater(len(data['events']),2)
         class Api:
+            BASE = "https://taitai2025.github.io"
+
             @staticmethod
             def hero(*args):return ''
             @staticmethod

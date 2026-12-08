@@ -3,6 +3,22 @@
   'use strict';
   const form = document.querySelector('#event-filters');
   if (!form) return;
+  const subscriptionAddress = document.querySelector('#calendar-subscription-address');
+  const subscriptionCopy = document.querySelector('#calendar-subscription-copy');
+  const subscriptionFeedback = document.querySelector('#calendar-subscription-feedback');
+  if (subscriptionCopy) {
+    subscriptionCopy.hidden = false;
+    subscriptionCopy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(subscriptionAddress.value);
+        subscriptionFeedback.textContent = '已复制订阅地址。';
+      } catch {
+        subscriptionAddress.focus();
+        subscriptionAddress.select();
+        subscriptionFeedback.textContent = '订阅地址已选中，可手动复制。';
+      }
+    });
+  }
   const list = document.querySelector('#event-list');
   const cards = [...list.querySelectorAll('[data-event]')];
   const normalize = value => value.normalize('NFKC').toLocaleLowerCase().replace(/[《》「」“”·]/gu, '').trim();
