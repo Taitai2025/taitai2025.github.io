@@ -45,6 +45,30 @@ URL:https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55a4029883576b0b2d947
  93.shtml
 END:VEVENT
 BEGIN:VEVENT
+UID:event-c0543f196bc239-202612112100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261211T130000Z
+SUMMARY:民族管弦乐《山西印象》
+LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-c0543f196bc239-202612122100@taitai2025.github.io
+DTSTAMP:20261129T191341Z
+DTSTART:20261212T130000Z
+SUMMARY:民族管弦乐《山西印象》
+LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
+ 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
+ 2026/11/23/ARTI1795401079115660.html
+URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
+END:VEVENT
+BEGIN:VEVENT
 UID:event-dd287823246565-202612112100@taitai2025.github.io
 DTSTAMP:20261129T191341Z
 DTSTART:20261211T130000Z
@@ -86,30 +110,6 @@ DTSTAMP:20261129T191341Z
 DTSTART:20261212T130000Z
 SUMMARY:《牧歌与诗》民族交响融合音乐会
 LOCATION:伊宁 · 伊犁大剧院
-DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
- ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
- 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
- 2026/11/23/ARTI1795401079115660.html
-URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
-END:VEVENT
-BEGIN:VEVENT
-UID:event-c0543f196bc239-202612112100@taitai2025.github.io
-DTSTAMP:20261129T191341Z
-DTSTART:20261211T130000Z
-SUMMARY:民族管弦乐《山西印象》
-LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
-DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
- ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
- 绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
- 2026/11/23/ARTI1795401079115660.html
-URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
-END:VEVENT
-BEGIN:VEVENT
-UID:event-c0543f196bc239-202612122100@taitai2025.github.io
-DTSTAMP:20261129T191341Z
-DTSTART:20261212T130000Z
-SUMMARY:民族管弦乐《山西印象》
-LOCATION:乌鲁木齐 · 乌鲁木齐音乐厅
 DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
  ，结束时间未填。以主办方最新通知为准。\n中国新疆丝
  绸之路音乐季 · 主办方排期海报：https://www.btzx.com.cn/web/
@@ -255,6 +255,18 @@ DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
 URL:https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html
 END:VEVENT
 BEGIN:VEVENT
+UID:event-743c5d89ed3cd6-202612201430@taitai2025.github.io
+DTSTAMP:20261129T165043Z
+DTSTART:20261220T063000Z
+SUMMARY:周末音乐会“红旗漫卷·赓续征途”民族音乐会
+LOCATION:南京 · 南京江苏大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
+  · 官方微博公开公告：https://m.weibo.cn/2/detail/536450530961127
+ 5
+URL:https://m.weibo.cn/2/detail/5364505309611275
+END:VEVENT
+BEGIN:VEVENT
 UID:event-bd6f78a0fab77f-202612201430@taitai2025.github.io
 DTSTAMP:20261208T062650Z
 DTSTART:20261220T063000Z
@@ -266,18 +278,6 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
  ail/5368099010250373.html\n节目选摘：姑苏·蝉鸣、雅、丝竹交
  响（选段）、复兴
 URL:https://www.sina.cn/news/detail/5368099010250373.html
-END:VEVENT
-BEGIN:VEVENT
-UID:event-743c5d89ed3cd6-202612201430@taitai2025.github.io
-DTSTAMP:20261129T165043Z
-DTSTART:20261220T063000Z
-SUMMARY:周末音乐会“红旗漫卷·赓续征途”民族音乐会
-LOCATION:南京 · 南京江苏大剧院·音乐厅
-DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
- ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
-  · 官方微博公开公告：https://m.weibo.cn/2/detail/536450530961127
- 5
-URL:https://m.weibo.cn/2/detail/5364505309611275
 END:VEVENT
 BEGIN:VEVENT
 UID:event-f1ba0dfc7f9526-202612221900@taitai2025.github.io
@@ -509,6 +509,18 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
 URL:https://www.sina.cn/news/detail/5370888322550212.html
 END:VEVENT
 BEGIN:VEVENT
+UID:event-fa9bb52bb9891e-202612311930@taitai2025.github.io
+DTSTAMP:20261208T061045Z
+DTSTART:20261231T113000Z
+SUMMARY:大型民族交响戏剧《山河如愿》
+LOCATION:廊坊 · 丝绸之路国际艺术交流中心·歌剧厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n丝绸之路国
+ 际艺术交流中心 · 官方微博公告：https://www.sina.cn/news/det
+ ail/5361938419680151.html
+URL:https://www.sina.cn/news/detail/5361938419680151.html
+END:VEVENT
+BEGIN:VEVENT
 UID:event-5477d3cde4cf2d-202612311930@taitai2025.github.io
 DTSTAMP:20261208T061045Z
 DTSTART:20261231T113000Z
@@ -522,16 +534,16 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
 URL:https://www.thepaper.cn/newsDetail_forward_34644466
 END:VEVENT
 BEGIN:VEVENT
-UID:event-fa9bb52bb9891e-202612311930@taitai2025.github.io
-DTSTAMP:20261208T061045Z
-DTSTART:20261231T113000Z
-SUMMARY:大型民族交响戏剧《山河如愿》
-LOCATION:廊坊 · 丝绸之路国际艺术交流中心·歌剧厅
+UID:event-50643e61247482-202701011930@taitai2025.github.io
+DTSTAMP:20261208T070445Z
+DTSTART:20270101T113000Z
+SUMMARY:谭盾《太空·贝多芬》2027新年音乐会
+LOCATION:上海 · 海心剧院
 DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
- ，结束时间未填。以主办方最新通知为准。\n丝绸之路国
- 际艺术交流中心 · 官方微博公告：https://www.sina.cn/news/det
- ail/5361938419680151.html
-URL:https://www.sina.cn/news/detail/5361938419680151.html
+ ，结束时间未填。以主办方最新通知为准。\n上海普陀文
+ 旅 · 海心剧院演出公告：https://www.shpt.gov.cn/wlj-zfbm/xwdt-wl
+ j/20261126/974767.html
+URL:https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-2d9ccf50ed5bdb-202701011930@taitai2025.github.io
@@ -545,18 +557,6 @@ DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
  ard_34452121\n节目选摘：我的祖国、江苏民歌联奏、牡丹亭
  ·游园、丝绸之路、龙舞
 URL:https://www.thepaper.cn/newsDetail_forward_34452121
-END:VEVENT
-BEGIN:VEVENT
-UID:event-50643e61247482-202701011930@taitai2025.github.io
-DTSTAMP:20261208T070445Z
-DTSTART:20270101T113000Z
-SUMMARY:谭盾《太空·贝多芬》2027新年音乐会
-LOCATION:上海 · 海心剧院
-DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
- ，结束时间未填。以主办方最新通知为准。\n上海普陀文
- 旅 · 海心剧院演出公告：https://www.shpt.gov.cn/wlj-zfbm/xwdt-wl
- j/20261126/974767.html
-URL:https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-68d5f6f60b2ade-202701021930@taitai2025.github.io
@@ -658,6 +658,45 @@ DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
  嬉游、江花红胜火、腾、贝壳的故事、陇上春潮
 URL:https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2
  027YCO.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-8d42bbebeabc1a-202702111930@taitai2025.github.io
+DTSTAMP:20261208T094048Z
+DTSTART:20270211T113000Z
+SUMMARY:丝路雅韵•《花好月圆》 新春民族管弦音乐会
+LOCATION:上海 · 上海东方艺术中心·东方音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n上海东方艺
+ 术中心 · 2027年2月官方演出目录：https://www.shoac.com.cn/\n
+ 节目选摘：春节序曲、丝绸之路、小刀会序曲、春江花
+ 月夜、花好月圆
+URL:https://www.shoac.com.cn/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-72a9c65c09360c-202702201000@taitai2025.github.io
+DTSTAMP:20261208T094048Z
+DTSTART:20270220T020000Z
+SUMMARY:2027东方市民音乐会 乐满良宵——南传独奏家乐团
+ 元宵音乐会
+LOCATION:上海 · 上海东方艺术中心·东方音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n上海东方艺
+ 术中心 · 2027年2月官方演出目录：https://www.shoac.com.cn/\n
+ 节目选摘：江南春、梁祝、良宵、探个够、月下苏州
+URL:https://www.shoac.com.cn/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-1b9ab001dd6b21-202702201930@taitai2025.github.io
+DTSTAMP:20261208T094048Z
+DTSTART:20270220T113000Z
+SUMMARY:“国乐闹元宵”——无锡民族乐团元宵节音乐会
+LOCATION:南京 · 江苏大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
+ 官方微博：https://m.weibo.cn/2/detail/5372147306074144\n节目选摘
+ ：春节序曲、望春风、丝绸之路、步步高、正月十五闹
+ 雪灯、云裳诉
+URL:https://m.weibo.cn/2/detail/5372147306074144
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3e0af73d326f70-202702271700@taitai2025.github.io

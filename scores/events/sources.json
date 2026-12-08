@@ -335,6 +335,23 @@
       "name": "上音歌剧院 · 李博作品专场海报",
       "url": "https://ticketimg.syoperahouse.com/pic/theatre/edae76d03dc81ff1.jpg",
       "mode": "manual"
+    },
+    {
+      "id": "shoac-2027-02-chinese-music",
+      "name": "上海东方艺术中心 · 2027年2月官方演出目录",
+      "url": "https://www.shoac.com.cn/",
+      "mode": "manual",
+      "entryEvidence": "official-page-manual",
+      "entries": [
+        "10188100",
+        "10199000"
+      ]
+    },
+    {
+      "id": "jscp-2027-lantern-wuxi-orchestra",
+      "name": "江苏大剧院官方微博",
+      "url": "https://m.weibo.cn/2/detail/5372147306074144",
+      "mode": "manual"
     }
   ]
 }
