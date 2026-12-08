@@ -154,6 +154,19 @@ await check('new routes have unique titles, correct canonical URLs, real links a
   assert.equal(new Set(titles).size, titles.length);
 });
 
+await check('release notes separate historical candidates, live score links and current editions', () => {
+  const s = surface(updates, {run: false});
+  const current = s.q('#twelve-works-published');
+  const earlier = s.q('#twelve-works-revision-20261129');
+  assert.equal(current.querySelectorAll('a[href^="/scores/work/"]').length, 12);
+  assert.ok(earlier.querySelector('a[href="/scores/updates/#twelve-works-published"]'));
+  assert.match(earlier.querySelector('.community-update-label').textContent, /候选稿历史记录/);
+  const month = s.q('#current-version-month');
+  assert.ok(month.querySelector('a[href="/scores/work/zhushi/"]'));
+  assert.ok(month.querySelector('a[href="/scores/work/chama-xuanduan/"]'));
+  assert.match(month.querySelector('summary').textContent, /已发布版本/);
+});
+
 await check('friend and payment QR codes retain the exact supplied originals and cannot be swapped silently', () => {
   const expected = {
     'wechat-friend.jpg': '534195798e685af42ecce25d7d496dd8a59714ebbeedce14fdfc745b98b709e0',

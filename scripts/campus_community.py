@@ -93,7 +93,7 @@ def home(api, contributions):
         route='/scores/orchestras/'+orchestra['slug']+'/'
         tiles.append(f'<article class="campus-orchestra-card"><a class="campus-orchestra-photo" href="{route}"><img src="{e(image["src"])}" alt="{e(image["alt"])}" width="{image["width"]}" height="{image["height"]}" loading="lazy" decoding="async"></a><div><h3>{a(route,orchestra["name"])}</h3><p>{e(orchestra["summary"])}</p>{a(route,"查看乐团介绍 →")}</div></article>')
     body += '<section class="campus-tinted"><div class="shell">'+heading('', '认识校园里的乐团',a('/scores/orchestras/','全部乐团 →','text-link'))+'<div class="campus-orchestra-grid">'+''.join(tiles)+'</div></div></section>'
-    body += '<section class="shell"><div class="campus-callout"><div><h2>一起维护你们的乐团页面</h2><p>各团可编辑自己的介绍、演出、海报和节目单。提交后由维护者核对来源，再更新乐团档案与各校演出日历。</p></div><div class="actions">'+a('/scores/orchestras/contribution-guide.md','查看乐团维护方式','button')+a('/scores/community/share/','分享资料和排练经验','button primary')+'</div></div></section></div>'
+    body += '<section class="shell"><div class="campus-callout"><div><h2>补充你们的乐团资料</h2><p>各团可整理和补充自己的介绍、演出、海报及节目单。维护者核对来源后统一发布。</p></div><div class="actions">'+a('/scores/orchestras/contribution-guide.md','查看资料征集说明','button')+a('/scores/community/share/','分享资料和排练经验','button primary')+'</div></div></section></div>'
     return body
 
 def english_home():

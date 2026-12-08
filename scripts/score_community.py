@@ -7,6 +7,7 @@ from hashlib import sha256
 from html import escape
 import json
 from pathlib import Path
+import re
 from urllib.parse import urlencode, quote
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -129,14 +130,39 @@ def support_body():
     <section class="shell"><div class="community-checklist"><article><h2>一条具体勘误</h2><p>写下曲名、版本、声部和小节，让下一份谱更可靠。</p><a href="/scores/tools/cooperation/#feedback">整理校谱反馈</a></article><article><h2>一份真实记录</h2><p>分享排练、音乐会和校园日常，让更多乐团彼此看见。</p><a href="/scores/orchestras/submit/">提交乐团资料</a></article><article><h2>一个官方来源</h2><p>补充值得收藏的原站入口，说明谱种、版本与取用条件。</p><a href="/scores/contact/">联系维护者</a></article></div></section></div>'''
 
 
+def current_version_list():
+    works = json.loads((ROOT / 'scores/data/works.json').read_text(encoding='utf-8'))
+    dated = []
+    for work in works:
+        if stamp := re.match(r'^(20\d{2}-\d{2}-\d{2})\b', work['version']):
+            dated.append((stamp[1], work))
+    if not dated:
+        return ''
+    dated.sort(key=lambda item: (item[0], item[1]['title']), reverse=True)
+    month = dated[0][0][:7]
+    latest = [(stamp, work) for stamp, work in dated if stamp.startswith(month)]
+    rows = ''.join(
+        f'<li><a href="/scores/work/{e(work["slug"])}/">{e(work["title"])}</a>'
+        f' <small>{e(work["version"])}</small></li>'
+        for _, work in latest
+    )
+    year, label = month.split('-')
+    return (
+        f'<details class="community-note" id="current-version-month">'
+        f'<summary>查看版次标注为 {year} 年 {int(label)} 月的 {len(latest)} 个已发布版本</summary>'
+        '<p>这里按曲目页的版次日期列出。文件内容、校勘与使用说明可在各版详情核对。</p>'
+        f'<ul>{rows}</ul></details>'
+    )
+
+
 def build_community(api):
     watch = json.loads((ROOT / 'scores/data/version-watch.json').read_text(encoding='utf-8'))
     updates = []
     for record in watch['entries']:
         items = ''.join(f'<li>{e(item)}</li>' for item in record['details'])
         links = ''.join(f'<a class="button" href="{e(item["url"])}">{e(item["title"])}</a>' for item in record['workUrls'])
-        updates.append(f'<li><p class="community-update-label">{e(record["statusLabel"])} · <time datetime="{e(record["date"])}">{e(record["date"])}</time></p><h2>{e(record["title"])}</h2><p class="eyebrow">{e(record["version"])}</p><p>{e(record["summary"])}</p><ul>{items}</ul><div class="actions">{links}</div><p class="community-small">记录依据：{e(record["sourceLabel"])}</p></li>')
-    updates_body = '<div class="community-page">' + api.hero('谱件与资料更新', '版本有来历，更新有记录。', watch['scopeNote']) + '<section class="shell"><div class="community-note"><p>查谱请以曲目页当前列明的版本为准。修订候选稿完成复核并确认使用范围后，才会替换正式入口。</p><p><a href="/scores/library/">浏览已发布谱件</a> · <a href="/scores/contact/#request">询问版本与查阅方式</a></p></div><ol class="community-update-list">' + ''.join(updates) + '</ol></section></div>'
+        updates.append(f'<li id="{e(record["id"])}"><p class="community-update-label">{e(record["statusLabel"])} · <time datetime="{e(record["date"])}">{e(record["date"])}</time></p><h2>{e(record["title"])}</h2><p class="eyebrow">{e(record["version"])}</p><p>{e(record["summary"])}</p><ul>{items}</ul><div class="actions">{links}</div><p class="community-small">记录依据：{e(record["sourceLabel"])}</p></li>')
+    updates_body = '<div class="community-page">' + api.hero('谱件与资料更新', '版本有来历，更新有记录。', watch['scopeNote']) + '<section class="shell"><div class="community-note"><p>查谱请以曲目页当前列明的版本为准。修订候选稿完成复核并确认使用范围后，才会替换正式入口。</p><p><a href="/scores/library/">浏览已发布谱件</a> · <a href="/scores/contact/#request">询问版本与查阅方式</a></p></div>' + current_version_list() + '<ol class="community-update-list">' + ''.join(updates) + '</ol></section></div>'
     for route, title, description, body in [
         ('/scores/contact/', '联系维护者 · 邮箱、微信与 QQ', '联系国乐谱汇维护者杨书泰：查询谱件查阅方式、反馈版本问题、提交高校乐团介绍与制谱需求。', contact_body()),
         ('/scores/orchestras/submit/', '高校乐团投稿 · 介绍、照片与音乐会资料', '提交高校民族乐团介绍、照片和演出入口。通过邮箱、微信或QQ发送，或在本机整理可核对的投稿草稿。', intake_body()),
