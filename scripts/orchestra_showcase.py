@@ -182,7 +182,8 @@ def link(url, label, cls='', *, external=False):
     return f'<a href="{e(url)}"{class_attr}{extra}>{e(label)}</a>'
 
 
-def photo_html(photo, *, eager=False, extra_class=''):
+def photo_html(photo, *, eager=False, deferred=False, extra_class=''):
+    source_attribute = 'data-photo-src' if deferred else 'src'
     load = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
     presentation = []
     if photo.get('objectPosition'):
@@ -190,7 +191,7 @@ def photo_html(photo, *, eager=False, extra_class=''):
     if photo.get('fit'):
         presentation.append('--orch-photo-fit:' + photo['fit'])
     position = f' style="{e(";".join(presentation))}"' if presentation else ''
-    return f'<img class="{e(extra_class)}" src="{e(photo["src"])}" width="{photo["width"]}" height="{photo["height"]}" alt="{e(photo["alt"])}"{position} {load} decoding="async">'
+    return f'<img class="{e(extra_class)}" {source_attribute}="{e(photo["src"])}" width="{photo["width"]}" height="{photo["height"]}" alt="{e(photo["alt"])}"{position} {load} decoding="async">'
 
 
 def hero_photos(item):
@@ -211,7 +212,7 @@ def photo_story_html(selections, *, identifier, label, extra_class=''):
         source = route + '#sources' if photo['sourceUrl'] == '#sources' else photo['sourceUrl']
         hidden = '' if index == 0 else ' hidden aria-hidden="true" inert'
         frames.append(f'''<figure class="orchestra-feature-frame{' is-current' if index == 0 else ''}" data-photo-frame role="group" aria-roledescription="幻灯片" aria-label="第 {index + 1} 张，共 {count} 张"{hidden}>
-        {photo_html(photo, eager=index == 0)}<figcaption><div><span class="orchestra-feature-owner">{link(route, item['shortName'])}</span><span class="orchestra-feature-caption" data-photo-caption>{e(photo['caption'])}</span><span class="orchestra-feature-date">{e(photo['dateLabel'])}</span></div>{link(source, photo.get('sourceLabel', '图像出处'), 'orchestra-feature-source')}</figcaption></figure>''')
+        {photo_html(photo, eager=index == 0, deferred=index > 0)}<figcaption><div><span class="orchestra-feature-owner">{link(route, item['shortName'])}</span><span class="orchestra-feature-caption" data-photo-caption>{e(photo['caption'])}</span><span class="orchestra-feature-date">{e(photo['dateLabel'])}</span></div>{link(source, photo.get('sourceLabel', '图像出处'), 'orchestra-feature-source')}</figcaption></figure>''')
     return f'''<div class="orchestra-photo-story {e(extra_class)}" data-photo-story data-photo-interval="10000" role="region" aria-roledescription="图片轮播" aria-label="{e(label)}">
     <p class="sr-only" id="{identifier}-help">照片缓慢淡入切换。可暂停或手动选择；键盘聚焦图片区域后可按左右方向键、Home、End。键盘操作后自动切换暂停；减少动态效果时仅手动切换。</p>
     <div class="orchestra-photo-stack" id="{identifier}" data-photo-stack tabindex="0" aria-describedby="{identifier}-help">{''.join(frames)}</div>

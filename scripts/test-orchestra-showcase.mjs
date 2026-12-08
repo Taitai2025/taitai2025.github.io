@@ -201,8 +201,12 @@ await check('SEO describes real entries and uses real local photographs', async 
         assert.deepEqual(collection.mainEntity.itemListElement.map(item => item.url), groupSlugs.map(slug => `https://taitai2025.github.io${directory}${slug}/`));
       }
       for (const img of s.all('img')) {
-        const src = img.getAttribute('src');
-        assert.ok(img.alt.trim());
+        const src = img.getAttribute('src') || img.dataset.photoSrc;
+        assert.ok(src && img.alt.trim());
+        if (img.dataset.photoSrc) {
+          assert.equal(img.hasAttribute('src'), false);
+          assert.equal(img.closest('[data-photo-frame]').hidden, true);
+        }
         if (src.startsWith('/')) {
           assert.ok(Number(img.width) > 0 && Number(img.height) > 0);
           assert.ok(fs.existsSync(path.join(root, src)));
@@ -495,7 +499,11 @@ await check('keyboard focus cancels an automatic photo transfer during decode or
   try {
     w.eval(script);
     const interval = Number(story.dataset.photoInterval);
+    assert.equal(image.hasAttribute('src'), false);
+    assert.equal(frames[2].querySelector('img').hasAttribute('src'), false);
     fire(interval);
+    assert.equal(image.getAttribute('src'), image.dataset.photoSrc);
+    assert.equal(frames[2].querySelector('img').hasAttribute('src'), false);
     currentLink.focus();
     decode();
     await yieldToEventLoop();
