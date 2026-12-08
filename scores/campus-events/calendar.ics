@@ -280,18 +280,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2023-zhongxia@taitai2025.github.io
 DTSTAMP:20261208T000000Z
-DTSTART;VALUE=DATE:20230618
+DTSTART:20230618T103000Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SUMMARY:仲夏清韵·似是故人来
-LOCATION:北京 · 中国科学院大学玉泉路校区礼堂（校团委
- 演出公告）
-DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
- 乐团：中国科学院大学民族管弦乐团\n公开来源：https://n
- ews.ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm\n校团委事先
- 公告列出18:30开场及十首节目。\n乐团档案：https://taitai20
- 25.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestr
- a-2023-zhongxia
+LOCATION:北京 · 中国科学院大学玉泉路校区礼堂
+DESCRIPTION:演出信息以原公告为准。\n节目：世间始终你好
+ 、茉莉花、瑶族舞曲、人生的旋转木马、印象国乐·大曲
+ 、梁祝·化蝶、邻家的龙猫、大宅门·卢沟晓月、北京喜
+ 讯到边寨、春华秋实\n乐团：中国科学院大学民族管弦乐
+ 团\n公开来源：https://news.ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1
+ c422314.htm\n时间与曲目顺序据 2023 年 6 月 16 日校团委公告
+ 。第 1 至第 5 首为上篇“相思”，第 6 至第 10 首为下篇
+ “归来”。\n乐团档案：https://taitai2025.github.io/scores/orches
+ tras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2023-zhongxia
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2023-zhongxia
 END:VEVENT
