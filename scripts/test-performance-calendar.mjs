@@ -194,6 +194,26 @@ assert.equal(card('fixture-torch').querySelector('.calendar-date strong').textCo
 change('from', '2026-12-19'); change('to', '2026-12-19');
 assert.deepEqual(visible().map(item => item.dataset.event),
   ['fixture-next-afternoon', 'fixture-torch']);
+// Returning to a tab or from history must age a listing without touching the filters.
+wallTime = '2026-12-19T08:59:58Z';
+form.reset();
+await new Promise(resolve => w.setTimeout(resolve, 0));
+change('q', '薪火相傳');
+assert.deepEqual(visible().map(item => item.dataset.event), ['fixture-torch']);
+let documentHidden = true;
+Object.defineProperty(w.document, 'hidden', {get: () => documentHidden});
+w.document.dispatchEvent(new w.Event('visibilitychange'));
+wallTime = '2026-12-19T09:00:02Z';
+documentHidden = false;
+w.document.dispatchEvent(new w.Event('visibilitychange'));
+assert.equal(visible().length, 0);
+wallTime = '2026-12-19T08:59:59Z';
+w.dispatchEvent(new w.PageTransitionEvent('pageshow', {persisted: true}));
+assert.deepEqual(visible().map(item => item.dataset.event), ['fixture-torch']);
+wallTime = '2026-12-19T09:00:00Z';
+w.dispatchEvent(new w.PageTransitionEvent('pageshow', {persisted: true}));
+assert.equal(visible().length, 0);
+assert.equal(exporter.disabled, true);
 assert.equal(errors.length,0,errors.join('\n'));
 dom.window.close();
 console.log('Calendar UI: filters, source labels, same-day cutoff, stale imports including midnight download clicks, and program vs filtered downloads passed (offline DOM).');

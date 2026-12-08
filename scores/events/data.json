@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-08T17:40:48+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T18:42:54+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -73,6 +73,52 @@
       "reviewState": "source-verified"
     },
     {
+      "id": "event-514b95073a4b16",
+      "title": "“北国华章”——民族交响音乐会开幕式",
+      "sourceTitle": "“北国华章”——民族交响音乐会开幕式",
+      "sourceId": "hrbcm-folk-festival-2026-opening",
+      "sourceName": "哈尔滨音乐学院民乐系 · 演出公告",
+      "sourceUrl": "https://www.hrbcm.edu.cn/info/1052/11127.htm",
+      "starts": [
+        "2026-12-08T18:00+08:00"
+      ],
+      "city": "哈尔滨",
+      "venue": "哈尔滨音乐学院音乐厅",
+      "performer": "",
+      "kind": "民族管弦乐",
+      "summary": "开幕专场集中演出东北题材原创民族管弦乐作品。",
+      "evidence": "民乐系的 2026-12-05 演出公告列明 2026-12-08T18:00+08:00，哈尔滨音乐学院音乐厅。",
+      "firstVerifiedAt": "2026-12-08T18:37:29+08:00",
+      "verifiedAt": "2026-12-08T18:37:29+08:00",
+      "lastAttemptAt": "2026-12-08T18:37:29+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
+    },
+    {
+      "id": "event-33841ff486659d",
+      "title": "“东北印象”——哈尔滨音乐学院民族室内乐原创作品音乐会",
+      "sourceTitle": "“东北印象”——哈尔滨音乐学院民族室内乐原创作品音乐会",
+      "sourceId": "hrbcm-folk-festival-2026-northeast",
+      "sourceName": "哈尔滨音乐学院民乐系 · 演出公告",
+      "sourceUrl": "https://www.hrbcm.edu.cn/info/1052/11128.htm",
+      "starts": [
+        "2026-12-09T19:00+08:00"
+      ],
+      "city": "哈尔滨",
+      "venue": "哈尔滨音乐学院音乐厅",
+      "performer": "哈尔滨音乐学院",
+      "kind": "民族室内乐",
+      "summary": "专场聚焦东北题材，演出多部学院创作或委约的民族室内乐作品。",
+      "evidence": "民乐系的 2026-12-05 演出公告列明 2026-12-09T19:00+08:00，哈尔滨音乐学院音乐厅。",
+      "firstVerifiedAt": "2026-12-08T18:37:29+08:00",
+      "verifiedAt": "2026-12-08T18:37:29+08:00",
+      "lastAttemptAt": "2026-12-08T18:37:29+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
+    },
+    {
       "id": "event-f0e0c736ed959b",
       "sourceId": "ncpa-beijing-orchestra-dec-2026",
       "sourceName": "国家大剧院智慧管家 · 开票公告",
@@ -94,6 +140,29 @@
       "sourceSha256": "9bb17d366be69ae732c56e76c8f28a29a531a444928eb9764864b30a036398be",
       "reviewState": "source-verified",
       "sourceEntry": "yan-yi-jing-dian"
+    },
+    {
+      "id": "event-95512a2a1af2d8",
+      "title": "“关东汇澜”——院团撷英·非遗传韵室内乐音乐会",
+      "sourceTitle": "“关东汇澜”——院团撷英·非遗传韵室内乐音乐会",
+      "sourceId": "hrbcm-folk-festival-2026-guandong",
+      "sourceName": "哈尔滨音乐学院民乐系 · 演出公告",
+      "sourceUrl": "https://www.hrbcm.edu.cn/info/1052/11129.htm",
+      "starts": [
+        "2026-12-10T19:00+08:00"
+      ],
+      "city": "哈尔滨",
+      "venue": "哈尔滨音乐学院音乐厅",
+      "performer": "沈阳音乐学院、吉林艺术学院、哈尔滨师范大学、黑龙江省歌舞剧院等",
+      "kind": "民族室内乐",
+      "summary": "杨小班鼓吹乐棚与朝鲜族四物乐团队参与演出。",
+      "evidence": "民乐系的 2026-12-05 演出公告列明 2026-12-10T19:00+08:00，哈尔滨音乐学院音乐厅。",
+      "firstVerifiedAt": "2026-12-08T18:37:29+08:00",
+      "verifiedAt": "2026-12-08T18:37:29+08:00",
+      "lastAttemptAt": "2026-12-08T18:37:29+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
     },
     {
       "id": "event-6dcd6105d74682",
@@ -130,6 +199,29 @@
         "初心"
       ],
       "summary": "成都市文化广电旅游局主办。成都民族乐团演出，张鸣、曹波分执上下半场。中阮和唢呐协奏曲分别由刘曼卓、马玮谦演奏。"
+    },
+    {
+      "id": "event-d722e2df9d2f64",
+      "title": "“华韵焕彩”——闭幕式 名家协奏曲专场音乐会",
+      "sourceTitle": "“华韵焕彩”——闭幕式 名家协奏曲专场音乐会",
+      "sourceId": "hrbcm-folk-festival-2026-concertos",
+      "sourceName": "哈尔滨音乐学院民乐系 · 演出公告",
+      "sourceUrl": "https://www.hrbcm.edu.cn/info/1052/11130.htm",
+      "starts": [
+        "2026-12-11T19:00+08:00"
+      ],
+      "city": "哈尔滨",
+      "venue": "哈尔滨音乐学院音乐厅",
+      "performer": "民乐演奏家、俄籍艺术家、哈尔滨音乐学院中俄交响乐团",
+      "kind": "国乐舞台与跨界",
+      "summary": "节庆闭幕专场，民族器乐与交响乐团合作演出协奏曲。",
+      "evidence": "民乐系的 2026-12-05 演出公告列明 2026-12-11T19:00+08:00，哈尔滨音乐学院音乐厅。",
+      "firstVerifiedAt": "2026-12-08T18:37:29+08:00",
+      "verifiedAt": "2026-12-08T18:37:29+08:00",
+      "lastAttemptAt": "2026-12-08T18:37:29+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
     },
     {
       "title": "《长乐未央》李心草与中央民族乐团新年音乐会",
@@ -746,6 +838,30 @@
       "summary": "节目依售票页公布，包括竹笛协奏《楚颂》、古筝协奏《如是》与《太阳颂》。"
     },
     {
+      "id": "event-3534ce54f4e0f7",
+      "title": "《骏马奔腾》李波与神骏乐团马头琴新年音乐会",
+      "sourceTitle": "李波与神骏乐团马头琴音乐会",
+      "sourceId": "tjyy8-junma-2026",
+      "sourceName": "天津演艺网 · 剧场场次公告",
+      "sourceUrl": "https://www.tjyy8.com/show/detail/10772",
+      "starts": [
+        "2026-12-30T19:30+08:00"
+      ],
+      "city": "天津",
+      "venue": "中华剧院",
+      "performer": "李波、神骏乐团、何佩勋",
+      "kind": "民族器乐专场",
+      "summary": "马头琴新年专场，结合钢琴演奏。场次公告列演出约 90 分钟。",
+      "evidence": "天津演艺网场次选择：中华剧院 2026-12-30 19:30；介绍明确马头琴与钢琴演出阵容。",
+      "firstVerifiedAt": "2026-12-08T18:42:54+08:00",
+      "verifiedAt": "2026-12-08T18:42:54+08:00",
+      "lastAttemptAt": "2026-12-08T18:42:54+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified",
+      "sourceChannel": "ticketing"
+    },
+    {
       "sourceId": "langfang-guangbo-new-year-2027",
       "sourceName": "丝绸之路国际艺术交流中心 · 官方微博公告",
       "sourceUrl": "https://www.sina.cn/news/detail/5361938419680151.html",
@@ -1168,6 +1284,29 @@
       "verificationMethod": "official-page-parser",
       "sourceSha256": "62a6899ddfaf93f3901c1c3941e3026e83465884829c6b1ddd2500fdbeea8d28",
       "reviewState": "source-verified"
+    },
+    {
+      "id": "event-302cc5c2e69388",
+      "title": "“冰雪华章·艺韵冰城”主题民族音乐会",
+      "sourceTitle": "“冰雪华章·艺韵冰城”主题民族音乐会",
+      "sourceId": "harbin-ice-season-folk-concert-2027",
+      "sourceName": "哈尔滨市文广旅游局艺术处、哈尔滨演艺影视集团 · 排期公告（凤凰网刊载）",
+      "sourceUrl": "https://hlj.ifeng.com/c/8y6lPcINyUj",
+      "starts": [
+        "2027-03-26T19:00+08:00"
+      ],
+      "city": "哈尔滨",
+      "venue": "哈尔滨歌剧院音乐厅",
+      "performer": "",
+      "kind": "民族音乐会",
+      "summary": "哈尔滨冰雪文化艺术季的民族音乐专场。艺术季排期区分了同名合唱、流行与民族音乐会，本条为 3 月 26 日民族音乐会。具体曲目、演奏阵容及购票安排以主办方后续公告为准。",
+      "evidence": "艺术季排期中“主题民族音乐会”栏目：2027-03-26 19:00，哈尔滨歌剧院音乐厅。",
+      "firstVerifiedAt": "2026-12-08T18:37:29+08:00",
+      "verifiedAt": "2026-12-08T18:37:29+08:00",
+      "lastAttemptAt": "2026-12-08T18:37:29+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified"
     }
   ],
   "sources": [
@@ -1552,6 +1691,54 @@
     {
       "id": "jscp-2027-lantern-wuxi-orchestra",
       "checkedAt": "2026-12-08T17:40:48+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "harbin-ice-season-folk-concert-2027",
+      "checkedAt": "2026-12-08T18:37:29+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "hrbcm-folk-festival-2026-opening",
+      "checkedAt": "2026-12-08T18:37:29+08:00",
+      "state": "manual-only",
+      "eventsVerified": 0,
+      "pastArchived": 1,
+      "errors": []
+    },
+    {
+      "id": "hrbcm-folk-festival-2026-northeast",
+      "checkedAt": "2026-12-08T18:37:29+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "hrbcm-folk-festival-2026-guandong",
+      "checkedAt": "2026-12-08T18:37:29+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "hrbcm-folk-festival-2026-concertos",
+      "checkedAt": "2026-12-08T18:37:29+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "tjyy8-junma-2026",
+      "checkedAt": "2026-12-08T18:42:54+08:00",
       "state": "manual-only",
       "eventsVerified": 1,
       "pastArchived": 0,

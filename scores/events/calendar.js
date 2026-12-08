@@ -19,6 +19,7 @@
   }
   const names = ['q', 'city', 'period', 'from', 'to', 'kind', 'freshness'];
   let matches = new Map(), metadata = null;
+  let clockTimer = null;
   const parameters = new URLSearchParams(location.search);
   for (const name of names) {
     const control = form.elements.namedItem(name), value = parameters.get(name);
@@ -32,6 +33,31 @@
     if (period === 'next') { const d = new Date(`${today}T00:00:00Z`); from = iso(new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1))); to = iso(new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 2, 0))); }
     if (period === 'custom') { from = form.elements.from.value || today; to = form.elements.to.value || '9999-12-31'; }
     return [from < today ? today : from, to];
+  }
+  function stopClockRefresh() {
+    if (clockTimer !== null) clearTimeout(clockTimer);
+    clockTimer = null;
+  }
+  function scheduleClockRefresh(now, today) {
+    stopClockRefresh();
+    if (document.hidden) return;
+    let nextBoundary = Date.parse(add(today, 1) + 'T00:00:00+08:00');
+    for (const card of cards) {
+      for (const start of JSON.parse(card.dataset.starts)) {
+        const time = Date.parse(start);
+        if (time > now.getTime() && time < nextBoundary) nextBoundary = time;
+      }
+    }
+    // A short cap also tolerates wall-clock changes; hidden pages schedule nothing.
+    // Refresh just after a boundary, with a finite delay well below timer overflow.
+    const delay = Math.min(60_000, Math.max(25, nextBoundary - now.getTime() + 25));
+    clockTimer = setTimeout(() => {
+      clockTimer = null;
+      if (document.hidden) return;
+      const current = new Date();
+      if (current.getTime() >= nextBoundary || current.getTime() < now.getTime()) apply();
+      else scheduleClockRefresh(current, calendarDay.format(current));
+    }, delay);
   }
   function apply() {
     const terms = normalize(form.elements.q.value).split(/\s+/u).filter(Boolean);
@@ -90,6 +116,7 @@
     const query = new URLSearchParams();
     for (const name of names) { const value = form.elements.namedItem(name).value; if (value && !(name === 'period' && value === 'upcoming')) query.set(name, value); }
     history.replaceState(null, '', `${location.pathname}${query.size ? `?${query}` : ''}${location.hash}`);
+    scheduleClockRefresh(now, today);
     return today;
   }
   const escapeIcs = value => String(value).replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/;/g, '\\;').replace(/,/g, '\\,');
@@ -119,6 +146,12 @@
     a.href = url; a.download = `guoyue-performances-${today}.ics`; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
     status.textContent = `已导出 ${count} 个已核验场次。日历文件不会自动同步变更。`;
   }
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopClockRefresh();
+    else apply();
+  });
+  window.addEventListener('pageshow', apply);
+  window.addEventListener('pagehide', stopClockRefresh);
   form.hidden = false;
   for (const card of cards) {
     const download = card.querySelector('[data-calendar-download]');
