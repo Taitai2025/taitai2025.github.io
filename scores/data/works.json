@@ -966,6 +966,80 @@
     "priority": 0
   },
   {
+    "title": "写意山水",
+    "slug": "xieyi-shanshui",
+    "version": "2026-12-08 · 独立复核修订版 R4",
+    "note": "依据用户提供原稿的68个音乐页，保留第1—213小节及八个分谱单元。全曲连续，不另划分乐章。固定调中音1=C4；首调中音1=D4为编辑阅读参照，原谱无全曲调号。笛／箫换奏按原文保留；小字旋律提示注明来源。水印区域与孤立墨迹均采用记录在案的明确编订读法，原始可见范围随校勘资料保留。",
+    "composer": "李尚谦",
+    "ensemble": "民族室内乐 · 八个分谱单元",
+    "tags": [
+      "写意山水",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "笛子",
+      "箫",
+      "笙",
+      "二胡",
+      "扬琴",
+      "琵琶",
+      "古筝",
+      "中阮",
+      "大阮"
+    ],
+    "summary": "32份独立简谱，共347张音乐页；全部合订350页，另有带／不带提示合订本。附68音乐页矢量五线谱、69页含说明总谱、MusicXML、明确编订读法与独立审查资料。",
+    "quality": "同一冻结版本的新独立内容与版面复核均通过，必改项为零；37份PDF保护前后的谱面与导航逐项一致，完整ZIP已逐成员回读核验。",
+    "contentReview": "依据GB/T 46845—2025、GB/T 46846—2025适用条款核对。内容审查逐项核对源模型、MusicXML、32份简谱和68页五线谱的事件、音高、时值、奏法与连线，并重新裁定29处水印区域和45处孤立墨迹。版面复核以已逐页阅读的423个独立页面为基线，验证未变页面身份；重新阅读本轮改页、说明页和全部59个简谱滑音片段，核对830个合订插页。五线谱第60页扬琴188小节dim.右移7pt，保留原音符与时间。完整包保留实际覆盖范围和逐项证据。",
+    "creditSource": "依据用户提供《写意山水》73页原PDF（5页前言、68个音乐页）。作者中文署名李尚谦；封面2019年委约信息与首音乐页2018年署记分别保留。来源为久梦曲谱同步资料。",
+    "movements": [
+      "全曲（连续作品，第1—213小节）"
+    ],
+    "priority": 0,
+    "combined": [
+      {
+        "pages": 350,
+        "bytes": 8383967,
+        "sha256": "4ba8b92c5d354d46db9c8feaff45bf98a6d44e778b76ffe94b6a59382915ce31",
+        "label": "全套简谱分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-xieyi-shanshui-20261208-v1/xieyi-shanshui-combined.pdf"
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 12095162,
+        "sha256": "5a9e692f39e7208302dd053a4f0e257e76dd612a68b7adb61272dc307e33098a",
+        "label": "全部独立简谱分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-xieyi-shanshui-20261208-v1/xieyi-shanshui-parts-01.zip",
+        "count": 32
+      }
+    ],
+    "fullScores": [
+      {
+        "pages": 69,
+        "bytes": 4576486,
+        "sha256": "61784731c82144fbebb65cda663f1398a6a0a974785f4e240e7c9a42ab9ed55f",
+        "label": "矢量五线谱总谱 · 含编订说明",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-xieyi-shanshui-20261208-v1/xieyi-shanshui-staff-full-score.pdf"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 229400462,
+        "sha256": "9be26dfdc33558ac1265b0bec1f4710ab339d25555454ac25ab21d6a4ad2c8ca",
+        "label": "完整交付 ZIP · 含 MusicXML、源码与独立审查",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-xieyi-shanshui-20261208-v1/xieyi-shanshui-complete-protected.zip"
+      }
+    ],
+    "kind": "专业制谱",
+    "partCount": 32,
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。"
+  },
+  {
     "title": "庆典序曲",
     "version": "2026-12-04 · 简谱翻制与独立复核版",
     "slug": "qingdian-xuqu",

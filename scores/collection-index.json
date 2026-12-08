@@ -698,6 +698,34 @@
       ]
     },
     {
+      "id": "work:xieyi-shanshui",
+      "slug": "xieyi-shanshui",
+      "kind": "已发布简谱",
+      "title": "写意山水",
+      "url": "/scores/work/xieyi-shanshui/",
+      "composer": "李尚谦",
+      "ensemble": "民族室内乐 · 八个分谱单元",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-08 · 独立复核修订版 R4",
+      "partCount": 32,
+      "instruments": [
+        "箫"
+      ],
+      "movements": [
+        "全曲（连续作品，第1—213小节）"
+      ],
+      "summary": "32份独立简谱，共347张音乐页；全部合订350页，另有带／不带提示合订本。附68音乐页矢量五线谱、69页含说明总谱、MusicXML、明确编订读法与独立审查资料。",
+      "access": "需密码 · 联系维护者",
+      "quality": "同一冻结版本的新独立内容与版面复核均通过，必改项为零；37份PDF保护前后的谱面与导航逐项一致，完整ZIP已逐成员回读核验。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "work:qingdian-xuqu",
       "slug": "qingdian-xuqu",
       "kind": "已发布简谱",
