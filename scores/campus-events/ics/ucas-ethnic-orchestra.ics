@@ -131,18 +131,41 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2019-new-year
 END:VEVENT
 BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2022-zhongxia-xinhuo@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20220702
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:仲夏清韵·薪火相传
+LOCATION:北京 · 线上音乐会
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：春江花月夜、茉莉花、沙漠玫瑰、乱红、青花瓷
+ 、四季·春、花之圆舞曲、六月——船歌、弦乐四重奏 Op
+ .18 No.4、第二圆舞曲、赛马\n乐团：中国科学院大学民族
+ 管弦乐团\n公开来源：https://news.ucas.edu.cn/xydt/f4945a417b1f49b
+ db9b1c35de525c77b.htm\n演出日期与11首曲目据校团委演后报道
+ ，按正文叙述次序整理。报道概称十余首，未据此将整
+ 理列表标为独立完整节目单。7月15日为报道日期，非演
+ 出日期。\n乐团档案：https://taitai2025.github.io/scores/orchestra
+ s/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2022-zhongxia-xinhuo
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2022-zhongxia-xinhuo
+END:VEVENT
+BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2023-zhongxia@taitai2025.github.io
 DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20230618
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SUMMARY:仲夏清韵·似是故人来
-LOCATION:北京 · 中国科学院大学玉泉路校区
+LOCATION:北京 · 中国科学院大学玉泉路校区礼堂（校团委
+ 演出公告）
 DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
  乐团：中国科学院大学民族管弦乐团\n公开来源：https://n
- ews.ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm\n乐团档案：h
- ttps://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-
- ethnic-orchestra-2023-zhongxia
+ ews.ucas.ac.cn/xydt/6ecf8a7948914bea9cab499f1c422314.htm\n校团委事先
+ 公告列出18:30开场及十首节目。\n乐团档案：https://taitai20
+ 25.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestr
+ a-2023-zhongxia
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2023-zhongxia
 END:VEVENT
