@@ -314,6 +314,25 @@ await check('public-source entries are discoverable and link to the original pro
   } finally { await s.close(); }
 });
 
+await check('contributed detail pages describe their orchestra and cover with canonical entity ids', async () => {
+  for (const profile of newGroups) {
+    const page = surface(directory + profile.orchestraSlug + '/', {run: false});
+    try {
+      const schema = JSON.parse(page.q('script[type="application/ld+json"]').textContent);
+      const entity = schema['@graph'].find(node => node['@type'] === 'MusicGroup');
+      const webPage = schema['@graph'].find(node => node['@type'] === 'WebPage');
+      assert.equal(entity.name, profile.name);
+      assert.equal(entity.url, page.q('link[rel=canonical]').href);
+      assert.equal(entity['@id'], entity.url + '#orchestra');
+      assert.equal(webPage.mainEntity['@id'], entity['@id']);
+      assert.deepEqual(entity.alternateName || [], profile.aliases || []);
+      assert.equal(entity.memberOf.name, profile.university);
+      assert.equal(entity.image, webPage.primaryImageOfPage?.contentUrl);
+      assert.equal(entity.sameAs, undefined, 'Contribution links may describe events or institutions');
+    } finally { await page.close(); }
+  }
+});
+
 await check('shareable search URLs and back navigation restore filters without HTML injection', async () => {
   const s = surface(directory, {query: '?q=NMOU&country=CN'});
   try {

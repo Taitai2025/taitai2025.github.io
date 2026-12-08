@@ -556,16 +556,24 @@ def emit_contribution_detail(api, slug, record):
     {photo_story}</div></section>
     <div class="orchestra-jump"><nav class="shell" aria-label="本页章节">{nav}</nav></div>
     {orchestra_contributions.detail_section(record, include_summary=False, standalone=True, gallery=gallery)}</div>"""
-    page = {'@type': 'WebPage', 'url': api.BASE + route, 'name': name,
-            'description': profile['summary'], 'inLanguage': 'zh-CN'}
+    canonical = api.BASE + route
+    group_id = canonical + '#orchestra'
+    page = {'@type': 'WebPage', 'url': canonical, 'name': name, 'description': profile['summary'],
+            'inLanguage': 'zh-CN', 'mainEntity': {'@id': group_id}}
+    group = {'@type': 'MusicGroup', '@id': group_id, 'url': canonical, 'name': name,
+             'description': profile['summary'], 'genre': '中国民族音乐',
+             'memberOf': {'@type': 'CollegeOrUniversity', 'name': university}}
+    if profile.get('aliases'):
+        group['alternateName'] = profile['aliases']
     if hero_photo:
         src = hero_photo['src']
+        image_url = api.BASE + src if src.startswith('/') else src
+        group['image'] = image_url
         page['primaryImageOfPage'] = {
-            '@type': 'ImageObject', 'contentUrl': api.BASE + src if src.startswith('/') else src,
-            'caption': hero_photo['caption'],
+            '@type': 'ImageObject', 'contentUrl': image_url, 'caption': hero_photo['caption'],
         }
     schema = {'@context': 'https://schema.org',
-              '@graph': [page, breadcrumb_schema(api.BASE, [('高校乐团风采', DIRECTORY), (name, route)])]}
+              '@graph': [page, group, breadcrumb_schema(api.BASE, [('高校乐团风采', DIRECTORY), (name, route)])]}
     emit(api, route, name, profile['summary'], body, schema, hero_photo)
 
 
