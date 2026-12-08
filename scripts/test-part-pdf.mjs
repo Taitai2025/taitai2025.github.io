@@ -16,13 +16,17 @@ const sha256 = createHash('sha256').update(example).digest('hex');
 const settle = () => new Promise(resolve => setTimeout(resolve, 20));
 
 function setup({manifestStatus = 200, indexStatus = 200, pdfViewerEnabled = true,
-  rejectPDF = false, corruptPDF = false, compact = false, tag = 'minyue-jianpu-20261127'} = {}) {
+  rejectPDF = false, corruptPDF = false, compact = false, pendingIndex = null, fastTimeout = false, tag = 'minyue-jianpu-20261127'} = {}) {
   const dom = new JSDOM(page, {
     url: 'https://taitai2025.github.io/scores/work/huahaoyueyuan/',
     runScripts: 'outside-only',
     virtualConsole: new VirtualConsole(),
   });
   const { window } = dom;
+  if (fastTimeout) {
+    const delay = window.setTimeout.bind(window);
+    window.setTimeout = (callback, time, ...args) => delay(callback, time === 12_000 ? 4 : time, ...args);
+  }
   const parts = [...window.document.querySelectorAll('[data-filename]')];
   const [valid, wrongPages, wrongTag, wrongWork] = parts;
   const requestedPDF = path.replace('minyue-jianpu-20261127', tag);
@@ -49,7 +53,8 @@ function setup({manifestStatus = 200, indexStatus = 200, pdfViewerEnabled = true
   window.fetch = async (url, options) => {
     stats.calls.push({url, options});
     if (url.endsWith(`direct-parts/${slug}/${tag}.json`)) {
-      return {ok: indexStatus === 200, json: async () => manifest};
+      const status = pendingIndex ? await pendingIndex(options.signal) : indexStatus;
+      return {ok: status === 200, json: async () => manifest};
     }
     if (url.endsWith('direct-parts.json')) {
       return {ok: manifestStatus === 200, json: async () => manifest};
@@ -171,4 +176,54 @@ test('leaves archive downloads visible when there is no release manifest', async
   assert.equal(window.document.querySelectorAll('[data-part-pdf-link]').length, 0);
   assert.match(window.document.querySelector('#files a[href$=".zip"]').href, /\.zip$/);
   dom.window.close();
+});
+
+
+test('the link index explains pending and failed reads, then restores the original links on retry', async () => {
+  let completeFirst;
+  let reads = 0;
+  const pendingIndex = signal => {
+    assert.equal(signal.aborted, false);
+    reads++;
+    if (reads === 1) return new Promise(resolve => { completeFirst = resolve; });
+    return Promise.resolve(200);
+  };
+  const {dom, window, valid, stats} = setup({pendingIndex, manifestStatus: 404});
+  try {
+    const doc = window.document;
+    const state = doc.querySelector('[data-part-link-state]');
+    const message = state.querySelector('[data-part-link-message]');
+    const retry = state.querySelector('[data-part-link-retry]');
+    assert.equal(state.hidden, false);
+    assert.match(message.textContent, /正在读取/);
+    assert.equal(retry.hidden, true);
+    completeFirst(503);
+    await settle();
+    assert.match(message.textContent, /下载本曲全集/);
+    assert.equal(retry.hidden, false);
+    assert.ok([...doc.querySelectorAll('#voices a')].some(link => link.textContent === '下载本曲全集'));
+    retry.click();
+    retry.click();
+    await settle();
+    assert.equal(reads, 2);
+    assert.equal(state.hidden, true);
+    assert.equal(valid.querySelector('[data-part-pdf-link]').href, raw + path);
+    assert.equal(stats.calls.filter(call => call.url.endsWith('direct-parts.json')).length, 1);
+  } finally { dom.window.close(); }
+});
+
+
+test('the deadline aborts a blocked version index and leaves the legacy fallback available', async () => {
+  let expired = false;
+  const pendingIndex = signal => new Promise((resolve, reject) => {
+    signal.addEventListener('abort', () => {expired = true; reject(signal.reason);}, {once: true});
+  });
+  const {dom, window, stats, valid} = setup({pendingIndex, fastTimeout: true});
+  try {
+    await settle();
+    assert.equal(expired, true);
+    assert.equal(stats.calls.filter(call => call.url.endsWith('direct-parts.json')).length, 1);
+    assert.equal(valid.querySelector('[data-part-pdf-link]').href, raw + path);
+    assert.equal(window.document.querySelector('[data-part-link-state]').hidden, true);
+  } finally { dom.window.close(); }
 });

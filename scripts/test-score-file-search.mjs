@@ -88,3 +88,15 @@ test('joined voice and version queries match the correct files and clearing rest
     page.close();
   }
 });
+
+
+test('the suggested voice and format describe existing parts in the current work', () => {
+  for (const slug of ['hongloumeng-zuqu', 'taiyang-song', 'qin-bingmayong', 'chama-xuanduan']) {
+    const html = readFileSync(new URL(`../scores/work/${slug}/index.html`, import.meta.url), 'utf8');
+    const shown = html.match(/<label class="field">筛选文件<input [^>]*placeholder="如 ([^"]+)"/u);
+    assert.ok(shown, slug);
+    const page = fixture(html);
+    try { assert.ok(page.files(shown[1]).length > 0, `${slug}: ${shown[1]}`); }
+    finally { page.close(); }
+  }
+});

@@ -10,6 +10,10 @@
   if (!safeComponent.test(slug) || !tags.size) return;
   const template = index.querySelector('[data-part-pdf-preview]');
   const records = new WeakMap();
+  const linkState = index.querySelector('[data-part-link-state]');
+  const linkMessage = index.querySelector('[data-part-link-message]');
+  const linkRetry = index.querySelector('[data-part-link-retry]');
+  let loadingLinks = false;
   let dialog;
   let objectUrl;
   let request;
@@ -102,8 +106,10 @@
   });
 
   async function readParts(path, versioned = false) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 12_000);
     try {
-      const response = await fetch(raw + path, {referrerPolicy: 'no-referrer'});
+      const response = await fetch(raw + path, {referrerPolicy: 'no-referrer', signal: controller.signal});
       if (!response.ok) return null;
       const manifest = await response.json();
       if (!manifest || !Object.hasOwn(manifest, slug)) return null;
@@ -112,11 +118,18 @@
       if (parts && typeof parts === 'object' && !Array.isArray(parts) && Object.keys(parts).length) return parts;
     } catch (error) {
       // Older release indexes may be absent. Try the shared index if needed.
+    } finally {
+      clearTimeout(timeout);
     }
     return null;
   }
 
   async function addPublishedLinks() {
+    if (loadingLinks) return;
+    loadingLinks = true;
+    if (linkState) linkState.hidden = false;
+    if (linkMessage) linkMessage.textContent = '正在读取独立分谱链接…';
+    if (linkRetry) linkRetry.setAttribute('aria-disabled', 'true');
     try {
       const indexes = await Promise.all([...tags].map(tag => readParts(
         `scores/data/direct-parts/${slug}/${tag}.json`, true,
@@ -145,8 +158,21 @@
       }
     } catch (error) {
       // ZIP downloads stay usable when the separate publication is unavailable.
+    } finally {
+      loadingLinks = false;
+      const available = Boolean(index.querySelector('[data-part-pdf-link]'));
+      if (available && linkRetry === document.activeElement) {
+        index.querySelector('input[type="search"]')?.focus({preventScroll: true});
+      }
+      if (linkState) linkState.hidden = available;
+      if (linkMessage) linkMessage.textContent = available ? '' : '暂未取得独立 PDF 链接，可重试或下载本曲全集。';
+      if (linkRetry) {
+        linkRetry.hidden = available;
+        linkRetry.removeAttribute('aria-disabled');
+      }
     }
   }
 
+  linkRetry?.addEventListener('click', addPublishedLinks);
   void addPublishedLinks();
 })();
