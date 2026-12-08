@@ -526,6 +526,39 @@
       ],
       "sourceNote": "节目依据学校新闻报道摘录，非原始完整节目单；原文团体称“校大学生艺术团民乐团”，未写“心弦”简称。",
       "mediaIds": []
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2023-art-troupe-showcase",
+      "title": "大学生艺术团联合专场·民乐团参与记录",
+      "date": null,
+      "dateLabel": "2023年11月4日、5日晚",
+      "time": null,
+      "city": "武汉",
+      "venue": "华中农业大学大学生活动中心剧场",
+      "status": "completed",
+      "description": "学校团委于11月7日回顾大学生艺术团在11月4日、5日晚举行的专场表演，报道明确列出民乐团演奏的《望乡》《传奇》《囍》。这是一条覆盖两晚活动的参与记录；材料未区分民乐节目实际在哪一晚演出。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "望乡"
+        },
+        {
+          "title": "传奇"
+        },
+        {
+          "title": "囍"
+        }
+      ],
+      "programmeIsSinglePerformance": false,
+      "sourceLinks": [
+        {
+          "label": "学校团委｜艺术团专场表演，展现多元文化魅力",
+          "url": "https://tw.hzau.edu.cn/info/1081/15421.htm",
+          "publishedOn": "2023-11-07"
+        }
+      ],
+      "sourceNote": "举办事实见原报道首段；三首民乐节目见“民风悠扬，婉转动听”段。仅摘录报道明确归属民乐团的曲目，不表示完整节目单，也不将两晚活动拆成两场独立民乐音乐会。",
+      "mediaIds": []
     }
   ]
 }

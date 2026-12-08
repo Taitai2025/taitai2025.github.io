@@ -212,3 +212,106 @@ test('changing the orchestra clears the previous profile file and loads the new 
     assert.equal((await exported('profile')).orchestraSlug,'ustc-nmou');
   } finally {window.close();}
 });
+
+
+test('existing supplied records without public URLs load complete programmes and retain their source notes', async () => {
+  for (const slug of ['ucas-ethnic-orchestra','hzau-xinxian-orchestra']) {
+    for (const original of file(slug,'events').events.filter(event => !event.sourceLinks.length)) {
+      const {window,find,fields,form,change,submit,exported} = setup(slug);
+      const errors = [];
+      try {
+        window.addEventListener('error',event => {errors.push(event.message); event.preventDefault();});
+        await turn();
+        change(find('edit-existing'),original.id);
+        assert.deepEqual(errors,[],original.id);
+        assert.equal(find('workbench-programme-rows').children.length,original.programme.length);
+        assert.equal(fields.sourceLabel.required,false);
+        assert.equal(fields.sourceUrl.required,false);
+        assert.match(find('workbench-source-note').textContent,/已保留原记录出处/);
+        assert.ok(find('workbench-source-note').textContent.includes(original.sourceNote));
+        assert.equal(form.checkValidity(),true,original.id);
+        submit();
+        assert.equal(find('workbench-result').hidden,false,find('workbench-form-feedback').textContent);
+        const saved=(await exported('events')).events.find(event=>event.id===original.id);
+        assert.equal(saved.sourceNote,original.sourceNote);
+        assert.deepEqual(saved.sourceLinks,original.sourceLinks);
+        assert.deepEqual(saved.programme,original.programme);
+        assert.deepEqual(saved.mediaIds,original.mediaIds);
+        assert.equal(window.document.activeElement,find('workbench-result-title'));
+        assert.equal(find('workbench-submit').getAttribute('href'),'/scores/orchestras/submit/');
+      } finally {window.close();}
+    }
+  }
+});
+
+test('editing a multi-event festival preserves its reviewed exclusion from single-performance programmes', async () => {
+  const slug='ucas-ethnic-orchestra';
+  const id=slug+'-2024-music-festival';
+  const {window,find,fields,change,submit,exported} = setup(slug);
+  try {
+    await turn(); change(find('edit-existing'),id);
+    assert.equal(file(slug,'events').events.find(event=>event.id===id).programmeIsSinglePerformance,false);
+    fields.description.value+=' 补充公开演出说明。';
+    submit();
+    const saved=(await exported('events')).events.find(event=>event.id===id);
+    assert.equal(saved.programmeIsSinglePerformance,false);
+    assert.equal(saved.status==='completed' && saved.programme.length>0 && (saved.programmeIsSinglePerformance??true),false);
+  } finally {window.close();}
+});
+
+test('editing a sourced concert preserves the reviewed source note and explicit single-performance flag', async () => {
+  const slug='hzau-xinxian-orchestra';
+  const original=file(slug,'events').events.find(event=>event.sourceLinks.length && event.sourceNote && event.programmeIsSinglePerformance===true);
+  assert.ok(original);
+  const {window,find,fields,change,submit,exported} = setup(slug);
+  try {
+    await turn(); change(find('edit-existing'),original.id);
+    fields.description.value+=' 补充说明。';
+    submit();
+    const saved=(await exported('events')).events.find(event=>event.id===original.id);
+    assert.equal(saved.sourceNote,original.sourceNote);
+    assert.equal(saved.programmeIsSinglePerformance,true);
+    assert.deepEqual(saved.sourceLinks,original.sourceLinks);
+  } finally {window.close();}
+});
+
+test('retaining an old supplied source does not waive public announcements for new or rescheduled records', async () => {
+  const slug='ucas-ethnic-orchestra';
+  const original=file(slug,'events').events.find(event=>!event.sourceLinks.length);
+  const {window,find,fields,form,change,submit} = setup(slug);
+  try {
+    await turn(); change(find('edit-existing'),original.id);
+    assert.equal(fields.sourceUrl.required,false);
+    change(fields.status,'scheduled');
+    assert.equal(fields.sourceUrl.required,true);
+    assert.equal(form.checkValidity(),false);
+    submit();
+    assert.equal(find('workbench-result').hidden,true);
+    assert.match(find('workbench-form-feedback').textContent,/原始公告/);
+    change(find('edit-existing'),'');
+    assert.equal(fields.sourceUrl.required,true);
+    assert.equal(fields.sourceLabel.required,true);
+    assert.equal(find('workbench-source-note').hidden,true);
+  } finally {window.close();}
+});
+
+test('new public source details must be complete and retain the earlier supplied provenance', async () => {
+  const slug='ucas-ethnic-orchestra';
+  const original=file(slug,'events').events.find(event=>!event.sourceLinks.length);
+  const {window,find,fields,form,change,submit,exported} = setup(slug);
+  try {
+    await turn(); change(find('edit-existing'),original.id);
+    fields.sourceLabel.value='补充公开公告';
+    fields.sourceLabel.dispatchEvent(new window.Event('input',{bubbles:true}));
+    assert.equal(fields.sourceUrl.required,true);
+    assert.equal(form.checkValidity(),false);
+    submit(); assert.equal(find('workbench-result').hidden,true);
+    fields.sourceUrl.value='https://example.edu/orchestra/concert';
+    fields.sourceUrl.dispatchEvent(new window.Event('input',{bubbles:true}));
+    assert.equal(form.checkValidity(),true);
+    submit();
+    const saved=(await exported('events')).events.find(event=>event.id===original.id);
+    assert.equal(saved.sourceNote,original.sourceNote);
+    assert.deepEqual(saved.sourceLinks,[{label:'补充公开公告',url:'https://example.edu/orchestra/concert'}]);
+  } finally {window.close();}
+});
