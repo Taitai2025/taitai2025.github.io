@@ -224,17 +224,17 @@ def external_button(url, text, *, primary=False):
     return f'<a href="{e(url)}" class="{cls}" target="_blank" rel="noopener noreferrer">{e(text)} <span aria-hidden="true">↗</span><span class="sr-only">（在新窗口打开）</span></a>'
 
 
-def breadcrumbs(items):
-    links = '<li><a href="/scores/">国乐谱汇</a></li>'
-    for label, url in items:
+def breadcrumbs(brand, items):
+    links = ''
+    for label, url in [(brand, '/scores/'), *items]:
         links += '<li>' + (link(url, label) if url else f'<span aria-current="page">{e(label)}</span>') + '</li>'
     return f'<nav class="orchestra-breadcrumbs" aria-label="面包屑"><ol>{links}</ol></nav>'
 
 
-def breadcrumb_schema(base, items):
+def breadcrumb_schema(base, brand, items):
     return {'@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': n, 'name': name, 'item': base + route}
-        for n, (name, route) in enumerate([('国乐谱汇', '/scores/'), *items], 1)
+        for n, (name, route) in enumerate([(brand, '/scores/'), *items], 1)
     ]}
 
 
@@ -334,7 +334,7 @@ def contribution_card(slug, record, country_codes, number):
         <a href="{route}" class="orchestra-story-link">走进 {e(short_name)}<span aria-hidden="true">→</span></a></div></article>'''
 
 
-def directory_body(entries, additions=None, *, pilot=False):
+def directory_body(brand, entries, additions=None, *, pilot=False):
     additions = additions or {}
     total = len(entries) + len(additions)
     enrollment=f'试运行 · 当前收录 {total} 支乐团' if pilot else f'面向全球高校持续征集 · 当前收录 {total} 支乐团'
@@ -361,7 +361,7 @@ def directory_body(entries, additions=None, *, pilot=False):
     photo_selections = ensemble_photographs(entries, additions, 'cover')
     return f'''<div class="orchestra-showcase">
     <section class="orchestra-directory-hero"><div class="shell orchestra-directory-intro"><div>
-    {breadcrumbs([('高校乐团风采', '')])}<p class="eyebrow">UNIVERSITY CHINESE ORCHESTRAS</p><h1>高校乐团风采</h1><p class="orchestra-hero-line">在世界的校园里，<br>听见中国乐器。</p><p class="orchestra-lede">走进一支乐团，听它的舞台，也看它的日常。这里收集高校民族乐团的故事、实景照片与音乐会回看，让校园里的热爱彼此相见。</p>
+    {breadcrumbs(brand, [('高校乐团风采', '')])}<p class="eyebrow">UNIVERSITY CHINESE ORCHESTRAS</p><h1>高校乐团风采</h1><p class="orchestra-hero-line">在世界的校园里，<br>听见中国乐器。</p><p class="orchestra-lede">走进一支乐团，听它的舞台，也看它的日常。这里收集高校民族乐团的故事、实景照片与音乐会回看，让校园里的热爱彼此相见。</p>
     <div class="actions"><a href="#orchestra-list" class="button primary">浏览乐团档案 <span aria-hidden="true">↓</span></a><a href="#contribute" class="orchestra-inline-link">参与本团共建</a></div><p class="orchestra-collection-note">{enrollment}</p></div>
     {photo_story_html(photo_selections, identifier='directory-photographs', label='高校乐团舞台精选', extra_class='orchestra-directory-photo')}</div></section>
     <section class="shell orchestra-section" id="orchestra-list" aria-labelledby="orchestra-list-title" data-showcase-filter data-query-key="q" data-facet-key="country" data-unit="支乐团">
@@ -473,7 +473,7 @@ def source_section_html(item):
     return f'''<section class="orchestra-source-section" id="sources" aria-labelledby="sources-title"><div class="shell orchestra-source-grid"><div><p class="eyebrow">把热爱继续下去</p><h2 id="sources-title">{e(sources.get('headline', '传承经典，创新未来。'))}</h2><p>{e(sources['outlook'])}</p><div class="actions">{actions}</div>{references_html}</div><aside class="orchestra-source-note"><h3>关于这份乐团档案</h3><p>{e(sources['note'])}</p><dl>{details_html}</dl><p>发现内容或图注需要更新？{link(CONTACT, '提交更正资料', 'orchestra-inline-link')}。</p></aside></div></section>'''
 
 
-def detail_body(item):
+def detail_body(brand, item):
     source = item['sources']
     archive = item.get('_archive')
     display_name = e(item['name'])
@@ -511,7 +511,7 @@ def detail_body(item):
     archive_intro = (orchestra_archive.history_html(archive) + orchestra_archive.activities_html(archive) + orchestra_archive.programmes_html(archive) + '\n    ') if archive else ''
     archive_sources = (orchestra_archive.sources_html(archive) + '\n    ') if archive else ''
     return f'''<div class="orchestra-showcase">
-    <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs([('高校乐团风采', DIRECTORY), (item['shortName'], '')])}
+    <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs(brand, [('高校乐团风采', DIRECTORY), (item['shortName'], '')])}
     <div class="orchestra-detail-title"><div><p class="eyebrow">{e(item['country'])} · {e(item['province'])} · {e(item['city'])}</p><h1>{display_name}</h1>{english}</div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(item['shortName'])}"><span>{e(item['shortName'])}</span><p>{e(monogram_note)}</p></div></div>
     <p class="orchestra-detail-lede">{e(item.get('heroLine', '从一次合奏，到一段共同的大学时光。'))}</p><div class="actions"><a class="button orchestra-hero-button" href="#performances">听一场音乐会 <span aria-hidden="true">↓</span></a>{official_button}</div>
     {photo_story_html([(item, photo) for photo in hero_photos(item)], identifier=item['slug'] + '-hero-photographs', label=item['shortName'] + ' 舞台与日常精选', extra_class='orchestra-hero-photo')}</div></section>
@@ -560,7 +560,7 @@ def emit_contribution_detail(api, slug, record):
     monogram_class = ' orchestra-monogram-long' if len(short_name) > 4 else ''
     crumbs = [('高校乐团风采', DIRECTORY), (short_name, '')]
     body = f"""<div class="orchestra-showcase">
-    <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs(crumbs)}
+    <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs(api.TITLE, crumbs)}
     <div class="orchestra-detail-title"><div><p class="eyebrow">{e(profile['country'])} · {e(profile['city'])}</p><h1>{display_name}</h1></div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(short_name)}"><span>{e(short_name)}</span><p>{e(university)}</p></div></div>
     <p class="orchestra-detail-lede">{e(profile['summary'])}</p><div class="actions"><a class="button orchestra-hero-button" href="{primary}">查看{e(label)} <span aria-hidden="true">↓</span></a>{link('#sources', '了解资料出处', 'button')}</div>
     {photo_story}</div></section>
@@ -568,7 +568,7 @@ def emit_contribution_detail(api, slug, record):
     {orchestra_contributions.detail_section(record, include_summary=False, standalone=True, gallery=gallery)}</div>"""
     canonical = api.BASE + route
     group_id = canonical + '#orchestra'
-    page = {'@type': 'WebPage', 'url': canonical, 'name': name, 'description': profile['summary'],
+    page = {'@type': 'WebPage', 'url': canonical, 'name': name + '｜' + api.TITLE, 'description': profile['summary'],
             'inLanguage': 'zh-CN', 'mainEntity': {'@id': group_id}}
     group = {'@type': 'MusicGroup', '@id': group_id, 'url': canonical, 'name': name,
              'description': profile['summary'], 'genre': '中国民族音乐',
@@ -583,7 +583,7 @@ def emit_contribution_detail(api, slug, record):
             '@type': 'ImageObject', 'contentUrl': image_url, 'caption': hero_photo['caption'],
         }
     schema = {'@context': 'https://schema.org',
-              '@graph': [page, group, breadcrumb_schema(api.BASE, [('高校乐团风采', DIRECTORY), (name, route)])]}
+              '@graph': [page, group, breadcrumb_schema(api.BASE, api.TITLE, [('高校乐团风采', DIRECTORY), (name, route)])]}
     emit(api, route, name, profile['summary'], body, schema, hero_photo)
 
 
@@ -609,10 +609,10 @@ def build_showcase(api, contributions=None):
         '@context': 'https://schema.org',
         '@graph': [
             {'@type': 'CollectionPage', '@id': base + DIRECTORY, 'url': base + DIRECTORY, 'name': '高校乐团风采｜国乐同台', 'description': directory_description, 'inLanguage': 'zh-CN', 'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(listed_groups), 'itemListElement': [{'@type': 'ListItem', 'position': n, 'url': base + DIRECTORY + slug + '/', 'name': name} for n,(slug,name) in enumerate(listed_groups.items(),1)]}},
-            breadcrumb_schema(base, [('高校乐团风采', DIRECTORY)]),
+            breadcrumb_schema(base, api.TITLE, [('高校乐团风采', DIRECTORY)]),
         ],
     }
-    emit(api, DIRECTORY, '高校乐团风采 · 校园里的中国声音', directory_description, directory_body(entries,additions,pilot=pilot), directory_schema, entries[0]['cover'])
+    emit(api, DIRECTORY, '高校乐团风采 · 校园里的中国声音', directory_description, directory_body(api.TITLE, entries, additions, pilot=pilot), directory_schema, entries[0]['cover'])
     for item in entries:
         route = DIRECTORY + item['slug'] + '/'
         group_id = base + route + '#orchestra'
@@ -630,9 +630,9 @@ def build_showcase(api, contributions=None):
         schema = {
             '@context': 'https://schema.org',
             '@graph': [
-                {'@type': 'WebPage', '@id': base + route, 'url': base + route, 'name': item['name'] + ' ' + item['shortName'] + '｜国乐谱汇', 'description': item['summary'], 'inLanguage': 'zh-CN', 'about': {'@id': group_id}, 'primaryImageOfPage': {'@type': 'ImageObject', 'contentUrl': base + item['hero']['src'], 'caption': item['hero']['caption']}, 'citation': citations},
+                {'@type': 'WebPage', '@id': base + route, 'url': base + route, 'name': item['name'] + ' ' + item['shortName'] + '｜' + api.TITLE, 'description': item['summary'], 'inLanguage': 'zh-CN', 'about': {'@id': group_id}, 'primaryImageOfPage': {'@type': 'ImageObject', 'contentUrl': base + item['hero']['src'], 'caption': item['hero']['caption']}, 'citation': citations},
                 group,
-                breadcrumb_schema(base, [('高校乐团风采', DIRECTORY), (item['name'], route)]),
+                breadcrumb_schema(base, api.TITLE, [('高校乐团风采', DIRECTORY), (item['name'], route)]),
             ],
         }
         founding = f'{item["foundedLabel"]}成立，' if item.get('founded') else ''
@@ -640,7 +640,7 @@ def build_showcase(api, contributions=None):
         if item.get('_archive'):
             archive = item['_archive']
             description = f'认识{item["name"]}：从2002年起的乐团故事，{len(archive["events"])}项有来源的活动、{len(archive["photos"])}幅照片与海报，以及音乐会曲目和视频回看。'
-        emit(api, route, item['name'] + ' ' + item['shortName'] + ' · 乐团故事与音乐会回看', description, detail_body(item), schema, item['hero'])
+        emit(api, route, item['name'] + ' ' + item['shortName'] + ' · 乐团故事与音乐会回看', description, detail_body(api.TITLE, item), schema, item['hero'])
         if item.get('_archive'):
             archive_routes.extend(orchestra_archive.build_event_pages(api, item, item['_archive'], emit))
     for slug, record in additions.items():

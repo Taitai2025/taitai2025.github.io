@@ -19,6 +19,11 @@ if (filters) {
     ['不带主旋律提示', 'without'], ['不带主旋律', 'without'],
     ['无主旋律提示', 'without'], ['无主旋律', 'without'],
   ]);
+  const fileModifiers = new RegExp(
+    `(${[...melodyTerms.keys(), '首调', '固定调', '五线谱']
+      .sort((left, right) => right.length - left.length).join('|')})`,
+    'g',
+  );
   const formatAliases = new Map([
     ['带主旋律提示', '带主旋律'], ['不带主旋律提示', '不带主旋律'],
     ['无主旋律提示', '不带主旋律'], ['无主旋律', '不带主旋律'],
@@ -41,6 +46,7 @@ if (filters) {
     })),
     fileCount: node.querySelector('[data-voice-count]'),
   }));
+  const fileMode = Boolean(entries[0]?.fileCount);
   const formats = [...new Set([
     ...formatAliases.keys(), ...entries.flatMap((entry) => [...entry.formats]),
   ])].sort((left, right) => right.length - left.length);
@@ -76,8 +82,8 @@ if (filters) {
   };
   const refresh = (remember = false) => {
     const query = search.value.trim();
-    const fileMode = Boolean(entries[0]?.fileCount);
-    const words = (fileMode ? canonicalVoice(query) : normalize(query)).split(/\s+/).filter(Boolean);
+    const normalized = fileMode ? canonicalVoice(query).replace(fileModifiers, ' $1 ') : normalize(query);
+    const words = normalized.split(/\s+/).filter(Boolean);
     const terms = fileMode ? words : words.flatMap(splitFormat);
     const single = [];
     let count = 0;
@@ -87,14 +93,18 @@ if (filters) {
       const filterMismatch = selectors.some((selector) => selector.value
         && !(node.getAttribute(`data-${selector.name}`) || '').split('|').includes(selector.value));
       if (fileCount) {
-        let fileMatches = 0;
-        for (const file of files) {
-          file.node.hidden = !terms.every(word => fileWord(word, entry, file));
-          if (!file.node.hidden) fileMatches += 1;
-        }
-        fileCount.textContent = fileMatches;
-        node.hidden = Boolean(filterMismatch || fileMatches === 0);
-        if (!node.hidden) {
+        const matching = filterMismatch ? [] : files.filter(file => terms.every(word => fileWord(word, entry, file)));
+        const fileMatches = matching.length;
+        const hideVoice = fileMatches === 0;
+        if (node.hidden !== hideVoice) node.hidden = hideVoice;
+        const countLabel = String(fileMatches);
+        if (fileCount.textContent !== countLabel) fileCount.textContent = countLabel;
+        if (fileMatches) {
+          const visible = new Set(matching);
+          for (const file of files) {
+            const hideFile = !visible.has(file);
+            if (file.node.hidden !== hideFile) file.node.hidden = hideFile;
+          }
           visibleFiles += fileMatches;
           single.push(node);
         }

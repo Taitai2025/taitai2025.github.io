@@ -282,6 +282,84 @@ await check('the keyboard skip link rises above the header on the main score rou
   }
 });
 
+// The field limits must fit in a backup even after JSON escaping.
+const large = (character, worstIds = false) => ({
+  schemaVersion: 1, title: character.repeat(80), date: '2027-01-01', notes: character.repeat(2000),
+  items: catalogue.records.slice(0, 60).map((r,i) => ({
+    id: worstIds ? 'work:' + String(i).padStart(2,'0') + 'x'.repeat(116) : r.id,
+    minutes: '299.9', note: character.repeat(2000),
+  })),
+});
+async function roundtrip(initial) {
+  const source = await surface({initial});
+  const destination = await surface({initial: sample(1)});
+  try {
+    assert.equal(source.all('.plan-item').length, 60);
+    source.q('#export-plan').click();
+    const blob = source.downloads.at(-1).blob;
+    const text = await blob.text();
+    assert.ok(blob.size > 256 * 1024, 'fixture must exceed former import limit');
+    assert.ok(blob.size <= 1024 * 1024, 'supported export must fit new bound');
+    assert.deepEqual(JSON.parse(text), initial);
+    await destination.importFile(text);
+    assert.ok(destination.q('.import-preview[open]'), destination.q('#guoyue-notification')?.textContent);
+    destination.all('.import-preview button').find(b=>b.textContent === '替换当前清单').click();
+    assert.deepEqual(destination.saved(), initial);
+    assert.equal(destination.all('.plan-item').length, 60);
+  } finally { source.close(); destination.close(); }
+}
+await check('60 actual catalogue records with maximum Chinese notes export and restore exactly', async () => {
+  await roundtrip(large('排'));
+});
+await check('maximum JSON-escaped text plus maximum valid unavailable IDs fits and restores', async () => {
+  await roundtrip(large('\u0001', true));
+});
+await check('over-limit import is rejected before reading and cannot overwrite local state', async () => {
+  const s = await surface({initial: sample(2)});
+  try {
+    let read = false;
+    const input = s.q('#plan-file');
+    Object.defineProperty(input, 'files', {configurable:true,value:[{size:1024*1024+1,text:async()=>{read=true;return JSON.stringify(sample(1));}}]});
+    input.dispatchEvent(new s.w.Event('change',{bubbles:true}));
+    await tick();
+    assert.equal(read,false);
+    assert.match(s.q('#guoyue-notification').textContent,/1 MB/);
+    assert.equal(s.q('.import-preview'),null);
+    assert.deepEqual(s.saved(),sample(2));
+  } finally {s.close();}
+});
+await check('exact limit is permitted while content validation and cancellation stay unchanged', async () => {
+  const s = await surface({initial:sample(2)});
+  try {
+    const text=JSON.stringify(sample(1));
+    await s.importFile(text+' '.repeat(1024*1024-Buffer.byteLength(text)));
+    assert.ok(s.q('.import-preview[open]'));
+    s.all('.import-preview button').find(b=>b.textContent==='取消').click();
+    assert.deepEqual(s.saved(),sample(2));
+    await s.importFile({schemaVersion:1,items:Array.from({length:61},(_,i)=>({id:'work:valid-'+i}))});
+    assert.equal(s.q('.import-preview'),null);
+    assert.match(s.q('#guoyue-notification').textContent,/60/);
+    assert.deepEqual(s.saved(),sample(2));
+    await s.importFile({schemaVersion:99,items:[]});
+    assert.equal(s.q('.import-preview'),null);
+    assert.deepEqual(s.saved(),sample(2));
+  }finally{s.close();}
+});
+await check('planner exports are labelled as backups/tables, not arrangement project imports',async()=>{
+  const {readProject}=await import('../scores/tools/arrange/project.mjs');
+  const s=await surface({initial:sample(1)});
+  try {
+    assert.match(s.q('#export-plan').textContent,/备份清单 JSON/);
+    assert.match(s.q('#export-plan-csv').textContent,/曲目表 CSV/);
+    assert.match(s.q('#plan-file').accept,/json/);
+    assert.doesNotMatch(s.q('#plan-file').accept,/csv/);
+    s.q('#export-plan').click();
+    const backup=await s.downloads.at(-1).blob.text();
+    assert.throws(()=>readProject(backup),/请选择整曲工作台导出的/);
+    assert.deepEqual(Object.keys(JSON.parse(backup)),['schemaVersion','title','date','notes','items']);
+  }finally{s.close();}
+});
+
 for (const result of results) console.log(`${result.passed ? 'PASS' : 'FAIL'} ${result.name}${result.error ? `\n  ${result.error}` : ''}`);
 const failed = results.filter(result => !result.passed);
 console.log(`${results.length - failed.length}/${results.length} experience checks passed.`);

@@ -175,4 +175,6 @@ def build(api, contributions=None):
 </div>'''
     api.output(ROUTE, '演出曲目', '查询高校乐团多曲目的演出、节目单和节目出处。',
                body, active=ROUTE, script=asset(api.REPO, 'repertoire.js'),
-               styles=(asset(api.REPO, 'repertoire.css'),))
+               styles=(asset(api.REPO, 'repertoire.css'),),
+               social_image=('/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp',
+                             '中国科学技术大学学生民族乐团在合肥大剧院演出', 1800, 1201))

@@ -23,6 +23,9 @@ test('programme archive and source links remain readable without JavaScript', ()
     assert.equal(npu.querySelectorAll('[data-repertoire-song]').length, 4);
     assert.ok(npu.querySelector('a[href="https://ysjyzx.nwpu.edu.cn/info/1064/7012.htm"]'));
     assert.equal(doc.querySelector('link[rel=canonical]').href, origin + route);
+    assert.equal(doc.querySelector('meta[property="og:image"]').content, origin + '/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp');
+    assert.ok(doc.querySelector('meta[property="og:image:alt"]').content.includes('学生民族乐团'));
+    assert.equal(doc.querySelector('meta[name="twitter:card"]').content, 'summary_large_image');
   } finally { window.close(); }
 });
 

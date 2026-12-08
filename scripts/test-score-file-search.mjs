@@ -68,3 +68,23 @@ test('established instrument aliases find the original voice PDFs', () => {
     page.close();
   }
 });
+
+
+test('joined voice and version queries match the correct files and clearing restores every section', () => {
+  const html = readFileSync(new URL('../scores/work/hongloumeng-zuqu/index.html', import.meta.url), 'utf8');
+  const page = fixture(html);
+  try {
+    const all = page.files('');
+    const lead = page.files('中音笙 首调 带主旋律');
+    const plain = page.files('中音笙 首调 不带主旋律');
+    assert.ok(lead.length && plain.length);
+    assert.ok(lead.every(name => !plain.includes(name)));
+    assert.deepEqual(page.files('中音笙首调带主旋律'), lead);
+    assert.deepEqual(page.files('中音笙首调不带主旋律'), plain);
+    assert.deepEqual(page.files('不存在的分谱测试'), []);
+    assert.deepEqual(page.files('中音笙首调无主旋律'), plain);
+    assert.deepEqual(page.files(''), all);
+  } finally {
+    page.close();
+  }
+});

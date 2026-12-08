@@ -3,6 +3,8 @@
   'use strict';
   const KEY = 'guoyue.programme.v1';
   const MAX_ITEMS = 60;
+  // 60 x 2000-character notes can exceed 256 KiB; JSON escaping needs up to 6 bytes per code unit.
+  const MAX_IMPORT_BYTES = 1024 * 1024;
   let records = [], byId = new Map(), byPath = new Map(), selected = new Set();
   let toastTimer, plan, storageError = false;
   const $ = id => document.getElementById(id);
@@ -256,7 +258,7 @@
     $('import-plan').addEventListener('click', () => $('plan-file').click());
     $('plan-file').addEventListener('change', async () => {
       const file = $('plan-file').files?.[0]; $('plan-file').value = ''; if (!file) return;
-      try { if (file.size > 256 * 1024) throw new Error('文件超过 256 KB，不像普通选曲单。'); const parsed = normalize(JSON.parse(await file.text()), true); showImportPreview(parsed.value, parsed.skipped); }
+      try { if (file.size > MAX_IMPORT_BYTES) throw new Error('文件超过 1 MB，请选择本站导出的选曲单。'); const parsed = normalize(JSON.parse(await file.text()), true); showImportPreview(parsed.value, parsed.skipped); }
       catch (error) { notify(error instanceof SyntaxError ? '文件不是有效的 JSON。当前清单保持不变。' : error.message); }
     });
     renderPlan();
