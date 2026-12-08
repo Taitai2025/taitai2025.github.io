@@ -4,6 +4,28 @@ CALSCALE:GREGORIAN
 PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
 X-WR-CALNAME:中国科学院大学民族管弦乐团
 BEGIN:VEVENT
+UID:ucas-ethnic-orchestra-2010-iwsmt-concert@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20101020
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:中国科学院研究生院民族管弦乐队民族音乐演奏会
+LOCATION:北京 · 翠明庄宾馆会议厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：苏堤漫步、彩云追月、红楼梦组曲、火把节之夜
+ 、彝族舞曲、喜洋洋、友谊地久天长\n乐团：中国科学院
+ 大学民族管弦乐团\n公开来源：https://youth.ucas.edu.cn/index.p
+ hp/zh-cn/stsk/stkx/1643-\n演出日期、场地及曲目据校团委回顾
+ 。高能所报道另确认研讨会于2010年10月18日至22日在北京
+ 举行。曲目按报道叙述整理，含返场；报道有未逐一列
+ 出的器乐组合节目，故不标为完整节目单。不将本场计
+ 入“仲夏清韵”的届数。\n乐团档案：https://taitai2025.githu
+ b.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orchestra-2010-i
+ wsmt-concert
+URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
+ cas-ethnic-orchestra-2010-iwsmt-concert
+END:VEVENT
+BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2015-zhongxia-time-travel@taitai2025.github.io
 DTSTAMP:20261208T000000Z
 DTSTART:20150627T110000Z
@@ -14,10 +36,12 @@ LOCATION:北京 · 中国科学院大学礼堂（校区未注明）
 DESCRIPTION:演出信息以原公告为准。\n节目：大王、红颜劫
  、大浪淘沙、瑶族舞曲、二泉映月、夕阳箫鼓、卷珠帘
  、烟花易冷、扬鞭催马运粮忙、葡萄熟了、山歌、临安
- 遗恨\n乐团：中国科学院大学民族管弦乐团\n公开来源：h
- ttps://news.ucas.edu.cn/xydt/53ad863df60044c6a147ecce6bbd4d0f.htm\n乐团
- 档案：https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orches
- tra/#ucas-ethnic-orchestra-2015-zhongxia-time-travel
+ 遗恨、女儿情、欢乐颂、小小竹排、雨碎江南\n乐团：中
+ 国科学院大学民族管弦乐团\n公开来源：https://news.ucas.edu
+ .cn/xydt/53ad863df60044c6a147ecce6bbd4d0f.htm\n节选同时参考学校报
+ 道的正文及图注，包含兴趣班节目。\n乐团档案：https://t
+ aitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-o
+ rchestra-2015-zhongxia-time-travel
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2015-zhongxia-time-travel
 END:VEVENT
@@ -86,11 +110,13 @@ SUMMARY:仲夏清韵·弦柱华年
 LOCATION:北京 · 雁栖湖校区礼堂
 DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
  节目：Viva la Vida、北京喜讯到边寨、穿越时空的思念、
- 幽灵公主、末代皇帝、辛德勒的名单、茉莉花、龙猫\n乐
- 团：中国科学院大学民族管弦乐团\n公开来源：https://news
- .ucas.ac.cn/xydt/776f065817634bd5af20121e77db948c.htm\n乐团档案：http
- s://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-eth
- nic-orchestra-2018-zhongxia-xianzhu
+ 幽灵公主、末代皇帝、辛德勒的名单、茉莉花、龙猫、
+ 冰与火之歌、森林狂想曲、北京一夜、大鱼\n乐团：中国
+ 科学院大学民族管弦乐团\n公开来源：https://news.ucas.ac.cn/
+ xydt/776f065817634bd5af20121e77db948c.htm\n节选包含报道明确提到
+ 的演出与中场节目，按资料整理。\n乐团档案：https://tait
+ ai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#ucas-ethnic-orch
+ estra-2018-zhongxia-xianzhu
 URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2018-zhongxia-xianzhu
 END:VEVENT
