@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-a41daefdfabcac-202612171930@taitai2025.github.io
+DTSTAMP:20261208T133306Z
+DTSTART:20261217T113000Z
+SUMMARY:大型民族交响《万里长征》戏曲专场音乐会
+LOCATION:长沙 · 长沙音乐厅·湘江大厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n长沙音乐厅
+  · 官方演出海报：https://cdn.polyt.cn/jpg/2026-12-03/dfd9001ff604d
+ fda57272b5f9228df6a.jpg
+URL:https://cdn.polyt.cn/jpg/2026-12-03/dfd9001ff604dfda57272b5f9228df6a.jp
+ g
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-db07c56004a86c-202612271500@taitai2025.github.io
+DTSTAMP:20261208T133306Z
+DTSTART:20261227T070000Z
+SUMMARY:音乐下午茶第八季·民乐新场景《声旅》——如果
+ 音乐会说话
+LOCATION:长沙 · 长沙音乐厅·麓山中厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n长沙音乐厅
+  · 官方演出海报：https://cdn.polyt.cn/png/2026-11-18/70288aa067dc8
+ 91bf71691522603b43d.png
+URL:https://cdn.polyt.cn/png/2026-11-18/70288aa067dc891bf71691522603b43d.pn
+ g
+END:VEVENT
+END:VCALENDAR

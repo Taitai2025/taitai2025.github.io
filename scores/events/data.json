@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-08T21:08:30+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T21:36:30+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -368,6 +368,31 @@
       "reviewState": "source-verified"
     },
     {
+      "sourceName": "重庆市文化和旅游发展委员会 · 12月演出表",
+      "sourceUrl": "https://whlyw.cq.gov.cn/zjwl/yzq_486357/zyycyg/202612/t20261204_16531538.html",
+      "title": "《童年·记忆》动漫视听音乐会",
+      "sourceTitle": "《童年·记忆》动漫视听音乐会",
+      "performer": "",
+      "venue": "重庆国泰艺术中心·大剧场",
+      "city": "重庆",
+      "starts": [
+        "2026-12-12T19:30+08:00"
+      ],
+      "kind": "国乐舞台与跨界",
+      "summary": "以国乐演绎动画经典、唤起童年记忆的专题音乐会。",
+      "evidence": "重庆市文化旅游委 2026-12-04 发布的 12月演出表逐行列出标题、12月12日19:30、重庆国泰艺术中心大剧场；简介明确为国乐演绎。",
+      "firstVerifiedAt": "2026-12-08T21:33:06+08:00",
+      "verifiedAt": "2026-12-08T21:33:06+08:00",
+      "lastAttemptAt": "2026-12-08T21:33:06+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "eccc4796b42186c8e6e95bbc6b4de9e63f266a922e551016ca63dbc75ea7d28c",
+      "reviewState": "source-verified",
+      "programmeHighlights": [],
+      "sourceEntry": "2026-12-12-tongnian-jiyi",
+      "id": "event-4f8003432d1ea7",
+      "sourceId": "cq-culture-december-2026"
+    },
+    {
       "id": "event-dcfc23a75ecc34",
       "sourceId": "ncpa-beijing-arts-weekend-2026-27",
       "sourceName": "国家大剧院 · 北京艺术中心河畔时光",
@@ -465,6 +490,30 @@
       "verificationMethod": "official-page-manual",
       "reviewState": "source-verified",
       "sourceEntry": "22047"
+    },
+    {
+      "sourceName": "长沙音乐厅 · 官方演出海报",
+      "sourceUrl": "https://cdn.polyt.cn/jpg/2026-12-03/dfd9001ff604dfda57272b5f9228df6a.jpg",
+      "title": "大型民族交响《万里长征》戏曲专场音乐会",
+      "sourceTitle": "大型民族交响《万里长征》戏曲专场音乐会",
+      "performer": "湖南省湘剧院湖湘民族乐团",
+      "venue": "长沙音乐厅·湘江大厅",
+      "city": "长沙",
+      "starts": [
+        "2026-12-17T19:30+08:00"
+      ],
+      "kind": "国乐舞台与跨界",
+      "summary": "湖南省文化和旅游厅主办、湖南省湘剧院承办的民族交响与戏曲专场，纪念中国工农红军长征胜利九十周年。",
+      "evidence": "长沙音乐厅官网演出卡与所链接官方海报相互对应；海报明确写有 2026 12/17 19:30、长沙音乐厅湘江大厅及演出单位。",
+      "firstVerifiedAt": "2026-12-08T21:33:06+08:00",
+      "verifiedAt": "2026-12-08T21:33:06+08:00",
+      "lastAttemptAt": "2026-12-08T21:33:06+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "78db8e3d9af9804a4a6e1318027da22244857e0ccb23cd4a3f992b39596b5d33",
+      "reviewState": "source-verified",
+      "programmeHighlights": [],
+      "id": "event-a41daefdfabcac",
+      "sourceId": "csyyt-wanli-changzheng-2026"
     },
     {
       "id": "event-afcacc3c26e5f0",
@@ -620,6 +669,31 @@
         "二泉映月",
         "丝竹交响"
       ]
+    },
+    {
+      "sourceName": "重庆市文化和旅游发展委员会 · 12月演出表",
+      "sourceUrl": "https://whlyw.cq.gov.cn/zjwl/yzq_486357/zyycyg/202612/t20261204_16531538.html",
+      "title": "微音雅集·继绝传薪——王熹古琴音乐会",
+      "sourceTitle": "微音雅集-继绝传薪 王熹古琴音乐会",
+      "performer": "王熹",
+      "venue": "重庆国泰艺术中心·云瑚音乐厅",
+      "city": "重庆",
+      "starts": [
+        "2026-12-19T19:30+08:00"
+      ],
+      "kind": "民族器乐专场",
+      "summary": "微音琴社组织的古琴人文艺术专场。",
+      "evidence": "重庆市文化旅游委 2026-12-04 发布的 12月演出表列出“微音雅集-继绝传薪 王熹古琴音乐会”、12月19日19:30、重庆国泰艺术中心云瑚音乐厅。",
+      "firstVerifiedAt": "2026-12-08T21:33:06+08:00",
+      "verifiedAt": "2026-12-08T21:33:06+08:00",
+      "lastAttemptAt": "2026-12-08T21:33:06+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "eccc4796b42186c8e6e95bbc6b4de9e63f266a922e551016ca63dbc75ea7d28c",
+      "reviewState": "source-verified",
+      "programmeHighlights": [],
+      "sourceEntry": "2026-12-19-wang-xi",
+      "id": "event-11d14884adb9e4",
+      "sourceId": "cq-culture-december-2026"
     },
     {
       "id": "event-ae6db32a4a15e1",
@@ -844,6 +918,30 @@
         "洄澜音诗",
         "夜炫"
       ]
+    },
+    {
+      "sourceName": "长沙音乐厅 · 官方演出海报",
+      "sourceUrl": "https://cdn.polyt.cn/png/2026-11-18/70288aa067dc891bf71691522603b43d.png",
+      "title": "音乐下午茶第八季·民乐新场景《声旅》——如果音乐会说话",
+      "sourceTitle": "音乐下午茶第八季·民乐新场景《声旅》——如果音乐会说话",
+      "performer": "湖南民族乐团",
+      "venue": "长沙音乐厅·麓山中厅",
+      "city": "长沙",
+      "starts": [
+        "2026-12-27T15:00+08:00"
+      ],
+      "kind": "民族室内乐",
+      "summary": "湖南民族乐团音乐下午茶系列民乐专场。官网列为音乐会，官方海报注明音乐总监王甫建、策划曹鹏。",
+      "evidence": "长沙音乐厅官网对应演出卡列出 2026.12.27；官网所链接官方海报明确写有 2026年12月27日15:00、长沙音乐厅·麓山中厅。",
+      "firstVerifiedAt": "2026-12-08T21:33:06+08:00",
+      "verifiedAt": "2026-12-08T21:33:06+08:00",
+      "lastAttemptAt": "2026-12-08T21:33:06+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "0333b084521a586f35fb36af914f2bd31c799d3c95f8a6dd4c46ef10bc2d4005",
+      "reviewState": "source-verified",
+      "programmeHighlights": [],
+      "id": "event-db07c56004a86c",
+      "sourceId": "csyyt-shenglv-december-2026"
     },
     {
       "sourceId": "shanghai-new-year-2027",
@@ -1944,6 +2042,30 @@
       "checkedAt": "2026-12-08T21:02:24+08:00",
       "state": "manual-only",
       "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "csyyt-wanli-changzheng-2026",
+      "checkedAt": "2026-12-08T21:36:30+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "csyyt-shenglv-december-2026",
+      "checkedAt": "2026-12-08T21:36:30+08:00",
+      "state": "manual-only",
+      "eventsVerified": 1,
+      "pastArchived": 0,
+      "errors": []
+    },
+    {
+      "id": "cq-culture-december-2026",
+      "checkedAt": "2026-12-08T21:36:30+08:00",
+      "state": "manual-only",
+      "eventsVerified": 2,
       "pastArchived": 0,
       "errors": []
     }

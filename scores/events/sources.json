@@ -441,6 +441,29 @@
       "name": "湖北旅游 · 公开演出公告",
       "url": "https://weibo.com/ttarticle/p/show?id=2309405373453313638685",
       "mode": "manual"
+    },
+    {
+      "id": "csyyt-wanli-changzheng-2026",
+      "name": "长沙音乐厅 · 官方演出海报",
+      "url": "https://cdn.polyt.cn/jpg/2026-12-03/dfd9001ff604dfda57272b5f9228df6a.jpg",
+      "mode": "manual"
+    },
+    {
+      "id": "csyyt-shenglv-december-2026",
+      "name": "长沙音乐厅 · 官方演出海报",
+      "url": "https://cdn.polyt.cn/png/2026-11-18/70288aa067dc891bf71691522603b43d.png",
+      "mode": "manual"
+    },
+    {
+      "id": "cq-culture-december-2026",
+      "name": "重庆市文化和旅游发展委员会 · 12月演出表",
+      "url": "https://whlyw.cq.gov.cn/zjwl/yzq_486357/zyycyg/202612/t20261204_16531538.html",
+      "mode": "manual",
+      "entries": [
+        "2026-12-12-tongnian-jiyi",
+        "2026-12-19-wang-xi"
+      ],
+      "entryEvidence": "official-page-manual"
     }
   ]
 }
