@@ -134,7 +134,7 @@ def validate_one(tree,slug,paths):
     require({'profile.json','events.json','media.json'}<=set(names),'每团需有profile.json、events.json、media.json')
     profile=tree.json(base+'profile.json',LIMITS['profile.json']);events=tree.json(base+'events.json',LIMITS['events.json']);media=tree.json(base+'media.json',LIMITS['media.json'])
     profile_required=('schemaVersion','orchestraSlug','state','name','university','country','city','summary','intro','sections','sourceLinks','officialLinks','credit','updatedOn')
-    fields(profile,(*profile_required,'coverMediaId','publicationBasis','aliases'),profile_required,'简介')
+    fields(profile,(*profile_required,'coverMediaId','publicationBasis','aliases','honors','videoLinks'),profile_required,'简介')
     fields(events,('schemaVersion','orchestraSlug','events'),('schemaVersion','orchestraSlug','events'),'活动')
     fields(media,('schemaVersion','orchestraSlug','media'),('schemaVersion','orchestraSlug','media'),'媒体')
     for obj in (profile,events,media):require(type(obj['schemaVersion']) is int and obj['schemaVersion']==1 and obj['orchestraSlug']==slug,'文件slug必须与本团目录完全一致')
@@ -152,6 +152,17 @@ def validate_one(tree,slug,paths):
     for value in profile['sections']:text(value,'声部',80)
     links(profile['sourceLinks'],'资料来源');links(profile['officialLinks'],'公开官方入口')
     require(profile['sourceLinks'],'简介至少提供一项公开来源')
+    links(profile.get('videoLinks', []),'视频与排练记录')
+    honors = profile.get('honors', [])
+    require(isinstance(honors, list) and len(honors) <= 12, '最多登记12项荣誉')
+    for honor in honors:
+        keys = ('dateLabel', 'title', 'description', 'sourceLinks')
+        fields(honor, keys, keys, '荣誉记录')
+        text(honor['dateLabel'], '荣誉日期', 100)
+        text(honor['title'], '荣誉名称', 240)
+        text(honor['description'], '荣誉内容', 2400)
+        links(honor['sourceLinks'], '荣誉来源')
+        require(honor['sourceLinks'], '每项荣誉需有公开来源')
     require(isinstance(events['events'],list) and len(events['events'])<=100,'单团活动记录最多100项')
     require(isinstance(media['media'],list) and len(media['media'])<=200,'单团媒体最多200项')
     event_map={};media_map={};local_media=set();total=0
@@ -237,8 +248,8 @@ def publication_records(repo=ROOT, records=None):
     settings=json.loads((repo/'scores/orchestras/data.json').read_text(encoding='utf-8'))
     if not settings.get('pilotOnly'):
         return records
-    pilot_slugs={group['slug'] for group in settings['orchestras']} | set(settings.get('pilotContributions', []))
-    return {slug: record for slug,record in records.items() if slug in pilot_slugs}
+    pilot_slugs = [group['slug'] for group in settings['orchestras']] + settings.get('pilotContributions', [])
+    return {slug: records[slug] for slug in dict.fromkeys(pilot_slugs) if slug in records}
 
 
 def scoped_changes(repo,base,head,slug=None):
@@ -299,10 +310,18 @@ def event_html(record,event):
     sources=source_html(event['sourceLinks']) if event['sourceLinks'] else ''
     return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {event_time_html(event)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_note}{sources}</article>'
 
-def detail_section(record, *, include_summary=True, standalone=False):
+def archive_event_key(event):
+    if event['date']:
+        return tuple(int(part) for part in event['date'].split('-'))
+    match = re.search(r'(?<!\d)(\d{4})(?:[-年./ ]+(\d{1,2}))?', event['dateLabel'])
+    return (int(match[1]), int(match[2] or 0), 0) if match else (0, 0, 0)
+
+
+def detail_section(record, *, include_summary=True, standalone=False, gallery=''):
     if not record or record['profile']['state']!='ready':return ''
     p=record['profile'];intro=''.join('<p>'+e(t)+'</p>' for t in p['intro'])
-    events=''.join(event_html(record,x) for x in sorted(record['events'],key=lambda x:x['date'] or '',reverse=True))
+    ordered_events = sorted(record['events'], key=archive_event_key, reverse=True)
+    events = ''.join(event_html(record, event) for event in ordered_events)
     sections='<p>声部：'+e('、'.join(p['sections']))+'</p>' if p['sections'] else ''
     official='<h3>本团公开入口</h3>'+source_html(p['officialLinks']) if p['officialLinks'] else ''
     title='公开资料与演出记录' if p.get('publicationBasis')=='public-source' else '乐团供稿与演出记录'
@@ -311,10 +330,52 @@ def detail_section(record, *, include_summary=True, standalone=False):
     edit=f'<p><a href="{editor}&amp;mode=profile">补充本团介绍</a> · <a href="{editor}">补充本团演出</a></p>'
     campus=f'<p><a href="{campus_events.ROUTE}?orchestra={e(p["orchestraSlug"])}#announced-campus-events">查看本团近期公告及订阅日历</a></p>' if any(event['date'] for event in record['events']) else ''
     if standalone:
-        story = f'<section class="shell orchestra-section orchestra-contribution" id="member-contribution"><h2>乐团介绍</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}</section>'
-        performances = f'<section class="shell orchestra-section orchestra-contribution" id="performances"><h2>演出与节目</h2>{campus}{events}</section>' if events else ''
+        voices = ''.join(f'<li><strong>{e(name)}</strong></li>' for name in p['sections'])
+        voices = (
+            f'<h3>乐团声部</h3><ul class="orchestra-voices" aria-label="乐团声部">{voices}</ul>'
+            if voices else ''
+        )
+        timeline = ''.join(
+            f'<li><span class="orchestra-timeline-date">{event_time_html(event)}</span>'
+            f'<h3>{e(event["title"])}</h3>'
+            f'<a class="orchestra-source-link" href="#{e(event["id"])}">查看活动详情</a></li>'
+            for event in ordered_events[:5]
+        )
+        timeline = (
+            f'<aside class="orchestra-history" aria-labelledby="history-title">'
+            f'<h2 id="history-title">近年记录</h2><ol>{timeline}</ol></aside>'
+            if timeline else ''
+        )
+        story = (
+            '<section class="shell orchestra-section" id="member-contribution" aria-labelledby="story-title">'
+            '<div class="orchestra-story-grid"><article class="orchestra-story-copy">'
+            f'<h2 id="story-title">乐团故事</h2>{summary}{intro}{voices}'
+            f'<p class="orchestra-story-source"><a href="#sources" class="orchestra-inline-link">'
+            f'查看介绍与照片出处</a></p><p class="meta">{e(p["credit"])} · '
+            f'更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p></article>'
+            f'{timeline}</div></section>'
+        )
+        performances = (
+            f'<section class="shell orchestra-section orchestra-contribution" id="performances">'
+            f'<h2>历年演出与节目</h2>{campus}{events}</section>'
+            if events else ''
+        )
+        honors = ''.join(
+            f'<article class="orchestra-honor"><p class="eyebrow">{e(honor["dateLabel"])}</p>'
+            f'<h3>{e(honor["title"])}</h3><p>{e(honor["description"])}</p>'
+            f'{source_html(honor["sourceLinks"])}</article>'
+            for honor in p.get('honors', [])
+        )
+        honors = (
+            f'<section class="shell orchestra-section" id="honors"><h2>获奖记录</h2>{honors}</section>'
+            if honors else ''
+        )
+        videos = (
+            f'<section class="shell orchestra-section" id="videos"><h2>演出回看与排练影像</h2>'
+            f'{source_html(p["videoLinks"])}</section>' if p.get('videoLinks') else ''
+        )
         sources = f'<section class="shell orchestra-section orchestra-contribution" id="sources"><h2>参与与来源</h2>{source_html(p["sourceLinks"])}{official}{edit}</section>'
-        return story + performances + sources
+        return story + performances + honors + gallery + videos + sources
     return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{official}{edit}'+('<h2>本团演出与节目</h2>'+campus+events if events else '')+'</section>'
 
 def build(api,records=None,known_slugs=()):

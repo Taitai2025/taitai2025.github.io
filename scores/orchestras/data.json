@@ -1,7 +1,10 @@
 {
   "schemaVersion": 1,
   "pilotOnly": true,
-  "pilotContributions": ["ucas-ethnic-orchestra"],
+  "pilotContributions": [
+    "ucas-ethnic-orchestra",
+    "hzau-xinxian-orchestra"
+  ],
   "orchestras": [
     {
       "slug": "ustc-nmou",

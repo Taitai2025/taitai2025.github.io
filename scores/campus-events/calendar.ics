@@ -5,7 +5,7 @@ PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
 X-WR-CALNAME:国乐同台 · 各校演出
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2015-new-year@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20151230
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -24,7 +24,7 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2019-new-year@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20191228
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -42,7 +42,7 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2023-zhongxia@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20230618
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -58,7 +58,7 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2024-new-year@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART:20240107T103000Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -76,8 +76,26 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
  cas-ethnic-orchestra-2024-new-year
 END:VEVENT
 BEGIN:VEVENT
+UID:hzau-xinxian-orchestra-2024-zhaohua@taitai2025.github.io
+DTSTAMP:20261208T000000Z
+DTSTART:20240619T110000Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“朝花夕拾”毕业季专场音乐会
+LOCATION:武汉 · 华中农业大学大学生活动中心剧场
+DESCRIPTION:演出信息以原公告为准。\n节目：赶花会、红高
+ 粱组曲、红色娘子军组曲、茅屋·秋风·破歌、美丽的非
+ 洲、彝族舞曲、云之南、敦煌、诀别书、象王行、赛马
+ 、千山情、湘江春歌、北京喜讯到边寨、难忘今宵\n乐团
+ ：华中农业大学心弦民乐团\n公开来源：https://tw.hzau.edu.c
+ n/info/1081/15271.htm\n乐团档案：https://taitai2025.github.io/scores/
+ orchestras/hzau-xinxian-orchestra/#hzau-xinxian-orchestra-2024-zhaohua
+URL:https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#
+ hzau-xinxian-orchestra-2024-zhaohua
+END:VEVENT
+BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2025-shaohua@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20250615
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -94,7 +112,7 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2025-drawn-by-melody@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20251018
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -113,7 +131,7 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2026-sata-gujin@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART:20260111T110000Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -133,7 +151,7 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2026-zhongxia-anniversary@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART:20260628T110000Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -152,7 +170,7 @@ URL:https://taitai2025.github.io/scores/orchestras/ucas-ethnic-orchestra/#u
 END:VEVENT
 BEGIN:VEVENT
 UID:ucas-ethnic-orchestra-2026-anniversary@taitai2025.github.io
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;VALUE=DATE:20260913
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

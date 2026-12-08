@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "hzau-xinxian-orchestra",
+  "media": [
+    {
+      "id": "hzau-xinxian-orchestra-2025-shaoguang-curtain-call",
+      "kind": "photo",
+      "url": "media/2025-shaoguang-curtain-call.webp",
+      "caption": "2025“韶光乐咏”毕业专场·谢幕合影",
+      "credit": "乐团收录来稿；逐张摄影者未注明",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#sources",
+      "rights": "站主为本次乐团收录提供并要求展示的照片；保留原图出处与图注，不作开放许可或再次转授权声明。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "hzau-xinxian-orchestra-2025-shaoguang"
+      ],
+      "width": 926,
+      "height": 617
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2025-daxue-stage-group",
+      "kind": "photo",
+      "url": "media/2025-daxue-stage-group.webp",
+      "caption": "2025“大雪，未满”专场·舞台合影",
+      "credit": "乐团收录来稿；逐张摄影者未注明",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#sources",
+      "rights": "站主为本次乐团收录提供并要求展示的照片；保留原图出处与图注，不作开放许可或再次转授权声明。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "hzau-xinxian-orchestra-2025-daxue"
+      ],
+      "width": 1003,
+      "height": 564
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-lukou-performance",
+      "kind": "photo",
+      "url": "media/2026-lukou-performance.webp",
+      "caption": "2026“路口”毕业专场·合奏现场",
+      "credit": "乐团收录来稿；逐张摄影者未注明",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#sources",
+      "rights": "站主为本次乐团收录提供并要求展示的照片；保留原图出处与图注，不作开放许可或再次转授权声明。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "hzau-xinxian-orchestra-2026-lukou"
+      ],
+      "width": 945,
+      "height": 630
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-yiqi-performance",
+      "kind": "photo",
+      "url": "media/2026-yiqi-performance.webp",
+      "caption": "2026“艺启星程”迎新音乐会·合奏现场",
+      "credit": "乐团收录来稿；逐张摄影者未注明",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#sources",
+      "rights": "站主为本次乐团收录提供并要求展示的照片；保留原图出处与图注，不作开放许可或再次转授权声明。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "hzau-xinxian-orchestra-2026-yiqi"
+      ],
+      "width": 766,
+      "height": 511
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-yiqi-group",
+      "kind": "photo",
+      "url": "media/2026-yiqi-group.webp",
+      "caption": "“艺启星程”迎新音乐会·演后合影（据来稿编排）",
+      "credit": "乐团收录来稿；逐张摄影者未注明",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#sources",
+      "rights": "站主为本次乐团收录提供并要求展示的照片；保留原图出处与图注，不作开放许可或再次转授权声明。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "hzau-xinxian-orchestra-2026-yiqi"
+      ],
+      "width": 1090,
+      "height": 464
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-hubei-exhibition-group",
+      "kind": "photo",
+      "url": "media/2026-hubei-exhibition-group.webp",
+      "caption": "湖北省第九届大学生艺术展演·合影",
+      "credit": "乐团收录来稿；逐张摄影者未注明",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#sources",
+      "rights": "站主为本次乐团收录提供并要求展示的照片；保留原图出处与图注，不作开放许可或再次转授权声明。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "hzau-xinxian-orchestra-2026-hubei-exhibition"
+      ],
+      "width": 889,
+      "height": 592
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-hubei-exhibition-stage",
+      "kind": "photo",
+      "url": "media/2026-hubei-exhibition-stage.webp",
+      "caption": "湖北省第九届大学生艺术展演·器乐展演现场",
+      "credit": "乐团收录来稿；逐张摄影者未注明",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#sources",
+      "rights": "站主为本次乐团收录提供并要求展示的照片；保留原图出处与图注，不作开放许可或再次转授权声明。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "hzau-xinxian-orchestra-2026-hubei-exhibition"
+      ],
+      "width": 790,
+      "height": 525
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-hubei-exhibition-detail",
+      "kind": "photo",
+      "url": "media/2026-hubei-exhibition-detail.webp",
+      "caption": "湖北省第九届大学生艺术展演·指挥与声部",
+      "credit": "乐团收录来稿；逐张摄影者未注明",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/hzau-xinxian-orchestra/#sources",
+      "rights": "站主为本次乐团收录提供并要求展示的照片；保留原图出处与图注，不作开放许可或再次转授权声明。",
+      "publicDisplayApproved": true,
+      "eventIds": [
+        "hzau-xinxian-orchestra-2026-hubei-exhibition"
+      ],
+      "width": 667,
+      "height": 444
+    }
+  ]
+}

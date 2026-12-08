@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "hzau-xinxian-orchestra",
+  "events": [
+    {
+      "id": "hzau-xinxian-orchestra-2024-zhaohua",
+      "title": "“朝花夕拾”毕业季专场音乐会",
+      "date": "2024-06-19",
+      "dateLabel": "2024年6月19日",
+      "time": "19:00",
+      "utcOffset": "+08:00",
+      "city": "武汉",
+      "venue": "华中农业大学大学生活动中心剧场",
+      "status": "completed",
+      "description": "学校团委报道的毕业季专场，分为四个篇章，包含民乐合奏与声部节目。以下为报道逐项提及的曲目，未标为原始完整节目单。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "赶花会"
+        },
+        {
+          "title": "红高粱组曲"
+        },
+        {
+          "title": "红色娘子军组曲"
+        },
+        {
+          "title": "茅屋·秋风·破歌",
+          "note": "曲名按学校团委报道原文记录，未取得原始节目单作进一步校核。"
+        },
+        {
+          "title": "美丽的非洲"
+        },
+        {
+          "title": "彝族舞曲"
+        },
+        {
+          "title": "云之南"
+        },
+        {
+          "title": "敦煌"
+        },
+        {
+          "title": "诀别书"
+        },
+        {
+          "title": "象王行"
+        },
+        {
+          "title": "赛马"
+        },
+        {
+          "title": "千山情"
+        },
+        {
+          "title": "湘江春歌"
+        },
+        {
+          "title": "北京喜讯到边寨"
+        },
+        {
+          "title": "难忘今宵"
+        }
+      ],
+      "programmeIsSinglePerformance": true,
+      "sourceLinks": [
+        {
+          "label": "学校团委演出报道",
+          "url": "https://tw.hzau.edu.cn/info/1081/15271.htm",
+          "publishedOn": "2024-06-22"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-hubei-exhibition",
+      "title": "湖北省第九届大学生艺术展演",
+      "date": null,
+      "dateLabel": "2026年11月",
+      "time": null,
+      "city": "举办城市未详载",
+      "venue": "具体场地未详载",
+      "status": "completed",
+      "description": "来稿提供器乐展演舞台、指挥及活动合影。材料未说明具体奖项。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [],
+      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "mediaIds": [
+        "hzau-xinxian-orchestra-2026-hubei-exhibition-group",
+        "hzau-xinxian-orchestra-2026-hubei-exhibition-stage",
+        "hzau-xinxian-orchestra-2026-hubei-exhibition-detail"
+      ]
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-yiqi",
+      "title": "“艺启星程”迎新交响音乐会",
+      "date": null,
+      "dateLabel": "2026年10月",
+      "time": null,
+      "city": "举办城市未详载",
+      "venue": "具体场地未详载",
+      "status": "completed",
+      "description": "来稿以该标题记录迎新演出，并提供合奏现场及相邻合影。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [],
+      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "mediaIds": [
+        "hzau-xinxian-orchestra-2026-yiqi-performance",
+        "hzau-xinxian-orchestra-2026-yiqi-group"
+      ]
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2026-lukou",
+      "title": "“路口”毕业专场音乐会",
+      "date": null,
+      "dateLabel": "2026年6月",
+      "time": null,
+      "city": "举办城市未详载",
+      "venue": "具体场地未详载",
+      "status": "completed",
+      "description": "来稿提供毕业专场合奏照片。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [],
+      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "mediaIds": [
+        "hzau-xinxian-orchestra-2026-lukou-performance"
+      ]
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2025-daxue",
+      "title": "“大雪，未满”专场音乐会",
+      "date": null,
+      "dateLabel": "2025年12月",
+      "time": null,
+      "city": "举办城市未详载",
+      "venue": "具体场地未详载",
+      "status": "completed",
+      "description": "来稿提供专场舞台合影。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [],
+      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "mediaIds": [
+        "hzau-xinxian-orchestra-2025-daxue-stage-group"
+      ]
+    },
+    {
+      "id": "hzau-xinxian-orchestra-2025-shaoguang",
+      "title": "“韶光乐咏”毕业专场演出",
+      "date": null,
+      "dateLabel": "2025年6月",
+      "time": null,
+      "city": "举办城市未详载",
+      "venue": "具体场地未详载",
+      "status": "completed",
+      "description": "毕业专场的谢幕合影见来稿。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [],
+      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "mediaIds": [
+        "hzau-xinxian-orchestra-2025-shaoguang-curtain-call"
+      ]
+    }
+  ]
+}

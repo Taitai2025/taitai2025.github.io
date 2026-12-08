@@ -61,7 +61,7 @@ def home(api, contributions):
     catalogue = json.loads((api.SCORES/'collection-index.json').read_text())['records']
     showcase = json.loads((api.SCORES/'orchestras/data.json').read_text(encoding='utf-8'))
     orchestras = showcase['orchestras']
-    lede = ('中科大、西工大和国科大率先共建。查找民乐总谱、简谱分谱和历年节目单，也可以在讨论区交流选曲、编制和排练。'
+    lede = ('查找高校乐团档案、民乐总谱、简谱分谱和历年节目单。也可以在讨论区交流选曲、编制和排练。'
             if showcase.get('pilotOnly') else '欢迎各地高校的民族乐团、民乐重奏团与民族、管弦混编乐团。一起分享曲谱和排练经验，发布自己的演出与节目单。')
     invitation = '补充本团资料' if showcase.get('pilotOnly') else '让你的乐团加入'
     works = json.loads((api.SCORES/'data/works.json').read_text())
@@ -131,7 +131,7 @@ def build(api, contributions):
     showcase = ROOT / 'scores/orchestras'
     photo_script = '/scores/orchestras/showcase.js?v=' + sha256((showcase / 'showcase.js').read_bytes()).hexdigest()[:12]
     photo_css = '/scores/orchestras/showcase.css?v=' + sha256((showcase / 'showcase.css').read_bytes()).hexdigest()[:12]
-    api.output('/scores/','高校民族乐团社区 · 民乐总谱与简谱','国乐同台面向高校民族乐团、民乐重奏团和混编乐团。查找民族管弦乐总谱、简谱分谱、全国民乐演出和历年节目单，了解中科大、西工大和国科大乐团，交流选曲与排练经验。',home(api, contributions),script='/scores/legacy-links.js',extra_script=photo_script,styles=(photo_css,),schema={'@context':'https://schema.org','@type':'WebSite','name':BRAND,'alternateName':ENGLISH_BRAND,'url':api.BASE+'/scores/','inLanguage':['zh-CN','en']},
+    api.output('/scores/','高校民族乐团社区 · 民乐总谱与简谱','国乐同台面向高校民族乐团、民乐重奏团和混编乐团。查找民族管弦乐总谱、简谱分谱、全国民乐演出和历年节目单，浏览各校乐团档案，交流选曲与排练经验。',home(api, contributions),script='/scores/legacy-links.js',extra_script=photo_script,styles=(photo_css,),schema={'@context':'https://schema.org','@type':'WebSite','name':BRAND,'alternateName':ENGLISH_BRAND,'url':api.BASE+'/scores/','inLanguage':['zh-CN','en']},
                social_image=('/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp', '中国科学技术大学学生民族乐团在合肥大剧院演出', 1800, 1201))
     api.output('/scores/en/','Chinese orchestral scores and university ensembles','Find Chinese orchestra scores, numbered-notation parts, concert listings and university ensemble profiles. A community for Chinese orchestras, chamber groups and mixed ensembles worldwide.',english_home(),lang='en',schema={'@context':'https://schema.org','@type':'WebPage','name':ENGLISH_BRAND,'url':api.BASE+'/scores/en/','inLanguage':'en'},
                social_image=('/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp', 'University of Science and Technology of China student orchestra performing at Hefei Grand Theatre', 1800, 1201))

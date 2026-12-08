@@ -24,7 +24,10 @@ const routes = [directory, ...data.orchestras.map(entry => `${directory}${entry.
 const contributionDir = path.join(root, directory, 'contributions');
 const newGroups = fs.readdirSync(contributionDir, { withFileTypes: true })
   .filter(entry => entry.isDirectory() && !data.orchestras.some(group => group.slug === entry.name))
-  .sort((left, right) => left.name.localeCompare(right.name))
+  .filter(entry => !data.pilotOnly || data.pilotContributions.includes(entry.name))
+  .sort((left, right) => data.pilotOnly
+    ? data.pilotContributions.indexOf(left.name) - data.pilotContributions.indexOf(right.name)
+    : left.name.localeCompare(right.name))
   .map(entry => JSON.parse(fs.readFileSync(path.join(contributionDir, entry.name, 'profile.json'), 'utf8')))
   .filter(profile => profile.state === 'ready');
 const groupSlugs = [...data.orchestras.map(entry => entry.slug), ...newGroups.map(profile => profile.orchestraSlug)];
@@ -291,7 +294,7 @@ await check('public-source entries are discoverable and link to the original pro
       const page = surface(route,{run:false});
       try {
         assert.equal(page.q('link[rel=canonical]').href,`https://taitai2025.github.io${route}`);
-        assert.equal(page.q('#member-contribution h2').textContent,'乐团介绍');
+        assert.equal(page.q('#member-contribution h2').textContent,'乐团故事');
         assert.ok(page.q('#sources .contribution-sources a[href^="https://"]'));
         assert.ok(page.q('.orchestra-jump a[href="#sources"]'));
         const imageLink = expected.querySelector('a.orchestra-card-image');

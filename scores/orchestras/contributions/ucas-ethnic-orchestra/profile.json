@@ -15,11 +15,13 @@
   ],
   "country": "中国",
   "city": "北京",
-  "summary": "2006年成立于北京。国科大学生将民族乐器与西洋管弦乐器编入同一支乐团，兼有键盘、电声和打击声部。",
+  "summary": "2006年成立于北京。民族乐器与西洋管弦乐器在同一支学生乐团相遇，从室内乐到全团合奏，写下属于国科大的校园声音。",
   "intro": [
-    "乐团成立于2006年9月，由中国科学院大学校团委指导。全团演出涵盖民族管弦乐、西洋管弦乐和混编作品，团员也自行组成室内乐和重奏小组。",
-    "常规舞台包括“仲夏清韵”系列和新年音乐会。2025年“闻声而来”由舜华、壳吹和一重奏三个小组演出。2026年“仲夏清韵·廿念不忘”把民族室内乐、西洋管弦乐与全团混编节目排进同一场音乐会。",
-    "民族管乐、胡琴和弹拨声部与西洋管乐、提琴、低音、键盘及打击共同组成乐团。2026年新年音乐会的《丝绸之路》和仲夏专场的《北京喜讯到边寨》都采用了混编。"
+    "中国科学院大学民族管弦乐团成立于2006年9月，由学校团委指导。乐团兼有民族、西洋与电声乐器，胡琴、提琴、弹拨、管乐、键盘、低音和打击共同组成舞台上的合奏。",
+    "新年音乐会与“仲夏清韵”系列，是团员们每年相聚的舞台。演出既包括民族管弦乐作品，也容纳西洋经典和不同编制的室内乐；2025年的“仲夏清韵·韶华绘梦”在同一场音乐会中呈现《乔家大院》六个乐章与《春华秋实》等作品。",
+    "全团之外，团员也自行组队排练重奏与室内乐。2025年“闻声而来”迎新音乐会，由舜华民族室内乐团、壳吹管乐团和一重奏团队分三篇演出，让不同声部在小编制中继续交流。",
+    "2026年，乐团迎来成立二十周年。新年音乐会“飒沓古今”与仲夏专场“廿念不忘”延续了多种编制同台的特点；《丝绸之路》《北京喜讯到边寨》等节目展示了民族与西洋乐器共同演奏的尝试。",
+    "乐团也在校园艺术展演中留下了记录：2024年北京大学生音乐节取得一金两银；2026年北京大学生艺术节获奖名单节选中，《云南音诗-火把节》与《千里》分别列为民乐合奏、民乐小合奏和重奏项目银奖。具体作品、类别及依据见下方获奖记录。"
   ],
   "sections": [
     "胡琴",
@@ -33,12 +35,24 @@
   ],
   "sourceLinks": [
     {
-      "label": "国科大团委 · 二十周年与乐团介绍",
+      "label": "校团委：乐团二十周年预告与介绍",
       "url": "https://youth.ucas.ac.cn/index.php/zh-cn/xxwh/4087-2026-09-09-2"
     },
     {
-      "label": "2024北京大学生音乐节与跨编制说明",
+      "label": "校团委：2024年北京大学生音乐节一金二银",
       "url": "https://youth.ucas.ac.cn/index.php/zh-cn/banner/3890-2024-2"
+    },
+    {
+      "label": "校团委：2025仲夏清韵·韶华绘梦回顾",
+      "url": "https://youth.ucas.ac.cn/index.php/en/banner/3919-20250702-2"
+    },
+    {
+      "label": "2026年北京大学生艺术节：民乐合奏银奖名单节选",
+      "url": "https://taitai2025.github.io/assets/documents/honors/beijing-university-arts-ensemble-silver-2026.pdf"
+    },
+    {
+      "label": "2026年北京大学生艺术节：民乐小合奏、重奏银奖名单节选",
+      "url": "https://taitai2025.github.io/assets/documents/honors/beijing-university-arts-chamber-silver-2026.pdf"
     }
   ],
   "officialLinks": [
@@ -48,6 +62,52 @@
     }
   ],
   "credit": "据学校公开报道、乐团演出回顾及破冰会供稿整理",
-  "updatedOn": "2026-11-30",
-  "coverMediaId": "ucas-ethnic-orchestra-new-year-stage"
+  "updatedOn": "2026-12-08",
+  "coverMediaId": "ucas-ethnic-orchestra-new-year-stage",
+  "honors": [
+    {
+      "dateLabel": "2026年",
+      "title": "北京大学生艺术节 · 两项银奖",
+      "description": "《云南音诗-火把节》获民乐（合奏）银奖，《千里》获民乐（小合奏、重奏）银奖。两条记录分别见对应组别的获奖名单节选。",
+      "sourceLinks": [
+        {
+          "label": "2026年北京大学生艺术节：民乐合奏银奖名单节选",
+          "url": "https://taitai2025.github.io/assets/documents/honors/beijing-university-arts-ensemble-silver-2026.pdf"
+        },
+        {
+          "label": "2026年北京大学生艺术节：民乐小合奏、重奏银奖名单节选",
+          "url": "https://taitai2025.github.io/assets/documents/honors/beijing-university-arts-chamber-silver-2026.pdf"
+        }
+      ]
+    },
+    {
+      "dateLabel": "2024年",
+      "title": "北京大学生音乐节 · 一金两银",
+      "description": "贝多芬第八号弦乐四重奏第四乐章获西乐小合奏及重奏组金奖；《茶马》获民乐小合奏及重奏组银奖第一名；《胤禛美人图》第一乐章获民乐合奏组银奖。",
+      "sourceLinks": [
+        {
+          "label": "校团委：2024年北京大学生音乐节一金二银",
+          "url": "https://youth.ucas.ac.cn/index.php/zh-cn/banner/3890-2024-2"
+        }
+      ]
+    }
+  ],
+  "videoLinks": [
+    {
+      "label": "《北京喜讯到边寨》排练花絮 · 校方播放器",
+      "url": "https://vfront.ucas.ac.cn/ajax/net-group?resourceId=d8ec9d1d27594cf281c3f3aa4445e69b"
+    },
+    {
+      "label": "《写意山水》排练花絮 · 校方播放器",
+      "url": "https://vfront.ucas.ac.cn/ajax/net-group?resourceId=47e49c279d604ce0b37a22ff336e784f"
+    },
+    {
+      "label": "《云南音诗·火把节》排练花絮 · 校方播放器",
+      "url": "https://vfront.ucas.ac.cn/ajax/net-group?resourceId=7b52ffa19e26413187e00c4aa3a25482"
+    },
+    {
+      "label": "《印象国乐·大曲》排练花絮 · 校方播放器",
+      "url": "https://vfront.ucas.ac.cn/ajax/net-group?resourceId=b1033b50cd544279a9f4b7eb9c114408"
+    }
+  ]
 }
