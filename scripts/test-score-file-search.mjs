@@ -54,3 +54,17 @@ test('a numbered voice query does not read the first digit of a longer voice num
     page.close();
   }
 });
+
+test('established instrument aliases find the original voice PDFs', () => {
+  const html = readFileSync(new URL('../scores/work/qin-bingmayong/index.html', import.meta.url), 'utf8');
+  const page = fixture(html);
+  try {
+    for (const [alias, name] of [['大三弦', '三弦'], ['大革胡', '革胡']]) {
+      const found = page.files(alias);
+      assert.ok(found.length > 0);
+      assert.ok(found.every(filename => filename.includes(name)));
+    }
+  } finally {
+    page.close();
+  }
+});
