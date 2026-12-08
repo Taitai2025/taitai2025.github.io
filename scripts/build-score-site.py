@@ -27,14 +27,35 @@ NAV = [
     ('/scores/community/', '交流共建'), ('/scores/tools/', '排练工具'),
 ]
 GENERATED_PAGES = set()
-# Professional-library display order. Suites come first, followed by selected
-# repertoire. New entries retain catalogue order after these works.
-LIBRARY_ORDER = (
+LIBRARY_SUITE_ORDER = (
     'taiyang-song', 'qicai-zhihe', 'hongloumeng-zuqu', 'siji-zuqu',
     'wusheng-zuqu', 'xibei-suite', 'caoyuan-yingxiong-xiaojiemei', 'ganjiang-moye',
-    'qin-bingmayong', 'yinxiang-guoyue', 'wode-zuguo', 'chunhua-qiushi',
-    'fengnian-ji', 'dachao', 'xibu-gequ-lianzou',
 )
+LIBRARY_FOCUS_ORDER = (
+    'qin-bingmayong', 'yinxiang-guoyue', 'wode-zuguo', 'chunhua-qiushi',
+    'fengnian-ji', 'dachao', 'xibu-gequ-lianzou', 'chunjie-xuqu', 'yao-zu-wu-qu',
+)
+LIBRARY_SECTION_EXCLUSIONS = ('全曲', '整曲', '排练分段')
+
+
+def sort_library_works(works):
+    suite_rank = {slug: index for index, slug in enumerate(LIBRARY_SUITE_ORDER)}
+    focus_rank = {slug: index for index, slug in enumerate(LIBRARY_FOCUS_ORDER)}
+
+    def key(work):
+        slug = work['slug']
+        if slug in suite_rank:
+            return (0, suite_rank[slug])
+        movements = [label for label in work.get('movements', [])
+                     if not label.lstrip().startswith(LIBRARY_SECTION_EXCLUSIONS)]
+        if len(movements) >= 2:
+            return (0, len(suite_rank))
+        if slug in focus_rank:
+            return (1, focus_rank[slug])
+        return (2, 0)
+
+    return sorted(works, key=key)
+
 SEARCH_ALIASES = ('高笙', '中笙', '低笙', '高唢', '中唢', '次中音唢', '低唢', '低革胡', '筝', '贝司', '吊钹')
 INSTRUMENT_GROUPS = {
     '笛子': ('梆笛', '曲笛', '新笛'),
@@ -502,8 +523,7 @@ def main():
     score_sync_jiumeng.build(sys.modules[__name__])
     jiumeng_full_scores.build(sys.modules[__name__])
     search_page(works,opens,sources,edition_data)
-    library_rank = {slug: index for index, slug in enumerate(LIBRARY_ORDER)}
-    library_works = sorted(works, key=lambda work: library_rank.get(work['slug'], len(library_rank)))
+    library_works = sort_library_works(works)
     for key,title,copy,subset in [('/scores/library/','专业谱库','查找已发布简谱，按乐器与版本筛选。久梦总谱设有独立的内部参考入口。',library_works),
                                  ('/scores/arrangements/','民乐与中西混编案例','按同一作品的不同编制比较谱件数量和交付形式。', [w for w in works if w['kind']=='编配版本'])]:
         link=f'<div class="hero-actions">{anchor(jiumeng_full_scores.ROUTE,"久梦总谱 · 内部参考","button primary")}{anchor("/scores/instruments/","按乐器找分谱","button")}</div>' if key=='/scores/library/' else ''
