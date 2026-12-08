@@ -253,6 +253,35 @@ await check('keeps an unavailable version and its notes while editing, exporting
   } finally { s.close(); }
 });
 
+await check('the keyboard skip link rises above the header on the main score routes', () => {
+  for (const route of ['scores', 'scores/library', 'scores/orchestras', 'scores/events']) {
+    const html = fs.readFileSync(path.join(root, route, 'index.html'), 'utf8');
+    const dom = new JSDOM(html, {
+      url: `https://taitai2025.github.io/${route}/`, virtualConsole: new VirtualConsole(),
+    });
+    try {
+      const {document} = dom.window;
+      for (const link of document.querySelectorAll('link[rel="stylesheet"]')) {
+        const stylePath = new URL(link.href).pathname;
+        if (!stylePath.startsWith('/scores/')) continue;
+        const sheet = document.createElement('style');
+        sheet.textContent = fs.readFileSync(path.join(root, stylePath), 'utf8');
+        link.after(sheet);
+      }
+      const skip = document.querySelector('.skip');
+      const header = document.querySelector('.site-header');
+      assert.ok(skip, route);
+      assert.ok(document.querySelector(skip.hash), route);
+      skip.focus();
+      assert.equal(document.activeElement, skip, route);
+      assert.ok(Number(dom.window.getComputedStyle(skip).zIndex)
+        > Number(dom.window.getComputedStyle(header).zIndex), route);
+    } finally {
+      dom.window.close();
+    }
+  }
+});
+
 for (const result of results) console.log(`${result.passed ? 'PASS' : 'FAIL'} ${result.name}${result.error ? `\n  ${result.error}` : ''}`);
 const failed = results.filter(result => !result.passed);
 console.log(`${results.length - failed.length}/${results.length} experience checks passed.`);

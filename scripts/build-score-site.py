@@ -211,9 +211,11 @@ def work_card(w, filtering=True, group=''):
     return card(w['title'],w['summary'],get_details(w),badges=badges,
         meta=f'{w["partCount"]} 份独立分谱 · {w["version"]}', attrs=attrs if filtering else '')
 
-def instrument_terms(names):
+def instrument_terms(names, search_aliases=None):
+    extra = search_aliases or {}
     return list(dict.fromkeys([
         *names, *(alias for alias in SEARCH_ALIASES if ALIASES[alias] in names),
+        *(alias for name in names for alias in extra.get(name, [])),
         *(group for group,members in INSTRUMENT_GROUPS.items() if any(name in members for name in names)),
     ]))
 
@@ -250,7 +252,7 @@ def part_formats(melody):
         formats.append('A3')
     return formats
 
-def voice_section(w, variants):
+def voice_section(w, variants, search_aliases=None):
     grouped={}
     for item in variants:
         grouped.setdefault(observed_label(item['filename'], w['slug']), []).append(item)
@@ -262,7 +264,7 @@ def voice_section(w, variants):
         files=grouped.pop(label,[])
         if not files:
             continue
-        lookup=' '.join([label,*instrument_terms(entry['instruments'])])
+        lookup=' '.join([label,*instrument_terms(entry['instruments'], search_aliases)])
         optional=' · 可选' if entry['kind']=='optional' else ' · 备用' if entry['kind']=='reserve' else ' · 原合谱参考' if entry['kind']=='reference' else ''
         items=''.join(
             f'<li data-filename="{escape(p["filename"],quote=True)}" data-melody="{w["melody"][p["filename"]]}" '
@@ -302,14 +304,14 @@ def instruments_page(works, families, search_aliases):
             for w in group:
                 url=get_details(w)+'?'+urlencode({'q':name})+'#voices'
                 rows.append('<li>'+anchor(url,w['title'])+'</li>')
-            lookup=' '.join([*instrument_terms([name]),*search_aliases.get(name,[]),family,*(w['title'] for w in group)])
+            lookup=' '.join([*instrument_terms([name], search_aliases),family,*(w['title'] for w in group)])
             cards.append(f'<article class="card"{filter_attr(lookup,family)}><h3>{escape(name)}</h3><p class="meta">{escape(family)} · {len(group)} 个曲目版本</p><ul class="compact-list">{"".join(rows)}</ul></article>')
     assert set(categories)==set(library)
     desc='按曲笛、高音笙、唢呐、琵琶、二胡、中阮等乐器查找国乐谱汇的简谱分谱、谱式和 ZIP 内文件页数。'
     intro=hero('专业谱库','按乐器找简谱分谱','按乐器找到曲目，再核对具体乐章、固定调或首调、主旋律提示和页数。这里列出已发布文件中的乐器。')
     output('/scores/instruments/','按乐器找简谱分谱',desc,intro+filtered(cards,categories.values(),scope_label='乐器类别'),active='/scores/library/',script='/scores/filters.js')
 
-def work_pages(works, parts, publication):
+def work_pages(works, parts, publication, search_aliases=None):
     for w in works:
         route=get_details(w)
         score_label='简谱与五线谱分谱' if '五线谱' in w['variants'] else '简谱分谱'
@@ -317,7 +319,7 @@ def work_pages(works, parts, publication):
         variants=parts.get(w['slug'],[])
         versions=w['variants']
         detail=f'<section class="shell"><div class="cards two"><article class="card"><h2>谱件信息</h2>{fact_list([("曲目",w["title"]),("作曲与编曲",w["composer"] or "署名待补录"),("编制",w["ensemble"]),("现行版本",w["version"]),("乐章", "、".join(w.get("movements",[]))),("分谱",str(w["partCount"])+" 份"),("谱面", "、".join(versions))])}<p class="meta">分谱数量包含不同乐章、谱式和提示版本，不代表声部或演奏员人数。</p></article><article class="card"><h2>制谱与使用</h2>{fact_list([("文件核验",w["quality"]),("内容校勘",w.get("contentReview","验收记录待整理")),("制谱权利",w["rights"]),("实际排练", w.get("rehearsal","尚未登记试奏记录")),("修订说明",w["note"])])}<p class="meta">保留原交付版本名称；文件核验、内容校勘与实际试奏分别记录。</p></article></div></section>'
-        roster=voice_section(w,variants)
+        roster=voice_section(w, variants, search_aliases)
         package_note=('完整交付包与 PDF 使用相同的查阅口令。' if w.get('packages') else
             '完整交付 ZIP 可直接解压。' if w.get('complete') else '')
         files=f'<section class="shell" id="files"><h2>乐谱版本与下载</h2>{file_section(w)}<p class="meta">{package_note}独立分谱 ZIP 解压后，每份分谱 PDF 都有打开密码。演出、公开再发行和其他使用范围请按对应授权确认。</p></section>'
@@ -467,6 +469,7 @@ def refresh_shared_shell():
 def prepare_works(works, roster_data, parts):
     """Derive public search metadata from the same observed file and roster index."""
     rosters={w['slug']:w for w in roster_data['works']}
+    search_aliases=roster_data.get('searchAliases',{})
     family_by_instrument={}
     for family,names in roster_data['families'].items():
         for name in names:
@@ -477,7 +480,7 @@ def prepare_works(works, roster_data, parts):
         # The filename index lacks per-ZIP attribution for works with several downloads.
         w['melody']=melody_variants(parts[w['slug']], infer_pairs=len(w['parts']) == 1)
         w['variants']=part_formats(w['melody'])
-        observed=[label for r in w['roster'] for label in [r['label'],*instrument_terms(r['instruments'])] if label]
+        observed=[label for r in w['roster'] for label in [r['label'],*instrument_terms(r['instruments'], search_aliases)] if label]
         families=[family_by_instrument[name] for r in w['roster'] for name in r['instruments'] if name in family_by_instrument]
         w['tags']=list(dict.fromkeys(w['tags']+observed+families+w.get('movements',[])))
     return works
@@ -514,8 +517,9 @@ def main():
     ]))
     output('/scores/','高校民乐简谱与民族管弦乐总谱',desc,home,script='/scores/legacy-links.js',schema={'@context':'https://schema.org','@type':'WebSite','name':TITLE,'url':BASE+'/scores/'})
     edition_data, publication = score_publication.read(works)
-    work_pages(works,parts,publication)
-    instruments_page(works,roster_data['families'],roster_data.get('searchAliases',{}))
+    search_aliases=roster_data.get('searchAliases',{})
+    work_pages(works,parts,publication,search_aliases)
+    instruments_page(works,roster_data['families'],search_aliases)
     open_pages(opens)
     licensed_arrangements.build(sys.modules[__name__])
     source_page(sources)

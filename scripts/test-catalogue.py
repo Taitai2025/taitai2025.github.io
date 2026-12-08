@@ -44,6 +44,8 @@ cases = [
     {'group': 'works', 'q': 'LaLaLand', 'expected': ['la-la-land']},
     {'group': 'works', 'q': '秦兵马俑 笛子', 'expected': ['qin-bingmayong']},
     {'group': 'works', 'q': '秦兵马俑 打击乐', 'expected': ['qin-bingmayong']},
+    {'group': 'works', 'q': '秦兵马俑 大三弦', 'expected': ['qin-bingmayong']},
+    {'group': 'works', 'q': '秦兵马俑 大革胡', 'expected': ['qin-bingmayong']},
     {'group': 'works', 'q': '', 'facets': {'format': '简谱指挥总谱'}, 'expected': ['dongbei-ensemble', 'dongbei-orchestra', 'dongbei-mixed']},
     {'group': 'open', 'q': '二胡', 'expected': ['liangxiao-liu-tianhua-early', 'yueye-liu-tianhua-early', 'xianjuyin-liu-tianhua-early', 'bingzhongyin-liu-tianhua-early']},
     {'group': 'open', 'q': '', 'facets': {'notation': '简谱'}, 'expected': ['yang-guan-san-die-1920']},
