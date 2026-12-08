@@ -1,0 +1,32 @@
+name: Dispatch accepted Qiaojia publication request
+
+on:
+  push:
+    branches: [main]
+    paths: [.score-publish-requests/qiaojia-dayuan.json]
+
+permissions: {}
+
+concurrency:
+  group: qiaojia-reviewed-publication-dispatch
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    if: >-
+      github.repository == 'Taitai2025/taitai2025.github.io' &&
+      github.ref == 'refs/heads/main' && github.event_name == 'push' &&
+      github.event.deleted == false && github.event.forced == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate accepted request and dispatch the unchanged trusted workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/dispatch-qiaojia-publication.py --dispatch
