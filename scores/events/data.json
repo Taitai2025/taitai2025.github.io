@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-08T23:36:19+08:00",
+  "lastRefreshAttemptAt": "2026-12-09T00:31:57+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -1234,11 +1234,20 @@
       "sourceName": "上海普陀文旅 · 海心剧院演出公告",
       "sourceUrl": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
       "firstVerifiedAt": "2026-11-30T03:17:05+08:00",
-      "verifiedAt": "2026-12-08T15:04:45+08:00",
-      "lastAttemptAt": "2026-12-08T22:57:14+08:00",
+      "verifiedAt": "2026-12-09T00:31:57+08:00",
+      "lastAttemptAt": "2026-12-09T00:31:57+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
-      "reviewState": "needs-review"
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "《命运》（选段）",
+        "《月光》（选段）",
+        "《田园》（选段）",
+        "《太空流水》",
+        "《九-酒-久》（合唱协奏曲）",
+        "《欢乐颂》"
+      ],
+      "summary": "海心剧院开幕首演。节目以场馆演出为准。"
     },
     {
       "id": "event-2d9ccf50ed5bdb",
