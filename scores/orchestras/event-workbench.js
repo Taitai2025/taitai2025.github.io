@@ -22,6 +22,30 @@
   const privateKeys = new Set(['token','access_token','password','secret','signature','sig','auth','authorization','ticket','key','api_key','x-amz-signature','x-amz-credential','x-goog-signature']);
   const secretPattern = /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|Score-[A-Za-z0-9_-]{20,})\b/;
   let loadRequest;
+  const sourceNote = document.createElement('p');
+  sourceNote.id = 'workbench-source-note';
+  sourceNote.className = 'workbench-hint';
+  sourceNote.hidden = true;
+  fields.sourceUrl.closest('.workbench-fields').after(sourceNote);
+  for (const field of [fields.sourceLabel, fields.sourceUrl]) field.setAttribute('aria-describedby', sourceNote.id);
+
+  function canRetainSource(prior) {
+    return Boolean(prior?.status === 'completed' && prior.sourceNote && fields.status.value === 'completed');
+  }
+
+  function updateSourceRequirements() {
+    const prior = drafts.get(byOrchestra.value)?.events.events.find(event => event.id === existing.value);
+    const retained = canRetainSource(prior);
+    fields.sourceLabel.required = !retained || Boolean(fields.sourceUrl.value.trim());
+    fields.sourceUrl.required = !retained || Boolean(fields.sourceLabel.value.trim());
+    for (const [field, label] of [[fields.sourceLabel, '主要来源名称'], [fields.sourceUrl, '原始公告 HTTPS 链接']]) {
+      field.closest('label').querySelector('span').textContent = label + (field.required ? '（必填）' : '（可选补充）');
+    }
+    sourceNote.hidden = !prior?.sourceNote;
+    sourceNote.textContent = prior?.sourceNote
+      ? `已保留原记录出处：${prior.sourceNote}` + (retained ? ' 可保留原依据整理投稿；补充公开公告时，请同时填写名称和链接。' : ' 当前状态需要提供公开公告。')
+      : '';
+  }
 
   function require(ok, message) {
     if (!ok) throw new Error(message);
@@ -114,8 +138,8 @@
     const attributes = ['title','status','city','venue','date','dateLabel','time','utcOffset','description','programmeStatus'];
     if (event) {
       for (const name of attributes) fields[name].value = event[name] ?? '';
-      fields.sourceLabel.value = event.sourceLinks[0].label;
-      fields.sourceUrl.value = event.sourceLinks[0].url;
+      fields.sourceLabel.value = event.sourceLinks[0]?.label ?? '';
+      fields.sourceUrl.value = event.sourceLinks[0]?.url ?? '';
       for (const song of event.programme) addWork(song);
     } else {
       fields.city.value = drafts.get(byOrchestra.value)?.profile.city ?? byOrchestra.selectedOptions[0]?.dataset.city ?? '';
@@ -126,6 +150,7 @@
       : '可添加已经公开的图片或节目单出处。获准展示的原件可以作为邮件附件发给站主。';
     element('workbench-media-fields').open = false;
     showWorks();
+    updateSourceRequirements();
   }
 
   async function loadOrchestra() {
@@ -238,15 +263,24 @@
     if (utc) require(date && time && utc !== '-00:00' && /^[+-](?:(?:0\d|1[0-3]):[0-5]\d|14:00)$/.test(utc),
       '填写当地 UTC 偏移时，也需要有效的日期和时间。格式示例为 +08:00。');
 
-    const url = publicLink(fields.sourceUrl.value,'原始公告链接');
     const oldLinks = prior?.sourceLinks ?? [];
-    const sourceLinks = existingLinks(oldLinks,url,named('sourceLabel','主要来源名称',200));
+    let sourceLinks = [...oldLinks];
+    if (fields.sourceUrl.value.trim() || fields.sourceLabel.value.trim()) {
+      const url = publicLink(fields.sourceUrl.value,'原始公告链接');
+      sourceLinks = existingLinks(oldLinks,url,named('sourceLabel','主要来源名称',200));
+    } else {
+      require(canRetainSource(prior), '请填写主要来源名称和原始公告 HTTPS 链接。');
+    }
     const programme = readProgramme();
     const event = {id:prior?.id ?? nextId(`${slug}-${date ?? 'undated'}`,all),
       title:named('title','活动名称',240),date,dateLabel,time,city:named('city','举办城市',240),venue:named('venue','演出场地',240),
       status:fields.status.value,description:named('description','活动说明',3000),programmeStatus:fields.programmeStatus.value,
       programme,sourceLinks,mediaIds:[...(prior?.mediaIds ?? [])]};
     if (utc) event.utcOffset = utc;
+    // These reviewed facts are not editable fields and must survive an update.
+    for (const key of ['sourceNote', 'programmeIsSinglePerformance']) {
+      if (prior && Object.hasOwn(prior, key)) event[key] = prior[key];
+    }
 
     const normalized = (record) => [record.title,record.dateLabel,record.time ?? '',record.city,record.venue]
       .map((value) => value.normalize('NFKC').replace(/\s+/g,'').toLowerCase()).join('\n');
@@ -282,7 +316,8 @@
     fillForm(archive.events.events.find((event) => event.id === existing.value));
   });
   fields.programmeStatus.addEventListener('change',showWorks);
-  form.addEventListener('input',() => { hideResult(); feedback.textContent = ''; });
+  form.addEventListener('input',() => { hideResult(); feedback.textContent = ''; updateSourceRequirements(); });
+  fields.status.addEventListener('change', updateSourceRequirements);
   profileForm.addEventListener('input',() => { hideResult(profileResult,[profileDownload]); profileFeedback.textContent = ''; });
   profileForm.addEventListener('submit',(submission) => {
     submission.preventDefault();
