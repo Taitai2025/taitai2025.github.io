@@ -160,23 +160,33 @@
     let paused = false;
     let hovered = false;
     let inView = true;
-    let changing = false;
+    let pending = null;
     let pointerToggleAction = null;
     let timer;
-    let finishTransition;
     const unavailable = new Set();
 
     function stop() { window.clearTimeout(timer); }
     function mayPlay() { return !paused && !hovered && inView && !document.hidden && !reduced(); }
     function schedule() {
       stop();
-      if (mayPlay() && !changing) timer = window.setTimeout(() => go(current + 1, false), interval);
+      if (mayPlay() && !pending) timer = window.setTimeout(() => go(current + 1, false), interval);
     }
     function playbackState() {
       toggle.disabled = reduced();
       toggle.textContent = reduced() ? '自动切换已关闭' : paused ? '播放自动切换' : '暂停自动切换';
       root.dataset.photoPlayback = reduced() || paused ? 'paused' : 'playing';
       schedule();
+    }
+    function clearTransition() {
+      if (!pending) return;
+      window.clearTimeout(pending.timer);
+      frames[pending.target].classList.remove('is-entering');
+      pending = null;
+    }
+    function pauseRotation() {
+      paused = true;
+      if (pending && !pending.manual) clearTransition();
+      playbackState();
     }
     function expose(index) {
       frames.forEach((frame, n) => {
@@ -224,29 +234,35 @@
       });
     }
     async function go(index, manual = true) {
-      if (manual) { paused = true; playbackState(); }
-      if (changing) return;
+      if (manual) pauseRotation();
+      if (pending) return;
       const target = (index + frames.length) % frames.length;
       if (target === current) return;
       if (!manual && unavailable.has(target)) { paused = true; playbackState(); return; }
-      changing = true;
+      const transition = {target, manual};
+      pending = transition;
       stop();
       try {
         await ready(frames[target].querySelector('img'));
       } catch {
+        if (pending !== transition) return;
         unavailable.add(target);
-        changing = false;
+        clearTransition();
         paused = true;
         if (manual) announcement.textContent = '这张图片暂时无法加载，保留当前照片。仍可阅读影像记录中的图注和出处。';
         playbackState();
         return;
       }
-      if (!manual && !mayPlay()) { changing = false; schedule(); return; }
+      if (pending !== transition) return;
+      if (!manual && !mayPlay()) {
+        clearTransition();
+        schedule();
+        return;
+      }
       function finish() {
-        if (!changing) return;
-        window.clearTimeout(finishTransition);
+        if (pending !== transition) return;
+        clearTransition();
         expose(target);
-        changing = false;
         if (manual) announcement.textContent = `第 ${target + 1} 张，共 ${frames.length} 张：${frames[target].querySelector('[data-photo-caption]')?.textContent || ''}`;
         schedule();
       }
@@ -255,7 +271,7 @@
         // Keep the old photograph opaque behind the incoming one. Captions
         // switch only after the dissolve, so their text never overlaps.
         frames[target].classList.add('is-entering');
-        finishTransition = window.setTimeout(finish, 1850);
+        transition.timer = window.setTimeout(finish, 1850);
       }
     }
     root.classList.add('is-enhanced');
@@ -268,10 +284,11 @@
       paused = event.detail > 0 && pointerToggleAction !== null ? pointerToggleAction : !paused;
       pointerToggleAction = null;
       announcement.textContent = paused ? '自动切换已暂停。' : '自动切换已开始。';
-      playbackState();
+      if (paused) pauseRotation();
+      else playbackState();
     });
-    // Keyboard focus stops rotation until the reader explicitly starts it.
-    root.addEventListener('focusin', () => { paused = true; playbackState(); });
+    // Keyboard focus also stops an automatic transfer that has already started.
+    root.addEventListener('focusin', pauseRotation);
     root.addEventListener('pointerenter', () => { hovered = true; stop(); });
     root.addEventListener('pointerleave', () => { hovered = false; schedule(); });
     stack.addEventListener('keydown', event => {

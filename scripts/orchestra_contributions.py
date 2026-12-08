@@ -304,7 +304,12 @@ def event_html(record,event):
         item=media[mid];url=media_url(slug,item)
         image=''
         if item['publicDisplayApproved'] and item['kind'] in {'photo','poster'} and not urlsplit(url).path.lower().endswith('.pdf'):
-            image=f'<a href="{e(url)}"><img src="{e(url)}" alt="{e(item["caption"])}" loading="lazy" decoding="async"></a>'
+            width, height = item.get('width'), item.get('height')
+            dimensions = ''
+            if all(type(size) is int and 0 < size <= 10000 for size in (width, height)):
+                dimensions = f' width="{width}" height="{height}"'
+            image = (f'<a href="{e(url)}"><img src="{e(url)}" alt="{e(item["caption"])}"'
+                     f'{dimensions} loading="lazy" decoding="async"></a>')
         pictures+=f'<figure>{image}<figcaption><a href="{e(url)}">{e(item["caption"])}</a> · {e(item["credit"])} · <a href="{e(item["sourceUrl"])}">原始出处</a><p>{e(item["rights"])}</p></figcaption></figure>'
     source_note=f'<p class="meta">{e(event["sourceNote"])}</p>' if event.get('sourceNote') else ''
     sources=source_html(event['sourceLinks']) if event['sourceLinks'] else ''
