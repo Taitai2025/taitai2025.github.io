@@ -90,7 +90,7 @@ const results = input.cases.map(test => {
   const context = {URLSearchParams, location, setTimeout: fn => fn(),
     history: {state: null, replaceState(_state, _title, url) { saved = url; }},
     document: {querySelector(name) { return name === '[data-filters]' ? form : name === '[data-filter-status]' ? status : empty; },
-      querySelectorAll() { return nodes; }}};
+      querySelectorAll(name) { return name === '[data-entry]' ? nodes : []; }}};
   vm.runInNewContext(script, context);
   const actual = nodes.filter(node => !node.hidden).map(node => node.id);
   listeners.input();
