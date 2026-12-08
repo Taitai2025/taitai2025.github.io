@@ -238,12 +238,103 @@ if "板胡" not in FAMILIES["弦乐与低音"].split():
     FAMILIES["弦乐与低音"] += " 板胡"
 
 
+# AWA / CARMEN SOURCE LABELS
+# These scoped mappings describe file groups, not a performer headcount.
+SCOPE_NOTES["awashan"] = (
+    "依据34页正式总谱保留133小节、30个器乐分谱单元；高音笙I／II、扬琴I／II仍为联合分谱。"
+    "打击I—VII保留原分工，具体乐器与换奏见谱；低音管按民族管乐标示，原名不变。"
+    "文件索引不推定演奏员人数或兼奏安排。"
+)
+SCOPE_NOTES["carmen-suite-peng-xiuwen"] = (
+    "比才作曲、彭修文改编；四章共89个乐章分谱单元，归为27个全曲分谱单元。"
+    "中音、次中音唢呐及第四章的大钹、铃鼓按复核声部分开；原联合谱表分工见校勘说明。"
+    "大马头琴、低音马头琴保留原称；未配器的乐章不另造休止谱。文件索引不代表到场人数。"
+)
+WORK_SOURCE_GROUPS["awashan"] = {'梆笛 I（兼小笛）': (['梆笛', '小笛'], []),
+ '曲笛 II': (['曲笛'], []),
+ '大笛 I': (['大笛'], []),
+ '大笛 II（兼洞箫）': (['大笛', '洞箫'], []),
+ '加键高音唢呐': (['加键高音唢呐'], []),
+ '加键中音唢呐': (['加键中音唢呐'], []),
+ '加键次中音唢呐': (['加键次中音唢呐'], []),
+ '加键低音唢呐': (['加键低音唢呐'], []),
+ '高音笙 I／II（联合分谱）': (['高音笙'], []),
+ '中音笙': (['中音笙'], []),
+ '低音笙': (['低音笙'], []),
+ '中音管': (['中音管'], []),
+ '低音管': (['低音管（民族管乐）'], []),
+ '柳琴': (['柳琴'], []),
+ '琵琶': (['琵琶'], []),
+ '扬琴 I／II': (['扬琴'], []),
+ '三弦': (['三弦'], []),
+ '中阮': (['中阮'], []),
+ '高胡／板胡': (['高胡', '板胡'], []),
+ '二胡': (['二胡'], []),
+ '中胡': (['中胡'], []),
+ '大提琴': (['大提琴'], []),
+ '低音提琴': (['低音提琴'], []),
+ '打击 I': ([], ['原打击 I 分工；具体乐器及换奏见分谱']),
+ '打击 II': ([], ['原打击 II 分工；具体乐器及换奏见分谱']),
+ '打击 III': ([], ['原打击 III 分工；具体乐器及换奏见分谱']),
+ '打击 IV': ([], ['原打击 IV 分工；具体乐器及换奏见分谱']),
+ '打击 V': ([], ['原打击 V 分工；具体乐器及换奏见分谱']),
+ '打击 VI': ([], ['原打击 VI 分工；具体乐器及换奏见分谱']),
+ '打击 VII': ([], ['原打击 VII 分工；具体乐器及换奏见分谱'])}
+WORK_SOURCE_GROUPS["carmen-suite-peng-xiuwen"] = {'短膜笛／长膜笛Ⅰ': (['短膜笛', '长膜笛'], []),
+ '短膜笛': (['短膜笛'], []),
+ '长膜笛 I（兼短膜笛）': (['短膜笛', '长膜笛'], []),
+ '长膜笛': (['长膜笛'], []),
+ '长膜笛（降E）': (['长膜笛'], []),
+ '长膜笛 II': (['长膜笛'], []),
+ '新笛': (['新笛'], []),
+ '高音笙': (['高音笙'], []),
+ '中音笙': (['中音笙'], []),
+ '唢呐': (['唢呐'], []),
+ '中音唢呐': (['中音唢呐'], []),
+ '次中音唢呐': (['次中音唢呐'], []),
+ '低音唢呐': (['低音唢呐'], []),
+ '低音喉管': (['低音喉管'], []),
+ '扬琴': (['扬琴'], []),
+ '柳琴': (['柳琴'], []),
+ '琵琶': (['琵琶'], []),
+ '中阮': (['中阮'], []),
+ '三弦': (['三弦'], []),
+ '大阮': (['大阮'], []),
+ '筝': (['古筝'], []),
+ '三角铁': (['三角铁'], []),
+ '大钹（兼铃）': (['大钹', '铃'], []),
+ '大钹': (['大钹'], []),
+ '响板': (['响板'], []),
+ '铃鼓': (['铃鼓'], []),
+ '定音鼓': (['定音鼓'], []),
+ '高胡': (['高胡'], []),
+ '二胡': (['二胡'], []),
+ '中胡': (['中胡'], []),
+ '大马头琴': (['大马头琴'], []),
+ '低音马头琴': (['低音马头琴'], [])}
+# Do not change the generic CATEGORY snapshot used by existing works.
+# The qualified bass guan value avoids colliding with the existing Western
+# "低音管" checkbox; the actual source label remains visible as "低音管".
+for _family, _names in {
+    "民族管乐": ["洞箫", "加键高音唢呐", "加键中音唢呐", "加键次中音唢呐", "加键低音唢呐", "中音管", "低音管（民族管乐）"],
+    "弦乐与低音": ["大马头琴", "低音马头琴"],
+}.items():
+    for _name in _names:
+        if _name not in FAMILIES[_family].split():
+            FAMILIES[_family] += " " + _name
+# END AWA / CARMEN SOURCE LABELS
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if prefix := WORK_FILE_TITLE_PREFIXES.get(slug):
         stem = stem.removeprefix(prefix)
     if slug == "jiangjun-ling-limo":
         stem = re.sub(r"^(?:bangdi|qudi|sheng|yangqin|pipa|zhongruan|zheng|dagu|erhu[12])_", "", stem)
+    if slug == "awashan":
+        stem = re.sub(r"^[WP]\d{2}_", "", stem)
+    elif slug == "carmen-suite-peng-xiuwen":
+        stem = re.sub(r"^C\d{2}[ATP]?_", "", stem)
     if slug in RECOVERED_SCORE_SLUGS:
         stem = re.sub(r"^M[1-4]_[^_]+_", "", stem)
         stem = re.sub(r"^P\d+(?:[A-Z]+|_[A-Z]+)?_", "", stem)

@@ -3213,5 +3213,74 @@
     ],
     "partCount": 32,
     "priority": 0
+  },
+  {
+    "title": "滇西土风三首Ⅰ·阿佤山",
+    "slug": "awashan",
+    "version": "2026-12-08 · 简谱与矢量总谱独立复核版",
+    "note": "郭文景作曲。依据用户补充的34页正式总谱，保留全曲133小节及30个器乐分谱单元。单乐章；每个单元均有固定调／首调、带／不带主旋律提示四版。高音笙I／II、扬琴I／II的联合分谱和打击I—VII的原分工保留，分谱数不等于演奏员人数。",
+    "combined": [
+      {
+        "bytes": 16338830,
+        "sha256": "2423de24e55c1cec32b7e61df41e9e341c94d4b14d2e97faba7520f2251168b7",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-awashan-20261208-v1/awashan-combined.pdf",
+        "label": "全套120份简谱分谱合订本",
+        "pages": 638
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 33445260,
+        "sha256": "0d24cea749ec3a2d72f59218e70589dc85d37a96dcb86084a28887fe7771d79b",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-awashan-20261208-v1/awashan-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 120
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 6178395,
+        "sha256": "e62c6d8eab701e17c3d70fe4b1e84604c8aa353fbc73688dd69cd0f4196e3cc2",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-awashan-20261208-v1/awashan-staff-full-score.pdf",
+        "label": "完整矢量五线谱总谱",
+        "pages": 35
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 63179981,
+        "sha256": "7cd69864e5a7870db3ea54811f2b461dc466dcd72f6ce4135af598e8648c634f",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-awashan-20261208-v1/awashan-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含 MusicXML、SVG／MEI 与独立审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "郭文景",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "阿佤山",
+      "滇西土风三首",
+      "郭文景",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "SVG",
+      "MEI"
+    ],
+    "summary": "30个器乐分谱单元，共120份独立简谱、635页音乐；总合订本638页，另有35页矢量五线谱总谱。完整包含各独立PDF、简谱合订本、矢量总谱、源语义与排印MusicXML、SVG／MEI及独立审查记录。",
+    "quality": "独立内容与实际版面复核已闭合必改项；交付文件身份、完整性及口令保护已核验",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容、简谱实际版面与矢量总谱分别独立审查；覆盖范围和继承核验在报告中分列。简谱采用紧凑行距并核对行末对齐，主旋律线为注明来源的编辑提示。打击III第102小节孤立小点、洞箫换大笛提示及第131—132小节羽状符杠等处理见谱本说明。源语义与排印MusicXML分别交付，复杂图形的可见效果以矢量PDF／SVG及排印文件为准。本次为制谱质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "郭文景作曲；以用户补充的34页正式总谱为记谱底本。署名、原谱疑义、编辑处理及逐轮审查记录随完整交付包保留。",
+    "movements": [
+      "Ⅰ·阿佤山（第1—133小节；本次交付为单乐章）"
+    ],
+    "partCount": 120,
+    "priority": 0
   }
 ]
