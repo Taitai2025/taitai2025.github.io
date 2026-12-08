@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Exercise credential boundaries in the direct-part publisher without network."""
 import importlib.util
+import json
+from tempfile import TemporaryDirectory
 import io
 from email.message import Message
 from pathlib import Path
@@ -18,6 +20,55 @@ SPEC.loader.exec_module(publisher)
 FAKE_TOKEN = "fake-workflow-token-for-unit-tests"
 TAG = "minyue-jianpu-gb2025-qiaoran-20261205-v1"
 METADATA = f"{publisher.API}/releases/tags/{TAG}"
+
+
+class VersionedIndexes(unittest.TestCase):
+    def test_splits_editions_and_rejects_collisions_on_existing_versions(self):
+        record = {"path": f"parts/qiaoran/{TAG}-0123456789abcdef/0001.pdf",
+                  "bytes": 1024, "sha256": "a" * 64, "pages": 4}
+        old_tag = "minyue-jianpu-20261130"
+        older = {**record, "path": record["path"].replace(TAG, old_tag)}
+        manifest = {"qiaoran": {"笙.pdf": record, "笛.pdf": older}}
+        editions = publisher.versioned_manifests(manifest)
+        current_path = f"{publisher.VERSIONED_INDEX}/qiaoran/{TAG}.json"
+        old_path = f"{publisher.VERSIONED_INDEX}/qiaoran/{old_tag}.json"
+        self.assertEqual(set(editions), {old_path, current_path})
+        self.assertEqual(json.loads(editions[current_path]), {"qiaoran": {"笙.pdf": record}})
+        self.assertEqual(json.loads(editions[old_path]), {"qiaoran": {"笛.pdf": older}})
+        with TemporaryDirectory() as directory:
+            destination = Path(directory)
+            publisher.write_versioned_indexes(destination, manifest)
+            publisher.write_versioned_indexes(destination, manifest)
+            with self.assertRaisesRegex(ValueError, "Release index collision"):
+                publisher.write_versioned_indexes(destination, {
+                    "qiaoran": {"笙.pdf": {**record, "bytes": 2048}},
+                })
+            self.assertEqual((destination / current_path).read_bytes(), editions[current_path])
+            self.assertEqual((destination / old_path).read_bytes(), editions[old_path])
+        with self.assertRaisesRegex(ValueError, "Unrecognized published PDF path"):
+            publisher.versioned_manifests({"another": {"笙.pdf": record}})
+
+    def test_branch_backfills_even_if_the_legacy_index_did_not_change(self):
+        with TemporaryDirectory() as directory:
+            scratch = Path(directory)
+            branch = object.__new__(publisher.AssetBranch)
+            record = {"path": f"parts/qiaoran/{TAG}-0123456789abcdef/0001.pdf"}
+            branch.manifest = {"qiaoran": {"笙.pdf": record}}
+            branch.members = {publisher.MANIFEST: "original"}
+            branch.pending = 0
+            relative = f"{publisher.VERSIONED_INDEX}/qiaoran/{TAG}.json"
+            with patch.object(branch, "git", return_value="index-oid") as git, \
+                    patch.object(branch, "set_blob") as stage, patch.object(branch, "commit"):
+                branch.publish_manifest(branch.manifest, scratch)
+                stage.assert_called_once_with(relative, "index-oid")
+                git.assert_called_once()
+            branch.members[relative] = "index-oid"
+            branch.pending = 0
+            with patch.object(branch, "git", return_value="index-oid"), \
+                    patch.object(branch, "set_blob") as stage, patch.object(branch, "commit"):
+                branch.publish_manifest(branch.manifest, scratch)
+                stage.assert_not_called()
+                self.assertEqual(branch.pending, 0)
 
 
 class MemoryHTTP(BaseHandler):

@@ -15,7 +15,8 @@ const example = Uint8Array.from(Buffer.from('%PDF-1.7\nsynthetic fixture'));
 const sha256 = createHash('sha256').update(example).digest('hex');
 const settle = () => new Promise(resolve => setTimeout(resolve, 20));
 
-function setup({manifestStatus = 200, pdfViewerEnabled = true, rejectPDF = false, corruptPDF = false} = {}) {
+function setup({manifestStatus = 200, indexStatus = 200, pdfViewerEnabled = true,
+  rejectPDF = false, corruptPDF = false, tag = 'minyue-jianpu-20261127'} = {}) {
   const dom = new JSDOM(page, {
     url: 'https://taitai2025.github.io/scores/work/huahaoyueyuan/',
     runScripts: 'outside-only',
@@ -24,13 +25,15 @@ function setup({manifestStatus = 200, pdfViewerEnabled = true, rejectPDF = false
   const { window } = dom;
   const parts = [...window.document.querySelectorAll('[data-filename]')];
   const [valid, wrongPages, wrongTag, wrongWork] = parts;
-  const asset = row => ({path, sha256, bytes: example.length, pages: Number(row.dataset.partPages)});
+  const requestedPDF = path.replace('minyue-jianpu-20261127', tag);
+  window.document.querySelector('[data-part-work]').dataset.partTags = tag;
+  const asset = row => ({path: requestedPDF, sha256, bytes: example.length, pages: Number(row.dataset.partPages)});
   const manifest = {
     [slug]: {
       [valid.dataset.filename]: asset(valid),
       [wrongPages.dataset.filename]: {...asset(wrongPages), pages: -1},
-      [wrongTag.dataset.filename]: {...asset(wrongTag), path: path.replace('20261127', '20261126')},
-      [wrongWork.dataset.filename]: {...asset(wrongWork), path: path.replace(slug, 'qin-bingmayong')},
+      [wrongTag.dataset.filename]: {...asset(wrongTag), path: requestedPDF.replace(tag, 'minyue-jianpu-20261125')},
+      [wrongWork.dataset.filename]: {...asset(wrongWork), path: requestedPDF.replace(slug, 'qin-bingmayong')},
     },
   };
   const stats = {calls: [], revoked: [], blob: null};
@@ -44,10 +47,13 @@ function setup({manifestStatus = 200, pdfViewerEnabled = true, rejectPDF = false
   window.URL.revokeObjectURL = url => stats.revoked.push(url);
   window.fetch = async (url, options) => {
     stats.calls.push({url, options});
+    if (url.endsWith(`direct-parts/${slug}/${tag}.json`)) {
+      return {ok: indexStatus === 200, json: async () => manifest};
+    }
     if (url.endsWith('direct-parts.json')) {
       return {ok: manifestStatus === 200, json: async () => manifest};
     }
-    assert.equal(url, raw + path);
+    assert.equal(url, raw + requestedPDF);
     if (rejectPDF) throw new Error('simulated network failure');
     const data = example.slice();
     if (corruptPDF) data[data.length - 1] ^= 1;
@@ -58,10 +64,13 @@ function setup({manifestStatus = 200, pdfViewerEnabled = true, rejectPDF = false
 }
 
 test('adds a link only for an indexed file in the current release', async () => {
-  const {dom, window, valid} = setup();
+  const {dom, window, valid, stats} = setup();
   await settle();
   assert.equal(window.document.querySelectorAll('[data-part-pdf-link]').length, 1);
   assert.equal(valid.querySelector('a').href, raw + path);
+  assert.deepEqual(stats.calls.map(call => call.url), [
+    raw + `scores/data/direct-parts/${slug}/minyue-jianpu-20261127.json`,
+  ]);
   dom.window.close();
 });
 
@@ -110,8 +119,30 @@ test('retains the direct link if a mobile browser lacks a native PDF viewer', as
   dom.window.close();
 });
 
+test('falls back to the legacy index once if the narrower index was not published', async () => {
+  const {dom, valid, stats} = setup({indexStatus: 404});
+  await settle();
+  assert.equal(valid.querySelector('a').href, raw + path);
+  assert.deepEqual(stats.calls.map(call => call.url), [
+    raw + `scores/data/direct-parts/${slug}/minyue-jianpu-20261127.json`,
+    raw + 'scores/data/direct-parts.json',
+  ]);
+  dom.window.close();
+});
+
+test('a retained version opens its own copy of a part with the same name', async () => {
+  const tag = 'minyue-jianpu-20261126';
+  const {dom, valid, stats} = setup({tag, manifestStatus: 404});
+  await settle();
+  assert.equal(valid.querySelector('a').href, raw + path.replace('minyue-jianpu-20261127', tag));
+  assert.deepEqual(stats.calls.map(call => call.url), [
+    raw + `scores/data/direct-parts/${slug}/${tag}.json`,
+  ]);
+  dom.window.close();
+});
+
 test('leaves archive downloads visible when there is no release manifest', async () => {
-  const {dom, window} = setup({manifestStatus: 404});
+  const {dom, window} = setup({manifestStatus: 404, indexStatus: 404});
   await settle();
   assert.equal(window.document.querySelectorAll('[data-part-pdf-link]').length, 0);
   assert.match(window.document.querySelector('#files a[href$=".zip"]').href, /\.zip$/);

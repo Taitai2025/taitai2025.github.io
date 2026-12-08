@@ -4,8 +4,10 @@
 
   const raw = 'https://raw.githubusercontent.com/Taitai2025/taitai2025.github.io/score-pdf-files/';
   const validPath = /^parts\/([a-z0-9-]+)\/([a-z0-9-]+)-[a-f0-9]{16}\/(\d{4})\.pdf$/;
-  const tags = new Set(index.dataset.partTags.split(' '));
+  const safeComponent = /^[a-z0-9-]+$/;
+  const tags = new Set(index.dataset.partTags.split(' ').filter(tag => safeComponent.test(tag)));
   const slug = index.dataset.partWork;
+  if (!safeComponent.test(slug) || !tags.size) return;
   const template = index.querySelector('[data-part-pdf-preview]');
   const records = new WeakMap();
   let dialog;
@@ -81,14 +83,28 @@
     void showPreview(link, records.get(link));
   });
 
+  async function readParts(path, versioned = false) {
+    try {
+      const response = await fetch(raw + path, {referrerPolicy: 'no-referrer'});
+      if (!response.ok) return null;
+      const manifest = await response.json();
+      if (!manifest || !Object.hasOwn(manifest, slug)) return null;
+      if (versioned && Object.keys(manifest).length !== 1) return null;
+      const parts = manifest[slug];
+      if (parts && typeof parts === 'object' && !Array.isArray(parts) && Object.keys(parts).length) return parts;
+    } catch (error) {
+      // Older release indexes may be absent. Try the shared index if needed.
+    }
+    return null;
+  }
+
   async function addPublishedLinks() {
     try {
-      const response = await fetch(raw + 'scores/data/direct-parts.json', {referrerPolicy: 'no-referrer'});
-      if (!response.ok) return;
-      const manifest = await response.json();
-      if (!manifest || !Object.hasOwn(manifest, slug)) return;
-      const parts = manifest[slug];
-      if (!parts || typeof parts !== 'object') return;
+      const indexes = await Promise.all([...tags].map(tag => readParts(
+        `scores/data/direct-parts/${slug}/${tag}.json`, true,
+      )));
+      const legacy = indexes.includes(null) ? await readParts('scores/data/direct-parts.json') : null;
+      const parts = Object.assign(Object.create(null), legacy, ...indexes);
       for (const row of index.querySelectorAll('[data-filename][data-part-pages]')) {
         const filename = row.dataset.filename;
         if (!Object.hasOwn(parts, filename)) continue;
