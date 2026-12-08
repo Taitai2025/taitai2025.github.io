@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-400f4f7725de65-202612161930@taitai2025.github.io
+DTSTAMP:20261208T091706Z
+DTSTART:20261216T113000Z
+SUMMARY:李博作品专场音乐会
+LOCATION:上海 · 上音歌剧院·歌剧厅
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n上音歌剧院
+  · 李博作品专场海报：https://ticketimg.syoperahouse.com/pic/thea
+ tre/edae76d03dc81ff1.jpg
+URL:https://ticketimg.syoperahouse.com/pic/theatre/edae76d03dc81ff1.jpg
+END:VEVENT
+END:VCALENDAR

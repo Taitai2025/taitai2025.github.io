@@ -329,6 +329,12 @@
       "url": "https://m.weibo.cn/2/detail/5372440129573028",
       "name": "成都永陵博物馆 · 官方微博演出预告",
       "mode": "manual"
+    },
+    {
+      "id": "syopera-libo-works-dec-2026",
+      "name": "上音歌剧院 · 李博作品专场海报",
+      "url": "https://ticketimg.syoperahouse.com/pic/theatre/edae76d03dc81ff1.jpg",
+      "mode": "manual"
     }
   ]
 }

@@ -42,6 +42,7 @@ jobs:
             scores/events/calendar.json
             scores/events/calendar.ics
             scores/events/index.html
+            scores/events/programmes/index.html
           retention-days: 21
           if-no-files-found: warn
       - name: Propose a reviewable update without overwriting a branch
@@ -51,7 +52,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add -- scores/events/data.json scores/events/calendar.json scores/events/calendar.ics scores/events/ics scores/events/index.html
+          git add -- scores/events/data.json scores/events/calendar.json scores/events/calendar.ics scores/events/ics scores/events/index.html scores/events/programmes/index.html
           if git diff --cached --quiet; then
             echo 'No calendar change; no pull request needed.' >> "$GITHUB_STEP_SUMMARY"
             exit 0
