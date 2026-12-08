@@ -179,7 +179,13 @@ await check('SEO describes real entries and uses real local photographs', async 
       assert.ok(fs.existsSync(path.join(root, socialImage.pathname)));
       assert.ok(s.q('meta[property="og:image:alt"]').content.length > 10);
       const schema = JSON.parse(s.q('script[type="application/ld+json"]').textContent);
-      assert.ok(schema['@graph'].some(node => node['@type'] === 'BreadcrumbList'));
+      const trail = schema['@graph'].find(node => node['@type'] === 'BreadcrumbList');
+      const brand = s.q('meta[property="og:site_name"]').content;
+      assert.equal(brand, '国乐同台');
+      assert.equal(trail.itemListElement[0].name, brand);
+      assert.equal(s.q('.orchestra-breadcrumbs a[href="/scores/"]').textContent, brand);
+      const page = schema['@graph'].find(node => node['@type'] === 'WebPage');
+      if (page) assert.ok(page.name.endsWith('｜' + brand));
       if (entry) {
         const group = schema['@graph'].find(node => node['@type'] === 'MusicGroup');
         assert.equal(group.name, entry.name);
