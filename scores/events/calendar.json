@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-08",
-  "lastRefreshAttemptAt": "2026-12-08T16:13:24+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T17:17:06+08:00",
   "events": [
     {
       "id": "event-f0e0c736ed959b",
@@ -85,30 +85,6 @@
       "reviewState": "source-verified"
     },
     {
-      "id": "event-c0543f196bc239",
-      "sourceId": "xinjiang-silk-road-2026",
-      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
-      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
-      "title": "民族管弦乐《山西印象》",
-      "sourceTitle": "民族管弦乐《山西印象》",
-      "performer": "山西省歌舞剧院民族乐团",
-      "venue": "乌鲁木齐音乐厅",
-      "city": "乌鲁木齐",
-      "starts": [
-        "2026-12-11T21:00+08:00",
-        "2026-12-12T21:00+08:00"
-      ],
-      "kind": "民族管弦乐",
-      "evidence": "2026-12-11T21:00+08:00 / 2026-12-12T21:00+08:00 · 乌鲁木齐音乐厅",
-      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
-      "verifiedAt": "2026-11-30T03:13:41+08:00",
-      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
-      "verificationMethod": "official-poster-manual",
-      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
-      "reviewState": "source-verified",
-      "sourceEntry": "shan-xi-yin-xiang"
-    },
-    {
       "id": "event-dd287823246565",
       "sourceId": "xinjiang-silk-road-2026",
       "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
@@ -155,6 +131,30 @@
       "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
       "reviewState": "source-verified",
       "sourceEntry": "mu-ge-yu-shi"
+    },
+    {
+      "id": "event-c0543f196bc239",
+      "sourceId": "xinjiang-silk-road-2026",
+      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
+      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
+      "title": "民族管弦乐《山西印象》",
+      "sourceTitle": "民族管弦乐《山西印象》",
+      "performer": "山西省歌舞剧院民族乐团",
+      "venue": "乌鲁木齐音乐厅",
+      "city": "乌鲁木齐",
+      "starts": [
+        "2026-12-11T21:00+08:00",
+        "2026-12-12T21:00+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-11T21:00+08:00 / 2026-12-12T21:00+08:00 · 乌鲁木齐音乐厅",
+      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
+      "verifiedAt": "2026-11-30T03:13:41+08:00",
+      "lastAttemptAt": "2026-11-30T03:13:41+08:00",
+      "verificationMethod": "official-poster-manual",
+      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
+      "reviewState": "source-verified",
+      "sourceEntry": "shan-xi-yin-xiang"
     },
     {
       "id": "event-8eb4d52e08795b",
@@ -223,6 +223,28 @@
       "lastAttemptAt": "2026-12-08T14:10:45+08:00",
       "verificationMethod": "official-page-manual",
       "sourceSha256": "",
+      "reviewState": "source-verified"
+    },
+    {
+      "id": "event-400f4f7725de65",
+      "sourceId": "syopera-libo-works-dec-2026",
+      "sourceName": "上音歌剧院 · 李博作品专场海报",
+      "sourceUrl": "https://ticketimg.syoperahouse.com/pic/theatre/edae76d03dc81ff1.jpg",
+      "title": "李博作品专场音乐会",
+      "sourceTitle": "李博作品专场音乐会",
+      "starts": [
+        "2026-12-16T19:30+08:00"
+      ],
+      "city": "上海",
+      "venue": "上音歌剧院·歌剧厅",
+      "performer": "罗晶、汤晓风、陆轶文等",
+      "kind": "民族器乐专场",
+      "summary": "上音歌剧院官方目录列为公开售票。海报列出八项李博作品，涉及古筝、笙、扬琴、唢呐、箫、二胡、琵琶与钢琴。官网购票入口需要登录，请留意场馆最新公告。",
+      "sourceChannel": "organizer",
+      "verificationMethod": "official-poster-manual",
+      "verifiedAt": "2026-12-08T17:17:06+08:00",
+      "lastAttemptAt": "2026-12-08T17:17:06+08:00",
+      "sourceSha256": "0fb723569e650c2e5fece9834a7ccb48000394166c69705e7929858a000db3f9",
       "reviewState": "source-verified"
     },
     {
@@ -371,28 +393,6 @@
       "sourceEntry": "qi-ming-wei-xin"
     },
     {
-      "title": "周末音乐会“红旗漫卷·赓续征途”民族音乐会",
-      "sourceTitle": "周末音乐会“红旗漫卷·赓续征途”民族音乐会",
-      "venue": "南京江苏大剧院·音乐厅",
-      "city": "南京",
-      "starts": [
-        "2026-12-20T14:30+08:00"
-      ],
-      "performer": "",
-      "kind": "民族音乐会",
-      "evidence": "2026-12-20T14:30+08:00 · 南京江苏大剧院·音乐厅",
-      "id": "event-743c5d89ed3cd6",
-      "sourceId": "jscpa",
-      "sourceName": "江苏大剧院 · 官方微博公开公告",
-      "sourceUrl": "https://m.weibo.cn/2/detail/5364505309611275",
-      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-11-30T00:50:43+08:00",
-      "lastAttemptAt": "2026-11-30T00:50:43+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "2780b393f466cd05051b99eab1ca398193cc06735c7a34408ba4219fe7fdf28d",
-      "reviewState": "source-verified"
-    },
-    {
       "id": "event-bd6f78a0fab77f",
       "sourceId": "langfang-suzhou-shuiyun-new-year-2027",
       "sourceName": "丝绸之路国际艺术交流中心 · 官方微博公告",
@@ -419,6 +419,28 @@
         "丝竹交响（选段）",
         "复兴"
       ]
+    },
+    {
+      "title": "周末音乐会“红旗漫卷·赓续征途”民族音乐会",
+      "sourceTitle": "周末音乐会“红旗漫卷·赓续征途”民族音乐会",
+      "venue": "南京江苏大剧院·音乐厅",
+      "city": "南京",
+      "starts": [
+        "2026-12-20T14:30+08:00"
+      ],
+      "performer": "",
+      "kind": "民族音乐会",
+      "evidence": "2026-12-20T14:30+08:00 · 南京江苏大剧院·音乐厅",
+      "id": "event-743c5d89ed3cd6",
+      "sourceId": "jscpa",
+      "sourceName": "江苏大剧院 · 官方微博公开公告",
+      "sourceUrl": "https://m.weibo.cn/2/detail/5364505309611275",
+      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
+      "verifiedAt": "2026-11-30T00:50:43+08:00",
+      "lastAttemptAt": "2026-11-30T00:50:43+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "2780b393f466cd05051b99eab1ca398193cc06735c7a34408ba4219fe7fdf28d",
+      "reviewState": "source-verified"
     },
     {
       "title": "“风华国韵”河南民族乐团专场音乐会",
@@ -655,29 +677,6 @@
       "summary": "节目依售票页公布，包括竹笛协奏《楚颂》、古筝协奏《如是》与《太阳颂》。"
     },
     {
-      "sourceId": "langfang-guangbo-new-year-2027",
-      "sourceName": "丝绸之路国际艺术交流中心 · 官方微博公告",
-      "sourceUrl": "https://www.sina.cn/news/detail/5361938419680151.html",
-      "title": "大型民族交响戏剧《山河如愿》",
-      "starts": [
-        "2026-12-31T19:30+08:00"
-      ],
-      "performer": "中国广播民族乐团",
-      "city": "廊坊",
-      "venue": "丝绸之路国际艺术交流中心·歌剧厅",
-      "kind": "国乐舞台与跨界",
-      "summary": "中国广播民族乐团 2027 新年音乐会，结合民族管弦乐、戏剧、合唱与朗诵。",
-      "id": "event-fa9bb52bb9891e",
-      "sourceTitle": "大型民族交响戏剧《山河如愿》",
-      "evidence": "2026-12-31T19:30+08:00 · 丝绸之路国际艺术交流中心·歌剧厅",
-      "firstVerifiedAt": "2026-12-08T14:10:45+08:00",
-      "verifiedAt": "2026-12-08T14:10:45+08:00",
-      "lastAttemptAt": "2026-12-08T14:10:45+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "",
-      "reviewState": "source-verified"
-    },
-    {
       "sourceId": "rizhao-chuguang-tianlai-new-year-2027",
       "sourceName": "山东海洋文旅 · 主办方公告（澎湃号转载）",
       "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34644466",
@@ -708,25 +707,26 @@
       "reviewState": "source-verified"
     },
     {
-      "title": "谭盾《太空·贝多芬》2027新年音乐会",
-      "sourceTitle": "谭盾《太空·贝多芬》2027新年音乐会",
-      "venue": "海心剧院",
-      "city": "上海",
+      "sourceId": "langfang-guangbo-new-year-2027",
+      "sourceName": "丝绸之路国际艺术交流中心 · 官方微博公告",
+      "sourceUrl": "https://www.sina.cn/news/detail/5361938419680151.html",
+      "title": "大型民族交响戏剧《山河如愿》",
       "starts": [
-        "2027-01-01T19:30+08:00"
+        "2026-12-31T19:30+08:00"
       ],
-      "performer": "谭盾、王贝贝、上海歌剧院交响乐团与合唱团",
+      "performer": "中国广播民族乐团",
+      "city": "廊坊",
+      "venue": "丝绸之路国际艺术交流中心·歌剧厅",
       "kind": "国乐舞台与跨界",
-      "evidence": "2027-01-01T19:30+08:00 · 海心剧院",
-      "id": "event-50643e61247482",
-      "sourceId": "shanghai-putuo-tan-dun",
-      "sourceName": "上海普陀文旅 · 海心剧院演出公告",
-      "sourceUrl": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
-      "firstVerifiedAt": "2026-11-30T03:17:05+08:00",
-      "verifiedAt": "2026-12-08T15:04:45+08:00",
-      "lastAttemptAt": "2026-12-08T15:04:45+08:00",
-      "verificationMethod": "official-page-parser",
-      "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
+      "summary": "中国广播民族乐团 2027 新年音乐会，结合民族管弦乐、戏剧、合唱与朗诵。",
+      "id": "event-fa9bb52bb9891e",
+      "sourceTitle": "大型民族交响戏剧《山河如愿》",
+      "evidence": "2026-12-31T19:30+08:00 · 丝绸之路国际艺术交流中心·歌剧厅",
+      "firstVerifiedAt": "2026-12-08T14:10:45+08:00",
+      "verifiedAt": "2026-12-08T14:10:45+08:00",
+      "lastAttemptAt": "2026-12-08T14:10:45+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
       "reviewState": "source-verified"
     },
     {
@@ -757,6 +757,28 @@
         "丝绸之路",
         "龙舞"
       ]
+    },
+    {
+      "title": "谭盾《太空·贝多芬》2027新年音乐会",
+      "sourceTitle": "谭盾《太空·贝多芬》2027新年音乐会",
+      "venue": "海心剧院",
+      "city": "上海",
+      "starts": [
+        "2027-01-01T19:30+08:00"
+      ],
+      "performer": "谭盾、王贝贝、上海歌剧院交响乐团与合唱团",
+      "kind": "国乐舞台与跨界",
+      "evidence": "2027-01-01T19:30+08:00 · 海心剧院",
+      "id": "event-50643e61247482",
+      "sourceId": "shanghai-putuo-tan-dun",
+      "sourceName": "上海普陀文旅 · 海心剧院演出公告",
+      "sourceUrl": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
+      "firstVerifiedAt": "2026-11-30T03:17:05+08:00",
+      "verifiedAt": "2026-12-08T15:04:45+08:00",
+      "lastAttemptAt": "2026-12-08T15:04:45+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
+      "reviewState": "source-verified"
     },
     {
       "sourceId": "yantai-jinzhong-2027",
