@@ -134,22 +134,22 @@
   {
     "title": "节日序曲",
     "slug": "jieri-xuqu",
-    "version": "2026-12-08 · 张列改编版简谱与矢量总谱独立复核版",
+    "version": "2026-12-08 · 查阅口令修正版",
     "note": "施万春作曲、张列改编。依据指定57页总谱，重复的第16页只计一次；保留23个器乐分谱单元、24条谱表及全曲559小节。连续单乐章，每个分谱单元均有固定调／首调、带／不带主旋律提示四版。",
     "combined": [
       {
         "bytes": 27870760,
-        "sha256": "f5f9346f2f4363540c96dba34b4aa2639bbc13e8ca123794c85f8620a63c4d2c",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1/jieri-xuqu-combined.pdf",
+        "sha256": "48ba99457f33cac684a8f78d5a57a998dcfec0db8a25b7edbdd23ef49bc96c35",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v2/jieri-xuqu-combined.pdf",
         "label": "全套92份简谱分谱合订本",
         "pages": 1145
       }
     ],
     "parts": [
       {
-        "bytes": 39430877,
-        "sha256": "51f2a9936e939246bd889c8863e14edd1fa17c4820659f06b03747c8f788cbb5",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1/jieri-xuqu-parts-01.zip",
+        "bytes": 39430871,
+        "sha256": "665b42c7cf844c1aea5e49ba8742fd539202f99bb43d003ba15dc3adbdb9f89d",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v2/jieri-xuqu-parts-01.zip",
         "label": "全部独立简谱分谱 ZIP",
         "count": 92
       }
@@ -157,17 +157,17 @@
     "fullScores": [
       {
         "bytes": 12318971,
-        "sha256": "c7026d9e0f21e67280c77139d4c370b273b82256e8c4b9bf274faa87c4e7fce9",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1/jieri-xuqu-staff-full-score.pdf",
+        "sha256": "45fff97f231633b0f872c8204b6dbca9d47f0eacc9441f85f3c52a596f24ba88",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v2/jieri-xuqu-staff-full-score.pdf",
         "label": "矢量五线谱总谱 · 56页音乐及1页说明",
         "pages": 57
       }
     ],
     "packages": [
       {
-        "bytes": 111148590,
-        "sha256": "eb74d2823815234c7b244df498aba3a14cab5c8df12039172fca1c2f1c46a1cc",
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v1/jieri-xuqu-complete-protected.zip",
+        "bytes": 111160770,
+        "sha256": "41f0b86744d44c490fafeaf5cf22b80cc8ad9ca5376db6070d1bc5c3a6be6ecf",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jieri-xuqu-20261208-v2/jieri-xuqu-complete-protected.zip",
         "label": "完整交付 AES 加密 ZIP · 含五线分谱、MusicXML、SVG与审查"
       }
     ],
