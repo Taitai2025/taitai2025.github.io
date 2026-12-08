@@ -3,7 +3,8 @@
   'use strict';
   const form = document.querySelector('#event-filters');
   if (!form) return;
-  const cards = [...document.querySelectorAll('[data-event]')];
+  const list = document.querySelector('#event-list');
+  const cards = [...list.querySelectorAll('[data-event]')];
   const status = document.querySelector('#event-status');
   const empty = document.querySelector('#event-empty');
   const exportButton = document.querySelector('#export-filtered');
@@ -37,6 +38,7 @@
     const [from, to] = interval(today);
     let shows = 0, sessions = 0, exportable = 0;
     matches = new Map();
+    const visibleCards = [];
     for (const card of cards) {
       const stale = needsReview(card.dataset.review, card.dataset.verified, today);
       card.dataset.stale = String(stale);
@@ -48,7 +50,8 @@
       if (download) download.hidden = stale;
       if (reviewNote) reviewNote.hidden = !stale;
       const dates = JSON.parse(card.dataset.starts)
-        .filter(start => Date.parse(start) > now.getTime() && start.slice(0, 10) >= from && start.slice(0, 10) <= to);
+        .filter(start => Date.parse(start) > now.getTime() && start.slice(0, 10) >= from && start.slice(0, 10) <= to)
+        .sort();
       const visible = dates.length && (!q || card.dataset.search.toLocaleLowerCase().includes(q)) && (!city || card.dataset.city === city) && (!kind || card.dataset.kind === kind) && (!freshness || (freshness === 'fresh' ? !stale : stale));
       card.hidden = !visible;
       if (visible) {
@@ -62,7 +65,19 @@
       for (const time of card.querySelectorAll('.calendar-sessions time')) time.parentElement.hidden = !dates.includes(time.dateTime);
       const summary = card.querySelector('details > summary');
       if (summary) summary.textContent = `查看匹配的 ${dates.length} 个场次`;
-      if (visible) { const first = dates[0]; card.querySelector('.calendar-date span').textContent = `${first.slice(5, 7)}月`; card.querySelector('.calendar-date strong').textContent = first.slice(8, 10); }
+      if (visible) {
+        const first = dates[0];
+        visibleCards.push({card, first});
+        card.querySelector('.calendar-date span').textContent = `${first.slice(5, 7)}月`;
+        card.querySelector('.calendar-date strong').textContent = first.slice(8, 10);
+      }
+    }
+    const sorted = visibleCards.sort((left, right) => Date.parse(left.first) - Date.parse(right.first));
+    const current = [...list.children].filter(card => !card.hidden);
+    if (sorted.some(({card}, index) => card !== current[index])) {
+      const focused = document.activeElement;
+      list.append(...sorted.map(({card}) => card));
+      if (document.activeElement !== focused && list.contains(focused)) focused.focus({preventScroll: true});
     }
     const reversed = from > to;
     status.textContent = reversed ? '起始日期晚于结束日期，请调整日期范围。' : `找到 ${shows} 台演出，${sessions} 场 · 时间均为 UTC+8。`;

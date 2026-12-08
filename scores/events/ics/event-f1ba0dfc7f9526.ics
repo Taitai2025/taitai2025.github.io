@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-f1ba0dfc7f9526-202612221900@taitai2025.github.io
+DTSTAMP:20261208T062650Z
+DTSTART:20261222T110000Z
+SUMMARY:“风华国韵”河南民族乐团专场音乐会
+LOCATION:郑州 · 郑州大学主校区·中心体育馆
+DESCRIPTION:官方信息最后核验：2026-12-08。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n郑州大学 ·
+  校园演出通知：https://www.zzu.edu.cn/info/1442/89603.htm
+URL:https://www.zzu.edu.cn/info/1442/89603.htm
+END:VEVENT
+END:VCALENDAR

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-08",
-  "lastRefreshAttemptAt": "2026-12-08T14:10:45+08:00",
+  "lastRefreshAttemptAt": "2026-12-08T14:26:50+08:00",
   "events": [
     {
       "id": "event-f0e0c736ed959b",
@@ -370,6 +370,57 @@
       "reviewState": "source-verified"
     },
     {
+      "id": "event-bd6f78a0fab77f",
+      "sourceId": "langfang-suzhou-shuiyun-new-year-2027",
+      "sourceName": "丝绸之路国际艺术交流中心 · 官方微博公告",
+      "sourceUrl": "https://www.sina.cn/news/detail/5368099010250373.html",
+      "title": "“水韵江南”苏州民族管弦乐团2027新年音乐会",
+      "sourceTitle": "“水韵江南”苏州民族管弦乐团2027新年音乐会",
+      "city": "廊坊",
+      "venue": "丝绸之路国际艺术交流中心·音乐厅",
+      "performer": "苏州民族管弦乐团",
+      "kind": "民族管弦乐",
+      "starts": [
+        "2026-12-20T14:30+08:00"
+      ],
+      "evidence": "2026-12-20T14:30+08:00 · 丝绸之路国际艺术交流中心·音乐厅",
+      "firstVerifiedAt": "2026-12-08T14:26:50+08:00",
+      "verifiedAt": "2026-12-08T14:26:50+08:00",
+      "lastAttemptAt": "2026-12-08T14:26:50+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "姑苏·蝉鸣",
+        "雅",
+        "丝竹交响（选段）",
+        "复兴"
+      ]
+    },
+    {
+      "id": "event-f1ba0dfc7f9526",
+      "sourceId": "zzuniv-henan-fenghua-guoyun-2026",
+      "sourceName": "郑州大学 · 校园演出通知",
+      "sourceUrl": "https://www.zzu.edu.cn/info/1442/89603.htm",
+      "title": "“风华国韵”河南民族乐团专场音乐会",
+      "sourceTitle": "“风华国韵”河南民族乐团专场音乐会",
+      "city": "郑州",
+      "venue": "郑州大学主校区·中心体育馆",
+      "performer": "河南民族乐团",
+      "kind": "民族管弦乐",
+      "starts": [
+        "2026-12-22T19:00+08:00"
+      ],
+      "evidence": "2026-12-22T19:00+08:00 · 郑州大学主校区·中心体育馆",
+      "firstVerifiedAt": "2026-12-08T14:26:50+08:00",
+      "verifiedAt": "2026-12-08T14:26:50+08:00",
+      "lastAttemptAt": "2026-12-08T14:26:50+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified",
+      "summary": "郑州大学迎新年系列校园专场，入场安排以校方通知为准。"
+    },
+    {
       "sourceId": "ncpa-guoyun-youzhang-new-year-2027",
       "sourceName": "国家大剧院智慧管家 · 官方票务公告",
       "sourceUrl": "https://www.sina.cn/news/detail/5369916536128262.html",
@@ -499,9 +550,8 @@
     {
       "id": "event-b67ed6a34918b7",
       "sourceId": "chongqing-orchestra-new-year-2027",
-      "sourceName": "重庆大剧院场次 · 秀动售票页",
-      "sourceUrl": "https://www.showstart.com/event/316547",
-      "sourceChannel": "ticketing",
+      "sourceName": "重庆演艺集团 · 官方微博演出公告",
+      "sourceUrl": "https://www.sina.cn/news/detail/5370888322550212.html",
       "title": "重庆民族乐团2027新年音乐会",
       "sourceTitle": "重庆民族乐团2027新年音乐会",
       "performer": "重庆民族乐团",
@@ -513,10 +563,10 @@
       "kind": "民族管弦乐",
       "evidence": "2026-12-27T19:30+08:00 · 重庆大剧院·大剧场",
       "firstVerifiedAt": "2026-11-30T07:41:58+08:00",
-      "verifiedAt": "2026-11-30T07:41:58+08:00",
-      "lastAttemptAt": "2026-11-30T07:41:58+08:00",
+      "verifiedAt": "2026-12-08T14:26:50+08:00",
+      "lastAttemptAt": "2026-12-08T14:26:50+08:00",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "eee6a83b562a2596c22cfb81118e7c2c36d47564c576e0f1fecaf9818291359c",
+      "sourceSha256": "",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "龙跃东方",
