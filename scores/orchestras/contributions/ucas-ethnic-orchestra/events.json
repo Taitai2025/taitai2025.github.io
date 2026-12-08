@@ -389,13 +389,44 @@
       "title": "仲夏清韵·似是故人来",
       "date": "2023-06-18",
       "dateLabel": "2023-06-18",
-      "time": null,
+      "time": "18:30",
       "city": "北京",
-      "venue": "中国科学院大学玉泉路校区礼堂（校团委演出公告）",
+      "venue": "中国科学院大学玉泉路校区礼堂",
       "status": "completed",
       "description": "校团委的毕业季展演回顾确认本场演出共十首，链接中提供现场照片。",
-      "programmeStatus": "not-announced",
-      "programme": [],
+      "programmeStatus": "complete",
+      "programme": [
+        {
+          "title": "世间始终你好"
+        },
+        {
+          "title": "茉莉花"
+        },
+        {
+          "title": "瑶族舞曲"
+        },
+        {
+          "title": "人生的旋转木马"
+        },
+        {
+          "title": "印象国乐·大曲"
+        },
+        {
+          "title": "梁祝·化蝶"
+        },
+        {
+          "title": "邻家的龙猫"
+        },
+        {
+          "title": "大宅门·卢沟晓月"
+        },
+        {
+          "title": "北京喜讯到边寨"
+        },
+        {
+          "title": "春华秋实"
+        }
+      ],
       "sourceLinks": [
         {
           "label": "国科大新闻网毕业季展演报道",
@@ -410,7 +441,8 @@
       "mediaIds": [
         "ucas-ethnic-orchestra-2023-stage"
       ],
-      "sourceNote": "校团委事先公告列出18:30开场及十首节目。"
+      "sourceNote": "时间与曲目顺序据 2023 年 6 月 16 日校团委公告。第 1 至第 5 首为上篇“相思”，第 6 至第 10 首为下篇“归来”。",
+      "utcOffset": "+08:00"
     },
     {
       "id": "ucas-ethnic-orchestra-2022-zhongxia-xinhuo",
