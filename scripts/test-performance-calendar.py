@@ -115,6 +115,121 @@ class CalendarTests(unittest.TestCase):
         event['reviewState'] = 'needs-review'
         self.assertNotIn('BEGIN:VEVENT', pc.ical([event], '2026-12-01T08:00+08:00'))
 
+    def test_known_taipei_and_taoyuan_read_only_approved_performance(self):
+        taipei = {'adapter': 'taipei-known', 'url': pc.TAIPEI_PERFORMANCE}
+        taipei_html = '''
+            <div class="programDetailGroup">
+              <div class="programCardRow_1">
+                <div class="programTitleList"><div>場次:</div><div>國樂甲
+                  <span class="t_r">2027/01/16 14:30 ~ 2027/01/16 16:05</span>
+                </div></div>
+              </div>
+              <div class="programicon_05">場 地 臺灣戲曲中心大表演廳</div>
+              <div id="collapseOne"><div class="html">演出曲目：曲目甲</div></div>
+            </div>'''
+        taipei_info = pc.regional_observation(taipei_html, taipei)
+        self.assertEqual(taipei_info['starts'], ['2027-01-16T14:30+08:00'])
+        self.assertEqual(taipei_info['venue'], '臺灣戲曲中心大表演廳')
+        extra = '<span class="t_r">2027/01/16 19:30 ~ 2027/01/16 21:00</span>'
+        extra_slot = taipei_html.replace('</span>', '</span>' + extra, 1)
+        prior = {**taipei_info, 'id': 'taipei-fixture', 'verifiedAt': '2026-12-08T08:00+08:00'}
+        approved = {**taipei, 'approvedProgrammeSha256': taipei_info['programmeSha256']}
+        report = {'errors': []}
+        attempt = '2026-12-09T09:20+08:00'
+        retained = pc.recheck_regional(approved, prior, report, lambda _: (extra_slot, 'f'*64), None,
+                                     attempt, pc.snapshot_time(attempt))
+        self.assertEqual(report['state'], 'unavailable')
+        self.assertEqual(retained['verifiedAt'], prior['verifiedAt'])
+        self.assertEqual(retained['starts'], prior['starts'])
+        self.assertEqual(retained['reviewState'], 'needs-review')
+        with self.assertRaisesRegex(ValueError, 'outside'):
+            pc.regional_observation(taipei_html, {**taipei, 'url': taipei['url'].replace('65113', '65114')})
+        with self.assertRaisesRegex(ValueError, 'cancellation'):
+            pc.regional_observation(taipei_html.replace('演出曲目：曲目甲','演出延期'), taipei)
+
+        taoyuan = {'adapter': 'taoyuan-known', 'url': min(pc.TAOYUAN_PERFORMANCES)}
+        taoyuan_html = '''
+            <section class="sectionAll section1500"><h2>新春音樂會</h2>
+              <div class="stickyInfo">
+                <div class="date"><h3>2027.02.20 六</h3><h3>19:30</h3></div>
+                <div class="place"><p>場地</p><h3>中壢藝術館音樂廳</h3></div>
+              </div>
+              <div class="editor"><h2>節目介紹</h2><p>曲目乙</p></div>
+            </section>
+            <section class="sectionAll section1500"><div class="date">2027.03.28 14:30</div></section>'''
+        taoyuan_info = pc.regional_observation(taoyuan_html, taoyuan)
+        self.assertEqual(taoyuan_info['starts'], ['2027-02-20T19:30+08:00'])
+        self.assertEqual(taoyuan_info['venue'], '中壢藝術館音樂廳')
+        prior = {**taoyuan_info, 'id': 'fixture-event', 'verifiedAt': '2026-12-08T08:00+08:00'}
+        approved = {**taoyuan, 'approvedProgrammeSha256': taoyuan_info['programmeSha256']}
+        attempt = '2026-12-09T09:20+08:00'
+        cutoff = pc.snapshot_time(attempt)
+        def changed(_url):
+            return taoyuan_html.replace('19:30', '19:45'), 'f'*64
+        report = {}
+        retained = pc.recheck_regional(approved, prior, report, changed, None, attempt, cutoff)
+        self.assertEqual(report['state'], 'source-changed')
+        self.assertEqual(report['proposal']['changedFields'], ['starts'])
+        self.assertEqual(retained['starts'], prior['starts'])
+        self.assertEqual(retained['verifiedAt'], prior['verifiedAt'])
+        self.assertEqual(retained['reviewState'], 'needs-review')
+
+    def test_same_day_official_reschedule_keeps_original_uid_across_refreshes(self):
+        url = 'https://example.org/reschedule'
+        source = {'id': 'verify', 'name': '剧院', 'url': url, 'mode': 'verify', 'adapter': 'pinned',
+                  'title': '音乐会', 'venue': '南京江苏大剧院', 'anchors': ['音乐会', '江苏大剧院'],
+                  'dateSection': r'演出时间[:：]\s*(.*?)\s*演出地点'}
+        initial = {'events': []}
+        changes = [(20, '19:30'), (20, '20:00'), (20, '20:00'), (20, '19:30')]
+        stamps = ['20261220T113000Z', '20261220T120000Z', '20261220T120000Z', '20261220T113000Z']
+        expected_sequences = [0, 1, 1, 2]
+        for (day, clock), stamp, sequence in zip(changes, stamps, expected_sequences):
+            def fetch(_url):
+                return f'<p>音乐会 演出时间：2026年12月{day}日{clock} 演出地点：江苏大剧院</p>', 'a'*64
+            now = '2026-12-08T11:00:00+08:00'
+            initial = pc.update_records(initial, [source], fetch, now)
+            pc.validate(initial, [source])
+            event, = initial['events']
+            output = pc.ical([event], now).replace('\r\n ', '')
+            self.assertIn(f'UID:{event["id"]}-202612201930@taitai2025.github.io', output)
+            self.assertIn('DTSTART:' + stamp, output)
+            self.assertEqual(f'SEQUENCE:{sequence}' in output, sequence > 0)
+            if not sequence:
+                self.assertNotIn('SEQUENCE:', output)
+        original, = initial['events']
+        for day, clock, checked_at in ((21, '19:30', '2026-12-08T11:00:00+08:00'),
+                                       (20, '20:00', '2026-12-20T19:45:00+08:00')):
+            proposed = pc.update_records(initial, [source], fetch, checked_at)
+            source_result, = proposed['sources']
+            review, = source_result['scheduleReview']
+            self.assertEqual(source_result['state'], 'source-changed')
+            self.assertEqual(review['observedStarts'], [f'2026-12-{day}T{clock}+08:00'])
+            self.assertEqual(proposed['events'][0]['starts'], original['starts'])
+            self.assertEqual(proposed['events'][0]['verifiedAt'], original['verifiedAt'])
+            self.assertEqual(proposed['events'][0]['sessionRevisions'], original['sessionRevisions'])
+        day, clock = 20, '19:30'
+        multiple = {'events': [{**original, 'starts': ['2026-12-18T19:30+08:00', *original['starts']],
+                                'programmeHighlights': ['已核对曲目']}]}
+        after_first = pc.update_records(multiple, [source], fetch, '2026-12-19T11:00:00+08:00')
+        self.assertEqual(after_first['sources'][0]['state'], 'ok')
+        self.assertEqual(after_first['events'][0]['starts'], multiple['events'][0]['starts'])
+        self.assertEqual(after_first['events'][0]['programmeHighlights'], ['已核对曲目'])
+        before_first = pc.update_records(multiple, [source], fetch, '2026-12-17T11:00:00+08:00')
+        self.assertEqual(before_first['sources'][0]['state'], 'source-changed')
+        self.assertEqual(before_first['events'][0]['starts'], multiple['events'][0]['starts'])
+        approved = {**original, 'starts': ['2026-12-21T19:30+08:00'],
+                    'sessionRevisions': {'2026-12-21T19:30+08:00': {'uidStart': '2026-12-20T19:30+08:00', 'sequence': 3}}}
+        moved = pc.ical([approved], '2026-12-08')
+        self.assertIn(f'UID:{approved["id"]}-202612201930@taitai2025.github.io', moved)
+        self.assertIn('SEQUENCE:3', moved)
+        self.assertIn('DTSTART:20261221T113000Z', moved)
+        changed = {'events': [copy.deepcopy(approved)]}
+        event, = changed['events']
+        event['starts'].append('2026-12-21T20:00+08:00')
+        event['sessionRevisions'][event['starts'][1]] = {'uidStart': '2026-12-20T19:30+08:00', 'sequence': 1}
+        with self.assertRaisesRegex(AssertionError, 'duplicate session UID'):
+            pc.validate(changed, [source])
+
     def test_committed_data_and_deterministic_snapshot(self):
         data=pc.read_json(pc.AREA/'data.json');pc.validate(data,pc.read_json(pc.AREA/'sources.json')['sources'])
         self.assertGreater(len(data['events']),2)

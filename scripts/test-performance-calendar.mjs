@@ -80,6 +80,8 @@ const data = {events: programmes.map(([slug, title, city, performer, starts, sou
   verifiedAt: '2026-11-30T12:00+08:00', reviewState: 'source-verified',
   sourceName: '测试公告', sourceUrl: 'https://example.org/calendar/' + slug,
 }))};
+const revised = data.events.find(event => event.id === 'fixture-macao');
+revised.sessionRevisions = {[revised.starts[0]]: {uidStart: '2027-01-01T19:30+08:00', sequence: 2}};
 w.document.querySelector('#event-list').innerHTML = data.events.map(event => {
   const sessions = event.starts.map(start => '<li><time datetime="' + start + '">' + start + '</time>'
     + (event.starts.length > 1 ? '<button type="button" data-calendar-session="' + start + '" hidden>下载这场</button>' : '')
@@ -232,6 +234,10 @@ const chosenSession = await readBlob();
 assert.equal((chosenSession.match(/^BEGIN:VEVENT/gm) || []).length, 1);
 assert.match(chosenSession, /^DTSTART:20270101T120000Z/m);
 assert.match(chosenSession, /^X-WR-CALNAME:国乐演出单场日历/m);
+assert.match(chosenSession, /^UID:fixture-macao-202701011930@taitai2025.github.io/m);
+assert.match(chosenSession, /^SEQUENCE:2/m);
+assert.match(single, /^UID:fixture-macao-202701011930@taitai2025.github.io/m);
+assert.match(single, /^SEQUENCE:2/m);
 
 wallTime = '2026-12-14T15:59:59Z';
 change('freshness', 'fresh');
