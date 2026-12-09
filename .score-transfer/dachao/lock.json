@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "dachao",
+  "tag": "minyue-jianpu-gb2025-dachao-20261208-v1",
+  "publish_branch": "score-publish-dachao-8d58a0748f8d-b2055334",
+  "target_commit": "101f97127755e62427d4f8676556b8e3673c8e93",
+  "part_count": 120,
+  "manifest_sha256": "b2055334ec8ba26ff837e0ba06a7915d168af77952a1cd5a45530e376d95837c",
+  "validator_sha256": "0f8d14a20f31e24d2e263863ceb6e9114371f5be93fb655baeac29f5738864c4",
+  "publisher_sha256": "43a7a5038b9a886b8878b8e9047b2e36accd22ba61fe656050da9d61aa317873",
+  "direct_parts_sha256": "42a8ba7682f3c80bf238a8ffc8f93ef0c12b4eb6af25ec6ce1785fd90fc8bf3e",
+  "candidate_freeze_sha256": "8d58a0748f8db41cc407ca8caa4da179222cb4c1823c203f1c5c9c00a6eb5766",
+  "content_review_sha256": "945a78559e2944c92a7a692bdce2614880d63cab8e853b6495d4c11b22260ca5",
+  "layout_review_sha256": "5b7c56bd9746642c5328d25894a209b3e3d7a7b8c8b2b13b408aa3f9da0efa88"
+}
