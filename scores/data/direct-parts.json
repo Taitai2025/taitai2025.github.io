@@ -35465,6 +35465,656 @@
       "sha256": "7ab693de263c039fb9c32373fc3e105fb06bb1dec7af424a7ef5eb5bb01e6900"
     }
   },
+  "long-wu": {
+    "P01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 471818,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0055.pdf",
+      "sha256": "2ed22a3699577efd1713ae7d12d4e619d4fe1e9b0a9bcb662d4443a5629edb0c"
+    },
+    "P01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 999221,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0001.pdf",
+      "sha256": "37df7705956c1a2fc8eacc3017cdcad0c7e0e9c43383e71c83c0cd811498c7e7"
+    },
+    "P01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 442602,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0082.pdf",
+      "sha256": "b8f25484f1601f94504d8eafcb95fe9fc42ac4a46be89d3da12fed41dc55eedf"
+    },
+    "P01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 933716,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0028.pdf",
+      "sha256": "e2b97f35bd1947ab09282ee1cd4f5f1dd725667857af04cdf919e8ee9f7ed17a"
+    },
+    "P02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 405519,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0056.pdf",
+      "sha256": "934479fd6edae7484876084fafade23481ee3dfd9d7b577a9a51ef87a67021c7"
+    },
+    "P02_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 929104,
+      "pages": 25,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0002.pdf",
+      "sha256": "1d07540f1ed05f60afa9ef2fd25fe1882e247604eb834fa84bcfd2d87bb2c7ec"
+    },
+    "P02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 375247,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0083.pdf",
+      "sha256": "fcf59f12debe7067af9f530c451191650287f90fb2ae89244913040b1fb23641"
+    },
+    "P02_曲笛_首调_带主旋律.pdf": {
+      "bytes": 865407,
+      "pages": 25,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0029.pdf",
+      "sha256": "3ca1cb8cee4275533615bf5f3e33e9b33ba38d28a73ac1a5a5c6f8445d03c53a"
+    },
+    "P03_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 470730,
+      "pages": 11,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0057.pdf",
+      "sha256": "9f632cee6a109dea9e762d7f809f4adc043883a73767bb81152f62e4ef60ef5f"
+    },
+    "P03_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 1003957,
+      "pages": 29,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0003.pdf",
+      "sha256": "118e1fadbb02dc5891112b6baf818ae85566cfee3b98a17d85b33d8170e359dd"
+    },
+    "P03_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 438677,
+      "pages": 10,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0084.pdf",
+      "sha256": "d511c3bb3222eeb52cd976d5e141ddffafa21cffe3f9028a43a0e7b1851e6dd4"
+    },
+    "P03_高音笙_首调_带主旋律.pdf": {
+      "bytes": 936387,
+      "pages": 29,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0030.pdf",
+      "sha256": "21426fef509206c6327ccf43e30bf1d0b97d1ca02a2718a7835e03ba9d1fe75b"
+    },
+    "P04_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 406842,
+      "pages": 11,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0058.pdf",
+      "sha256": "791984da71b7ed1f87dfca3f2a2607ac6a8a3192de830fdb3b31bfbeb4ad85aa"
+    },
+    "P04_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 947369,
+      "pages": 30,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0004.pdf",
+      "sha256": "197bcc088acab2a0e618925007e5fadf62161f64c27880978bf783160adea545"
+    },
+    "P04_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 413722,
+      "pages": 11,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0085.pdf",
+      "sha256": "2940a8d16348aead208f25b1a2dd9e7ddb1e0313c1dbcfd30fa0b5c569454e10"
+    },
+    "P04_中音笙_首调_带主旋律.pdf": {
+      "bytes": 918104,
+      "pages": 30,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0031.pdf",
+      "sha256": "6a3f046b8943b8a80c5e1a345d4d1eeec99211c17ff1efe35cd50f6db2a7f97c"
+    },
+    "P05_管子_固定调_不带主旋律.pdf": {
+      "bytes": 299216,
+      "pages": 6,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0059.pdf",
+      "sha256": "54ac1312912492a37a968f894667eccaa0a390e74af223f9effd86d0180eb3e3"
+    },
+    "P05_管子_固定调_带主旋律.pdf": {
+      "bytes": 828619,
+      "pages": 24,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0005.pdf",
+      "sha256": "22a2dc6b3cb6476360375986c2ee7f311146b6c4174f5c3a918921675275dc2d"
+    },
+    "P05_管子_首调_不带主旋律.pdf": {
+      "bytes": 287952,
+      "pages": 6,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0086.pdf",
+      "sha256": "ba85b38d7ae6e10f144df423d1ed9413e17a6e5813c88f6313717d995e7faaac"
+    },
+    "P05_管子_首调_带主旋律.pdf": {
+      "bytes": 781557,
+      "pages": 23,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0032.pdf",
+      "sha256": "e42928de60076f733137a1c4a31646b019c63b258753de6d4f95d2b9797f54bb"
+    },
+    "P06_高音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 287931,
+      "pages": 5,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0060.pdf",
+      "sha256": "cdac730768e8afcb0a548fe6cf616a598c95c8e48982c73bb26402f8a461b1c0"
+    },
+    "P06_高音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 819451,
+      "pages": 24,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0006.pdf",
+      "sha256": "2ca6b9c2cab2776893dbf96cb3cd32ba8e26f090c52d7ccfe450b0bae308f377"
+    },
+    "P06_高音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 275019,
+      "pages": 5,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0087.pdf",
+      "sha256": "862d274e5dfd4ec28e3e7a7eaa20ab8f25140284588c6a4b2102e238b6528993"
+    },
+    "P06_高音唢呐_首调_带主旋律.pdf": {
+      "bytes": 769845,
+      "pages": 23,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0033.pdf",
+      "sha256": "3d659c83938fef6379a1b96a2fe52f721dfcb0a81868c507ed395b449b27c63a"
+    },
+    "P07_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 268971,
+      "pages": 5,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0061.pdf",
+      "sha256": "312521e2b4517da2967020c86054026af40893caed56d42cb511c5e057d1dce0"
+    },
+    "P07_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 800662,
+      "pages": 23,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0007.pdf",
+      "sha256": "2e0d5638f25ed638f247188688463e53ed66759ec3626bcb77b4e3446d226f6a"
+    },
+    "P07_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 256507,
+      "pages": 5,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0088.pdf",
+      "sha256": "d16d2b2fa3c4d3ef547aa55498ae2632584d4c3c5e9853ad311866371699b224"
+    },
+    "P07_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 751952,
+      "pages": 22,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0034.pdf",
+      "sha256": "65b4cf386073d8290a6c19407a087394b0d4927faa6eb589e2c55d90cfa275f4"
+    },
+    "P08_次中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 232667,
+      "pages": 5,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0062.pdf",
+      "sha256": "8f804602e13edd2b65dfe1e5c93e7c52dfd16f6cba68e6c3f61c8bfa49f637d3"
+    },
+    "P08_次中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 764726,
+      "pages": 23,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0008.pdf",
+      "sha256": "958d11cd4d7d4509b4fd1dbd21396ca32c2ce67c312c043270ca8442a7a4ed49"
+    },
+    "P08_次中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 236331,
+      "pages": 5,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0089.pdf",
+      "sha256": "b75ba6b87e47981b80bfdc9c0eed0ad1dfac793b1f8c6435dea2988f5374b8f2"
+    },
+    "P08_次中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 732277,
+      "pages": 23,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0035.pdf",
+      "sha256": "123db49ebe163a29ecd2848870ae0eb91c69a65eea57319f190c34d0f0f3e8f7"
+    },
+    "P09_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 401491,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0063.pdf",
+      "sha256": "1fdcb9548071f5709d755d61ac744c7f0c1ff49cdebde2ede585a6157881b65e"
+    },
+    "P09_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 939469,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0009.pdf",
+      "sha256": "4b7045b248d05a375219982c48a2ee4f157f234c76013c296c1ff77d394dc52a"
+    },
+    "P09_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 404931,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0090.pdf",
+      "sha256": "43273ff29a991fb9e508884249ef71f2b5c50e48da26130a39b3f5c1bb88a193"
+    },
+    "P09_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 905687,
+      "pages": 25,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0036.pdf",
+      "sha256": "d786829e224996a726355e1c0dc3c9db8bfba42d86b494ace00019c433a48544"
+    },
+    "P10_中国大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 240672,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0064.pdf",
+      "sha256": "bbb108f92e79aabaeeee57f0768dff598976dd4d175d7e19bd0c0eb98d285b46"
+    },
+    "P10_中国大鼓_固定调_带主旋律.pdf": {
+      "bytes": 798926,
+      "pages": 27,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0010.pdf",
+      "sha256": "18264dd7e96ebd77b369ebfecfb72d51e53175b254c4c34b624c342fd9aa59e8"
+    },
+    "P10_中国大鼓_首调_不带主旋律.pdf": {
+      "bytes": 241066,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0091.pdf",
+      "sha256": "d91e6bd661581b005510908ba2c31b80477c1b71f04afcdb09963f9636ca6b2f"
+    },
+    "P10_中国大鼓_首调_带主旋律.pdf": {
+      "bytes": 764057,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0037.pdf",
+      "sha256": "f213eb328fa785e9af0c937ffb7458148e47c4ad5f6167ac10e688b7aad517c2"
+    },
+    "P11_拍板_固定调_不带主旋律.pdf": {
+      "bytes": 203324,
+      "pages": 7,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0065.pdf",
+      "sha256": "53444c5b6df00594440527ee72c9db8d7541cd9390a69420ffaedf52b0c8a76f"
+    },
+    "P11_拍板_固定调_带主旋律.pdf": {
+      "bytes": 769424,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0011.pdf",
+      "sha256": "123b3d4e274479dcdff68715aff44c5861147859f23e4241561702d6d15ed328"
+    },
+    "P11_拍板_首调_不带主旋律.pdf": {
+      "bytes": 203702,
+      "pages": 7,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0092.pdf",
+      "sha256": "a2da2a490a5a23b5cff49b6568fa302649b0d1ff29cfd91a6d51771127bc74f3"
+    },
+    "P11_拍板_首调_带主旋律.pdf": {
+      "bytes": 733867,
+      "pages": 25,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0038.pdf",
+      "sha256": "9098a3f682c275ac2ff3eb278e53111afcc85cb082b953a6f9e936c9ac3cd139"
+    },
+    "P12_小堂鼓_固定调_不带主旋律.pdf": {
+      "bytes": 237127,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0066.pdf",
+      "sha256": "ff7335a6976a4cb9ff690bebd30796935ab0505289293f4659b347b79e53e040"
+    },
+    "P12_小堂鼓_固定调_带主旋律.pdf": {
+      "bytes": 799064,
+      "pages": 27,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0012.pdf",
+      "sha256": "937fcf94fab85268093a737a84e28499f06428b61574a61c36fb8a0a4b5c4beb"
+    },
+    "P12_小堂鼓_首调_不带主旋律.pdf": {
+      "bytes": 237553,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0093.pdf",
+      "sha256": "0d1de2c63cbf75a4982ccf9faa3889572bb39cd86030742835fdf86420b24585"
+    },
+    "P12_小堂鼓_首调_带主旋律.pdf": {
+      "bytes": 765799,
+      "pages": 27,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0039.pdf",
+      "sha256": "1a6b4c75956562cd757c91bbe4f4696482a83983c462f35f0f7ac7eca18874cc"
+    },
+    "P13_排鼓_固定调_不带主旋律.pdf": {
+      "bytes": 252437,
+      "pages": 10,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0067.pdf",
+      "sha256": "b8d94b0d40615fbce0cd41fc1304715ea173715ddc4f85437c8d7e7b596921ba"
+    },
+    "P13_排鼓_固定调_带主旋律.pdf": {
+      "bytes": 812960,
+      "pages": 27,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0013.pdf",
+      "sha256": "36b8a72387cc5eb222a9ff46a58dd73ac6eb6ebabaa6a12bb52ec37bf3c2297a"
+    },
+    "P13_排鼓_首调_不带主旋律.pdf": {
+      "bytes": 252879,
+      "pages": 10,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0094.pdf",
+      "sha256": "a0eacc222fcb3306bb8ff3f1ca38bd842c797ba1cd0997c830c7b560b6c775a7"
+    },
+    "P13_排鼓_首调_带主旋律.pdf": {
+      "bytes": 777903,
+      "pages": 27,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0040.pdf",
+      "sha256": "a88e388b05a1b98c9e480ef5b48a11e1e2520c28bbb2908077cd7a05362c9d7e"
+    },
+    "P14_通通鼓_固定调_不带主旋律.pdf": {
+      "bytes": 222331,
+      "pages": 7,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0068.pdf",
+      "sha256": "e2b85bdf755ac955eb6a25e393a8e0c1e89d3e928e3418eba05254374f05ac81"
+    },
+    "P14_通通鼓_固定调_带主旋律.pdf": {
+      "bytes": 782595,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0014.pdf",
+      "sha256": "62aefef5c4092fb25cf3747b37078ad1a56a42a193419564ed414774983fb9c6"
+    },
+    "P14_通通鼓_首调_不带主旋律.pdf": {
+      "bytes": 222757,
+      "pages": 7,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0095.pdf",
+      "sha256": "2f00552b0de4925c79c028720730cb3efb96cfabf041a12e26f47bc98271683b"
+    },
+    "P14_通通鼓_首调_带主旋律.pdf": {
+      "bytes": 747714,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0041.pdf",
+      "sha256": "13ef753458f878b40ea9ad308ea12a5b39a1c5ac665fac4a43ebecadbd874e9b"
+    },
+    "P15_花盆鼓_固定调_不带主旋律.pdf": {
+      "bytes": 205499,
+      "pages": 6,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0069.pdf",
+      "sha256": "a6878ed20e724e2cc798829424f5258b6f5a24c154621d0760d691e274660d8c"
+    },
+    "P15_花盆鼓_固定调_带主旋律.pdf": {
+      "bytes": 767262,
+      "pages": 24,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0015.pdf",
+      "sha256": "c3aa04b33d68c8527ee07c7ee485b208cbe1ce6e59d7a7b753db0ea96f39479c"
+    },
+    "P15_花盆鼓_首调_不带主旋律.pdf": {
+      "bytes": 205941,
+      "pages": 6,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0096.pdf",
+      "sha256": "2eba8f7eb041239f3c96b9c123df685a9b14ef57698dbb15deea7e76a0ce3fc4"
+    },
+    "P15_花盆鼓_首调_带主旋律.pdf": {
+      "bytes": 730989,
+      "pages": 24,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0042.pdf",
+      "sha256": "a9eb561a0a08b243907ceac0b91a5c65e782cb6091953b77643a6dda5ac62e4a"
+    },
+    "P16_小军鼓_固定调_不带主旋律.pdf": {
+      "bytes": 225396,
+      "pages": 7,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0070.pdf",
+      "sha256": "b5a2da221776d4e4f5f8e697ceafcfacfe643997c0c72dbcc623f2e1d54cb51a"
+    },
+    "P16_小军鼓_固定调_带主旋律.pdf": {
+      "bytes": 791493,
+      "pages": 25,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0016.pdf",
+      "sha256": "8c58904c9febec3e0f09d2731de5c282a724c7a915d9cc61ba5e7d78b433553a"
+    },
+    "P16_小军鼓_首调_不带主旋律.pdf": {
+      "bytes": 225854,
+      "pages": 7,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0097.pdf",
+      "sha256": "72859e19f19eed0a5026e955ddb4aab0a00f3e5728b28694023c7c1178d26968"
+    },
+    "P16_小军鼓_首调_带主旋律.pdf": {
+      "bytes": 757268,
+      "pages": 25,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0043.pdf",
+      "sha256": "5d453b20d731762ed2de4a990008bfc48c9cc1158951a5c29d5e752645cd68a5"
+    },
+    "P17_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 460066,
+      "pages": 12,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0071.pdf",
+      "sha256": "ca7d0f61098b956e835387d3913ffb2be460c86fcc9e2f0660a6c6879d64daeb"
+    },
+    "P17_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 1002015,
+      "pages": 30,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0017.pdf",
+      "sha256": "7dc8b212a9b354536e5ef5e49a867a5cd1ef72f6a4667a6e60f32cbe13735df2"
+    },
+    "P17_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 442514,
+      "pages": 12,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0098.pdf",
+      "sha256": "512e732ce6655d8e5a067951645e9d2ce6d89119712f59622e6192430d4374ed"
+    },
+    "P17_扬琴_首调_带主旋律.pdf": {
+      "bytes": 949247,
+      "pages": 30,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0044.pdf",
+      "sha256": "939d5a1a1e39be9087981d954cf4d7fd54752b767099e352a4cdf2749c228080"
+    },
+    "P18_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 500008,
+      "pages": 10,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0072.pdf",
+      "sha256": "e7f7053bd58f96634d9e83846a8474bd8f30421ff95293f1ccdfa856659f7626"
+    },
+    "P18_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 1037196,
+      "pages": 28,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0018.pdf",
+      "sha256": "276d9c74eac7f46343878be38f97fbeba3e2f1fae8c1c16e02ce079b16e1d4ad"
+    },
+    "P18_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 462738,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0099.pdf",
+      "sha256": "1263a0a0ef8b90d0cbfaeafe7c00820d3631d7876ab55babddcc2dfcfb0ccaf6"
+    },
+    "P18_柳琴_首调_带主旋律.pdf": {
+      "bytes": 967176,
+      "pages": 27,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0045.pdf",
+      "sha256": "65092c09f1c7aa67c5cafa4685f6a34979001005431427707a681dc5b7d8c1df"
+    },
+    "P19_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 432691,
+      "pages": 12,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0073.pdf",
+      "sha256": "a76a79bd5b82600d853249217281e49f69604149908d179359d0230b19c69dbd"
+    },
+    "P19_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 971235,
+      "pages": 31,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0019.pdf",
+      "sha256": "2d9a7246e22acbaf0660c86e64235e592a882d7e27d68eac05258243898bf25e"
+    },
+    "P19_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 414478,
+      "pages": 11,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0100.pdf",
+      "sha256": "b3f7d76b8025396af1a775d29091a4c5c6c8dbb14c4d73908580a9163a946c92"
+    },
+    "P19_琵琶_首调_带主旋律.pdf": {
+      "bytes": 921333,
+      "pages": 31,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0046.pdf",
+      "sha256": "62b6655c335769fa004071c5af4fced56f08a9c681f24856402799ab568bbcf5"
+    },
+    "P20_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 536306,
+      "pages": 13,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0074.pdf",
+      "sha256": "566595c5810bb03a5060baa76b1110f2d668fabe22051d22b08a07002db4219c"
+    },
+    "P20_中阮_固定调_带主旋律.pdf": {
+      "bytes": 1084945,
+      "pages": 32,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0020.pdf",
+      "sha256": "1e4f2cfddc4ff480093dc2467c481caaedb6153d49902ed9108e97d31fc11988"
+    },
+    "P20_中阮_首调_不带主旋律.pdf": {
+      "bytes": 543362,
+      "pages": 13,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0101.pdf",
+      "sha256": "ecc9d033644b0df536fc02b9b97f418c0f3c2b5e343dfa1b4e67672c22866424"
+    },
+    "P20_中阮_首调_带主旋律.pdf": {
+      "bytes": 1057665,
+      "pages": 32,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0047.pdf",
+      "sha256": "ce657cd36463ab779b97b2b968c4285e5c13d0bafe99e02a137c0502ec10b3d5"
+    },
+    "P21_三弦_固定调_不带主旋律.pdf": {
+      "bytes": 445416,
+      "pages": 10,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0075.pdf",
+      "sha256": "ef2cfed410025e160603f3304c9c9d015de010d2409c1daa3578e08e1f839af8"
+    },
+    "P21_三弦_固定调_带主旋律.pdf": {
+      "bytes": 988592,
+      "pages": 29,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0021.pdf",
+      "sha256": "345da9733f486ad23fb3b19cd4c4d7b3522b64fa6cf32abd55f5f408423705a7"
+    },
+    "P21_三弦_首调_不带主旋律.pdf": {
+      "bytes": 473480,
+      "pages": 10,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0102.pdf",
+      "sha256": "8d64d33957122ed1cc2bbf18e33d5eb49fa81b0c550c2ab73148da7fa2064a69"
+    },
+    "P21_三弦_首调_带主旋律.pdf": {
+      "bytes": 982560,
+      "pages": 29,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0048.pdf",
+      "sha256": "6ad9d5723374d56ff14f5ec813d5c6a65da123bb8f72e58cd3b1a3a3d8652b98"
+    },
+    "P22_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 538952,
+      "pages": 11,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0076.pdf",
+      "sha256": "e73a3734ecb6f3e4906153660901516a577cef8376b58ffae4929c62c3e50c40"
+    },
+    "P22_大阮_固定调_带主旋律.pdf": {
+      "bytes": 1083426,
+      "pages": 30,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0022.pdf",
+      "sha256": "72dc1e8a9200dbadb925099a1ae3419168efd916cf8e2f3dd24f2ac43006ed22"
+    },
+    "P22_大阮_首调_不带主旋律.pdf": {
+      "bytes": 567672,
+      "pages": 11,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0103.pdf",
+      "sha256": "7b4b27ccdbaf3356b9238866e4d85f74030921c983d2a9898c8630a69b52001e"
+    },
+    "P22_大阮_首调_带主旋律.pdf": {
+      "bytes": 1079170,
+      "pages": 30,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0049.pdf",
+      "sha256": "df528aa11819af56a813dc697b3ba2bf72abd7236ee438e87941e13b336d3c3a"
+    },
+    "P23_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 419597,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0077.pdf",
+      "sha256": "d9f7121f492d2ac528326c951b6c8e7166d4248c7c8b47c7a07da6924661718f"
+    },
+    "P23_高胡_固定调_带主旋律.pdf": {
+      "bytes": 951122,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0023.pdf",
+      "sha256": "38692639281adc3431f1689d80c993485813c086926ddca348ea332be62b1385"
+    },
+    "P23_高胡_首调_不带主旋律.pdf": {
+      "bytes": 394989,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0104.pdf",
+      "sha256": "ed9933042142d6db94ffc5f28a06efea438509784f72261ebb6128ccc577cb6e"
+    },
+    "P23_高胡_首调_带主旋律.pdf": {
+      "bytes": 888588,
+      "pages": 25,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0050.pdf",
+      "sha256": "199f169d5aabd99e69665315c1e0b9ca22acc43c28d4078fe814c5e3205cf3e3"
+    },
+    "P24_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 399362,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0078.pdf",
+      "sha256": "51920381a250629700d138f77f00ce819f2aacedeed26c542ad9ae41f8ab6c9f"
+    },
+    "P24_二胡_固定调_带主旋律.pdf": {
+      "bytes": 925457,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0024.pdf",
+      "sha256": "361218dcc2f78da77bbd2323caf0dcfa5651e09b12f94ebabcb0a1a8f8bceb9a"
+    },
+    "P24_二胡_首调_不带主旋律.pdf": {
+      "bytes": 374114,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0105.pdf",
+      "sha256": "56de48ec4de9dd3f1fbca20d39d078b850f92e7df28d0784a30c86dea2dfaa80"
+    },
+    "P24_二胡_首调_带主旋律.pdf": {
+      "bytes": 862860,
+      "pages": 25,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0051.pdf",
+      "sha256": "173d804ced63c16d2ce9854ad4ac57a2fffd7d4fb506824ecf6bf4f05d0703c6"
+    },
+    "P25_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 346018,
+      "pages": 10,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0079.pdf",
+      "sha256": "94468f2d71c25dc4e27f0db696d6c25458eb47ee29f98a789280ddf56a9a5d8c"
+    },
+    "P25_中胡_固定调_带主旋律.pdf": {
+      "bytes": 879794,
+      "pages": 28,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0025.pdf",
+      "sha256": "65d4d826fb9cb3aa2cbe84c0eb095688b513ecbc1f5f8e1b2042e72a18aac35d"
+    },
+    "P25_中胡_首调_不带主旋律.pdf": {
+      "bytes": 345974,
+      "pages": 10,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0106.pdf",
+      "sha256": "d86db4d5670598546d9c3350a683069c6b0dedd88d490b2ddf970c3cab056d40"
+    },
+    "P25_中胡_首调_带主旋律.pdf": {
+      "bytes": 844124,
+      "pages": 27,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0052.pdf",
+      "sha256": "6d7001a2b404899486a259ff156e60f848b4f403e87e2e4af86e70686fab27e9"
+    },
+    "P26_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 411339,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0080.pdf",
+      "sha256": "6430094f28f5c45e7fd2d0daddf4246706496dd4bc55dc8755e581bf100030a9"
+    },
+    "P26_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 944806,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0026.pdf",
+      "sha256": "cea5f731cc45321e5f8330543a4c9eccb86b21cfc59cea3a3c626b7cb6bf10ce"
+    },
+    "P26_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 428811,
+      "pages": 9,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0107.pdf",
+      "sha256": "69a56fef9db31df345652d3132a1a11b161ec14b65f7f601fea32faa3b7ce20a"
+    },
+    "P26_大提琴_首调_带主旋律.pdf": {
+      "bytes": 926661,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0053.pdf",
+      "sha256": "83367f2b84983354de704acfb627c343546c3e450a1ebeb0a203e231d46ae3dc"
+    },
+    "P27_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 396007,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0081.pdf",
+      "sha256": "000c05188c46c1ecc44cfd9c177a1854d567249dce49c7429f2c42d91218516c"
+    },
+    "P27_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 929548,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0027.pdf",
+      "sha256": "532e0275339f235071ffa01de938ad73c805ea77561cca4f7bfc5c35d7483b86"
+    },
+    "P27_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 410566,
+      "pages": 8,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0108.pdf",
+      "sha256": "79eaa2a675fe1448d7ffc0f3ed15bb2a2323f31f4ce49d2dc700e88006383374"
+    },
+    "P27_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 907494,
+      "pages": 26,
+      "path": "parts/long-wu/minyue-jianpu-gb2025-long-wu-20261209-v1-5cd9911a257ae917/0054.pdf",
+      "sha256": "b1b58b2de0d7bdb93a658d9a99c83054f2976633ab75bbc2aa5a0cf3aea0f6ff"
+    }
+  },
   "mengxun-changan": {
     "001_全曲｜01_梆笛_固定调_带主旋律.pdf": {
       "bytes": 443176,
