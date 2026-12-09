@@ -1,0 +1,1190 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "huanqing-xuqu",
+  "tag": "minyue-jianpu-gb2025-huanqing-xuqu-20261208-v1",
+  "title": "欢庆序曲｜2026年12月8日完整分谱与矢量总谱",
+  "body": "《欢庆序曲》李博禅作曲，依据指定21页总谱整理。\n\n19个器乐分谱单元，各含固定调／首调、带／不带主旋律提示四版，共76份独立简谱，444页音乐；合订本448页。全曲122小节，连续单乐章。矢量五线谱总谱23页，其中21页音乐、2页说明；完整包另含2份MusicXML、21张SVG、源事件记录、校勘与独立审查资料。\n\n内容与版面由独立审查员复核，报告绑定已冻结的文件，必改项均已闭合。按GB/T 46845—2025与GB/T 46846—2025的适用条款核对；简谱各行含末行收齐右边界。源谱遮挡音、七连音比例、开放手势与休止补全的具体处理详见随包校勘说明。未登记实际合奏试奏。\n\nPDF和完整ZIP沿用既有查阅口令保护；口令不在公开发布页列出。原作及原谱权利归相应权利人，本次发布用于授权范围内的学习与排练交流。\n",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "ea4257e92a234324dee6991672013d97ec60a97ac9420c2e8f9ecbe16ea3ffa3",
+  "content_review_sha256": "9ee1efba12616aef903b55e942b595636c68c92869d0175bacc0073f695c479f",
+  "layout_review_sha256": "6b9f8a3ff91f52559f15d43c6c7a46bd2fa6a1e615fdc93971caa048dd84ec35",
+  "part_count": 76,
+  "parts": [
+    {
+      "filename": "P10_大阮_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 214039,
+      "sha256": "cac41d164da54d34d20c146867dc74b35638b4628729d9cafcdb224d06b3c7c8"
+    },
+    {
+      "filename": "P10_大阮_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 365939,
+      "sha256": "0ac4e25d52d148728b13d6baeeba8cc75cab8aba12737162a3dbb97567f78281"
+    },
+    {
+      "filename": "P10_大阮_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 215959,
+      "sha256": "0e6761cd08dc10b492d38b53a1a2dfef1f5b35e476cfd57e583c0b9301b5f5b8"
+    },
+    {
+      "filename": "P10_大阮_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 367753,
+      "sha256": "2cc3341ee2a37d5cb2fefe43c00d29583a3ee41963a9cba553a913baf8acaeec"
+    },
+    {
+      "filename": "P11_古筝_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 148712,
+      "sha256": "4e1957eef4d401ba25f3fcd58e9986dc7bd5fe9a3f6add5e12646d4f07da4181"
+    },
+    {
+      "filename": "P11_古筝_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 323662,
+      "sha256": "4ee961430166a782eabcfbeb3aa16519e04fbbd985b49bd22b0daba80930dbb2"
+    },
+    {
+      "filename": "P11_古筝_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 169700,
+      "sha256": "a3d8ed75b095b2d51dbdf544373dc49f6c1aa62733a6e4e28850367b632bd45c"
+    },
+    {
+      "filename": "P11_古筝_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 321844,
+      "sha256": "10a3df591ad4060300998cab0d4997b89214f17e9f17dbc4feea3be152745b9f"
+    },
+    {
+      "filename": "P12_大鼓_固定调_不带主旋律.pdf",
+      "pages": 2,
+      "bytes": 128353,
+      "sha256": "5cb83e492146d877041e98c459f0dd1510b7a0b70fe75cfd750a4a13456da7f1"
+    },
+    {
+      "filename": "P12_大鼓_固定调_带主旋律.pdf",
+      "pages": 7,
+      "bytes": 301676,
+      "sha256": "a8a1417720682eb53e0db77536b7bd1a51e96c34f4660c46c94a05e2adf5da4a"
+    },
+    {
+      "filename": "P12_大鼓_首调_不带主旋律.pdf",
+      "pages": 2,
+      "bytes": 128080,
+      "sha256": "aff6b8c68e814c0309d5120719b04d6f109f36f6f56db14a4bd22126a759a1dc"
+    },
+    {
+      "filename": "P12_大鼓_首调_带主旋律.pdf",
+      "pages": 7,
+      "bytes": 300450,
+      "sha256": "5fe60db0666e7f5d9ce8885fe96c518eda2ca7571677265ae063d0dbde1ffb7c"
+    },
+    {
+      "filename": "P13_排鼓、木鱼_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 146589,
+      "sha256": "3f8f186426defc791303a48a507ef1c0fee9a8602f3b685ccd3342318aa6b710"
+    },
+    {
+      "filename": "P13_排鼓、木鱼_固定调_带主旋律.pdf",
+      "pages": 7,
+      "bytes": 320444,
+      "sha256": "e7c2bf778e88692858575c11f86c127f33096c4d60794d112781e14957fae4f8"
+    },
+    {
+      "filename": "P13_排鼓、木鱼_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 146381,
+      "sha256": "d5b251cf4c1ab394448381ee3f5d7e177b5cf3ea7fe1c563c5e755b4bf0f09ea"
+    },
+    {
+      "filename": "P13_排鼓、木鱼_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 320439,
+      "sha256": "2ec4753bcc7cf91d9df9af6d1e1af0ba67b250d2534ad9c9dc1ce064e04dc9f7"
+    },
+    {
+      "filename": "P14_吊钹、三角铁_固定调_不带主旋律.pdf",
+      "pages": 2,
+      "bytes": 124063,
+      "sha256": "773d27e38fca798b67005034357849995e72aafc975ca4814e7ebf846b6b8b53"
+    },
+    {
+      "filename": "P14_吊钹、三角铁_固定调_带主旋律.pdf",
+      "pages": 6,
+      "bytes": 297749,
+      "sha256": "78189e4192e6810e33292ce6ced63e81da516644088cb5e03e27ab5075d7a3ef"
+    },
+    {
+      "filename": "P14_吊钹、三角铁_首调_不带主旋律.pdf",
+      "pages": 2,
+      "bytes": 123855,
+      "sha256": "0a337ac270d6388d41d8c130f64ad013182fe16b07305b646eca2b8a4481331d"
+    },
+    {
+      "filename": "P14_吊钹、三角铁_首调_带主旋律.pdf",
+      "pages": 6,
+      "bytes": 296155,
+      "sha256": "e0797a59a17353d26a83b13feb772c1c1789c2ba009dd95c7bd311285d2f31da"
+    },
+    {
+      "filename": "P15_高胡_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 253862,
+      "sha256": "694abfa78c32121b10489052ed142df2985068d33a47e8d7ced48d5e3d8f9cdf"
+    },
+    {
+      "filename": "P15_高胡_固定调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 402290,
+      "sha256": "4f1cd03518c790ff879ddcfac560a8445f93baa7fc8ab3751875e1581bec47b7"
+    },
+    {
+      "filename": "P15_高胡_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 251270,
+      "sha256": "663f3d25a09c552ba5d916178f3e0705c99c36dabda5163dcd86900af3ed9857"
+    },
+    {
+      "filename": "P15_高胡_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 400040,
+      "sha256": "b63898d87d7eb75cdfdcbfce6cba809dc632f40722fecf9d687c808bcaffa20d"
+    },
+    {
+      "filename": "P16_二胡_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 223030,
+      "sha256": "8cbb24f8d97a7a645fff5fad33669d9cceb1aa84398c64083be180a7b018024e"
+    },
+    {
+      "filename": "P16_二胡_固定调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 371362,
+      "sha256": "bcfbdc695c6935d0c21df38efb080c377ac5f1478f288b719bdd25b60f242c26"
+    },
+    {
+      "filename": "P16_二胡_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 222790,
+      "sha256": "075d2c82ada9c9fccc5d9765255e7da2d6b7d25aabc65216ec9f38b668689d13"
+    },
+    {
+      "filename": "P16_二胡_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 369800,
+      "sha256": "ead8afff95a9a48193fa26dfe197e52c5e54321ba91f4ecd7c4a719e5087b47a"
+    },
+    {
+      "filename": "P17_中胡_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 197622,
+      "sha256": "25e9cccd15afe3449a097295b254475bac0ff7d6f3bee79e272924df1a810617"
+    },
+    {
+      "filename": "P17_中胡_固定调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 347367,
+      "sha256": "29aebcd742031a05285039020287976d460b1aaffca0c60dd0ccc99ac13e7fad"
+    },
+    {
+      "filename": "P17_中胡_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 207334,
+      "sha256": "9dcbd7f4c8104fe747c3596d41fe6a11e6bb54d235c739476ce4614a5dc776ab"
+    },
+    {
+      "filename": "P17_中胡_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 355965,
+      "sha256": "d5af2710694561bfd610744db97097c68a70aa2fd8e002b2bbd9da5c8cf73554"
+    },
+    {
+      "filename": "P18_大提琴_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 209761,
+      "sha256": "314a34984afdbd7f4bb907680f6639996796933f5893ec921bfdfb28d849e6bd"
+    },
+    {
+      "filename": "P18_大提琴_固定调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 361330,
+      "sha256": "3ce05c463f5f1bef46916d4f7d1ef29242044e26c47200eab4a3064ec2f92fff"
+    },
+    {
+      "filename": "P18_大提琴_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 211361,
+      "sha256": "18e318338af9bb657ba3d51ee2fceaf10493e099f30ea4ea45a82469efb5b1cb"
+    },
+    {
+      "filename": "P18_大提琴_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 362600,
+      "sha256": "562a60c0191f70dcc0f2e11ebf9fa71562f3f7ebd9b4e20d26812047dc98ca1b"
+    },
+    {
+      "filename": "P19_低音提琴_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 211106,
+      "sha256": "8fe0b6e62b0192361b61410c91bb06e212a111a0d14f9f536b2bda1d8e86749b"
+    },
+    {
+      "filename": "P19_低音提琴_固定调_带主旋律.pdf",
+      "pages": 7,
+      "bytes": 360030,
+      "sha256": "333cf4c12ca2170dd9149b021477480224d777ad5a748586e71631c0bea4f0d5"
+    },
+    {
+      "filename": "P19_低音提琴_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 212770,
+      "sha256": "ce6c786753637e27d00573e5f8d5a31d27a855d4ba9df3c41af92feca8aac0d5"
+    },
+    {
+      "filename": "P19_低音提琴_首调_带主旋律.pdf",
+      "pages": 7,
+      "bytes": 361428,
+      "sha256": "894acfc3ab758dd0ed3c9a7ae5d54b31b071a015d5314836871f6e0a62872b2e"
+    },
+    {
+      "filename": "P1_梆笛_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 255671,
+      "sha256": "f5997fa34cdc571e89c21740c9b8445f68ae786c4c61e25d7e80ada41274539d"
+    },
+    {
+      "filename": "P1_梆笛_固定调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 369714,
+      "sha256": "6b2538f4b22cf8f5b67b56df28264b82791043eb8182d353ac90d8f02ea3956e"
+    },
+    {
+      "filename": "P1_梆笛_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 253213,
+      "sha256": "d6455ec6ff897982b2d6fbe7d3437bc44f497035528322aafb640346ad9706a2"
+    },
+    {
+      "filename": "P1_梆笛_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 366776,
+      "sha256": "4500f27387cb284969dae394a10e310dea551fc94b6702c4e86fc25977a499e9"
+    },
+    {
+      "filename": "P2_曲笛_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 214756,
+      "sha256": "6bd4c1de42542849160893580cbf17bc1a220077cedb55e5f5763b7b154df7a7"
+    },
+    {
+      "filename": "P2_曲笛_固定调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 338546,
+      "sha256": "5f0053adcd771cfb5df2825772552ff53e0834dfc5d4186062017807968011dd"
+    },
+    {
+      "filename": "P2_曲笛_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 213807,
+      "sha256": "cab1ea1dc45aaebcaa5df3342172de892a6e42fb0c16913a24cf6260e450ff1a"
+    },
+    {
+      "filename": "P2_曲笛_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 335880,
+      "sha256": "4cd3ee405cc7ed33431b7cc903ab4d88738987cd7adaef92dc5a124588fc90af"
+    },
+    {
+      "filename": "P3_高音笙_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 188725,
+      "sha256": "43846423443d317f62ec85a2d3e0ef7818cd2a22be75affe3aae7fbbca881f3b"
+    },
+    {
+      "filename": "P3_高音笙_固定调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 340013,
+      "sha256": "f01121f97e0584164fdb7508f0e544edc7336d0cee17dae80fe7440d33132b6a"
+    },
+    {
+      "filename": "P3_高音笙_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 188288,
+      "sha256": "143bc520f1f5b5dcb4829bea920825a6b47599f202d9555811159b9523643c24"
+    },
+    {
+      "filename": "P3_高音笙_首调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 338771,
+      "sha256": "d8371540f9e312974b6870b02d3eb931e217aa6f690533ef8c5bd96b38b2f36e"
+    },
+    {
+      "filename": "P4_中音笙_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 198320,
+      "sha256": "83653582502fc3967b140a11a7472cd8e6d2b4c5f99d417143c6cc7db7a35e95"
+    },
+    {
+      "filename": "P4_中音笙_固定调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 348185,
+      "sha256": "a008e37ba9cf239a471f6a99d4a74a26f7b98f9e05740799457f181dbdf6f9f8"
+    },
+    {
+      "filename": "P4_中音笙_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 199371,
+      "sha256": "870f36e95eef4ade209caac55fdb0753ad3c027206cd1c2931e63a166043db92"
+    },
+    {
+      "filename": "P4_中音笙_首调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 347743,
+      "sha256": "c175aaf2b6d97961ab5e91e791c0272581e40cac268bd46367dc8dadafb12721"
+    },
+    {
+      "filename": "P5_唢呐_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 249748,
+      "sha256": "877d8d1515032dc6a73a70e87adce1c3a0888d110edcd29753b26daff63baa56"
+    },
+    {
+      "filename": "P5_唢呐_固定调_带主旋律.pdf",
+      "pages": 7,
+      "bytes": 373575,
+      "sha256": "8988dffc241eba62ec8b8bf9142ccbcee249c7cbdc02e44621a1d95e6373a505"
+    },
+    {
+      "filename": "P5_唢呐_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 249615,
+      "sha256": "05c63e000fdbc06355406f2343f6cc1eaa35f80324eb8b0d30ee07c1bed1b8d9"
+    },
+    {
+      "filename": "P5_唢呐_首调_带主旋律.pdf",
+      "pages": 7,
+      "bytes": 372077,
+      "sha256": "aba0438149cc25adaedbd35c35bdfc165916339f9e29c572e2222c06820aba5f"
+    },
+    {
+      "filename": "P6_柳琴_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 202631,
+      "sha256": "45459f960707df143e771ed4a359c90204493f99720b6b13acbd5ae8e259b312"
+    },
+    {
+      "filename": "P6_柳琴_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 352542,
+      "sha256": "0a179abe666e0397b00ae5fdc34dd74cdb736506992edefe56a2d37d82f3f7d9"
+    },
+    {
+      "filename": "P6_柳琴_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 204759,
+      "sha256": "0f775430974495d8899523170403db96d666a6cf8b168be960156c867d046413"
+    },
+    {
+      "filename": "P6_柳琴_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 353620,
+      "sha256": "0609fccc62019268c6d12e18c68961ace3d9c963e3efc9a0772f5a8d63b134e3"
+    },
+    {
+      "filename": "P7_琵琶_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 190470,
+      "sha256": "531f19170abff1d829e27a0ac71e9b9cb1c5792688d888f00a19e62eb90ed892"
+    },
+    {
+      "filename": "P7_琵琶_固定调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 340226,
+      "sha256": "810f53aa81eb6941ccd9aa65bd133bba671e2496bf7e0ebe3d0622768948b767"
+    },
+    {
+      "filename": "P7_琵琶_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 194389,
+      "sha256": "c09d097eebff012f23b8a0f74a3d9219a9b92402cb37362b14369571860872d6"
+    },
+    {
+      "filename": "P7_琵琶_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 342952,
+      "sha256": "5b16a8672a9613a409941852dca4aa74253499b9d14e2e6e30a4ea385221a36e"
+    },
+    {
+      "filename": "P8_扬琴_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 194572,
+      "sha256": "e9f01b824f332667f1df4589a729112593715fb8f138b96b4aea826fb97060bc"
+    },
+    {
+      "filename": "P8_扬琴_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 341806,
+      "sha256": "ce3f8eccf857cbff4dda2451d82566200521202112f74be62af7006205c3ad47"
+    },
+    {
+      "filename": "P8_扬琴_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 195367,
+      "sha256": "4181771a6f157a93e9f0ed1db6e199154ad45506ee09399a5ac25d28ca46bd63"
+    },
+    {
+      "filename": "P8_扬琴_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 342756,
+      "sha256": "9ab5bed6a6181a1698753e4a83e761b6c24133ddc2c8db9b06c29ed86856542a"
+    },
+    {
+      "filename": "P9_中阮_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 188450,
+      "sha256": "dc451fdf0d20a7b5478037dfa817b779472c5de524f4af463f6d9ac6e14e5ca3"
+    },
+    {
+      "filename": "P9_中阮_固定调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 339907,
+      "sha256": "a76ad5c87f3c20b122bfe389b2dedff20b89e04637d772927645e6b63b46b6b6"
+    },
+    {
+      "filename": "P9_中阮_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 191010,
+      "sha256": "75624f6e835be2baf2ede4b9fbf82f4605ac68bfe50af1f3176d8097eea0e181"
+    },
+    {
+      "filename": "P9_中阮_首调_带主旋律.pdf",
+      "pages": 8,
+      "bytes": 341961,
+      "sha256": "4a4ada6cb20ed293c248e39078666a20ee4271dc1ddc2888dd40da9ca6bd6d27"
+    }
+  ],
+  "complete_member_count": 286,
+  "assets": [
+    {
+      "name": "huanqing-xuqu-combined.pdf",
+      "bytes": 11851253,
+      "sha256": "980ede0f254fc42baaf538060569490422c425c2bfb7e10d7c9560d0d2b726c3",
+      "pages": 448,
+      "chunks": [
+        {
+          "path": "asset01-001.b64",
+          "bytes": 792986,
+          "sha256": "dd9076a3e5357ee256e2be0661c6b0e2bbb6a598e441c55acb4813eb14f8c66f"
+        },
+        {
+          "path": "asset01-002.b64",
+          "bytes": 792986,
+          "sha256": "a43be79d72c4304fe57762a3b1c1d8f69a1696ea683b36f443e059273d08d1a7"
+        },
+        {
+          "path": "asset01-003.b64",
+          "bytes": 792986,
+          "sha256": "b07cbf4754988817f8c8003e7eef34e917c8de38abe299f56a22e1299dbf32c2"
+        },
+        {
+          "path": "asset01-004.b64",
+          "bytes": 792986,
+          "sha256": "a194aa24611a0773bc8209578c07b83ca36c8ce033cd7bedf13aa90e242fa8ab"
+        },
+        {
+          "path": "asset01-005.b64",
+          "bytes": 792986,
+          "sha256": "55d99eedd2c883d6d8c98788a624cd611f5a15e7f05d2d6dd81d8fdea7bbb0c4"
+        },
+        {
+          "path": "asset01-006.b64",
+          "bytes": 792986,
+          "sha256": "ea4462f564a3037b8de4fc1b39fa2a51e9f2f59f9793ede5e12a6091e352f1df"
+        },
+        {
+          "path": "asset01-007.b64",
+          "bytes": 792986,
+          "sha256": "a850a833b758349fcbf287534b0e3c7216cd4b8c6c5905d7bd97bef2295464bf"
+        },
+        {
+          "path": "asset01-008.b64",
+          "bytes": 792986,
+          "sha256": "0d1fca25af404a24c1306798ebd0278833bb130e529c770b140095d24fa1caa2"
+        },
+        {
+          "path": "asset01-009.b64",
+          "bytes": 792986,
+          "sha256": "beed5a88d73a642c96143617d549cdc61b0d802b6bba3804f4a1c4be92dddf81"
+        },
+        {
+          "path": "asset01-010.b64",
+          "bytes": 792986,
+          "sha256": "d9316bca2be487b89f49b5f6bf21dd0598deefa599d91e86481c160dcce78be0"
+        },
+        {
+          "path": "asset01-011.b64",
+          "bytes": 792986,
+          "sha256": "f3daac6a7b395d0b2f28581e3d44b9f82e2148fa1f204083dcc5998301673be6"
+        },
+        {
+          "path": "asset01-012.b64",
+          "bytes": 792986,
+          "sha256": "de3546d92a8aa924ce4f6fcc719ed3bf0c7a948d5b3726d0e899d77cb8921353"
+        },
+        {
+          "path": "asset01-013.b64",
+          "bytes": 792986,
+          "sha256": "d333f3c423e923b5e1ace3411e1808fed2e80e885c9788e6e221f9584f340757"
+        },
+        {
+          "path": "asset01-014.b64",
+          "bytes": 792986,
+          "sha256": "8b531714dbb96bb94fa54fa2639e4bd8296a7614b979ad61bc84d1a319ce9bc5"
+        },
+        {
+          "path": "asset01-015.b64",
+          "bytes": 792986,
+          "sha256": "41e276d924025d5e52762fddb1ac44f916e21d0e648f5a380f0b8ee1b8855468"
+        },
+        {
+          "path": "asset01-016.b64",
+          "bytes": 792986,
+          "sha256": "1eb739fc29eae87db631afb1b98e0cb322fc70091f0d1922e9abfffbefb4b31a"
+        },
+        {
+          "path": "asset01-017.b64",
+          "bytes": 792986,
+          "sha256": "6efa2c67eb70bdcbc3334c75db3657d313dd0e658c3597c199a76ab442b74d32"
+        },
+        {
+          "path": "asset01-018.b64",
+          "bytes": 792986,
+          "sha256": "f880af315640d6ef4dd2bdc8de483853332d73b7794e2cc82c217216fe53aed6"
+        },
+        {
+          "path": "asset01-019.b64",
+          "bytes": 792986,
+          "sha256": "0d8597b5164f78c0125dfddfbebed648c47789d9f1afb9edaf27b8130090ef40"
+        },
+        {
+          "path": "asset01-020.b64",
+          "bytes": 792986,
+          "sha256": "c27ebd2ada8286e899cc3791448ef6baa5197ededee1fa342aa51f48d122df5f"
+        },
+        {
+          "path": "asset01-021.b64",
+          "bytes": 73641,
+          "sha256": "cd6c803b962c199e2634fd93743db56579148850b4961f651997fe18b37cd298"
+        }
+      ]
+    },
+    {
+      "name": "huanqing-xuqu-staff-full-score.pdf",
+      "bytes": 4026426,
+      "sha256": "54848831021ddf3e394479225d770ca656af52fd92a110d5fede0c1f5374df21",
+      "pages": 23,
+      "chunks": [
+        {
+          "path": "asset02-001.b64",
+          "bytes": 792986,
+          "sha256": "ca4e9e8f174bf00e23b128dc845e537a4db504eacd96abe04badc64dcbcb3bfc"
+        },
+        {
+          "path": "asset02-002.b64",
+          "bytes": 792986,
+          "sha256": "56900a7b5ae2286f7ebfbc10698467d27456abae72c0d04219bd020b3d467922"
+        },
+        {
+          "path": "asset02-003.b64",
+          "bytes": 792986,
+          "sha256": "2a53e5020cab778c42950c3ded9bd3be90bf79ba8d33c59c5eaff8d77c6055b6"
+        },
+        {
+          "path": "asset02-004.b64",
+          "bytes": 792986,
+          "sha256": "6c15f156353c6262e8ffda2bf6272f69b362193bab57779dc5b98281fd7417fd"
+        },
+        {
+          "path": "asset02-005.b64",
+          "bytes": 792986,
+          "sha256": "06b1e79255cd1f687a8d9a18ccb46f631a8cb7b71809b18823ca5fdefff280fc"
+        },
+        {
+          "path": "asset02-006.b64",
+          "bytes": 792986,
+          "sha256": "441026228db14fbf92935f3c37e94ded9e627ce96a78ea70df82e6e99adbd7bd"
+        },
+        {
+          "path": "asset02-007.b64",
+          "bytes": 655393,
+          "sha256": "48d97784af8a0236dbe86560f282488458a7735e726d6dc34d4184c3767775ca"
+        }
+      ]
+    },
+    {
+      "name": "huanqing-xuqu-parts-01.zip",
+      "bytes": 20054590,
+      "sha256": "49c25cca273739ec1de8834b235eab69c3a7ea8f600d244638669d7ca782b0ca",
+      "chunks": [
+        {
+          "path": "asset03-001.b64",
+          "bytes": 792986,
+          "sha256": "e5fbdb40d020e845328a1199a55c8ef877443f396a4064c0542eb54a82b410dd"
+        },
+        {
+          "path": "asset03-002.b64",
+          "bytes": 792986,
+          "sha256": "7fa8316f464b5be52dfa3474ef636f3344c9f181cb777b7a7617b804a4965b9a"
+        },
+        {
+          "path": "asset03-003.b64",
+          "bytes": 792986,
+          "sha256": "eb1d2d863f27d28b2ac6acda9227cf1c8a25f451a5cad7e4a8e24db860ad3b76"
+        },
+        {
+          "path": "asset03-004.b64",
+          "bytes": 792986,
+          "sha256": "e3cfbaf34bbd38ce4c576ee72b07b9b8e305fb42240aa26301130e08b0509a91"
+        },
+        {
+          "path": "asset03-005.b64",
+          "bytes": 792986,
+          "sha256": "822c46be5b398562d44625862f561405554db4e4735f6f093e0ba552de93e4d5"
+        },
+        {
+          "path": "asset03-006.b64",
+          "bytes": 792986,
+          "sha256": "fc9a8f33745f5a18be583e99b9bc1518b6c4dcd6af007fc1fad097b91439735e"
+        },
+        {
+          "path": "asset03-007.b64",
+          "bytes": 792986,
+          "sha256": "6f66fb547ab4b37f204eb67a952a7d3ce10f06a9974c649347fa8949607ab696"
+        },
+        {
+          "path": "asset03-008.b64",
+          "bytes": 792986,
+          "sha256": "f69a27532a29f52a9e59cb4a632d7a8dfdd49a148112acc7122ef25600f2086e"
+        },
+        {
+          "path": "asset03-009.b64",
+          "bytes": 792986,
+          "sha256": "384ba768b0990c682fda76e2fef9fa1f534717dd2c078fbe73f5005bd4c916dd"
+        },
+        {
+          "path": "asset03-010.b64",
+          "bytes": 792986,
+          "sha256": "f0d9d791428166e8099a1bef774f27a51c00fbb14d81ab20af50f576b8cecc0f"
+        },
+        {
+          "path": "asset03-011.b64",
+          "bytes": 792986,
+          "sha256": "c7c775a6b73755b5b44bde43b2c6884aae6bf97b888b3ca89c1dfcfb611e199d"
+        },
+        {
+          "path": "asset03-012.b64",
+          "bytes": 792986,
+          "sha256": "4cd29d36d9c445e367e88daa48dbed8185a3b3eb7b6d155e35824432a0307400"
+        },
+        {
+          "path": "asset03-013.b64",
+          "bytes": 792986,
+          "sha256": "1b1dad37339d1dc1d57860780d18e5e6bc4009bf92402a6c65852b1c310f918b"
+        },
+        {
+          "path": "asset03-014.b64",
+          "bytes": 792986,
+          "sha256": "6ff024bd1d0498279ef115f947963b04a5e40ec628cb8f16e257df84b280ded6"
+        },
+        {
+          "path": "asset03-015.b64",
+          "bytes": 792986,
+          "sha256": "f5c5bacba87dcfd1775f2a7e4eaffa3aac5b3e5f868509b97ff2ce209aa29e5a"
+        },
+        {
+          "path": "asset03-016.b64",
+          "bytes": 792986,
+          "sha256": "7e545f5eddb8762a1e310ee513123220247d9a56ece50e17bd26ab0624590b47"
+        },
+        {
+          "path": "asset03-017.b64",
+          "bytes": 792986,
+          "sha256": "354540c6d6e0128a5613f68e59504ff0fd3785c772f3197836c6c1cc2f75ee58"
+        },
+        {
+          "path": "asset03-018.b64",
+          "bytes": 792986,
+          "sha256": "91671678457685997c37d6788baed357d4d4331eecc1e36d4b7aaa6e5f627c58"
+        },
+        {
+          "path": "asset03-019.b64",
+          "bytes": 792986,
+          "sha256": "9b55b9c0570f5f240f5aee95399390668e0b635efd2d4aa2a93c4fc56f94aca5"
+        },
+        {
+          "path": "asset03-020.b64",
+          "bytes": 792986,
+          "sha256": "bd0a478a66b4a24dbed74092511e96279eb0b51f3928bd1026509805a81a781d"
+        },
+        {
+          "path": "asset03-021.b64",
+          "bytes": 792986,
+          "sha256": "c11456dba68621b3d1f8f028afe5eb129bdf9868afa6b16dd056f20fa6f9cb29"
+        },
+        {
+          "path": "asset03-022.b64",
+          "bytes": 792986,
+          "sha256": "4a21fc9993334bd966086c9e0c4a4c2094f63e7cc423f163606410432dd37524"
+        },
+        {
+          "path": "asset03-023.b64",
+          "bytes": 792986,
+          "sha256": "f35fe4d9e49e4a9630e8e241db34817f1533486e7006c31d8948b9e8ae4239a8"
+        },
+        {
+          "path": "asset03-024.b64",
+          "bytes": 792986,
+          "sha256": "dd580f1f46d44e5b9f8882f077afa32fa4f5b0edf7fa40a6dd842f73657ee6db"
+        },
+        {
+          "path": "asset03-025.b64",
+          "bytes": 792986,
+          "sha256": "fea5e93b4a3159654436a059723c1459d1589fd40dbd82852f7ef9fed2d4663d"
+        },
+        {
+          "path": "asset03-026.b64",
+          "bytes": 792986,
+          "sha256": "6b74c2454888cbfa53ffafb86992bf3d6b0aa13d98ee83d4c531d246214308a2"
+        },
+        {
+          "path": "asset03-027.b64",
+          "bytes": 792986,
+          "sha256": "8634641cf8313d118422b7f88aa0df28ba6904830a885c05e423ea1b63770a75"
+        },
+        {
+          "path": "asset03-028.b64",
+          "bytes": 792986,
+          "sha256": "4b63ad7475cca97cc19ab53b41ea82cf85d3b5c0bb2f938d8a7a07c4a642ff40"
+        },
+        {
+          "path": "asset03-029.b64",
+          "bytes": 792986,
+          "sha256": "6c3363f107c784e138c1b55d9885515f68bf9139146340137fcaea3f6cb854cf"
+        },
+        {
+          "path": "asset03-030.b64",
+          "bytes": 792986,
+          "sha256": "d3ef14a1968f3c33776829df9dcf97564c64048472ea4a9252a5de78da639b9b"
+        },
+        {
+          "path": "asset03-031.b64",
+          "bytes": 792986,
+          "sha256": "6a2278c41d4b45cc3d4b02f7c1514d4bd39c02b59e21da2d4b47358692d4f974"
+        },
+        {
+          "path": "asset03-032.b64",
+          "bytes": 792986,
+          "sha256": "35cf55b5ffa660fefb058a0938aa15eb2bc683236ce869709076f4108e9f0702"
+        },
+        {
+          "path": "asset03-033.b64",
+          "bytes": 792986,
+          "sha256": "3731e99e1eb102745dc81145e95bde05934f0944885b73ef6e6462819ffcc021"
+        },
+        {
+          "path": "asset03-034.b64",
+          "bytes": 792986,
+          "sha256": "3b569c564010ad4fab5fce6a233f6c09d4b19c9809d8c2c6fffbb70740bd00d4"
+        },
+        {
+          "path": "asset03-035.b64",
+          "bytes": 775,
+          "sha256": "1803e0c4d19614ff268bf6ff54eef784a023283d469c683d938c3e65290e0d84"
+        }
+      ]
+    },
+    {
+      "name": "huanqing-xuqu-complete-protected.zip",
+      "bytes": 43579032,
+      "sha256": "91d8a8acd6df49950fe0086c5e83846ae166f659054534fa76f55c49a46d5cc9",
+      "chunks": [
+        {
+          "path": "asset04-001.b64",
+          "bytes": 792986,
+          "sha256": "8e831a2fcec8312d3a93fbec3a783103161133a41cebb65081cc3aa45f37bd59"
+        },
+        {
+          "path": "asset04-002.b64",
+          "bytes": 792986,
+          "sha256": "547148a23e9411644ac00f208d9810332d41632b107cdf7f1e61241a8da7b7ae"
+        },
+        {
+          "path": "asset04-003.b64",
+          "bytes": 792986,
+          "sha256": "85ac786cdc6fce147a634f63b33fcddbbcb4dd63672b248ad02757ccee9acd79"
+        },
+        {
+          "path": "asset04-004.b64",
+          "bytes": 792986,
+          "sha256": "1b679c6fa9e5ff390b1e661edd484aa953890b620e832b3b33b3f568be75b503"
+        },
+        {
+          "path": "asset04-005.b64",
+          "bytes": 792986,
+          "sha256": "9979cb345f5f444de2a41c084a37e038a1cb13f05664009c49e5a7589e168711"
+        },
+        {
+          "path": "asset04-006.b64",
+          "bytes": 792986,
+          "sha256": "df9218d21f1f01910b6ae50c8d5a8f52db9bb35fc8747e8721e0030dbebbd004"
+        },
+        {
+          "path": "asset04-007.b64",
+          "bytes": 792986,
+          "sha256": "c3be8fa8b624203818d6cb83a73fe981dff0b39eb3876faa5c5fe7d005448572"
+        },
+        {
+          "path": "asset04-008.b64",
+          "bytes": 792986,
+          "sha256": "324b0ef05e23657f74ccea9294844db32b9d11fb109618336ea9f45a5f0a7a45"
+        },
+        {
+          "path": "asset04-009.b64",
+          "bytes": 792986,
+          "sha256": "f211f40b7125ff025a836e8d419e0a66319980fa6200fb292f4c771e7af8dc9a"
+        },
+        {
+          "path": "asset04-010.b64",
+          "bytes": 792986,
+          "sha256": "b8dec86241d75d01fac74ba2043908e57da650b62c9fa526b4a490c7f6e645da"
+        },
+        {
+          "path": "asset04-011.b64",
+          "bytes": 792986,
+          "sha256": "ad84dc96c802818f846ac791abd99d0ec252daf1cef6980ab5fb8863883e719f"
+        },
+        {
+          "path": "asset04-012.b64",
+          "bytes": 792986,
+          "sha256": "6cbcddc73e79986a40f4059dfbabaa787f8ead9e291306a723ab7d6c6011e924"
+        },
+        {
+          "path": "asset04-013.b64",
+          "bytes": 792986,
+          "sha256": "7146f8cafccbcd238aaf4e6b48e2b0b30c561f3a1a0981cf30b148e1c7e11a66"
+        },
+        {
+          "path": "asset04-014.b64",
+          "bytes": 792986,
+          "sha256": "440c729ffaddf9b4027071d13e8547e569dcb667f84bc3b9f049386ecbdfd969"
+        },
+        {
+          "path": "asset04-015.b64",
+          "bytes": 792986,
+          "sha256": "48d5e692342885db4460cf38f1374d62df631b1eb2f397dad6ddc8c2ee12069a"
+        },
+        {
+          "path": "asset04-016.b64",
+          "bytes": 792986,
+          "sha256": "1a7fabe8fbe0c6e3364f7314ab3e9c5a9d9920b5f137b00368d787dbf48dcb94"
+        },
+        {
+          "path": "asset04-017.b64",
+          "bytes": 792986,
+          "sha256": "7b167f18b07a6f0804e60e247618e2d9b8f7caaf8cb914ac8b187e16fd7f2780"
+        },
+        {
+          "path": "asset04-018.b64",
+          "bytes": 792986,
+          "sha256": "5ffceb8703a50969a15a8f00034784f7d26a15d533633e3b16b820a8491a0f3b"
+        },
+        {
+          "path": "asset04-019.b64",
+          "bytes": 792986,
+          "sha256": "77af7b87dfadcda58ed08e42256743b6f351d7e6fc4abd67b72f44627866b5f4"
+        },
+        {
+          "path": "asset04-020.b64",
+          "bytes": 792986,
+          "sha256": "645c498e3db0c2df09a003d159df54303d4e7f046806f9d4a7b35cb2a06b41b0"
+        },
+        {
+          "path": "asset04-021.b64",
+          "bytes": 792986,
+          "sha256": "728aff53257e07f47bf2465ce083ab7d4b6a786d97f89ea1645f109a3be562ff"
+        },
+        {
+          "path": "asset04-022.b64",
+          "bytes": 792986,
+          "sha256": "3aae29fae13ea5b8476bf3da9a84dfa939b1bbe3862244797279cb1a880475af"
+        },
+        {
+          "path": "asset04-023.b64",
+          "bytes": 792986,
+          "sha256": "1a78dc328166b3c4da5e97460bab140081266eeba6cf68ad2ded2406810106a4"
+        },
+        {
+          "path": "asset04-024.b64",
+          "bytes": 792986,
+          "sha256": "6ff6713dfec489b8ace47cecf296b04b1a271e1c1c220ada5bd24dcaefeaabc8"
+        },
+        {
+          "path": "asset04-025.b64",
+          "bytes": 792986,
+          "sha256": "e2c02ccece2b4610247288b72b537f57f00c465ef87d98d07560d7abc43f05ad"
+        },
+        {
+          "path": "asset04-026.b64",
+          "bytes": 792986,
+          "sha256": "66b4de077b20b45376797904925d72132d03249bd0e31c729e23fe83b9f535f8"
+        },
+        {
+          "path": "asset04-027.b64",
+          "bytes": 792986,
+          "sha256": "fa052e19d2ffe64fbfae9c71cddbf6e60e6d08b31cb0da1e773ba752036e3cb4"
+        },
+        {
+          "path": "asset04-028.b64",
+          "bytes": 792986,
+          "sha256": "7bf4cf8bb195cd1c3e200564d5135245bfccc727192bfd44bab4062ca32f56c9"
+        },
+        {
+          "path": "asset04-029.b64",
+          "bytes": 792986,
+          "sha256": "2052f05e0dea57e0b34c5a5f5b1228c5aeee0e4c08a77c24b6e617d3ba82a1eb"
+        },
+        {
+          "path": "asset04-030.b64",
+          "bytes": 792986,
+          "sha256": "2996d8e980f63f75edba6c15cc0bd52775b1331de18a05f6377807f92f49cb25"
+        },
+        {
+          "path": "asset04-031.b64",
+          "bytes": 792986,
+          "sha256": "6d1005de4d95e419a9d9c0294be2ce55d91d5b9b80bf62cc5e0828edbe5d165e"
+        },
+        {
+          "path": "asset04-032.b64",
+          "bytes": 792986,
+          "sha256": "43e5306cb0cf143c2f9aa38ddc42a0cf4a17ba6e4b1dcfa6ef2dd01aa3175516"
+        },
+        {
+          "path": "asset04-033.b64",
+          "bytes": 792986,
+          "sha256": "77044d16410791c1d00bf62c0ebc3623cae83578fc9ef9229a5b96983e546e95"
+        },
+        {
+          "path": "asset04-034.b64",
+          "bytes": 792986,
+          "sha256": "4b8ff31d8e41feb6ae100f306837569392acb051d5a14a610b7fdaafa987ae15"
+        },
+        {
+          "path": "asset04-035.b64",
+          "bytes": 792986,
+          "sha256": "dc98ae63a5ac2736eb33ccf356dff2838252aa7dbaf8fa2518d221a5081ed9b4"
+        },
+        {
+          "path": "asset04-036.b64",
+          "bytes": 792986,
+          "sha256": "5cc91684329ee29117bb0572e9cb112f8b357e89c0f2341faa3b752e6582fe4b"
+        },
+        {
+          "path": "asset04-037.b64",
+          "bytes": 792986,
+          "sha256": "13623480e7946ce464237d73bc9de9f5b4f7171f09b42bd3524e4b5e60a52627"
+        },
+        {
+          "path": "asset04-038.b64",
+          "bytes": 792986,
+          "sha256": "e6ef152a8aecb39d36c82afe7ad2d3ba3f59a67b0fe5488335185ec209039bec"
+        },
+        {
+          "path": "asset04-039.b64",
+          "bytes": 792986,
+          "sha256": "43c1b7e0812493955d73eba861b20f3196e7f3172a49e9a8083d7dcf9307fdf6"
+        },
+        {
+          "path": "asset04-040.b64",
+          "bytes": 792986,
+          "sha256": "600b016caf4adaa86eb55224241eca36dd6a88b5ceed8566c86da8c2e20fe6ec"
+        },
+        {
+          "path": "asset04-041.b64",
+          "bytes": 792986,
+          "sha256": "2c462041c83af4798ad27be8e5a3d623ce6dce40173ff4bb1d0bf979a91ccf23"
+        },
+        {
+          "path": "asset04-042.b64",
+          "bytes": 792986,
+          "sha256": "3f667b8870321b1db6bae722514ac4c9e3c29f4690c0259a2bccf7b90c15b1f3"
+        },
+        {
+          "path": "asset04-043.b64",
+          "bytes": 792986,
+          "sha256": "d7aa845ec4cc4b80f61614a386914868e132016ca8bc0c29dfd61aaf71f0f885"
+        },
+        {
+          "path": "asset04-044.b64",
+          "bytes": 792986,
+          "sha256": "87eb4e54625b0e3d4ecf5ca5534b7cfb7984794d0d32154c71d7290766e973bd"
+        },
+        {
+          "path": "asset04-045.b64",
+          "bytes": 792986,
+          "sha256": "3aa4101ea15f464436b3e3e845a0b0e6cb1614d3f32487f470a2f0567c5c4f12"
+        },
+        {
+          "path": "asset04-046.b64",
+          "bytes": 792986,
+          "sha256": "67a4e58e71c32318f4686847f82a79b943c8cd0b0c907b21c7e1603fcb3378af"
+        },
+        {
+          "path": "asset04-047.b64",
+          "bytes": 792986,
+          "sha256": "8f104d4e1e87297a67714a25b1eec2cf9368f2f7d3e22156c1b2fbe175a62cc9"
+        },
+        {
+          "path": "asset04-048.b64",
+          "bytes": 792986,
+          "sha256": "9cb540c62a5bf34847fb888a871fde6621e27f346d33c8a4178ff4266acf2850"
+        },
+        {
+          "path": "asset04-049.b64",
+          "bytes": 792986,
+          "sha256": "30afac442159e78d827ff33aebc9a57c83755046e3468ec8ea153612e8790ab6"
+        },
+        {
+          "path": "asset04-050.b64",
+          "bytes": 792986,
+          "sha256": "c4c20651cbccac46cd5507ea894604f8041fdbd2284fe08158d5625448f87fef"
+        },
+        {
+          "path": "asset04-051.b64",
+          "bytes": 792986,
+          "sha256": "d917d286620ded29012786a5a970010ac568d21ede9c6908d7f923e757bfb786"
+        },
+        {
+          "path": "asset04-052.b64",
+          "bytes": 792986,
+          "sha256": "946239d2f2376fbba90f69022efed67846b6e1aab3bb5d4b6f91d037d3e719d9"
+        },
+        {
+          "path": "asset04-053.b64",
+          "bytes": 792986,
+          "sha256": "1656201b33cdbbb717c10ace5e9fa2aa38ba1cb4e2b418dbeceecde55a283c2c"
+        },
+        {
+          "path": "asset04-054.b64",
+          "bytes": 792986,
+          "sha256": "c09677944806938eeae807f092126b94a0fc90f1d7ae3b8613fc035605b1b834"
+        },
+        {
+          "path": "asset04-055.b64",
+          "bytes": 792986,
+          "sha256": "dd07e18a3e7ecec652c823adb94841cd5ab957d913a0bf08579d9e4eda42a259"
+        },
+        {
+          "path": "asset04-056.b64",
+          "bytes": 792986,
+          "sha256": "0f7df20b752038623e6821c61910bed10ef8dcfe0b47792a03e86fef9d72e33c"
+        },
+        {
+          "path": "asset04-057.b64",
+          "bytes": 792986,
+          "sha256": "a03ae0794cb645bc4bdbdc2cf3e6ecde2345a04b13a018d5f72fa191c0f287fe"
+        },
+        {
+          "path": "asset04-058.b64",
+          "bytes": 792986,
+          "sha256": "af51cde7cd261b83d7bd5003fd720c1e00e141a308ac556c568eba5e08cfc39b"
+        },
+        {
+          "path": "asset04-059.b64",
+          "bytes": 792986,
+          "sha256": "d374b533d2f9e0d6460f33c246fc50691daf4a467f1e6c585c6fe61db0297f4f"
+        },
+        {
+          "path": "asset04-060.b64",
+          "bytes": 792986,
+          "sha256": "f5b514bfd4848011cd42192d685e1d439be8d5770d282f7272efb1ecf78e0c6a"
+        },
+        {
+          "path": "asset04-061.b64",
+          "bytes": 792986,
+          "sha256": "323df1b28e85bf82923d80e49ae6e104a910a2624a421fe2ae0b8def8d2d6a1a"
+        },
+        {
+          "path": "asset04-062.b64",
+          "bytes": 792986,
+          "sha256": "c89dc075a83ff78b01094a44aa20f2d56132475d8686e2acce36a39968c5764b"
+        },
+        {
+          "path": "asset04-063.b64",
+          "bytes": 792986,
+          "sha256": "3960d9efcbef3e4f5ce2625d057799fda2be4dd31ebd09119f8e7f21976fca97"
+        },
+        {
+          "path": "asset04-064.b64",
+          "bytes": 792986,
+          "sha256": "e82f23c105d798b4abd9787cbbe17391564abcbc5b3029bf7ca3c6b4db29de14"
+        },
+        {
+          "path": "asset04-065.b64",
+          "bytes": 792986,
+          "sha256": "95558e75e0117ce7705b7d3153a7c98880fcde4da0521225d1a4380cc207c5ce"
+        },
+        {
+          "path": "asset04-066.b64",
+          "bytes": 792986,
+          "sha256": "a607329b101626e5085802a4cf1d267468749fdff9d967904242ce19b826ff20"
+        },
+        {
+          "path": "asset04-067.b64",
+          "bytes": 792986,
+          "sha256": "95a10f1a5f3f2458cbfaab61228bcf42f2f29e4dda79d36adfb31dfb6d220f44"
+        },
+        {
+          "path": "asset04-068.b64",
+          "bytes": 792986,
+          "sha256": "c5f6aa8b6d499885effb2a1c3082ef92986e815639689dfcca76c0dfc0e711d0"
+        },
+        {
+          "path": "asset04-069.b64",
+          "bytes": 792986,
+          "sha256": "245c4bdd125a216826537ad1420d9b97801a5553b32d1aa561023a2980d8daa4"
+        },
+        {
+          "path": "asset04-070.b64",
+          "bytes": 792986,
+          "sha256": "6feacb52367179211ebb480d7b9281997cecd9a03855b7e0dad7a2ca151a2bd2"
+        },
+        {
+          "path": "asset04-071.b64",
+          "bytes": 792986,
+          "sha256": "5e771a3ac949ea24aaed757ee99154ef5a0f75e5554bb6d8b0bd23a0667e9546"
+        },
+        {
+          "path": "asset04-072.b64",
+          "bytes": 792986,
+          "sha256": "0b47c9fdccc59c575c3020750cb84b8f1d52e89eb7d5e5d0dbbdf16dbda80b9e"
+        },
+        {
+          "path": "asset04-073.b64",
+          "bytes": 792986,
+          "sha256": "83de0ba38f393a13fb386d7adcab018930d0f82460c4b952cba9ceaa9e28c733"
+        },
+        {
+          "path": "asset04-074.b64",
+          "bytes": 701639,
+          "sha256": "48e41164e546df032ff42097e309767b21761be07626b2e07e40d95e5bd4afd9"
+        }
+      ]
+    }
+  ]
+}
