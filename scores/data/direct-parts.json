@@ -36693,6 +36693,704 @@
       "sha256": "b1b58b2de0d7bdb93a658d9a99c83054f2976633ab75bbc2aa5a0cf3aea0f6ff"
     }
   },
+  "longyue-dongfang": {
+    "L01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 295093,
+      "pages": 5,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0059.pdf",
+      "sha256": "b239fa23307566efcc542f744d22bca01545bc1ae9c958b44bce8cb583784923"
+    },
+    "L01_梆笛_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 592646,
+      "pages": 17,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0001.pdf",
+      "sha256": "deb88ba103750f1a2d7728ec27277f4936a9d38ca03cc09d836b9d544ff48e1d"
+    },
+    "L01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 281469,
+      "pages": 5,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0088.pdf",
+      "sha256": "24e216efe80eab6dd15fba656fd7576e17a15a6d861ee965732ec047f3990024"
+    },
+    "L01_梆笛_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 540212,
+      "pages": 17,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0030.pdf",
+      "sha256": "00fb04ceebb40118905eaace36097700949226a9700cdc78b1dca0e805f5c4ef"
+    },
+    "L02_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 277709,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0060.pdf",
+      "sha256": "01011edbb3f9d950d7fd95f552f802b321985ee1640ba04d9e4210804217ec3d"
+    },
+    "L02_曲笛_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 579226,
+      "pages": 18,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0002.pdf",
+      "sha256": "01e6b36d905fbdcbb69511c6f23b1750cfa7de9418b4a703448a7f347fa146e2"
+    },
+    "L02_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 258814,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0089.pdf",
+      "sha256": "c8bd0d373ea9d7ae4515de1ef618c4e01cd71d5fb1b11190577a17efe9171075"
+    },
+    "L02_曲笛_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 521950,
+      "pages": 18,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0031.pdf",
+      "sha256": "2194d39f9650f99cedcbd1fc61ca6f96259ffcb10441c61879668088eecb30ec"
+    },
+    "L03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 271240,
+      "pages": 5,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0061.pdf",
+      "sha256": "ff8c6b7124ae3c9cd32dd82b197ee78308a331a49bd614afedb5c710d98891f9"
+    },
+    "L03_新笛_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 574250,
+      "pages": 17,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0003.pdf",
+      "sha256": "b7824da6e490fc3785256ad88f98d839538c01251493ec105461b9d915aaddf4"
+    },
+    "L03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 260585,
+      "pages": 5,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0090.pdf",
+      "sha256": "854021494b1cb94b2cabda3fe9fd20b5a5bcd697c2876e34c3180b69194b01ed"
+    },
+    "L03_新笛_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 525678,
+      "pages": 17,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0032.pdf",
+      "sha256": "f5b79b5c424a0866a7fd6c167c32248b7b03729da2a93ef8ee7054c88a281489"
+    },
+    "L04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 364748,
+      "pages": 11,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0062.pdf",
+      "sha256": "7ed5958adae4ecd0a6d91b63f8f07932d42f06c86bc087b33a99ee8066ec1387"
+    },
+    "L04_高音笙_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 664457,
+      "pages": 26,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0004.pdf",
+      "sha256": "f92c8ad17083426ec3fe65fe9eda7c40dcaa92f0945220f98d42d939978aba70"
+    },
+    "L04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 347935,
+      "pages": 11,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0091.pdf",
+      "sha256": "25cab8266241edb38fe356ddf13c0c1ec375590b856924b7791aedcd0054b22d"
+    },
+    "L04_高音笙_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 609746,
+      "pages": 25,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0033.pdf",
+      "sha256": "e5ceb5d8b7589d53e5cbf29db24d3dab09a04ab19cc8b70dfd104368b3242e7b"
+    },
+    "L05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 288759,
+      "pages": 7,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0063.pdf",
+      "sha256": "9925f8d69a0095788a33db9b459e02804bca7a2a7f13dc85e36d583667abd724"
+    },
+    "L05_中音笙_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 585090,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0005.pdf",
+      "sha256": "0e3dbc0e62376c8d67cbe23c45ba4cabd989938bc3a84c0dfd2b615f66225058"
+    },
+    "L05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 271658,
+      "pages": 7,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0092.pdf",
+      "sha256": "4a3f4028f6b0e1903757593a6e5c1b19637a7cf03cbf23f7e428b055117494a0"
+    },
+    "L05_中音笙_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 530555,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0034.pdf",
+      "sha256": "c44a1ba7822c5366c519fa40129bf542b31390b344f64dd32c6356f4eebd3713"
+    },
+    "L06_低音笙_固定调_不带主旋律.pdf": {
+      "bytes": 246621,
+      "pages": 5,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0064.pdf",
+      "sha256": "ae2a4500571fd4c91460c3cafe535383123f510257bbcf365f94d7e14bd825d5"
+    },
+    "L06_低音笙_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 540147,
+      "pages": 17,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0006.pdf",
+      "sha256": "06d20d8ccff336b39ed0fc9521800221ccd58c91a4beb7636db62539bfec6a5f"
+    },
+    "L06_低音笙_首调_不带主旋律.pdf": {
+      "bytes": 254880,
+      "pages": 5,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0093.pdf",
+      "sha256": "398f3d8349ce478e848698496f03a856e5ffac993b9a448dce86f35634a4b577"
+    },
+    "L06_低音笙_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 510543,
+      "pages": 17,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0035.pdf",
+      "sha256": "aac16e5bfd714df2dbe0f68e96ee717412fdc70f5e458b6f67376941fe2288b3"
+    },
+    "L07_高音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 296450,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0065.pdf",
+      "sha256": "1fff069d5d45652d764271c8ed29295186e2bc7ba3e835707e693dfaa72e0ce4"
+    },
+    "L07_高音唢呐_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 598050,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0007.pdf",
+      "sha256": "26f852405c05f6cddb8be1f4180384b59dd792988dbbc0a37c18677106390df0"
+    },
+    "L07_高音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 275173,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0094.pdf",
+      "sha256": "e52955f169bea9dfc989b85f8a1a823594bfc5dc6aceb7cb73462e885058bc7b"
+    },
+    "L07_高音唢呐_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 539440,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0036.pdf",
+      "sha256": "16a974b4beca852d798f978d93bc8a153ec4493c70870ce6793d4bed81eb3835"
+    },
+    "L08_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 231008,
+      "pages": 5,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0066.pdf",
+      "sha256": "3313b7b90d253e8beba6cb80afa955b4280d811e20fde62cfba8fb33f54046bd"
+    },
+    "L08_中音唢呐_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 529478,
+      "pages": 18,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0008.pdf",
+      "sha256": "976e3f671a74d2e3988ab6a3a4eff09fa43d06f17ab21301da448f9b97945207"
+    },
+    "L08_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 233545,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0095.pdf",
+      "sha256": "c381de62e9df54cbc2339fdf76b67088345d020b3ade600e30cbe1349ee8c113"
+    },
+    "L08_中音唢呐_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 494021,
+      "pages": 17,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0037.pdf",
+      "sha256": "498e84323fc7cb118aaf61c99a7fdbf9a4d98a93ad57b19afd262963504ebe97"
+    },
+    "L09_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 225027,
+      "pages": 4,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0067.pdf",
+      "sha256": "a9162e613ab8203601d98b0e7a2fdb5e4c8f61d45573c034e34108ae7591871f"
+    },
+    "L09_低音唢呐_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 521951,
+      "pages": 16,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0009.pdf",
+      "sha256": "0de3a8e2c9196e51e2b809d96083694045c0c50716ad952002559670c51c73c7"
+    },
+    "L09_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 231140,
+      "pages": 4,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0096.pdf",
+      "sha256": "f40c5cccb1565fe5c2e7449c48a5b919e38f0773ca2110c12e3ad9f4c6760ee7"
+    },
+    "L09_低音唢呐_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 489715,
+      "pages": 16,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0038.pdf",
+      "sha256": "e20ec5819381dbbd5b6c0294cce76b8e2dc362f30f3b783a4093a293d187ac80"
+    },
+    "L10_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 229093,
+      "pages": 4,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0068.pdf",
+      "sha256": "92cbd9c17fb46bd27dabae4e420511c57d1affad6a0c519a7c9c2664c75e5632"
+    },
+    "L10_定音鼓_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 522213,
+      "pages": 16,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0010.pdf",
+      "sha256": "d306e1a04e0554ad8d27d3a6aae23094a698984cfe07315605596ba6b8f7d9d8"
+    },
+    "L10_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 238515,
+      "pages": 4,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0097.pdf",
+      "sha256": "82ecaf83ad85135376add73ae66f6b06607df9e31bb3bf2e57b5051c115584f7"
+    },
+    "L10_定音鼓_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 495534,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0039.pdf",
+      "sha256": "a4905a91d4f07c1d8a19860729b51dc2d163dbeb63ab4fcaa82f5d52e2ecc42d"
+    },
+    "L11_打击乐Ⅱ_固定调_不带主旋律.pdf": {
+      "bytes": 226740,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0069.pdf",
+      "sha256": "a6c916007e520ec0b4038a54c0c7fa27ae70779f8c120f47d5e939149608de84"
+    },
+    "L11_打击乐Ⅱ_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 528675,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0011.pdf",
+      "sha256": "31d45bded83943a673c0d0893963ad2c6c5a535ed2601cbaf9fe4561e1db3fb8"
+    },
+    "L11_打击乐Ⅱ_首调_不带主旋律.pdf": {
+      "bytes": 227794,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0098.pdf",
+      "sha256": "981b87b58495bb6effe2c86f0567078b9aeb79930eefd50f4798194f067bde22"
+    },
+    "L11_打击乐Ⅱ_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 493111,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0040.pdf",
+      "sha256": "be829ae6eb0b36b680ddab2d1690e598d58197a8150436407d5e99b1375795ea"
+    },
+    "L12_打击乐Ⅲ_固定调_不带主旋律.pdf": {
+      "bytes": 225162,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0070.pdf",
+      "sha256": "a414787747144fc22aa8357082d42bf6be5900f83b3002ff4d9235626011accd"
+    },
+    "L12_打击乐Ⅲ_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 527934,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0012.pdf",
+      "sha256": "09608590b4134fd98933a6518147c71e96bcde0417854b250d6eaeb21ac739d3"
+    },
+    "L12_打击乐Ⅲ_首调_不带主旋律.pdf": {
+      "bytes": 226083,
+      "pages": 6,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0099.pdf",
+      "sha256": "db8f1b712d81da5126f16fed87534c920310b618b91399f894be9dc0e48a78a8"
+    },
+    "L12_打击乐Ⅲ_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 491853,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0041.pdf",
+      "sha256": "e9634206b020ee6cf072a579b1db527f03e353d8ea2fa6cbd81fcd836e12c40f"
+    },
+    "L13_打击乐Ⅳ_固定调_不带主旋律.pdf": {
+      "bytes": 194749,
+      "pages": 4,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0071.pdf",
+      "sha256": "d6b3cf1abecda9ec3b4cc545eb78da5e9eb8a5ef3ea0a6126529a67a0d6e2ca6"
+    },
+    "L13_打击乐Ⅳ_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 492449,
+      "pages": 16,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0013.pdf",
+      "sha256": "b9b37afbd2adcc6d33137884d05e4fa98fe40b19197690efd8b9a19a64f2ff6b"
+    },
+    "L13_打击乐Ⅳ_首调_不带主旋律.pdf": {
+      "bytes": 194427,
+      "pages": 4,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0100.pdf",
+      "sha256": "b58505c4bd4ae2139e4ce4f7200155b745f198d5c59ad9f1c68e49e744a7716f"
+    },
+    "L13_打击乐Ⅳ_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 455951,
+      "pages": 16,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0042.pdf",
+      "sha256": "6d4a808ad844d7eb335e0a6c38fcf6016906be897141b4b936accc9b62a2a97c"
+    },
+    "L14_打击乐Ⅴ_固定调_不带主旋律.pdf": {
+      "bytes": 181053,
+      "pages": 3,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0072.pdf",
+      "sha256": "398ba7d599ab7485a3c7c553fcbc42c805931e65e6d60ababa2180a17c0d39db"
+    },
+    "L14_打击乐Ⅴ_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 480404,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0014.pdf",
+      "sha256": "8739b31fa7208a09989bf3be1fcf9d736049d593da72c5b7132159071de12e1e"
+    },
+    "L14_打击乐Ⅴ_首调_不带主旋律.pdf": {
+      "bytes": 181949,
+      "pages": 3,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0101.pdf",
+      "sha256": "59129911434b31ab903ce9ba2d0456f6fbb1bbb1ba11ddc3ca3cdc3151cff4c9"
+    },
+    "L14_打击乐Ⅴ_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 445368,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0043.pdf",
+      "sha256": "1615fdd94a69b466e729d546fecccf8e4611232839641d583cbe21f7f0c7475f"
+    },
+    "L15_打击乐Ⅵ_固定调_不带主旋律.pdf": {
+      "bytes": 188416,
+      "pages": 3,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0073.pdf",
+      "sha256": "ca68420fe96fec09f00d3ae945505679505a9ac717ba63c4778db9aee8137d9a"
+    },
+    "L15_打击乐Ⅵ_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 485237,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0015.pdf",
+      "sha256": "fe908d37f4dc7287c00e9aff8289869b06641376e815dcdd53bb4ee5281c2067"
+    },
+    "L15_打击乐Ⅵ_首调_不带主旋律.pdf": {
+      "bytes": 188707,
+      "pages": 3,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0102.pdf",
+      "sha256": "d97545184543d510a09d373d2e3a34b27fc4498785ff7fcf3bb58710a5239def"
+    },
+    "L15_打击乐Ⅵ_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 450915,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0044.pdf",
+      "sha256": "3ec73bcf9bb6919e6dc7dddaff549d79ca32570cb6f2d7f9c315b51aa1cbebf4"
+    },
+    "L16_打击乐Ⅶ_固定调_不带主旋律.pdf": {
+      "bytes": 176204,
+      "pages": 3,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0074.pdf",
+      "sha256": "864c67a2e28ec60b7b75ba81ef3583b59b056ada21f453368cb4eed28c2eb0a7"
+    },
+    "L16_打击乐Ⅶ_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 477919,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0016.pdf",
+      "sha256": "a5106e4d30ff666af464962ee87a3f51ad172b4168882412760a9f1313e4efce"
+    },
+    "L16_打击乐Ⅶ_首调_不带主旋律.pdf": {
+      "bytes": 177725,
+      "pages": 3,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0103.pdf",
+      "sha256": "10b286630e59eb728d77c1903e64d4cf1b67e71ec8701ca12b79947383039332"
+    },
+    "L16_打击乐Ⅶ_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 442627,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0045.pdf",
+      "sha256": "2034103ea609e4d5dba4bb56ff4c492d0b3533fb5e34d9e13c5f9a5b5af79b66"
+    },
+    "L17_打击乐Ⅷ_固定调_不带主旋律.pdf": {
+      "bytes": 193477,
+      "pages": 3,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0075.pdf",
+      "sha256": "1619dae198172210bbe1668982f084c0d01dd3163a68df5ea9a940a818a999e7"
+    },
+    "L17_打击乐Ⅷ_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 491370,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0017.pdf",
+      "sha256": "656012ec1a3c4796d098af01c4812864e89964cfeb631d645072a285a38cec50"
+    },
+    "L17_打击乐Ⅷ_首调_不带主旋律.pdf": {
+      "bytes": 193475,
+      "pages": 3,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0104.pdf",
+      "sha256": "abe973d8c4a28fab3fa54f8adbab69370412602e9fa053c2141635fd1115698a"
+    },
+    "L17_打击乐Ⅷ_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 455976,
+      "pages": 15,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0046.pdf",
+      "sha256": "825938c0818749e96af980f394e90cd6ed4310ca9255298f20f2e83e872c71b8"
+    },
+    "L18_马林巴_固定调_不带主旋律.pdf": {
+      "bytes": 414263,
+      "pages": 10,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0076.pdf",
+      "sha256": "11739f4f9ae3c85d4f83879b96b68f94e32eabf1c968c7df00198ad14bc63caf"
+    },
+    "L18_马林巴_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 707942,
+      "pages": 22,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0018.pdf",
+      "sha256": "923b47e54ef0d6e966e2cd87a2f25f010150ae82af199b75af52db4596b1df74"
+    },
+    "L18_马林巴_首调_不带主旋律.pdf": {
+      "bytes": 395514,
+      "pages": 10,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0105.pdf",
+      "sha256": "82a8f75d526d423b319c3a831282227943d27ab98b2972d1b340cbdbea498c0e"
+    },
+    "L18_马林巴_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 648426,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0047.pdf",
+      "sha256": "436d276221a89dd5f19d2f8a40690310d95f94b926a01d2588ad5c7f2dd2520c"
+    },
+    "L19_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 441596,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0077.pdf",
+      "sha256": "eeb7dbc0e8d6cace3e5332c631e332166edd6fd76cc171ff7785076ee6a2f44d"
+    },
+    "L19_柳琴_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 738371,
+      "pages": 22,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0019.pdf",
+      "sha256": "ea43aeed7b5a03dfe68a283e3081c687b994a4b029c9ecad955b5195854591ed"
+    },
+    "L19_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 399976,
+      "pages": 8,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0106.pdf",
+      "sha256": "facfaa22a1ebfcad6c77b0c32885de14994b41a4f304193f090de1928f422b07"
+    },
+    "L19_柳琴_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 658978,
+      "pages": 21,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0048.pdf",
+      "sha256": "95ea9cd86396109a1a39346611884ac3e88a3aa3c0fab62c2e958b84859a7930"
+    },
+    "L20_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 382476,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0078.pdf",
+      "sha256": "3e38961e1dc4aa997f83275e4de928ce81c1db7f04a224bbf9772208afa76f6e"
+    },
+    "L20_琵琶_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 678211,
+      "pages": 21,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0020.pdf",
+      "sha256": "599bba5e5042cc6cc837ee049f85c1d4fa3c49ababd926446ce71036ca2062b6"
+    },
+    "L20_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 354696,
+      "pages": 8,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0107.pdf",
+      "sha256": "7cfd654d92325cd4f31b698ed1df199c5923bb9e77e6236077c5cbde13567f66"
+    },
+    "L20_琵琶_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 610023,
+      "pages": 21,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0049.pdf",
+      "sha256": "ecc904aa51e613e45802bbe005ebe7e92dc5d89313b70184bca930c08b1bc56d"
+    },
+    "L21_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 349580,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0079.pdf",
+      "sha256": "4d4805996c4cd37f458aa496b413118d27af6ade7fc1bd37d37145320febc22c"
+    },
+    "L21_扬琴_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 645822,
+      "pages": 21,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0021.pdf",
+      "sha256": "8ae43c6e97c5d64ec9e064f08498652f0c947ffc3b5b03ddcba329dd827a6918"
+    },
+    "L21_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 337962,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0108.pdf",
+      "sha256": "5dc40598d38df063f5ef8a74ae1bd21625db8db4ca47787cb38d42cde8d73872"
+    },
+    "L21_扬琴_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 594381,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0050.pdf",
+      "sha256": "43c81a20c10ca7d8cdccdd8e7d58ead47881f9019057370a569fb44300edb72b"
+    },
+    "L22_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 335543,
+      "pages": 8,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0080.pdf",
+      "sha256": "7c2a9bb9be265044e84584cce1a140e3caf929aa6a707d6622e3f7d662c18ef7"
+    },
+    "L22_中阮_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 631470,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0022.pdf",
+      "sha256": "960192264d9ce7c39c22731d06c7a914ca66d375605eb4b308028b87015de5db"
+    },
+    "L22_中阮_首调_不带主旋律.pdf": {
+      "bytes": 308055,
+      "pages": 8,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0109.pdf",
+      "sha256": "faab829c79721ac77a5eb1d85e7e205717237a43d1f1446192c4c5736d0d2203"
+    },
+    "L22_中阮_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 563981,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0051.pdf",
+      "sha256": "2af713eb8851291fb86ffb9d0b832b322cadaca9c60044ea83154e0c726952cd"
+    },
+    "L23_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 417714,
+      "pages": 7,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0081.pdf",
+      "sha256": "b289904d1e092d5530052593437ef1e3e823ea7fdfbc120aa1d00c55f86ace23"
+    },
+    "L23_大阮_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 715145,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0023.pdf",
+      "sha256": "6cf147286969e9e4daeffe9f2c925a3fc305d99f48d49a60dec4fe05e120b63c"
+    },
+    "L23_大阮_首调_不带主旋律.pdf": {
+      "bytes": 445939,
+      "pages": 7,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0110.pdf",
+      "sha256": "bf929835cc8e9eb15c330f9f77534a679ed8b4b7d82f6f4a1269d46d14ce0adc"
+    },
+    "L23_大阮_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 706477,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0052.pdf",
+      "sha256": "cc92a07d29837ca8d17ff4ba407ce1dd723365f1b1932e4a070472879b2649ef"
+    },
+    "L24_箜篌_固定调_不带主旋律.pdf": {
+      "bytes": 310828,
+      "pages": 8,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0082.pdf",
+      "sha256": "eac385e0dc60a2a3f0a95fdaf19bc92033627159887e4750f6d9247d8ac989b6"
+    },
+    "L24_箜篌_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 613611,
+      "pages": 21,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0024.pdf",
+      "sha256": "9fdc49f57062f7c0f2fbcbef374dc61f781ec58178471622bb1f2fcec5bba5ce"
+    },
+    "L24_箜篌_首调_不带主旋律.pdf": {
+      "bytes": 314031,
+      "pages": 8,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0111.pdf",
+      "sha256": "3662b88bc27a7cb5acb4c5f8e25e1b625f2b313a521a3d73e87a43211a369567"
+    },
+    "L24_箜篌_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 578820,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0053.pdf",
+      "sha256": "0f4dea0b51dc389d3fce092218d8322be726626b5ce340da354b60bfb05c10db"
+    },
+    "L25_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 477362,
+      "pages": 10,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0083.pdf",
+      "sha256": "b52e292ee31cb2aeaf19a6d0d35c9645e34423c4eae6fa66924478c73fcba544"
+    },
+    "L25_高胡_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 771342,
+      "pages": 22,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0025.pdf",
+      "sha256": "17cdf2ceff32d2364a8939c0c7d4d846e29dfe68eacce8bb2b28a59484d67cb4"
+    },
+    "L25_高胡_首调_不带主旋律.pdf": {
+      "bytes": 407229,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0112.pdf",
+      "sha256": "edf22c89df38d3d9ead90b717e95550228bbc392c35ad5c5dc89d11d0671e7ab"
+    },
+    "L25_高胡_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 662333,
+      "pages": 21,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0054.pdf",
+      "sha256": "88a56b186f339ed4113a2445def678046c077fd551eefcb8f76fff30a0348452"
+    },
+    "L26_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 371883,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0084.pdf",
+      "sha256": "777f76541fadaebf8f38b212ccdd7e4300ebaa316838f9ad44a35497f4f5b1a5"
+    },
+    "L26_二胡_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 668324,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0026.pdf",
+      "sha256": "da51f1956ef83eea5b8f8eca0f9634a0b3a2cbe669738ad35b5d3c98b77ba36a"
+    },
+    "L26_二胡_首调_不带主旋律.pdf": {
+      "bytes": 340461,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0113.pdf",
+      "sha256": "711cf31239eaa3703475a2a1684f8f615c039ed63fe6300273421b886917364a"
+    },
+    "L26_二胡_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 594648,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0055.pdf",
+      "sha256": "bfd3f861231afc648b925933072d31537da4b871f9ea4460d60e585f94fe95c9"
+    },
+    "L27_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 324348,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0085.pdf",
+      "sha256": "eac28ba25c290c75762d54fb636e37672814e45521ab53cbdc342417fb07ab2d"
+    },
+    "L27_中胡_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 620793,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0027.pdf",
+      "sha256": "22ebe762a6ea8ce0cc0c3ed4122becb4ee1b4df5caab49a38c6edd409a4d24fe"
+    },
+    "L27_中胡_首调_不带主旋律.pdf": {
+      "bytes": 343133,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0114.pdf",
+      "sha256": "e94245c9b5fff93be0bae87bcd282c331da5c3a10f77a7944996646bfcfd705f"
+    },
+    "L27_中胡_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 600413,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0056.pdf",
+      "sha256": "1f7fe202689811b2eff918187c23036e94e3ea0fb63d8019add790ac6f4c2249"
+    },
+    "L28_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 405740,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0086.pdf",
+      "sha256": "9119059d85bf4745caf29271b0b11f4eb6be87aacbf292de3814435a4a594c51"
+    },
+    "L28_大提琴_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 699998,
+      "pages": 21,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0028.pdf",
+      "sha256": "f67a49e807537e06952aee850ada201fdde930134542ea77bdc4ca7da46acb57"
+    },
+    "L28_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 450429,
+      "pages": 9,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0115.pdf",
+      "sha256": "9bed18b120c097d68a081eb59c6602e0438317a61bbb510e17387c40957e98d1"
+    },
+    "L28_大提琴_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 704925,
+      "pages": 20,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0057.pdf",
+      "sha256": "d6e42258c4c85d57ec4dbcec0b2b22337d751768f13a8d8c4bd61460eb3cfed4"
+    },
+    "L29_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 370307,
+      "pages": 8,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0087.pdf",
+      "sha256": "1c3f4289bec9f2da6a33440d4c073bd02e2f22dd974899b2713c25683592848c"
+    },
+    "L29_低音提琴_固定调_带主旋律／主奏提示.pdf": {
+      "bytes": 663039,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0029.pdf",
+      "sha256": "c733129a226a14a2652897ec5e1e04136384b6ee21c8d4c62cae9f047753e285"
+    },
+    "L29_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 413328,
+      "pages": 8,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0116.pdf",
+      "sha256": "3652256f773d358c602170b3d6157ffca97489f712f0190f90453d92fd289c5a"
+    },
+    "L29_低音提琴_首调_带主旋律／主奏提示.pdf": {
+      "bytes": 666050,
+      "pages": 19,
+      "path": "parts/longyue-dongfang/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1-0ac6852eb8d661a7/0058.pdf",
+      "sha256": "a6d9efefc2d25d360053a7c0da02c5891865d7489ac37c678a0e6c2e68a63eba"
+    }
+  },
   "mengxun-changan": {
     "001_全曲｜01_梆笛_固定调_带主旋律.pdf": {
       "bytes": 443176,
