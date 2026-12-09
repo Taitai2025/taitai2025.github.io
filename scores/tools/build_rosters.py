@@ -421,6 +421,24 @@ for _jiuge_instrument in ["小鼓", "沙球", "拍板", "奶罐"]:
 # END JIUGE SOURCE LABELS
 
 
+# BEGIN HOPE FUTURE SOURCE ROSTER
+SCOPE_NOTES['hope-future'] = '保留原总谱28个分谱声部与打击乐Ⅰ—Ⅷ分工；箜篌为双谱表，扬琴沿用原合并标注。六个标题段连续演奏，文件索引不推定演奏员人数或兼奏安排。'
+WORK_SOURCE_GROUPS['hope-future'] = {
+    '打击乐Ⅰ': (['定音鼓'], []),
+    '打击乐Ⅱ': (['大军鼓', '大鼓'], []),
+    '打击乐Ⅲ': (['邦戈鼓', '桶鼓'], []),
+    '打击乐Ⅳ': (['小军鼓'], []),
+    '打击乐Ⅴ': (['排鼓', '管钟'], []),
+    '打击乐Ⅵ': (['椰子', '吊镲', '木鱼', '云锣'], []),
+    '打击乐Ⅶ': (['颤音琴', '响板', '大钹'], []),
+    '打击乐Ⅷ': (['钟琴', '木琴', '吊镲', '大锣'], []),
+}
+for _name in ('邦戈鼓', '桶鼓', '椰子'):
+    if _name not in FAMILIES['打击乐'].split():
+        FAMILIES['打击乐'] += ' ' + _name
+    CATEGORY[_name] = '打击乐'
+# END HOPE FUTURE SOURCE ROSTER
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if slug == "dachao":

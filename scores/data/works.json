@@ -3648,5 +3648,90 @@
     ],
     "partCount": 96,
     "priority": 0
+  },
+  {
+    "title": "叙事曲《未来的希望》",
+    "slug": "hope-future",
+    "version": "2026-12-09 · 简谱与矢量总谱独立复核版",
+    "note": "刘长远作曲。依据久梦曲谱同步的54页原总谱，保留全曲373小节与28个分谱声部。连续叙事曲，依原有六个标题另供分段版；每个声部均有固定调／首调、带／不带主旋律提示四版。箜篌双谱表及原打击乐Ⅰ—Ⅷ分工保留，分谱数不等于演奏员人数。",
+    "combined": [
+      {
+        "bytes": 82197399,
+        "sha256": "538175e89b2a4658fb32f58e10a9a9e030253bd57f70fcb94d8fd46db3d44933",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-hope-future-20261209-v1/hope-future-combined.pdf",
+        "label": "全套784份简谱分谱合订本",
+        "pages": 4293
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 112495512,
+        "sha256": "94dd71a6f9ba9ccacdb4e4b4f82b06b0d760f9d2533e5721ddfdc40b89a601b7",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-hope-future-20261209-v1/hope-future-parts-01.zip",
+        "label": "全部784份独立简谱分谱 ZIP",
+        "count": 784
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 14431342,
+        "sha256": "d399aeb246ea40598f6afc6097c98d0d0847bad58823d65fa4c7915c44c2dd29",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-hope-future-20261209-v1/hope-future-staff-full-score.pdf",
+        "label": "完整矢量五线谱总谱",
+        "pages": 54
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 260200712,
+        "sha256": "361905622730c805bc1c8ec6f3877fa5a54b9c082644112324465d623bfc23d2",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-hope-future-20261209-v1/hope-future-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含 MusicXML、SVG／MEI 与独立审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "刘长远",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "未来的希望",
+      "叙事曲",
+      "刘长远",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "分段版",
+      "矢量五线谱",
+      "MusicXML",
+      "SVG",
+      "MEI"
+    ],
+    "summary": "28个分谱声部，整曲与六段共784份独立简谱、4277页音乐；总合订本4293页，另有54页矢量五线谱总谱。完整包含所有独立PDF、两类总册、8份MusicXML、SVG／MEI、校勘说明及独立审查记录。",
+    "quality": "独立内容与实际版面复核已闭合必改项；交付文件身份、完整性及口令保护已核验",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容、简谱实际版面与矢量总谱独立审查，覆盖范围及恢复版本的逐页继承核验在报告中分列。简谱采用紧凑行距并核对行末对齐，主旋律行是注明来源的编辑提示。二胡第36小节孤立延音弧、管钟／云锣第366小节补谱号及自由图形处理见谱本说明。源语义与排印MusicXML分别交付；现代音乐特殊图形以矢量PDF／SVG为准。本次为制谱质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "刘长远作曲；以久梦曲谱同步的54页原总谱为记谱底本。署名、原谱疑义、编辑处理与逐轮审查记录随完整交付包保留。",
+    "movements": [
+      "整曲（第1—373小节，连续演奏）",
+      "排练分段01：晨光（第1—49小节）",
+      "排练分段02：战争（第50—118小节）",
+      "排练分段03：哭泣（第119—137小节）",
+      "排练分段04：葬礼（第138—168小节）",
+      "排练分段05：为理想而战（第169—343小节）",
+      "排练分段06：未来的希望（第344—373小节）"
+    ],
+    "partScopeLabels": {
+      "00": "整曲",
+      "01": "第1段·晨光",
+      "02": "第2段·战争",
+      "03": "第3段·哭泣",
+      "04": "第4段·葬礼",
+      "05": "第5段·为理想而战",
+      "06": "第6段·未来的希望"
+    },
+    "partCount": 784,
+    "priority": 0
   }
 ]
