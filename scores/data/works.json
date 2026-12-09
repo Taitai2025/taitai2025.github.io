@@ -3873,5 +3873,80 @@
     ],
     "partCount": 120,
     "priority": 0
+  },
+  {
+    "title": "卡门组曲（彭修文改编）",
+    "slug": "carmen-suite-peng-xiuwen",
+    "version": "2026-12-08 · 简谱与矢量总谱独立复核版",
+    "note": "比才作曲，彭修文1981年改编。依据用户指定的78页视频总谱重排四乐章、491小节；89个乐章分谱单元分别制作四版，另按27个全曲分谱单元合订四版。各章缺编明确标为本乐章未配器；联合唢呐及第四章大钹／铃鼓按复核声部分出，不能据文件数量推定演奏员人数。",
+    "combined": [
+      {
+        "bytes": 44480474,
+        "sha256": "0156015c74ca23b6786217f64571424025561828787c614dbd090b6c6351e417",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1/carmen-suite-peng-xiuwen-combined.pdf",
+        "label": "全套464份简谱分谱合订本",
+        "pages": 3219
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 151887249,
+        "sha256": "2b9c564ca6317d235bee9f13a2d0f6f9e3def7dde6a46268ebe5db69e07fb4d8",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1/carmen-suite-peng-xiuwen-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 464
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 11705751,
+        "sha256": "fdf2e5adbf31fd147a6cbc6598dd3585894c879d719cb2350c0fbea7b9d52be0",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1/carmen-suite-peng-xiuwen-staff-full-score.pdf",
+        "label": "完整矢量五线谱总谱",
+        "pages": 80
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 232996994,
+        "sha256": "52128587bb50fd58ca49ffabe482b81f9cdc6589f2867bfbb274086cb2a8e9ad",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1/carmen-suite-peng-xiuwen-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含 MusicXML、SVG／MEI 与独立审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "比才作曲；彭修文改编",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "卡门组曲",
+      "卡门",
+      "比才",
+      "彭修文",
+      "分乐章",
+      "整部",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "SVG",
+      "MEI"
+    ],
+    "summary": "四乐章共356份分章简谱（1551页）及108份整部简谱（1659页，含各册目录）；合计464份独立简谱，合订本3219页。另有80页矢量五线谱总谱及四份分章总谱；完整包含源语义与排印MusicXML、SVG／MEI、编制清单、校勘说明及独立审查记录。",
+    "quality": "独立内容与实际版面复核已闭合必改项；交付文件身份、完整性及口令保护已核验",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》及GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。内容、简谱实际版面与矢量总谱分别独立审查；覆盖范围和继承核验在报告中分列。简谱采用紧凑行距并核对行末对齐，主旋律线为注明来源的编辑提示。水印及原谱疑义的编辑读法逐项披露；大马头琴、低音马头琴及原记谱音区保留。第三章第140小节换铃准备与第147小节首次奏铃、第四章第149小节前倚音的五线谱还原与简谱约定见校勘说明。源语义与排印MusicXML分别交付，复杂图形的可见效果以矢量PDF／SVG及排印文件为准。本次为制谱质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "比才作曲，彭修文1981年改编；以用户指定的78页视频总谱为底本，不与其他西洋管弦乐版《卡门组曲》混同。水印覆盖处的复原依据、保留疑义及逐轮审查记录随完整交付包保留。",
+    "movements": [
+      "Ⅰ 前奏曲（135小节）",
+      "Ⅱ 第三幕间奏曲（43小节）",
+      "Ⅲ 第四幕间奏曲·阿拉贡（163小节）",
+      "Ⅳ 吉卜赛之歌（150小节）"
+    ],
+    "partCount": 464,
+    "priority": 0
   }
 ]
