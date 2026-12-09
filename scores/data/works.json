@@ -3282,5 +3282,73 @@
     ],
     "partCount": 120,
     "priority": 0
+  },
+  {
+    "title": "欢庆序曲",
+    "slug": "huanqing-xuqu",
+    "version": "2026-12-08 · 独立审校版",
+    "note": "李博禅作曲。依据指定21页总谱，保留19个器乐分谱单元、21条谱表及全曲122小节。连续单乐章，每个分谱单元均有固定调／首调、带／不带主旋律提示四版。",
+    "combined": [
+      {
+        "bytes": 11851253,
+        "sha256": "980ede0f254fc42baaf538060569490422c425c2bfb7e10d7c9560d0d2b726c3",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-huanqing-xuqu-20261208-v1/huanqing-xuqu-combined.pdf",
+        "label": "全套76份简谱分谱合订本",
+        "pages": 448
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 20054590,
+        "sha256": "49c25cca273739ec1de8834b235eab69c3a7ea8f600d244638669d7ca782b0ca",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-huanqing-xuqu-20261208-v1/huanqing-xuqu-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 76
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 4026426,
+        "sha256": "54848831021ddf3e394479225d770ca656af52fd92a110d5fede0c1f5374df21",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-huanqing-xuqu-20261208-v1/huanqing-xuqu-staff-full-score.pdf",
+        "label": "矢量五线谱总谱 · 21页音乐及2页说明",
+        "pages": 23
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 43579032,
+        "sha256": "91d8a8acd6df49950fe0086c5e83846ae166f659054534fa76f55c49a46d5cc9",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-huanqing-xuqu-20261208-v1/huanqing-xuqu-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含MusicXML、SVG与审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "李博禅",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "欢庆序曲",
+      "李博禅",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "SVG",
+      "19个器乐分谱单元"
+    ],
+    "summary": "19个器乐分谱单元，共76份独立简谱、444页音乐；总合订本448页，另有23页矢量五线谱总谱。完整包包含2份MusicXML、21张SVG、源事件记录、校勘说明及独立审查记录。",
+    "quality": "独立内容与实际版面复核已闭合必改项；交付文件身份、完整性及口令保护已核验",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》和GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对。审查覆盖源内容、主旋律提示、实际PDF版面、五线谱及合订完整性；报告区分本轮新检查与前轮覆盖继承。梆笛第26小节遮挡音按平行乐句恢复为C5，七连音比例、开放手势和漏印休止的处理详见随谱校勘说明。各行含末行收齐右边界。尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "李博禅作曲；以用户指定的久梦曲谱同步4K总谱为底本。来源身份、遮挡音与编辑处理、逐轮审查记录随完整交付包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—122小节）"
+    ],
+    "partCount": 76,
+    "priority": 0
   }
 ]

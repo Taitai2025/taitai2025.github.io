@@ -325,6 +325,14 @@ for _family, _names in {
 # END AWA / CARMEN SOURCE LABELS
 
 
+# HUANQING ACCEPTED SOURCE LABELS
+SCOPE_NOTES["huanqing-xuqu"] = "保留原总谱19个器乐分谱单元、21条谱表；高音笙与扬琴多谱表及原分奏仍属同一分谱。打击乐合组与换奏依谱面保留，文件索引不推定演奏员人数。"
+WORK_SOURCE_GROUPS["huanqing-xuqu"] = {
+    "排鼓、木鱼": (["排鼓", "木鱼"], []),
+    "吊钹、三角铁": (["吊镲", "三角铁"], []),
+}
+# END HUANQING ACCEPTED SOURCE LABELS
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if prefix := WORK_FILE_TITLE_PREFIXES.get(slug):
