@@ -66,7 +66,7 @@ if (filters) {
       formats: new Set(normalize(node.dataset.formats || '').split('|').filter(Boolean)),
       voice: [canonicalVoice(node.dataset.search), ...combinedVoiceAliases(label)].join(' '),
       files: [...node.querySelectorAll('[data-filename]')].map((file) => ({
-        node: file, name: canonicalVoice(file.dataset.filename), melody: file.dataset.melody,
+        node: file, name: canonicalVoice([file.dataset.filename, file.dataset.partScope || ''].join(' ')), melody: file.dataset.melody,
       })),
       fileCount,
     };

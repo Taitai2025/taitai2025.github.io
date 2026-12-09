@@ -257,6 +257,9 @@ def part_formats(melody):
 
 def voice_section(w, variants, search_aliases=None):
     grouped={}
+    scope_labels=w.get('partScopeLabels',{})
+    def scope_label(part):
+        return scope_labels.get(part['filename'].split('_',1)[0], '')
     for item in variants:
         grouped.setdefault(observed_label(item['filename'], w['slug']), []).append(item)
     if not grouped:
@@ -276,7 +279,10 @@ def voice_section(w, variants, search_aliases=None):
         optional=' · 可选' if entry['kind']=='optional' else ' · 备用' if entry['kind']=='reserve' else ' · 原合谱参考' if entry['kind']=='reference' else ''
         items=''.join(
             f'<li data-filename="{escape(p["filename"],quote=True)}" data-melody="{w["melody"][p["filename"]]}" '
-            f'data-part-pages="{p["pages"]}">{escape(p["filename"])} <small>· {p["pages"]} 页</small></li>'
+            + (f'data-part-scope="{escape(scope_label(p),quote=True)}" ' if scope_label(p) else '')
+            + f'data-part-pages="{p["pages"]}">{escape(p["filename"])} <small>· '
+            + (f'{escape(scope_label(p))} · ' if scope_label(p) else '')
+            + f'{p["pages"]} 页</small></li>'
             for p in files
         )
         lines.append(f'<details class="voice-list"{filter_attr(lookup)}><summary>{escape(label)} <small><span data-voice-count>{len(files)}</span> 份{optional}</small></summary><ul>{items}</ul></details>')

@@ -41,7 +41,7 @@ SECRET_SIGNATURES = [
 WORK_FIELDS = {
     'title', 'version', 'slug', 'note', 'combined', 'parts', 'fullScores', 'kind',
     'composer', 'ensemble', 'tags', 'summary', 'quality', 'rights', 'rightsBasis',
-    'partCount', 'priority', 'creditSource', 'movements', 'contentReview', 'fullScoreNotation', 'packages', 'complete',
+    'partCount', 'priority', 'creditSource', 'movements', 'contentReview', 'fullScoreNotation', 'packages', 'complete', 'partScopeLabels',
 }
 OPEN_FIELDS = {
     'slug', 'title', 'composer', 'composerEn', 'provider', 'source', 'download',
@@ -284,6 +284,16 @@ def verify_catalogue():
                     f'{label}: invalid part filename')
             require(name not in filenames and positive(row.get('pages')), f'{label}: duplicate part filename or invalid page count')
             filenames.add(name)
+        if 'partScopeLabels' in work:
+            scope_labels = work['partScopeLabels']
+            require(isinstance(scope_labels, dict) and 1 <= len(scope_labels) <= 100,
+                    f'{label}: invalid part scope labels')
+            require(all(isinstance(code, str) and re.fullmatch(r'[A-Za-z0-9]+', code)
+                        and nonempty(text) and len(text) <= 120
+                        for code, text in scope_labels.items()),
+                    f'{label}: invalid part scope code or label')
+            require(set(scope_labels) == {name.split('_', 1)[0] for name in filenames},
+                    f'{label}: part scope labels must cover every observed filename prefix exactly')
         require(len(filenames) == work['partCount'] == summary[slug]['partCount'], f'{label}: catalogue/filename/search counts differ')
         require(nonempty(roster_works[slug].get('title')) and roster_works[slug].get('lines'), f'{label}: missing instrument roster')
         require((SCORES / 'work' / slug / 'index.html').is_file(), f'{label}: detail page has not been generated')

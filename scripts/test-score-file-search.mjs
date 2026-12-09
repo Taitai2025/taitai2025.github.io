@@ -40,6 +40,30 @@ test('the full name of an actual movement and a numbered voice both find exact f
   }
 });
 
+test('explicit section labels find numerically named files while preserving download filenames', () => {
+  const scopes = [['00', '整曲'], ['01', '第1段·晨光'], ['02', '第2段·战争'],
+    ['03', '第3段·哭泣'], ['04', '第4段·葬礼'], ['05', '第5段·为理想而战'], ['06', '第6段·未来的希望']];
+  const names = scopes.flatMap(([code, scope]) => ['带主旋律', '不带主旋律'].map(melody => ({
+    filename: `${code}_P01_梆笛_固定调_${melody}.pdf`, scope,
+    melody: melody === '带主旋律' ? 'with' : 'without',
+  })));
+  const page = fixture('<form data-filters><input type="search" /><p data-filter-status></p></form>'
+    + '<details data-entry data-search="梆笛"><summary>梆笛 <small data-voice-count></small></summary>'
+    + names.map(row => `<p data-filename="${row.filename}" data-part-scope="${row.scope}" data-melody="${row.melody}"></p>`).join('')
+    + '</details>');
+  try {
+    assert.equal(page.files('').length, 14);
+    for (const [code, scope] of scopes) {
+      const name = scope.split('·').at(-1);
+      assert.deepEqual(page.files(`梆笛 ${name} 固定调 带主旋律`), [`${code}_P01_梆笛_固定调_带主旋律.pdf`]);
+    }
+    assert.deepEqual(page.files('第Ⅲ段 不带主旋律'), ['03_P01_梆笛_固定调_不带主旋律.pdf']);
+    assert.deepEqual(page.files('整曲 哭泣'), []);
+  } finally {
+    page.close();
+  }
+});
+
 test('a numbered voice query does not read the first digit of a longer voice number', () => {
   const page = fixture('<form data-filters><input type="search" /><p data-filter-status></p></form>'
     + ['二胡1', '二胡2', '二胡11'].map(name =>
