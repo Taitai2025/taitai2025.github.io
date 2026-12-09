@@ -356,6 +356,28 @@ for _name in ["小木鱼", "大木鱼"]:
 # END CAIYUN ZHUIYUE SOURCE LABELS
 
 
+# Qiaojia: stable source-part identities do not imply performer headcounts.
+SCOPE_NOTES["qiaojia-dayuan"] = (
+    "六章共151个乐章分谱单元，按35个稳定声部ID编全曲册；数量不代表演奏员人数。"
+    "独唱／独奏声部中的人声、晋胡及替奏依原谱分段标明；合唱保持独立声部。"
+    "缺席乐章在全曲索引中明示，不另造休止；兼奏及打击分工请按具体谱面安排。"
+)
+WORK_SOURCE_GROUPS["qiaojia-dayuan"] = {
+    "高音阮": (["高音阮"], []),
+    "小鼓": (["小鼓"], []), "串铃": (["串铃"], []), "镲": (["镲"], []),
+    "独唱／独奏": (["声乐"], ["独奏及替奏依原谱分段标注"]),
+    "合唱": (["声乐"], []), "二胡独奏": (["二胡"], []),
+}
+for _qiao_name, _qiao_family in [
+    ("高音阮", "弹拨与键盘"), ("小鼓", "打击乐"),
+    ("串铃", "打击乐"), ("镲", "打击乐"),
+]:
+    if _qiao_name not in FAMILIES[_qiao_family].split():
+        FAMILIES[_qiao_family] += " " + _qiao_name
+# Keep the generic CATEGORY snapshot used by other works unchanged. Qiaojia's
+# four new labels are resolved only by its WORK_SOURCE_GROUPS mapping above.
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if prefix := WORK_FILE_TITLE_PREFIXES.get(slug):

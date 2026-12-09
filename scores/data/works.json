@@ -3484,5 +3484,80 @@
     ],
     "partCount": 108,
     "priority": 0
+  },
+  {
+    "title": "乔家大院",
+    "slug": "qiaojia-dayuan",
+    "version": "2026-12-08 国标核对版",
+    "note": "依据用户指定50页总谱，六章共556个书写小节、151个乐章分谱单元；全曲按35个稳定声部ID组织，数量不代表演奏员人数。每个声部保留固定调／首调、带／不带主旋律提示四版；缺席乐章在全曲册索引中明示，不另造休止。",
+    "combined": [
+      {
+        "bytes": 40821404,
+        "sha256": "585b4baed1fe96e3f05ee98dbd4555aec063daa060119ea7b399d7ddd668bada",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qiaojia-dayuan-20261208-v1/qiaojia-dayuan-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 3524
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 179222068,
+        "sha256": "c9f969ff39fe5c243c81d7e6b3c071d54a9bd7553855152a48888a1c6b854784",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qiaojia-dayuan-20261208-v1/qiaojia-dayuan-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 744
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 10531720,
+        "sha256": "4d2f5c272317da391d16abf3d875f0dbffcfb5c6e00206ba87fd09219fa6fd2b",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qiaojia-dayuan-20261208-v1/qiaojia-dayuan-staff-full-score.pdf",
+        "label": "完整矢量五线谱总谱 · 原谱50页顺序",
+        "pages": 50
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 238736569,
+        "sha256": "6fd9da7562886061e0cdc2c866dd03f84b2bc47be08ac271ce9d5a08cfaf785c",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-qiaojia-dayuan-20261208-v1/qiaojia-dayuan-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含六章 MusicXML／MXL 与独立审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "赵季平作曲；景建树编配／移植",
+    "ensemble": "民族管弦乐与声乐",
+    "tags": [
+      "乔家大院",
+      "赵季平",
+      "景建树",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "分乐章",
+      "全曲",
+      "矢量五线谱",
+      "MusicXML",
+      "MXL"
+    ],
+    "summary": "604份分乐章简谱共1690页，140份全曲简谱共1830页（含140页紧凑导航），合计744份；完整简谱分谱合订本3524页。另有50页全曲及六份分乐章矢量五线谱总谱、六份MusicXML与六份MXL，完整包附可读校勘与独立审查记录。",
+    "quality": "经多轮独立内容、版式及实际装订核对；校勘与规范例外随完整包明示。",
+    "contentReview": "原总谱50页已完成独立源谱审查；最终744分谱、合订目录、矢量总谱与可编辑文件另经独立实物核对。四项公开校勘及第三乐章跳返文字缺失的原始限制均在说明和审查中保留。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "原谱I、II、VI署赵季平作曲、景建树编配；V署赵季平作曲、景建树移植；III、IV仅署赵季平。依据用户指定50页总谱，校勘与审查随包。",
+    "movements": [
+      "I 序曲（70小节）",
+      "II 立志（134小节）",
+      "III 爱情（128小节）",
+      "IV 商路（79小节）",
+      "V 炼狱（61小节）",
+      "VI 远情（84小节）"
+    ],
+    "partCount": 744,
+    "priority": 0
   }
 ]
