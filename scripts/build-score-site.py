@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 from html import escape
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -356,7 +357,10 @@ def work_pages(works, parts, publication, search_aliases=None):
         desc=f'{w["title"]} {w["ensemble"]}。{w["partCount"]} 份{assets}。查看谱面、版次、声部搜索和发布范围。'
         schema={'@context':'https://schema.org','@type':'WebPage','name':w['title']+score_label,'url':BASE+route,'description':desc}
         evidence = score_publication.work_evidence(sys.modules[__name__], publication.get(w['slug'], []))
-        output(route,w['title']+score_label+' '+w['ensemble'],desc,h+score_community.access_notice(w['title'],w['version'])+detail+evidence+files+roster+feedback,active='/scores/library/',script='/scores/filters.js',extra_script='/scores/part-pdf.js',schema=schema)
+        filter_script = '/scores/filters.js'
+        if w.get('partScopeLabels'):
+            filter_script += '?v=' + sha256((SCORES / 'filters.js').read_bytes()).hexdigest()[:12]
+        output(route,w['title']+score_label+' '+w['ensemble'],desc,h+score_community.access_notice(w['title'],w['version'])+detail+evidence+files+roster+feedback,active='/scores/library/',script=filter_script,extra_script='/scores/part-pdf.js',schema=schema)
 
 def open_metadata(w):
     music_format=w.get('format','五线谱总谱')

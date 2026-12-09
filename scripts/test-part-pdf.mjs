@@ -15,8 +15,28 @@ const example = Uint8Array.from(Buffer.from('%PDF-1.7\nsynthetic fixture'));
 const sha256 = createHash('sha256').update(example).digest('hex');
 const settle = () => new Promise(resolve => setTimeout(resolve, 20));
 
+function waitForPreview(window) {
+  const status = window.document.querySelector('#part-pdf-status');
+  assert.ok(status, 'the preview must have a status message');
+  if (!status.textContent.startsWith('正在')) return Promise.resolve();
+  return new Promise((resolve, reject) => {
+    const observer = new window.MutationObserver(() => {
+      if (status.textContent.startsWith('正在')) return;
+      clearTimeout(timeout);
+      observer.disconnect();
+      resolve();
+    });
+    const timeout = setTimeout(() => {
+      observer.disconnect();
+      reject(new Error('The PDF preview did not reach a completed state'));
+    }, 2_000);
+    observer.observe(status, {childList: true, characterData: true, subtree: true});
+  });
+}
+
 function setup({manifestStatus = 200, indexStatus = 200, pdfViewerEnabled = true,
-  rejectPDF = false, corruptPDF = false, compact = false, pendingIndex = null, fastTimeout = false, tag = 'minyue-jianpu-20261127'} = {}) {
+  rejectPDF = false, corruptPDF = false, compact = false, pendingIndex = null, fastTimeout = false,
+  digestBarrier = null, tag = 'minyue-jianpu-20261127'} = {}) {
   const dom = new JSDOM(page, {
     url: 'https://taitai2025.github.io/scores/work/huahaoyueyuan/',
     runScripts: 'outside-only',
@@ -43,7 +63,12 @@ function setup({manifestStatus = 200, indexStatus = 200, pdfViewerEnabled = true
   const stats = {calls: [], revoked: [], blob: null};
   Object.defineProperty(window.navigator, 'pdfViewerEnabled', {value: pdfViewerEnabled});
   window.matchMedia = () => ({matches: compact});
-  Object.defineProperty(window.crypto, 'subtle', {value: webcrypto.subtle});
+  Object.defineProperty(window.crypto, 'subtle', {value: digestBarrier ? {
+    async digest(...args) {
+      await digestBarrier();
+      return webcrypto.subtle.digest(...args);
+    },
+  } : webcrypto.subtle});
   window.HTMLDialogElement.prototype.showModal = function () { this.open = true; };
   window.URL.createObjectURL = blob => {
     stats.blob = blob;
@@ -81,24 +106,39 @@ test('adds a link only for an indexed file in the current release', async () => 
 });
 
 test('uses a PDF Blob for the native viewer, preserving bytes and filename', async () => {
-  const {dom, window, valid, stats} = setup();
-  await settle();
-  valid.querySelector('a').click();
-  await settle();
-  const dialog = window.document.querySelector('dialog');
-  const iframe = dialog.querySelector('iframe');
-  assert.equal(dialog.open, true);
-  assert.equal(iframe.hidden, false);
-  assert.match(iframe.src, /^blob:/);
-  assert.equal(stats.blob.type, 'application/pdf');
-  assert.equal(stats.blob.size, example.length);
-  assert.equal(dialog.querySelector('[data-part-pdf-download]').download, valid.dataset.filename);
-  assert.equal(dialog.querySelector('[data-part-pdf-new-tab]').href, iframe.src);
-  assert.equal(dialog.querySelector('input'), null);
-  dialog.open = false;
-  dialog.dispatchEvent(new window.Event('close'));
-  assert.deepEqual(stats.revoked, ['blob:https://taitai2025.github.io/test-pdf']);
-  dom.window.close();
+  let releaseDigest;
+  let markDigestStarted;
+  const digestGate = new Promise(resolve => { releaseDigest = resolve; });
+  const digestStarted = new Promise(resolve => { markDigestStarted = resolve; });
+  const {dom, window, valid, stats} = setup({digestBarrier: () => {
+    markDigestStarted();
+    return digestGate;
+  }});
+  try {
+    await settle();
+    valid.querySelector('a').click();
+    await digestStarted;
+    const dialog = window.document.querySelector('dialog');
+    const iframe = dialog.querySelector('iframe');
+    assert.equal(iframe.hidden, true, 'unverified PDF bytes must remain hidden');
+    assert.equal(stats.blob, null);
+    releaseDigest();
+    await waitForPreview(window);
+    assert.equal(dialog.open, true);
+    assert.equal(iframe.hidden, false);
+    assert.match(iframe.src, /^blob:/);
+    assert.equal(stats.blob.type, 'application/pdf');
+    assert.equal(stats.blob.size, example.length);
+    assert.equal(dialog.querySelector('[data-part-pdf-download]').download, valid.dataset.filename);
+    assert.equal(dialog.querySelector('[data-part-pdf-new-tab]').href, iframe.src);
+    assert.equal(dialog.querySelector('input'), null);
+    dialog.open = false;
+    dialog.dispatchEvent(new window.Event('close'));
+    assert.deepEqual(stats.revoked, ['blob:https://taitai2025.github.io/test-pdf']);
+  } finally {
+    releaseDigest();
+    dom.window.close();
+  }
 });
 
 test('preserves the original download when fetch fails or bytes differ', async () => {
@@ -106,7 +146,7 @@ test('preserves the original download when fetch fails or bytes differ', async (
     const {dom, window, valid, stats} = setup(options);
     await settle();
     valid.querySelector('a').click();
-    await settle();
+    await waitForPreview(window);
     const dialog = window.document.querySelector('dialog');
     assert.equal(dialog.querySelector('iframe').hidden, true);
     assert.equal(dialog.querySelector('[data-part-pdf-download]').href, raw + path);
@@ -132,7 +172,7 @@ test('compact mode preserves both original-file actions when the local reader fa
   const event = new window.MouseEvent('click', {bubbles: true, cancelable: true});
   valid.querySelector('a').dispatchEvent(event);
   assert.equal(event.defaultPrevented, true);
-  await settle();
+  await waitForPreview(window);
   const dialog = window.document.querySelector('dialog');
   assert.equal(dialog.open, true);
   assert.equal(dialog.querySelector('iframe').hidden, true);
