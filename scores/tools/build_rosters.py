@@ -356,8 +356,42 @@ for _name in ["小木鱼", "大木鱼"]:
 # END CAIYUN ZHUIYUE SOURCE LABELS
 
 
+# The Dachao edition keeps stable file IDs before the source instrument label.
+# Strip an ID only when both the ID and its reviewed Chinese label match.
+DACHAO_FILE_LABELS = {
+    "bangdi": "梆笛", "qudi": "曲笛", "xindi": "新笛",
+    "sheng_high": "高音笙", "sheng_alto": "中音笙", "sheng_bass": "低音笙",
+    "suona_high": "高音唢呐", "suona_alto": "中音唢呐", "suona_bass": "低音唢呐",
+    "liuqin": "柳琴", "pipa": "琵琶", "yangqin": "扬琴",
+    "ruan_mid": "中阮", "ruan_bass": "大阮", "timpani": "定音鼓",
+    "cymbal_tree_drum": "吊镲、音树、花盆鼓", "paigu": "排鼓", "toms": "通通鼓",
+    "flower_snare_cymbal": "花盆鼓、小军鼓、对镲",
+    "datanggu": "大堂鼓", "bass_drum": "大军鼓", "celesta": "钢片琴",
+    "vibraphone": "颤音琴", "tubular_bells": "管钟", "harp": "竖琴",
+    "gaohu": "高胡", "erhu": "二胡", "zhonghu": "中胡",
+    "cello": "大提琴", "bass": "低音提琴",
+}
+SCOPE_NOTES["dachao"] = (
+    "保留原总谱30个分谱声部，竖琴上下两谱表合为同一分谱。"
+    "复合打击乐依原谱保留乐器名称与换奏，文件索引不推定演奏员人数或兼奏安排。"
+)
+WORK_SOURCE_GROUPS["dachao"] = {
+    "吊镲、音树、花盆鼓": (["吊镲", "音树", "花盆鼓"], []),
+    "花盆鼓、小军鼓、对镲": (["花盆鼓", "小军鼓", "对镲"], []),
+    "通通鼓": (["通通鼓"], []),
+}
+# Extend display choices only; the generic CATEGORY parser remains unchanged.
+for _name in ["花盆鼓", "通通鼓"]:
+    if _name not in FAMILIES["打击乐"].split():
+        FAMILIES["打击乐"] += " " + _name
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
+    if slug == "dachao":
+        for file_id, label in DACHAO_FILE_LABELS.items():
+            if stem.startswith(f"{file_id}_{label}_"):
+                stem = stem[len(file_id) + 1:]
+                break
     if prefix := WORK_FILE_TITLE_PREFIXES.get(slug):
         stem = stem.removeprefix(prefix)
     if slug == "jiangjun-ling-limo":

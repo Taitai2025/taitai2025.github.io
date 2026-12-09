@@ -2790,43 +2790,66 @@
     "priority": 999
   },
   {
-    "title": "大潮",
-    "version": "2026-11-29 · 国标修订对照校核版",
+    "title": "钱塘江音画·大潮",
+    "version": "2026-12-09 · 定稿发布",
     "slug": "dachao",
-    "note": "固定调、首调及带／不带主旋律提示四种版本；原谱疑点保留标注。原谱对照附页和校核资料随完整交付包另供。",
+    "note": "30个声部各含固定调、首调及带／不带主旋律提示四式，共120份独立PDF。按《大潮》连续乐章编排，附完整合订本、48页矢量五线谱总谱及可编辑MusicXML；编订说明与审查资料随完整包提供。",
     "combined": [
       {
         "label": "全套简谱分谱合订本",
-        "bytes": 31107519,
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/dachao-combined.pdf",
-        "pages": 2119,
-        "sha256": "f054d402a5703deec739202797a00c8b32c6b4cc95bbcd654ec8567da1b3a78d"
+        "bytes": 32432736,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dachao-20261208-v1/dachao-combined.pdf",
+        "sha256": "0a9705a6e54e8c711c3e5da3d172ee68f1996b311c982d4c2aa1616de8ead356",
+        "pages": 1309
       }
     ],
     "parts": [
       {
-        "label": "独立分谱 ZIP · 第 1 包",
-        "bytes": 41116919,
-        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-20261129-twelve/dachao-parts-01.zip",
-        "count": 120,
-        "sha256": "e9175353add3e4b272caa852459946cc8fb534fd8363c44420f606a4c4743497"
+        "label": "120 份独立简谱 PDF",
+        "bytes": 45973623,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dachao-20261208-v1/dachao-parts-01.zip",
+        "sha256": "96a8dc1d8a28aa528ee3f9e41e4fd923125864d6f966fb5edf3981b0322c73c7",
+        "count": 120
       }
     ],
-    "fullScores": [],
-    "kind": "专业制谱",
-    "composer": "",
-    "ensemble": "民族管弦乐（声部据所提供总谱）",
-    "tags": [
-      "大潮简谱分谱",
-      "固定调",
-      "首调"
+    "fullScores": [
+      {
+        "label": "矢量五线谱总谱",
+        "bytes": 11299745,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dachao-20261208-v1/dachao-staff-full-score.pdf",
+        "sha256": "7bd4ee2846e9d33fa7062b545fb6af1dabb112df117a2df931ebfab33c55cd7b",
+        "pages": 48
+      }
     ],
-    "summary": "按独立分谱索引选择声部与版本，合订本收入全部简谱正文；具体疑点见谱面标注。",
-    "quality": "国标修订对照校核版；疑点已标注",
+    "kind": "专业制谱",
+    "composer": "王云飞",
+    "ensemble": "民族管弦乐 · 30个分谱声部（竖琴双谱表）",
+    "tags": [
+      "钱塘江音画",
+      "大潮",
+      "王云飞",
+      "固定调",
+      "首调",
+      "主旋律提示",
+      "矢量五线谱",
+      "MusicXML"
+    ],
+    "summary": "王云飞作曲。依据久梦48页总谱重制，全曲286小节；简谱采用紧凑行距与统一右边界，五线谱保留原总谱音乐正文的小节分页。",
+    "quality": "简谱、五线谱适用国标条款已对照核验；内容、排版与最终装包独立复核。",
     "rights": "本次翻谱版本按谱件提供者请求发布；原作品、改编等其他权利另行确认",
     "rightsBasis": "2026-11-29 谱件提供者明确要求在本人网站发布本次翻谱版本；不据此推断原作品或原总谱的再分发许可",
     "partCount": 120,
-    "priority": 999
+    "priority": 999,
+    "contentReview": "原谱内容首审覆盖全部30声部与286小节，修正后完成简谱、五线谱及合订本复核。发布前已逐文件解密回读，定稿文件与审查记录一致。",
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "label": "完整交付包 · 含 MusicXML",
+        "bytes": 97762435,
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dachao-20261208-v1/dachao-complete-protected.zip",
+        "sha256": "49bc06b9ccc50e358b86fd32983421a4d9f4fac88a1a87d3cf590452b1a9d24a"
+      }
+    ]
   },
   {
     "title": "印象国乐",
