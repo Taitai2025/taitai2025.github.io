@@ -34429,6 +34429,584 @@
       "sha256": "1ab5224389ed7ed8ed258321f50e6f8afacdf5a0fbfbde291992d2bc25b4f474"
     }
   },
+  "jiuge": {
+    "酒歌_中唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 177617,
+      "pages": 2,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0056.pdf",
+      "sha256": "7c60c6b1420712747f316562d8f3a22218274dcf49cc14ccf241cdca4d33b6f2"
+    },
+    "酒歌_中唢呐_固定调_带主旋律.pdf": {
+      "bytes": 315173,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0008.pdf",
+      "sha256": "8f31b1ff2c9ab4d14f32f0a0bc90f1c84f32c8364157bf52b567bf6e5a9528e7"
+    },
+    "酒歌_中唢呐_首调_不带主旋律.pdf": {
+      "bytes": 179745,
+      "pages": 2,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0080.pdf",
+      "sha256": "f519947a40a7dd88e7decf0e05123dc3e009ae362ee98f5dc4f3afba5e150f57"
+    },
+    "酒歌_中唢呐_首调_带主旋律.pdf": {
+      "bytes": 309376,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0032.pdf",
+      "sha256": "43fbd4747c18f489f8e3a27b37c622ef575f655cd6479700f032cb898a6d38c3"
+    },
+    "酒歌_中笙_固定调_不带主旋律.pdf": {
+      "bytes": 203098,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0053.pdf",
+      "sha256": "3e67736041322b4b5032dcfa0b0a5aa996b6aae54b62fc271460b214466a8586"
+    },
+    "酒歌_中笙_固定调_带主旋律.pdf": {
+      "bytes": 340309,
+      "pages": 10,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0005.pdf",
+      "sha256": "be13804190eb115b5526fc5b1c6dd1e1241ce5b4f1bd22bcd43c41f38e52e91a"
+    },
+    "酒歌_中笙_首调_不带主旋律.pdf": {
+      "bytes": 223803,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0077.pdf",
+      "sha256": "5b868a226d5bacac2dd2ff46522acc50bc3a12f2dde09d9a6419e3f333be57c8"
+    },
+    "酒歌_中笙_首调_带主旋律.pdf": {
+      "bytes": 353584,
+      "pages": 10,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0029.pdf",
+      "sha256": "c09914cef584566b26a3ca508c85013a77868c77322ce9d0690f17a552aea20d"
+    },
+    "酒歌_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 215430,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0070.pdf",
+      "sha256": "21c84f63d95aa2c5b02dbb700aaa34c45051d7728cdff226ba99b15b22bf7b20"
+    },
+    "酒歌_中胡_固定调_带主旋律.pdf": {
+      "bytes": 349647,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0022.pdf",
+      "sha256": "4ac8c7615d63cc24762a674a1c8b1b3d3ab59e09ad7441d74b900bd3d687059e"
+    },
+    "酒歌_中胡_首调_不带主旋律.pdf": {
+      "bytes": 228726,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0094.pdf",
+      "sha256": "9f5626f7da8c1f1ca14dd7da47c40c4d849e2fa203c95aeada1f4c0bdb9ce434"
+    },
+    "酒歌_中胡_首调_带主旋律.pdf": {
+      "bytes": 354453,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0046.pdf",
+      "sha256": "4027eaa677bd72bee6e437d3c58f812f25f30c713f2ec590aa6a055c132334f3"
+    },
+    "酒歌_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 250987,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0061.pdf",
+      "sha256": "4748f3eddd8134d28263ed0a2ef2c301915bfd2dba59102c9aa1bd0cef293364"
+    },
+    "酒歌_中阮_固定调_带主旋律.pdf": {
+      "bytes": 386164,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0013.pdf",
+      "sha256": "e3eb89af4f494492e63aae83e7fd4fab87d634e8dfc712dd71efbb78b62c1f8c"
+    },
+    "酒歌_中阮_首调_不带主旋律.pdf": {
+      "bytes": 266539,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0085.pdf",
+      "sha256": "2b2c5e9e2a11eb8909d4338bbb9cb0b03da67ec84e7287cad19ff94ce712ad3e"
+    },
+    "酒歌_中阮_首调_带主旋律.pdf": {
+      "bytes": 393743,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0037.pdf",
+      "sha256": "3ffaf224aa65dc97c8665a1019201002d39deb5dabcd3c3082344956817689c2"
+    },
+    "酒歌_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 241787,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0069.pdf",
+      "sha256": "a04a4d5201413940b59fdf676db02b5b643634bc34f3786ef07ddfa964712be3"
+    },
+    "酒歌_二胡_固定调_带主旋律.pdf": {
+      "bytes": 373413,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0021.pdf",
+      "sha256": "04637f35a1eebaf7c1bc4004f4ed7f55585efbe8773c7b7120451ccc6334ea49"
+    },
+    "酒歌_二胡_首调_不带主旋律.pdf": {
+      "bytes": 237018,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0093.pdf",
+      "sha256": "03fa3ad03667110c1979bbc8a5c6787dbbf25c8b359bd44c42b6d4f0b8c38888"
+    },
+    "酒歌_二胡_首调_带主旋律.pdf": {
+      "bytes": 360192,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0045.pdf",
+      "sha256": "40e76984b9d8805a0a652bfbd20ab555a75f2e4d21f8a5903888cb44d0c50f28"
+    },
+    "酒歌_低唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 174268,
+      "pages": 2,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0057.pdf",
+      "sha256": "11663267f85655cde237f8742bed1cbc7a56545e853074e11ce9a763030f2673"
+    },
+    "酒歌_低唢呐_固定调_带主旋律.pdf": {
+      "bytes": 312709,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0009.pdf",
+      "sha256": "b3a2a0cb2fc9615e875504078928c55ec2e3807a185ee3634ce62e9c45b271de"
+    },
+    "酒歌_低唢呐_首调_不带主旋律.pdf": {
+      "bytes": 176252,
+      "pages": 2,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0081.pdf",
+      "sha256": "ce031055507825761c454d8a2df45a9f1e1b937cbb1d6147853b2344472e7f26"
+    },
+    "酒歌_低唢呐_首调_带主旋律.pdf": {
+      "bytes": 307312,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0033.pdf",
+      "sha256": "1c82ea29ab031c31a9c4d96b5a15140f0355b4ed5fc2ab20d6abd01f39ab408e"
+    },
+    "酒歌_低笙_固定调_不带主旋律.pdf": {
+      "bytes": 203297,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0054.pdf",
+      "sha256": "dbfa015413d351e445a4cf09bba26c63df633f8af56db7f9e4889bbe403bb25b"
+    },
+    "酒歌_低笙_固定调_带主旋律.pdf": {
+      "bytes": 339349,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0006.pdf",
+      "sha256": "58799a9f4a077bd616d23c85bad9ff42df6051b955e3250e64956f044bf21a6c"
+    },
+    "酒歌_低笙_首调_不带主旋律.pdf": {
+      "bytes": 207553,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0078.pdf",
+      "sha256": "8ec6b07da162c30ad078cc63c6a92a16b830137f848a2072a5231a3cd0f039a6"
+    },
+    "酒歌_低笙_首调_带主旋律.pdf": {
+      "bytes": 336064,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0030.pdf",
+      "sha256": "634ed924cca5d6ed568e4b5bc20d3897beb3d7f52c6c46f1542fc8ef56897947"
+    },
+    "酒歌_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 237878,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0072.pdf",
+      "sha256": "218500e439856ceec0fdc3960645d13b54e5cc010c29d01d0f738dc4f45bd908"
+    },
+    "酒歌_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 371039,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0024.pdf",
+      "sha256": "09893f93ccc4154a29e66eac7097684156da0689682b0172e8dec3b5154ba8aa"
+    },
+    "酒歌_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 242550,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0096.pdf",
+      "sha256": "db398a3d26fa29eefba15bb1339a19c7be055e4e21c87a1a287b1d09829893ca"
+    },
+    "酒歌_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 368394,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0048.pdf",
+      "sha256": "3855e1b1832dfc3224b79be2d71c2357b137fede5f3296411677a47292add13f"
+    },
+    "酒歌_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 215942,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0063.pdf",
+      "sha256": "bb2b111bf594447be3aab836e3c0dccdc5a18be1732b5eea0076b3f741ecd2b0"
+    },
+    "酒歌_古筝_固定调_带主旋律.pdf": {
+      "bytes": 350487,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0015.pdf",
+      "sha256": "77bd660ab81235bed36bc40b4e551ff4355654f44f9765526c46e0c0aa10a775"
+    },
+    "酒歌_古筝_首调_不带主旋律.pdf": {
+      "bytes": 227443,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0087.pdf",
+      "sha256": "3371981a3a6e91471ea14b7d7f3a58121b3696b890d0d695f9eb9a2ca816fbd1"
+    },
+    "酒歌_古筝_首调_带主旋律.pdf": {
+      "bytes": 356222,
+      "pages": 10,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0039.pdf",
+      "sha256": "24d12acacb703f2da33d230220bb4fd5ff4d01ddc23e27a17c4e01e566a2fe8a"
+    },
+    "酒歌_吊钹／小钹／大钹_固定调_不带主旋律.pdf": {
+      "bytes": 162469,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0065.pdf",
+      "sha256": "35b913e0a4b7918f51246f6234e5e6762afcf8c12ecab99b357827951e6eae5f"
+    },
+    "酒歌_吊钹／小钹／大钹_固定调_带主旋律.pdf": {
+      "bytes": 317849,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0017.pdf",
+      "sha256": "82ca19a187fa6b765a20939d4c2a8a41078a58d02f19ef0ac9642dcd889a5fcb"
+    },
+    "酒歌_吊钹／小钹／大钹_首调_不带主旋律.pdf": {
+      "bytes": 162261,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0089.pdf",
+      "sha256": "aa8edc5f9b152edf0893204825cd50903f4d9670deb9ec13074292add6f67037"
+    },
+    "酒歌_吊钹／小钹／大钹_首调_带主旋律.pdf": {
+      "bytes": 309156,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0041.pdf",
+      "sha256": "33d96912234be847baa16bc33b4a70355c30dc97293c33a4cfe016c40b351ca6"
+    },
+    "酒歌_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 259802,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0071.pdf",
+      "sha256": "407df3229c6df4145ec26b14ace41513dd22efc58180570183d900b1d96e9584"
+    },
+    "酒歌_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 392666,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0023.pdf",
+      "sha256": "851bd54d4f2d8e6c516abb2ce448b1ed7be1d28f915127860eabde0449acfdd2"
+    },
+    "酒歌_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 264234,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0095.pdf",
+      "sha256": "6fa596bb9efcfb5d129a8873f689aa0d116bdccdb73bfa723d99ce3eaf5b91c7"
+    },
+    "酒歌_大提琴_首调_带主旋律.pdf": {
+      "bytes": 388096,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0047.pdf",
+      "sha256": "23c85d3508f9979627081edb834e0a900ca12629f24358bab4963caf2d4acfdf"
+    },
+    "酒歌_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 287531,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0062.pdf",
+      "sha256": "167c53dea21db03367d23c37c6e9c6f6cdc0ce0eebd99176715c442dfcbc9acd"
+    },
+    "酒歌_大阮_固定调_带主旋律.pdf": {
+      "bytes": 421391,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0014.pdf",
+      "sha256": "62bc0a95ab66d9426be09f08a32464aec38225164e84b0ab0448fd21838681cf"
+    },
+    "酒歌_大阮_首调_不带主旋律.pdf": {
+      "bytes": 296523,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0086.pdf",
+      "sha256": "bcbfdd767ddcff7e8ebff427c230bb601ba99b5d1210f332d167bdb8c9472a2e"
+    },
+    "酒歌_大阮_首调_带主旋律.pdf": {
+      "bytes": 422170,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0038.pdf",
+      "sha256": "10c07f3cae22df539387b29aab9cc38bfb61c45228c19e448b4e8eed2793eb42"
+    },
+    "酒歌_奶罐／木鱼_固定调_不带主旋律.pdf": {
+      "bytes": 163557,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0067.pdf",
+      "sha256": "ec583b6d545445c0790f86dbae25192c86a1c0c508e808eae9ce1b0a42a418ad"
+    },
+    "酒歌_奶罐／木鱼_固定调_带主旋律.pdf": {
+      "bytes": 320030,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0019.pdf",
+      "sha256": "ffd299183c0e12ca3a625ee459157bb053ecec8f8cbda9c1b1ccbbfa04409a3e"
+    },
+    "酒歌_奶罐／木鱼_首调_不带主旋律.pdf": {
+      "bytes": 163333,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0091.pdf",
+      "sha256": "05bacf28b2944c50626880cbc03e2d6faa811d61aa2fb9372bec8fc782d41ede"
+    },
+    "酒歌_奶罐／木鱼_首调_带主旋律.pdf": {
+      "bytes": 311577,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0043.pdf",
+      "sha256": "5899ee315e4999443206fc8f3e32fe8a2cd2464f4cc273fa56cbd29d3429f4e9"
+    },
+    "酒歌_小鼓／大鼓_固定调_不带主旋律.pdf": {
+      "bytes": 179260,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0064.pdf",
+      "sha256": "6f9ef3d8295676bd02de614794bc5c65b6c084320a13a4d53602610817ed7d43"
+    },
+    "酒歌_小鼓／大鼓_固定调_带主旋律.pdf": {
+      "bytes": 333513,
+      "pages": 10,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0016.pdf",
+      "sha256": "cdf245435a31d2dfa1c19538318a93415357103108d6841455d9ad767124a801"
+    },
+    "酒歌_小鼓／大鼓_首调_不带主旋律.pdf": {
+      "bytes": 179003,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0088.pdf",
+      "sha256": "3b54f391b2ed4db4a288900173b3d7e8d8fca0c7920f751d7d1d992710a19afc"
+    },
+    "酒歌_小鼓／大鼓_首调_带主旋律.pdf": {
+      "bytes": 325747,
+      "pages": 10,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0040.pdf",
+      "sha256": "080d473ae521fa4f657f8912432dbf7027bd584da2ec95d3f2548f17e663a9d7"
+    },
+    "酒歌_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 246276,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0060.pdf",
+      "sha256": "2ecbe0b9430a24cb22b8f22af8c59f24d5a6de85e09467695b3385d29dde2903"
+    },
+    "酒歌_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 378301,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0012.pdf",
+      "sha256": "8a8743f2e1e13c00f15fc6abc075e2776b59dfadd26e516babfd9a0b487ec818"
+    },
+    "酒歌_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 249940,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0084.pdf",
+      "sha256": "a8f67faefa68f2916394e7c8782b5bb8ea5ca55d4c1f5dfc08b6e82db0b00a2a"
+    },
+    "酒歌_扬琴_首调_带主旋律.pdf": {
+      "bytes": 375336,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0036.pdf",
+      "sha256": "3eb6122e5dab72489db9f9e897c68f17461a2c03a4114e6eb8ef37b84c00419f"
+    },
+    "酒歌_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 206326,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0051.pdf",
+      "sha256": "e5a1e440dffdf3e0aec443593c3b386474a6a24b9fd980d5ea3ed7b0b3bd72ff"
+    },
+    "酒歌_新笛_固定调_带主旋律.pdf": {
+      "bytes": 342042,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0003.pdf",
+      "sha256": "e9a6148265a6d71079c149b671baf81b23e80ae5115dbcebc6ca1f8df24922ee"
+    },
+    "酒歌_新笛_首调_不带主旋律.pdf": {
+      "bytes": 201222,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0075.pdf",
+      "sha256": "1973573788d1d2f994ca710e59346e0fc94c51469807c900cb974d73937e98a3"
+    },
+    "酒歌_新笛_首调_带主旋律.pdf": {
+      "bytes": 329237,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0027.pdf",
+      "sha256": "5e58e0c0d56a9ab1634dea7b062d6597c231347eca4206c840daec40faea8fe2"
+    },
+    "酒歌_曲笛_固定调_不带主旋律.pdf": {
+      "bytes": 232187,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0050.pdf",
+      "sha256": "37ffea83826fb63cbe5af558b0a338a93bad26b6fd548d7adab0dd76932f9599"
+    },
+    "酒歌_曲笛_固定调_带主旋律.pdf": {
+      "bytes": 363861,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0002.pdf",
+      "sha256": "51cb5c90a24c3455893c76ed2cd3876cc14a99e6bfd11e2499c7a093a54ce191"
+    },
+    "酒歌_曲笛_首调_不带主旋律.pdf": {
+      "bytes": 229147,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0074.pdf",
+      "sha256": "4cf0507aed279a6f88826db9e987d2f3509da2f3d7decee4deb378f2ff9ecd04"
+    },
+    "酒歌_曲笛_首调_带主旋律.pdf": {
+      "bytes": 353168,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0026.pdf",
+      "sha256": "626363ff015d84694e9b06d36927b7fb4303a244e22beb1bc47987ecfa750b55"
+    },
+    "酒歌_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 264768,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0058.pdf",
+      "sha256": "18bd43ec2d8326eca8d2c812db59d38806bab134b143f4817b01a6130e94fb87"
+    },
+    "酒歌_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 397684,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0010.pdf",
+      "sha256": "2209076ef0789aed82ecc6ed256409d882c4b0b683d894e313adf7e9f4b09a37"
+    },
+    "酒歌_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 248160,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0082.pdf",
+      "sha256": "ddefe11718a2317ca4e282643a81cf06ab6026709c6d6c504af4f0ad55a1f39a"
+    },
+    "酒歌_柳琴_首调_带主旋律.pdf": {
+      "bytes": 372666,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0034.pdf",
+      "sha256": "9d87f3cb3bd647db82f6f53fb1b5e6231d7426bc545eaa785cf3663d3b752aae"
+    },
+    "酒歌_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 234342,
+      "pages": 3,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0049.pdf",
+      "sha256": "a2b10df175c180948f4548f1c52b6739a21dabbbd042d9202c6b6545c004b592"
+    },
+    "酒歌_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 366581,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0001.pdf",
+      "sha256": "7b4eca85b2c33095ca1fb2db96913745aff123e69d6cef2dedc8891789481647"
+    },
+    "酒歌_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 227003,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0073.pdf",
+      "sha256": "8d549d8930aa9872e10b2d1a4661d06741ecb5e6f5072b4ff73ff2e33992c3f6"
+    },
+    "酒歌_梆笛_首调_带主旋律.pdf": {
+      "bytes": 350752,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0025.pdf",
+      "sha256": "792e2949539e58c9babc099685cea79e19848dc25acb45768323ff2a97669527"
+    },
+    "酒歌_沙球／拍板／碰铃_固定调_不带主旋律.pdf": {
+      "bytes": 159830,
+      "pages": 2,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0066.pdf",
+      "sha256": "b00bb7ae2de2b9d18e49980acd6a03854ad49f09f52a709c624ff3bc7110b2ed"
+    },
+    "酒歌_沙球／拍板／碰铃_固定调_带主旋律.pdf": {
+      "bytes": 317111,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0018.pdf",
+      "sha256": "c8d7563f64e2107070de0475718388cef031fb0c8a02778381da9cc79a9a2edd"
+    },
+    "酒歌_沙球／拍板／碰铃_首调_不带主旋律.pdf": {
+      "bytes": 159607,
+      "pages": 2,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0090.pdf",
+      "sha256": "e35163a28728eec2341ba236d67dae79ba3b05d2ed9165a213e146ee8128a9bc"
+    },
+    "酒歌_沙球／拍板／碰铃_首调_带主旋律.pdf": {
+      "bytes": 308754,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0042.pdf",
+      "sha256": "c529bcc06bca290e64d03b429fa42a1915c1f69c851e2fdd131f82b2afcb6c67"
+    },
+    "酒歌_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 242443,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0059.pdf",
+      "sha256": "5259017d810be03d1e74d90d36c31d2c3cd34cdf5634c21cc18f27be5e5cbc60"
+    },
+    "酒歌_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 373450,
+      "pages": 9,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0011.pdf",
+      "sha256": "88a47f88c78f218e2a223710cf92798490d8399adf0806994486b66a17b5ede2"
+    },
+    "酒歌_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 244934,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0083.pdf",
+      "sha256": "472c6a626afbe09764b0225694a675977d08c3c4da59a49a5b42b12d4f3c35b9"
+    },
+    "酒歌_琵琶_首调_带主旋律.pdf": {
+      "bytes": 368208,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0035.pdf",
+      "sha256": "6fadbaeeee1489ef959fbd6abda273937a7ccbf73095bc9e8e5a80b79df9c60c"
+    },
+    "酒歌_高唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 193121,
+      "pages": 2,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0055.pdf",
+      "sha256": "e31fdd283c10faa8892d972e19f79c7e4d5f9e2425f467bc45dfedbbcbe2c79f"
+    },
+    "酒歌_高唢呐_固定调_带主旋律.pdf": {
+      "bytes": 329616,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0007.pdf",
+      "sha256": "e55403db69e1dab790daba4048d19c0dc321c2d99685534c9e04f3634982dc5f"
+    },
+    "酒歌_高唢呐_首调_不带主旋律.pdf": {
+      "bytes": 189937,
+      "pages": 2,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0079.pdf",
+      "sha256": "38dcfd62776ab6be787308088cc8856da855317cdfca1048fe9df1533fa34563"
+    },
+    "酒歌_高唢呐_首调_带主旋律.pdf": {
+      "bytes": 318283,
+      "pages": 7,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0031.pdf",
+      "sha256": "1946d5faa9c4736f00c6f380d21a6bb04479f1b21638b869463824b5d062ddb7"
+    },
+    "酒歌_高笙_固定调_不带主旋律.pdf": {
+      "bytes": 237498,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0052.pdf",
+      "sha256": "21f7cffc0118b17f3d2e36d6a18bf70fa692288f77844884bb392f444fa0f0c9"
+    },
+    "酒歌_高笙_固定调_带主旋律.pdf": {
+      "bytes": 373312,
+      "pages": 10,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0004.pdf",
+      "sha256": "8cd4d1a5a34cad323e033d82641d05784f6b0b11c61fea3989d6f5f6c2601c6e"
+    },
+    "酒歌_高笙_首调_不带主旋律.pdf": {
+      "bytes": 233130,
+      "pages": 5,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0076.pdf",
+      "sha256": "bd21206d3531a528479e4923d4ec0be24f6787316e1967c9fdf76d624e400496"
+    },
+    "酒歌_高笙_首调_带主旋律.pdf": {
+      "bytes": 360699,
+      "pages": 10,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0028.pdf",
+      "sha256": "4d1eb6a23c2bbe8ee58d8b32d9a17aad7d6bf731584fad67cf18647305dd0032"
+    },
+    "酒歌_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 249152,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0068.pdf",
+      "sha256": "92c4188220b0e19448d6b872d9e0b677229c2facb12ee8a1cc6964675fcfdd58"
+    },
+    "酒歌_高胡_固定调_带主旋律.pdf": {
+      "bytes": 380757,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0020.pdf",
+      "sha256": "f2ef88666c93122369d3bbd7b10ad14a1c2b9cc61696442b73831cdeccb15c1b"
+    },
+    "酒歌_高胡_首调_不带主旋律.pdf": {
+      "bytes": 236774,
+      "pages": 4,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0092.pdf",
+      "sha256": "7f9f51edf29a39026a8427336a097a53cddf5252fca1f44b235432faa2ffa78e"
+    },
+    "酒歌_高胡_首调_带主旋律.pdf": {
+      "bytes": 361056,
+      "pages": 8,
+      "path": "parts/jiuge/minyue-jianpu-gb2025-jiuge-20261209-v1-5e5ef5fbf140d20f/0044.pdf",
+      "sha256": "013cbb6c5b536cbddf8b957488f79902e1df5b131a2086d09055758d2457c478"
+    }
+  },
   "la-la-land": {
     "01_梆笛_固定调简谱.pdf": {
       "bytes": 180089,
