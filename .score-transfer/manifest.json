@@ -1,0 +1,1495 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "longyue-dongfang",
+  "tag": "minyue-jianpu-gb2025-longyue-dongfang-20261209-v1",
+  "title": "龙跃东方 · 简谱与矢量总谱独立复核版",
+  "body": "刘长远《龙跃东方》：据指定52页总谱复原连续322小节。\n\n29种乐器的固定调／首调、带／不带主旋律及主奏提示，共116份独立简谱；全部分谱合订本1465页；矢量五线谱总谱52页。完整包另含MusicXML、MXL、校勘说明和独立审查记录。\n\n简谱与五线谱分别按GB/T 46845—2025、GB/T 46846—2025适用条款核对。原稿中的四项编辑恢复及无音头图形滑奏均有说明，内容与版面独立终审绑定同一实际成品。\n\n沿用网站既有谱件口令。原作及原谱权利归相应权利人；按维护者授权供密码查阅、学习和排练。\n\n最终文件冻结SHA-256：`53176af75c2c5c24b59f1aaa23fdef5ed929b4fa8dcb2deb199ce6c53bb41cb3`\n内容终审SHA-256：`9d79560c812d75e881f837f45a48814c6f2a56c345a90c0ad489a9c88dba5c85`\n版面终审SHA-256：`eed32b05c49e5f7b19e1ca2800b59eecf98b7e542771c0e68cadf1c57eaff2db`",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "53176af75c2c5c24b59f1aaa23fdef5ed929b4fa8dcb2deb199ce6c53bb41cb3",
+  "content_review_sha256": "9d79560c812d75e881f837f45a48814c6f2a56c345a90c0ad489a9c88dba5c85",
+  "layout_review_sha256": "eed32b05c49e5f7b19e1ca2800b59eecf98b7e542771c0e68cadf1c57eaff2db",
+  "part_count": 116,
+  "parts": [
+    {
+      "filename": "L01_梆笛_固定调_带主旋律／主奏提示.pdf",
+      "pages": 17,
+      "bytes": 592646,
+      "sha256": "deb88ba103750f1a2d7728ec27277f4936a9d38ca03cc09d836b9d544ff48e1d"
+    },
+    {
+      "filename": "L02_曲笛_固定调_带主旋律／主奏提示.pdf",
+      "pages": 18,
+      "bytes": 579226,
+      "sha256": "01e6b36d905fbdcbb69511c6f23b1750cfa7de9418b4a703448a7f347fa146e2"
+    },
+    {
+      "filename": "L03_新笛_固定调_带主旋律／主奏提示.pdf",
+      "pages": 17,
+      "bytes": 574250,
+      "sha256": "b7824da6e490fc3785256ad88f98d839538c01251493ec105461b9d915aaddf4"
+    },
+    {
+      "filename": "L04_高音笙_固定调_带主旋律／主奏提示.pdf",
+      "pages": 26,
+      "bytes": 664457,
+      "sha256": "f92c8ad17083426ec3fe65fe9eda7c40dcaa92f0945220f98d42d939978aba70"
+    },
+    {
+      "filename": "L05_中音笙_固定调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 585090,
+      "sha256": "0e3dbc0e62376c8d67cbe23c45ba4cabd989938bc3a84c0dfd2b615f66225058"
+    },
+    {
+      "filename": "L06_低音笙_固定调_带主旋律／主奏提示.pdf",
+      "pages": 17,
+      "bytes": 540147,
+      "sha256": "06d20d8ccff336b39ed0fc9521800221ccd58c91a4beb7636db62539bfec6a5f"
+    },
+    {
+      "filename": "L07_高音唢呐_固定调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 598050,
+      "sha256": "26f852405c05f6cddb8be1f4180384b59dd792988dbbc0a37c18677106390df0"
+    },
+    {
+      "filename": "L08_中音唢呐_固定调_带主旋律／主奏提示.pdf",
+      "pages": 18,
+      "bytes": 529478,
+      "sha256": "976e3f671a74d2e3988ab6a3a4eff09fa43d06f17ab21301da448f9b97945207"
+    },
+    {
+      "filename": "L09_低音唢呐_固定调_带主旋律／主奏提示.pdf",
+      "pages": 16,
+      "bytes": 521951,
+      "sha256": "0de3a8e2c9196e51e2b809d96083694045c0c50716ad952002559670c51c73c7"
+    },
+    {
+      "filename": "L10_定音鼓_固定调_带主旋律／主奏提示.pdf",
+      "pages": 16,
+      "bytes": 522213,
+      "sha256": "d306e1a04e0554ad8d27d3a6aae23094a698984cfe07315605596ba6b8f7d9d8"
+    },
+    {
+      "filename": "L11_打击乐Ⅱ_固定调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 528675,
+      "sha256": "31d45bded83943a673c0d0893963ad2c6c5a535ed2601cbaf9fe4561e1db3fb8"
+    },
+    {
+      "filename": "L12_打击乐Ⅲ_固定调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 527934,
+      "sha256": "09608590b4134fd98933a6518147c71e96bcde0417854b250d6eaeb21ac739d3"
+    },
+    {
+      "filename": "L13_打击乐Ⅳ_固定调_带主旋律／主奏提示.pdf",
+      "pages": 16,
+      "bytes": 492449,
+      "sha256": "b9b37afbd2adcc6d33137884d05e4fa98fe40b19197690efd8b9a19a64f2ff6b"
+    },
+    {
+      "filename": "L14_打击乐Ⅴ_固定调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 480404,
+      "sha256": "8739b31fa7208a09989bf3be1fcf9d736049d593da72c5b7132159071de12e1e"
+    },
+    {
+      "filename": "L15_打击乐Ⅵ_固定调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 485237,
+      "sha256": "fe908d37f4dc7287c00e9aff8289869b06641376e815dcdd53bb4ee5281c2067"
+    },
+    {
+      "filename": "L16_打击乐Ⅶ_固定调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 477919,
+      "sha256": "a5106e4d30ff666af464962ee87a3f51ad172b4168882412760a9f1313e4efce"
+    },
+    {
+      "filename": "L17_打击乐Ⅷ_固定调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 491370,
+      "sha256": "656012ec1a3c4796d098af01c4812864e89964cfeb631d645072a285a38cec50"
+    },
+    {
+      "filename": "L18_马林巴_固定调_带主旋律／主奏提示.pdf",
+      "pages": 22,
+      "bytes": 707942,
+      "sha256": "923b47e54ef0d6e966e2cd87a2f25f010150ae82af199b75af52db4596b1df74"
+    },
+    {
+      "filename": "L19_柳琴_固定调_带主旋律／主奏提示.pdf",
+      "pages": 22,
+      "bytes": 738371,
+      "sha256": "ea43aeed7b5a03dfe68a283e3081c687b994a4b029c9ecad955b5195854591ed"
+    },
+    {
+      "filename": "L20_琵琶_固定调_带主旋律／主奏提示.pdf",
+      "pages": 21,
+      "bytes": 678211,
+      "sha256": "599bba5e5042cc6cc837ee049f85c1d4fa3c49ababd926446ce71036ca2062b6"
+    },
+    {
+      "filename": "L21_扬琴_固定调_带主旋律／主奏提示.pdf",
+      "pages": 21,
+      "bytes": 645822,
+      "sha256": "8ae43c6e97c5d64ec9e064f08498652f0c947ffc3b5b03ddcba329dd827a6918"
+    },
+    {
+      "filename": "L22_中阮_固定调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 631470,
+      "sha256": "960192264d9ce7c39c22731d06c7a914ca66d375605eb4b308028b87015de5db"
+    },
+    {
+      "filename": "L23_大阮_固定调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 715145,
+      "sha256": "6cf147286969e9e4daeffe9f2c925a3fc305d99f48d49a60dec4fe05e120b63c"
+    },
+    {
+      "filename": "L24_箜篌_固定调_带主旋律／主奏提示.pdf",
+      "pages": 21,
+      "bytes": 613611,
+      "sha256": "9fdc49f57062f7c0f2fbcbef374dc61f781ec58178471622bb1f2fcec5bba5ce"
+    },
+    {
+      "filename": "L25_高胡_固定调_带主旋律／主奏提示.pdf",
+      "pages": 22,
+      "bytes": 771342,
+      "sha256": "17cdf2ceff32d2364a8939c0c7d4d846e29dfe68eacce8bb2b28a59484d67cb4"
+    },
+    {
+      "filename": "L26_二胡_固定调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 668324,
+      "sha256": "da51f1956ef83eea5b8f8eca0f9634a0b3a2cbe669738ad35b5d3c98b77ba36a"
+    },
+    {
+      "filename": "L27_中胡_固定调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 620793,
+      "sha256": "22ebe762a6ea8ce0cc0c3ed4122becb4ee1b4df5caab49a38c6edd409a4d24fe"
+    },
+    {
+      "filename": "L28_大提琴_固定调_带主旋律／主奏提示.pdf",
+      "pages": 21,
+      "bytes": 699998,
+      "sha256": "f67a49e807537e06952aee850ada201fdde930134542ea77bdc4ca7da46acb57"
+    },
+    {
+      "filename": "L29_低音提琴_固定调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 663039,
+      "sha256": "c733129a226a14a2652897ec5e1e04136384b6ee21c8d4c62cae9f047753e285"
+    },
+    {
+      "filename": "L01_梆笛_首调_带主旋律／主奏提示.pdf",
+      "pages": 17,
+      "bytes": 540212,
+      "sha256": "00fb04ceebb40118905eaace36097700949226a9700cdc78b1dca0e805f5c4ef"
+    },
+    {
+      "filename": "L02_曲笛_首调_带主旋律／主奏提示.pdf",
+      "pages": 18,
+      "bytes": 521950,
+      "sha256": "2194d39f9650f99cedcbd1fc61ca6f96259ffcb10441c61879668088eecb30ec"
+    },
+    {
+      "filename": "L03_新笛_首调_带主旋律／主奏提示.pdf",
+      "pages": 17,
+      "bytes": 525678,
+      "sha256": "f5b79b5c424a0866a7fd6c167c32248b7b03729da2a93ef8ee7054c88a281489"
+    },
+    {
+      "filename": "L04_高音笙_首调_带主旋律／主奏提示.pdf",
+      "pages": 25,
+      "bytes": 609746,
+      "sha256": "e5ceb5d8b7589d53e5cbf29db24d3dab09a04ab19cc8b70dfd104368b3242e7b"
+    },
+    {
+      "filename": "L05_中音笙_首调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 530555,
+      "sha256": "c44a1ba7822c5366c519fa40129bf542b31390b344f64dd32c6356f4eebd3713"
+    },
+    {
+      "filename": "L06_低音笙_首调_带主旋律／主奏提示.pdf",
+      "pages": 17,
+      "bytes": 510543,
+      "sha256": "aac16e5bfd714df2dbe0f68e96ee717412fdc70f5e458b6f67376941fe2288b3"
+    },
+    {
+      "filename": "L07_高音唢呐_首调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 539440,
+      "sha256": "16a974b4beca852d798f978d93bc8a153ec4493c70870ce6793d4bed81eb3835"
+    },
+    {
+      "filename": "L08_中音唢呐_首调_带主旋律／主奏提示.pdf",
+      "pages": 17,
+      "bytes": 494021,
+      "sha256": "498e84323fc7cb118aaf61c99a7fdbf9a4d98a93ad57b19afd262963504ebe97"
+    },
+    {
+      "filename": "L09_低音唢呐_首调_带主旋律／主奏提示.pdf",
+      "pages": 16,
+      "bytes": 489715,
+      "sha256": "e20ec5819381dbbd5b6c0294cce76b8e2dc362f30f3b783a4093a293d187ac80"
+    },
+    {
+      "filename": "L10_定音鼓_首调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 495534,
+      "sha256": "a4905a91d4f07c1d8a19860729b51dc2d163dbeb63ab4fcaa82f5d52e2ecc42d"
+    },
+    {
+      "filename": "L11_打击乐Ⅱ_首调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 493111,
+      "sha256": "be829ae6eb0b36b680ddab2d1690e598d58197a8150436407d5e99b1375795ea"
+    },
+    {
+      "filename": "L12_打击乐Ⅲ_首调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 491853,
+      "sha256": "e9634206b020ee6cf072a579b1db527f03e353d8ea2fa6cbd81fcd836e12c40f"
+    },
+    {
+      "filename": "L13_打击乐Ⅳ_首调_带主旋律／主奏提示.pdf",
+      "pages": 16,
+      "bytes": 455951,
+      "sha256": "6d4a808ad844d7eb335e0a6c38fcf6016906be897141b4b936accc9b62a2a97c"
+    },
+    {
+      "filename": "L14_打击乐Ⅴ_首调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 445368,
+      "sha256": "1615fdd94a69b466e729d546fecccf8e4611232839641d583cbe21f7f0c7475f"
+    },
+    {
+      "filename": "L15_打击乐Ⅵ_首调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 450915,
+      "sha256": "3ec73bcf9bb6919e6dc7dddaff549d79ca32570cb6f2d7f9c315b51aa1cbebf4"
+    },
+    {
+      "filename": "L16_打击乐Ⅶ_首调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 442627,
+      "sha256": "2034103ea609e4d5dba4bb56ff4c492d0b3533fb5e34d9e13c5f9a5b5af79b66"
+    },
+    {
+      "filename": "L17_打击乐Ⅷ_首调_带主旋律／主奏提示.pdf",
+      "pages": 15,
+      "bytes": 455976,
+      "sha256": "825938c0818749e96af980f394e90cd6ed4310ca9255298f20f2e83e872c71b8"
+    },
+    {
+      "filename": "L18_马林巴_首调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 648426,
+      "sha256": "436d276221a89dd5f19d2f8a40690310d95f94b926a01d2588ad5c7f2dd2520c"
+    },
+    {
+      "filename": "L19_柳琴_首调_带主旋律／主奏提示.pdf",
+      "pages": 21,
+      "bytes": 658978,
+      "sha256": "95ea9cd86396109a1a39346611884ac3e88a3aa3c0fab62c2e958b84859a7930"
+    },
+    {
+      "filename": "L20_琵琶_首调_带主旋律／主奏提示.pdf",
+      "pages": 21,
+      "bytes": 610023,
+      "sha256": "ecc904aa51e613e45802bbe005ebe7e92dc5d89313b70184bca930c08b1bc56d"
+    },
+    {
+      "filename": "L21_扬琴_首调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 594381,
+      "sha256": "43c81a20c10ca7d8cdccdd8e7d58ead47881f9019057370a569fb44300edb72b"
+    },
+    {
+      "filename": "L22_中阮_首调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 563981,
+      "sha256": "2af713eb8851291fb86ffb9d0b832b322cadaca9c60044ea83154e0c726952cd"
+    },
+    {
+      "filename": "L23_大阮_首调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 706477,
+      "sha256": "cc92a07d29837ca8d17ff4ba407ce1dd723365f1b1932e4a070472879b2649ef"
+    },
+    {
+      "filename": "L24_箜篌_首调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 578820,
+      "sha256": "0f4dea0b51dc389d3fce092218d8322be726626b5ce340da354b60bfb05c10db"
+    },
+    {
+      "filename": "L25_高胡_首调_带主旋律／主奏提示.pdf",
+      "pages": 21,
+      "bytes": 662333,
+      "sha256": "88a56b186f339ed4113a2445def678046c077fd551eefcb8f76fff30a0348452"
+    },
+    {
+      "filename": "L26_二胡_首调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 594648,
+      "sha256": "bfd3f861231afc648b925933072d31537da4b871f9ea4460d60e585f94fe95c9"
+    },
+    {
+      "filename": "L27_中胡_首调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 600413,
+      "sha256": "1f7fe202689811b2eff918187c23036e94e3ea0fb63d8019add790ac6f4c2249"
+    },
+    {
+      "filename": "L28_大提琴_首调_带主旋律／主奏提示.pdf",
+      "pages": 20,
+      "bytes": 704925,
+      "sha256": "d6e42258c4c85d57ec4dbcec0b2b22337d751768f13a8d8c4bd61460eb3cfed4"
+    },
+    {
+      "filename": "L29_低音提琴_首调_带主旋律／主奏提示.pdf",
+      "pages": 19,
+      "bytes": 666050,
+      "sha256": "a6d9efefc2d25d360053a7c0da02c5891865d7489ac37c678a0e6c2e68a63eba"
+    },
+    {
+      "filename": "L01_梆笛_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 295093,
+      "sha256": "b239fa23307566efcc542f744d22bca01545bc1ae9c958b44bce8cb583784923"
+    },
+    {
+      "filename": "L02_曲笛_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 277709,
+      "sha256": "01011edbb3f9d950d7fd95f552f802b321985ee1640ba04d9e4210804217ec3d"
+    },
+    {
+      "filename": "L03_新笛_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 271240,
+      "sha256": "ff8c6b7124ae3c9cd32dd82b197ee78308a331a49bd614afedb5c710d98891f9"
+    },
+    {
+      "filename": "L04_高音笙_固定调_不带主旋律.pdf",
+      "pages": 11,
+      "bytes": 364748,
+      "sha256": "7ed5958adae4ecd0a6d91b63f8f07932d42f06c86bc087b33a99ee8066ec1387"
+    },
+    {
+      "filename": "L05_中音笙_固定调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 288759,
+      "sha256": "9925f8d69a0095788a33db9b459e02804bca7a2a7f13dc85e36d583667abd724"
+    },
+    {
+      "filename": "L06_低音笙_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 246621,
+      "sha256": "ae2a4500571fd4c91460c3cafe535383123f510257bbcf365f94d7e14bd825d5"
+    },
+    {
+      "filename": "L07_高音唢呐_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 296450,
+      "sha256": "1fff069d5d45652d764271c8ed29295186e2bc7ba3e835707e693dfaa72e0ce4"
+    },
+    {
+      "filename": "L08_中音唢呐_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 231008,
+      "sha256": "3313b7b90d253e8beba6cb80afa955b4280d811e20fde62cfba8fb33f54046bd"
+    },
+    {
+      "filename": "L09_低音唢呐_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 225027,
+      "sha256": "a9162e613ab8203601d98b0e7a2fdb5e4c8f61d45573c034e34108ae7591871f"
+    },
+    {
+      "filename": "L10_定音鼓_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 229093,
+      "sha256": "92cbd9c17fb46bd27dabae4e420511c57d1affad6a0c519a7c9c2664c75e5632"
+    },
+    {
+      "filename": "L11_打击乐Ⅱ_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 226740,
+      "sha256": "a6c916007e520ec0b4038a54c0c7fa27ae70779f8c120f47d5e939149608de84"
+    },
+    {
+      "filename": "L12_打击乐Ⅲ_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 225162,
+      "sha256": "a414787747144fc22aa8357082d42bf6be5900f83b3002ff4d9235626011accd"
+    },
+    {
+      "filename": "L13_打击乐Ⅳ_固定调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 194749,
+      "sha256": "d6b3cf1abecda9ec3b4cc545eb78da5e9eb8a5ef3ea0a6126529a67a0d6e2ca6"
+    },
+    {
+      "filename": "L14_打击乐Ⅴ_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 181053,
+      "sha256": "398ba7d599ab7485a3c7c553fcbc42c805931e65e6d60ababa2180a17c0d39db"
+    },
+    {
+      "filename": "L15_打击乐Ⅵ_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 188416,
+      "sha256": "ca68420fe96fec09f00d3ae945505679505a9ac717ba63c4778db9aee8137d9a"
+    },
+    {
+      "filename": "L16_打击乐Ⅶ_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 176204,
+      "sha256": "864c67a2e28ec60b7b75ba81ef3583b59b056ada21f453368cb4eed28c2eb0a7"
+    },
+    {
+      "filename": "L17_打击乐Ⅷ_固定调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 193477,
+      "sha256": "1619dae198172210bbe1668982f084c0d01dd3163a68df5ea9a940a818a999e7"
+    },
+    {
+      "filename": "L18_马林巴_固定调_不带主旋律.pdf",
+      "pages": 10,
+      "bytes": 414263,
+      "sha256": "11739f4f9ae3c85d4f83879b96b68f94e32eabf1c968c7df00198ad14bc63caf"
+    },
+    {
+      "filename": "L19_柳琴_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 441596,
+      "sha256": "eeb7dbc0e8d6cace3e5332c631e332166edd6fd76cc171ff7785076ee6a2f44d"
+    },
+    {
+      "filename": "L20_琵琶_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 382476,
+      "sha256": "3e38961e1dc4aa997f83275e4de928ce81c1db7f04a224bbf9772208afa76f6e"
+    },
+    {
+      "filename": "L21_扬琴_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 349580,
+      "sha256": "4d4805996c4cd37f458aa496b413118d27af6ade7fc1bd37d37145320febc22c"
+    },
+    {
+      "filename": "L22_中阮_固定调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 335543,
+      "sha256": "7c2a9bb9be265044e84584cce1a140e3caf929aa6a707d6622e3f7d662c18ef7"
+    },
+    {
+      "filename": "L23_大阮_固定调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 417714,
+      "sha256": "b289904d1e092d5530052593437ef1e3e823ea7fdfbc120aa1d00c55f86ace23"
+    },
+    {
+      "filename": "L24_箜篌_固定调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 310828,
+      "sha256": "eac385e0dc60a2a3f0a95fdaf19bc92033627159887e4750f6d9247d8ac989b6"
+    },
+    {
+      "filename": "L25_高胡_固定调_不带主旋律.pdf",
+      "pages": 10,
+      "bytes": 477362,
+      "sha256": "b52e292ee31cb2aeaf19a6d0d35c9645e34423c4eae6fa66924478c73fcba544"
+    },
+    {
+      "filename": "L26_二胡_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 371883,
+      "sha256": "777f76541fadaebf8f38b212ccdd7e4300ebaa316838f9ad44a35497f4f5b1a5"
+    },
+    {
+      "filename": "L27_中胡_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 324348,
+      "sha256": "eac28ba25c290c75762d54fb636e37672814e45521ab53cbdc342417fb07ab2d"
+    },
+    {
+      "filename": "L28_大提琴_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 405740,
+      "sha256": "9119059d85bf4745caf29271b0b11f4eb6be87aacbf292de3814435a4a594c51"
+    },
+    {
+      "filename": "L29_低音提琴_固定调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 370307,
+      "sha256": "1c3f4289bec9f2da6a33440d4c073bd02e2f22dd974899b2713c25683592848c"
+    },
+    {
+      "filename": "L01_梆笛_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 281469,
+      "sha256": "24e216efe80eab6dd15fba656fd7576e17a15a6d861ee965732ec047f3990024"
+    },
+    {
+      "filename": "L02_曲笛_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 258814,
+      "sha256": "c8bd0d373ea9d7ae4515de1ef618c4e01cd71d5fb1b11190577a17efe9171075"
+    },
+    {
+      "filename": "L03_新笛_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 260585,
+      "sha256": "854021494b1cb94b2cabda3fe9fd20b5a5bcd697c2876e34c3180b69194b01ed"
+    },
+    {
+      "filename": "L04_高音笙_首调_不带主旋律.pdf",
+      "pages": 11,
+      "bytes": 347935,
+      "sha256": "25cab8266241edb38fe356ddf13c0c1ec375590b856924b7791aedcd0054b22d"
+    },
+    {
+      "filename": "L05_中音笙_首调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 271658,
+      "sha256": "4a3f4028f6b0e1903757593a6e5c1b19637a7cf03cbf23f7e428b055117494a0"
+    },
+    {
+      "filename": "L06_低音笙_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 254880,
+      "sha256": "398f3d8349ce478e848698496f03a856e5ffac993b9a448dce86f35634a4b577"
+    },
+    {
+      "filename": "L07_高音唢呐_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 275173,
+      "sha256": "e52955f169bea9dfc989b85f8a1a823594bfc5dc6aceb7cb73462e885058bc7b"
+    },
+    {
+      "filename": "L08_中音唢呐_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 233545,
+      "sha256": "c381de62e9df54cbc2339fdf76b67088345d020b3ade600e30cbe1349ee8c113"
+    },
+    {
+      "filename": "L09_低音唢呐_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 231140,
+      "sha256": "f40c5cccb1565fe5c2e7449c48a5b919e38f0773ca2110c12e3ad9f4c6760ee7"
+    },
+    {
+      "filename": "L10_定音鼓_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 238515,
+      "sha256": "82ecaf83ad85135376add73ae66f6b06607df9e31bb3bf2e57b5051c115584f7"
+    },
+    {
+      "filename": "L11_打击乐Ⅱ_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 227794,
+      "sha256": "981b87b58495bb6effe2c86f0567078b9aeb79930eefd50f4798194f067bde22"
+    },
+    {
+      "filename": "L12_打击乐Ⅲ_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 226083,
+      "sha256": "db8f1b712d81da5126f16fed87534c920310b618b91399f894be9dc0e48a78a8"
+    },
+    {
+      "filename": "L13_打击乐Ⅳ_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 194427,
+      "sha256": "b58505c4bd4ae2139e4ce4f7200155b745f198d5c59ad9f1c68e49e744a7716f"
+    },
+    {
+      "filename": "L14_打击乐Ⅴ_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 181949,
+      "sha256": "59129911434b31ab903ce9ba2d0456f6fbb1bbb1ba11ddc3ca3cdc3151cff4c9"
+    },
+    {
+      "filename": "L15_打击乐Ⅵ_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 188707,
+      "sha256": "d97545184543d510a09d373d2e3a34b27fc4498785ff7fcf3bb58710a5239def"
+    },
+    {
+      "filename": "L16_打击乐Ⅶ_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 177725,
+      "sha256": "10b286630e59eb728d77c1903e64d4cf1b67e71ec8701ca12b79947383039332"
+    },
+    {
+      "filename": "L17_打击乐Ⅷ_首调_不带主旋律.pdf",
+      "pages": 3,
+      "bytes": 193475,
+      "sha256": "abe973d8c4a28fab3fa54f8adbab69370412602e9fa053c2141635fd1115698a"
+    },
+    {
+      "filename": "L18_马林巴_首调_不带主旋律.pdf",
+      "pages": 10,
+      "bytes": 395514,
+      "sha256": "82a8f75d526d423b319c3a831282227943d27ab98b2972d1b340cbdbea498c0e"
+    },
+    {
+      "filename": "L19_柳琴_首调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 399976,
+      "sha256": "facfaa22a1ebfcad6c77b0c32885de14994b41a4f304193f090de1928f422b07"
+    },
+    {
+      "filename": "L20_琵琶_首调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 354696,
+      "sha256": "7cfd654d92325cd4f31b698ed1df199c5923bb9e77e6236077c5cbde13567f66"
+    },
+    {
+      "filename": "L21_扬琴_首调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 337962,
+      "sha256": "5dc40598d38df063f5ef8a74ae1bd21625db8db4ca47787cb38d42cde8d73872"
+    },
+    {
+      "filename": "L22_中阮_首调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 308055,
+      "sha256": "faab829c79721ac77a5eb1d85e7e205717237a43d1f1446192c4c5736d0d2203"
+    },
+    {
+      "filename": "L23_大阮_首调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 445939,
+      "sha256": "bf929835cc8e9eb15c330f9f77534a679ed8b4b7d82f6f4a1269d46d14ce0adc"
+    },
+    {
+      "filename": "L24_箜篌_首调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 314031,
+      "sha256": "3662b88bc27a7cb5acb4c5f8e25e1b625f2b313a521a3d73e87a43211a369567"
+    },
+    {
+      "filename": "L25_高胡_首调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 407229,
+      "sha256": "edf22c89df38d3d9ead90b717e95550228bbc392c35ad5c5dc89d11d0671e7ab"
+    },
+    {
+      "filename": "L26_二胡_首调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 340461,
+      "sha256": "711cf31239eaa3703475a2a1684f8f615c039ed63fe6300273421b886917364a"
+    },
+    {
+      "filename": "L27_中胡_首调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 343133,
+      "sha256": "e94245c9b5fff93be0bae87bcd282c331da5c3a10f77a7944996646bfcfd705f"
+    },
+    {
+      "filename": "L28_大提琴_首调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 450429,
+      "sha256": "9bed18b120c097d68a081eb59c6602e0438317a61bbb510e17387c40957e98d1"
+    },
+    {
+      "filename": "L29_低音提琴_首调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 413328,
+      "sha256": "3652256f773d358c602170b3d6157ffca97489f712f0190f90453d92fd289c5a"
+    }
+  ],
+  "complete_member_count": 4129,
+  "assets": [
+    {
+      "name": "longyue-dongfang-combined.pdf",
+      "bytes": 50626915,
+      "sha256": "e6cd96a534ac886031a5a88ff0e9ac8f1f21f41c76abbaf1a5bf1be5f3144c70",
+      "pages": 1465,
+      "chunks": [
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0001.b64",
+          "bytes": 3000000,
+          "sha256": "9cccb54a4efcee46b46af107f93875175e1e107bb9d40c0d6500cb3d459e0e38"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0002.b64",
+          "bytes": 3000000,
+          "sha256": "b9548cc9d8d3144defabd215bc4beaf6b760c7963207723ef2c1e271716ca222"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0003.b64",
+          "bytes": 3000000,
+          "sha256": "cc33180bed135694dec9933bd1050960eb725234f78cd63fa8c9e45f8ff097ab"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0004.b64",
+          "bytes": 3000000,
+          "sha256": "271082e7df431a66094dc68484e943b931ec10ec0876ebd5f8736f2524e8607d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0005.b64",
+          "bytes": 3000000,
+          "sha256": "1c2d4bffbcfa9ba76ac84dcef0a366b5b6fc4161263251067f0c41fbf0d56400"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0006.b64",
+          "bytes": 3000000,
+          "sha256": "dc8c72a49d2e28485486b902f0509494e2f77681ea94c48d5512dd36d09f2ab1"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0007.b64",
+          "bytes": 3000000,
+          "sha256": "eedefa014598dda1d82267431d663953d24a3c34d2bbf5be8b2871e31925ebca"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0008.b64",
+          "bytes": 3000000,
+          "sha256": "22d5e07ac923deaca16c625d22af6f5e06941db98b7c0c3217b0ee409200a6ff"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0009.b64",
+          "bytes": 3000000,
+          "sha256": "bcd8ec66514bd6a9c0a5bc2aa222c1a364f12283d5add01464d62738e59a5262"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0010.b64",
+          "bytes": 3000000,
+          "sha256": "ce2ac8770673f3d71f9900c2005a1e4cf63ef0505c5ab0aabdc2af4100674752"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0011.b64",
+          "bytes": 3000000,
+          "sha256": "c087daa6d88bf858f5be537bb42f87be75513ef91fc92134904a3b5d26c4d8e7"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0012.b64",
+          "bytes": 3000000,
+          "sha256": "bf5c34238ce8f9675e49f197e691cc8681564bac66baffbe636dbe71c7be33e1"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0013.b64",
+          "bytes": 3000000,
+          "sha256": "2527a2d75905f87e5578a7d51e52724de5002958970e0a36b74ff303dc6e6474"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0014.b64",
+          "bytes": 3000000,
+          "sha256": "d8d47f5159c28f643c67597039a4a82e171119a6a39fdff6f50e1afa66e3104d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0015.b64",
+          "bytes": 3000000,
+          "sha256": "d68d6ca2d306e4c1ea1f7291646376924d5e7b0559ecc1fabbfab563da85af3e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0016.b64",
+          "bytes": 3000000,
+          "sha256": "51b261d2885d766541a7944b284807c32e2a1b456e54671f5fca06132ba543da"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0017.b64",
+          "bytes": 3000000,
+          "sha256": "521076afa31085e16d1ce7399ac3aa083e5442e5902f759b5665a432213a75ff"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0018.b64",
+          "bytes": 3000000,
+          "sha256": "6f18ad3072be2e6fa2135a9629d70c5ace59b5e63f6fe162667c593f4ea00518"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0019.b64",
+          "bytes": 3000000,
+          "sha256": "a9679541cef45535dac737c82d42a89110a4109a64dcb9763eb65d6f368a7e2a"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0020.b64",
+          "bytes": 3000000,
+          "sha256": "af53cc7f22b06012ba54948a32a97a9696711523fe16e7c5f1d8c1f1cfaa021b"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0021.b64",
+          "bytes": 3000000,
+          "sha256": "ccbd4a759dcc4e22349b3044ebc01fcc41018c2782f750ef9176a832019057b6"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0022.b64",
+          "bytes": 3000000,
+          "sha256": "152c57033843054de437e3a3accf018b8930ffc23dc72ddf129aba084f91c8d5"
+        },
+        {
+          "path": "chunks/longyue-dongfang-combined.pdf.0023.b64",
+          "bytes": 1502556,
+          "sha256": "747634855a4415496c0d960df2a0582cc99ff4f0b99081e22579d53a15fa76e9"
+        }
+      ]
+    },
+    {
+      "name": "longyue-dongfang-staff-full-score.pdf",
+      "bytes": 16386346,
+      "sha256": "f63e81dfb83855f23f0c224010d994c6dddb54e1589b02f84771a8df3d15d637",
+      "pages": 52,
+      "chunks": [
+        {
+          "path": "chunks/longyue-dongfang-staff-full-score.pdf.0001.b64",
+          "bytes": 3000000,
+          "sha256": "a52a7fb2edf6b3aff4715494561cf627ccd1a39510175060e92c53fdadecd7e6"
+        },
+        {
+          "path": "chunks/longyue-dongfang-staff-full-score.pdf.0002.b64",
+          "bytes": 3000000,
+          "sha256": "ded150049fc7596b506b01132bd7b631168a7a58cdc89b9ee3210403876c9d84"
+        },
+        {
+          "path": "chunks/longyue-dongfang-staff-full-score.pdf.0003.b64",
+          "bytes": 3000000,
+          "sha256": "9de260ad83a6bdcf57495eca5d711629e8820fa97c447bdba1e9a7a1a305b702"
+        },
+        {
+          "path": "chunks/longyue-dongfang-staff-full-score.pdf.0004.b64",
+          "bytes": 3000000,
+          "sha256": "3c660280278b4f4d3b568622ee66d96aa36691e7add8cb7981f4540c293500f4"
+        },
+        {
+          "path": "chunks/longyue-dongfang-staff-full-score.pdf.0005.b64",
+          "bytes": 3000000,
+          "sha256": "883320314a69d404dbb1eb19bfa09685bf668f46c279f958b14d7b754e52e8fc"
+        },
+        {
+          "path": "chunks/longyue-dongfang-staff-full-score.pdf.0006.b64",
+          "bytes": 3000000,
+          "sha256": "0e20b1d2387f1f72557d08c64896e50f335e7934558ea9e92d1f46de5fb83b83"
+        },
+        {
+          "path": "chunks/longyue-dongfang-staff-full-score.pdf.0007.b64",
+          "bytes": 3000000,
+          "sha256": "760e0afb42b3062ddf9d20393cde2052bc19a42d21007e584dd1d2f185388e13"
+        },
+        {
+          "path": "chunks/longyue-dongfang-staff-full-score.pdf.0008.b64",
+          "bytes": 848464,
+          "sha256": "2f5b90ba5dfac3d8ab3f06009a9d2d97c0f90de7021ecffd8e549f4b9b24faef"
+        }
+      ]
+    },
+    {
+      "name": "longyue-dongfang-parts-01.zip",
+      "bytes": 50715864,
+      "sha256": "0ac6852eb8d661a7772aee6e6dcbc56a358e64833a1b780050d9e35c02a29033",
+      "chunks": [
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0001.b64",
+          "bytes": 3000000,
+          "sha256": "06a4661d966a686b79f8d6aea2fc276cc47cec2fd5c7e6988f5f51bd2ea93e61"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0002.b64",
+          "bytes": 3000000,
+          "sha256": "8386f83bafdbd7ad3102736291ef36a03b2242ea45a2c48599db34754b4c18f4"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0003.b64",
+          "bytes": 3000000,
+          "sha256": "28b0b00799ff57ac0fd92794316657db8c9b5829b2e356d8b8c57f00395c449d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0004.b64",
+          "bytes": 3000000,
+          "sha256": "aca86bf8c8e3853b4d6417fedcd867973f7f3a0ed4aa40312a1930aa67a72fa1"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0005.b64",
+          "bytes": 3000000,
+          "sha256": "c416783ea37eb357dc2a0129c90279759a4a9f09ec58488fa8e4c930dd642dbc"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0006.b64",
+          "bytes": 3000000,
+          "sha256": "69557353dcf6d7c1581dd59de6a6cc0d1da69d97ee7f8a598513ea782ca0dca6"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0007.b64",
+          "bytes": 3000000,
+          "sha256": "d76e570d13999e583589860d1902b0b86b534ddd2ac2a3c56191ad82598022bf"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0008.b64",
+          "bytes": 3000000,
+          "sha256": "6ac131501e03ab34f8b3c5ef8949002d424597cb0dee8d777f27b0f95293e24b"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0009.b64",
+          "bytes": 3000000,
+          "sha256": "4ba30509d32753f2bd9b5307287efbe58e3bba3195390910e9364d40686a098a"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0010.b64",
+          "bytes": 3000000,
+          "sha256": "93c3aad4fef2f906ce519e9637e41aae69e343c75f781562fecfc17da63b6789"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0011.b64",
+          "bytes": 3000000,
+          "sha256": "75f4f181d921b740b97e81923dd1f07d8c8f9aa5798dc4dae1852a2aac23d68e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0012.b64",
+          "bytes": 3000000,
+          "sha256": "ff31f0c35a3c4555edb0e3059cfba9b6bd69e84a0487486c1f693ad59cc5081e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0013.b64",
+          "bytes": 3000000,
+          "sha256": "981918d0eb45e73c53022193e0208617d449a3c9a49ed407738de4c1074463ba"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0014.b64",
+          "bytes": 3000000,
+          "sha256": "a51c237e5d573549f959e80d40326baa7bbf57de5181bbf14feff7c6ffef372e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0015.b64",
+          "bytes": 3000000,
+          "sha256": "31fe6b186ef13ac3202d27abba84ea0b4bc219f097206c5115d2a7ef551ded0e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0016.b64",
+          "bytes": 3000000,
+          "sha256": "253799512e0ffbfed18eca5d022a4e31192bb1f2818e20d1e82dd1f3ef8d2a01"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0017.b64",
+          "bytes": 3000000,
+          "sha256": "12bc4ddae9318361fd291a9df5c42a34486298aa82f0f58fa5ed1b9e58e50475"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0018.b64",
+          "bytes": 3000000,
+          "sha256": "2e79fbd56d0f483dcb8531324126b5ec6c01887424196b96fc33687bc114a59e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0019.b64",
+          "bytes": 3000000,
+          "sha256": "d92e00c4d940b2c9d419fac5bdd5a1b4997ab57de6668f6aa49bc179f062d2a0"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0020.b64",
+          "bytes": 3000000,
+          "sha256": "0e59023477052dcca52bec5a134667846ce2b58cc1311a1cc8f67f03de890657"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0021.b64",
+          "bytes": 3000000,
+          "sha256": "af01071c36363f566f680f7ac901ca3be0aae8bd6a36255e9fcffcd8a72e4956"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0022.b64",
+          "bytes": 3000000,
+          "sha256": "9059b3445a1d18e49dc23b23cf9dce22c7a87d27930dbbc07ef694ad32171c19"
+        },
+        {
+          "path": "chunks/longyue-dongfang-parts-01.zip.0023.b64",
+          "bytes": 1621152,
+          "sha256": "dca04284ac90b030c52a4e388aeac93feafb1ea8e8c019f6d677bda15be62087"
+        }
+      ]
+    },
+    {
+      "name": "longyue-dongfang-complete-protected.zip",
+      "bytes": 215565364,
+      "sha256": "71703433a3f83f9ffe7a3c5e809cad1b358b1e23201c922ed9181c83ba731702",
+      "chunks": [
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0001.b64",
+          "bytes": 3000000,
+          "sha256": "35dc9d1b57c31008371b0843705adb0bd84cc18ade4a6cf63afa4d21b97f91bc"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0002.b64",
+          "bytes": 3000000,
+          "sha256": "f829bdb80bd4551aa9e1065459bea11371ff28df1193447088acf949147fcc25"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0003.b64",
+          "bytes": 3000000,
+          "sha256": "4457b7b985a29f0878f7fb2b1e74302ee30495a86e507d660be3c1cbb8ec0a24"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0004.b64",
+          "bytes": 3000000,
+          "sha256": "d2c2cccbe824989ef66b1dd31f767951a3fd66983e3f3970ab8a13a528fd178c"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0005.b64",
+          "bytes": 3000000,
+          "sha256": "ec4ccbb8420d52f75e7224d9c1d58d370695fd0c1e5cd9f8005e191fd8f4ae50"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0006.b64",
+          "bytes": 3000000,
+          "sha256": "fdb511e2c95d66e33a886ac1b985f15fa8e46b96135dcea65b1088d13f0c91f8"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0007.b64",
+          "bytes": 3000000,
+          "sha256": "9bf3e5d821a5111241f995829aa6ca82f264e05f957915ccae6d86baf2fd2bd9"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0008.b64",
+          "bytes": 3000000,
+          "sha256": "95a6c9fd34283439863923d95e62b456fcc15f406292824d12de7b668066a481"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0009.b64",
+          "bytes": 3000000,
+          "sha256": "d75430c08d0d4030928f81b87f698ed4f791b07724a8ebce2f92825c9408f0f6"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0010.b64",
+          "bytes": 3000000,
+          "sha256": "bef9f15bdc8ce4a4da7556676067404b5af52f3f51b33a8573b4cfe6faa7168c"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0011.b64",
+          "bytes": 3000000,
+          "sha256": "d339863a570dab0f0013d10fec5d6a7e4d095cff2097c3f545ec5c86e176686b"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0012.b64",
+          "bytes": 3000000,
+          "sha256": "2b92054e978d050bc4b61c0c6667847eaa0dff0885d6770e992bd01fe2e581f1"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0013.b64",
+          "bytes": 3000000,
+          "sha256": "63597eef140874193e71064c69145d22c2af3b00b99b0d595899c733679a48a3"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0014.b64",
+          "bytes": 3000000,
+          "sha256": "308ddec70bea3335f147b14155da5ddf97a412dd70293977dd39184edb729392"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0015.b64",
+          "bytes": 3000000,
+          "sha256": "0f0bca74effa2e57d3a68e1446ea1e1d46ace0ba1abefe5730ee1bd6500d5ff3"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0016.b64",
+          "bytes": 3000000,
+          "sha256": "ec58593a3a15ac1996c2fc1b568b23eb0dc53fc6a4aa82e7aa14850a664a666a"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0017.b64",
+          "bytes": 3000000,
+          "sha256": "a0d4a6d254a5698293532a458bcf9bdc55e4415c6e5e99edc081dc8a6b2003be"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0018.b64",
+          "bytes": 3000000,
+          "sha256": "d27b2de73d53f07ac3850bc6d9b6ea57b2e2503b2cd968cbaa22cf529c27201c"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0019.b64",
+          "bytes": 3000000,
+          "sha256": "ac8e2a29d27a655f22825aaf07b94ab9fda7740c578765c88ad012465374e7c4"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0020.b64",
+          "bytes": 3000000,
+          "sha256": "ad651a88615dbf64042b867d09f2179dd3981eac380cf573385d8402b910de0b"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0021.b64",
+          "bytes": 3000000,
+          "sha256": "3538328b1b4cc41383a9a254ec21f51c803b899eda0458670b194d82fbd6a9d2"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0022.b64",
+          "bytes": 3000000,
+          "sha256": "edc9d21e9d51b22d8ddc279140dee43b57f8dfeae3a659a03d9af8c548660456"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0023.b64",
+          "bytes": 3000000,
+          "sha256": "7d02ba6fea53f070086ae5980442c9c48c87c273dddfaa802d7263f37cad6a5d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0024.b64",
+          "bytes": 3000000,
+          "sha256": "e8f115bd8b4c0b225058eb7700f8bf0d365c967d5605939bef79fe76060ced5b"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0025.b64",
+          "bytes": 3000000,
+          "sha256": "9738af436190cd2b929f579d068e2626672bc86e4f480f2dab78ddd83c6c5f24"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0026.b64",
+          "bytes": 3000000,
+          "sha256": "e0afac3c5d7851b9e222efde609b9c692686666830046fd2a979df5aafc3fe8e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0027.b64",
+          "bytes": 3000000,
+          "sha256": "54a69bca4869b22dc3d49e4049d1a1a4eb95ed0719adb6bcc7db3315fdead3b5"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0028.b64",
+          "bytes": 3000000,
+          "sha256": "187f529edbcca9c4c1d1a466aa80949514b448991cd34f05e2f9a5db3697832a"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0029.b64",
+          "bytes": 3000000,
+          "sha256": "b6083de295df3fb1d166f324a65a523630b52ed109682b9f9dd0e54f9be2fd2c"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0030.b64",
+          "bytes": 3000000,
+          "sha256": "02e01b90bab6d156b1e3300df22509358e9b3010171799b4ae4414c88d23b479"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0031.b64",
+          "bytes": 3000000,
+          "sha256": "def454d03a1d53e5e092af42c3614e7b1a72b50772e1fa81b0d63e1368cb164a"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0032.b64",
+          "bytes": 3000000,
+          "sha256": "1f7bc2a0e900eb13ba9872a2fd8a6eb0a716b08269782532ce3be82901c19caa"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0033.b64",
+          "bytes": 3000000,
+          "sha256": "8509f9e743ea4cafe2f8e94d1e568cd8b183b6bcb3db624d96abe6abc26bb540"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0034.b64",
+          "bytes": 3000000,
+          "sha256": "81911ebfc3c26ea5d7560825cffeb0c2ebf65453599ffaf920f22de25d613ccc"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0035.b64",
+          "bytes": 3000000,
+          "sha256": "dc395b4f35112c6afb0d6c2915919fdefa160da5d7074917041977d8230552d7"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0036.b64",
+          "bytes": 3000000,
+          "sha256": "ca67a47f3e77e6f7dd90f14b1b762b14525a592094e4b0b2c77b6bfae609bef8"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0037.b64",
+          "bytes": 3000000,
+          "sha256": "4c63f8fb3857b8a73b4601cc2f49078961467ed2b20c604d120e2aa0b25821c5"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0038.b64",
+          "bytes": 3000000,
+          "sha256": "ac362b2fa6f707f2d640445949addc6dbc45ef5a2102901c314d3d17a7c5f8e4"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0039.b64",
+          "bytes": 3000000,
+          "sha256": "b596493baa6a8bf906ce48fe11080afae80630b981e1af0ef13f36347c3e3972"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0040.b64",
+          "bytes": 3000000,
+          "sha256": "83feefac97f8a407bc5837653aee12a1831c5bf1b557b7e5dbcd335a9f20dfd4"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0041.b64",
+          "bytes": 3000000,
+          "sha256": "c1bfde90b5227529d32f61011a9df8fa0502c40736b539c323098efbf989aff7"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0042.b64",
+          "bytes": 3000000,
+          "sha256": "f3242c911453b998d23e7aa02a6bb531942cb6ad88c8c2ee6720cdd9b49bc360"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0043.b64",
+          "bytes": 3000000,
+          "sha256": "a9959c9970af318aa5a06c6b790ecd9eb9a22d8acbfb20d14e830b922f89e6ba"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0044.b64",
+          "bytes": 3000000,
+          "sha256": "042103b415014a744614dfe4b33ceddef7a5b00b9199e241587393239c940d76"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0045.b64",
+          "bytes": 3000000,
+          "sha256": "4a5517fa7a2db8a6f3f83dc609c4368d4163467d39e8c46b9aeff299f1eed7e1"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0046.b64",
+          "bytes": 3000000,
+          "sha256": "b182f5ebd402a6686ac70b74f4df28445f65e14ca693fb31fe838d36fbb8ce3b"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0047.b64",
+          "bytes": 3000000,
+          "sha256": "51060268f64318acdcd2b68ae6c5efb8f0a98e26a0056e73e92bfea7e6f6521a"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0048.b64",
+          "bytes": 3000000,
+          "sha256": "7ab4aa1b067e15482b99ce1e09937b05c7a6966d53cb2dc7f22f634cf2d05adb"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0049.b64",
+          "bytes": 3000000,
+          "sha256": "78924825087ea2dd3b94f71960ff6f44ffacf0d8ed4bea9faa98556e8ee4d6a9"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0050.b64",
+          "bytes": 3000000,
+          "sha256": "39f6554a1d6e478d5dd98552d0dd2499e8e191d6039a62458ca49371547d8a4d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0051.b64",
+          "bytes": 3000000,
+          "sha256": "5afa696de66b1257566db1d9a56f56dcc7360f778af9d86c5f8523c4c5b9d5b3"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0052.b64",
+          "bytes": 3000000,
+          "sha256": "7c8c0527e93f086a66d4b4af1f83a58fbd991e01a9e41f3115861a5112dbd797"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0053.b64",
+          "bytes": 3000000,
+          "sha256": "edc8667b9842e1628d043e618842c569eec617d90b4c98edf19030c2ef6e00af"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0054.b64",
+          "bytes": 3000000,
+          "sha256": "70a66f5eb45e0f1f11288b9a7a11e7846a1f486f2730dc8a0ed7235778e2d3c0"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0055.b64",
+          "bytes": 3000000,
+          "sha256": "c964f66a996fdc2d3c03010298b3a59a51c74f428f581e439625d08e57dd2573"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0056.b64",
+          "bytes": 3000000,
+          "sha256": "d279eae23b92072b3b3b4b12eabf442abc9893aa9802506c44d161b81cd7cc3a"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0057.b64",
+          "bytes": 3000000,
+          "sha256": "652b3261b9e8c64f739a2ff9f9ba0bd8adee91facec3a44d8af94fc722ae2b9b"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0058.b64",
+          "bytes": 3000000,
+          "sha256": "ef1ef6383bad8304adfc9a33a986a3fcb67e1246de445dc825507cd30c134d6a"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0059.b64",
+          "bytes": 3000000,
+          "sha256": "75cbe57417e5212d98428fa002b634bc3a3c6b20f78cb36a6c4badb221110dbc"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0060.b64",
+          "bytes": 3000000,
+          "sha256": "5ae69b75e2c9ae1c35cf9b2c721d3f131c351d2bb3d310750445636c65bfe94f"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0061.b64",
+          "bytes": 3000000,
+          "sha256": "4d12ec0711307494e198bd9cb4717df9a01d8da3c8b155f08d576f1da36a9e6d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0062.b64",
+          "bytes": 3000000,
+          "sha256": "e5ec128b1077943588bf73dfdc982f6294f84102820a0303afd999d9bfdfb648"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0063.b64",
+          "bytes": 3000000,
+          "sha256": "6c1b509fb58ade8dfce03f5e207256b1e6b6d8917aab2c12fc7eae3509bbc66d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0064.b64",
+          "bytes": 3000000,
+          "sha256": "a78cb4f851967fc886aa026f1c86079eeb90b8c9186c262fbdaddc06dbc4ae82"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0065.b64",
+          "bytes": 3000000,
+          "sha256": "f4ad28ef823da6c34d66a820e787e11c5d2433ecfd939bd21f9a9e9860d09c4d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0066.b64",
+          "bytes": 3000000,
+          "sha256": "88517c767f485014bec0ad8bcb7fa997240cfb021ae4e240314e605a40d10196"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0067.b64",
+          "bytes": 3000000,
+          "sha256": "d17cf42d65852fe35f37a9172e3dc5373bfa790619a56448f9bd64e98fdfc275"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0068.b64",
+          "bytes": 3000000,
+          "sha256": "c2e913a7688e6c3d616cd25cd8eda9a563b3ecbe05bef482524fed75fc25fc6d"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0069.b64",
+          "bytes": 3000000,
+          "sha256": "63aa180691c1a7b2306307553304cf827ce4d9d9c823653aadfc64c9c8e950db"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0070.b64",
+          "bytes": 3000000,
+          "sha256": "76544c42fe52111f03217f0008c13a568440becfaf10fc6a9dcf0c1eae429abe"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0071.b64",
+          "bytes": 3000000,
+          "sha256": "e9adda8b1f299ad7cf47d38fc2b72a6baeeb15a83cb0f2ebcaee4f2586e75f83"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0072.b64",
+          "bytes": 3000000,
+          "sha256": "beb3b175aa067fae5bb4c29c9c4c057f1ed580cf094ca663a74cb4c1f0143b46"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0073.b64",
+          "bytes": 3000000,
+          "sha256": "3a89073c7edadeeb3868a714965207184ffd2a761b91f143501c252a056ed592"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0074.b64",
+          "bytes": 3000000,
+          "sha256": "fdf2cdc996372576b835a4d6275a35905c825e8455415f5f8ad4f4a05461dcb4"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0075.b64",
+          "bytes": 3000000,
+          "sha256": "01cb5085609688f4091173f0b105f39931b3945966c3eeb306fb0277080de6a5"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0076.b64",
+          "bytes": 3000000,
+          "sha256": "9911d2a6654d107390d909e09cbaa3f32f5ed64ae1072f1a6bbdd5f342ca9f4f"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0077.b64",
+          "bytes": 3000000,
+          "sha256": "12e0ada2a4fef8d79f2e2bb9c4f441d08b0ab5f8b8aad2e9c97347d408b69f6f"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0078.b64",
+          "bytes": 3000000,
+          "sha256": "8ed8a5a5235ae68c6dfaa37344e0ca817c06dd008e59f042a7f38492a93f9252"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0079.b64",
+          "bytes": 3000000,
+          "sha256": "5f7a388f022d5337a59c0be5df4b7f821a77dfe5f3860ddd462359cdf1d7bf7b"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0080.b64",
+          "bytes": 3000000,
+          "sha256": "a8b5fe2a894af6b08c4525ba873710ca68ad2fbfc884f968b5500cc8183d7816"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0081.b64",
+          "bytes": 3000000,
+          "sha256": "e6718edb3bb0a765c2cd84bbcfe8d66f347233a1f9c68c5d790c405db620173e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0082.b64",
+          "bytes": 3000000,
+          "sha256": "707ed71d256f27310864163a42894c85d9be7c3f626cf657ac81373d397dd7cf"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0083.b64",
+          "bytes": 3000000,
+          "sha256": "bf1f53ed3cea31e4aff5218874ea7d3e54091d2e87faf694fc89f12ab7e26e9e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0084.b64",
+          "bytes": 3000000,
+          "sha256": "79669ac5372c9b1146b8184b390c7074758e6c0dc710eb29a3d16c208abb3164"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0085.b64",
+          "bytes": 3000000,
+          "sha256": "2b52fe3ec10850ac99eedd241f28aafe5ff492e574267aedc13e82e3afcd8642"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0086.b64",
+          "bytes": 3000000,
+          "sha256": "83f058697ee2e29154334ec27e1f9999e89f3f822f0816b229cb74f0aba3a918"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0087.b64",
+          "bytes": 3000000,
+          "sha256": "8d816d882153f1b175a0e4363497852294993fd65b56b7c1ef1ae04e04c72d2c"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0088.b64",
+          "bytes": 3000000,
+          "sha256": "c79b3be3280dab6dd4206aa556b259c405114309f62dd84d4bdd52dca0546215"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0089.b64",
+          "bytes": 3000000,
+          "sha256": "438f18834eb84d8e3777dde1e51ea08d21578ce511db121aee1a194525e019f9"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0090.b64",
+          "bytes": 3000000,
+          "sha256": "4d7549e387c4253902b92896fbf17e8e37712d00002d3d83e158feffe692d969"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0091.b64",
+          "bytes": 3000000,
+          "sha256": "37ad13d5832ab0d93b388746b2a6f38a53b20d245ed46f925011891d5396844e"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0092.b64",
+          "bytes": 3000000,
+          "sha256": "624d0599f6a17d97a2815dcdf1326b0086a4f7a1844818f405b0cc36388c8564"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0093.b64",
+          "bytes": 3000000,
+          "sha256": "f7e7ce67e846d3311048cad3cfc03bdd3c3f8ef0460cd039cea91dd89e80f2df"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0094.b64",
+          "bytes": 3000000,
+          "sha256": "da33fc06d57d85cf3c71d4319089a8ab1220b7f03f6139e18440549d6e9f04bb"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0095.b64",
+          "bytes": 3000000,
+          "sha256": "f746ef62eecda07e6ffe0fd3fe6e0ecda9e92ff9df91d4eb16f65b0222a017b6"
+        },
+        {
+          "path": "chunks/longyue-dongfang-complete-protected.zip.0096.b64",
+          "bytes": 2420488,
+          "sha256": "29d9cba55f61c005b979114fbf8e8e99fb617a79257219d505e4902ca81dfdaf"
+        }
+      ]
+    }
+  ]
+}
