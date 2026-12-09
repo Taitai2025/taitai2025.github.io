@@ -10237,6 +10237,2792 @@
       "sha256": "8b0bfc965383534db3692c975d05d58e2b71733cd0608f0d954f445c24391e38"
     }
   },
+  "carmen-suite-peng-xiuwen": {
+    "Ⅰ_前奏曲｜C01_短膜笛_固定调_不带主旋律.pdf": {
+      "bytes": 225903,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0001.pdf",
+      "sha256": "382d751947ef1785204448b74c96f2cb529a8f5fddc45782f74a080aa9d62fe6"
+    },
+    "Ⅰ_前奏曲｜C01_短膜笛_固定调_带主旋律.pdf": {
+      "bytes": 331540,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0002.pdf",
+      "sha256": "7cd6617593ba7b1b6e92822052495b72e03abd23af7ca801e39405551e8cd33a"
+    },
+    "Ⅰ_前奏曲｜C01_短膜笛_首调_不带主旋律.pdf": {
+      "bytes": 205183,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0003.pdf",
+      "sha256": "488829cd31416041623256378911751d8eed32931d284cc69884e1d07428518f"
+    },
+    "Ⅰ_前奏曲｜C01_短膜笛_首调_带主旋律.pdf": {
+      "bytes": 290799,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0004.pdf",
+      "sha256": "d8038b7b79e41c086ba78d0c9aad75980839e758188c246aac0e739e95ad4fe1"
+    },
+    "Ⅰ_前奏曲｜C02_长膜笛_固定调_不带主旋律.pdf": {
+      "bytes": 200819,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0005.pdf",
+      "sha256": "69b036fc4ddb570452cacf289b4064a83599000edcb8f7d016145977c4bda424"
+    },
+    "Ⅰ_前奏曲｜C02_长膜笛_固定调_带主旋律.pdf": {
+      "bytes": 304448,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0006.pdf",
+      "sha256": "dfb1c593c62aaf258e6d0d5d114eb32a37bdfd2cc82a6878d4e0ec5f0444cfb2"
+    },
+    "Ⅰ_前奏曲｜C02_长膜笛_首调_不带主旋律.pdf": {
+      "bytes": 189822,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0007.pdf",
+      "sha256": "ffd71bf44f254ed099ca6f7f118f555805e88c9c85c15d11bf203261bb3311cd"
+    },
+    "Ⅰ_前奏曲｜C02_长膜笛_首调_带主旋律.pdf": {
+      "bytes": 273419,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0008.pdf",
+      "sha256": "9d0f36c755b8a8a0e3122646e5c0da84dee96ee6971e4fbb5dfcfe427e02d2b8"
+    },
+    "Ⅰ_前奏曲｜C03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 222639,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0009.pdf",
+      "sha256": "794cf07f1cb03c5f0e0a73ca6611c9489f41fdcd877c58a98b067f9c4db86e83"
+    },
+    "Ⅰ_前奏曲｜C03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 331019,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0010.pdf",
+      "sha256": "77400453508a1876e94b974c413a64a0e0f8011982dd2176ecaa632ba77050da"
+    },
+    "Ⅰ_前奏曲｜C03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 201903,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0011.pdf",
+      "sha256": "d51661a9de412d4f3792c423fd8fae57f3b5412ad87a73bb2f2ea4163c1ceb8b"
+    },
+    "Ⅰ_前奏曲｜C03_新笛_首调_带主旋律.pdf": {
+      "bytes": 290342,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0012.pdf",
+      "sha256": "c47eb09bae98ee105d0e80eaa1049ff34338277f60b33791a080d226d60ca068"
+    },
+    "Ⅰ_前奏曲｜C04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 186830,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0013.pdf",
+      "sha256": "c3c82d9a2df75b71652165f03a75ed00c27b79b31a054b3a08c6297e6d2d4d46"
+    },
+    "Ⅰ_前奏曲｜C04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 303738,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0014.pdf",
+      "sha256": "831fd5c56f5f36a4425691d81c03d72a8a89ea6060916d9fbb588995ebabbdf5"
+    },
+    "Ⅰ_前奏曲｜C04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 209087,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0015.pdf",
+      "sha256": "fcaec984fd51c4a8021f8d56729eaf2f6606bdd47fdb8e2f410908f69d1967bd"
+    },
+    "Ⅰ_前奏曲｜C04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 302577,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0016.pdf",
+      "sha256": "3681efa113b35a2c1c4b397bc5fe78f5b895116d32c396d39b1bab8a504222cb"
+    },
+    "Ⅰ_前奏曲｜C05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 200175,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0017.pdf",
+      "sha256": "e26a2dab0591cf417744ccb6116e30a9b3919c6a5244fd78f80ae1523e2dd29d"
+    },
+    "Ⅰ_前奏曲｜C05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 315211,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0018.pdf",
+      "sha256": "eb04b5e613206181424b4694b21a4c6b6bceee7962f15a72dbfc8961cf75ef7b"
+    },
+    "Ⅰ_前奏曲｜C05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 231364,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0019.pdf",
+      "sha256": "6c53eb9f20502bd5e131dbd2461008cc3b6d3ba44a81d60202bb74efeca5080b"
+    },
+    "Ⅰ_前奏曲｜C05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 325142,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0020.pdf",
+      "sha256": "f49a39e7b1b42a27c4aaaf8435bfea7244b46d078a9cc40ff5ff7caac47afbdd"
+    },
+    "Ⅰ_前奏曲｜C06_唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 175706,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0021.pdf",
+      "sha256": "f5aa3b474664b8b1f81f215ebcf8b0cf3a137af1dcfad16ec5a2674710ab177f"
+    },
+    "Ⅰ_前奏曲｜C06_唢呐_固定调_带主旋律.pdf": {
+      "bytes": 289504,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0022.pdf",
+      "sha256": "9c187e37c305454f3da0943deb6e4acfaacbb3c818f167625b0575a4e86e50f0"
+    },
+    "Ⅰ_前奏曲｜C06_唢呐_首调_不带主旋律.pdf": {
+      "bytes": 167273,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0023.pdf",
+      "sha256": "2feb1019481e96e73f88bbeecc3f0f3735ef97e768725682d60fcc2ac98c1684"
+    },
+    "Ⅰ_前奏曲｜C06_唢呐_首调_带主旋律.pdf": {
+      "bytes": 259398,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0024.pdf",
+      "sha256": "7d4fe961d213aaaf7007d4a5fadca1e9b3fda51a3b069a0eb66417014bf40da1"
+    },
+    "Ⅰ_前奏曲｜C07A_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 165682,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0025.pdf",
+      "sha256": "e766e087bf2b4e84bdde25d9269038782393d34c9dc7051c29b52efd338dee06"
+    },
+    "Ⅰ_前奏曲｜C07A_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 278571,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0026.pdf",
+      "sha256": "58903b51a82d8d0b3bb790c3cea4db75fc29d5c713e73aeebb11e55d4be3bf5b"
+    },
+    "Ⅰ_前奏曲｜C07A_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 172723,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0027.pdf",
+      "sha256": "b50ba83aef2fbe4e57f359a41daeec473e0f4d80303650ef4524019e06ecd43e"
+    },
+    "Ⅰ_前奏曲｜C07A_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 266102,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0028.pdf",
+      "sha256": "f9e47d46d1459c68df6e9ce0ae20bf7209bacdef0986685d06f693b9d0579e63"
+    },
+    "Ⅰ_前奏曲｜C07T_次中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 169378,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0029.pdf",
+      "sha256": "0ef31aa28a7718737dc3b61ee7bb9d142decce8d20b2f574575f02867311a8ac"
+    },
+    "Ⅰ_前奏曲｜C07T_次中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 282960,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0030.pdf",
+      "sha256": "491dbccd6ee533cf391a28d61b4cf2b8bebeff393d5fc5c7028430a6dc9d375e"
+    },
+    "Ⅰ_前奏曲｜C07T_次中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 183380,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0031.pdf",
+      "sha256": "30c47372ad532addf46c86d52b7040db5537aabdb1ce9b5162638b912535e535"
+    },
+    "Ⅰ_前奏曲｜C07T_次中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 275643,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0032.pdf",
+      "sha256": "1419507b03d2ac7a26905b7f0b9859c5c41ff5d47005cebb953b4d060be3c9c2"
+    },
+    "Ⅰ_前奏曲｜C08_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 188746,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0033.pdf",
+      "sha256": "35b40d168c2dd629abb1ce3b0e25ad455a6c477a54320fc49de1ddd86dc01e63"
+    },
+    "Ⅰ_前奏曲｜C08_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 303701,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0034.pdf",
+      "sha256": "2812bf27a51531fe5c46d1c964ee9d298f21490e6e6253ec17c5c7ba057efcdc"
+    },
+    "Ⅰ_前奏曲｜C08_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 198570,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0035.pdf",
+      "sha256": "91f7b040d428c0d013787e374c130da743651a8785d3d32973eb7ceeec26dc6b"
+    },
+    "Ⅰ_前奏曲｜C08_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 294048,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0036.pdf",
+      "sha256": "dcbacf0c5874f09ed6ff52538c2e90d28ba95fc9d8e0159745b39032fd6efc1e"
+    },
+    "Ⅰ_前奏曲｜C09_低音喉管_固定调_不带主旋律.pdf": {
+      "bytes": 180842,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0037.pdf",
+      "sha256": "980d3b03c1407ae625ccf9fecdc1eec29d9abc0d7d83c573992be14f1fb1a221"
+    },
+    "Ⅰ_前奏曲｜C09_低音喉管_固定调_带主旋律.pdf": {
+      "bytes": 294256,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0038.pdf",
+      "sha256": "74ce6dd3cfc60536273e6013c2db7fe704bc0e45fb8392cf98a78da1d1a02fab"
+    },
+    "Ⅰ_前奏曲｜C09_低音喉管_首调_不带主旋律.pdf": {
+      "bytes": 189290,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0039.pdf",
+      "sha256": "4b552d3c4a2027c49ba2a2ccffa6affeead02894608a2564d228ff31c3932010"
+    },
+    "Ⅰ_前奏曲｜C09_低音喉管_首调_带主旋律.pdf": {
+      "bytes": 282731,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0040.pdf",
+      "sha256": "0b97963a4b52158d0e78b97554a0d0c662f0190b2b54449ec6f385157d606112"
+    },
+    "Ⅰ_前奏曲｜C10_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 237809,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0041.pdf",
+      "sha256": "c7c1922c47b1d881f6c5166f017372c0a1cc0886fc5f3e07bbb253f024d01893"
+    },
+    "Ⅰ_前奏曲｜C10_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 345469,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0042.pdf",
+      "sha256": "e702d231d81b1ef06eef749853c8a4aeb2c288a78719ca6d307bb92186c9f29f"
+    },
+    "Ⅰ_前奏曲｜C10_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 212284,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0043.pdf",
+      "sha256": "66d032b0e729cae369669bc8bfd527c6963609567ae5b2d36dc52f3d2aff23a8"
+    },
+    "Ⅰ_前奏曲｜C10_扬琴_首调_带主旋律.pdf": {
+      "bytes": 300792,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0044.pdf",
+      "sha256": "742b8d1b737ea665d877a733cde72c2120a43978b5189708010f70f62f3d4489"
+    },
+    "Ⅰ_前奏曲｜C11_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 237983,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0045.pdf",
+      "sha256": "4140cc218ab593bebc862038f6c260756b16d7d35840650fc3594f4481c04dc6"
+    },
+    "Ⅰ_前奏曲｜C11_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 347019,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0046.pdf",
+      "sha256": "b1262094d82566def26bad119a8647dfcf5c7d385e571f432fd6d74d1ae3f36e"
+    },
+    "Ⅰ_前奏曲｜C11_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 212863,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0047.pdf",
+      "sha256": "d2c470bc1604c4c4ee349f000f333b4b9ea99d9884693cda4bd8f6a549baa7f5"
+    },
+    "Ⅰ_前奏曲｜C11_柳琴_首调_带主旋律.pdf": {
+      "bytes": 301638,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0048.pdf",
+      "sha256": "605c7dfb842375bc0d2a5e25b9a804e9ff80a0de627cd17c6a0179343b724d0f"
+    },
+    "Ⅰ_前奏曲｜C12_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 241359,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0049.pdf",
+      "sha256": "7d51fe4629492a484cdb7895737f9cc9574f20d61c11d3e34b7d1b7aedd5195e"
+    },
+    "Ⅰ_前奏曲｜C12_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 351989,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0050.pdf",
+      "sha256": "3baaf2428646e6bddf775d3514eef8911e0f3920cb330dedaa28382fa445c831"
+    },
+    "Ⅰ_前奏曲｜C12_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 214639,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0051.pdf",
+      "sha256": "b68d480699aa912f6923a3a20fba6a939fde5c02d3e4f5fbad7c909391cb4ae2"
+    },
+    "Ⅰ_前奏曲｜C12_琵琶_首调_带主旋律.pdf": {
+      "bytes": 303787,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0052.pdf",
+      "sha256": "8358f508e22ea38027152487ba0a1ae8f4df78c44a471b8bbcfbf1eced0bb2a5"
+    },
+    "Ⅰ_前奏曲｜C13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 191375,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0053.pdf",
+      "sha256": "b72a4b5d00aaf0c374afa96b0f0f8ea78ad6be8f975479b1692864140809143b"
+    },
+    "Ⅰ_前奏曲｜C13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 305979,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0054.pdf",
+      "sha256": "34f3f15bac1c41e93e7e23c113a863546b82e0bd35102e1b3690cc337a20997f"
+    },
+    "Ⅰ_前奏曲｜C13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 212426,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0055.pdf",
+      "sha256": "ccf8bd071add4ad1602ac02dd902d4d9a69cc7767c40e955a2f1157d7aa91d61"
+    },
+    "Ⅰ_前奏曲｜C13_中阮_首调_带主旋律.pdf": {
+      "bytes": 307030,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0056.pdf",
+      "sha256": "feffe8dee98b760f8eeff8c9525adf34a5334efb85ce0ce2b0169c706893682d"
+    },
+    "Ⅰ_前奏曲｜C14_三弦_固定调_不带主旋律.pdf": {
+      "bytes": 161930,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0057.pdf",
+      "sha256": "3774facca98ec6b1ffbfe54437704242a3f8c3cd188c3e8b71b01d3821086bee"
+    },
+    "Ⅰ_前奏曲｜C14_三弦_固定调_带主旋律.pdf": {
+      "bytes": 292091,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0058.pdf",
+      "sha256": "ddc3aaaa9ba19ecae784f8d5373bd5b45c4f3c3009aea527f1ceec58c1f57ea5"
+    },
+    "Ⅰ_前奏曲｜C14_三弦_首调_不带主旋律.pdf": {
+      "bytes": 171210,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0059.pdf",
+      "sha256": "67f8ba5710d442b48606a1d5bf22e9c8f992fd9bf1b41a785dfdd43102308e29"
+    },
+    "Ⅰ_前奏曲｜C14_三弦_首调_带主旋律.pdf": {
+      "bytes": 280950,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0060.pdf",
+      "sha256": "bf3533898b75b26fff903e5a49c7f9294f4fc6fee32604b5c08f7d0d2d86a850"
+    },
+    "Ⅰ_前奏曲｜C15_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 188778,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0061.pdf",
+      "sha256": "06274cf5e94fc935d2db5107e7e430a89bc6829c3e0c74eb1a32a8a3371c0dcf"
+    },
+    "Ⅰ_前奏曲｜C15_大阮_固定调_带主旋律.pdf": {
+      "bytes": 300998,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0062.pdf",
+      "sha256": "d4ae4111936f0544b11a798dc4d590c2fa058ece9df853edc0a44c2ecd417528"
+    },
+    "Ⅰ_前奏曲｜C15_大阮_首调_不带主旋律.pdf": {
+      "bytes": 198394,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0063.pdf",
+      "sha256": "9fb578a102677d8a321e2dbc6e6fcfac365ef518a1c65b574b1bc4b7938569cc"
+    },
+    "Ⅰ_前奏曲｜C15_大阮_首调_带主旋律.pdf": {
+      "bytes": 290593,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0064.pdf",
+      "sha256": "32121761b049427c3938e9da336c5b444220706cf203b03507ffbe816c0547c7"
+    },
+    "Ⅰ_前奏曲｜C17_三角铁_固定调_不带主旋律.pdf": {
+      "bytes": 162002,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0065.pdf",
+      "sha256": "0b22275d6ee58fd8d44a9e5d35deb63dc3f4f26f39261dd933685bd04637aa73"
+    },
+    "Ⅰ_前奏曲｜C17_三角铁_固定调_带主旋律.pdf": {
+      "bytes": 283571,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0066.pdf",
+      "sha256": "b7d1bdd5a205f72e519969cda0cf5dbf9858f57e7a42d070d58f3b3788495a5d"
+    },
+    "Ⅰ_前奏曲｜C17_三角铁_首调_不带主旋律.pdf": {
+      "bytes": 161778,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0067.pdf",
+      "sha256": "9d31cdbd62231b1fd9cf060436a5282921900c2ba364fa3dfbecd34cc7bd9d36"
+    },
+    "Ⅰ_前奏曲｜C17_三角铁_首调_带主旋律.pdf": {
+      "bytes": 262030,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0068.pdf",
+      "sha256": "510ba97bcce9d2e4b020fb80ac642c9eb3e7ee5dbf74b703084521f492f467e0"
+    },
+    "Ⅰ_前奏曲｜C18_大钹_固定调_不带主旋律.pdf": {
+      "bytes": 137678,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0069.pdf",
+      "sha256": "d8cd81313553d0583434efd58246e54a9ed322b78fa46653d00c345a6338a94c"
+    },
+    "Ⅰ_前奏曲｜C18_大钹_固定调_带主旋律.pdf": {
+      "bytes": 269829,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0070.pdf",
+      "sha256": "d2cde06de4f757c29d6b35b0ab311518f2d2ce8321afaa5d6f11493c821cc03f"
+    },
+    "Ⅰ_前奏曲｜C18_大钹_首调_不带主旋律.pdf": {
+      "bytes": 137454,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0071.pdf",
+      "sha256": "4dc67343418ec9a81581d304d62027e177af726049675fdff111e781a6a18875"
+    },
+    "Ⅰ_前奏曲｜C18_大钹_首调_带主旋律.pdf": {
+      "bytes": 249184,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0072.pdf",
+      "sha256": "9a7f7c2bbf72bd27340c2747af971f6b3bd9e16da2dcf295d260b0cc25b44fa6"
+    },
+    "Ⅰ_前奏曲｜C21_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 171909,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0073.pdf",
+      "sha256": "a1711f3acc027914c840312bde62bdd3272b8c0336ffb2bd09bea9c64c44d4c1"
+    },
+    "Ⅰ_前奏曲｜C21_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 288342,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0074.pdf",
+      "sha256": "cb0f44bb74dd684bcc198c99b959ee9fd4e220d8fb5fc97941b98b30fa2d5191"
+    },
+    "Ⅰ_前奏曲｜C21_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 176645,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0075.pdf",
+      "sha256": "f47569c4fc8dceb5de77f64e99751a3d0b80102b6af73c6d134205841efcbe75"
+    },
+    "Ⅰ_前奏曲｜C21_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 272854,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0076.pdf",
+      "sha256": "070d44090135636d67f1e742f8010fe8bef9c355d56db1f4b51b562c19c401aa"
+    },
+    "Ⅰ_前奏曲｜C22_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 223151,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0077.pdf",
+      "sha256": "9cd4b241974972896557f359e07c1185119791d752a57b1033a48f19b8034fec"
+    },
+    "Ⅰ_前奏曲｜C22_高胡_固定调_带主旋律.pdf": {
+      "bytes": 331702,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0078.pdf",
+      "sha256": "41cd2880c78691494216582aa7bc476b0d01c22efce866ada207303b5c466999"
+    },
+    "Ⅰ_前奏曲｜C22_高胡_首调_不带主旋律.pdf": {
+      "bytes": 203471,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0079.pdf",
+      "sha256": "064e9b4f8136a8475c6f11100d815bb9ed12d6985d68583dc98ab635104954f5"
+    },
+    "Ⅰ_前奏曲｜C22_高胡_首调_带主旋律.pdf": {
+      "bytes": 290465,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0080.pdf",
+      "sha256": "4efc72f42b1a11b032533b73c9b6e297223e8cb3577ed6d201d227e67f9bc571"
+    },
+    "Ⅰ_前奏曲｜C23_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 196511,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0081.pdf",
+      "sha256": "cb291a4059a12bc8f8d7b2499e6523940b901160fec552379f10efad8ecef96a"
+    },
+    "Ⅰ_前奏曲｜C23_二胡_固定调_带主旋律.pdf": {
+      "bytes": 306448,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0082.pdf",
+      "sha256": "2a62b11a544c8299236658e700a410b42eac8beec9bf04961eb01e9354227bf3"
+    },
+    "Ⅰ_前奏曲｜C23_二胡_首调_不带主旋律.pdf": {
+      "bytes": 187407,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0083.pdf",
+      "sha256": "0406eb1cb365d47e63d5123d6e2ddc2ea63e7541d5debfbe730f0674963b01eb"
+    },
+    "Ⅰ_前奏曲｜C23_二胡_首调_带主旋律.pdf": {
+      "bytes": 276219,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0084.pdf",
+      "sha256": "f7991791fa72025582c5aebf3a91021a1dd94e14cef1cda936e47dd1c698ebdd"
+    },
+    "Ⅰ_前奏曲｜C24_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 197263,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0085.pdf",
+      "sha256": "035aa6c4aebfb6b0e16e9bd97fed6f91065531a928ec576cd3546213b31cffd4"
+    },
+    "Ⅰ_前奏曲｜C24_中胡_固定调_带主旋律.pdf": {
+      "bytes": 310613,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0086.pdf",
+      "sha256": "0047cf2a63264710e119c4ec9e0c8e19faf2570f23e15515c40519da3e48e7a7"
+    },
+    "Ⅰ_前奏曲｜C24_中胡_首调_不带主旋律.pdf": {
+      "bytes": 212815,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0087.pdf",
+      "sha256": "65274f106c5fb3791e404957f6a6c9bbb0aec233c497e3b16acb3f772bc19f69"
+    },
+    "Ⅰ_前奏曲｜C24_中胡_首调_带主旋律.pdf": {
+      "bytes": 303883,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0088.pdf",
+      "sha256": "90858f70669b429d6529b8e5a9cf99583c10e25c1ff13417d31377ef26b70e51"
+    },
+    "Ⅰ_前奏曲｜C25_大马头琴_固定调_不带主旋律.pdf": {
+      "bytes": 201263,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0089.pdf",
+      "sha256": "2b7155f4e540eaa3237809c9d3d09ffa2a17732cdc56a67f5a30fa826a88a187"
+    },
+    "Ⅰ_前奏曲｜C25_大马头琴_固定调_带主旋律.pdf": {
+      "bytes": 312566,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0090.pdf",
+      "sha256": "f7626f2e6a688b63a26f55160ed25091d9c1cd102a995f9d98d9848c3e5b53e6"
+    },
+    "Ⅰ_前奏曲｜C25_大马头琴_首调_不带主旋律.pdf": {
+      "bytes": 215327,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0091.pdf",
+      "sha256": "8b364a16434cf02d4d3cc16408a8f17cd4eedeb0267c2fd21e3b03e6b4f4056f"
+    },
+    "Ⅰ_前奏曲｜C25_大马头琴_首调_带主旋律.pdf": {
+      "bytes": 305649,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0092.pdf",
+      "sha256": "9f2de7d019a64f525645cfd6a1feea56ea76bda7156076b6dd75ba812142f45b"
+    },
+    "Ⅰ_前奏曲｜C26_低音马头琴_固定调_不带主旋律.pdf": {
+      "bytes": 184474,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0093.pdf",
+      "sha256": "b724fe6f58369cdb7f5360565c937f4ea35ac6a0e04ea4fc89305f298b8f6a86"
+    },
+    "Ⅰ_前奏曲｜C26_低音马头琴_固定调_带主旋律.pdf": {
+      "bytes": 297238,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0094.pdf",
+      "sha256": "56cc39866a79bc06c4b7c401b3d63298f6986962b73669b79cb0ad7d2e0f6efd"
+    },
+    "Ⅰ_前奏曲｜C26_低音马头琴_首调_不带主旋律.pdf": {
+      "bytes": 194378,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0095.pdf",
+      "sha256": "c05a0eb65c81c5de5f1765576c317c16d8f56fa4eb50186b878fce0dc64449c2"
+    },
+    "Ⅰ_前奏曲｜C26_低音马头琴_首调_带主旋律.pdf": {
+      "bytes": 287073,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0096.pdf",
+      "sha256": "3ec347b1f22e8953e31323cc3fa233a79c26807fc7294ade241a791098fd4119"
+    },
+    "Ⅱ_第三幕间奏曲｜C02_长膜笛（降E）_固定调_不带主旋律.pdf": {
+      "bytes": 172816,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0097.pdf",
+      "sha256": "30145d36666efd8c988f2ddf5c5a845dca4c3a4cf2368bf961f44662f7a46605"
+    },
+    "Ⅱ_第三幕间奏曲｜C02_长膜笛（降E）_固定调_带主旋律.pdf": {
+      "bytes": 220510,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0098.pdf",
+      "sha256": "c8ac6cf721d176f435261a30d2593624b7c5e8a063a668996279df8a7f46536c"
+    },
+    "Ⅱ_第三幕间奏曲｜C02_长膜笛（降E）_首调_不带主旋律.pdf": {
+      "bytes": 169003,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0099.pdf",
+      "sha256": "b5e0996ae031c706402f58750fe79d65469a6dfe69f3412e413a758cbc7775ab"
+    },
+    "Ⅱ_第三幕间奏曲｜C02_长膜笛（降E）_首调_带主旋律.pdf": {
+      "bytes": 209032,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0100.pdf",
+      "sha256": "5c6022d939c2f1480f12ad09335a7f9e29684573735b255912ae9454bfd16551"
+    },
+    "Ⅱ_第三幕间奏曲｜C03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 156649,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0101.pdf",
+      "sha256": "058bbede1c3fdc4ee7848151aca076f111e2e0ed2c9f2800bccad896709d1981"
+    },
+    "Ⅱ_第三幕间奏曲｜C03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 212087,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0102.pdf",
+      "sha256": "45d779e1036aa87e7d4cfdb7b95138025e571a572b05627654bc8e7174ff09e1"
+    },
+    "Ⅱ_第三幕间奏曲｜C03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 155956,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0103.pdf",
+      "sha256": "6d8c42d7e892f59ebc00b87aa2ae847d424085b2ea99e21e83dbb7b27b1ae081"
+    },
+    "Ⅱ_第三幕间奏曲｜C03_新笛_首调_带主旋律.pdf": {
+      "bytes": 202638,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0104.pdf",
+      "sha256": "8fe22735b6bc18e03c62a2ddb1e6cf7f78684b3207f6cb8b124cac511cb3b9a0"
+    },
+    "Ⅱ_第三幕间奏曲｜C04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 161071,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0105.pdf",
+      "sha256": "824ad2023c25f192e726f9ce7e9d19c76e5497e601207ceba18ab093b4866571"
+    },
+    "Ⅱ_第三幕间奏曲｜C04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 217497,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0106.pdf",
+      "sha256": "e402df2bfd0da9c918789c4d0b3ac7e9bb1e7446810c6ee4726f57cd8ab2ee5b"
+    },
+    "Ⅱ_第三幕间奏曲｜C04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 158681,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0107.pdf",
+      "sha256": "fa2a74b22f5a7d05c05096f24f87233705f5d819fbf219eeaecdf6a364d0031e"
+    },
+    "Ⅱ_第三幕间奏曲｜C04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 206387,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0108.pdf",
+      "sha256": "9c51cb800d2c4a396488f61a935ac7b40ad642496556bd1c5034e4f055e58814"
+    },
+    "Ⅱ_第三幕间奏曲｜C05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 165021,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0109.pdf",
+      "sha256": "2b25b8ff17a9eb775461fdb6eda20d5077175d80aeb4c162d833989ae1644a66"
+    },
+    "Ⅱ_第三幕间奏曲｜C05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 213984,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0110.pdf",
+      "sha256": "102825eb47383ab1be58fc1814a551434422809897a55b33015ec4afe2f2a2f4"
+    },
+    "Ⅱ_第三幕间奏曲｜C05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 165237,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0111.pdf",
+      "sha256": "e6af59f58b5909aba75411ec5024f2cd739fed74d75a2c6d18fcc4a63f1f1036"
+    },
+    "Ⅱ_第三幕间奏曲｜C05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 209563,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0112.pdf",
+      "sha256": "19328d0d13b3515c6b3fd74d6391e59f3857415b868b25e2ad127eed7ba595d1"
+    },
+    "Ⅱ_第三幕间奏曲｜C09_低音喉管_固定调_不带主旋律.pdf": {
+      "bytes": 159411,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0113.pdf",
+      "sha256": "933e07fd8fc1420edc7a3fa256be20e1a77b2f9cdf9d374303848109605d65cb"
+    },
+    "Ⅱ_第三幕间奏曲｜C09_低音喉管_固定调_带主旋律.pdf": {
+      "bytes": 214219,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0114.pdf",
+      "sha256": "5daedf7bc1e4102df5be2642b36fcf6aba1fe546f8eae3942556f9be2e8ecdcf"
+    },
+    "Ⅱ_第三幕间奏曲｜C09_低音喉管_首调_不带主旋律.pdf": {
+      "bytes": 161727,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0115.pdf",
+      "sha256": "3cfc2628d5439029c5846bd356eaafc5873258d453b173d9eb634bbad1b066d9"
+    },
+    "Ⅱ_第三幕间奏曲｜C09_低音喉管_首调_带主旋律.pdf": {
+      "bytes": 208839,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0116.pdf",
+      "sha256": "30d2012545c13f1b75e322b22730193949646dabf1c5885a0b753dbb68bf3626"
+    },
+    "Ⅱ_第三幕间奏曲｜C10_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 145749,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0117.pdf",
+      "sha256": "0c1cc175509c3a93412856f474f0b5a8a56655c2f3f65edac536c9859a2181bb"
+    },
+    "Ⅱ_第三幕间奏曲｜C10_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 218795,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0118.pdf",
+      "sha256": "47f92ba1a38200791ec5724210a2157929db163d619f3c752765fe65eca96ce5"
+    },
+    "Ⅱ_第三幕间奏曲｜C10_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 145135,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0119.pdf",
+      "sha256": "af3ab8b81b46571e8d752c571d7ea3d28efc632ff85d11f55d08eb6a13858e46"
+    },
+    "Ⅱ_第三幕间奏曲｜C10_扬琴_首调_带主旋律.pdf": {
+      "bytes": 210133,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0120.pdf",
+      "sha256": "1c12e2fecac671ed8ac97f2c65a4539c2259cde1cac137a6d4c0a87b97824dfe"
+    },
+    "Ⅱ_第三幕间奏曲｜C12_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 138729,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0121.pdf",
+      "sha256": "b597735c1b0b5c62a8d9e4e93efb01215959ee172d56e1f28ec149fab409f687"
+    },
+    "Ⅱ_第三幕间奏曲｜C12_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 213564,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0122.pdf",
+      "sha256": "39099e3fb833c7f396dbc300516404615da5e073f96bd9071230323e0259543c"
+    },
+    "Ⅱ_第三幕间奏曲｜C12_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 137524,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0123.pdf",
+      "sha256": "d46cf3b0baa698a20f7877ba8db0c7b3ef72599272a9cc2f149102e2135d01bf"
+    },
+    "Ⅱ_第三幕间奏曲｜C12_琵琶_首调_带主旋律.pdf": {
+      "bytes": 203027,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0124.pdf",
+      "sha256": "4bc677308693bfa1d15a9b81326a6a4b09fd2463ddf641b01f56605d06ddafbd"
+    },
+    "Ⅱ_第三幕间奏曲｜C13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 146314,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0125.pdf",
+      "sha256": "a8cf940887993c08720edf5673cbc865b7854886ad364f0347e008fe048b948a"
+    },
+    "Ⅱ_第三幕间奏曲｜C13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 220440,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0126.pdf",
+      "sha256": "12915983ae37b3c265713cd75e32e125b0c2848fe6ac49680dd2493552fab57d"
+    },
+    "Ⅱ_第三幕间奏曲｜C13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 145605,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0127.pdf",
+      "sha256": "dba0bb715d51e590935d78116cd6dd343bc4d9e862e3cd5eacf0d3a0d14c7f73"
+    },
+    "Ⅱ_第三幕间奏曲｜C13_中阮_首调_带主旋律.pdf": {
+      "bytes": 211522,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0128.pdf",
+      "sha256": "049ba1d8a93001727434f6a853d15ad35cdcd6c53983264304e66f9cf4ac718a"
+    },
+    "Ⅱ_第三幕间奏曲｜C15_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 155786,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0129.pdf",
+      "sha256": "22e68fa8610791b3106cdda29cdce2c31ff2e80bdfae37415b04fba033ad41dd"
+    },
+    "Ⅱ_第三幕间奏曲｜C15_大阮_固定调_带主旋律.pdf": {
+      "bytes": 229836,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0130.pdf",
+      "sha256": "b53c1ff0816e07acc1a6b84c201eef3c231319d37ede0ff2b4a2f722d9f06563"
+    },
+    "Ⅱ_第三幕间奏曲｜C15_大阮_首调_不带主旋律.pdf": {
+      "bytes": 155221,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0131.pdf",
+      "sha256": "6766b392cc83fcb77b4e5ab956dd91cc59c322c0637b5731e707f92cb047ca5b"
+    },
+    "Ⅱ_第三幕间奏曲｜C15_大阮_首调_带主旋律.pdf": {
+      "bytes": 220020,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0132.pdf",
+      "sha256": "6607c25913a457dd23bc7208069b35e347d4f525b05796fb9caed139ca1944b3"
+    },
+    "Ⅱ_第三幕间奏曲｜C16_筝_固定调_不带主旋律.pdf": {
+      "bytes": 165358,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0133.pdf",
+      "sha256": "4a834084627df9d0cf9c8749f7774052de95e70a46777556bf55a7c74babb6fe"
+    },
+    "Ⅱ_第三幕间奏曲｜C16_筝_固定调_带主旋律.pdf": {
+      "bytes": 236112,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0134.pdf",
+      "sha256": "40f1e088fce5c5716879b482f50b0244b39832e162f362f884b3b9cf9f15bb88"
+    },
+    "Ⅱ_第三幕间奏曲｜C16_筝_首调_不带主旋律.pdf": {
+      "bytes": 163284,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0135.pdf",
+      "sha256": "eaae418d52b979b0319358eee1029611e736e1fa4c10813adb801a48b16f0d64"
+    },
+    "Ⅱ_第三幕间奏曲｜C16_筝_首调_带主旋律.pdf": {
+      "bytes": 223034,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0136.pdf",
+      "sha256": "53a29bdc0e778b386b1a26bacc652fb7917427934bed1515551bdb33331049ea"
+    },
+    "Ⅱ_第三幕间奏曲｜C21_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 114836,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0137.pdf",
+      "sha256": "73e9428c7056df51043bad04d339ee43a14080dce681d514a56839e2cf83eabb"
+    },
+    "Ⅱ_第三幕间奏曲｜C21_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 208131,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0138.pdf",
+      "sha256": "011eebd45657d54bdae7802e239f9f7fc0c81602f377e4fd0c00c48ffed012fd"
+    },
+    "Ⅱ_第三幕间奏曲｜C21_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 114804,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0139.pdf",
+      "sha256": "f5e181a42a53537e11566b360e6a4b59cca1126973a7b5ecf99e851051307a2c"
+    },
+    "Ⅱ_第三幕间奏曲｜C21_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 200466,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0140.pdf",
+      "sha256": "3eb81f2d12de9cb47c4425a6b1852121cd92bb78e55d8c857c7e1d1c4828635b"
+    },
+    "Ⅱ_第三幕间奏曲｜C22_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 147191,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0141.pdf",
+      "sha256": "8ae6b360f761d9ed22caf0364cff9940046e37e132939b0cb02accf32ae17963"
+    },
+    "Ⅱ_第三幕间奏曲｜C22_高胡_固定调_带主旋律.pdf": {
+      "bytes": 218819,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0142.pdf",
+      "sha256": "a3cf837ba0396e4d055b28a9f07d6de4dbfc18ea659824c4ca3df4f089db4360"
+    },
+    "Ⅱ_第三幕间奏曲｜C22_高胡_首调_不带主旋律.pdf": {
+      "bytes": 145633,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0143.pdf",
+      "sha256": "3c87ad3cd1f88240cffd7d5e5467263db09d0980c429c15de7111e25d08d78fd"
+    },
+    "Ⅱ_第三幕间奏曲｜C22_高胡_首调_带主旋律.pdf": {
+      "bytes": 209646,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0144.pdf",
+      "sha256": "e208225ee8828b0388cf1b52293760d08c0a1569ae90caeb4c57d107ec19c78a"
+    },
+    "Ⅱ_第三幕间奏曲｜C23_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 143798,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0145.pdf",
+      "sha256": "19701ce012006214299b831900d9ded31240c4d7c3f2d0b12fceb6b6fe740a28"
+    },
+    "Ⅱ_第三幕间奏曲｜C23_二胡_固定调_带主旋律.pdf": {
+      "bytes": 215864,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0146.pdf",
+      "sha256": "e6799e098fd4608ff3b388349a885d2d77dce2c22911d81143e0eec8bc4f9854"
+    },
+    "Ⅱ_第三幕间奏曲｜C23_二胡_首调_不带主旋律.pdf": {
+      "bytes": 144241,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0147.pdf",
+      "sha256": "4bba8ece04a7a7be710a57cd9b1eb58b618e3767cffd5d96b7ae38738bc37de5"
+    },
+    "Ⅱ_第三幕间奏曲｜C23_二胡_首调_带主旋律.pdf": {
+      "bytes": 208419,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0148.pdf",
+      "sha256": "91616a6755198f1434c556e5eabc4b7b2b5a8b4740b7a1b5f36bc5a7a30bce46"
+    },
+    "Ⅱ_第三幕间奏曲｜C24_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 153402,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0149.pdf",
+      "sha256": "4605ec2ebef258f9c6e3291beaa9fd8e3e335d6ed3b5591e4019226ff3dbb4d8"
+    },
+    "Ⅱ_第三幕间奏曲｜C24_中胡_固定调_带主旋律.pdf": {
+      "bytes": 224321,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0150.pdf",
+      "sha256": "19a70977c8024626907310da5e95145a80a5a1d8dee0c4deea92801760d76534"
+    },
+    "Ⅱ_第三幕间奏曲｜C24_中胡_首调_不带主旋律.pdf": {
+      "bytes": 154085,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0151.pdf",
+      "sha256": "b26cbff6740ac3c437c4772e27e0fa0adf02bba6cc372a53f9ba66352122a89e"
+    },
+    "Ⅱ_第三幕间奏曲｜C24_中胡_首调_带主旋律.pdf": {
+      "bytes": 216153,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0152.pdf",
+      "sha256": "8d8e6b16d034db7e5d44c11ff93e0f6459c8b7c375e52a0b257cd45c85275a59"
+    },
+    "Ⅱ_第三幕间奏曲｜C25_大马头琴_固定调_不带主旋律.pdf": {
+      "bytes": 158490,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0153.pdf",
+      "sha256": "369be6a2c399885a77858147a679419539d9cb7da8f2ab15fc9d94228485bcac"
+    },
+    "Ⅱ_第三幕间奏曲｜C25_大马头琴_固定调_带主旋律.pdf": {
+      "bytes": 229042,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0154.pdf",
+      "sha256": "92f443504bb63cb2fc3d0b4e9e5a2748a5fdd20cb20759fd97158bb2a68bd97e"
+    },
+    "Ⅱ_第三幕间奏曲｜C25_大马头琴_首调_不带主旋律.pdf": {
+      "bytes": 159141,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0155.pdf",
+      "sha256": "130240c3cf63836bbfd12eac022b8229a7f72374372ffadc0a349c6ec064c4b9"
+    },
+    "Ⅱ_第三幕间奏曲｜C25_大马头琴_首调_带主旋律.pdf": {
+      "bytes": 222268,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0156.pdf",
+      "sha256": "64cd3013672da3bd3240713e8cadb1a0b6fc629b7565261a3ed4a7b25576a637"
+    },
+    "Ⅱ_第三幕间奏曲｜C26_低音马头琴_固定调_不带主旋律.pdf": {
+      "bytes": 143605,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0157.pdf",
+      "sha256": "d7f374f2175e7f76ad10e42ee57590c202c0521fcb1fe36c5ea839752f11731f"
+    },
+    "Ⅱ_第三幕间奏曲｜C26_低音马头琴_固定调_带主旋律.pdf": {
+      "bytes": 215373,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0158.pdf",
+      "sha256": "e002ae9cd27b1a56a9ca4d5995f735536d5fb2e2690fae8fd8a0c7ebe9143fe7"
+    },
+    "Ⅱ_第三幕间奏曲｜C26_低音马头琴_首调_不带主旋律.pdf": {
+      "bytes": 143600,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0159.pdf",
+      "sha256": "e3354cca074f6a5edab0bbcef3e8590c17c5949c2606553ff265317fafcefeee"
+    },
+    "Ⅱ_第三幕间奏曲｜C26_低音马头琴_首调_带主旋律.pdf": {
+      "bytes": 205972,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0160.pdf",
+      "sha256": "bc599ba2d2144cba96c106975f28183c799bca2f1e990e39d79572da9c44f224"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C01_短膜笛_固定调_不带主旋律.pdf": {
+      "bytes": 181785,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0161.pdf",
+      "sha256": "7948416e5df91f30e2f38fbc69821d5dcd1caa5d72a57895123f1bfada3c14cb"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C01_短膜笛_固定调_带主旋律.pdf": {
+      "bytes": 306980,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0162.pdf",
+      "sha256": "8ab38726d5e8d391130466e42e1afae3c479d282987a540f87358406acab951a"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C01_短膜笛_首调_不带主旋律.pdf": {
+      "bytes": 177844,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0163.pdf",
+      "sha256": "99de1aebbde24107c07909605b5e7aa53931231b3596036c0e365112e39756c3"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C01_短膜笛_首调_带主旋律.pdf": {
+      "bytes": 288266,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0164.pdf",
+      "sha256": "3bece5a321a6280e631457a59a26d51584942e999b40fa0f9d8a7af0800df0ca"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C02_长膜笛_固定调_不带主旋律.pdf": {
+      "bytes": 169368,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0165.pdf",
+      "sha256": "5488290083a688380955387f355fa52111bff57a59712ebd8981d2a8a6a3692d"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C02_长膜笛_固定调_带主旋律.pdf": {
+      "bytes": 291193,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0166.pdf",
+      "sha256": "aab41e66ae1d9409387e58eaba1f8b6424f3819c0ebf316a50cab2a53f103e12"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C02_长膜笛_首调_不带主旋律.pdf": {
+      "bytes": 167170,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0167.pdf",
+      "sha256": "06bf8f7754657a4ba24751947f69d16ac65584857a4d1aa380dc7ccaa4a2039c"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C02_长膜笛_首调_带主旋律.pdf": {
+      "bytes": 278212,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0168.pdf",
+      "sha256": "0815c11d12c31a7b2d9937d52db9cb452869fb2aae9ba7ee0dd15335d2daf56c"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 181545,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0169.pdf",
+      "sha256": "8a4fac636e0e60fd6e3528805a8caf3ffa47e44038d34240c13454e0889a1e60"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 296553,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0170.pdf",
+      "sha256": "5f977df32f1ae4211ab64f8a810cc14b1f88de03056004e99a79846303c0c1e6"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 176849,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0171.pdf",
+      "sha256": "5fa3eb8f2f3039e0b9301deeeccb20e4834a9b8f92e3b94351b430e88a43fe4e"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C03_新笛_首调_带主旋律.pdf": {
+      "bytes": 280804,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0172.pdf",
+      "sha256": "cf42d3f7a94a8a25886009ad5bc240aa18f4758e44e412990507643da4fac386"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 164202,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0173.pdf",
+      "sha256": "d4595e837f27d77e8505b6143a72e00e7311e6c9fdc5f0580b477241aff72bd6"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 297481,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0174.pdf",
+      "sha256": "d17f5db8a7d251ceebc9ac33d5e5cbea5e10ccbd79cbaf93ef78d23c166f20d3"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 161733,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0175.pdf",
+      "sha256": "281c6eb45f1f47c90d2f42a4b14b6af590c6579e1da2dd9a798c78a309101a65"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 284676,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0176.pdf",
+      "sha256": "85614fd5abbc15a0cd01a7832a5249c5d64a9817e37fb4a6d72fc4d0ce400deb"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 163257,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0177.pdf",
+      "sha256": "98364305949a440d4517f3c9360271a2cdfff77610bbb020545376fcb0a666c5"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 304089,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0178.pdf",
+      "sha256": "bc54fc8a4a5a690848c73e2c6aa36f30c57f7febc405cdc1c42f4be3549a5b41"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 172328,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0179.pdf",
+      "sha256": "e57cee6926d9e1c28197deaef54800bce5424337a1735c84fd19ecbea9281794"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 301827,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0180.pdf",
+      "sha256": "ec5d2c8873a5a4715762b724333a92d131fc1ed40b4936aec0d80293471ea5a6"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C06_唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 143657,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0181.pdf",
+      "sha256": "36a39d62ac47c44cf913262ed8f4fd812206840081fe6e804bf842a6a4769a93"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C06_唢呐_固定调_带主旋律.pdf": {
+      "bytes": 286121,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0182.pdf",
+      "sha256": "91abc3cfff4bdb4fe831e9d807e8ccd4837a973b68d84e428ad2a8b1e7f3ddfb"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C06_唢呐_首调_不带主旋律.pdf": {
+      "bytes": 141940,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0183.pdf",
+      "sha256": "2af00be09b64461eab9bbb53f486df6ec2f76f3a384696a6c107bacd6aa89ee8"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C06_唢呐_首调_带主旋律.pdf": {
+      "bytes": 272399,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0184.pdf",
+      "sha256": "fa0be9716809abd2c3484631a1743324c914603a2dc3bc4a06c0a09bdc5b6eb2"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C07A_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 143634,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0185.pdf",
+      "sha256": "a73ed2c0aced24f6911d640fba73c587519dedaf584f4c7956aefe4b2fc8e607"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C07A_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 286424,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0186.pdf",
+      "sha256": "8dcbc485e4b292e613fef12f9d414a04aaaf50a9e03361cecc9b917d9087a509"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C07A_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 143469,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0187.pdf",
+      "sha256": "e28144825eb7387422656a0061b8f3761564a17261276c359ca7692caf5be965"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C07A_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 275299,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0188.pdf",
+      "sha256": "c3de952329a43e032cf2ad27a1fdd48c4790e284b6ba4dca1326ba258fbf1975"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C07T_次中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 146360,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0189.pdf",
+      "sha256": "0d57c832d41dd7d0988d03339ab59930b9e9d407c034db3693f5b7def2a65f59"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C07T_次中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 288589,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0190.pdf",
+      "sha256": "f4a20492f62692138a968edeb011db7b16cf09a80eda240fdbdd162ec8ebfea4"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C07T_次中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 147683,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0191.pdf",
+      "sha256": "829503257769862187af7461288806c9187d538e7d903bb7950c38ae4a186ec7"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C07T_次中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 278632,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0192.pdf",
+      "sha256": "6c316a77a2d752abe67a5143d6238cc6f2387fa1fd6c2cb189429a2434d122c2"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C08_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 156026,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0193.pdf",
+      "sha256": "5fe9ab1d0516ee854519184e5b83da57c0db4dbf6a2fdf205fde0833f010e5ce"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C08_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 293069,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0194.pdf",
+      "sha256": "cdf0f64b7b581cbd845b13026514e535ce37a019f8eda4a31211e657a5ae6a0b"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C08_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 156341,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0195.pdf",
+      "sha256": "6d6ecebf44fc763dc74ef503b35eb63454852c5d4ef7351e584087884096de0e"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C08_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 282521,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0196.pdf",
+      "sha256": "7f10fa5e0a40eb55f04e3bff761b57270e95249fa3882bfb30d76bd33ccb9dc4"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C09_低音喉管_固定调_不带主旋律.pdf": {
+      "bytes": 158830,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0197.pdf",
+      "sha256": "364bbd433d8093f851eae30a14edf0733a765c1cf2a63198963280da634d6d4a"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C09_低音喉管_固定调_带主旋律.pdf": {
+      "bytes": 294440,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0198.pdf",
+      "sha256": "c033ff00281cb2c15a747514295a38520db0e2b3e8c43b147a07a911407be545"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C09_低音喉管_首调_不带主旋律.pdf": {
+      "bytes": 162058,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0199.pdf",
+      "sha256": "358b02c5696c435b2c7e7a30825212ea44639c0a537d8d488685a97313f9837e"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C09_低音喉管_首调_带主旋律.pdf": {
+      "bytes": 286243,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0200.pdf",
+      "sha256": "7f107233c93bbeda91a877f33d4376ff052145df583cc56d73258d5d24431d1f"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C10_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 212006,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0201.pdf",
+      "sha256": "545b2080be37abce743168518211a660edee89b6280e8e5a355da3b02b45f024"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C10_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 326298,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0202.pdf",
+      "sha256": "c80363ba5467f36b2d92f8a17ddf6288868041ebb99c7aaf1111d63b7626bd0a"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C10_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 211537,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0203.pdf",
+      "sha256": "2ecf0210d36274502adad2e875481c9534c81be7c47f1dfc796d084fe60ef10e"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C10_扬琴_首调_带主旋律.pdf": {
+      "bytes": 314309,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0204.pdf",
+      "sha256": "25f810816119e01133552f0a8582c8a80efce01f69f8d5b59fe42d95917f34fa"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C11_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 201098,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0205.pdf",
+      "sha256": "161a00b1e4f30b044a580de5ac353f2238e07faa53de970f656d21e558dff8b2"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C11_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 308998,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0206.pdf",
+      "sha256": "5322eb462207457d923564ae412fc9aa567d59c111cc2c8d9a6fb6054b971187"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C11_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 195253,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0207.pdf",
+      "sha256": "30c181ea905b447f3e29585dfa44ad0eb5f115c9ffacbde50c5b11a0e1fa2b92"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C11_柳琴_首调_带主旋律.pdf": {
+      "bytes": 291325,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0208.pdf",
+      "sha256": "2ea760443a7ceb8c9911d006eb8e7394959ae2b50da8bc1eb55e59cf3a77e487"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C12_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 170745,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0209.pdf",
+      "sha256": "6343b92f33233aa2c7d3fadf9b2d1e8948f43f67fba6de8dc5ca756ee9257e6a"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C12_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 304998,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0210.pdf",
+      "sha256": "8d5243e3cb371687a388226eda36336e860643b88c56d76dc5c5c80df447726c"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C12_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 163603,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0211.pdf",
+      "sha256": "15f956a135f2f11d04a23aac61ec707edfbceadeb94335a2bf2e5ed330b818ae"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C12_琵琶_首调_带主旋律.pdf": {
+      "bytes": 286881,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0212.pdf",
+      "sha256": "729ae9789d4a5aad157511de413f8b515c82e5d822f93fdc92b20eb6673929b9"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 181242,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0213.pdf",
+      "sha256": "81fc193c3ab5478d201d8cb4e1905515b142cb70ba7914ba9f455605a4bdc64f"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 315975,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0214.pdf",
+      "sha256": "5d6dd0aa1ab2f76729c1a0328fe731629a0ef851b44232d288ce4091b318aac8"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 200581,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0215.pdf",
+      "sha256": "31361df5fb6d8fbb16502ef1e7e7de3b0dc18973d6e77dea9680cffd7e1f3ea6"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C13_中阮_首调_带主旋律.pdf": {
+      "bytes": 324062,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0216.pdf",
+      "sha256": "23cfa41946708a55533412eaf0fe2ede0d5568fc79cc90d4425b54b0488a31d1"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C14_三弦_固定调_不带主旋律.pdf": {
+      "bytes": 171689,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0217.pdf",
+      "sha256": "ab504251def4e1a4e728efaf88e2003c3bcd446b134273af861c32676aebc4f1"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C14_三弦_固定调_带主旋律.pdf": {
+      "bytes": 305883,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0218.pdf",
+      "sha256": "8861f4f8c4b18dee7b319798260a443962d19de82a2f98cc1dae8fe5fa65e542"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C14_三弦_首调_不带主旋律.pdf": {
+      "bytes": 175348,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0219.pdf",
+      "sha256": "81db8b7c7c4c9f363c928cccbe54d413e4321dfe433c8756fddf899b5012f00f"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C14_三弦_首调_带主旋律.pdf": {
+      "bytes": 298486,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0220.pdf",
+      "sha256": "e2ad5f568b146d522cb2a25b78e09bc6d415859029cbef3f9eb993debe2c7cc3"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C15_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 194271,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0221.pdf",
+      "sha256": "bd20f9352fedd7ba6f4b2c43ed8dc3b495709eaa7bd2509c9a798b21e63a366a"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C15_大阮_固定调_带主旋律.pdf": {
+      "bytes": 326990,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0222.pdf",
+      "sha256": "140e2812061216ab5197b9068eae1d421bff2046f71629c27953f4af182baaed"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C15_大阮_首调_不带主旋律.pdf": {
+      "bytes": 203482,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0223.pdf",
+      "sha256": "24afe0800bd7bc5fa7878c13069303b99a5f557fc7096db8ac8d79a60d3b9d74"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C15_大阮_首调_带主旋律.pdf": {
+      "bytes": 325529,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0224.pdf",
+      "sha256": "c4be3d84b894e88de99306c9b2a7c807b20f86e05d0058cc31647ee833a0c68e"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C18_大钹（兼铃）_固定调_不带主旋律.pdf": {
+      "bytes": 140037,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0225.pdf",
+      "sha256": "64c2b628855f739f8b4d5d6f33e3dea9b55b7378abd93ba32a0c099e1e20caf6"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C18_大钹（兼铃）_固定调_带主旋律.pdf": {
+      "bytes": 284800,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0226.pdf",
+      "sha256": "2a8c0dcc66257aae8c20f7a7f8cb9e33b9528fb9f0cbfa9093acb148af56e8bb"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C18_大钹（兼铃）_首调_不带主旋律.pdf": {
+      "bytes": 139808,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0227.pdf",
+      "sha256": "58c3359e389b2bce7b760214c7220672d8a6cbd97e609e6377ea7f480087f420"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C18_大钹（兼铃）_首调_带主旋律.pdf": {
+      "bytes": 273467,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0228.pdf",
+      "sha256": "4ca77d6e00513befb32d7e93a0d73f5a69c7acb7e4c23ff33032dae6e001ad8b"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C19_响板_固定调_不带主旋律.pdf": {
+      "bytes": 144396,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0229.pdf",
+      "sha256": "b9f3659b90ed5caa6162644877c195f1a5d8e22a8fb779b5213221b6a8123233"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C19_响板_固定调_带主旋律.pdf": {
+      "bytes": 289047,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0230.pdf",
+      "sha256": "9076c9c7916dab374bd6c585cb4089e3e04d5a607db6d9dbca1e32f67bb22749"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C19_响板_首调_不带主旋律.pdf": {
+      "bytes": 144135,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0231.pdf",
+      "sha256": "45281f8c7e2eb8fd01f4b6347912031e5b5836ee17381d9c1b9a1224d3bbf764"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C19_响板_首调_带主旋律.pdf": {
+      "bytes": 277490,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0232.pdf",
+      "sha256": "50664985db1ec194fe4f7e7f262a2c6575d4b3810494fbfcffeefff34059d150"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C20_铃鼓_固定调_不带主旋律.pdf": {
+      "bytes": 152048,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0233.pdf",
+      "sha256": "2cdc1b9cd6c882fa17190dc7b5bbf7ad23cc06e4cabdb356a56eddffdc752957"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C20_铃鼓_固定调_带主旋律.pdf": {
+      "bytes": 297275,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0234.pdf",
+      "sha256": "a8613d5111f881726e3860f640809883334d4befe78335c54f6d1c1be6298250"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C20_铃鼓_首调_不带主旋律.pdf": {
+      "bytes": 151819,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0235.pdf",
+      "sha256": "e0c4673e0423a338c6e9084105970e24d7491ebb90a4f5c53fe740194c2f86b2"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C20_铃鼓_首调_带主旋律.pdf": {
+      "bytes": 285014,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0236.pdf",
+      "sha256": "f4fde1b8a81196a3deb12006506d0cd9dd7e62eed4a9bcc7f5e9d9a369271ddb"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C21_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 141455,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0237.pdf",
+      "sha256": "f6fa03cf12a4c54ca7685bcda01e6ec84b025cf41d116d60afe0fa0d1806b846"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C21_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 286285,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0238.pdf",
+      "sha256": "04586d814922e0eba460fd6f623eae4abf099c9557ebc466eebc9609a5e34472"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C21_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 141855,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0239.pdf",
+      "sha256": "b5255184113f9cd0f256ff4bd2913cb7dee37b90dae9743ca034d41c5e7e96ef"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C21_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 275581,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0240.pdf",
+      "sha256": "0a1d19130b9a4554d2efa61a487cdfef0c7ba1e3a5abac38c022a479d27f517f"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C22_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 177252,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0241.pdf",
+      "sha256": "26ca113cf345409a8d5584d1e7e4e42aa8f67512382bdf73d05511e18bfeb502"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C22_高胡_固定调_带主旋律.pdf": {
+      "bytes": 299785,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0242.pdf",
+      "sha256": "e0c08c31b553a5630d023477fa838b8fb66479986d64a28807ec359e3eae58a8"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C22_高胡_首调_不带主旋律.pdf": {
+      "bytes": 173247,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0243.pdf",
+      "sha256": "6aa88a928c137ccddcfb3c0e1ae0b5a3289a968720e06efd5fc198bec65f3eea"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C22_高胡_首调_带主旋律.pdf": {
+      "bytes": 285236,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0244.pdf",
+      "sha256": "ddee486981018087a092df352cb41e78ae8a7c7b3f23c0b43120d595a40dd611"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C23_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 153080,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0245.pdf",
+      "sha256": "966e1847820a307d81900de24c4e4e93be7f0322a0b7a2fc8e17002ef48a6ff5"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C23_二胡_固定调_带主旋律.pdf": {
+      "bytes": 288968,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0246.pdf",
+      "sha256": "24d6d1d7c09544d29c3bb9f4f9c1285ba12393418bf365790bfc12d0f1694cfd"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C23_二胡_首调_不带主旋律.pdf": {
+      "bytes": 148928,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0247.pdf",
+      "sha256": "baa83a1a0a45cd2cc610bea23a21043001f2cce3e5cdb938d4179ba1d0aa85c9"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C23_二胡_首调_带主旋律.pdf": {
+      "bytes": 274595,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0248.pdf",
+      "sha256": "c07f5ce03f5d843dcb543c1044ddd32fdde16cb92ad1f9566b804fe3089fc280"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C24_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 155155,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0249.pdf",
+      "sha256": "e0a56c1fdf77a226533b6139ca849e0a6803317dd7f8cca95427f640913d082b"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C24_中胡_固定调_带主旋律.pdf": {
+      "bytes": 290281,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0250.pdf",
+      "sha256": "98928d54b890dd254e2c11369246722b23c52b709dfec54f337ac2b989fab8cc"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C24_中胡_首调_不带主旋律.pdf": {
+      "bytes": 156143,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0251.pdf",
+      "sha256": "22b6db9074ce09c800b2b20f0effa5e83e7e539895395fba6c7c465d25c892cc"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C24_中胡_首调_带主旋律.pdf": {
+      "bytes": 280596,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0252.pdf",
+      "sha256": "fff3a5c088ab210837d103e9f740ad85bfca4aeb37083873ab0d51ef6321e032"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C25_大马头琴_固定调_不带主旋律.pdf": {
+      "bytes": 195945,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0253.pdf",
+      "sha256": "3d850ef1096c924ad7869ef2ead74dc4eb57128f0680f2f59705e427f179881d"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C25_大马头琴_固定调_带主旋律.pdf": {
+      "bytes": 328254,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0254.pdf",
+      "sha256": "6eca3dd8b78dd6394a0469290abb7458d3947c82732573b180f74fe5f4bf4e91"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C25_大马头琴_首调_不带主旋律.pdf": {
+      "bytes": 205124,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0255.pdf",
+      "sha256": "0d0a02defde8ea095f4aa4f9fa0afbeecef2916ba2938b522bfb7bb1e120a8ad"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C25_大马头琴_首调_带主旋律.pdf": {
+      "bytes": 325509,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0256.pdf",
+      "sha256": "ec56159dc6b198287e09ea297e1f031ad3ed767cb2bf791883b41d9c0ba093f8"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C26_低音马头琴_固定调_不带主旋律.pdf": {
+      "bytes": 165043,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0257.pdf",
+      "sha256": "6acf687d016ace5defa32527262d3c7492bd066208ff0af29ec14ecedd73e0ff"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C26_低音马头琴_固定调_带主旋律.pdf": {
+      "bytes": 305390,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0258.pdf",
+      "sha256": "a734703f24b2c979a71749d4fb7e997138c740251bf9bab196844b53a8e02613"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C26_低音马头琴_首调_不带主旋律.pdf": {
+      "bytes": 165934,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0259.pdf",
+      "sha256": "1090eed38bdb5cd67f622b4ebe360d8000d737348ef2140d710cfdbba5ec25ae"
+    },
+    "Ⅲ_第四幕间奏曲_阿拉贡｜C26_低音马头琴_首调_带主旋律.pdf": {
+      "bytes": 295145,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0260.pdf",
+      "sha256": "9b3566adfc27b589f57dc42e205bbfc02b8268cdd081b285b182ba9b36f9db98"
+    },
+    "Ⅳ_吉卜赛之歌｜C01_长膜笛 I（兼短膜笛）_固定调_不带主旋律.pdf": {
+      "bytes": 221317,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0261.pdf",
+      "sha256": "6725dc2198c53164b128cba896f3acfccbb2153e3bde24af510d1e360fe5fc20"
+    },
+    "Ⅳ_吉卜赛之歌｜C01_长膜笛 I（兼短膜笛）_固定调_带主旋律.pdf": {
+      "bytes": 392990,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0262.pdf",
+      "sha256": "f8d6ff6d39511d82b97cb91390d297a8da1959862d692035a9bcc202e4e7c937"
+    },
+    "Ⅳ_吉卜赛之歌｜C01_长膜笛 I（兼短膜笛）_首调_不带主旋律.pdf": {
+      "bytes": 221392,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0263.pdf",
+      "sha256": "3717ceeee6a71b2aae444c68961bf2a5b85affaee2060ddf5aec58643892a0f5"
+    },
+    "Ⅳ_吉卜赛之歌｜C01_长膜笛 I（兼短膜笛）_首调_带主旋律.pdf": {
+      "bytes": 373129,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0264.pdf",
+      "sha256": "0bfa53d1ac99ee1be4fd433aee69cea6b9597f91a89cb856750c671ece29afde"
+    },
+    "Ⅳ_吉卜赛之歌｜C02_长膜笛 II_固定调_不带主旋律.pdf": {
+      "bytes": 208329,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0265.pdf",
+      "sha256": "4bd96b6cef9d59664ac087995c8b9d7c7b942050e21cf71fc9312d166762ab71"
+    },
+    "Ⅳ_吉卜赛之歌｜C02_长膜笛 II_固定调_带主旋律.pdf": {
+      "bytes": 377600,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0266.pdf",
+      "sha256": "a7d00975f000fae4bd2f035dda0b8ae337a038a7f5b0cfa38e00c2837164dbcc"
+    },
+    "Ⅳ_吉卜赛之歌｜C02_长膜笛 II_首调_不带主旋律.pdf": {
+      "bytes": 202436,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0267.pdf",
+      "sha256": "9ec2b464fb932dbf8a320fda765ce262909170327de5d043ac42ca19ed1e977e"
+    },
+    "Ⅳ_吉卜赛之歌｜C02_长膜笛 II_首调_带主旋律.pdf": {
+      "bytes": 352667,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0268.pdf",
+      "sha256": "a5c46e888386eabf588d83a3ae677eebbee2f6752d3a750164a958190d71ffd1"
+    },
+    "Ⅳ_吉卜赛之歌｜C03_新笛_固定调_不带主旋律.pdf": {
+      "bytes": 224548,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0269.pdf",
+      "sha256": "201e80f89a7256ca880d43450d3c95348b4edf7b2b650b85fc3965deb4b13476"
+    },
+    "Ⅳ_吉卜赛之歌｜C03_新笛_固定调_带主旋律.pdf": {
+      "bytes": 391808,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0270.pdf",
+      "sha256": "1238960e582b60b5cc2e278bb53e12ec6d76441fef5c977ba1a6192a5fccee84"
+    },
+    "Ⅳ_吉卜赛之歌｜C03_新笛_首调_不带主旋律.pdf": {
+      "bytes": 212143,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0271.pdf",
+      "sha256": "a6f48d4c708df809d8c3fc170fa4052032894bd313e8bfdff60de9bddafc12cb"
+    },
+    "Ⅳ_吉卜赛之歌｜C03_新笛_首调_带主旋律.pdf": {
+      "bytes": 364026,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0272.pdf",
+      "sha256": "725655d07d7468c8b45090089b8ac86ad2b900d6ee7cb76663df7f6528aa9798"
+    },
+    "Ⅳ_吉卜赛之歌｜C04_高音笙_固定调_不带主旋律.pdf": {
+      "bytes": 190288,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0273.pdf",
+      "sha256": "0536b084c9a6ca336724878014921f3d4a3c9a2d54b0697bd8fe584c648f736a"
+    },
+    "Ⅳ_吉卜赛之歌｜C04_高音笙_固定调_带主旋律.pdf": {
+      "bytes": 369796,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0274.pdf",
+      "sha256": "15245181db5041fa5d698bafd1821922027e706eabcb9a5bd12a8260b43a3ccc"
+    },
+    "Ⅳ_吉卜赛之歌｜C04_高音笙_首调_不带主旋律.pdf": {
+      "bytes": 204412,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0275.pdf",
+      "sha256": "b8d3a4f327f9d52fcd507547a5d787b913bfbff5c3245053ffc9ab3b3ae07aca"
+    },
+    "Ⅳ_吉卜赛之歌｜C04_高音笙_首调_带主旋律.pdf": {
+      "bytes": 364479,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0276.pdf",
+      "sha256": "8c4cbcd4b16bb0eea6aec508a641a41a754e91b3942e070155b8ad0774193cb4"
+    },
+    "Ⅳ_吉卜赛之歌｜C05_中音笙_固定调_不带主旋律.pdf": {
+      "bytes": 203202,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0277.pdf",
+      "sha256": "46ea12dbbca174fa9cf4604f156f2f4384f73684f53b18e10717dac55bd30e2c"
+    },
+    "Ⅳ_吉卜赛之歌｜C05_中音笙_固定调_带主旋律.pdf": {
+      "bytes": 385232,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0278.pdf",
+      "sha256": "137a115bf12ca9911ca9b9916f194f093d7584c65ab1dcd95a47c65f554728e0"
+    },
+    "Ⅳ_吉卜赛之歌｜C05_中音笙_首调_不带主旋律.pdf": {
+      "bytes": 219442,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0279.pdf",
+      "sha256": "04f952786d49eb8532c664e9773382fd7ebccac70c9f538f42c4944df9c73748"
+    },
+    "Ⅳ_吉卜赛之歌｜C05_中音笙_首调_带主旋律.pdf": {
+      "bytes": 385739,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0280.pdf",
+      "sha256": "9e0765d12b0ad2024d0551e0e1f1f2381e9adf2a7eabf3902f765a46c5e627aa"
+    },
+    "Ⅳ_吉卜赛之歌｜C06_唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 185101,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0281.pdf",
+      "sha256": "8acd6f3a4348aa56722e86a62be853c70a1acec251588c437f934266f2ff4225"
+    },
+    "Ⅳ_吉卜赛之歌｜C06_唢呐_固定调_带主旋律.pdf": {
+      "bytes": 367930,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0282.pdf",
+      "sha256": "7a8a6e00285aa3f1bec3b7270ff40c07085909fed0152282edb4b0b8d518afb8"
+    },
+    "Ⅳ_吉卜赛之歌｜C06_唢呐_首调_不带主旋律.pdf": {
+      "bytes": 172156,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0283.pdf",
+      "sha256": "a2d0fca003a530f3cb9de1e086467a02a5fb6ad4db9fceeaae669f2f70254c23"
+    },
+    "Ⅳ_吉卜赛之歌｜C06_唢呐_首调_带主旋律.pdf": {
+      "bytes": 336564,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0284.pdf",
+      "sha256": "8e12a83194b790e385ef8cf507e0dc8ffa8d33d8ba8370e74acfc4b9dd00d0cf"
+    },
+    "Ⅳ_吉卜赛之歌｜C07A_中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 173156,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0285.pdf",
+      "sha256": "bd1f7f1282b16c36b6b6e119a5eb7b2d33aa97818463380baaf650468de361ae"
+    },
+    "Ⅳ_吉卜赛之歌｜C07A_中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 352891,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0286.pdf",
+      "sha256": "73da617ac5481dfcbcf83dbca73110204481d2cf4bef738d8126bae7d7a7ee82"
+    },
+    "Ⅳ_吉卜赛之歌｜C07A_中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 177573,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0287.pdf",
+      "sha256": "ba285ac979ffedc94f9b492654c5e8841977bb9d7e2c617f808161a45a528301"
+    },
+    "Ⅳ_吉卜赛之歌｜C07A_中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 340635,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0288.pdf",
+      "sha256": "311477cd9256880d603047a581163778f2b7791949ca348f7e53adf335c6c705"
+    },
+    "Ⅳ_吉卜赛之歌｜C07T_次中音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 170420,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0289.pdf",
+      "sha256": "d5d5866c62bc473bbae61173ec2aa304623edb9a3f1f3349d8956e6d65bdaf10"
+    },
+    "Ⅳ_吉卜赛之歌｜C07T_次中音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 351184,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0290.pdf",
+      "sha256": "c1686a0742586b5d74b41a948b72e4e3e9f2606b80840ad84da31ee3f087a9b6"
+    },
+    "Ⅳ_吉卜赛之歌｜C07T_次中音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 177621,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0291.pdf",
+      "sha256": "ac0200cf41d36241497d23cfd5004a9f52b5ec1307749d3288cbe56dae4979e3"
+    },
+    "Ⅳ_吉卜赛之歌｜C07T_次中音唢呐_首调_带主旋律.pdf": {
+      "bytes": 340800,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0292.pdf",
+      "sha256": "73493f80b45288e5e4467da7c26c96fa7ed51d1c88b73c06335067eaae371aab"
+    },
+    "Ⅳ_吉卜赛之歌｜C08_低音唢呐_固定调_不带主旋律.pdf": {
+      "bytes": 166168,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0293.pdf",
+      "sha256": "4037acddcb06299352fb9f3df8d2ad5bb6b8345283ff31272af10ace3b9d15ef"
+    },
+    "Ⅳ_吉卜赛之歌｜C08_低音唢呐_固定调_带主旋律.pdf": {
+      "bytes": 347050,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0294.pdf",
+      "sha256": "174608184b9fef25927f877d1223ca0a578d3fedc92787e4f01eb4d9a3e69a7b"
+    },
+    "Ⅳ_吉卜赛之歌｜C08_低音唢呐_首调_不带主旋律.pdf": {
+      "bytes": 171740,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0295.pdf",
+      "sha256": "832f3d898a4dfa7c35c9d8d4a6ca0866e6d6644ca4c9cc6723e9be3d0c5075a7"
+    },
+    "Ⅳ_吉卜赛之歌｜C08_低音唢呐_首调_带主旋律.pdf": {
+      "bytes": 337002,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0296.pdf",
+      "sha256": "d6ed879e5e080cc92335f32f59188d792586932f170510862161c482f841e821"
+    },
+    "Ⅳ_吉卜赛之歌｜C09_低音喉管_固定调_不带主旋律.pdf": {
+      "bytes": 180333,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0297.pdf",
+      "sha256": "094cbb8f0bac28c3403a52f26bceccbf23ab67c81079847c86be05cc4d51bd59"
+    },
+    "Ⅳ_吉卜赛之歌｜C09_低音喉管_固定调_带主旋律.pdf": {
+      "bytes": 363519,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0298.pdf",
+      "sha256": "39ca50b558b1f05330d56d05124536ddd55caeb3d6c54c47746598dc548ee927"
+    },
+    "Ⅳ_吉卜赛之歌｜C09_低音喉管_首调_不带主旋律.pdf": {
+      "bytes": 192749,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0299.pdf",
+      "sha256": "b5ea8a219d85bdbef890ec0cbf4b8faf125cb46093f36e2ef4021ff90549c494"
+    },
+    "Ⅳ_吉卜赛之歌｜C09_低音喉管_首调_带主旋律.pdf": {
+      "bytes": 357002,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0300.pdf",
+      "sha256": "d29165f3bfbfcf0d7eeae6cd803c26b297e9441e48856cf725b23ef90071a1b0"
+    },
+    "Ⅳ_吉卜赛之歌｜C10_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 250727,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0301.pdf",
+      "sha256": "bc2fa1636424919c48afc1cd6dfc6356de75cfbd2fab23b568294388101ebeaa"
+    },
+    "Ⅳ_吉卜赛之歌｜C10_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 429216,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0302.pdf",
+      "sha256": "95950f845403700fa99b3e1565ee7bf6468bafa5af04e83923e15fd6a7a3c37b"
+    },
+    "Ⅳ_吉卜赛之歌｜C10_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 245831,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0303.pdf",
+      "sha256": "3de8cd3855863e0e90cc3c1e1bdeae977352e73b3299c43f7984be735fd5ec23"
+    },
+    "Ⅳ_吉卜赛之歌｜C10_扬琴_首调_带主旋律.pdf": {
+      "bytes": 407403,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0304.pdf",
+      "sha256": "4f964234fc4a3cb02623afd9ba634b07d76e11b3e5e95db5a8df9e807a8b9d3e"
+    },
+    "Ⅳ_吉卜赛之歌｜C11_柳琴_固定调_不带主旋律.pdf": {
+      "bytes": 215410,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0305.pdf",
+      "sha256": "81266693433c7382f91753191226c23177a59dd3f1a88d0502488895e61019be"
+    },
+    "Ⅳ_吉卜赛之歌｜C11_柳琴_固定调_带主旋律.pdf": {
+      "bytes": 397904,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0306.pdf",
+      "sha256": "f0e3cf1ca2759777d0dfd461f87fc11a61c83a03ec453749aa0339c79545bf8f"
+    },
+    "Ⅳ_吉卜赛之歌｜C11_柳琴_首调_不带主旋律.pdf": {
+      "bytes": 196354,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0307.pdf",
+      "sha256": "c9a96023813195e6f264319a356dfbf7158a17c5fd11e3fe34ea1e8d14a62158"
+    },
+    "Ⅳ_吉卜赛之歌｜C11_柳琴_首调_带主旋律.pdf": {
+      "bytes": 360170,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0308.pdf",
+      "sha256": "6b8aa835ad7041f7b70f75babcd3fe9400ceecf9873a88682b1fc27e374fed21"
+    },
+    "Ⅳ_吉卜赛之歌｜C12_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 231378,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0309.pdf",
+      "sha256": "1890b1e4568ecb7d753209f6ab24e1a434afbe6956cd19fed2967122ebbdefc3"
+    },
+    "Ⅳ_吉卜赛之歌｜C12_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 413472,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0310.pdf",
+      "sha256": "2c883bb4f676eb11deb27c4dd60da2bc17549663d5d2e6db97df46891a7e312d"
+    },
+    "Ⅳ_吉卜赛之歌｜C12_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 204178,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0311.pdf",
+      "sha256": "e1fba4c694c721cbc6abae914323d34a3d97ca1a67a42f3906de808d14bcdfe3"
+    },
+    "Ⅳ_吉卜赛之歌｜C12_琵琶_首调_带主旋律.pdf": {
+      "bytes": 367051,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0312.pdf",
+      "sha256": "c5b3b05d136a025b8bd778f03c5335bbe3eb37f9f77056942c7b9fc112053567"
+    },
+    "Ⅳ_吉卜赛之歌｜C13_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 232983,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0313.pdf",
+      "sha256": "3994c270a7dbfc10dda708156886807d73d172c8b5b166a098a84b9042d06f33"
+    },
+    "Ⅳ_吉卜赛之歌｜C13_中阮_固定调_带主旋律.pdf": {
+      "bytes": 416896,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0314.pdf",
+      "sha256": "1848d2cad30120adb6dd4df420fac974e0d4648cb99744f2092b983d94fcf535"
+    },
+    "Ⅳ_吉卜赛之歌｜C13_中阮_首调_不带主旋律.pdf": {
+      "bytes": 264679,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0315.pdf",
+      "sha256": "935b969096f80676952235c024af26f22cb7b9ff74967a7a94acd27ffcf00573"
+    },
+    "Ⅳ_吉卜赛之歌｜C13_中阮_首调_带主旋律.pdf": {
+      "bytes": 430603,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0316.pdf",
+      "sha256": "395b61ec526b626fbefb26dd49ff02c8851fc415608655a980aa9d6b6cf30f37"
+    },
+    "Ⅳ_吉卜赛之歌｜C14_三弦_固定调_不带主旋律.pdf": {
+      "bytes": 191453,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0317.pdf",
+      "sha256": "da126e33588385ea7b77356f3416f13240f869ffd9ea1bbf0edd7395963adbaf"
+    },
+    "Ⅳ_吉卜赛之歌｜C14_三弦_固定调_带主旋律.pdf": {
+      "bytes": 373765,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0318.pdf",
+      "sha256": "93e20fe936a3e9e795d4e202d54f0e7302367544a6975eee8040e09a29502a71"
+    },
+    "Ⅳ_吉卜赛之歌｜C14_三弦_首调_不带主旋律.pdf": {
+      "bytes": 202829,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0319.pdf",
+      "sha256": "bfc6492a27b866cc3dfefa8a60007e47fedc482dde90e54f41db29f6a5d40af1"
+    },
+    "Ⅳ_吉卜赛之歌｜C14_三弦_首调_带主旋律.pdf": {
+      "bytes": 366752,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0320.pdf",
+      "sha256": "19dd8ee4dea537c1ff1dd7f43e7f6aac89a4b5b51adc26a1779341aab3ec4ad3"
+    },
+    "Ⅳ_吉卜赛之歌｜C15_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 249042,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0321.pdf",
+      "sha256": "c0544f49d63c87dd5f8c69ba4dc4958d9949db0d058781b46182259333c6ade9"
+    },
+    "Ⅳ_吉卜赛之歌｜C15_大阮_固定调_带主旋律.pdf": {
+      "bytes": 431163,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0322.pdf",
+      "sha256": "c6b1577b4abbaa47f9e9b149c4016c2fcc507feaea1e3f672df9b0a30f8a5b08"
+    },
+    "Ⅳ_吉卜赛之歌｜C15_大阮_首调_不带主旋律.pdf": {
+      "bytes": 272578,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0323.pdf",
+      "sha256": "67f018ba04b8fbb95823215f41706b0548877e2c4fa7a323effd5055e7885a8f"
+    },
+    "Ⅳ_吉卜赛之歌｜C15_大阮_首调_带主旋律.pdf": {
+      "bytes": 438726,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0324.pdf",
+      "sha256": "d84f79cb03d74b97403999154c750952c3386fe2162143af5c8d7c75d42aba61"
+    },
+    "Ⅳ_吉卜赛之歌｜C18P_大钹_固定调_不带主旋律.pdf": {
+      "bytes": 161975,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0325.pdf",
+      "sha256": "b95e883a9be854e0cec7bc6881a5a25cf336fb092739c08ec145ae7ae5eb8bb3"
+    },
+    "Ⅳ_吉卜赛之歌｜C18P_大钹_固定调_带主旋律.pdf": {
+      "bytes": 345826,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0326.pdf",
+      "sha256": "e45f33a899766aed84d930a8ae2e062b1131f373273143c9fe21310a54487e56"
+    },
+    "Ⅳ_吉卜赛之歌｜C18P_大钹_首调_不带主旋律.pdf": {
+      "bytes": 161735,
+      "pages": 1,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0327.pdf",
+      "sha256": "c945ee2d898efbb3d9263977ab1baa00485edb42e75b9eec715feabaffc41b05"
+    },
+    "Ⅳ_吉卜赛之歌｜C18P_大钹_首调_带主旋律.pdf": {
+      "bytes": 327100,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0328.pdf",
+      "sha256": "f6a36c3ea0d315cf4bd2fee563a62f9e3ef4c07e9e20d1ba6e86e60f09df1e97"
+    },
+    "Ⅳ_吉卜赛之歌｜C20P_铃鼓_固定调_不带主旋律.pdf": {
+      "bytes": 171284,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0329.pdf",
+      "sha256": "ed4541e6472cc264b409a4b7be0feec90cfb8d0082a723303e256a5debdd97f8"
+    },
+    "Ⅳ_吉卜赛之歌｜C20P_铃鼓_固定调_带主旋律.pdf": {
+      "bytes": 361137,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0330.pdf",
+      "sha256": "9f211bce96bd3ef6674c8e97e958ebbe80a31890a2b6b55f847f954609266333"
+    },
+    "Ⅳ_吉卜赛之歌｜C20P_铃鼓_首调_不带主旋律.pdf": {
+      "bytes": 171076,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0331.pdf",
+      "sha256": "d46f544287c711dab31575a5c9effcd6433914c401bb6ce306d8aeb5fba3e724"
+    },
+    "Ⅳ_吉卜赛之歌｜C20P_铃鼓_首调_带主旋律.pdf": {
+      "bytes": 338887,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0332.pdf",
+      "sha256": "51cea1a1984a08238073fb9496f964d12164ba5d6f9422c7182282de66a61394"
+    },
+    "Ⅳ_吉卜赛之歌｜C21_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 176508,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0333.pdf",
+      "sha256": "2a699ae12f6da93d2d39850e42610a00a2aea646e39fa10739eb06e571fe0c32"
+    },
+    "Ⅳ_吉卜赛之歌｜C21_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 360064,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0334.pdf",
+      "sha256": "794d301cf0594995bf5e0a3998f4163e6748d49daa9f80d4e1d604917b8b009c"
+    },
+    "Ⅳ_吉卜赛之歌｜C21_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 180012,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0335.pdf",
+      "sha256": "87423440809f18b1597030d97a6db8f93125967bad147b9ee24063c21ef6c477"
+    },
+    "Ⅳ_吉卜赛之歌｜C21_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 345301,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0336.pdf",
+      "sha256": "d561653f5f3dbdd40f423ddc7380f68d7071b5a79a55beaac4bad22c9a2e2bd2"
+    },
+    "Ⅳ_吉卜赛之歌｜C22_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 219522,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0337.pdf",
+      "sha256": "fa5022ace07bb3ddbfb15069aadf21b70279032346a5b65a9e42c96d08199e3a"
+    },
+    "Ⅳ_吉卜赛之歌｜C22_高胡_固定调_带主旋律.pdf": {
+      "bytes": 398289,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0338.pdf",
+      "sha256": "c263982e2cfcfb7e3614c96ac9fd09894f3927351febd1581dd208c1716573c2"
+    },
+    "Ⅳ_吉卜赛之歌｜C22_高胡_首调_不带主旋律.pdf": {
+      "bytes": 200434,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0339.pdf",
+      "sha256": "37a1c7b64e0370cafa6948658975212b0ab22f00402799d8b11349533bf988d4"
+    },
+    "Ⅳ_吉卜赛之歌｜C22_高胡_首调_带主旋律.pdf": {
+      "bytes": 361697,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0340.pdf",
+      "sha256": "2fa82cd5998618762d4166ae78920c8b323b3e9d1148ff8889e35e057601db27"
+    },
+    "Ⅳ_吉卜赛之歌｜C23_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 186605,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0341.pdf",
+      "sha256": "0627334d41bef4cecaff80370b7e461abfacaa9ce12ddcc688cc775a89b60af6"
+    },
+    "Ⅳ_吉卜赛之歌｜C23_二胡_固定调_带主旋律.pdf": {
+      "bytes": 368666,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0342.pdf",
+      "sha256": "5eb746bb7ff6598ce818993ab66dca7cf9a0f2e27406bc93e3a59dd2ba2e5d9a"
+    },
+    "Ⅳ_吉卜赛之歌｜C23_二胡_首调_不带主旋律.pdf": {
+      "bytes": 181136,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0343.pdf",
+      "sha256": "8637ca1da3c496929ecaeb6fd2c5a94ca444449bfb7470067172f15b923cdd23"
+    },
+    "Ⅳ_吉卜赛之歌｜C23_二胡_首调_带主旋律.pdf": {
+      "bytes": 344619,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0344.pdf",
+      "sha256": "9ead0794ed17226c27af2424e461421b0808177765d5922d050756191028325d"
+    },
+    "Ⅳ_吉卜赛之歌｜C24_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 185745,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0345.pdf",
+      "sha256": "4a0440ca8dcbb8df00c24f35f2ddf87741c9bbe7dc101511867a69b1c2892c1d"
+    },
+    "Ⅳ_吉卜赛之歌｜C24_中胡_固定调_带主旋律.pdf": {
+      "bytes": 371542,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0346.pdf",
+      "sha256": "4d143e541455e31de1ae5e32f08134d9f50130ba2f4aaba2ba25743dfe56750c"
+    },
+    "Ⅳ_吉卜赛之歌｜C24_中胡_首调_不带主旋律.pdf": {
+      "bytes": 207490,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0347.pdf",
+      "sha256": "87c52109d7f8e169d8c3dc2863598c0bdc526ed1e4e9372a2a861551d2f88015"
+    },
+    "Ⅳ_吉卜赛之歌｜C24_中胡_首调_带主旋律.pdf": {
+      "bytes": 371025,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0348.pdf",
+      "sha256": "c439aee3f2e11d7c0aae7d228af2d0d5daf78a9d7ce10cd731c6bbf8ee678027"
+    },
+    "Ⅳ_吉卜赛之歌｜C25_大马头琴_固定调_不带主旋律.pdf": {
+      "bytes": 254642,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0349.pdf",
+      "sha256": "a85c13cfbf9c3d8363af54c04fe43ee26f8688cc7376ad446545d0531ca491ea"
+    },
+    "Ⅳ_吉卜赛之歌｜C25_大马头琴_固定调_带主旋律.pdf": {
+      "bytes": 438448,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0350.pdf",
+      "sha256": "7ebece97725839da64236b985102f702bc144f40194b44bd0d5e9f3e44cd7b1d"
+    },
+    "Ⅳ_吉卜赛之歌｜C25_大马头琴_首调_不带主旋律.pdf": {
+      "bytes": 280002,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0351.pdf",
+      "sha256": "f07e886fd08bb42395c29f35b06c3fef068172776a9d0db5d1082122194f919c"
+    },
+    "Ⅳ_吉卜赛之歌｜C25_大马头琴_首调_带主旋律.pdf": {
+      "bytes": 446267,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0352.pdf",
+      "sha256": "bf79443a8ee263c7a46b7ff69bff43aa7cadf8d0f25c953374a249a1a16d67e2"
+    },
+    "Ⅳ_吉卜赛之歌｜C26_低音马头琴_固定调_不带主旋律.pdf": {
+      "bytes": 182845,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0353.pdf",
+      "sha256": "2c683faef4a7d7256af0696d5de83a7c1c71461514c56059ca050b054395fd82"
+    },
+    "Ⅳ_吉卜赛之歌｜C26_低音马头琴_固定调_带主旋律.pdf": {
+      "bytes": 364784,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0354.pdf",
+      "sha256": "8236e6f7fa7d8482098d003a48b1e0bf4e33d47bcf333f11941533c5a6b1986a"
+    },
+    "Ⅳ_吉卜赛之歌｜C26_低音马头琴_首调_不带主旋律.pdf": {
+      "bytes": 193309,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0355.pdf",
+      "sha256": "0f165c88b6b9de4879a92b52920368e06e45a27873c86439e87b427fc109b34e"
+    },
+    "Ⅳ_吉卜赛之歌｜C26_低音马头琴_首调_带主旋律.pdf": {
+      "bytes": 357456,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0356.pdf",
+      "sha256": "e115bf7de24df1c415f3adf638c95ebe90d1f6b73ef666b80a4734bb213254c7"
+    },
+    "整部｜C01_短膜笛／长膜笛Ⅰ_固定调_不带主旋律_整部.pdf": {
+      "bytes": 501312,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0357.pdf",
+      "sha256": "42ddb200973db170ecc7e641a671dc1e96e2a16b45f67a5064b1fa257e7ab81e"
+    },
+    "整部｜C01_短膜笛／长膜笛Ⅰ_固定调_带主旋律_整部.pdf": {
+      "bytes": 922829,
+      "pages": 24,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0358.pdf",
+      "sha256": "62387ce2f460e57d2d14a048955bb68d22cf652f9c0512b4ca66cddc71205297"
+    },
+    "整部｜C01_短膜笛／长膜笛Ⅰ_首调_不带主旋律_整部.pdf": {
+      "bytes": 476742,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0359.pdf",
+      "sha256": "37a0153e8428cacd2f46ed011a0b864b1244eaff37de5abde37ca986e0b3a29b"
+    },
+    "整部｜C01_短膜笛／长膜笛Ⅰ_首调_带主旋律_整部.pdf": {
+      "bytes": 843566,
+      "pages": 23,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0360.pdf",
+      "sha256": "f2a9bb884ebe9a099541bd9a7b7b403e2c7e6726e053a50652abdf8b1193d0f3"
+    },
+    "整部｜C02_长膜笛_固定调_不带主旋律_整部.pdf": {
+      "bytes": 521970,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0361.pdf",
+      "sha256": "5563e36c95ed9fdeb85ab36bb5c9caf44bdf0dcf1283d77451309cb6968730c5"
+    },
+    "整部｜C02_长膜笛_固定调_带主旋律_整部.pdf": {
+      "bytes": 983745,
+      "pages": 26,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0362.pdf",
+      "sha256": "c59f0fc74aa6650d6a64ec80e0f4148ad0db74ece0104091a9587b1dee3ab516"
+    },
+    "整部｜C02_长膜笛_首调_不带主旋律_整部.pdf": {
+      "bytes": 499117,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0363.pdf",
+      "sha256": "ede9b9e6e9c5e4d27ab990a6aac708463ec7a21e06ff4f760ece6ccbd0ec9a97"
+    },
+    "整部｜C02_长膜笛_首调_带主旋律_整部.pdf": {
+      "bytes": 903308,
+      "pages": 26,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0364.pdf",
+      "sha256": "f7405e786dc94fcf7906e312716402d6faf5c04c1b42a8eb41f9028ffbec4fb6"
+    },
+    "整部｜C03_新笛_固定调_不带主旋律_整部.pdf": {
+      "bytes": 557522,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0365.pdf",
+      "sha256": "7a268a083fa26cf5bbdd5e6079dd6741fd2fb3762b8767039316eb2ccc97e2d6"
+    },
+    "整部｜C03_新笛_固定调_带主旋律_整部.pdf": {
+      "bytes": 1023141,
+      "pages": 27,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0366.pdf",
+      "sha256": "cc57982c9c95e7e9a7ce43230bbfb56006459496e5c99656aa7d3f98b042f8e9"
+    },
+    "整部｜C03_新笛_首调_不带主旋律_整部.pdf": {
+      "bytes": 519027,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0367.pdf",
+      "sha256": "a82ff3ab89a80cfd7b6914a33d53a5aa02e18802bbb08abc5025ca7a39768e08"
+    },
+    "整部｜C03_新笛_首调_带主旋律_整部.pdf": {
+      "bytes": 929504,
+      "pages": 26,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0368.pdf",
+      "sha256": "1863b5690375dfcfe983775cdf24d883974e53779cff094011e55bd96f417433"
+    },
+    "整部｜C04_高音笙_固定调_不带主旋律_整部.pdf": {
+      "bytes": 490522,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0369.pdf",
+      "sha256": "75d7784e9939c126c31bfc6f7257005e183020e1e48b74d2016a9541c526aafc"
+    },
+    "整部｜C04_高音笙_固定调_带主旋律_整部.pdf": {
+      "bytes": 980047,
+      "pages": 29,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0370.pdf",
+      "sha256": "100f9f7c062e910c879742299234015b23720d487c612ca782bed281661f9d05"
+    },
+    "整部｜C04_高音笙_首调_不带主旋律_整部.pdf": {
+      "bytes": 522076,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0371.pdf",
+      "sha256": "cd9dc6c8114d85d664467f554b4a771379fdac85485d69f7c4e7a512cb135dab"
+    },
+    "整部｜C04_高音笙_首调_带主旋律_整部.pdf": {
+      "bytes": 949707,
+      "pages": 28,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0372.pdf",
+      "sha256": "3f5408245c2725520560e80c1a3dc108b2cac0fd5f37e0c9ca783cc684afe881"
+    },
+    "整部｜C05_中音笙_固定调_不带主旋律_整部.pdf": {
+      "bytes": 519584,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0373.pdf",
+      "sha256": "9f3acebf07827a26a7d811c50b459a15561e3e035122a1a3d24a8efe4269568d"
+    },
+    "整部｜C05_中音笙_固定调_带主旋律_整部.pdf": {
+      "bytes": 1009871,
+      "pages": 29,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0374.pdf",
+      "sha256": "3a84fde2320f4d363745462f0d523f061a11d5fc8db089c0c0a07180eb4f967f"
+    },
+    "整部｜C05_中音笙_首调_不带主旋律_整部.pdf": {
+      "bytes": 576311,
+      "pages": 12,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0375.pdf",
+      "sha256": "e2ade0e1781ef0ad5235b9cf5b43304984721baad7360b14103331d70bf063e6"
+    },
+    "整部｜C05_中音笙_首调_带主旋律_整部.pdf": {
+      "bytes": 1013658,
+      "pages": 29,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0376.pdf",
+      "sha256": "06fc072d65935808560adc734eac4a2d8a01bd9b3d87434fe6e0a4ad8f2b1dba"
+    },
+    "整部｜C06_唢呐_固定调_不带主旋律_整部.pdf": {
+      "bytes": 394441,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0377.pdf",
+      "sha256": "d5c9851db103924b67dcb13a80be8703276a600f14d745daeb15ba0c2706ab61"
+    },
+    "整部｜C06_唢呐_固定调_带主旋律_整部.pdf": {
+      "bytes": 834698,
+      "pages": 22,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0378.pdf",
+      "sha256": "ab0b9211047125225cf1735ff96273a392acf9df482bc1d1ae06df7a843f18a6"
+    },
+    "整部｜C06_唢呐_首调_不带主旋律_整部.pdf": {
+      "bytes": 371378,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0379.pdf",
+      "sha256": "39c8a88e450cf84be34b2e94fc8e7b56517aa8ede9b252db54c6fa8add483ea7"
+    },
+    "整部｜C06_唢呐_首调_带主旋律_整部.pdf": {
+      "bytes": 759498,
+      "pages": 20,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0380.pdf",
+      "sha256": "ef8e6b5f605dc168995b8c65d738c238e5fd40f199093b0fa6ca682701c50c71"
+    },
+    "整部｜C07A_中音唢呐_固定调_不带主旋律_整部.pdf": {
+      "bytes": 370993,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0381.pdf",
+      "sha256": "935aee5523addff7abe775a99be7e8e601c3558466cffc8190dee43ddfeb7b1b"
+    },
+    "整部｜C07A_中音唢呐_固定调_带主旋律_整部.pdf": {
+      "bytes": 809436,
+      "pages": 20,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0382.pdf",
+      "sha256": "dd856d7bc688cb06440ab6abf33716bb188128f51d32a299e7e22b4597dec1ef"
+    },
+    "整部｜C07A_中音唢呐_首调_不带主旋律_整部.pdf": {
+      "bytes": 382318,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0383.pdf",
+      "sha256": "052d363b7aaefa6c41c2ffb9cc1cc78dd57b1531ae6b70395348c89458a7df13"
+    },
+    "整部｜C07A_中音唢呐_首调_带主旋律_整部.pdf": {
+      "bytes": 773597,
+      "pages": 21,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0384.pdf",
+      "sha256": "38fb66182c39e82d4ee5fe20f3c94addec7930df425e6d360240c3fd9c99f7ae"
+    },
+    "整部｜C07T_次中音唢呐_固定调_不带主旋律_整部.pdf": {
+      "bytes": 374956,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0385.pdf",
+      "sha256": "86ba06b815bbfafd563c78dda4d27890afdab1f8716a9ad40912034752457acc"
+    },
+    "整部｜C07T_次中音唢呐_固定调_带主旋律_整部.pdf": {
+      "bytes": 814496,
+      "pages": 20,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0386.pdf",
+      "sha256": "8361e0f4d0af03584930bcb0e96e5f089930aba35d510c3c7027f462b5f69e07"
+    },
+    "整部｜C07T_次中音唢呐_首调_不带主旋律_整部.pdf": {
+      "bytes": 397450,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0387.pdf",
+      "sha256": "0a7aa813701b13e451185654b328c84afe83975cd71b57801287e5fe4b517864"
+    },
+    "整部｜C07T_次中音唢呐_首调_带主旋律_整部.pdf": {
+      "bytes": 786850,
+      "pages": 21,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0388.pdf",
+      "sha256": "bda2a0383063af4a1ca26a1154907188707ac659907166f93eb1c8702f3189a0"
+    },
+    "整部｜C08_低音唢呐_固定调_不带主旋律_整部.pdf": {
+      "bytes": 401087,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0389.pdf",
+      "sha256": "1d5a9988a7c7c6e71ceaa0d7f64d5ad169387c50d974ebb3d04e75b296e972d2"
+    },
+    "整部｜C08_低音唢呐_固定调_带主旋律_整部.pdf": {
+      "bytes": 835133,
+      "pages": 21,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0390.pdf",
+      "sha256": "182746737f8f18b20f3bbee888f585134ea2338d254adab74d814f00f867e447"
+    },
+    "整部｜C08_低音唢呐_首调_不带主旋律_整部.pdf": {
+      "bytes": 416825,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0391.pdf",
+      "sha256": "4bbff9a7b2f0f98409c555f71fc00020c861f4952f437561e88eed8c7d8bdb01"
+    },
+    "整部｜C08_低音唢呐_首调_带主旋律_整部.pdf": {
+      "bytes": 804895,
+      "pages": 22,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0392.pdf",
+      "sha256": "5f676bc9ac03cefff6e6b8121bdf47aa7d6747a47699cb3afbe9b49372743fcc"
+    },
+    "整部｜C09_低音喉管_固定调_不带主旋律_整部.pdf": {
+      "bytes": 467897,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0393.pdf",
+      "sha256": "94968f2009d50dea7a86774c4e6fc2cb1e8ff3bf2ba022bb35d859631396ad96"
+    },
+    "整部｜C09_低音喉管_固定调_带主旋律_整部.pdf": {
+      "bytes": 958330,
+      "pages": 25,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0394.pdf",
+      "sha256": "89a27e84b554886e38a4d57436a09279195c0eaa01bec37fd5e3c7fef0e69b4c"
+    },
+    "整部｜C09_低音喉管_首调_不带主旋律_整部.pdf": {
+      "bytes": 494337,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0395.pdf",
+      "sha256": "d2be0e376e31addf1643165f1061d507fec028498dca0a829e9b330002c3acbc"
+    },
+    "整部｜C09_低音喉管_首调_带主旋律_整部.pdf": {
+      "bytes": 926759,
+      "pages": 25,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0396.pdf",
+      "sha256": "04d9a03a1180627185f39725b4303e6fdefb9060ffa5e6b219fe14f071659bef"
+    },
+    "整部｜C10_扬琴_固定调_不带主旋律_整部.pdf": {
+      "bytes": 634498,
+      "pages": 14,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0397.pdf",
+      "sha256": "67962d7192daae413d2bfe44445c25b9aa8ab79ca04432630dee7048f4fdc6da"
+    },
+    "整部｜C10_扬琴_固定调_带主旋律_整部.pdf": {
+      "bytes": 1111438,
+      "pages": 30,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0398.pdf",
+      "sha256": "806c001be04e4a41039f1dee7d365e18a21620229ea9f1b74a0c17bc532b790b"
+    },
+    "整部｜C10_扬琴_首调_不带主旋律_整部.pdf": {
+      "bytes": 603015,
+      "pages": 13,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0399.pdf",
+      "sha256": "6da6d38edb3729d42d1f86a289340d6527cbe4e402ec6aaafc9acd50e32e8d46"
+    },
+    "整部｜C10_扬琴_首调_带主旋律_整部.pdf": {
+      "bytes": 1024297,
+      "pages": 30,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0400.pdf",
+      "sha256": "932e986bffdbe26e23a7ca3e8d91aa06e1585f1b14cf0aa425ed8e1566c56b27"
+    },
+    "整部｜C11_柳琴_固定调_不带主旋律_整部.pdf": {
+      "bytes": 523877,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0401.pdf",
+      "sha256": "181d75a8cf1c01fdd8fc203851c71974ab2ce022df56fe4a7f7538b1e1104392"
+    },
+    "整部｜C11_柳琴_固定调_带主旋律_整部.pdf": {
+      "bytes": 942847,
+      "pages": 24,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0402.pdf",
+      "sha256": "39da8bc31d30177f33ba5195202310732291f149daab3bf0a3c07d6251e67e33"
+    },
+    "整部｜C11_柳琴_首调_不带主旋律_整部.pdf": {
+      "bytes": 473888,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0403.pdf",
+      "sha256": "70a121fd37fdabe82d6731815e9c2ff347aeffc75e6c76539c50405b1a304e90"
+    },
+    "整部｜C11_柳琴_首调_带主旋律_整部.pdf": {
+      "bytes": 842080,
+      "pages": 23,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0404.pdf",
+      "sha256": "4a0b16ce2b7b211f5e56e0c633d4cbf84204a03839d93231f92e560581e67895"
+    },
+    "整部｜C12_琵琶_固定调_不带主旋律_整部.pdf": {
+      "bytes": 588762,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0405.pdf",
+      "sha256": "fd2623bb9d0ea12d4a508988ecc245defe70adf83a7e214b8e80474ca513e263"
+    },
+    "整部｜C12_琵琶_固定调_带主旋律_整部.pdf": {
+      "bytes": 1075660,
+      "pages": 28,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0406.pdf",
+      "sha256": "957b19fd621748bceb72ac3e54e410cac5469441378d9a80ab08e6042ee25491"
+    },
+    "整部｜C12_琵琶_首调_不带主旋律_整部.pdf": {
+      "bytes": 526527,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0407.pdf",
+      "sha256": "1f9b99f021e9e24d8eea774d452c31c5a2cb3314dd70bcfac4f3f88da019d8d5"
+    },
+    "整部｜C12_琵琶_首调_带主旋律_整部.pdf": {
+      "bytes": 952392,
+      "pages": 26,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0408.pdf",
+      "sha256": "eeb3b2a8a8c166c6cf911715dd29c342be14a95b6764e773ded23757e2e5a469"
+    },
+    "整部｜C13_中阮_固定调_不带主旋律_整部.pdf": {
+      "bytes": 558194,
+      "pages": 12,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0409.pdf",
+      "sha256": "5a18cca85d70257535bacd13924b4c240a7647801ea1c3bbe58f448f93058049"
+    },
+    "整部｜C13_中阮_固定调_带主旋律_整部.pdf": {
+      "bytes": 1048403,
+      "pages": 30,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0410.pdf",
+      "sha256": "37a0b6d9df1b3b70470314c6ce308d99826f54aa75858c30aa0d5402b112bfd4"
+    },
+    "整部｜C13_中阮_首调_不带主旋律_整部.pdf": {
+      "bytes": 629592,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0411.pdf",
+      "sha256": "41e057eced71b7b6676eb92407f5c49dfd7819b1a2c3e2d8231b2f52af4bf5b0"
+    },
+    "整部｜C13_中阮_首调_带主旋律_整部.pdf": {
+      "bytes": 1062287,
+      "pages": 29,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0412.pdf",
+      "sha256": "e434c5bb69ecc3dba8d16efb5b972a631eda82a459c4737392ae5ddde65c0a96"
+    },
+    "整部｜C14_三弦_固定调_不带主旋律_整部.pdf": {
+      "bytes": 430997,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0413.pdf",
+      "sha256": "5068d2fee8dd19e7389b7c3d8659697aa7ab008bef2e0ee34d4a0619d528c19b"
+    },
+    "整部｜C14_三弦_固定调_带主旋律_整部.pdf": {
+      "bytes": 860500,
+      "pages": 21,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0414.pdf",
+      "sha256": "1bec0ac37a20608e0ba52d00324a505cd390d8b135367935b1b486c7e1a01678"
+    },
+    "整部｜C14_三弦_首调_不带主旋律_整部.pdf": {
+      "bytes": 455344,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0415.pdf",
+      "sha256": "4b3f5f40cf26fca3c02f8355ac6723c0143726b555e3230b470201c071e7fb2b"
+    },
+    "整部｜C14_三弦_首调_带主旋律_整部.pdf": {
+      "bytes": 834949,
+      "pages": 21,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0416.pdf",
+      "sha256": "01be0ca96dbf533f009a437f345d9f8587df8dbb551b4b170d17a057075ea382"
+    },
+    "整部｜C15_大阮_固定调_不带主旋律_整部.pdf": {
+      "bytes": 594316,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0417.pdf",
+      "sha256": "577204c01c7ebe74de0405341b5f05e4b5313282c349128226651fd11cdd71c6"
+    },
+    "整部｜C15_大阮_固定调_带主旋律_整部.pdf": {
+      "bytes": 1078236,
+      "pages": 26,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0418.pdf",
+      "sha256": "f06b6da4b06197492b9459f3b811e63036e4eaf81e6e92fab50a635559a5af40"
+    },
+    "整部｜C15_大阮_首调_不带主旋律_整部.pdf": {
+      "bytes": 636130,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0419.pdf",
+      "sha256": "dce2c686af9b69d4390f30b86ecd21edeb7ec871b675b5765d4a7173b76e09ca"
+    },
+    "整部｜C15_大阮_首调_带主旋律_整部.pdf": {
+      "bytes": 1064120,
+      "pages": 25,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0420.pdf",
+      "sha256": "efdb2138f452fd9693ca8195e9c686a181a49a05e6ae303244f80b9869d75ed3"
+    },
+    "整部｜C16_筝_固定调_不带主旋律_整部.pdf": {
+      "bytes": 231490,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0421.pdf",
+      "sha256": "bd385ac0548a4c1bca454dd8071ddf6b2bf50ba2ee658f86588709b6572521b8"
+    },
+    "整部｜C16_筝_固定调_带主旋律_整部.pdf": {
+      "bytes": 324030,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0422.pdf",
+      "sha256": "4da2cafa0220061b3949c1d54ef0489d5d963c2911ff7f34be6b51e2cf75a08a"
+    },
+    "整部｜C16_筝_首调_不带主旋律_整部.pdf": {
+      "bytes": 229409,
+      "pages": 2,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0423.pdf",
+      "sha256": "39a1722b52438f75ca88b3c607ca1579bf13f6c085805efac1b08fe279082971"
+    },
+    "整部｜C16_筝_首调_带主旋律_整部.pdf": {
+      "bytes": 310952,
+      "pages": 5,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0424.pdf",
+      "sha256": "33313baa22e4b93606bcf08a75ed9b2010b98b783b4f51aaf152f82a9c3d87b8"
+    },
+    "整部｜C17_三角铁_固定调_不带主旋律_整部.pdf": {
+      "bytes": 228347,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0425.pdf",
+      "sha256": "e67b50a1d84b5aed387ad73241760ff8267c9e0e216194de5e28ae113165e0d5"
+    },
+    "整部｜C17_三角铁_固定调_带主旋律_整部.pdf": {
+      "bytes": 371669,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0426.pdf",
+      "sha256": "deac2184c1d248ca045814bdd72b70a0ce9f29d1587a2816f37c3d18e71cced4"
+    },
+    "整部｜C17_三角铁_首调_不带主旋律_整部.pdf": {
+      "bytes": 228105,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0427.pdf",
+      "sha256": "56fa187fbb776048d6d0960a239375b9e19b8d1ead65605e7f3b50d3164129d8"
+    },
+    "整部｜C17_三角铁_首调_带主旋律_整部.pdf": {
+      "bytes": 350128,
+      "pages": 7,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0428.pdf",
+      "sha256": "275ccc3ea165ce4fe090a7a0dbd6bb8a780449b1f67a1503359992df16b85cc8"
+    },
+    "整部｜C18_大钹（兼铃）_固定调_不带主旋律_整部.pdf": {
+      "bytes": 347301,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0429.pdf",
+      "sha256": "6c790691c90ae22393f6664ae7d44fd728f3f6cba1beb37e88f62061239c8e74"
+    },
+    "整部｜C18_大钹（兼铃）_固定调_带主旋律_整部.pdf": {
+      "bytes": 793531,
+      "pages": 21,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0430.pdf",
+      "sha256": "60a8ddbeb13aff6408881d3a16342ace1ba84da5ad82489b67c940d70b93179f"
+    },
+    "整部｜C18_大钹（兼铃）_首调_不带主旋律_整部.pdf": {
+      "bytes": 346624,
+      "pages": 4,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0431.pdf",
+      "sha256": "abb1158c04d40e457c491b755ba3a700bb0cb27f0112ecae6738c7af4ce7ed5e"
+    },
+    "整部｜C18_大钹（兼铃）_首调_带主旋律_整部.pdf": {
+      "bytes": 742795,
+      "pages": 21,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0432.pdf",
+      "sha256": "4f79416418dcb9d08ab042731978882431b5d821af03327ed53e936a9f4eaccf"
+    },
+    "整部｜C19_响板_固定调_不带主旋律_整部.pdf": {
+      "bytes": 210645,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0433.pdf",
+      "sha256": "eb70745c51ae9ee641b67faab01aa1f0cd6bbb9d4f191df61ca0496716733f9b"
+    },
+    "整部｜C19_响板_固定调_带主旋律_整部.pdf": {
+      "bytes": 377055,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0434.pdf",
+      "sha256": "51059c10ee136c80fd18a998a892511ebb88ccaf0e292b45565dbfaf1b364078"
+    },
+    "整部｜C19_响板_首调_不带主旋律_整部.pdf": {
+      "bytes": 210368,
+      "pages": 3,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0435.pdf",
+      "sha256": "7446fae4e2eaba38a5a6abd0c8fb4c1ce8cda208e89fee4884ae2856e5cebd1f"
+    },
+    "整部｜C19_响板_首调_带主旋律_整部.pdf": {
+      "bytes": 365498,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0436.pdf",
+      "sha256": "025e0e89bc87434c2b513000e3627cfc0cacdef78096db9518ac751286dfab1f"
+    },
+    "整部｜C20_铃鼓_固定调_不带主旋律_整部.pdf": {
+      "bytes": 308487,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0437.pdf",
+      "sha256": "78f3db61c1000d99fb1196881b3e9c1b905f27fe165bda38b8be163c27ed776f"
+    },
+    "整部｜C20_铃鼓_固定调_带主旋律_整部.pdf": {
+      "bytes": 646987,
+      "pages": 20,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0438.pdf",
+      "sha256": "998b703f6b6ab0c4d4ba554a44c0ed61aeb6769782cd1bc2ea6a4bc3503fd817"
+    },
+    "整部｜C20_铃鼓_首调_不带主旋律_整部.pdf": {
+      "bytes": 308066,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0439.pdf",
+      "sha256": "1afa354cca60623ba1cb6149babdb0c658325936e5000ed1a8ab752fae777205"
+    },
+    "整部｜C20_铃鼓_首调_带主旋律_整部.pdf": {
+      "bytes": 612465,
+      "pages": 19,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0440.pdf",
+      "sha256": "e7e3e134b40f60146c9263f598bfa72c1a5ac091e1f1c2b3b956b95d68a38fbc"
+    },
+    "整部｜C21_定音鼓_固定调_不带主旋律_整部.pdf": {
+      "bytes": 433056,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0441.pdf",
+      "sha256": "3ff59f5e8849703ee3c67b37d91351173ab1e72f2f9d438210096f126fc6231e"
+    },
+    "整部｜C21_定音鼓_固定调_带主旋律_整部.pdf": {
+      "bytes": 934269,
+      "pages": 23,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0442.pdf",
+      "sha256": "776d938dc69631691cbab857b6292a79b34a9cdf6b3811542f363bc667ece6d4"
+    },
+    "整部｜C21_定音鼓_首调_不带主旋律_整部.pdf": {
+      "bytes": 441696,
+      "pages": 6,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0443.pdf",
+      "sha256": "e941c404824ddc8c8e62244271aab6d930774e53a5700138b8fd5b853125bf9d"
+    },
+    "整部｜C21_定音鼓_首调_带主旋律_整部.pdf": {
+      "bytes": 885661,
+      "pages": 24,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0444.pdf",
+      "sha256": "78c12590fee0c448713f49aec1de253782f6554c0fb3aae108bbf2520ed11fe9"
+    },
+    "整部｜C22_高胡_固定调_不带主旋律_整部.pdf": {
+      "bytes": 577050,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0445.pdf",
+      "sha256": "82ed174145a86944e24c9ce35056853eff378a648d401c997e730ea8b1edab8a"
+    },
+    "整部｜C22_高胡_固定调_带主旋律_整部.pdf": {
+      "bytes": 1041090,
+      "pages": 26,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0446.pdf",
+      "sha256": "45abd8ea60684250162b6735c351227cdf8d67bc98a79201e63dc23ff1c9e968"
+    },
+    "整部｜C22_高胡_首调_不带主旋律_整部.pdf": {
+      "bytes": 532751,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0447.pdf",
+      "sha256": "8a853f7401851d7bf451e4b75e2c695cb7b1fc46c5662d061a3e5a2aad570c71"
+    },
+    "整部｜C22_高胡_首调_带主旋律_整部.pdf": {
+      "bytes": 939517,
+      "pages": 27,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0448.pdf",
+      "sha256": "8609ad17561447497afa0e5cf342e0862b180f4ee2cf5c19d89d9b9a2f3769a0"
+    },
+    "整部｜C23_二胡_固定调_不带主旋律_整部.pdf": {
+      "bytes": 508160,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0449.pdf",
+      "sha256": "9526688c8a738ca3c23ada2c6f1396fa246775e2dce4f751b35ddd5f26da2088"
+    },
+    "整部｜C23_二胡_固定调_带主旋律_整部.pdf": {
+      "bytes": 972296,
+      "pages": 26,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0450.pdf",
+      "sha256": "58d4c1e1331176785470695d3b854ac709f5cc24f795457cacc3af7d888560b5"
+    },
+    "整部｜C23_二胡_首调_不带主旋律_整部.pdf": {
+      "bytes": 489894,
+      "pages": 9,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0451.pdf",
+      "sha256": "79c328d1031164e5a1a960db1230c04bd372560bd246c042658ba40a59c366c2"
+    },
+    "整部｜C23_二胡_首调_带主旋律_整部.pdf": {
+      "bytes": 896181,
+      "pages": 27,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0452.pdf",
+      "sha256": "4397981a03fb73983319a05bb28e77233a65fbdf716659d19feaefafec1eb9f2"
+    },
+    "整部｜C24_中胡_固定调_不带主旋律_整部.pdf": {
+      "bytes": 519642,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0453.pdf",
+      "sha256": "955c747440c7e3f62e6fc20690e3a98eca4e851a49362e9d69f8d6936801047f"
+    },
+    "整部｜C24_中胡_固定调_带主旋律_整部.pdf": {
+      "bytes": 989044,
+      "pages": 28,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0454.pdf",
+      "sha256": "b88d29563ecfa9e8f9e121c10b7ab9f3f0dd7941849bbadd8043c94a8d3b2da1"
+    },
+    "整部｜C24_中胡_首调_不带主旋律_整部.pdf": {
+      "bytes": 558642,
+      "pages": 10,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0455.pdf",
+      "sha256": "190df7a0c7a22e4899d155f15eccb9d0b6c2a08ff5f57329a5a29f1a482bb28c"
+    },
+    "整部｜C24_中胡_首调_带主旋律_整部.pdf": {
+      "bytes": 963922,
+      "pages": 26,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0456.pdf",
+      "sha256": "09bddf047c7270822d658f7d108adf074163b3c856dbef9fbc9f7e824d1118b8"
+    },
+    "整部｜C25_大马头琴_固定调_不带主旋律_整部.pdf": {
+      "bytes": 636637,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0457.pdf",
+      "sha256": "262156cd7198753a24622ad5f7ea91ff09ef8b8701a55dc7ba28ce91dac1e712"
+    },
+    "整部｜C25_大马头琴_固定调_带主旋律_整部.pdf": {
+      "bytes": 1101056,
+      "pages": 28,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0458.pdf",
+      "sha256": "a8a30ed5f5f3d779a47a36a809296624c4fd8bb31e95858c70120cc925357e5f"
+    },
+    "整部｜C25_大马头琴_首调_不带主旋律_整部.pdf": {
+      "bytes": 685923,
+      "pages": 11,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0459.pdf",
+      "sha256": "01c2c3721f80174305ab7272e8ccea2a6437d84262deb413df2006aff5ab19a6"
+    },
+    "整部｜C25_大马头琴_首调_带主旋律_整部.pdf": {
+      "bytes": 1092497,
+      "pages": 27,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0460.pdf",
+      "sha256": "1b928cd99290200cb34669f3c9c56ff8273a12e261f74c0fb89c7e671ef1b0d6"
+    },
+    "整部｜C26_低音马头琴_固定调_不带主旋律_整部.pdf": {
+      "bytes": 502422,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0461.pdf",
+      "sha256": "293f52069ac868e236626fcae2d6ca25c182590a4509bbcab7f3a98082615738"
+    },
+    "整部｜C26_低音马头琴_固定调_带主旋律_整部.pdf": {
+      "bytes": 975618,
+      "pages": 24,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0462.pdf",
+      "sha256": "bb9d4bbbd0cdbccf09e0bd9bb603c93ffada875fc7a07ba202b75bece52b45a0"
+    },
+    "整部｜C26_低音马头琴_首调_不带主旋律_整部.pdf": {
+      "bytes": 523628,
+      "pages": 8,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0463.pdf",
+      "sha256": "a8a070d3f6e674c4dbe277d845e607f5af41d2d09df1bf082f2161c230b3269d"
+    },
+    "整部｜C26_低音马头琴_首调_带主旋律_整部.pdf": {
+      "bytes": 938512,
+      "pages": 24,
+      "path": "parts/carmen-suite-peng-xiuwen/minyue-jianpu-gb2025-carmen-suite-peng-xiuwen-20261208-v1-2b9c564ca6317d23/0464.pdf",
+      "sha256": "d3ca4eafb745169e444ac8d6c35171433e542e9819db254fd14b1adfdc3dfacb"
+    }
+  },
   "chama-xuanduan": {
     "茶马（选段）_中胡_固定调_不带主旋律.pdf": {
       "bytes": 247554,
