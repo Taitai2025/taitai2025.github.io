@@ -3418,5 +3418,71 @@
     ],
     "partCount": 76,
     "priority": 0
+  },
+  {
+    "title": "龙舞",
+    "slug": "long-wu",
+    "version": "2026-12-09 · 简谱与矢量总谱独立复核版",
+    "note": "据徐昌俊《龙舞》2020年修订版指定总谱，重建全曲第1—526小节。保留27个原声部分谱单元，打击乐换器和特殊奏法依原谱标示；固定调、首调（调号基准）各有带／不带主旋律两式。连续全曲不另分乐章，四项编校处理与共同停顿补显均随谱说明。",
+    "combined": [
+      {
+        "bytes": 53292098,
+        "sha256": "81c9225ea999191eb4ce50d44bb4676ebf2396478edaef1a4044688534daae59",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-long-wu-20261209-v1/long-wu-combined.pdf",
+        "label": "全套简谱分谱合订本",
+        "pages": 1908
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 66925694,
+        "sha256": "5cd9911a257ae917fa2a2115f8846e34412d2c69ce7f81fe770f14eb88e701f4",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-long-wu-20261209-v1/long-wu-parts-01.zip",
+        "label": "全部108份独立简谱分谱 ZIP",
+        "count": 108
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 17875272,
+        "sha256": "aa915022e91088b78f086143ea96bbf7660a7f738459824fbbe40af4f0ce24d5",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-long-wu-20261209-v1/long-wu-staff-full-score.pdf",
+        "label": "矢量五线谱总谱",
+        "pages": 71
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 175888336,
+        "sha256": "70d2e7cebe575912474c0b5425efd1764dfcaf61a4632eebcd1550f68e9ba6d8",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-long-wu-20261209-v1/long-wu-complete-protected.zip",
+        "label": "完整交付 ZIP · 含 MusicXML、SVG、校勘及独立复核"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "徐昌俊（2020年修订版）",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "龙舞",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "连续全曲"
+    ],
+    "summary": "27个分谱单元、108份独立简谱，分谱正文共1903页；合订本1908页。另附71页矢量五线谱总谱（含3页原谱前置资料、66页音乐正文及校勘）、完整MusicXML、66页SVG与独立复核资料。",
+    "quality": "独立内容与版面复核完成；原谱疑点及编辑处理随谱公开",
+    "contentReview": "简谱与五线谱分别核对GB/T 46845—2025、GB/T 46846—2025的适用条款。接续复核包含完整数据与输出身份检查、原谱重点复读和版面抽检；报告列明实际覆盖范围、问题及复验，绑定本次最终文件。每份简谱核查实际PDF内容、时值与行末对齐；五线谱核查源对象、特殊符头、跨系统提示及实际矢量输出。首调依原调号换算，原谱矛盾及近似位置估定详见校勘说明。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已明确授权按既有密码查阅方式发布本次翻谱及矢量排印文件。",
+    "creditSource": "徐昌俊作曲，《龙舞》2020年修订版；据用户指定的71页久梦曲谱同步总谱重录。重复扫描页去重后为66个音乐页、83系统、526小节；来源身份与逐项校勘、审查记录随完整包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—526小节）"
+    ],
+    "partCount": 108,
+    "priority": 0
   }
 ]

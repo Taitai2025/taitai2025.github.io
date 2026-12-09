@@ -156,6 +156,14 @@ for _family, _names in {'民族管乐': ['低音喉管'], '打击乐': ['锣', '
         CATEGORY[_name] = _family
 # END TAIWAN SPRING SOURCE LABELS
 
+# BEGIN LONGWU SOURCE LABELS
+SCOPE_NOTES["long-wu"] = '保留原总谱27个分谱单元，各有四版全曲简谱。打击乐换器按源谱列明；通通鼓、壳铃沿用原名，鼓框／鼓边与击鼓槌为奏法。小堂鼓谱中的小鼓齐奏仍属该分谱。文件索引不推定演奏员人数或可兼奏安排。'
+WORK_SOURCE_GROUPS["long-wu"] = {'中国大鼓': (['中国大鼓', '吊镲', '高音梆子'], []), '拍板': (['拍板', '小木鱼', '高音梆子', '弹簧板'], []), '小堂鼓': (['小堂鼓', '壳铃', '小鼓'], []), '排鼓': (['排鼓', '大吊钹', '高音梆子', '军镲'], []), '通通鼓': (['通通鼓', '吊镲', '中音梆子', '京铙钹'], []), '花盆鼓': (['花盆鼓', '铃鼓', '中音梆子', '京大锣（高音）'], []), '小军鼓': (['小军鼓', '小木鱼', '京小锣'], [])}
+for _name in ['中国大鼓', '中音梆子', '京大锣（高音）', '京小锣', '京铙钹', '军镲', '吊镲', '壳铃', '大吊钹', '小军鼓', '小堂鼓', '小木鱼', '小鼓', '弹簧板', '拍板', '排鼓', '花盆鼓', '通通鼓', '铃鼓', '高音梆子']:
+    if _name not in FAMILIES["打击乐"].split():
+        FAMILIES["打击乐"] += " " + _name
+# END LONGWU SOURCE LABELS
+
 def window_json(path):
     text = path.read_text(encoding="utf-8")
     return json.loads(text.split(" = ", 1)[1].strip().removesuffix(";"))
