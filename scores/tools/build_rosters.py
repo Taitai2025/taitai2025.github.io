@@ -441,7 +441,7 @@ for _name in ('邦戈鼓', '桶鼓', '椰子'):
 
 # BEGIN LONGYUE SOURCE LABELS
 SCOPE_NOTES["longyue-dongfang"] = (
-    "保留原总谱29种乐器、31个物理谱表；马林巴和箜篌双手各合为同一分谱。"
+    "保留原总谱29个声部、31个物理谱表；马林巴和箜篌双手各合为同一分谱。"
     "打击乐Ⅰ—Ⅷ按原分工及换奏索引，文件索引不推定演奏员人数或可兼奏安排。"
 )
 WORK_SOURCE_GROUPS["longyue-dongfang"] = {
