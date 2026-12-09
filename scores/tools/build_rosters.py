@@ -439,6 +439,28 @@ for _name in ('邦戈鼓', '桶鼓', '椰子'):
     CATEGORY[_name] = '打击乐'
 # END HOPE FUTURE SOURCE ROSTER
 
+# BEGIN LONGYUE SOURCE LABELS
+SCOPE_NOTES["longyue-dongfang"] = (
+    "保留原总谱29种乐器、31个物理谱表；马林巴和箜篌双手各合为同一分谱。"
+    "打击乐Ⅰ—Ⅷ按原分工及换奏索引，文件索引不推定演奏员人数或可兼奏安排。"
+)
+WORK_SOURCE_GROUPS["longyue-dongfang"] = {
+    "打击乐Ⅱ": (["邦戈鼓", "通通鼓"], []),
+    "打击乐Ⅲ": (["排鼓"], []),
+    "打击乐Ⅳ": (["吊镲", "木鱼", "云锣"], []),
+    "打击乐Ⅴ": (["大军鼓", "钟琴"], []),
+    "打击乐Ⅵ": (["小军鼓", "编钟"], []),
+    "打击乐Ⅶ": (["小钹", "碰钟", "大钹"], []),
+    "打击乐Ⅷ": (["小锣", "颤音琴", "大锣"], []),
+    "马林巴": (["马林巴"], []),
+}
+# The new values are used only by the scoped groups above, preserving old parsing.
+for _name in ("邦戈鼓", "通通鼓", "碰钟", "马林巴"):
+    if _name not in FAMILIES["打击乐"].split():
+        FAMILIES["打击乐"] += " " + _name
+# END LONGYUE SOURCE LABELS
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if slug == "dachao":
@@ -450,6 +472,8 @@ def observed_label(filename, slug=None):
         stem = stem.removeprefix(prefix)
     if slug == "jiangjun-ling-limo":
         stem = re.sub(r"^(?:bangdi|qudi|sheng|yangqin|pipa|zhongruan|zheng|dagu|erhu[12])_", "", stem)
+    if slug == "longyue-dongfang":
+        stem = re.sub(r"^L\d{2}_", "", stem)
     if slug == "awashan":
         stem = re.sub(r"^[WP]\d{2}_", "", stem)
     elif slug == "carmen-suite-peng-xiuwen":

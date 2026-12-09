@@ -1,5 +1,74 @@
 [
   {
+    "title": "龙跃东方",
+    "slug": "longyue-dongfang",
+    "version": "2026-12-09 · 简谱与矢量总谱独立复核版",
+    "note": "刘长远作曲，为打击乐与大型民族管弦乐队而作；原谱署期2010年4月。依据指定52页总谱，保留连续322小节、29种乐器及31个物理谱表。马林巴和箜篌双手同册；四项原谱编辑恢复、图形滑奏和其他校勘随完整包公开。",
+    "combined": [
+      {
+        "bytes": 50626915,
+        "sha256": "e6cd96a534ac886031a5a88ff0e9ac8f1f21f41c76abbaf1a5bf1be5f3144c70",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1/longyue-dongfang-combined.pdf",
+        "label": "全套116份简谱分谱合订本",
+        "pages": 1465
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 50715864,
+        "sha256": "0ac6852eb8d661a7772aee6e6dcbc56a358e64833a1b780050d9e35c02a29033",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1/longyue-dongfang-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 116
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 16386346,
+        "sha256": "f63e81dfb83855f23f0c224010d994c6dddb54e1589b02f84771a8df3d15d637",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1/longyue-dongfang-staff-full-score.pdf",
+        "label": "矢量五线谱总谱 · 编制页及51页音乐正文",
+        "pages": 52
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 215565364,
+        "sha256": "71703433a3f83f9ffe7a3c5e809cad1b358b1e23201c922ed9181c83ba731702",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-longyue-dongfang-20261209-v1/longyue-dongfang-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含 MusicXML、MXL、校勘与独立审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "刘长远",
+    "ensemble": "大型民族管弦乐",
+    "tags": [
+      "龙跃东方",
+      "刘长远",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "主奏提示",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "MXL",
+      "连续全曲"
+    ],
+    "summary": "29种乐器各有固定调／首调、带／不带提示四版，共116份独立简谱、1460页音乐；合订本1465页。另附52页矢量五线谱总谱，可编辑MusicXML及MXL、原谱录入、校勘和独立审查资料。",
+    "quality": "独立内容与实际版面终审完成；必改项闭合，验收绑定最终文件",
+    "contentReview": "简谱与五线谱分别核对GB/T 46845—2025、GB/T 46846—2025的适用条款。分组源面审查、首调及提示来源审查、实际PDF内容与版面终审各自记录范围及修复。简谱按实际音高、时值、声部、提示与行末对齐读回；总谱保留原页小节范围及谱表次序。16段首调参照、66段主旋律／主奏提示属于公开的编辑阅读方案。特殊图形滑奏的恢复边界与原稿四项编辑处理见完整包；尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已明确授权按既有密码查阅方式发布本次翻谱及矢量排印文件。",
+    "creditSource": "刘长远作曲，原谱署期2010年4月；依据用户指定的52页久梦曲谱同步总谱，第1页编制、第2—52页音乐正文。来源身份、编订决定及独立复核范围随完整包保留。",
+    "movements": [
+      "全曲（连续单乐章，第1—322小节）"
+    ],
+    "partCount": 116,
+    "priority": 0
+  },
+  {
     "title": "春节序曲",
     "slug": "chunjie-xuqu",
     "version": "2026-12-07 · 简谱与矢量总谱独立复核版",
