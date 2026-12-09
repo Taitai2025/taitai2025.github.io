@@ -1,0 +1,1077 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "long-wu",
+  "tag": "minyue-jianpu-gb2025-long-wu-20261209-v1",
+  "title": "龙舞｜108份简谱与矢量总谱 · 2026-12-09复核版",
+  "body": "徐昌俊《龙舞》（2020年修订版）。连续全曲526小节、27个分谱单元，固定调／首调与带／不带旋律提示四式，共108份独立简谱，正文1903页。合订本1908页；矢量五线谱总谱71页（3页前置、66页音乐正文、2页校勘）。完整包附27声部全曲MusicXML、66页SVG、校勘说明、转换审计与本次独立内容、版面和恢复身份复核记录。简谱与五线谱分别对照GB/T46845—2025、GB/T46846—2025适用条款核查。四项源谱编辑判断、震音显示解释和实际核查范围均随谱披露。网站沿用密码查阅方式。",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "f1ad225a05a40b15a1e2736b948f83817c3883c9470d0faee3493d77a9ff5993",
+  "content_review_sha256": "a899e3a713b3bc305904f600cb6f1ce4bdaf1aa1e3d7e17c6a38481049dfb2a2",
+  "layout_review_sha256": "4ab8533b2346f281c8c6fc8e6fbfa1c599d3cd369cc626d076806bbe79a07733",
+  "part_count": 108,
+  "parts": [
+    {
+      "filename": "P01_梆笛_固定调_带主旋律.pdf",
+      "bytes": 999221,
+      "sha256": "37df7705956c1a2fc8eacc3017cdcad0c7e0e9c43383e71c83c0cd811498c7e7",
+      "pages": 26
+    },
+    {
+      "filename": "P02_曲笛_固定调_带主旋律.pdf",
+      "bytes": 929104,
+      "sha256": "1d07540f1ed05f60afa9ef2fd25fe1882e247604eb834fa84bcfd2d87bb2c7ec",
+      "pages": 25
+    },
+    {
+      "filename": "P03_高音笙_固定调_带主旋律.pdf",
+      "bytes": 1003957,
+      "sha256": "118e1fadbb02dc5891112b6baf818ae85566cfee3b98a17d85b33d8170e359dd",
+      "pages": 29
+    },
+    {
+      "filename": "P04_中音笙_固定调_带主旋律.pdf",
+      "bytes": 947369,
+      "sha256": "197bcc088acab2a0e618925007e5fadf62161f64c27880978bf783160adea545",
+      "pages": 30
+    },
+    {
+      "filename": "P05_管子_固定调_带主旋律.pdf",
+      "bytes": 828619,
+      "sha256": "22a2dc6b3cb6476360375986c2ee7f311146b6c4174f5c3a918921675275dc2d",
+      "pages": 24
+    },
+    {
+      "filename": "P06_高音唢呐_固定调_带主旋律.pdf",
+      "bytes": 819451,
+      "sha256": "2ca6b9c2cab2776893dbf96cb3cd32ba8e26f090c52d7ccfe450b0bae308f377",
+      "pages": 24
+    },
+    {
+      "filename": "P07_中音唢呐_固定调_带主旋律.pdf",
+      "bytes": 800662,
+      "sha256": "2e0d5638f25ed638f247188688463e53ed66759ec3626bcb77b4e3446d226f6a",
+      "pages": 23
+    },
+    {
+      "filename": "P08_次中音唢呐_固定调_带主旋律.pdf",
+      "bytes": 764726,
+      "sha256": "958d11cd4d7d4509b4fd1dbd21396ca32c2ce67c312c043270ca8442a7a4ed49",
+      "pages": 23
+    },
+    {
+      "filename": "P09_定音鼓_固定调_带主旋律.pdf",
+      "bytes": 939469,
+      "sha256": "4b7045b248d05a375219982c48a2ee4f157f234c76013c296c1ff77d394dc52a",
+      "pages": 26
+    },
+    {
+      "filename": "P10_中国大鼓_固定调_带主旋律.pdf",
+      "bytes": 798926,
+      "sha256": "18264dd7e96ebd77b369ebfecfb72d51e53175b254c4c34b624c342fd9aa59e8",
+      "pages": 27
+    },
+    {
+      "filename": "P11_拍板_固定调_带主旋律.pdf",
+      "bytes": 769424,
+      "sha256": "123b3d4e274479dcdff68715aff44c5861147859f23e4241561702d6d15ed328",
+      "pages": 26
+    },
+    {
+      "filename": "P12_小堂鼓_固定调_带主旋律.pdf",
+      "bytes": 799064,
+      "sha256": "937fcf94fab85268093a737a84e28499f06428b61574a61c36fb8a0a4b5c4beb",
+      "pages": 27
+    },
+    {
+      "filename": "P13_排鼓_固定调_带主旋律.pdf",
+      "bytes": 812960,
+      "sha256": "36b8a72387cc5eb222a9ff46a58dd73ac6eb6ebabaa6a12bb52ec37bf3c2297a",
+      "pages": 27
+    },
+    {
+      "filename": "P14_通通鼓_固定调_带主旋律.pdf",
+      "bytes": 782595,
+      "sha256": "62aefef5c4092fb25cf3747b37078ad1a56a42a193419564ed414774983fb9c6",
+      "pages": 26
+    },
+    {
+      "filename": "P15_花盆鼓_固定调_带主旋律.pdf",
+      "bytes": 767262,
+      "sha256": "c3aa04b33d68c8527ee07c7ee485b208cbe1ce6e59d7a7b753db0ea96f39479c",
+      "pages": 24
+    },
+    {
+      "filename": "P16_小军鼓_固定调_带主旋律.pdf",
+      "bytes": 791493,
+      "sha256": "8c58904c9febec3e0f09d2731de5c282a724c7a915d9cc61ba5e7d78b433553a",
+      "pages": 25
+    },
+    {
+      "filename": "P17_扬琴_固定调_带主旋律.pdf",
+      "bytes": 1002015,
+      "sha256": "7dc8b212a9b354536e5ef5e49a867a5cd1ef72f6a4667a6e60f32cbe13735df2",
+      "pages": 30
+    },
+    {
+      "filename": "P18_柳琴_固定调_带主旋律.pdf",
+      "bytes": 1037196,
+      "sha256": "276d9c74eac7f46343878be38f97fbeba3e2f1fae8c1c16e02ce079b16e1d4ad",
+      "pages": 28
+    },
+    {
+      "filename": "P19_琵琶_固定调_带主旋律.pdf",
+      "bytes": 971235,
+      "sha256": "2d9a7246e22acbaf0660c86e64235e592a882d7e27d68eac05258243898bf25e",
+      "pages": 31
+    },
+    {
+      "filename": "P20_中阮_固定调_带主旋律.pdf",
+      "bytes": 1084945,
+      "sha256": "1e4f2cfddc4ff480093dc2467c481caaedb6153d49902ed9108e97d31fc11988",
+      "pages": 32
+    },
+    {
+      "filename": "P21_三弦_固定调_带主旋律.pdf",
+      "bytes": 988592,
+      "sha256": "345da9733f486ad23fb3b19cd4c4d7b3522b64fa6cf32abd55f5f408423705a7",
+      "pages": 29
+    },
+    {
+      "filename": "P22_大阮_固定调_带主旋律.pdf",
+      "bytes": 1083426,
+      "sha256": "72dc1e8a9200dbadb925099a1ae3419168efd916cf8e2f3dd24f2ac43006ed22",
+      "pages": 30
+    },
+    {
+      "filename": "P23_高胡_固定调_带主旋律.pdf",
+      "bytes": 951122,
+      "sha256": "38692639281adc3431f1689d80c993485813c086926ddca348ea332be62b1385",
+      "pages": 26
+    },
+    {
+      "filename": "P24_二胡_固定调_带主旋律.pdf",
+      "bytes": 925457,
+      "sha256": "361218dcc2f78da77bbd2323caf0dcfa5651e09b12f94ebabcb0a1a8f8bceb9a",
+      "pages": 26
+    },
+    {
+      "filename": "P25_中胡_固定调_带主旋律.pdf",
+      "bytes": 879794,
+      "sha256": "65d4d826fb9cb3aa2cbe84c0eb095688b513ecbc1f5f8e1b2042e72a18aac35d",
+      "pages": 28
+    },
+    {
+      "filename": "P26_大提琴_固定调_带主旋律.pdf",
+      "bytes": 944806,
+      "sha256": "cea5f731cc45321e5f8330543a4c9eccb86b21cfc59cea3a3c626b7cb6bf10ce",
+      "pages": 26
+    },
+    {
+      "filename": "P27_低音提琴_固定调_带主旋律.pdf",
+      "bytes": 929548,
+      "sha256": "532e0275339f235071ffa01de938ad73c805ea77561cca4f7bfc5c35d7483b86",
+      "pages": 26
+    },
+    {
+      "filename": "P01_梆笛_首调_带主旋律.pdf",
+      "bytes": 933716,
+      "sha256": "e2b97f35bd1947ab09282ee1cd4f5f1dd725667857af04cdf919e8ee9f7ed17a",
+      "pages": 26
+    },
+    {
+      "filename": "P02_曲笛_首调_带主旋律.pdf",
+      "bytes": 865407,
+      "sha256": "3ca1cb8cee4275533615bf5f3e33e9b33ba38d28a73ac1a5a5c6f8445d03c53a",
+      "pages": 25
+    },
+    {
+      "filename": "P03_高音笙_首调_带主旋律.pdf",
+      "bytes": 936387,
+      "sha256": "21426fef509206c6327ccf43e30bf1d0b97d1ca02a2718a7835e03ba9d1fe75b",
+      "pages": 29
+    },
+    {
+      "filename": "P04_中音笙_首调_带主旋律.pdf",
+      "bytes": 918104,
+      "sha256": "6a3f046b8943b8a80c5e1a345d4d1eeec99211c17ff1efe35cd50f6db2a7f97c",
+      "pages": 30
+    },
+    {
+      "filename": "P05_管子_首调_带主旋律.pdf",
+      "bytes": 781557,
+      "sha256": "e42928de60076f733137a1c4a31646b019c63b258753de6d4f95d2b9797f54bb",
+      "pages": 23
+    },
+    {
+      "filename": "P06_高音唢呐_首调_带主旋律.pdf",
+      "bytes": 769845,
+      "sha256": "3d659c83938fef6379a1b96a2fe52f721dfcb0a81868c507ed395b449b27c63a",
+      "pages": 23
+    },
+    {
+      "filename": "P07_中音唢呐_首调_带主旋律.pdf",
+      "bytes": 751952,
+      "sha256": "65b4cf386073d8290a6c19407a087394b0d4927faa6eb589e2c55d90cfa275f4",
+      "pages": 22
+    },
+    {
+      "filename": "P08_次中音唢呐_首调_带主旋律.pdf",
+      "bytes": 732277,
+      "sha256": "123db49ebe163a29ecd2848870ae0eb91c69a65eea57319f190c34d0f0f3e8f7",
+      "pages": 23
+    },
+    {
+      "filename": "P09_定音鼓_首调_带主旋律.pdf",
+      "bytes": 905687,
+      "sha256": "d786829e224996a726355e1c0dc3c9db8bfba42d86b494ace00019c433a48544",
+      "pages": 25
+    },
+    {
+      "filename": "P10_中国大鼓_首调_带主旋律.pdf",
+      "bytes": 764057,
+      "sha256": "f213eb328fa785e9af0c937ffb7458148e47c4ad5f6167ac10e688b7aad517c2",
+      "pages": 26
+    },
+    {
+      "filename": "P11_拍板_首调_带主旋律.pdf",
+      "bytes": 733867,
+      "sha256": "9098a3f682c275ac2ff3eb278e53111afcc85cb082b953a6f9e936c9ac3cd139",
+      "pages": 25
+    },
+    {
+      "filename": "P12_小堂鼓_首调_带主旋律.pdf",
+      "bytes": 765799,
+      "sha256": "1a6b4c75956562cd757c91bbe4f4696482a83983c462f35f0f7ac7eca18874cc",
+      "pages": 27
+    },
+    {
+      "filename": "P13_排鼓_首调_带主旋律.pdf",
+      "bytes": 777903,
+      "sha256": "a88e388b05a1b98c9e480ef5b48a11e1e2520c28bbb2908077cd7a05362c9d7e",
+      "pages": 27
+    },
+    {
+      "filename": "P14_通通鼓_首调_带主旋律.pdf",
+      "bytes": 747714,
+      "sha256": "13ef753458f878b40ea9ad308ea12a5b39a1c5ac665fac4a43ebecadbd874e9b",
+      "pages": 26
+    },
+    {
+      "filename": "P15_花盆鼓_首调_带主旋律.pdf",
+      "bytes": 730989,
+      "sha256": "a9eb561a0a08b243907ceac0b91a5c65e782cb6091953b77643a6dda5ac62e4a",
+      "pages": 24
+    },
+    {
+      "filename": "P16_小军鼓_首调_带主旋律.pdf",
+      "bytes": 757268,
+      "sha256": "5d453b20d731762ed2de4a990008bfc48c9cc1158951a5c29d5e752645cd68a5",
+      "pages": 25
+    },
+    {
+      "filename": "P17_扬琴_首调_带主旋律.pdf",
+      "bytes": 949247,
+      "sha256": "939d5a1a1e39be9087981d954cf4d7fd54752b767099e352a4cdf2749c228080",
+      "pages": 30
+    },
+    {
+      "filename": "P18_柳琴_首调_带主旋律.pdf",
+      "bytes": 967176,
+      "sha256": "65092c09f1c7aa67c5cafa4685f6a34979001005431427707a681dc5b7d8c1df",
+      "pages": 27
+    },
+    {
+      "filename": "P19_琵琶_首调_带主旋律.pdf",
+      "bytes": 921333,
+      "sha256": "62b6655c335769fa004071c5af4fced56f08a9c681f24856402799ab568bbcf5",
+      "pages": 31
+    },
+    {
+      "filename": "P20_中阮_首调_带主旋律.pdf",
+      "bytes": 1057665,
+      "sha256": "ce657cd36463ab779b97b2b968c4285e5c13d0bafe99e02a137c0502ec10b3d5",
+      "pages": 32
+    },
+    {
+      "filename": "P21_三弦_首调_带主旋律.pdf",
+      "bytes": 982560,
+      "sha256": "6ad9d5723374d56ff14f5ec813d5c6a65da123bb8f72e58cd3b1a3a3d8652b98",
+      "pages": 29
+    },
+    {
+      "filename": "P22_大阮_首调_带主旋律.pdf",
+      "bytes": 1079170,
+      "sha256": "df528aa11819af56a813dc697b3ba2bf72abd7236ee438e87941e13b336d3c3a",
+      "pages": 30
+    },
+    {
+      "filename": "P23_高胡_首调_带主旋律.pdf",
+      "bytes": 888588,
+      "sha256": "199f169d5aabd99e69665315c1e0b9ca22acc43c28d4078fe814c5e3205cf3e3",
+      "pages": 25
+    },
+    {
+      "filename": "P24_二胡_首调_带主旋律.pdf",
+      "bytes": 862860,
+      "sha256": "173d804ced63c16d2ce9854ad4ac57a2fffd7d4fb506824ecf6bf4f05d0703c6",
+      "pages": 25
+    },
+    {
+      "filename": "P25_中胡_首调_带主旋律.pdf",
+      "bytes": 844124,
+      "sha256": "6d7001a2b404899486a259ff156e60f848b4f403e87e2e4af86e70686fab27e9",
+      "pages": 27
+    },
+    {
+      "filename": "P26_大提琴_首调_带主旋律.pdf",
+      "bytes": 926661,
+      "sha256": "83367f2b84983354de704acfb627c343546c3e450a1ebeb0a203e231d46ae3dc",
+      "pages": 26
+    },
+    {
+      "filename": "P27_低音提琴_首调_带主旋律.pdf",
+      "bytes": 907494,
+      "sha256": "b1b58b2de0d7bdb93a658d9a99c83054f2976633ab75bbc2aa5a0cf3aea0f6ff",
+      "pages": 26
+    },
+    {
+      "filename": "P01_梆笛_固定调_不带主旋律.pdf",
+      "bytes": 471818,
+      "sha256": "2ed22a3699577efd1713ae7d12d4e619d4fe1e9b0a9bcb662d4443a5629edb0c",
+      "pages": 8
+    },
+    {
+      "filename": "P02_曲笛_固定调_不带主旋律.pdf",
+      "bytes": 405519,
+      "sha256": "934479fd6edae7484876084fafade23481ee3dfd9d7b577a9a51ef87a67021c7",
+      "pages": 9
+    },
+    {
+      "filename": "P03_高音笙_固定调_不带主旋律.pdf",
+      "bytes": 470730,
+      "sha256": "9f632cee6a109dea9e762d7f809f4adc043883a73767bb81152f62e4ef60ef5f",
+      "pages": 11
+    },
+    {
+      "filename": "P04_中音笙_固定调_不带主旋律.pdf",
+      "bytes": 406842,
+      "sha256": "791984da71b7ed1f87dfca3f2a2607ac6a8a3192de830fdb3b31bfbeb4ad85aa",
+      "pages": 11
+    },
+    {
+      "filename": "P05_管子_固定调_不带主旋律.pdf",
+      "bytes": 299216,
+      "sha256": "54ac1312912492a37a968f894667eccaa0a390e74af223f9effd86d0180eb3e3",
+      "pages": 6
+    },
+    {
+      "filename": "P06_高音唢呐_固定调_不带主旋律.pdf",
+      "bytes": 287931,
+      "sha256": "cdac730768e8afcb0a548fe6cf616a598c95c8e48982c73bb26402f8a461b1c0",
+      "pages": 5
+    },
+    {
+      "filename": "P07_中音唢呐_固定调_不带主旋律.pdf",
+      "bytes": 268971,
+      "sha256": "312521e2b4517da2967020c86054026af40893caed56d42cb511c5e057d1dce0",
+      "pages": 5
+    },
+    {
+      "filename": "P08_次中音唢呐_固定调_不带主旋律.pdf",
+      "bytes": 232667,
+      "sha256": "8f804602e13edd2b65dfe1e5c93e7c52dfd16f6cba68e6c3f61c8bfa49f637d3",
+      "pages": 5
+    },
+    {
+      "filename": "P09_定音鼓_固定调_不带主旋律.pdf",
+      "bytes": 401491,
+      "sha256": "1fdcb9548071f5709d755d61ac744c7f0c1ff49cdebde2ede585a6157881b65e",
+      "pages": 8
+    },
+    {
+      "filename": "P10_中国大鼓_固定调_不带主旋律.pdf",
+      "bytes": 240672,
+      "sha256": "bbb108f92e79aabaeeee57f0768dff598976dd4d175d7e19bd0c0eb98d285b46",
+      "pages": 8
+    },
+    {
+      "filename": "P11_拍板_固定调_不带主旋律.pdf",
+      "bytes": 203324,
+      "sha256": "53444c5b6df00594440527ee72c9db8d7541cd9390a69420ffaedf52b0c8a76f",
+      "pages": 7
+    },
+    {
+      "filename": "P12_小堂鼓_固定调_不带主旋律.pdf",
+      "bytes": 237127,
+      "sha256": "ff7335a6976a4cb9ff690bebd30796935ab0505289293f4659b347b79e53e040",
+      "pages": 9
+    },
+    {
+      "filename": "P13_排鼓_固定调_不带主旋律.pdf",
+      "bytes": 252437,
+      "sha256": "b8d94b0d40615fbce0cd41fc1304715ea173715ddc4f85437c8d7e7b596921ba",
+      "pages": 10
+    },
+    {
+      "filename": "P14_通通鼓_固定调_不带主旋律.pdf",
+      "bytes": 222331,
+      "sha256": "e2b85bdf755ac955eb6a25e393a8e0c1e89d3e928e3418eba05254374f05ac81",
+      "pages": 7
+    },
+    {
+      "filename": "P15_花盆鼓_固定调_不带主旋律.pdf",
+      "bytes": 205499,
+      "sha256": "a6878ed20e724e2cc798829424f5258b6f5a24c154621d0760d691e274660d8c",
+      "pages": 6
+    },
+    {
+      "filename": "P16_小军鼓_固定调_不带主旋律.pdf",
+      "bytes": 225396,
+      "sha256": "b5a2da221776d4e4f5f8e697ceafcfacfe643997c0c72dbcc623f2e1d54cb51a",
+      "pages": 7
+    },
+    {
+      "filename": "P17_扬琴_固定调_不带主旋律.pdf",
+      "bytes": 460066,
+      "sha256": "ca7d0f61098b956e835387d3913ffb2be460c86fcc9e2f0660a6c6879d64daeb",
+      "pages": 12
+    },
+    {
+      "filename": "P18_柳琴_固定调_不带主旋律.pdf",
+      "bytes": 500008,
+      "sha256": "e7f7053bd58f96634d9e83846a8474bd8f30421ff95293f1ccdfa856659f7626",
+      "pages": 10
+    },
+    {
+      "filename": "P19_琵琶_固定调_不带主旋律.pdf",
+      "bytes": 432691,
+      "sha256": "a76a79bd5b82600d853249217281e49f69604149908d179359d0230b19c69dbd",
+      "pages": 12
+    },
+    {
+      "filename": "P20_中阮_固定调_不带主旋律.pdf",
+      "bytes": 536306,
+      "sha256": "566595c5810bb03a5060baa76b1110f2d668fabe22051d22b08a07002db4219c",
+      "pages": 13
+    },
+    {
+      "filename": "P21_三弦_固定调_不带主旋律.pdf",
+      "bytes": 445416,
+      "sha256": "ef2cfed410025e160603f3304c9c9d015de010d2409c1daa3578e08e1f839af8",
+      "pages": 10
+    },
+    {
+      "filename": "P22_大阮_固定调_不带主旋律.pdf",
+      "bytes": 538952,
+      "sha256": "e73a3734ecb6f3e4906153660901516a577cef8376b58ffae4929c62c3e50c40",
+      "pages": 11
+    },
+    {
+      "filename": "P23_高胡_固定调_不带主旋律.pdf",
+      "bytes": 419597,
+      "sha256": "d9f7121f492d2ac528326c951b6c8e7166d4248c7c8b47c7a07da6924661718f",
+      "pages": 8
+    },
+    {
+      "filename": "P24_二胡_固定调_不带主旋律.pdf",
+      "bytes": 399362,
+      "sha256": "51920381a250629700d138f77f00ce819f2aacedeed26c542ad9ae41f8ab6c9f",
+      "pages": 9
+    },
+    {
+      "filename": "P25_中胡_固定调_不带主旋律.pdf",
+      "bytes": 346018,
+      "sha256": "94468f2d71c25dc4e27f0db696d6c25458eb47ee29f98a789280ddf56a9a5d8c",
+      "pages": 10
+    },
+    {
+      "filename": "P26_大提琴_固定调_不带主旋律.pdf",
+      "bytes": 411339,
+      "sha256": "6430094f28f5c45e7fd2d0daddf4246706496dd4bc55dc8755e581bf100030a9",
+      "pages": 9
+    },
+    {
+      "filename": "P27_低音提琴_固定调_不带主旋律.pdf",
+      "bytes": 396007,
+      "sha256": "000c05188c46c1ecc44cfd9c177a1854d567249dce49c7429f2c42d91218516c",
+      "pages": 8
+    },
+    {
+      "filename": "P01_梆笛_首调_不带主旋律.pdf",
+      "bytes": 442602,
+      "sha256": "b8f25484f1601f94504d8eafcb95fe9fc42ac4a46be89d3da12fed41dc55eedf",
+      "pages": 8
+    },
+    {
+      "filename": "P02_曲笛_首调_不带主旋律.pdf",
+      "bytes": 375247,
+      "sha256": "fcf59f12debe7067af9f530c451191650287f90fb2ae89244913040b1fb23641",
+      "pages": 9
+    },
+    {
+      "filename": "P03_高音笙_首调_不带主旋律.pdf",
+      "bytes": 438677,
+      "sha256": "d511c3bb3222eeb52cd976d5e141ddffafa21cffe3f9028a43a0e7b1851e6dd4",
+      "pages": 10
+    },
+    {
+      "filename": "P04_中音笙_首调_不带主旋律.pdf",
+      "bytes": 413722,
+      "sha256": "2940a8d16348aead208f25b1a2dd9e7ddb1e0313c1dbcfd30fa0b5c569454e10",
+      "pages": 11
+    },
+    {
+      "filename": "P05_管子_首调_不带主旋律.pdf",
+      "bytes": 287952,
+      "sha256": "ba85b38d7ae6e10f144df423d1ed9413e17a6e5813c88f6313717d995e7faaac",
+      "pages": 6
+    },
+    {
+      "filename": "P06_高音唢呐_首调_不带主旋律.pdf",
+      "bytes": 275019,
+      "sha256": "862d274e5dfd4ec28e3e7a7eaa20ab8f25140284588c6a4b2102e238b6528993",
+      "pages": 5
+    },
+    {
+      "filename": "P07_中音唢呐_首调_不带主旋律.pdf",
+      "bytes": 256507,
+      "sha256": "d16d2b2fa3c4d3ef547aa55498ae2632584d4c3c5e9853ad311866371699b224",
+      "pages": 5
+    },
+    {
+      "filename": "P08_次中音唢呐_首调_不带主旋律.pdf",
+      "bytes": 236331,
+      "sha256": "b75ba6b87e47981b80bfdc9c0eed0ad1dfac793b1f8c6435dea2988f5374b8f2",
+      "pages": 5
+    },
+    {
+      "filename": "P09_定音鼓_首调_不带主旋律.pdf",
+      "bytes": 404931,
+      "sha256": "43273ff29a991fb9e508884249ef71f2b5c50e48da26130a39b3f5c1bb88a193",
+      "pages": 8
+    },
+    {
+      "filename": "P10_中国大鼓_首调_不带主旋律.pdf",
+      "bytes": 241066,
+      "sha256": "d91e6bd661581b005510908ba2c31b80477c1b71f04afcdb09963f9636ca6b2f",
+      "pages": 8
+    },
+    {
+      "filename": "P11_拍板_首调_不带主旋律.pdf",
+      "bytes": 203702,
+      "sha256": "a2da2a490a5a23b5cff49b6568fa302649b0d1ff29cfd91a6d51771127bc74f3",
+      "pages": 7
+    },
+    {
+      "filename": "P12_小堂鼓_首调_不带主旋律.pdf",
+      "bytes": 237553,
+      "sha256": "0d1de2c63cbf75a4982ccf9faa3889572bb39cd86030742835fdf86420b24585",
+      "pages": 9
+    },
+    {
+      "filename": "P13_排鼓_首调_不带主旋律.pdf",
+      "bytes": 252879,
+      "sha256": "a0eacc222fcb3306bb8ff3f1ca38bd842c797ba1cd0997c830c7b560b6c775a7",
+      "pages": 10
+    },
+    {
+      "filename": "P14_通通鼓_首调_不带主旋律.pdf",
+      "bytes": 222757,
+      "sha256": "2f00552b0de4925c79c028720730cb3efb96cfabf041a12e26f47bc98271683b",
+      "pages": 7
+    },
+    {
+      "filename": "P15_花盆鼓_首调_不带主旋律.pdf",
+      "bytes": 205941,
+      "sha256": "2eba8f7eb041239f3c96b9c123df685a9b14ef57698dbb15deea7e76a0ce3fc4",
+      "pages": 6
+    },
+    {
+      "filename": "P16_小军鼓_首调_不带主旋律.pdf",
+      "bytes": 225854,
+      "sha256": "72859e19f19eed0a5026e955ddb4aab0a00f3e5728b28694023c7c1178d26968",
+      "pages": 7
+    },
+    {
+      "filename": "P17_扬琴_首调_不带主旋律.pdf",
+      "bytes": 442514,
+      "sha256": "512e732ce6655d8e5a067951645e9d2ce6d89119712f59622e6192430d4374ed",
+      "pages": 12
+    },
+    {
+      "filename": "P18_柳琴_首调_不带主旋律.pdf",
+      "bytes": 462738,
+      "sha256": "1263a0a0ef8b90d0cbfaeafe7c00820d3631d7876ab55babddcc2dfcfb0ccaf6",
+      "pages": 9
+    },
+    {
+      "filename": "P19_琵琶_首调_不带主旋律.pdf",
+      "bytes": 414478,
+      "sha256": "b3f7d76b8025396af1a775d29091a4c5c6c8dbb14c4d73908580a9163a946c92",
+      "pages": 11
+    },
+    {
+      "filename": "P20_中阮_首调_不带主旋律.pdf",
+      "bytes": 543362,
+      "sha256": "ecc9d033644b0df536fc02b9b97f418c0f3c2b5e343dfa1b4e67672c22866424",
+      "pages": 13
+    },
+    {
+      "filename": "P21_三弦_首调_不带主旋律.pdf",
+      "bytes": 473480,
+      "sha256": "8d64d33957122ed1cc2bbf18e33d5eb49fa81b0c550c2ab73148da7fa2064a69",
+      "pages": 10
+    },
+    {
+      "filename": "P22_大阮_首调_不带主旋律.pdf",
+      "bytes": 567672,
+      "sha256": "7b4b27ccdbaf3356b9238866e4d85f74030921c983d2a9898c8630a69b52001e",
+      "pages": 11
+    },
+    {
+      "filename": "P23_高胡_首调_不带主旋律.pdf",
+      "bytes": 394989,
+      "sha256": "ed9933042142d6db94ffc5f28a06efea438509784f72261ebb6128ccc577cb6e",
+      "pages": 8
+    },
+    {
+      "filename": "P24_二胡_首调_不带主旋律.pdf",
+      "bytes": 374114,
+      "sha256": "56de48ec4de9dd3f1fbca20d39d078b850f92e7df28d0784a30c86dea2dfaa80",
+      "pages": 9
+    },
+    {
+      "filename": "P25_中胡_首调_不带主旋律.pdf",
+      "bytes": 345974,
+      "sha256": "d86db4d5670598546d9c3350a683069c6b0dedd88d490b2ddf970c3cab056d40",
+      "pages": 10
+    },
+    {
+      "filename": "P26_大提琴_首调_不带主旋律.pdf",
+      "bytes": 428811,
+      "sha256": "69a56fef9db31df345652d3132a1a11b161ec14b65f7f601fea32faa3b7ce20a",
+      "pages": 9
+    },
+    {
+      "filename": "P27_低音提琴_首调_不带主旋律.pdf",
+      "bytes": 410566,
+      "sha256": "79eaa2a675fe1448d7ffc0f3ed15bb2a2323f31f4ce49d2dc700e88006383374",
+      "pages": 8
+    }
+  ],
+  "complete_member_count": 640,
+  "assets": [
+    {
+      "bytes": 53292098,
+      "sha256": "81c9225ea999191eb4ce50d44bb4676ebf2396478edaef1a4044688534daae59",
+      "pages": 1908,
+      "name": "long-wu-combined.pdf",
+      "chunks": [
+        {
+          "path": "chunks/long-wu-combined.pdf/0001.b64",
+          "bytes": 5592409,
+          "sha256": "2a9d97fad5c5175e679bc4d28b46eb3b7e8102c0202854711c7cd86aa08a29e4"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0002.b64",
+          "bytes": 5592409,
+          "sha256": "7172a9f2c5604379b6ed0d91b2cfe1966c33cdf0d2e2f67629f0853f2d4462c1"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0003.b64",
+          "bytes": 5592409,
+          "sha256": "cdfd25b64cd346cdf553847eb576096f5da464859850749b3be89bfd1bfe9c5a"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0004.b64",
+          "bytes": 5592409,
+          "sha256": "2f591f44b72aea3bfffc76c7d68a8c6ca8cf8f7f8dd9d3854b360e2b6f0d4c77"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0005.b64",
+          "bytes": 5592409,
+          "sha256": "4dc2b57288f7d6c5715baf7a8123882379b6b0b5346a997379dfd8b7ac73f4a9"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0006.b64",
+          "bytes": 5592409,
+          "sha256": "71d9b9ec66485933dc51b5d65c121aa78523f57b42f155a00d4a03d827dd3fbd"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0007.b64",
+          "bytes": 5592409,
+          "sha256": "af0686e98bf71d0b6e539b00e56e6d49448d17aa7e41e8cdb13b6ddb9066a17e"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0008.b64",
+          "bytes": 5592409,
+          "sha256": "1f26b009e0dc51ddbfbffa13dc649dfb5468ef90a7911816a9fffef13ab7abd5"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0009.b64",
+          "bytes": 5592409,
+          "sha256": "d706a78f67729d59f6d1a63465fc8d80c59d95397f464353f95afa835cf39c13"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0010.b64",
+          "bytes": 5592409,
+          "sha256": "4cb998b60a90e5640cc1bc5a43ed4566386d7b1f18bf0b95fd3573c22a1ec9bf"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0011.b64",
+          "bytes": 5592409,
+          "sha256": "43fe8a131af40d90b6ebb23828d0bc1c63920b29c31a99c8fc37e7ca03bcdd11"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0012.b64",
+          "bytes": 5592409,
+          "sha256": "3e7702c0306f88e5a49529968aaebd2e858e3af76888161bdf9f217059801f99"
+        },
+        {
+          "path": "chunks/long-wu-combined.pdf/0013.b64",
+          "bytes": 3947269,
+          "sha256": "6e6a521e6fa43f76f54ea3e7e7f66e9e17acc0f79e5ac5974b55fbdbf1a96c0e"
+        }
+      ]
+    },
+    {
+      "bytes": 17875272,
+      "sha256": "aa915022e91088b78f086143ea96bbf7660a7f738459824fbbe40af4f0ce24d5",
+      "pages": 71,
+      "name": "long-wu-staff-full-score.pdf",
+      "chunks": [
+        {
+          "path": "chunks/long-wu-staff-full-score.pdf/0001.b64",
+          "bytes": 5592409,
+          "sha256": "3ca99355547d45c5a93e1136b70064b6afa2b3aae7e5406a6a84f3c63b5f0623"
+        },
+        {
+          "path": "chunks/long-wu-staff-full-score.pdf/0002.b64",
+          "bytes": 5592409,
+          "sha256": "c5d8fe5c053fa3fd5c235112e7b2da218483ec703c9fdd1412b396ba2fce029d"
+        },
+        {
+          "path": "chunks/long-wu-staff-full-score.pdf/0003.b64",
+          "bytes": 5592409,
+          "sha256": "f5a9c4bdc82d98017588acccc03215c08d91b3994e2c53320e6bb6db3682164b"
+        },
+        {
+          "path": "chunks/long-wu-staff-full-score.pdf/0004.b64",
+          "bytes": 5592409,
+          "sha256": "d37b9e4061b75c839a52f32d0da18e3bc24bd26de2e921e94a59180cd8161125"
+        },
+        {
+          "path": "chunks/long-wu-staff-full-score.pdf/0005.b64",
+          "bytes": 1464077,
+          "sha256": "c2372b842248d1978f78843bd92ac370ace453a1f93f4a1dfe6761ea5fb003a0"
+        }
+      ]
+    },
+    {
+      "bytes": 66925694,
+      "sha256": "5cd9911a257ae917fa2a2115f8846e34412d2c69ce7f81fe770f14eb88e701f4",
+      "name": "long-wu-parts-01.zip",
+      "chunks": [
+        {
+          "path": "chunks/long-wu-parts-01.zip/0001.b64",
+          "bytes": 5592409,
+          "sha256": "fb3f1ac7cabf8bda11b8b9ebfbd402780f96dc9991cdeae4132c2bda1739e1fd"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0002.b64",
+          "bytes": 5592409,
+          "sha256": "fc7b4fe32789af2343041ce36934bc69085a75ef4e26e12bb5b3d547db1e5b81"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0003.b64",
+          "bytes": 5592409,
+          "sha256": "cf1f28db988d24379ab049740a01397649cd0188f5329cb8c459af5180786ba9"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0004.b64",
+          "bytes": 5592409,
+          "sha256": "e92ba04cc15180da290e2301a3a50f0cdb78d1f4230862b154c666869ebfc917"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0005.b64",
+          "bytes": 5592409,
+          "sha256": "bffad6b7b0045a35b145d5d5eec0c52a7496b8e102a484d439ebf7dc1f871676"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0006.b64",
+          "bytes": 5592409,
+          "sha256": "2d6cafe36751d461c848b4c577907030bc8c1bb08492853ae6234477e669f5c0"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0007.b64",
+          "bytes": 5592409,
+          "sha256": "45255f10dc6107e9ebe58303aa0c91f93e0e77d56fa054e315c37f5037e7dcf0"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0008.b64",
+          "bytes": 5592409,
+          "sha256": "85f29959970c2176433f7a8c45c6ae96751b8868a063e885f05a6b7bf0577f11"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0009.b64",
+          "bytes": 5592409,
+          "sha256": "f67711094101dd81c37a93e26bde982c6451a1bfd4483731163126445b52de0b"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0010.b64",
+          "bytes": 5592409,
+          "sha256": "3f4c3c114353178361dfee4b7bbb18b74eb12bd5f77fa14bf43291a406044b15"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0011.b64",
+          "bytes": 5592409,
+          "sha256": "7916db2934ff50bc86a53577ba3b965acd36380f72ab3a720742241a079f56f6"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0012.b64",
+          "bytes": 5592409,
+          "sha256": "3ade2c5ab91b51878ae685f3b2a8e7866d6935116d5708cc8f1c762091077897"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0013.b64",
+          "bytes": 5592409,
+          "sha256": "a3d62e88d61d055c7969a553886df8172b0ecec1b9ce5317489e62fcdb939b67"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0014.b64",
+          "bytes": 5592409,
+          "sha256": "eae466d1c236332b46e6520882a5b90b4b933f539efb0a3de9dccdb2bf1d27b5"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0015.b64",
+          "bytes": 5592409,
+          "sha256": "4acee340dfbcba029341b1ea7b11256913e0df9bbb687cec6a0174ad11e2dc5a"
+        },
+        {
+          "path": "chunks/long-wu-parts-01.zip/0016.b64",
+          "bytes": 5348181,
+          "sha256": "25bc4bf276546f53f0115257492b24dd32e188df68ad6af44ce8c879e81b770f"
+        }
+      ]
+    },
+    {
+      "bytes": 175888336,
+      "sha256": "70d2e7cebe575912474c0b5425efd1764dfcaf61a4632eebcd1550f68e9ba6d8",
+      "name": "long-wu-complete-protected.zip",
+      "chunks": [
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0001.b64",
+          "bytes": 5592409,
+          "sha256": "a34f1ca351d75a4b3425085747de428aacba7ab1a2bbf1dd87d829079419408f"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0002.b64",
+          "bytes": 5592409,
+          "sha256": "f0422ea1e3e47fe30d85fe35742a63b3b221980f4ff2e505534d6f745a8afe91"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0003.b64",
+          "bytes": 5592409,
+          "sha256": "4a51006ff26fb6c83b5c5f65e1f06ab4fce04aa15d618052ee215d95f27226a2"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0004.b64",
+          "bytes": 5592409,
+          "sha256": "05af0624a14ff413379c67c6a5a3ae91c28af2a7dac183a8ed2e2a5351082835"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0005.b64",
+          "bytes": 5592409,
+          "sha256": "f05b770977298f4337fba49698bbd2315c4e7e1616789bd31413fc16bcb7ec9a"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0006.b64",
+          "bytes": 5592409,
+          "sha256": "81c90c44fa9569ac5583c5dee2351fe265977685f08115f9604748c0bff42113"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0007.b64",
+          "bytes": 5592409,
+          "sha256": "d65e853bceb9d5768488929aae5e73855df0cc6179e8e1668ee9ea0878c3b710"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0008.b64",
+          "bytes": 5592409,
+          "sha256": "52ba96912b24af180de11cf6e4e0de40407e36bbe1b66e295bc870e9be1ef4af"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0009.b64",
+          "bytes": 5592409,
+          "sha256": "1286e2c814bfa3585d709823446eee2da5edd93dfa1ce89c791a3de9c78d4f42"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0010.b64",
+          "bytes": 5592409,
+          "sha256": "a9c3c7fa72dfd5483601a830131d7d8a4d37b751ffff9c16b30d96d80b1e98d8"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0011.b64",
+          "bytes": 5592409,
+          "sha256": "53237ad2a26aa5c3a40fa944242f9cb58553fe391a12a5acaae13014d6f6ec16"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0012.b64",
+          "bytes": 5592409,
+          "sha256": "75bcdf1390149e714a63ecf7e13cd6a750c7c1e6271d90a0926d51cd514ee24d"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0013.b64",
+          "bytes": 5592409,
+          "sha256": "a7c9f37f8fe930338b4c6ebb44cbbb958afcad8339cb0ed8f8cf7cf46aef3c47"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0014.b64",
+          "bytes": 5592409,
+          "sha256": "f36598ef2a2dea6b3ae07609dbdebf21e02f6b614407ce9fe3788551561dcdde"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0015.b64",
+          "bytes": 5592409,
+          "sha256": "7861613b3fff9e8323a45a1832798896f38a727efe320c75ae17b576349abbcd"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0016.b64",
+          "bytes": 5592409,
+          "sha256": "33542acf97943e8009881f012b0b5b4a9e20e7d43298c1a62a6746dc504f1a71"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0017.b64",
+          "bytes": 5592409,
+          "sha256": "b64c8fae4fbd833fb43447f8717beefc80ab723b6a4aa548ad213098ef85afe2"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0018.b64",
+          "bytes": 5592409,
+          "sha256": "e7659cb279a55bcee3820013084937b4c6b4e8212a27287eaa308b11be0be5e3"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0019.b64",
+          "bytes": 5592409,
+          "sha256": "002b997ef80c64ad17e5fb5a72e844df404368d355452a123f1b5bc04534a95e"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0020.b64",
+          "bytes": 5592409,
+          "sha256": "035c236af007ba102a04ff530aae3a0de27db2d51bb5235e7313e944c316e5e2"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0021.b64",
+          "bytes": 5592409,
+          "sha256": "5a86bd2543ebc2313361452d93c465dbaf12a8377a8fb20c6b68583bdd20106d"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0022.b64",
+          "bytes": 5592409,
+          "sha256": "12e545cd8d2378e145d48f22010d73346d51aa59a79ea476cb56f81a164d2398"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0023.b64",
+          "bytes": 5592409,
+          "sha256": "22bfee05a3aeb8e4191b596f22166ab6b0b35b3533f9114b9ebb12f524e73322"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0024.b64",
+          "bytes": 5592409,
+          "sha256": "ecafae71fc387b41a4d1f05b0d68d91ef199f2b5011c185afcdeb087314ae09b"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0025.b64",
+          "bytes": 5592409,
+          "sha256": "0e43497839d2237aeef1157b8897226d3e3ab9bb86ca6ccf8ecef228536c128f"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0026.b64",
+          "bytes": 5592409,
+          "sha256": "f78e4b73afa1a66e56822d4e12839a5f6904bf3ee5c0b8cf88d2e2e085afe7e7"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0027.b64",
+          "bytes": 5592409,
+          "sha256": "a6880dbed82bcde50de06847cbbbd28f9c40db6e5ac178c5bde88a06e0c2cdad"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0028.b64",
+          "bytes": 5592409,
+          "sha256": "e3ada97c74838dd75f3f20f1e73dac6671384ee053d944c73b9d3c9587e8d942"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0029.b64",
+          "bytes": 5592409,
+          "sha256": "9dc42ff7f3dfb2c14c086e71c60670b9a34e8cc4bd80ee498481cf5193633a48"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0030.b64",
+          "bytes": 5592409,
+          "sha256": "e6c04e12e8246d750540934b8542f8aff246ccd9d3924cd7a211ec146ce9c3ee"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0031.b64",
+          "bytes": 5592409,
+          "sha256": "3e48425a77991c5dcaf23932b9d47fab36959bc810c68502c196668eeec5c761"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0032.b64",
+          "bytes": 5592409,
+          "sha256": "6c9063bda0e24055c011b82fd3a5c21aa38fbfca584eb22bd38e00c452a9a385"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0033.b64",
+          "bytes": 5592409,
+          "sha256": "c61c28fec74a504b030555f031310b1f795d30d5579774ac5bd5d942109cbd5f"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0034.b64",
+          "bytes": 5592409,
+          "sha256": "a40e2fc3fc08610ef660f385b1c86390e59f6816f774bdc43b34cab2fbec5a9e"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0035.b64",
+          "bytes": 5592409,
+          "sha256": "b0c312c75891fe8c46092efd854e0e20ee257f1c0d91e6f86b14e348cac278af"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0036.b64",
+          "bytes": 5592409,
+          "sha256": "038b558a003d7d48f9e9b5f2a8ec4032f57111b749a53ba57da0967b2b9bf251"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0037.b64",
+          "bytes": 5592409,
+          "sha256": "a8328c8167b577d543fc799471b962fda8c585ca5e4aafd7fbc0a8b266230851"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0038.b64",
+          "bytes": 5592409,
+          "sha256": "fd0965b610629f7474ee7004d968b2bc85f2e8f5a14e48f231a0f3b36dbf55ec"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0039.b64",
+          "bytes": 5592409,
+          "sha256": "1a48718af3a71e3b6a120ab2df56f96ff099af72a6632e4b9bfa542b8a10e4f7"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0040.b64",
+          "bytes": 5592409,
+          "sha256": "d4714fb51dab027d7b7a2db6fc8ef9b1271afcc51d9032204667caf8b78e6a3f"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0041.b64",
+          "bytes": 5592409,
+          "sha256": "251bed147c3ee575df3332a910a98e108c81804a3f64e9862f0fbd069d0cc136"
+        },
+        {
+          "path": "chunks/long-wu-complete-protected.zip/0042.b64",
+          "bytes": 5229165,
+          "sha256": "c4784240f147d1cf33a0142e3302e41869e1e8ed10810a8cef40c36c76aebbd8"
+        }
+      ]
+    }
+  ]
+}
