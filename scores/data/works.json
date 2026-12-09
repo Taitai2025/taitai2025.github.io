@@ -3802,5 +3802,76 @@
     },
     "partCount": 784,
     "priority": 0
+  },
+  {
+    "title": "滇西土风三首Ⅲ·祭祀－火把－烈酒",
+    "slug": "dianxi-tufeng-iii",
+    "version": "2026-12-09 · 独立审校版",
+    "note": "郭文景作曲。以指定46页总谱的第三首为底本，保留30个器乐分谱单元、最多33条谱表及261小节。每个单元均有固定调／首调、带／不带旋律提示四版；第三首连续演奏，完整保留原有段落。",
+    "combined": [
+      {
+        "bytes": 28618726,
+        "sha256": "981cf11de7154d9d49e14561f76955afa9f1ce7eac55edd1094e14e2e642bf1d",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dianxi-tufeng-iii-20261209-v1/dianxi-tufeng-iii-combined.pdf",
+        "label": "全套120份简谱分谱合订本",
+        "pages": 1066
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 42919413,
+        "sha256": "f0ed198dd9d992581fa3ee03a5f6a600f8c0fb13ebe432169c81c36c2b04b085",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dianxi-tufeng-iii-20261209-v1/dianxi-tufeng-iii-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 120
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 11900305,
+        "sha256": "ee85b47ca01dded2e58400b0f5af6883673d1fca34d59d6b8c3a56f868bfc254",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dianxi-tufeng-iii-20261209-v1/dianxi-tufeng-iii-staff-full-score.pdf",
+        "label": "矢量五线谱总谱 · 46页音乐及3页说明",
+        "pages": 49
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 136238443,
+        "sha256": "a5aba01485cbe4f43b38d58eee027c8e8bb5f8082ec03daaf5c6d07d198145ea",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-dianxi-tufeng-iii-20261209-v1/dianxi-tufeng-iii-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含MusicXML、SVG与审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "郭文景",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "滇西土风三首",
+      "祭祀",
+      "火把",
+      "烈酒",
+      "郭文景",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "SVG",
+      "30个器乐分谱单元"
+    ],
+    "summary": "30个器乐分谱单元，共120份独立简谱、1060页音乐；合订本1066页，矢量五线谱总谱49页。完整包包含3份MusicXML、46张SVG、源事件记录、校勘说明及独立审查记录。",
+    "quality": "源内容、实际版面及交付文件分别核验，必改项闭合；遮挡与淡印处保留明确校勘身份",
+    "contentReview": "依据GB/T 46845—2025《音乐曲谱出版 简谱 通用规范》和GB/T 46846—2025《音乐曲谱出版 五线谱 通用规范》的适用条款核对，参照《太阳颂》主数字和紧凑行距。各谱行及末行收齐右边界，段落双纵线、终止线及速度提示完整保留，长休止不跨段落与速度变化。现代自由图形不在五线谱国标第1章的适用范围，按原谱轮廓保形并注明。局部小调以6为主音；其余1=C为记谱参照，不宣称全曲C大调。第232、236小节的速度数值46、144明确标注拍值未辨；三弦第237—240小节G还原音等低清编辑读法、未释读字形、打击乐未注音色谱位及旋律摘录边界，详见随谱校勘与独立报告。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "郭文景作曲；用户指定的久梦曲谱同步1080P总谱第三首。原件身份、编辑恢复与逐轮独立审查记录随完整包保留。",
+    "movements": [
+      "Ⅲ·祭祀－火把－烈酒（第1—261小节，连续演奏）"
+    ],
+    "partCount": 120,
+    "priority": 0
   }
 ]
