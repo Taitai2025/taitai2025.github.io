@@ -3350,5 +3350,73 @@
     ],
     "partCount": 76,
     "priority": 0
+  },
+  {
+    "title": "彩云追月（第二稿）",
+    "slug": "caiyun-zhuiyue",
+    "version": "2026-12-08 · 简谱与矢量总谱独立复核版",
+    "note": "任光作曲、彭修文改编，第二稿日期为1996年2月12日。依据指定彭修文作品集第108项、12页归档总谱，保留全曲67小节及原记谱音区。原木鱼谱表拆为小木鱼、大木鱼两份，其他乐器名称沿用原谱。连续单曲，不另造分乐章版本。",
+    "combined": [
+      {
+        "bytes": 3988631,
+        "sha256": "0f76472c656112b2f600331405241bd8fd82fc9d246395fa95ee9363c2fe997e",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caiyun-zhuiyue-20261208-v1/caiyun-zhuiyue-combined.pdf",
+        "label": "全套76份简谱分谱合订本",
+        "pages": 181
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 11270299,
+        "sha256": "a6a3097a662b1decb0d48f9de8e6ca87373f6774995be6d25fa1d5d07356e25a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caiyun-zhuiyue-20261208-v1/caiyun-zhuiyue-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 76
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 1716149,
+        "sha256": "71797d24a37f5b7eaeec87629b6b7981d9298b849499a68aa6f885a4e523a62d",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caiyun-zhuiyue-20261208-v1/caiyun-zhuiyue-staff-full-score.pdf",
+        "label": "矢量五线谱总谱 · 封面、编制及10页音乐",
+        "pages": 12
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 20338366,
+        "sha256": "02d063f554fc5e7c226a1b30c430c39fd6c5981f05c973741e8f008d33f0e27a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-caiyun-zhuiyue-20261208-v1/caiyun-zhuiyue-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含 MusicXML、复现工程与独立审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "任光作曲；彭修文改编（1996年第二稿）",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "彩云追月",
+      "任光",
+      "彭修文",
+      "第二稿",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML"
+    ],
+    "summary": "19种乐器各有固定调／首调、带／不带主旋律提示四版，共76份独立简谱、179音乐页；合订本181页。另附12页矢量五线谱总谱、两份可编辑MusicXML、复现工程及独立审查资料。",
+    "quality": "独立内容与版面复核已闭合必改项；发布附件逐字节读回核验通过",
+    "contentReview": "简谱与五线谱分别核对GB/T 46845—2025、GB/T 46846—2025的适用条款。独立内容与排版审查绑定同一冻结候选，具体区分全量程序核对、历史未变内容的身份承接和本轮实际目检。十处颤音终点及扬琴第52小节的多余力度图形已修订并复核。简谱采用紧凑行距，包括末行在内的谱行对齐右边界。主旋律提示为注明来源的编辑排练参考；完整覆盖范围、原谱共享括号和附加印刷休止的处理见随包说明。本次为制谱质量复核，不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "任光作曲、彭修文改编；依据用户指定的彭修文作品集第108项《彩云追月》第二稿（1996年2月12日）12页久梦曲谱同步归档总谱。原谱身份、编辑处理及独立审查记录随完整交付包保留。",
+    "movements": [
+      "全曲（连续单曲，第1—67小节）"
+    ],
+    "partCount": 76,
+    "priority": 0
   }
 ]

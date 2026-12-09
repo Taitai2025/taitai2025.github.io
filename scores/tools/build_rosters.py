@@ -333,6 +333,21 @@ WORK_SOURCE_GROUPS["huanqing-xuqu"] = {
 }
 # END HUANQING ACCEPTED SOURCE LABELS
 
+# CAIYUN ZHUIYUE SOURCE LABELS
+WORK_FILE_TITLE_PREFIXES["caiyun-zhuiyue"] = "彩云追月_"
+SCOPE_NOTES["caiyun-zhuiyue"] = (
+    "保留彭修文1996年第二稿的原编制名称；原木鱼谱表拆为小木鱼、大木鱼两份，共19个器乐分谱单元。"
+    "大马头琴、低音马头琴和低音喉管沿用原称；四种简谱均为连续全曲。"
+    "文件索引不推定演奏员人数或兼奏安排。"
+)
+WORK_SOURCE_GROUPS["caiyun-zhuiyue"] = {'短膜笛': (['短膜笛'], []), '长膜笛': (['长膜笛'], []), '新笛': (['新笛'], []), '高音笙': (['高音笙'], []), '中音笙': (['中音笙'], []), '低音喉管': (['低音喉管'], []), '扬琴': (['扬琴'], []), '柳琴': (['柳琴'], []), '琵琶': (['琵琶'], []), '中阮': (['中阮'], []), '大阮': (['大阮'], []), '吊钹': (['吊镲'], []), '小木鱼': (['小木鱼'], []), '大木鱼': (['大木鱼'], []), '高胡': (['高胡'], []), '二胡': (['二胡'], []), '中胡': (['中胡'], []), '大马头琴': (['大马头琴'], []), '低音马头琴': (['低音马头琴'], [])}
+# Keep the two source percussion labels distinct without changing old parsing.
+for _name in ["小木鱼", "大木鱼"]:
+    if _name not in FAMILIES["打击乐"].split():
+        FAMILIES["打击乐"] += " " + _name
+# END CAIYUN ZHUIYUE SOURCE LABELS
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if prefix := WORK_FILE_TITLE_PREFIXES.get(slug):
