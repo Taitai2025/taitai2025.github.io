@@ -407,6 +407,20 @@ for _qiao_name, _qiao_family in [
 # four new labels are resolved only by its WORK_SOURCE_GROUPS mapping above.
 
 
+# JIUGE SOURCE LABELS
+WORK_FILE_TITLE_PREFIXES["jiuge"] = "酒歌_"
+SCOPE_NOTES["jiuge"] = (
+    "保留原总谱24个声部组；古筝上下谱表合为同一份分谱，四个复合打击组沿用原分组与原称。"
+    "高笙及唢呐的高、中、低分组按原名索引，打击层位与逐音音色不另作推定。"
+    "所有分谱均为连续211小节；文件索引不推定演奏员人数或可兼奏安排。"
+)
+WORK_SOURCE_GROUPS["jiuge"] = {'梆笛': (['梆笛'], []), '曲笛': (['曲笛'], []), '新笛': (['新笛'], []), '高笙': (['高音笙'], []), '中笙': (['中音笙'], []), '低笙': (['低音笙'], []), '高唢呐': (['高音唢呐'], []), '中唢呐': (['中音唢呐'], []), '低唢呐': (['低音唢呐'], []), '柳琴': (['柳琴'], []), '琵琶': (['琵琶'], []), '扬琴': (['扬琴'], []), '中阮': (['中阮'], []), '大阮': (['大阮'], []), '古筝': (['古筝'], []), '小鼓／大鼓': (['小鼓', '大鼓'], []), '吊钹／小钹／大钹': (['吊镲', '小钹', '大钹'], []), '沙球／拍板／碰铃': (['沙球', '拍板', '碰铃'], []), '奶罐／木鱼': (['奶罐', '木鱼'], []), '高胡': (['高胡'], []), '二胡': (['二胡'], []), '中胡': (['中胡'], []), '大提琴': (['大提琴'], []), '低音提琴': (['低音提琴'], [])}
+for _jiuge_instrument in ["小鼓", "沙球", "拍板", "奶罐"]:
+    if _jiuge_instrument not in FAMILIES["打击乐"].split():
+        FAMILIES["打击乐"] += " " + _jiuge_instrument
+# END JIUGE SOURCE LABELS
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if slug == "dachao":

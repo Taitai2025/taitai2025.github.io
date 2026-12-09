@@ -3582,5 +3582,71 @@
     ],
     "partCount": 744,
     "priority": 0
+  },
+  {
+    "title": "酒歌",
+    "slug": "jiuge",
+    "version": "2026-12-09 · 简谱与矢量总谱独立复核版",
+    "note": "卢亮辉作曲，民族管弦乐。依据指定久梦第016项归档总谱，原43个物理页中的3张重复播放画面不新增书写小节；保留40个不同音乐系统、连续211小节及原记谱音区。24个原声部组分别制谱，四个复合打击组沿用原分组。连续单曲，不另造分乐章版本。",
+    "combined": [
+      {
+        "bytes": 14942159,
+        "sha256": "804587229ddd5da40bee11dc1ec8bae8329a28421986d9101e7468ebcaf87a4f",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jiuge-20261209-v1/jiuge-combined.pdf",
+        "label": "全套96份简谱分谱合订本",
+        "pages": 586
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 26565132,
+        "sha256": "5e5ef5fbf140d20f7e538af0600d90171e8b874a17955b166e947d106bf6f6fd",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jiuge-20261209-v1/jiuge-parts-01.zip",
+        "label": "全部独立简谱分谱 ZIP",
+        "count": 96
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 6799913,
+        "sha256": "2d2dc3167b85a51ad5efa44a46e8b89fe627110ac07d2a0d2e34318aae9a77ad",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jiuge-20261209-v1/jiuge-staff-full-score.pdf",
+        "label": "矢量五线谱总谱 · 40页音乐",
+        "pages": 40
+      }
+    ],
+    "packages": [
+      {
+        "bytes": 118007605,
+        "sha256": "6d3c7642f92857cf6e071131adc0792d3763f7f96f5a45e50729d1a8aa077553",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-jiuge-20261209-v1/jiuge-complete-protected.zip",
+        "label": "完整交付 AES 加密 ZIP · 含 MusicXML、制作工程与独立审查"
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "kind": "专业制谱",
+    "composer": "卢亮辉",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "酒歌",
+      "卢亮辉",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML"
+    ],
+    "summary": "24个原声部组各有固定调／首调、带／不带主旋律提示四版，共96份独立简谱、584音乐页；合订本586页。另附40页矢量五线谱总谱、两份可编辑MusicXML、制作工程及独立审查资料。",
+    "quality": "独立内容与版面复核已闭合必改项；发布附件逐字节读回核验通过",
+    "contentReview": "简谱与五线谱分别核对GB/T 46845—2025、GB/T 46846—2025的适用条款。两组新独立审查绑定同一冻结候选，区分全量程序核对、历史未变内容的身份承接与本轮实际目检。修订包括20处原谱普通双细线、七处调号取消、鼓119/121符干、四份尾页，以及独立审查新发现的鼓121下声部末八分击奏时点。全部简谱和五线谱的反复段次序号已统一为带点斜体，反复范围与括线保持原稿。简谱行距紧凑，各行含末行对齐右边界。主旋律提示注明来源，供合奏定位；原谱未明确的打击层位音色与自由滑奏终点不作推定。钹206—210延音链的持续滚奏或延响含义，原稿未给出足够说明，本版保留原符号，排练时由指挥结合原谱确定。完整审查范围见随包报告；本次制谱复核不表示第三方认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "卢亮辉作曲；依据用户指定的久梦第016项《酒歌》43页曲谱同步归档总谱。重复画面、原谱身份、编辑处理与独立审查记录随完整交付包说明。",
+    "movements": [
+      "全曲（连续单曲，第1—211小节）"
+    ],
+    "partCount": 96,
+    "priority": 0
   }
 ]
