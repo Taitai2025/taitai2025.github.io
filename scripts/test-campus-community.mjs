@@ -269,6 +269,8 @@ test('forum has real board links, safely filters discussion titles and remembers
     assert.ok(d.querySelector('a[href="/scores/guides/study/"]'));
     assert.ok(d.querySelector('#stories a[href*="/new?category="]'));
     const threads=[{number:35,title:'<img src=x> 我的民乐故事',category:'分享我的民乐故事',author:'Taitai2025',updated:'2026-11-30T02:35:00Z',replies:0}];
+    const initial=d.querySelector('[data-forum-initial]');
+    if(initial)initial.textContent=JSON.stringify({version:1,threads});
     w.AbortSignal=globalThis.AbortSignal;
     w.fetch=async url=>({ok:url.endsWith('/forum-snapshot.json'),json:async()=>({version:1,threads})});
     w.history.replaceState(null,'','?section=stories&q=故事');
