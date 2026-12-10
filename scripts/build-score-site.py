@@ -20,6 +20,7 @@ import score_sync_jiumeng
 import jiumeng_full_scores
 import licensed_arrangements
 import search_han
+from score_section_search import part_section_aliases
 
 BASE = 'https://taitai2025.github.io'
 TITLE = campus_community.BRAND
@@ -270,6 +271,7 @@ def part_formats(melody):
 def voice_section(w, variants, search_aliases=None):
     grouped={}
     scope_labels=w.get('partScopeLabels',{})
+    section_aliases = part_section_aliases(w, variants)
     def scope_label(part):
         return scope_labels.get(part['filename'].split('_',1)[0], '')
     for item in variants:
@@ -292,6 +294,7 @@ def voice_section(w, variants, search_aliases=None):
         items=''.join(
             f'<li data-filename="{escape(p["filename"],quote=True)}" data-melody="{w["melody"][p["filename"]]}" '
             + (f'data-part-scope="{escape(scope_label(p),quote=True)}" ' if scope_label(p) else '')
+            + (f'data-part-section="{escape(section_aliases[p["filename"]],quote=True)}" ' if p['filename'] in section_aliases else '')
             + f'data-part-pages="{p["pages"]}">{escape(p["filename"])} <small>· '
             + (f'{escape(scope_label(p))} · ' if scope_label(p) else '')
             + f'{p["pages"]} 页</small></li>'
