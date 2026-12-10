@@ -113,7 +113,11 @@ await check('without JavaScript visitors can contact the owner, read support det
   const p = surface(support, {run: false});
   assert.equal(p.all('.community-payment-card').length, 2);
   assert.match(p.w.document.body.textContent, /自愿/);
-  assert.match(p.w.document.body.textContent, /不是谱件购买|不.*(?:谱件|密码|授权)/);
+  const supportDetails = p.q('#support-codes .community-note');
+  assert.match(supportDetails.textContent, /打赏用于支持日常维护/);
+  assert.match(supportDetails.textContent, /查看谱件、索取口令或联系演出授权/);
+  assert.ok(supportDetails.querySelector('a[href="/scores/contact/#request"]'));
+  assert.equal(p.all('.community-payment-card a[download]').length, 2);
 });
 
 await check('new routes have unique titles, correct canonical URLs, real links and current cache fingerprints', () => {

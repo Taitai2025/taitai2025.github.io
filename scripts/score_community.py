@@ -108,11 +108,11 @@ def intake_body():
 
 def contact_body():
     c = config()
-    return f'''<div class="community-page"><section class="community-hero"><div class="shell"><p class="eyebrow">国乐谱汇 · 联系与交流</p><h1>有谱子的事，<br>也有乐团的故事。</h1><p class="community-lede">我是杨书泰，国乐谱汇的维护者。查阅谱件、校谱反馈、乐团投稿与制谱交流，都可以从这里联系我。</p><div class="actions"><a class="button primary" href="#channels">查看联系方式</a><a class="button" href="/scores/orchestras/submit/">提交乐团介绍</a><a href="#request">整理谱件查阅需求</a></div></div></section>
+    return f'''<div class="community-page"><section class="community-hero"><div class="shell"><p class="eyebrow">国乐同台 · 联系与交流</p><h1>有谱子的事，<br>也有乐团的故事。</h1><p class="community-lede">我是杨书泰，国乐同台的维护者。找谱、校谱、补充乐团资料或交流制谱需求，都可以直接发邮件，或通过下方微信、QQ 联系我。</p><div class="actions"><a class="button primary" href="#channels">查看联系方式</a><a class="button" href="/scores/orchestras/submit/">提交乐团介绍</a><a href="#request">整理谱件查阅需求</a></div></div></section>
     <section class="shell">{contact_cards()}</section>
     <section class="shell community-compose" id="request"><div><p class="eyebrow">先把需要说清楚</p><h2>谱件查阅与交流</h2><p>专业谱库的 PDF 需要打开密码。请说明曲名、版本与使用场景，我会据此核对可提供的资料及使用范围。</p><p>有校勘问题，可使用<a href="/scores/tools/cooperation/#feedback">校谱反馈工具</a>逐项记录乐章、小节和声部。</p><p class="community-small">此处生成可检查的草稿。点击邮件链接会打开你的邮件应用，需要由你完成发送；网站不会自动收到资料。</p></div><form class="community-form" data-community-draft="谱件查阅与交流" data-recipient="{e(c['email'])}"><fieldset disabled><legend class="sr-only">谱件查阅需求</legend><div class="community-form-grid">
     <label class="community-field"><span>交流类型</span><select name="交流类型"><option value="谱件查阅">谱件查阅 / 获取打开密码</option><option value="版本核对">版本核对 / 缺少分谱</option><option value="制谱交流">翻谱 / 编配交流</option><option value="资料更正">网站资料更正</option></select></label>
-    {field('作品名称', '作品名称', required=True, maximum=120, placeholder='可从曲目详情页自动带入')}
+    {field('作品或页面名称', '作品名称', required=True, maximum=120, placeholder='可以填写曲名或页面标题')}
     {field('谱件版本与声部（可选）', '谱件版本', maximum=240)}
     {field('所属高校或乐团（可选）', '所属乐团', maximum=120)}
     {field('使用场景与需要的资料', '用途与需求', required=True, rows=4, maximum=2000, placeholder='例如：校内排练，需要首调笛子分谱；写明计划时间及已有文件。')}
@@ -125,8 +125,8 @@ def support_body():
     cards = []
     for name, key, recipient, cls in [('微信支付', 'wechat-support.jpg', '泰泰（**泰）', 'wechat'), ('支付宝', 'alipay-support.jpg', '**泰', 'alipay')]:
         cards.append(f'''<article class="community-payment-card {cls}"><header><p class="eyebrow">自愿打赏</p><h2>{name}</h2><p>收款信息：{e(recipient)}</p></header><figure>{qr_image(key, name + '打赏收款二维码，由站点维护者提供')}<figcaption>使用{name}扫码，付款前核对收款信息与金额。</figcaption></figure><div class="actions"><a class="button" href="/scores/community/{key}" target="_blank" rel="noopener noreferrer">查看收款码原图</a><a class="button" href="/scores/community/{key}" download>保存二维码</a></div></article>''')
-    return f'''<div class="community-page"><section class="community-hero support-hero"><div class="shell"><p class="eyebrow">一份小小的支持</p><h1>让校园里的国乐，<br>多一个相遇的地方。</h1><p class="community-lede">如果国乐谱汇帮你少走了一些找谱的弯路，或让你认识了一支喜欢的乐团，欢迎自愿打赏，支持这个站点的整理与维护。</p><p>金额随心。分享、勘误和乐团投稿，也同样珍贵。</p><div class="actions"><a class="button primary" href="#support-codes">查看打赏方式</a><a class="button" href="/scores/orchestras/submit/">分享乐团故事</a></div></div></section>
-    <section class="shell" id="support-codes" aria-label="自愿打赏二维码"><div class="community-payment-grid">{''.join(cards)}</div><div class="community-note"><h2>感谢支持，请按自己的意愿决定</h2><p>这是对站点维护者的自愿打赏，不是公益募捐或谱件订单；打赏不附带密码、谱件交付或演出授权。查阅资料请到<a href="/scores/contact/#request">联系页面</a>说明需求。</p><p>手机访问可保存原图，再在对应应用中识别。本站不读取支付结果，也不会向你索要支付密码、验证码或银行卡信息。</p></div></section>
+    return f'''<div class="community-page"><section class="community-hero support-hero"><div class="shell"><p class="eyebrow">一份小小的支持</p><h1>让校园里的国乐，<br>多一个相遇的地方。</h1><p class="community-lede">如果你在国乐同台找到了需要的谱，或认识了一支喜欢的乐团，欢迎打赏支持本站的资料整理。</p><p>金额随心。分享、勘误和乐团投稿，也同样珍贵。</p><div class="actions"><a class="button primary" href="#support-codes">查看打赏方式</a><a class="button" href="/scores/orchestras/submit/">补充乐团资料</a></div></div></section>
+    <section class="shell" id="support-codes" aria-label="自愿打赏二维码"><div class="community-payment-grid">{''.join(cards)}</div><div class="community-note"><h2>感谢支持，请按自己的意愿决定</h2><p>这份打赏用于支持日常维护。需要查看谱件、索取口令或联系演出授权时，请到<a href="/scores/contact/#request">联系页面</a>说明需求。</p><p>用手机打开时，可以点“保存二维码”，再用微信或支付宝从相册识别。请核对收款人和金额，付款由对应的应用处理。</p></div></section>
     <section class="shell"><div class="community-checklist"><article><h2>一条具体勘误</h2><p>写下曲名、版本、声部和小节，让下一份谱更可靠。</p><a href="/scores/tools/cooperation/#feedback">整理校谱反馈</a></article><article><h2>一份真实记录</h2><p>分享排练、音乐会和校园日常，让更多乐团彼此看见。</p><a href="/scores/orchestras/submit/">提交乐团资料</a></article><article><h2>一个官方来源</h2><p>补充值得收藏的原站入口，说明谱种、版本与取用条件。</p><a href="/scores/contact/">联系维护者</a></article></div></section></div>'''
 
 
