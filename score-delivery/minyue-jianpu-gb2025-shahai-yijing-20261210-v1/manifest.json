@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "title": "沙海艺境",
+  "slug": "shahai-yijing",
+  "edition": "2026-12-10",
+  "scope": "517-page combined parts PDF only; the completed full package is awaiting interrupted final integrity checks and upload.",
+  "score_status": "combined_parts_independently_accepted",
+  "assets": [
+    {
+      "filename": "shahai-yijing-combined.pdf",
+      "path": "score-delivery/minyue-jianpu-gb2025-shahai-yijing-20261210-v1/shahai-yijing-combined.pdf",
+      "pages": 517,
+      "bytes": 11538699,
+      "sha256": "2a299801d132a9cae46f3cfecf7e8877ce67ebf025a5a0c8d7415a59a5cdafe2",
+      "git_blob_sha": "8443913e17b6ce277afad5cf3d12b717276b7813"
+    }
+  ]
+}
