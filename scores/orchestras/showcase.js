@@ -173,6 +173,7 @@
     function mayPlay() { return !paused && !hovered && inView && !document.hidden && !reduced(); }
     function schedule() {
       stop();
+      if (!mayPlay() && pending && !pending.manual) clearTransition();
       if (mayPlay() && !pending) timer = window.setTimeout(() => go(current + 1, false), interval);
     }
     function playbackState() {
@@ -266,6 +267,7 @@
         return;
       }
       if (pending !== transition) return;
+      unavailable.delete(target);
       if (!manual && !mayPlay()) {
         clearTransition();
         schedule();
@@ -278,6 +280,7 @@
         if (manual) announce(`第 ${target + 1} 张，共 ${frames.length} 张：${frames[target].querySelector('[data-photo-caption]')?.textContent || ''}`);
         schedule();
       }
+      transition.finish = finish;
       if (reduced() || document.hidden) finish();
       else {
         // Keep the old photograph opaque behind the incoming one. Captions
@@ -314,7 +317,7 @@
     });
     // Keyboard focus also stops an automatic transfer that has already started.
     root.addEventListener('focusin', pauseRotation);
-    root.addEventListener('pointerenter', () => { hovered = true; stop(); });
+    root.addEventListener('pointerenter', () => { hovered = true; schedule(); });
     root.addEventListener('pointerleave', () => { hovered = false; schedule(); });
     stack.addEventListener('keydown', event => {
       if (event.target !== stack || event.altKey || event.ctrlKey || event.metaKey) return;
@@ -324,8 +327,12 @@
       go(destination);
     });
     document.addEventListener('visibilitychange', schedule);
-    if (motion?.addEventListener) motion.addEventListener('change', playbackState);
-    else motion?.addListener?.(playbackState);
+    function motionChanged() {
+      if (reduced() && pending?.manual && pending.finish) pending.finish();
+      playbackState();
+    }
+    if (motion?.addEventListener) motion.addEventListener('change', motionChanged);
+    else motion?.addListener?.(motionChanged);
     if (typeof window.IntersectionObserver === 'function') {
       const observer = new window.IntersectionObserver(entries => {
         inView = entries.some(entry => entry.isIntersecting);
