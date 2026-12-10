@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-09T00:31:57+08:00",
+  "lastRefreshAttemptAt": "2026-12-10T10:15:42+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -809,6 +809,63 @@
       ]
     },
     {
+      "title": "青少好聲音Ⅺ－TCO青少年國樂團音樂會",
+      "sourceTitle": "20261220【溫馨飛魔力系列】青少好聲音Ⅺ－TCO青少年國樂團音樂會",
+      "venue": "臺北市中山堂中正廳",
+      "city": "台北",
+      "starts": [
+        "2026-12-20T19:30+08:00"
+      ],
+      "performer": "TCO青少年國樂團；任燕平指揮",
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-20T19:30+08:00 · 臺北市中山堂中正廳",
+      "id": "event-d40889cd865f6b",
+      "sourceId": "dec10-tco-youth-20261220",
+      "sourceName": "臺北市立國樂團 · 官方演出公告",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=82B9A2F2F6175C82&sms=778856C209BCE527",
+      "firstVerifiedAt": "2026-12-10T10:15:39+08:00",
+      "verifiedAt": "2026-12-10T10:15:39+08:00",
+      "lastAttemptAt": "2026-12-10T10:15:39+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "ab3033d2d1c594edd364d63f5465eb4fe96a58ce11609b1649eddbbd0fdeab51",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "青銅樂舞",
+        "第一二胡狂想曲",
+        "雲清風舞",
+        "歌子幻想曲"
+      ]
+    },
+    {
+      "title": "江苏女子民族乐团民族管弦乐音乐会",
+      "starts": [
+        "2026-12-20T19:30+08:00"
+      ],
+      "venue": "江阴音乐厅",
+      "city": "江阴",
+      "performer": "江苏女子民族乐团",
+      "kind": "民族管弦乐",
+      "sourceTitle": "江阴首演，定档啦！",
+      "evidence": "2026-12-20T19:30+08:00 · 江阴音乐厅",
+      "id": "event-13026090202d13",
+      "sourceId": "dec10-jiangyin-women-20261220",
+      "sourceName": "江阴发布／江阴网",
+      "sourceUrl": "https://www.cnjsjy.cn/article?from=zjy&id=623788",
+      "firstVerifiedAt": "2026-12-10T10:14:58+08:00",
+      "verifiedAt": "2026-12-10T10:14:58+08:00",
+      "lastAttemptAt": "2026-12-10T10:14:58+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "7aa2ec2d62662e0c106912476b6de52ba59933099bd017a4aec7ed0914d57112",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "连云山海",
+        "千秋孔望",
+        "松为舞",
+        "欢沁"
+      ],
+      "summary": "江苏女子民族乐团专场。有民族管弦乐合奏，也有竹笛、唢呐、古筝、京胡和中阮与乐队的作品。"
+    },
+    {
       "title": "“风华国韵”河南民族乐团专场音乐会",
       "sourceTitle": "“风华国韵”河南民族乐团专场音乐会",
       "venue": "郑州大学主校区·中心体育馆",
@@ -966,6 +1023,34 @@
       "lastAttemptAt": "2026-12-08T23:28:32+08:00",
       "sourceSha256": "06ed0aa582d1650dfe297fb7508274a977124d5c300920ad223449896b45ffbc",
       "id": "event-5116ba198b6bb5"
+    },
+    {
+      "title": "少年國樂魔法師XV－TCO少年國樂團音樂會",
+      "sourceTitle": "20261227【溫馨飛魔力系列】少年國樂魔法師XV－TCO 少年國樂團音樂會",
+      "venue": "臺北市中山堂中正廳",
+      "city": "台北",
+      "starts": [
+        "2026-12-27T14:30+08:00"
+      ],
+      "performer": "TCO少年國樂團；林恩緒指揮",
+      "kind": "民族管弦乐",
+      "evidence": "2026-12-27T14:30+08:00 · 臺北市中山堂中正廳",
+      "id": "event-6ff822c1de5330",
+      "sourceId": "dec10-tco-children-20261227",
+      "sourceName": "臺北市立國樂團 · 官方演出公告",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=8B0854945AF4577E&sms=778856C209BCE527",
+      "firstVerifiedAt": "2026-12-10T10:15:42+08:00",
+      "verifiedAt": "2026-12-10T10:15:42+08:00",
+      "lastAttemptAt": "2026-12-10T10:15:42+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "ad803ca41ce0710d39fc43b65073075486cbf13c503f8445595bf7a18431e07d",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "慶典序曲",
+        "喜",
+        "雲想花想",
+        "流浪者之歌"
+      ]
     },
     {
       "title": "乐脉光流",
@@ -1306,6 +1391,34 @@
       "reviewState": "source-verified"
     },
     {
+      "title": "樂韻飛揚－郭勇德 & TCO",
+      "sourceTitle": "20270109【名家系列】樂韻飛揚－郭勇德 & TCO",
+      "venue": "臺北市中山堂中正廳",
+      "city": "台北",
+      "starts": [
+        "2027-01-09T19:30+08:00"
+      ],
+      "performer": "臺北市立國樂團；郭勇德指揮；李寶順二胡；Riduan Zalani馬來手鼓",
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-09T19:30+08:00 · 臺北市中山堂中正廳",
+      "id": "event-eade4113d1f517",
+      "sourceId": "dec10-tco-wings-20270109",
+      "sourceName": "臺北市立國樂團 · 官方演出公告",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=5364532BD49FD13E&sms=778856C209BCE527",
+      "firstVerifiedAt": "2026-12-10T10:14:42+08:00",
+      "verifiedAt": "2026-12-10T10:14:42+08:00",
+      "lastAttemptAt": "2026-12-10T10:14:42+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "6a461b5a2680704205fff9d3079e51bbeeff51e1559330031b206e82d1cede5c",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "山水頌",
+        "芬芳的交響",
+        "詩詠國魂",
+        "鼓今中外"
+      ]
+    },
+    {
       "title": "就是爱炫5·华韵流彩",
       "sourceTitle": "就是愛炫5－華韻流彩",
       "venue": "大东文化艺术中心",
@@ -1475,6 +1588,34 @@
       ]
     },
     {
+      "title": "無界．旅人Ⅵ－莊東杰 & TCO",
+      "sourceTitle": "20270123【名家系列】無界．旅人Ⅵ－莊東杰 & TCO",
+      "venue": "臺北市中山堂中正廳",
+      "city": "台北",
+      "starts": [
+        "2027-01-23T19:30+08:00"
+      ],
+      "performer": "臺北市立國樂團；莊東杰指揮；莊子慧琵琶；王于真箏",
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-23T19:30+08:00 · 臺北市中山堂中正廳",
+      "id": "event-c36292a33a5496",
+      "sourceId": "dec10-tco-travelers-20270123",
+      "sourceName": "臺北市立國樂團 · 官方演出公告",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=B7691AD5BF47006D&sms=778856C209BCE527",
+      "firstVerifiedAt": "2026-12-10T10:14:48+08:00",
+      "verifiedAt": "2026-12-10T10:14:48+08:00",
+      "lastAttemptAt": "2026-12-10T10:14:48+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "94f9b2f83237a5ac00606108c25d26e35f53c5f599dea2c9bd49fb4919d85176",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "雲湧阿里山",
+        "晚秋",
+        "山河頌"
+      ],
+      "summary": "莊東杰指挥，莊子慧演奏琵琶，王于真演奏筝。节目包括《七彩之和》组曲。"
+    },
+    {
       "title": "周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前⾳樂會",
       "sourceTitle": "周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前⾳樂會",
       "venue": "香港大會堂音樂廳",
@@ -1520,6 +1661,35 @@
       "sourceEntry": "jiuyue-newyear-2027",
       "sourceId": "ncpa-beijing-arts-weekend-2026-27",
       "id": "event-14d7e8cadb4b5d"
+    },
+    {
+      "title": "國樂尋音－TCO市民國樂團音樂會",
+      "sourceTitle": "20270130【溫馨飛魔力系列】國樂尋音－TCO市民國樂團音樂會",
+      "venue": "臺北市中山堂中正廳",
+      "city": "台北",
+      "starts": [
+        "2027-01-30T19:30+08:00"
+      ],
+      "performer": "TCO市民國樂團；林子由、楊國達指揮；許益誠二胡；羅方妤笛",
+      "kind": "民族管弦乐",
+      "evidence": "2027-01-30T19:30+08:00 · 臺北市中山堂中正廳",
+      "id": "event-406b1442105d52",
+      "sourceId": "dec10-tco-quest-20270130",
+      "sourceName": "臺北市立國樂團 · 官方演出公告",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=330D14B519E533C8&sms=778856C209BCE527",
+      "firstVerifiedAt": "2026-12-10T10:14:50+08:00",
+      "verifiedAt": "2026-12-10T10:14:50+08:00",
+      "lastAttemptAt": "2026-12-10T10:14:50+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "dd95f3484a5353844c60c2c0cfa22e89383e4c6b4103cca33c4f1f074fedec32",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "詠江南",
+        "溟",
+        "弦意嶺南",
+        "澳門印象"
+      ],
+      "summary": "許益誠担任二胡独奏，羅方妤演奏笛子协奏曲《白蛇传》第一乐章〈许白结缘〉。"
     },
     {
       "title": "2027香港青年中乐团周年音乐会「中乐珍选」",
@@ -1736,6 +1906,34 @@
       "reviewState": "source-verified"
     },
     {
+      "title": "墨染絲弦－2027臺北市傳統藝術季開幕音樂會",
+      "sourceTitle": "20270324【名家系列】墨染絲弦－2027臺北市傳統藝術季開幕音樂會",
+      "venue": "臺北國家音樂廳",
+      "city": "台北",
+      "starts": [
+        "2027-03-24T19:30+08:00"
+      ],
+      "performer": "臺北市立國樂團、TCO合唱團、台北愛樂合唱團；蘇文慶指揮",
+      "kind": "民族管弦乐",
+      "evidence": "2027-03-24T19:30+08:00 · 臺北國家音樂廳",
+      "id": "event-7f753867fac24b",
+      "sourceId": "dec10-tco-tribute-20270324",
+      "sourceName": "臺北市立國樂團 · 官方演出公告",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=AEE3FDE30031670B&sms=778856C209BCE527",
+      "firstVerifiedAt": "2026-12-10T10:14:52+08:00",
+      "verifiedAt": "2026-12-10T10:14:52+08:00",
+      "lastAttemptAt": "2026-12-10T10:14:52+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "d2af4a2453331faeec3eb312b36ac8557c8f048eec7e261222e4aa0533aeee70",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "香蕉熟了",
+        "荔枝紅了",
+        "美麗的藍海故鄉"
+      ],
+      "summary": "苏文庆指挥台北市立国乐团，与合唱团一同演出。导聆从 18:50 开始，音乐会 19:30 开场。"
+    },
+    {
       "id": "event-302cc5c2e69388",
       "title": "“冰雪华章·艺韵冰城”主题民族音乐会",
       "sourceTitle": "“冰雪华章·艺韵冰城”主题民族音乐会",
@@ -1757,6 +1955,63 @@
       "verificationMethod": "official-page-manual",
       "sourceSha256": "",
       "reviewState": "source-verified"
+    },
+    {
+      "title": "《胡笳十八拍》——龚琳娜琴歌音乐会",
+      "starts": [
+        "2027-03-26T19:30+08:00"
+      ],
+      "venue": "江苏大剧院·音乐厅",
+      "city": "南京",
+      "performer": "龚琳娜；林晨古琴、王华箫、聂云雷笙",
+      "kind": "国乐舞台与跨界",
+      "sourceTitle": "《胡笳十八拍》——龚琳娜琴歌音乐会",
+      "evidence": "2027-03-26T19:30+08:00 · 江苏大剧院·音乐厅",
+      "id": "event-3e33668f0b638e",
+      "sourceId": "dec10-jscpa-hujia-20270326",
+      "sourceName": "江苏大剧院官方微博 · 新浪公开正文",
+      "sourceUrl": "https://www.sina.cn/news/detail/5372147382095294.html",
+      "firstVerifiedAt": "2026-12-10T10:14:56+08:00",
+      "verifiedAt": "2026-12-10T10:14:56+08:00",
+      "lastAttemptAt": "2026-12-10T10:14:56+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "d0d6d5964318ea734a4582b55c661856f0b4fd000c12add28319b4ea7f713811",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "胡笳十八拍",
+        "阳关三叠",
+        "凤凰台上忆吹箫",
+        "平沙落雁"
+      ],
+      "summary": "龚琳娜演唱，林晨演奏古琴，王华吹箫，聂云雷演奏笙。"
+    },
+    {
+      "title": "史詩與交響－TCO學院國樂團音樂會",
+      "sourceTitle": "20270327【溫馨飛魔力系列】史詩與交響－TCO學院國樂團音樂會",
+      "venue": "臺北市中山堂中正廳",
+      "city": "台北",
+      "starts": [
+        "2027-03-27T19:30+08:00"
+      ],
+      "performer": "TCO學院國樂團；江振豪指揮；張維紜板胡；卓司雅中阮",
+      "kind": "民族管弦乐",
+      "evidence": "2027-03-27T19:30+08:00 · 臺北市中山堂中正廳",
+      "id": "event-f1a35f86527ca0",
+      "sourceId": "dec10-tco-epics-20270327",
+      "sourceName": "臺北市立國樂團 · 官方演出公告",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=108CCC65A6763293&sms=778856C209BCE527",
+      "firstVerifiedAt": "2026-12-10T10:14:55+08:00",
+      "verifiedAt": "2026-12-10T10:14:55+08:00",
+      "lastAttemptAt": "2026-12-10T10:14:55+08:00",
+      "verificationMethod": "official-page-parser",
+      "sourceSha256": "a1c1abf063be1bf6e16cb4e221cb9105f5f4fd66db17ab5cf0dd6cfcbff78f88",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "太行印象",
+        "亂彈琴聲",
+        "驪山吟",
+        "阮協奏曲（第二、三樂章）"
+      ]
     },
     {
       "sourceName": "桃園市國樂團官方演出详情",
@@ -2375,6 +2630,96 @@
       "eventsVerified": 1,
       "pastArchived": 0,
       "errors": []
+    },
+    {
+      "id": "dec10-tco-youth-20261220",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=82B9A2F2F6175C82&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-10T10:15:39+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "ok",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-tco-children-20261227",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=8B0854945AF4577E&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-10T10:15:42+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "ok",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-tco-wings-20270109",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=5364532BD49FD13E&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-10T10:14:42+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "ok",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-tco-travelers-20270123",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=B7691AD5BF47006D&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-10T10:14:48+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "ok",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-tco-quest-20270130",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=330D14B519E533C8&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-10T10:14:50+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "ok",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-tco-tribute-20270324",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=AEE3FDE30031670B&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-10T10:14:52+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "ok",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-tco-epics-20270327",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=108CCC65A6763293&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-10T10:14:55+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "ok",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-jscpa-hujia-20270326",
+      "url": "https://www.sina.cn/news/detail/5372147382095294.html",
+      "mode": "manual",
+      "checkedAt": "2026-12-10T10:14:56+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-jiangyin-women-20261220",
+      "url": "https://www.cnjsjy.cn/article?from=zjy&id=623788",
+      "mode": "manual",
+      "checkedAt": "2026-12-10T10:14:58+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only",
+      "pastArchived": 0
     }
   ]
 }
