@@ -478,6 +478,20 @@
       ],
       "timeline": [
         {
+          "id": "event-npu-2019-national-day",
+          "date": "2019.11.23 晚",
+          "title": "七十春秋峥嵘路 国乐情燃新征程——民族管弦乐专场音乐会",
+          "copy": "西工大大学生艺术团民乐队与陕西省民族管弦乐学会长安民族乐团在长安校区翱翔学生中心联袂登台。两团以《庆典序曲》《长安社火》开场，西工大民乐队演奏《山语幻》《敦煌新语》，最后共同奏响《我的祖国》。",
+          "source": "news2019-national-day"
+        },
+        {
+          "id": "event-npu-2021-linxia-qingxian-lake",
+          "date": "2021.06.10 下午",
+          "title": "粼夏清弦湖畔音乐会",
+          "copy": "长安校区 ARJ21 大飞机前，民乐队与交响乐队带来一场湖畔音乐会。民乐节目从《山语幻》《敦煌新语》延展到古筝合奏、笛子独奏、二胡合奏与流行作品改编，两队还联合演奏了《大鱼》。",
+          "source": "news2021-linxia-qingxian-lake"
+        },
+        {
           "id": "event-npu-2023-nanshanzhisheng",
           "date": "2023.12.29 晚",
           "title": "2024“南山之声”新年音乐会",
@@ -667,13 +681,25 @@
             "label": "西北工业大学艺术教育中心报道｜2024“南山之声”新年音乐会",
             "url": "https://ysjyzx.nwpu.edu.cn/info/1064/7012.htm",
             "publicationDate": "2024-01-03"
+          },
+          {
+            "id": "news2019-national-day",
+            "label": "西北工业大学艺术教育中心报道｜礼献国庆民族管弦乐专场音乐会在我校顺利举办",
+            "url": "https://ysjyzx.nwpu.edu.cn/info/1001/2506.htm",
+            "publicationDate": "2019-11-25"
+          },
+          {
+            "id": "news2021-linxia-qingxian-lake",
+            "label": "西北工业大学艺术教育中心报道｜“粼夏清弦湖畔音乐会”圆满落幕",
+            "url": "https://ysjyzx.nwpu.edu.cn/info/1063/3135.htm",
+            "publicationDate": "2021-06-11"
           }
         ],
         "headline": "让校园里的国乐，被更多人听见。",
         "outlook": "这份档案从乐队提供的文字、照片与视频开始，配合学校公开报道整理。了解学校艺术活动可访问艺术教育中心；乐队独立的官方主页或账号尚未提供，招新与活动安排请以学校后续发布为准。",
         "note": "文字与照片来自2026年11月的乐队供稿，照片日期沿用原图注。供稿中的2005年成立说法为口述，尚缺可核对的团史依据；英文名称、独立官方账号和逐张摄影署名尚未提供。乐队在 2026 年参加了陕西省大学生艺术展演，现场照片见相册。新年音乐会的标题年份与实际日期分列。"
       },
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-12-10",
       "heroSequence": [
         "/assets/images/music/npu-2026-new-year-performance.webp",
         "/assets/images/music/npu-2026-new-year-group.webp",

@@ -219,6 +219,8 @@ section.orchestra-section{padding-block:4rem}
 .orchestra-photo-story.is-enhanced .orchestra-feature-frame.is-entering{z-index:2}
 .orchestra-photo-controls{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:0 1.15rem 1rem}
 .orchestra-photo-controls[hidden]{display:none}
+.orchestra-photo-story [data-photo-announcement]:not(.sr-only){margin:.4rem 1.15rem 1rem;padding:.7rem .85rem;border:1px solid #8eaa9a;border-radius:.35rem;background:#244a40;color:#f0f3e9;font-size:.8rem;line-height:1.65}
+.orchestra-hero-photo [data-photo-announcement]:not(.sr-only){margin-inline:0}
 .orchestra-photo-controls button{font:inherit;font-size:.78rem;min-height:2.8rem;padding:.5rem .8rem;border:1px solid #8eaa9a;background:transparent;color:#f0f3e9;border-radius:.3rem;cursor:pointer}
 .orchestra-photo-controls button:hover{background:#315549;border-color:#d1dfc9}
 .orchestra-photo-controls button:focus-visible,.orchestra-photo-story a:focus-visible{outline:3px solid var(--orch-gold);outline-offset:3px}

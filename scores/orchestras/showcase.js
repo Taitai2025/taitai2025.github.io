@@ -165,6 +165,10 @@
     let timer;
     const unavailable = new Set();
 
+    function announce(message, visible = false) {
+      announcement.textContent = message;
+      announcement.classList.toggle('sr-only', !visible);
+    }
     function stop() { window.clearTimeout(timer); }
     function mayPlay() { return !paused && !hovered && inView && !document.hidden && !reduced(); }
     function schedule() {
@@ -241,7 +245,12 @@
       if (pending) return;
       const target = (index + frames.length) % frames.length;
       if (target === current) return;
-      if (!manual && unavailable.has(target)) { paused = true; playbackState(); return; }
+      if (!manual && unavailable.has(target)) {
+        paused = true;
+        announce('这张照片没加载出来。可以换一张试试。', true);
+        playbackState();
+        return;
+      }
       const transition = {target, manual};
       pending = transition;
       stop();
@@ -252,7 +261,7 @@
         unavailable.add(target);
         clearTransition();
         paused = true;
-        if (manual) announcement.textContent = '这张图片暂时无法加载，保留当前照片。仍可阅读影像记录中的图注和出处。';
+        announce('这张照片没加载出来。可以换一张试试。', true);
         playbackState();
         return;
       }
@@ -266,7 +275,7 @@
         if (pending !== transition) return;
         clearTransition();
         expose(target);
-        if (manual) announcement.textContent = `第 ${target + 1} 张，共 ${frames.length} 张：${frames[target].querySelector('[data-photo-caption]')?.textContent || ''}`;
+        if (manual) announce(`第 ${target + 1} 张，共 ${frames.length} 张：${frames[target].querySelector('[data-photo-caption]')?.textContent || ''}`);
         schedule();
       }
       if (reduced() || document.hidden) finish();
@@ -280,13 +289,26 @@
     root.classList.add('is-enhanced');
     frames.forEach(frame => { frame.hidden = false; });
     expose(0);
+    // A leading image may fail before this deferred script starts. Keep its
+    // caption and controls available, with the same visible recovery message.
+    frames.forEach((frame, index) => {
+      const image = frame.querySelector('img');
+      if (!image) return;
+      const failed = () => {
+        if (index !== current) return;
+        pauseRotation();
+        announce('当前照片没加载出来。可以用上一张或下一张继续看。', true);
+      };
+      image.addEventListener('error', failed);
+      if (image.hasAttribute('src') && image.complete && image.naturalWidth === 0) failed();
+    });
     previous.addEventListener('click', () => go(current - 1));
     next.addEventListener('click', () => go(current + 1));
     toggle.addEventListener('pointerdown', () => { pointerToggleAction = !paused; });
     toggle.addEventListener('click', event => {
       paused = event.detail > 0 && pointerToggleAction !== null ? pointerToggleAction : !paused;
       pointerToggleAction = null;
-      announcement.textContent = paused ? '自动切换已暂停。' : '自动切换已开始。';
+      announce(paused ? '自动切换已暂停。' : '自动切换已开始。');
       if (paused) pauseRotation();
       else playbackState();
     });
