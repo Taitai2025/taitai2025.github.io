@@ -232,12 +232,29 @@ test('first-hand experience needs no source link; event links and private detail
     assert.match(preview.value,/example.edu/);
   } finally { dom.window.close(); }
 });
-test('native nav closes with Escape and restores focus without remote calls',()=>{
+test('native nav keeps its focus target visible after focus, Escape and resize',()=>{
   const dom=page('/scores/');try{
-    const w=dom.window,d=w.document;w.eval(fs.readFileSync(path.join(root,'scores/community/campus-nav.js'),'utf8'));
-    const menu=d.querySelector('.campus-nav-more');menu.open=true;
+    const w=dom.window,d=w.document;
+    const menu=d.querySelector('.campus-nav-more');
+    const summary=menu.querySelector('summary');
+    const scrolls=[];
+    summary.scrollIntoView=options=>scrolls.push(options);
+    w.eval(fs.readFileSync(path.join(root,'scores/community/campus-nav.js'),'utf8'));
+    summary.focus();
+    assert.equal(scrolls.length,1);
+    assert.equal(scrolls[0].inline,'nearest');
+    assert.equal(scrolls[0].block,'nearest');
+    menu.open=true;
+    menu.querySelector('a').focus();
     d.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
-    assert.equal(menu.open,false);assert.equal(d.activeElement,menu.querySelector('summary'));
+    assert.equal(menu.open,false);assert.equal(d.activeElement,summary);
+    assert.ok(scrolls.length>1);
+    const before=scrolls.length;
+    w.dispatchEvent(new w.Event('resize'));
+    assert.equal(scrolls.length,before+1);
+    d.querySelector('a.skip[href="#main"]').focus();
+    w.dispatchEvent(new w.Event('resize'));
+    assert.equal(scrolls.length,before+1);
   }finally{dom.window.close();}
 });
 test('the campus pilot links the three archives and offers the campus subscription',()=>{
