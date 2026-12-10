@@ -181,6 +181,11 @@
       "indexSha256": "c8984d5cb17791be77f73cb9a6a9d3e1095014caea3202481991189b5d9d2475",
       "pdfObjectsSha256": "81fd28be69be3ab95df4d73b34fe22ee2ddc8d02f8ce64ffefd53949da2dca21"
     },
+    "lianhua-yao": {
+      "catalogueSha256": "978517d65f0762828236b3ebb492f7c2c3f7825241cd6724b161f9688a8cb4d0",
+      "indexSha256": "49d2d0e0a4e40c2dfad063319183582cf8e65ac14fb34486f8f49d33eef91dce",
+      "pdfObjectsSha256": "6046ef52e42bb46b675d2b1c1f59e7b4eb554671549ebb818ef82e89071a3f6b"
+    },
     "liyue": {
       "catalogueSha256": "c877ded3193d6a1428c032ebc83c75168f488e589a578d6be038007b080324e3",
       "indexSha256": "45babf84af781dcb8ea32b1f932740e99991d1983bca4f249e24c8f62fa85b2d",

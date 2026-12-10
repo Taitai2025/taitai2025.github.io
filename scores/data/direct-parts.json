@@ -43607,6 +43607,56 @@
       "sha256": "9daccb16178cc9d1cbe8755442153a2a842dc458eca7b91493d08c6591a3ef5b"
     }
   },
+  "lianhua-yao": {
+    "P01_古筝_固定调_不带主旋律.pdf": {
+      "bytes": 674651,
+      "pages": 27,
+      "path": "parts/lianhua-yao/minyue-jianpu-gb2025-lianhua-yao-20261210-v1-bd78bb99ba120cff/0005.pdf",
+      "sha256": "399da72e7547deca5424b85566382b220d38efa6faa7d163102307cc40dc4176"
+    },
+    "P01_古筝_固定调_带主旋律.pdf": {
+      "bytes": 906933,
+      "pages": 36,
+      "path": "parts/lianhua-yao/minyue-jianpu-gb2025-lianhua-yao-20261210-v1-bd78bb99ba120cff/0001.pdf",
+      "sha256": "768b1251aa46f27e96b03ea05a7c56e639c0742e022bd1bd8f7352c258dc3dbc"
+    },
+    "P01_古筝_首调_不带主旋律.pdf": {
+      "bytes": 643447,
+      "pages": 24,
+      "path": "parts/lianhua-yao/minyue-jianpu-gb2025-lianhua-yao-20261210-v1-bd78bb99ba120cff/0007.pdf",
+      "sha256": "d85f1a5e0063cb5a086a26cc0ba7a6fbf3d5ddd40d5cef07b69a2a97a6b60c2e"
+    },
+    "P01_古筝_首调_带主旋律.pdf": {
+      "bytes": 862942,
+      "pages": 33,
+      "path": "parts/lianhua-yao/minyue-jianpu-gb2025-lianhua-yao-20261210-v1-bd78bb99ba120cff/0003.pdf",
+      "sha256": "aa7e6719511cec8260d37d23c928497c3c7f12e8af79ba3eaa93224d89ace787"
+    },
+    "P02_钢琴_固定调_不带主旋律.pdf": {
+      "bytes": 541989,
+      "pages": 24,
+      "path": "parts/lianhua-yao/minyue-jianpu-gb2025-lianhua-yao-20261210-v1-bd78bb99ba120cff/0006.pdf",
+      "sha256": "32a2523175ee80d63b5e604621f48b68b53be87c283786e5aaa43ec2afe0cb78"
+    },
+    "P02_钢琴_固定调_带主旋律.pdf": {
+      "bytes": 792991,
+      "pages": 38,
+      "path": "parts/lianhua-yao/minyue-jianpu-gb2025-lianhua-yao-20261210-v1-bd78bb99ba120cff/0002.pdf",
+      "sha256": "5b9070205961fa0a923ca6a4d47562b3d17e141a18ede696edd7140d69effe85"
+    },
+    "P02_钢琴_首调_不带主旋律.pdf": {
+      "bytes": 524106,
+      "pages": 22,
+      "path": "parts/lianhua-yao/minyue-jianpu-gb2025-lianhua-yao-20261210-v1-bd78bb99ba120cff/0008.pdf",
+      "sha256": "b77c9deb3e9081382e9e4b2500b4b9177aa2575b355e90079ff5eaac35e50386"
+    },
+    "P02_钢琴_首调_带主旋律.pdf": {
+      "bytes": 759373,
+      "pages": 34,
+      "path": "parts/lianhua-yao/minyue-jianpu-gb2025-lianhua-yao-20261210-v1-bd78bb99ba120cff/0004.pdf",
+      "sha256": "ac3ee9b98a28099cad687458b53eb66c981d317748effaaa0a4bba8aab0b836a"
+    }
+  },
   "liyue": {
     "01_梆笛_首调_不带主旋律.pdf": {
       "bytes": 96397,
