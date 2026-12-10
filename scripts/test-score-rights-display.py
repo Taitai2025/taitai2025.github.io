@@ -15,6 +15,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import score_publication as publication
 import licensed_arrangements
+from score_section_search import part_section_aliases
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -80,6 +81,7 @@ def site_functions(api):
     module.__dict__.update(escape=escape, urlparse=urlparse, sys=sys, score_publication=publication,
                           score_community=types.SimpleNamespace(access_notice=lambda *args: ''),
                           licensed_arrangements=licensed_arrangements, BASE='https://taitai2025.github.io',
+                          part_section_aliases=part_section_aliases,
                           filtered=lambda *args, **kwargs: '', open_card=lambda *args: '')
     for name in ('anchor', 'hero', 'output', 'grid', 'fact_list'):
         setattr(module, name, getattr(api, name))

@@ -13,6 +13,44 @@ if (filters) {
     ['i', '1'], ['ii', '2'], ['iii', '3'], ['iv', '4'], ['v', '5'], ['vi', '6'],
     ['vii', '7'], ['viii', '8'], ['ix', '9'], ['x', '10'], ['xi', '11'], ['xii', '12'],
   ]);
+  // Ordinal units come only from explicit labels or generated directory aliases.
+  // Bound the whole token, so movement 1 never becomes a prefix of movement 10.
+  const sectionNumber = (value) => {
+    const text = value.replace(/\s+/g, '').replace(/两/g, '二').replace(/〇/g, '零');
+    let number;
+    if (/^[0-9]+$/.test(text)) number = Number(text);
+    else if (/^[ivxlcdm]+$/.test(text)) {
+      const roman = {i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000};
+      number = [...text].reduce((sum, char, index) => sum + (
+        roman[char] < roman[text[index + 1]] ? -roman[char] : roman[char]), 0);
+      let rest = number;
+      let canonical = '';
+      for (const [size, label] of [[1000, 'm'], [900, 'cm'], [500, 'd'], [400, 'cd'],
+        [100, 'c'], [90, 'xc'], [50, 'l'], [40, 'xl'], [10, 'x'], [9, 'ix'], [5, 'v'], [4, 'iv'], [1, 'i']]) {
+        while (rest >= size) { canonical += label; rest -= size; }
+      }
+      if (canonical !== text) return null;
+    } else if (/^[零一二三四五六七八九]+$/.test(text)) {
+      number = Number([...text].map(char => '零一二三四五六七八九'.indexOf(char)).join(''));
+    } else if (/^(?:[一二三四五六七八九]百(?:零[一二三四五六七八九]|[一二三四五六七八九]十[一二三四五六七八九]?)?|[一二三四五六七八九]?十[一二三四五六七八九]?)$/.test(text)) {
+      number = 0;
+      let digit = 0;
+      for (const char of text) {
+        if ('十百'.includes(char)) { number += (digit || 1) * {十: 10, 百: 100}[char]; digit = 0; }
+        else digit = '零一二三四五六七八九'.indexOf(char);
+      }
+      number += digit;
+    }
+    return Number.isSafeInteger(number) && number > 0 && number <= 999 ? number : null;
+  };
+  const canonicalSections = (value) => normalize(value).replace(
+    /第\s*([0-9零〇一二两三四五六七八九十百ivxlcdm\s]+?)\s*(乐\s*章|分\s*曲|曲|段)/gu,
+    (original, digits, suffix) => {
+      const number = sectionNumber(digits);
+      const unit = suffix.replace(/\s+/g, '').replace('分曲', '曲');
+      return number === null ? original : ` ⟦section:${unit}:${number}⟧ `;
+    },
+  );
   const canonicalVoice = (value) => normalize(value).replace(
     /(\p{Script=Han})\s*(i{1,3}|iv|vi{0,3}|ix|xi{0,2}|[1-9]\d*)(?![a-z\d])/gu,
     (_, name, number) => `${name}‖${romanNumbers.get(number) ?? number}‖`,
@@ -68,7 +106,7 @@ if (filters) {
       formats: new Set(normalize(node.dataset.formats || '').split('|').filter(Boolean)),
       voice: [canonicalVoice(node.dataset.search), ...combinedVoiceAliases(label)].join(' '),
       files: [...node.querySelectorAll('[data-filename]')].map((file) => ({
-        node: file, name: canonicalVoice([file.dataset.filename, file.dataset.partScope || ''].join(' ')), melody: file.dataset.melody,
+        node: file, name: canonicalVoice(canonicalSections([file.dataset.filename, file.dataset.partScope || '', file.dataset.partSection || ''].join(' '))), melody: file.dataset.melody,
       })),
       fileCount,
     };
@@ -109,7 +147,7 @@ if (filters) {
   };
   const refresh = (remember = false) => {
     const query = search.value.trim();
-    const normalized = fileMode ? canonicalVoice(query).replace(fileModifiers, ' $1 ') : normalize(query);
+    const normalized = fileMode ? canonicalVoice(canonicalSections(query)).replace(fileModifiers, ' $1 ') : normalize(query);
     const words = normalized.split(/\s+/).filter(Boolean);
     const terms = fileMode ? words : words.flatMap(splitFormat);
     const single = [];
