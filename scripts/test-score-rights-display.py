@@ -107,31 +107,42 @@ class RightsDisplayTests(unittest.TestCase):
     def test_unknown_does_not_invent_publication_or_reuse_permission(self):
         page = publication.work_evidence(PageApi(), [])
         self.assertIn('出版情况', page)
-        self.assertIn('转载／查阅范围', page)
-        self.assertIn('尚未登记可对应的出版版次', page)
-        self.assertIn('原谱来源待核', page)
-        self.assertIn('商业使用范围待核', page)
+        self.assertIn('怎样查阅与使用', page)
+        self.assertIn('原谱的出版版次还在核对', page)
+        self.assertIn('用于商业用途前，请向对应谱本的权利人确认', page)
 
     def test_published_record_is_not_a_reuse_license(self):
         rows = [row for row in self.data['evidence'] if row['kind'] == 'published']
         self.assertTrue(rows)
         for row in rows:
             page = publication.work_evidence(PageApi(), [row])
-            self.assertIn('已核得相关版本出版记录', page)
-            self.assertIn('商业使用范围待核', page)
-            self.assertIn('不代替转载授权', page)
+            self.assertIn('已查到原谱的出版记录', page)
+            self.assertIn('用于商业用途前，请向对应谱本的权利人确认', page)
+            self.assertIn('转载请查该版许可', page)
             self.assertIn(escape(row['edition']), page)
             self.assertIn(escape(row['terms']), page)
 
     def test_performance_evidence_is_not_publication(self):
         row = {'kind': 'programme'}
-        self.assertEqual(publication.publication_status([row]), '仅核得演出资料；乐谱出版情况待核')
-        self.assertNotIn('已核得相关版本出版记录', publication.publication_status([row]))
+        self.assertEqual(publication.publication_status([row]), '已查到演出资料。原谱的出版信息还在核对。')
+        self.assertNotIn('已查到原谱的出版记录', publication.publication_status([row]))
 
     def test_partial_movement_and_public_score_stay_edition_specific(self):
         row = {'kind': 'publicScore', 'additionalKinds': ['published']}
-        self.assertIn('具体版次与乐章范围', publication.publication_status([row]))
-        self.assertIn('正式出版情况待核', publication.publication_status([{'kind': 'publicScore'}]))
+        self.assertIn('具体版次和对应乐章', publication.publication_status([row]))
+        self.assertIn('正式出版信息还在核对', publication.publication_status([{'kind': 'publicScore'}]))
+
+    def test_harmony_of_colors_lists_schott_hire_and_keeps_the_other_programme_order(self):
+        rows = self.by_work['qicai-zhihe']
+        rental, = [row for row in rows if row['kind'] == 'rental']
+        self.assertEqual(publication.labels(rental), ('出版机构提供租谱', '已出版'))
+        self.assertIn('2022', rental['edition'])
+        self.assertIn('LS 6228-1', rental['edition'])
+        self.assertEqual(rental['url'], 'https://www.schott-music.com/en/harmony-of-colors-no558808.html')
+        programme, = [row for row in rows if row['kind'] == 'programme']
+        self.assertIn('2015', programme['edition'])
+        self.assertIn('第二乐章', programme['edition'])
+        self.assertIn('向对应谱本的权利人确认', publication.work_access_status(rows))
 
     def test_hkco_activity_scope_is_not_a_blanket_open_license(self):
         row = {'url': 'https://www.hkco.org/sc/Others/Test.html', 'terms': '只供香港国际青年中乐节活动使用'}
@@ -161,14 +172,14 @@ class RightsDisplayTests(unittest.TestCase):
             {'license': 'CC BY 3.0', 'licenseUrl': 'https://creativecommons.org.evil.invalid/licenses/by/3.0/'},
         ]:
             with self.subTest(record=record):
-                self.assertIn('待核', publication.free_access_status(record))
+                self.assertIn('确认', publication.free_access_status(record))
                 self.assertNotIn('包括商业用途', publication.free_access_status(record))
 
     def test_public_domain_is_attributed_and_version_limited(self):
         text = publication.free_access_status({'license': '公版（IMSLP 版本标注）'})
-        self.assertIn('来源标注公版', text)
+        self.assertIn('原站将这一版标为公版', text)
         self.assertIn('适用地区', text)
-        self.assertIn('不扩展到现代改编版', text)
+        self.assertIn('现代改编版请查看对应的许可', text)
 
     def test_existing_evidence_and_links_remain_escaped_and_complete(self):
         for rows in self.by_work.values():
@@ -197,7 +208,7 @@ class RightsDisplayTests(unittest.TestCase):
         for work in works:
             page = api.pages['/scores/work/' + work['slug'] + '/']
             self.assertIn('出版情况', page)
-            self.assertIn('转载／查阅范围', page)
+            self.assertIn('怎样查阅与使用', page)
             for key in ('combined', 'parts', 'fullScores'):
                 for file in work[key]:
                     self.assertIn(file['url'], Links(page).values)
@@ -208,7 +219,7 @@ class RightsDisplayTests(unittest.TestCase):
         for work in self.opens:
             page = api.pages['/scores/open/' + work['slug'] + '/']
             self.assertIn('出版情况', page)
-            self.assertIn('转载／查阅范围', page)
+            self.assertIn('怎样查阅与使用', page)
             links = Links(page).values
             self.assertIn(work['source'], links)
             for volume in work.get('volumes', []):
@@ -226,7 +237,7 @@ class RightsDisplayTests(unittest.TestCase):
         for route in (licensed_arrangements.WORK, licensed_arrangements.MARCH, licensed_arrangements.SUMMER):
             page = api.pages[route]
             self.assertIn('出版情况', page)
-            self.assertIn('转载／查阅范围', page)
+            self.assertIn('怎样查阅与使用', page)
             self.assertIn('商业使用与售卖需另获授权', page)
             self.assertIn('https://creativecommons.org/licenses/by-nc/4.0/', Links(page).values)
             slug = route.rstrip('/').split('/')[-1]

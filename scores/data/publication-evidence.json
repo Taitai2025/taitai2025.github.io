@@ -137,12 +137,24 @@
       "sourceUrl": "https://www.hkco.org/sc/Concerts/Liu-Sha-Hkco.html"
     },
     {
+      "title": "七彩之和（Harmony of Colors）",
+      "kind": "rental",
+      "additionalKinds": [
+        "published"
+      ],
+      "url": "https://www.schott-music.com/en/harmony-of-colors-no558808.html",
+      "source": "Schott Music · 演出谱目录",
+      "edition": "张朝作曲。Schott Music 出版目录列有 2022 年民族管弦乐演出谱，编号 LS 6228-1。目录所列七个乐章顺序与本站版本相同。",
+      "terms": "演出谱可向 Schott Music 租借。合排前请对照自己取得的总谱和分谱，进一步使用请查该谱本的授权。",
+      "slug": "qicai-zhihe"
+    },
+    {
       "title": "七彩之和",
       "kind": "programme",
       "url": "https://www.cnto.net.cn/ccno/ycyg/202601/92c8f5af9e054db596e835d59a9011db.shtml",
       "source": "中央民族乐团 · 2026 年欧洲巡演节目",
       "edition": "张朝曲。中央民族乐团节目列出第一乐章《绿·风之歌》、第四乐章《青·月亮歌》和第七乐章《橙·太阳歌》，序次与本站对应三章相符。新加坡华乐团 2015 年节目册采用另一套乐章序次，把《橙·太阳歌》列为第二乐章、《绿·风之歌》列为第四乐章。",
-      "terms": "如用不同来源的总谱和分谱合排，请先核对乐章名称与序次。整套乐谱的出版版次和数字传播权限待核。",
+      "terms": "合排前请先核对总谱和分谱的乐章名称与顺序。这里的两份节目单可用来对照演出采用的序次。",
       "slug": "qicai-zhihe",
       "sourceUrl": "https://corsivacdncontent.blob.core.windows.net/sco/20150314_Sparkling%20Plucked%20Strings.pdf#page=9"
     },

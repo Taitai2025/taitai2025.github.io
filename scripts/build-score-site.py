@@ -358,20 +358,17 @@ def work_pages(works, parts, publication, search_aliases=None):
         if has_rehearsal_sections:
             has_movements=any(not section.startswith(LIBRARY_SECTION_EXCLUSIONS) for section in sections)
             section_label='乐章与排练分段' if has_movements else '全曲与排练分段'
-        detail=f'<section class="shell"><div class="cards two"><article class="card"><h2>谱件信息</h2>{fact_list([("曲目",w["title"]),("作曲与编曲",w["composer"] or "署名待补录"),("编制",w["ensemble"]),("现行版本",w["version"]),(section_label, "、".join(sections)),("分谱",str(w["partCount"])+" 份"),("谱面", "、".join(versions))])}<p class="meta">分谱按实际文件计数。同一声部可能有不同乐章、排练分段、谱式或提示版本。</p></article><article class="card"><h2>制谱与使用</h2>{fact_list([("文件核验",w["quality"]),("内容校勘",w.get("contentReview","验收记录待整理")),("制谱权利",w["rights"]),("实际排练", w.get("rehearsal","尚未登记试奏记录")),("修订说明",w["note"])])}<p class="meta">保留原交付版本名称；文件核验、内容校勘与实际试奏分别记录。</p></article></div></section>'
+        detail=f'<section class="shell"><div class="cards two"><article class="card"><h2>这套谱包含什么</h2>{fact_list([("曲目",w["title"]),("作曲与编曲",w["composer"] or "署名待补录"),("编制",w["ensemble"]),("现行版本",w["version"]),(section_label, "、".join(sections)),("分谱",str(w["partCount"])+" 份"),("谱面", "、".join(versions))])}<p class="meta">分谱按实际文件计数。同一声部可能有不同乐章、排练分段、谱式或提示版本。</p></article><article class="card"><h2>这一版怎样核对</h2>{fact_list([("文件核验",w["quality"]),("内容校勘",w.get("contentReview","这一版的校勘说明还在整理。")),("制谱权利",w["rights"]),("实际排练", w.get("rehearsal","本站还没有这一版的试奏记录。")),("修订说明",w["note"])])}<p class="meta">打算合排时，可以先查版本和实际试奏的记录。</p></article></div></section>'
         roster=voice_section(w, variants, search_aliases)
         package_note=('完整交付包与 PDF 使用相同的查阅口令。' if w.get('packages') else
             '完整交付 ZIP 可直接解压。' if w.get('complete') else '')
-        files=f'<section class="shell" id="files"><h2>乐谱版本与下载</h2>{file_section(w)}<p class="meta">{package_note}独立分谱 ZIP 解压后，每份分谱 PDF 都有打开密码。演出、公开再发行和其他使用范围请按对应授权确认。</p></section>'
+        files=f'<section class="shell" id="files"><h2>乐谱版本与下载</h2>{file_section(w)}<p class="meta">{package_note}解压分谱 ZIP 后，输入对应的口令即可打开单份 PDF。准备用于演出、公开分享或再次发行时，请查对应谱本的使用许可。</p></section>'
         feedback=f'<section class="shell"><div class="callout">有错音、错拍、换页或缺席声部问题时，可使用{anchor("/scores/tools/cooperation/","校谱反馈模板")}记录曲名、版次、小节和声部。</div></section>'
         assets='独立'+score_label+'与合订本'+('，另附'+full_score_label(w,conductor=True) if w['fullScores'] else '')
         desc=f'{w["title"]} {w["ensemble"]}。{w["partCount"]} 份{assets}。查看谱面、版次、声部搜索和发布范围。'
         schema={'@context':'https://schema.org','@type':'WebPage','name':w['title']+score_label,'url':BASE+route,'description':desc}
         evidence = score_publication.work_evidence(sys.modules[__name__], publication.get(w['slug'], []))
-        filter_script = '/scores/filters.js'
-        if w.get('partScopeLabels'):
-            filter_script += '?v=' + sha256((SCORES / 'filters.js').read_bytes()).hexdigest()[:12]
-        output(route,w['title']+score_label+' '+w['ensemble'],desc,h+score_community.access_notice(w['title'],w['version'])+detail+evidence+files+roster+feedback,active='/scores/library/',script=filter_script,extra_script='/scores/part-pdf.js',schema=schema)
+        output(route,w['title']+score_label+' '+w['ensemble'],desc,h+score_community.access_notice(w['title'],w['version'])+detail+evidence+files+roster+feedback,active='/scores/library/',script='/scores/filters.js',extra_script='/scores/part-pdf.js',schema=schema)
 
 def open_metadata(w):
     music_format=w.get('format','五线谱总谱')

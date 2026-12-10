@@ -135,8 +135,8 @@ test('score publication, availability and permission have distinct sourced label
     const unverifiedEvidence = [...unverified.window.document.querySelectorAll('main section')]
       .find(section => section.querySelector('h2')?.textContent === '原谱出处与许可');
     assert.ok(unverifiedEvidence);
-    assert.match(unverifiedEvidence.textContent,/出版情况\s*待核：尚未登记可对应的出版版次/);
-    assert.match(unverifiedEvidence.textContent,/转载／查阅范围.*商业使用范围待核/s);
+    assert.match(unverifiedEvidence.textContent,/出版情况\s*原谱的出版版次还在核对/);
+    assert.match(unverifiedEvidence.textContent,/怎样查阅与使用.*用于商业用途前，请向对应谱本的权利人确认/s);
   } finally {
     catalogue.window.close();
     published.window.close();
