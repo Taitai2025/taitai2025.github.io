@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "title": "弦歌吟（二胡与钢琴版）",
+  "slug": "xiange-yin-piano",
+  "edition": "2026-12-10",
+  "score_status": "final_independently_reviewed",
+  "access": "PDF and complete ZIP require the separately supplied opening password.",
+  "assets": [
+    {
+      "filename": "xiange-yin-piano-combined.pdf",
+      "path": "score-delivery/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1/xiange-yin-piano-combined.pdf",
+      "bytes": 2607587,
+      "sha256": "a2d44e7b80ee225c2de5dcd97f7f6bbd02f9de53c56b32eeb775f1de56e5c1e1",
+      "git_blob_sha": "47dfb8da08745941e6652cf3e44c6c7f273a2cf5"
+    },
+    {
+      "filename": "xiange-yin-piano-complete-protected.zip",
+      "path": "score-delivery/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1/xiange-yin-piano-complete-protected.zip",
+      "bytes": 9950066,
+      "sha256": "cd25c0e2825634cb9619094a1f1bbe2eba19455d6413dc4da225e6cabac99159",
+      "git_blob_sha": "d662934f2d34c877b0ff8fadf48ca5d4886bea49"
+    },
+    {
+      "filename": "xiange-yin-piano-parts-01.zip",
+      "path": "score-delivery/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1/xiange-yin-piano-parts-01.zip",
+      "bytes": 2398505,
+      "sha256": "ba3c68111b800232ec5103aa05a43dc52ca3dd0d8ee9f0f15406a90183985aef",
+      "git_blob_sha": "217491ae5cd74759adbb933c42a04eee4171f70c"
+    },
+    {
+      "filename": "xiange-yin-piano-staff-full-score.pdf",
+      "path": "score-delivery/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1/xiange-yin-piano-staff-full-score.pdf",
+      "bytes": 2313220,
+      "sha256": "dfd1dab145a8fe4ccdccdda6452028d13fd52ff1bd6508406d20b57178946906",
+      "git_blob_sha": "80cd95bcb3c252e877ad56d40a9912d5da1100b3"
+    }
+  ]
+}
