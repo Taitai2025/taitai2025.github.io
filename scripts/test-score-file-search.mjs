@@ -4,7 +4,8 @@ import { createRequire } from 'node:module';
 import { test } from 'node:test';
 
 const { JSDOM } = createRequire(import.meta.url)('jsdom');
-const source = readFileSync(new URL('../scores/filters.js', import.meta.url), 'utf8');
+const source = readFileSync(new URL('../scores/search-han.js', import.meta.url), 'utf8') + '\n'
+  + readFileSync(new URL('../scores/filters.js', import.meta.url), 'utf8');
 
 function fixture(html) {
   const dom = new JSDOM(html, {url: 'https://taitai2025.github.io/scores/work/taiyang-song/',

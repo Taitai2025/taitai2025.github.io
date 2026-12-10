@@ -8,7 +8,9 @@ if (repertoire) {
   const empty = repertoire.querySelector('[data-repertoire-empty]');
   const keys = ['q', 'orchestra', 'year'];
   const fields = Object.fromEntries(keys.map(key => [key, form.elements.namedItem(key)]));
-  const normalize = text => text.normalize('NFKC').toLocaleLowerCase().replace(/[《》「」“”]/g, '').trim();
+  // Fall back to the previous search if an older cached page lacks the shared table.
+  const foldHan = globalThis.GuoYueSearchFold || (value => value);
+  const normalize = text => foldHan(text.normalize('NFKC')).toLocaleLowerCase().replace(/[《》「」“”]/g, '').trim();
   const cards = [...repertoire.querySelectorAll('[data-repertoire-card]')].map(element => ({
     element,
     text: normalize(element.dataset.search),

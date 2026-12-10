@@ -5,7 +5,8 @@ import path from 'node:path';
 import {JSDOM, VirtualConsole} from 'jsdom';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const html=readFileSync(path.join(root,'scores/events/index.html'),'utf8');
-const code=readFileSync(path.join(root,'scores/events/calendar.js'),'utf8');
+const searchHan=readFileSync(path.join(root,'scores/search-han.js'),'utf8');
+const code=searchHan+'\n'+readFileSync(path.join(root,'scores/events/calendar.js'),'utf8');
 const published=JSON.parse(readFileSync(path.join(root,'scores/events/calendar.json'),'utf8'));
 const archive = readFileSync(path.join(root,'scores/events/programmes/index.html'),'utf8');
 const archiveData = JSON.parse(readFileSync(path.join(root,'scores/events/data.json'),'utf8'));
@@ -33,7 +34,7 @@ const archiveFilter = new JSDOM(archive, {url:'https://taitai2025.github.io/scor
 try {
   const {window} = archiveFilter;
   const doc = window.document;
-  window.eval(readFileSync(path.join(root,'scores/filters.js'),'utf8'));
+  window.eval(searchHan+'\n'+readFileSync(path.join(root,'scores/filters.js'),'utf8'));
   const form = doc.querySelector('#programme-find');
   const visible = () => [...doc.querySelectorAll('[data-entry]:not([hidden])')];
   const update = (input,value) => { input.value=value; input.dispatchEvent(new window.Event('input',{bubbles:true})); };

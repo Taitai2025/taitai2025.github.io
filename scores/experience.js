@@ -256,7 +256,7 @@
     const replace = el('button', {class: 'button', type: 'button'}, '替换当前清单');
     replace.addEventListener('click', () => { plan = imported; selected.clear(); persist(); populateFields(); renderPlan(); finish(); notify('选曲单已恢复。'); });
     const cancel = el('button', {class: 'button', type: 'button'}, '取消'); cancel.addEventListener('click', finish);
-    dialog.addEventListener('cancel', () => dialog.remove(), {once: true});
+    dialog.addEventListener('cancel', event => { event.preventDefault(); finish(); }, {once: true});
     actions.append(merge, replace, cancel); dialog.append(actions); document.body.append(dialog); dialog.showModal(); merge.focus();
   }
   function populateFields() { $('plan-title').value = plan.title; $('plan-date').value = plan.date; $('plan-notes').value = plan.notes; }

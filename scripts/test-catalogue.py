@@ -67,7 +67,7 @@ runner = r'''
 const fs = require('node:fs');
 const vm = require('node:vm');
 const input = JSON.parse(fs.readFileSync(0, 'utf8'));
-const script = fs.readFileSync(input.script, 'utf8');
+const script = fs.readFileSync(input.han, 'utf8') + '\n' + fs.readFileSync(input.script, 'utf8');
 const results = input.cases.map(test => {
   const nodes = input.records[test.group].map(record => ({
     ...record, hidden: false,
@@ -101,7 +101,7 @@ const results = input.cases.map(test => {
 });
 process.stdout.write(JSON.stringify(results));
 '''
-payload = {'script': str(ROOT / 'scores/filters.js'), 'records': records, 'cases': cases}
+payload = {'han': str(ROOT / 'scores/search-han.js'), 'script': str(ROOT / 'scores/filters.js'), 'records': records, 'cases': cases}
 process = subprocess.run(['node', '-e', runner], input=json.dumps(payload, ensure_ascii=False), capture_output=True, text=True, check=True)
 results = json.loads(process.stdout)
 for result in results:

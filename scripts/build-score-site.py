@@ -19,6 +19,7 @@ import score_publication
 import score_sync_jiumeng
 import jiumeng_full_scores
 import licensed_arrangements
+import search_han
 
 BASE = 'https://taitai2025.github.io'
 TITLE = campus_community.BRAND
@@ -111,7 +112,17 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
     if index:
         GENERATED_PAGES.add(route)
     canonical = BASE + route
-    js = ''.join(f'<script src="{path}" defer></script>' for path in (script, extra_script) if path)
+    search_scripts = {'/scores/filters.js', '/scores/events/calendar.js', '/scores/repertoire-index/repertoire.js'}
+    scripts = [path for path in (script, extra_script) if path]
+    if any(urlparse(path).path in search_scripts for path in scripts):
+        helper = '/scores/search-han.js'
+        scripts.insert(0, helper)
+        scripts = [
+            urlparse(path).path + '?v=' + sha256((REPO / urlparse(path).path.lstrip('/')).read_bytes()).hexdigest()[:12]
+            if urlparse(path).path in search_scripts or path == helper else path
+            for path in scripts
+        ]
+    js = ''.join(f'<script src="{path}" defer></script>' for path in scripts)
     robots = '' if index else '<meta name="robots" content="noindex, follow">'
     data = f'<script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace("<",chr(92)+"u003c")}</script>' if schema else ''
     assert isinstance(styles, (tuple, list))
@@ -518,6 +529,7 @@ def prepare_works(works, roster_data, parts):
     return works
 
 def main():
+    search_han.build(REPO)
     works=json.loads((SCORES/'data/works.json').read_text())
     source_data=json.loads((SCORES/'data/sources.json').read_text())
     opens=source_data['openScores']; sources=source_data['sources']
