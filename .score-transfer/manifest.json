@@ -1,0 +1,382 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "lianhua-yao",
+  "tag": "minyue-jianpu-gb2025-lianhua-yao-20261210-v1",
+  "title": "莲花谣 · 简谱与矢量总谱 · 2026-12-10",
+  "body": "王建民《莲花谣》，古筝与钢琴。依据指定77页演奏谱整理，保留75页可见音乐正文及作者演奏记号。\n\n本版提供古筝、钢琴各4种简谱，共8份；固定调/首调，分别带与不带主旋律提示。单首连续作品，不另行拆分乐章。全部分谱合订本228页；矢量五线谱总谱80页，其中音乐正文75页。完整包附可编辑MusicXML、逐页SVG、小节映射、主旋律来源计划、版本校勘与实际独立审查记录。\n\n指定版本的原编号跳转按源记录；第29页钢琴补八分休止和第67页古筝括号还原号两处编辑处理在谱面明示。自由华彩不补造中间音高或固定重复次数。\n\n内容与版式审查、适用国标条款核验及最终文件身份记录随包保留。文件按既有密码查阅方式提供。\n\n整理日期：2026-12-10\n",
+  "candidate_freeze_sha256": "931fa7eaf0edfb7fc56e27e7535729c2511d0ad0f9eb210a424678f32389ea20",
+  "content_review_sha256": "05382e91850ae5cfaed9c2285c245ec19aa81363f8f327181ffe8e82b4e5657f",
+  "layout_review_sha256": "a8ab80eb89f379d3c5f632ec20f76c78b93bda761ae3df124dd5bb8986a0fea6",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "assets": [
+    {
+      "name": "lianhua-yao-combined.pdf",
+      "bytes": 4392378,
+      "sha256": "81dbe762ffc97f0535c938cc5c8f960bf8fab3d725b29452352877895c73cebb",
+      "pages": 228,
+      "chunks": [
+        {
+          "path": "chunks/01/0001.b64",
+          "bytes": 699053,
+          "sha256": "9688d519239363bde656ee94c487e107d07abfd91a0a3e52893eb53048e99c80"
+        },
+        {
+          "path": "chunks/01/0002.b64",
+          "bytes": 699053,
+          "sha256": "5a1fba3006008ede6762ae7487f67a6b5b4692321315ac999966789d5a646ce9"
+        },
+        {
+          "path": "chunks/01/0003.b64",
+          "bytes": 699053,
+          "sha256": "5cef9862a61964532f50b71a7f3cfad2db5a92251da843f966ee1a834fba82e4"
+        },
+        {
+          "path": "chunks/01/0004.b64",
+          "bytes": 699053,
+          "sha256": "6e40d9c074d7759475d9b88c6e2d9ff6087d100bf239d128ba530e46f6388715"
+        },
+        {
+          "path": "chunks/01/0005.b64",
+          "bytes": 699053,
+          "sha256": "c1e230bdd4a2be931154af617b018671390af608fa7bd711e4dae0816f93d1e7"
+        },
+        {
+          "path": "chunks/01/0006.b64",
+          "bytes": 699053,
+          "sha256": "970bd9e3bd67adfcfeae7990c57661d77d36827b74953e43fb3388bb4a813efe"
+        },
+        {
+          "path": "chunks/01/0007.b64",
+          "bytes": 699053,
+          "sha256": "4ec240353ff93d9fca997af65ed90aef3162099e54e2236504e332412cf4d0cc"
+        },
+        {
+          "path": "chunks/01/0008.b64",
+          "bytes": 699053,
+          "sha256": "8323a0bd8b8ec42410472bd770f142d493798c355dc7f5544f3978f2f595145b"
+        },
+        {
+          "path": "chunks/01/0009.b64",
+          "bytes": 264101,
+          "sha256": "0597124f7e9d91d305ec1f1c3b7d3939320cfde68516e93bdf1114c43a326d02"
+        }
+      ]
+    },
+    {
+      "name": "lianhua-yao-staff-full-score.pdf",
+      "bytes": 4367707,
+      "sha256": "749a8f178c4b7d917541ce30252acad39047d04f03e945ac699ba420686b0062",
+      "pages": 80,
+      "chunks": [
+        {
+          "path": "chunks/02/0001.b64",
+          "bytes": 699053,
+          "sha256": "4bd0be6d888ba5a00e5a5e9d9e5f7464ad138c94d66370880e01b3464823f48f"
+        },
+        {
+          "path": "chunks/02/0002.b64",
+          "bytes": 699053,
+          "sha256": "eaeb20ca04370f9f7caf65ab00f15c498a945295b1a216104a10d89936613152"
+        },
+        {
+          "path": "chunks/02/0003.b64",
+          "bytes": 699053,
+          "sha256": "f0230a8362b2aa0e29fba44f79cdd2f4c5077bf03f57045fdc82cd086d0cc150"
+        },
+        {
+          "path": "chunks/02/0004.b64",
+          "bytes": 699053,
+          "sha256": "5988714459cbad57b923d6ea192ad94bd5d1ddf85d70617f110332453e32fa7f"
+        },
+        {
+          "path": "chunks/02/0005.b64",
+          "bytes": 699053,
+          "sha256": "7680b9054ea10e347d84ebe05a26045fb480f0d7639c8026f6be039997feaeac"
+        },
+        {
+          "path": "chunks/02/0006.b64",
+          "bytes": 699053,
+          "sha256": "eb6d94b7c372b04691effbd0e1d9a0a90f61a48253abeeb9fe3c33e3d0aa1931"
+        },
+        {
+          "path": "chunks/02/0007.b64",
+          "bytes": 699053,
+          "sha256": "a292602ab807c70ee4e9572a83f7563d54ca5929cc52a6b95953f5f13a610d34"
+        },
+        {
+          "path": "chunks/02/0008.b64",
+          "bytes": 699053,
+          "sha256": "8ce5fd38a5f8517d2ba295f778ac3f07dd01ecf84695430be1c1acecb46e6e99"
+        },
+        {
+          "path": "chunks/02/0009.b64",
+          "bytes": 231205,
+          "sha256": "5efe8b41e831942d31b599ab69946ea9b380b52fae287751503f6f8951b26e22"
+        }
+      ]
+    },
+    {
+      "name": "lianhua-yao-parts-01.zip",
+      "bytes": 5519385,
+      "sha256": "bd78bb99ba120cff80f7c80df0785c92977e7be5f773c40ae2b16fa5c5dd4dd1",
+      "chunks": [
+        {
+          "path": "chunks/03/0001.b64",
+          "bytes": 699053,
+          "sha256": "ef052223a7bbf06f1147a3682b35fdb681725f58a92dd1b44d77252c116c9065"
+        },
+        {
+          "path": "chunks/03/0002.b64",
+          "bytes": 699053,
+          "sha256": "e0f409ec85b2e4a66bebbb06a7276f587e3c8efebe55101d55812983f91cff22"
+        },
+        {
+          "path": "chunks/03/0003.b64",
+          "bytes": 699053,
+          "sha256": "8b2ade551fd1ec0b3b61cf0c4f8479917077c4f86d2ed008a341819908c6b2c4"
+        },
+        {
+          "path": "chunks/03/0004.b64",
+          "bytes": 699053,
+          "sha256": "25d7a59294165a9e32f05584d007a51376b1b59d23a7ca2483622fa81ae1dfdb"
+        },
+        {
+          "path": "chunks/03/0005.b64",
+          "bytes": 699053,
+          "sha256": "0dbdde97da4ded8afc182fe895c8494c2053e5fde763232d6142a82fa0a07d9b"
+        },
+        {
+          "path": "chunks/03/0006.b64",
+          "bytes": 699053,
+          "sha256": "447befae5131802535993df90a4afb3e34d00f839e9b7ec07ff797d3f8737bb2"
+        },
+        {
+          "path": "chunks/03/0007.b64",
+          "bytes": 699053,
+          "sha256": "67750585dfe84ee91a39f38f247c6b75c1b170a79ffb23e2e95a0db05e88294f"
+        },
+        {
+          "path": "chunks/03/0008.b64",
+          "bytes": 699053,
+          "sha256": "cc1728265c9c38b59995509b69a1a419f998b00ab176db1a03878dd3897862f3"
+        },
+        {
+          "path": "chunks/03/0009.b64",
+          "bytes": 699053,
+          "sha256": "cbdd4818355e5166d5219ffee03bdb723f7c92812d91350fa6462efbcb93a246"
+        },
+        {
+          "path": "chunks/03/0010.b64",
+          "bytes": 699053,
+          "sha256": "945ecc0078a80ce2ef547246c501a1c1f9e49e7791a87d0e1b2ee8fef690c210"
+        },
+        {
+          "path": "chunks/03/0011.b64",
+          "bytes": 368677,
+          "sha256": "71ad3bc8a14fe0611798596b5ccddafe42e2ac3e6ec6eb46795c85b73ed8a067"
+        }
+      ]
+    },
+    {
+      "name": "lianhua-yao-complete-protected.zip",
+      "bytes": 14202772,
+      "sha256": "5cdd81f84446b9a84128f206cc8d0c11d9c8e495a3eca3e2791d6253ec27b4ca",
+      "chunks": [
+        {
+          "path": "chunks/04/0001.b64",
+          "bytes": 699053,
+          "sha256": "84de43992d7440f7bde340375db01d6d75af3b308cbeef5009f1263724d0242d"
+        },
+        {
+          "path": "chunks/04/0002.b64",
+          "bytes": 699053,
+          "sha256": "a9d684093eac1e0cb0ed48ba1c48bb3d4672775907c7701a830857ac5c56dffe"
+        },
+        {
+          "path": "chunks/04/0003.b64",
+          "bytes": 699053,
+          "sha256": "4a8174c4da9c167f8b416b44d93a4c1ad49e2608ba0d78a161323e4cb46fa206"
+        },
+        {
+          "path": "chunks/04/0004.b64",
+          "bytes": 699053,
+          "sha256": "be938beee16837e8d20312af4740e3b4fc6bb3f74ec422a675fe68cd5936b405"
+        },
+        {
+          "path": "chunks/04/0005.b64",
+          "bytes": 699053,
+          "sha256": "7f2d89f201a445f5dc0dc2d63e15ece14fc552ddcd56f026d452a3ae0120eee8"
+        },
+        {
+          "path": "chunks/04/0006.b64",
+          "bytes": 699053,
+          "sha256": "7e9cfdfff11f7b85fa2e9828ec9d0022d7cbb92033af65c43296c66beef99a0e"
+        },
+        {
+          "path": "chunks/04/0007.b64",
+          "bytes": 699053,
+          "sha256": "8dee56b4c0e13e9dec15f4ce9af96438f95c936ea8bacf63a9559c940a8f6f8f"
+        },
+        {
+          "path": "chunks/04/0008.b64",
+          "bytes": 699053,
+          "sha256": "a5c95ba2fd0562ffb5aece45d1e1a4fb6fc95f7a9c13d3228510e6c36b2fbbaf"
+        },
+        {
+          "path": "chunks/04/0009.b64",
+          "bytes": 699053,
+          "sha256": "20dbbdd5eb3ec39beac4c2831802eae5bdc9ccff03b364115a5c7eccc214b452"
+        },
+        {
+          "path": "chunks/04/0010.b64",
+          "bytes": 699053,
+          "sha256": "c3fcff960de5b349833875d5cc0fc523928503dff9a9b82f72add577bdb04ed8"
+        },
+        {
+          "path": "chunks/04/0011.b64",
+          "bytes": 699053,
+          "sha256": "38d2d8b299bee03f90ca9454e83cfbe7c9298e1e0613cf8f507be0e35feb2d3a"
+        },
+        {
+          "path": "chunks/04/0012.b64",
+          "bytes": 699053,
+          "sha256": "b28e02653cf263d3992e163af91e7433b0702c653efbda0a3195282669090442"
+        },
+        {
+          "path": "chunks/04/0013.b64",
+          "bytes": 699053,
+          "sha256": "2a34413386cf5f8fbcc25a1ce92650e3f4afcb9205a8a50da22f4ff9199cafa4"
+        },
+        {
+          "path": "chunks/04/0014.b64",
+          "bytes": 699053,
+          "sha256": "6553c141c39b247b48a93f2b849f1e6912c6699977241881b49d57bac0914995"
+        },
+        {
+          "path": "chunks/04/0015.b64",
+          "bytes": 699053,
+          "sha256": "47630080cd267deca64ef8affbf1928ce0c965b2ae013edd91ba907c9f8b5da7"
+        },
+        {
+          "path": "chunks/04/0016.b64",
+          "bytes": 699053,
+          "sha256": "a684a435aeb1ea1e0ca94d34f9177d936a8a1d2601702f363b0b231675e155f8"
+        },
+        {
+          "path": "chunks/04/0017.b64",
+          "bytes": 699053,
+          "sha256": "b54bc0d52b50ad7632aadf1e882d78a2ffca3df1ef8acbc57ec8ed222545f6e4"
+        },
+        {
+          "path": "chunks/04/0018.b64",
+          "bytes": 699053,
+          "sha256": "329b00bd022df9005e6fbd0e904639619a80c7cc5baeac31071b697da8edcc34"
+        },
+        {
+          "path": "chunks/04/0019.b64",
+          "bytes": 699053,
+          "sha256": "1364bf0cef272e1bb2f5007658777f0185fb57c88e36995f010b484eee9b38c7"
+        },
+        {
+          "path": "chunks/04/0020.b64",
+          "bytes": 699053,
+          "sha256": "e6a1f978c3f0b65c732a6e531159a41295ae73a7834396eb5e09a25d0b85477a"
+        },
+        {
+          "path": "chunks/04/0021.b64",
+          "bytes": 699053,
+          "sha256": "c38c87927ee4db2cdb05dee976f1633cd99910612331d23a310c4b7c36988a76"
+        },
+        {
+          "path": "chunks/04/0022.b64",
+          "bytes": 699053,
+          "sha256": "213b7e44e33f0139f4195a1cbd72182ca966a3697faaf4ce7d5fe3e0371d9f08"
+        },
+        {
+          "path": "chunks/04/0023.b64",
+          "bytes": 699053,
+          "sha256": "88f1282bb28ce5e72b9c3caec12777c6e3850ded793469a33af1699699d9a398"
+        },
+        {
+          "path": "chunks/04/0024.b64",
+          "bytes": 699053,
+          "sha256": "48adc8688a7d24fbb042402cac9c5687f0b2221b6d9e0218ca675296d9736f7f"
+        },
+        {
+          "path": "chunks/04/0025.b64",
+          "bytes": 699053,
+          "sha256": "9853000e2891ace44954b7e8f9088ac254fe14ea76a2abc091cf287236efa091"
+        },
+        {
+          "path": "chunks/04/0026.b64",
+          "bytes": 699053,
+          "sha256": "f781f8176c10be7ba6543e5d2c78f1fa246a8d8448f05bc0338bf4dad3d045ad"
+        },
+        {
+          "path": "chunks/04/0027.b64",
+          "bytes": 699053,
+          "sha256": "b8f7c1cb967c48681eed185f4c947d2aac076d92d61fa18ff79134dbbbdaf5c8"
+        },
+        {
+          "path": "chunks/04/0028.b64",
+          "bytes": 62665,
+          "sha256": "115be6421ad4919719554d9b9650f9b5beb5b422e8915d21908bf8e518f083cc"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "filename": "P01_古筝_固定调_带主旋律.pdf",
+      "pages": 36,
+      "bytes": 906933,
+      "sha256": "768b1251aa46f27e96b03ea05a7c56e639c0742e022bd1bd8f7352c258dc3dbc"
+    },
+    {
+      "filename": "P02_钢琴_固定调_带主旋律.pdf",
+      "pages": 38,
+      "bytes": 792991,
+      "sha256": "5b9070205961fa0a923ca6a4d47562b3d17e141a18ede696edd7140d69effe85"
+    },
+    {
+      "filename": "P01_古筝_首调_带主旋律.pdf",
+      "pages": 33,
+      "bytes": 862942,
+      "sha256": "aa7e6719511cec8260d37d23c928497c3c7f12e8af79ba3eaa93224d89ace787"
+    },
+    {
+      "filename": "P02_钢琴_首调_带主旋律.pdf",
+      "pages": 34,
+      "bytes": 759373,
+      "sha256": "ac3ee9b98a28099cad687458b53eb66c981d317748effaaa0a4bba8aab0b836a"
+    },
+    {
+      "filename": "P01_古筝_固定调_不带主旋律.pdf",
+      "pages": 27,
+      "bytes": 674651,
+      "sha256": "399da72e7547deca5424b85566382b220d38efa6faa7d163102307cc40dc4176"
+    },
+    {
+      "filename": "P02_钢琴_固定调_不带主旋律.pdf",
+      "pages": 24,
+      "bytes": 541989,
+      "sha256": "32a2523175ee80d63b5e604621f48b68b53be87c283786e5aaa43ec2afe0cb78"
+    },
+    {
+      "filename": "P01_古筝_首调_不带主旋律.pdf",
+      "pages": 24,
+      "bytes": 643447,
+      "sha256": "d85f1a5e0063cb5a086a26cc0ba7a6fbf3d5ddd40d5cef07b69a2a97a6b60c2e"
+    },
+    {
+      "filename": "P02_钢琴_首调_不带主旋律.pdf",
+      "pages": 22,
+      "bytes": 524106,
+      "sha256": "b77c9deb3e9081382e9e4b2500b4b9177aa2575b355e90079ff5eaac35e50386"
+    }
+  ],
+  "part_count": 8,
+  "complete_member_count": 106
+}
