@@ -7,15 +7,16 @@ X-WR-CALNAME:国乐演出日历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:event-4ab272bd7d1b5b-202612181930@taitai2025.github.io
-DTSTAMP:20261129T191341Z
+DTSTAMP:20261210T033807Z
 DTSTART:20261218T113000Z
 SUMMARY:江苏省演艺集团民族乐团《华彩绽放》2027新年音乐
  会
 LOCATION:南京 · 江苏大剧院·音乐厅
-DESCRIPTION:官方信息最后核验：2026-11-30。仅记录开场时间
+DESCRIPTION:官方信息最后核验：2026-12-10。仅记录开场时间
  ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
   ·《华彩绽放》开票公告：https://m.weibo.cn/2/detail/5363830126
- 282264
+ 282264\n节目选摘：欢乐中国节、新春乐、超级动感、加勒
+ 比海盗
 URL:https://m.weibo.cn/2/detail/5363830126282264
 END:VEVENT
 END:VCALENDAR
