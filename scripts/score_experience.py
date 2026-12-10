@@ -121,15 +121,15 @@ def build_experience(api, works, opens, sources):
       <div class="plan-fields"><label>清单名称<input id="plan-title" maxlength="80" placeholder="例如：春季专场候选曲目"></label><label>计划日期<input type="date" id="plan-date"></label><label class="plan-notes">整体备注<textarea id="plan-notes" rows="2" maxlength="2000" placeholder="演出主题、到场编制或排练安排"></textarea></label></div>
       <div class="planner-summary" id="plan-summary" role="status"></div><div id="plan-list"></div>
       <div class="plan-bottom actions"><button type="button" class="button primary" id="compare-plan">比较所选版本</button><button type="button" class="button" id="export-plan">备份清单 JSON</button><button type="button" class="button" id="export-plan-csv">导出曲目表 CSV</button><button type="button" class="button" id="print-plan">打印选曲单</button></div>
-      <p class="meta">时长由你填写，网站不推测曲目时长。此清单不包含乐谱文件，也不改变任何曲目的使用许可。</p>
-    </section><dialog class="comparison-dialog" id="compare-dialog" aria-labelledby="compare-heading"><div class="dialog-heading"><h2 id="compare-heading">曲目与版本对照</h2><button type="button" class="button" id="close-comparison">关闭</button></div><div id="comparison-content" class="table-wrap"></div><p class="meta">编制名称相同不代表可以共用声部。最终以各版本的文件目录和原谱为准。</p></dialog>'''
+      <p class="meta">请按本团实际演奏的版本填写时长。选曲单里可保存曲目信息和排练备注。乐谱文件和使用说明在各曲详情页。</p>
+    </section><dialog class="comparison-dialog" id="compare-dialog" aria-labelledby="compare-heading"><div class="dialog-heading"><h2 id="compare-heading">曲目与版本对照</h2><button type="button" class="button" id="close-comparison">关闭</button></div><div id="comparison-content" class="table-wrap"></div><p class="meta">比较版本时，请逐项核对文件目录和原谱中的声部分工，再决定哪些分谱适合本团使用。</p></dialog>'''
     api.output('/scores/planner/', '我的选曲单与版本比较', '保存候选曲目，比较民族管弦乐与民乐混编版本，填写曲序、时长和排练备注，导出备份与可打印选曲单。', planner, index=True)
 
     about = api.hero('使用说明', '从找谱，到发谱', '给乐团谱务、指挥和演奏员的一份简明使用指南。')
     about += '''<section class="shell"><div class="cards two">
-      <article class="card"><h2>已发布简谱</h2><p>进入曲目详情，先确认作品、编制和版本，再选合订本、独立分谱包或单列指挥总谱。合订本是各声部分谱的汇编，不等于指挥总谱。</p><p>分谱索引可查固定调、首调、带或不带主旋律提示，以及乐章和实际页数。已有口令资料沿用原领取方式。</p><a href="/scores/library/">浏览专业谱库</a></article>
-      <article class="card"><h2>开放谱本与总谱导航</h2><p>开放谱库标注具体谱本、谱种与来源。历史工尺谱、古琴减字谱、西洋管弦乐总谱分别列示，不自动等同于现代民乐套谱。</p><p>原站免费提供下载，不自动授予商业改编或再分发权限。查看每条资源的许可与取用说明。</p><a href="/scores/sources/">查看原机构入口</a></article>
-      <article class="card"><h2>选曲单与版本比较</h2><p>在曲目卡片或详情页点击“加入选曲单”。选曲单可调整曲序、记录时长和备注、比较最多四个版本，并导出 JSON、CSV 或打印。</p><p>清单保存在本浏览器，不会自动同步给其他团员。换设备或清除浏览器数据前，请先下载 JSON 备份。</p><a href="/scores/planner/">打开我的选曲单</a></article>
+      <article class="card"><h2>已发布简谱</h2><p>进入曲目详情，先确认作品、编制和版本。合订本汇集各声部分谱，独立分谱可按声部打开。需要指挥总谱时，请查看单列的总谱文件。</p><p>分谱索引可查固定调、首调、带或不带主旋律提示，以及乐章和实际页数。已有口令资料沿用原领取方式。</p><a href="/scores/library/">浏览专业谱库</a></article>
+      <article class="card"><h2>开放谱本与总谱导航</h2><p>开放谱库按谱种和出处整理，可查历史工尺谱、古琴减字谱和西洋管弦乐总谱。找现代民乐分谱时，可以到专业谱库按乐器查。</p><p>原站提供免费下载。改编、分享或商用前，请查看这一版谱本的使用许可。</p><a href="/scores/sources/">查看原机构入口</a></article>
+      <article class="card"><h2>选曲单与版本比较</h2><p>在曲目卡片或详情页点击“加入选曲单”。选曲单可调整曲序、记录时长和备注、比较最多四个版本，并导出 JSON、CSV 或打印。</p><p>清单保存在当前浏览器。想发给团员或换设备继续整理，可下载 JSON 备份，再在另一台设备导入。清除浏览器数据前也请先备份。</p><a href="/scores/planner/">打开我的选曲单</a></article>
       <article class="card"><h2>按手头的材料选择工具</h2><ul><li>想看看本团能演哪些曲子？打开<a href="/scores/tools/">编制适配</a>，勾选到场乐器，查看缺少或待核的声部。</li><li>已有 MusicXML 总谱，想分配整曲声部？打开<a href="/scores/tools/arrange/">整曲试配</a>，载入原谱，填写演奏席位后计算。</li><li>遇到分段缺席、兼奏或翻页？打开<a href="/scores/tools/arrange/sections/">分段编配</a>，按段填写演奏员和实际分页。</li></ul><p>试配结果用于排练前核对。发谱前请对照原谱检查实音、音域、奏法与音乐层次，再由实际演奏员试奏。</p></article>
     </div></section>
     <section class="shell"><div class="section-head"><h2>怎样读懂版本与质量信息</h2></div><div class="table-wrap"><table><thead><tr><th>页面信息</th><th>表示什么</th><th>还应检查什么</th></tr></thead><tbody>

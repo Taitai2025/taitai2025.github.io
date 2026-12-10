@@ -215,7 +215,7 @@ def albums_html(data):
             continue
         url = route(data['orchestraSlug'], event['id']) + '#photos'
         cards.append(f'''<a class="archive-album" href="{url}"><div>{image_html(photo)}<span>{len(event['photoIds'])} 幅</span></div><h3>{esc(event['title'])}</h3><p>{esc(event['dateLabel'])} · {esc(event['category'])}</p></a>''')
-    return f'''<section class="shell orchestra-section" id="albums" aria-labelledby="archive-albums-title"><div class="orchestra-section-heading"><div><p class="eyebrow">让每张照片回到它的那一天</p><h2 id="archive-albums-title">按活动翻开相册</h2></div><p>这里整理了 {len(data['photos'])} 幅照片、海报与节目单。点击一组影像，查看完整图集及逐张出处；照片不自动播放。</p></div><div class="archive-album-grid">{''.join(cards)}</div></section>'''
+    return f'''<section class="shell orchestra-section" id="albums" aria-labelledby="archive-albums-title"><div class="orchestra-section-heading"><div><p class="eyebrow">让每张照片回到它的那一天</p><h2 id="archive-albums-title">按活动翻开相册</h2></div><p>这里整理了 {len(data['photos'])} 幅照片、海报与节目单。点击一组影像，再逐张选择照片，查看图注与出处。</p></div><div class="archive-album-grid">{''.join(cards)}</div></section>'''
 
 
 def sources_html(data):

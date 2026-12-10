@@ -151,7 +151,7 @@ await check('static pages remain useful without JavaScript or a data fetch', asy
         if (route === detail) {
           assert.match(s.q('#story').textContent, /2002 年 12 月/);
           assert.match(s.q('#story').textContent, /中华音韵/);
-          assert.match(s.q('#sources').textContent, /不代表当前人数或累计届数/);
+          assert.match(s.q('#sources').textContent, /“70 余位正式演奏员”和“23 届专场音乐会”是原稿发表时的记录/);
           assert.match(s.q('#sources').textContent, /原文发布日期\s*2026-04-26/);
           assert.doesNotMatch(s.q('.orchestra-detail-hero').textContent, /70\s*余|23\s*届/);
         }
@@ -257,7 +257,8 @@ await check('every source, internal jump and downloaded intake template resolves
       assert.ok(intake.href.endsWith('/scores/orchestras/intake-template.txt'));
       assert.ok(s.q('#contribute a[href="/scores/orchestras/submit/"]'), 'The orchestra call to action opens its dedicated intake');
       assert.equal(s.q('#contribute a[href="/scores/tools/cooperation/#cooperation"]'), null);
-      assert.match(s.q('#contribute').textContent, /点击或下载不会自动提交资料/);
+      assert.match(s.q('#contribute').textContent, /填好模板后，可将介绍和照片发至/);
+      assert.ok(s.q('#contribute a[href^="mailto:"]'));
     } finally { await s.close(); }
   }
 });
