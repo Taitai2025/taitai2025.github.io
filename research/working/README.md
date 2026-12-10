@@ -40,6 +40,7 @@
 
 ## LMSD 与 Ritz 方法
 
+- [秩压缩 LMSD 的可计算收缩时间](./lmsd-finite-contraction-time/) · v0.1，8 页，含复算附件
 - [六周期调和 Ritz 返回的相容扰动与稳定流形](./ritz-compatible-stable-graph/) · v0.2，6 页，含复算附件
 - [四点调和 Ritz 六周期附近的停留时间](./ritz-six-sweep-exit-time/) · v0.1，6 页，含复算附件
 - [四点调和 Ritz 六周期的随机方向停留概率](./ritz-random-angle-exit/) · v0.1，8 页，含复算附件
@@ -58,7 +59,7 @@
 - [三记忆 LMSD 中五点固定线的不可达性](./memory-three-five-point/) · v0.1，5 页，含复算附件
 - [四点谱延迟 Ritz 迭代的慢块概率与局部驻留](./narrow-ritz-slow-block/) · v0.1，8 页，含复算附件
 - [周期 Ritz 步长的光滑非二次实现](https://taitai2025.github.io/research/#working-smooth-ritz) · v1.1，5 页
-- [LMSD 在最小活跃谱上的精确速率](https://taitai2025.github.io/research/#working-ritz-minimal-face) · v0.3.0，7 页
+- [LMSD 在最小活跃谱上的精确速率](./ritz-minimal-face/) · v0.3.1，8 页，含复算附件
 - [历史 Ritz 值怎样重用才更快](https://taitai2025.github.io/research/#working-ritz-reuse) · v0.3.0，10 页
 
 ## 曲率、线搜索与停止
