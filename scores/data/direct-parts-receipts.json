@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "works": {
+    "aomen-suixiangqu": {
+      "catalogueSha256": "6f80df4353134fe05007b0584e77e4adc17275db91558d140311af19607d480e",
+      "indexSha256": "e5f45bc4107a205a03e8ba28d946bc750cbdaf86b7df6a94375fa0fa857f7731",
+      "pdfObjectsSha256": "9d0c82eb72644b655c89a124c515401cc8144574b7f8ceed98c5d5543de015a3"
+    },
+    "awashan": {
+      "catalogueSha256": "4af3ff40a2ca30cba0d13cdf73d244efdb5dd3991b3ccba124f5a8a53045e02b",
+      "indexSha256": "2911ef0bc490a25f68b40e1aa183d49a9d2105de1e1f46411a938ed1f7855115",
+      "pdfObjectsSha256": "12b566c3cfdbdc1f6e449a3197c29ac06000eecab2ecf2feeaaa63b2ff7353ee"
+    },
+    "beijing-yiye": {
+      "catalogueSha256": "950ca144d212c210403d4b8953f7e8dea06891a66ae8671162e3ab1306a29db6",
+      "indexSha256": "743546f5165c86565245ed970bc7f0348cbdc9763643ec50d13f452207763c95",
+      "pdfObjectsSha256": "9ffef3626bc4515b1bbfffa8cf3a28e664cc157fe8fb5ea90894f88cd1726cad"
+    },
+    "caiyun-zhuiyue": {
+      "catalogueSha256": "87e8d700dc57fb291fd0c4fc13fdc1f209933494a34c05bacab3e0c30655ea94",
+      "indexSha256": "ee5ef56945a259c8638494db82df98e70ad3913d7be2ea05758f7173209bd43c",
+      "pdfObjectsSha256": "de8e2d7794430d6433aa1236ce7b2dafd3eee75b23b943cf3de6d398801c72d4"
+    },
+    "caoyuan-kuangxiang": {
+      "catalogueSha256": "da5672896fa2d9355ebd7926eaf4a179ad3d15f15e021509bafb8fdfe59fd66c",
+      "indexSha256": "1ab43cf544a19f53434696b4f4cf7577a2f7a6eb17081fa811a9e98b1f0b9529",
+      "pdfObjectsSha256": "1b26c0e6d467716fe45d0295ae59553f500830a7680ac92d68c337d74766e81d"
+    },
+    "caoyuan-tiandi": {
+      "catalogueSha256": "0e0947be28214dcb77e7f6e6d1558f23d26ddff9dd396ed451d6d80071354dfa",
+      "indexSha256": "ba6e120dc2aee1b1bc38dc9c985666d124f7b4939be44cdf048ea3b4480987bb",
+      "pdfObjectsSha256": "d443ee1233c43bf048fd4f6d5e6b4a8fd223451bd904623b74fce9555607f36c"
+    },
+    "caoyuan-yingxiong-xiaojiemei": {
+      "catalogueSha256": "7ec97f26dd2adc38d8ecc3b61689dc2afb0c7d83870bcf5359f6b8e32deafdfe",
+      "indexSha256": "90683909e1ee0270a8f1ea7597a7b65ece094a08da8ddef14d3ab7387a3b2f28",
+      "pdfObjectsSha256": "392c097aac36bce25914e7f81d1d5633067f089a88c2a22124ce68872afedfd4"
+    },
+    "carmen-suite-peng-xiuwen": {
+      "catalogueSha256": "ff5ad667d8f3aca624d579b90ff02a9872b41c3617526bef63768b51a787fc37",
+      "indexSha256": "f7d8be36b56b4edc364e1e8cf6420a734328e9ae19d609eb00215972b5117de8",
+      "pdfObjectsSha256": "023990d2d0278ed68f535c8c25b647bb2507ce673c28338b96f7e600982c1653"
+    },
+    "chama-xuanduan": {
+      "catalogueSha256": "379a4222b346eafa3ec1be78f875169f22e6378ea0d2231ba48ba316c137c444",
+      "indexSha256": "2bb70005a1dd5d99deddf0df205736f85b9ee89a99ecc2cba149e47f3b799021",
+      "pdfObjectsSha256": "9631571bc42945a8d08e77b5589cb39d9cacb7634ed35ce864f8eef9ad41a548"
+    },
+    "chiweiduiyuan-wucundaowu": {
+      "catalogueSha256": "5871ff0b92467c69f6e47f07194f9ed924ddd519f5b452e34807f326dc6b14d3",
+      "indexSha256": "6a5c704acbc65f0e8cff4feeaaa9ecc7ce0eb445e006b9ca407f46fcc521f693",
+      "pdfObjectsSha256": "1fa61d6c7e691e51f39953916d46bddf197a541454b9eef38fee85bad90a565d"
+    },
+    "chunhua-qiushi": {
+      "catalogueSha256": "632b6a6f2b4c46e27c9a1528d28694fb53bbf9b0305b9e8d099841f697cb6a71",
+      "indexSha256": "2278f0dc2e2519e6fda3d52935f2a853b0677c96ca325053e896df3e87119413",
+      "pdfObjectsSha256": "39bc9c5a5b0399d74eef5661dcbcf0e04c1b5fcc5e2b3bba13ae66da5c7458fa"
+    },
+    "chunjie-xuqu": {
+      "catalogueSha256": "e3facbed9bc29dcb879c0e80a5b90fbee2e51e7b39dc9d04397c9ab37cc54b64",
+      "indexSha256": "6fdc5a286d30788f0246715fb48ab7d4cd2edbbc8044bfdda3dd5d36358aed79",
+      "pdfObjectsSha256": "6e8ffa3663aea4e4a0468d3f84f88ae7a6c49b23f121daae2d8d8337f327002b"
+    },
+    "dachao": {
+      "catalogueSha256": "fd9ec0c50de9bf95885dc7f6868d662d84c7c454a4bd057debf0be06b9d91a32",
+      "indexSha256": "52dd0975ce23c191a0fcb598673b3bbd2aad392e293db9915edc4c93d4e01da3",
+      "pdfObjectsSha256": "40a4b0f9eb5a76bb2efa10a738da4d97d33792c792450b02b2953a2f1fbdcebe"
+    },
+    "de-yin": {
+      "catalogueSha256": "76e4790842718af519e8d1f16663cd6e01fee2faf23a63659ebc2a78db14dc13",
+      "indexSha256": "ca2270c8c0c86a8926a8dabbf44f46f94e8d88ca8b8e2fee309ac5d6fb78afcf",
+      "pdfObjectsSha256": "908393164a23180873861e904f218117ea1b8c85dfd61bee6a7383ba70a54937"
+    },
+    "dianxi-tufeng-iii": {
+      "catalogueSha256": "7c89c6477e807514fe42fb5552a797ef46def3c744d3a16a4cfa1a2a26921e41",
+      "indexSha256": "19a37afd6f93a7701981a5911b99af0ec354d36dcc38101fc8871cfd910040d7",
+      "pdfObjectsSha256": "9fd2d7098acf1d0c12210de0e0e6bcd3011f4de17728ea97e2ed19534c4a558b"
+    },
+    "dongbei-ensemble": {
+      "catalogueSha256": "1ac9142d417728a3209f29c2271b91904cd7ff22ad3ba168aadd510817862aaf",
+      "indexSha256": "3c3ce7504d1215bba9992c3c4e07c4258428d09edb8e1530ee885774bb6ed7ab",
+      "pdfObjectsSha256": "ca5f75dd225ef3d6c6c7f0104d27964a586287f191cb2ed02f9550a027d7ac68"
+    },
+    "dongbei-mixed": {
+      "catalogueSha256": "850026a7d1373c2e0aa2e74eb86eabdddb6e0b3ba13c7ba6b075e4c38b8d51dd",
+      "indexSha256": "c6a635b9220fb96f6e45950ad0d5d5468fb87fc8d7c4d47f37990295916b10e4",
+      "pdfObjectsSha256": "845a556c16acc53bde9aede0d09437aea761878457cf8b83119559d6320952b6"
+    },
+    "dongbei-orchestra": {
+      "catalogueSha256": "8bd5f6519adff09e3fd68120a8a654774cdb3ba0d4c19b5d91aafdfa6975e766",
+      "indexSha256": "d34e1629879cb41fb1ed97876b3a388464971dc2fe60351e8729f4ba2bea59ff",
+      "pdfObjectsSha256": "1f1f89be683a8eb2d40ffde51fea633e56fcb12126061ec35f8d56fedb6d6d67"
+    },
+    "dunhuang": {
+      "catalogueSha256": "b7bc3c295cf790b9553066d484a3abca55858e1a758c426b30f7a2ff0cd01013",
+      "indexSha256": "66f1ef273db52f25b96b2ac31bcec002cc3b2f8875d52e2b722eee1bc54549c7",
+      "pdfObjectsSha256": "7e1623e143738462fa8e4e33133ef481d74efa67435f8125bcbad149368e8be1"
+    },
+    "feitian": {
+      "catalogueSha256": "6ddb30cfbfa5522bbc7e0010c6a1da57a38d4d949a181ae4f1f839e3a4be472f",
+      "indexSha256": "540b877df0db0785f5be4a9b2eba0b4372d1189282f47beaaaba1dad8e0949f5",
+      "pdfObjectsSha256": "97e728fae3607259ef7878895c04bf2880cf4b654e311f780a3ca42e797fb759"
+    },
+    "fengnian-ji": {
+      "catalogueSha256": "36d110521015927090178b1503538d9c1d6bb416c2754398fa38f9ca0b7986e0",
+      "indexSha256": "bbfd4415f5013779904ec4ca7cec138ceb862b75b64a9fa0d3d8c9504efa95fa",
+      "pdfObjectsSha256": "17881f706838cf85fa137cafe09b2c2179b0d945672c8bae38d9355edfacec74"
+    },
+    "ganjiang-moye": {
+      "catalogueSha256": "eed025a509c2709479415195d8cfe24ab3027e695bee85868af676295683209c",
+      "indexSha256": "0e961c929fca63e13ba9db8b801650f48074e047b2f273d8ede823905bac58b1",
+      "pdfObjectsSha256": "d558e4a9be443459dbd71d73578a14f717b266f74a1eeee2e610d57113e8b558"
+    },
+    "ganjie": {
+      "catalogueSha256": "5a62eb000ae2182caefd83cb933e782e14aeafb6d4899320b7ce315efe252bba",
+      "indexSha256": "2f58447f3b7c9954d4ad394326f25329206fd0ca54b215146f2c147605a84c5a",
+      "pdfObjectsSha256": "ad6e2e6b01d7a76b8a7d445274296b56031642102e64f49f551d30a4f76821a3"
+    },
+    "guhuai-xungen": {
+      "catalogueSha256": "57a276058e24956beb4846cc029b592a1bb77c514ed202599facda88517e0ef9",
+      "indexSha256": "38d62a113d73c44c7fdd2727f75bc1947b7bb0a6b0917c02b944f856b9f0de6a",
+      "pdfObjectsSha256": "a9872c2ef3d5e77f0f1c417fb5127634a20f8dffed25f7998541a8dfd35753e8"
+    },
+    "guofeng": {
+      "catalogueSha256": "be5e2264b066ed7c33d4ace4a5954cb13168a0bec8db3089474d349b10bcda47",
+      "indexSha256": "7248b98b7c00f4ce59233a3e9f66ba90843e71bafee22e0a3154825752ab6f6a",
+      "pdfObjectsSha256": "5abfd278f8158d222a931126647bcf8ebd04f230b5e321bb34c6829bbf3d0716"
+    },
+    "haohange": {
+      "catalogueSha256": "0524d110f5a7d2cca92cd3283d659aadcf3af6bf70ed53af03d2e2a951c6310f",
+      "indexSha256": "021bfcbe9f5606990a0bee079027c208dbbb04ae95091502181a6f338195ee79",
+      "pdfObjectsSha256": "d42e1971aed3bd800651048a14326598153a95f18b66ff251631dcd4521e1d90"
+    },
+    "honggaoliang": {
+      "catalogueSha256": "f41ba7d02a1aa42a34e9e14f8466f919951985de583093b6e664fb731cc8ce95",
+      "indexSha256": "247e1d1e13744a8fea4923b552282f305550bb20b7a48ef690f7ffb6c7a8ba47",
+      "pdfObjectsSha256": "b7a4b474ecf52c30b0999dd4d98e73ee0227ecb06ed60916be12de8f257565c9"
+    },
+    "hongloumeng-zuqu": {
+      "catalogueSha256": "0bde6a11b0f6c1a8960900a39d02e3ae4543b37b6c9bd0682c616e3e95d91431",
+      "indexSha256": "5166d2522bbf4e40ec1895519a9f313935894d62699ee0dc57e44508de4ba8c5",
+      "pdfObjectsSha256": "fb48867d247869ffce5e878b70172c58bf147bd92e3c83bdc5aac195006b1333"
+    },
+    "hope-future": {
+      "catalogueSha256": "5b86cb5564e68e993c410aa109b8b64b655744d79e000ed554970fc3024002fa",
+      "indexSha256": "eac1f8b14db0c1c1e0df2f9ef57f7105bd6910d131e9b162e99428f2a5f81222",
+      "pdfObjectsSha256": "02b1a344aee0c7c8a1b33f5226014f091cd244ceac66b10457a9cfccd32e04e0"
+    },
+    "huahaoyueyuan": {
+      "catalogueSha256": "ce81918fe29c00b05fff56fcb32196686114c5c8de498676276ebc043cf17c88",
+      "indexSha256": "4605ec8e9a569bf642e6171c716f75426e0e1633dc13de362411e59b98829b79",
+      "pdfObjectsSha256": "50b7f04e79a69c8d5848a16f354f42693a29340fe6bcffdcf3046992b7da0fd6"
+    },
+    "huanqing-xuqu": {
+      "catalogueSha256": "c4bba2f32a1358488f45dd6e1bb5407fea625219c31425e77874eefcd2ab1a18",
+      "indexSha256": "01265b75d50af420a2362d2ad6b6a1058341ce96e75ccd0f70a5f63ed5ebc706",
+      "pdfObjectsSha256": "38dafc92dc0c23113ea50f2e7ff8bbf830eb980dcb1411d0b37c4d5fdc80fb6b"
+    },
+    "ji-shaonian": {
+      "catalogueSha256": "f7fef957ed63b1d14f32cfe3bb476cc6ae627826cc63d6adfd99b94839349626",
+      "indexSha256": "93ddb2b65e396392289964e2c9a969dc2b73ec14f89056e2971b0e14cd7abcf1",
+      "pdfObjectsSha256": "b17e07f232815aea976575c8015f85189c263d22ee574381acb60f72d9c035b4"
+    },
+    "jiangjun-ling-limo": {
+      "catalogueSha256": "e2a0a2c6199c6e5f4fd5c58790901139a3b8aa3a391f698a3239aaa4be5138ff",
+      "indexSha256": "e57bfb34ab630e2d539de5cdb9e526ba6fd849ada119a872c22e41b4fde67560",
+      "pdfObjectsSha256": "797246c722a2065b7907c4d2a6fde5faa6977bbf0c59b4922e9faff963d1e313"
+    },
+    "jieri-xuqu": {
+      "catalogueSha256": "f29667e04083b5fd5a34d03c6555f0df1937fbbb31cd5e07c9c3d21d1cac8824",
+      "indexSha256": "d3aa02d278ff3853e1ca155eafa6e11150263fbc8c8fe1606dc550e47dfd2742",
+      "pdfObjectsSha256": "c889b83a7c43ea28f45b66c02b45dc23e67339500eaed7ea891c009c4a5cd74d"
+    },
+    "jiuge": {
+      "catalogueSha256": "f5f35d77989211441b2dd92e19c8c8fc2301253bf02f3df68150520f5b9cf0f9",
+      "indexSha256": "4955d23fc2361e7b73e9f442ad44fd078aa369e876ea7fd2217a459232137018",
+      "pdfObjectsSha256": "42c5c6a895c78596aeaa2f7ce2e490bb198dcbe6d4a007e76041559c6c1c9ce0"
+    },
+    "la-la-land": {
+      "catalogueSha256": "d41a39d92bd39c93cf90727cb3f693b8d5d5a7bda1812d596dde1a37e9ae41ec",
+      "indexSha256": "c8984d5cb17791be77f73cb9a6a9d3e1095014caea3202481991189b5d9d2475",
+      "pdfObjectsSha256": "81fd28be69be3ab95df4d73b34fe22ee2ddc8d02f8ce64ffefd53949da2dca21"
+    },
+    "liyue": {
+      "catalogueSha256": "c877ded3193d6a1428c032ebc83c75168f488e589a578d6be038007b080324e3",
+      "indexSha256": "45babf84af781dcb8ea32b1f932740e99991d1983bca4f249e24c8f62fa85b2d",
+      "pdfObjectsSha256": "c99865a6060df63db30495ec7dadfc78ed943a2f65bf594c82a7998ba4dd20d6"
+    },
+    "long-wu": {
+      "catalogueSha256": "c1cc1eda39377262a5c251ed58fa1603b8a141eceeb7f7e024b5b2bc4685689f",
+      "indexSha256": "bdcf334c2edb27525016b480237a665f0f1d7eab5777b5f354477a97cfc10c81",
+      "pdfObjectsSha256": "59bf560ca2f9af74d1bb6418ecf8870c8d874d8ebdcfc9db4c0900cc1e7a3158"
+    },
+    "longyue-dongfang": {
+      "catalogueSha256": "507f736b6be2db842734b2432177fd0a42cf182612171237972b1ff124bf202c",
+      "indexSha256": "f8a27746432decd795b2b0ca9f9d0b8cffe140a924305ec05eeff5b0695a0bd2",
+      "pdfObjectsSha256": "27b0bb847ad945987a0f8e494a947c8d042883e2455c9f1e604f1dc86f1ac965"
+    },
+    "mengxun-changan": {
+      "catalogueSha256": "e4d299cf81a9e321e2ec06b353210979e419557621ee8c41dee5d907fe25d7e4",
+      "indexSha256": "788ec583037f384efeefd1a8c50a92e1f932a80db95393a67a85b579cf14e93e",
+      "pdfObjectsSha256": "7aa4a09673a6dc0d5dd204531669ee1b60df9165ff39764dcdc4117ffee45986"
+    },
+    "molihua": {
+      "catalogueSha256": "0489c3363b4fb353cfadfc23abe66c4d2efad585889e103f9611656eb1010663",
+      "indexSha256": "6ad7edd95336e7f32d41f2ddfd98ed2eae335f6e7e34171812ceeb0ebfe05bcf",
+      "pdfObjectsSha256": "9645c15cedc22ce8aa352e307f12e7da2be592a21395af1467bbea5186ce3d00"
+    },
+    "niangzijun-caolianwu": {
+      "catalogueSha256": "69a9e387c377156e94ff9a30b3a59925347cb821ce2bd0d815e50604be9161af",
+      "indexSha256": "14b467212ceef47a721050f05d20185dcd42f581cca5fd4f5e8e62630d27bbac",
+      "pdfObjectsSha256": "9322ec6fc1d68abbaf54534b72b7e7f27a44e91371b25f463698fa9a3ebc833b"
+    },
+    "qiaojia-dayuan": {
+      "catalogueSha256": "6be95750a78a1e7bfb90b41f5f2827efb393ca5501e8a7cab92e36572aaae0af",
+      "indexSha256": "aa2bbc71b3be0a6392675e6f64dcfae5ac8f284bf920d85ef9f2396b48059202",
+      "pdfObjectsSha256": "b8738436c5ed6f6357d2ded5d066a5f230101669f300fdc051e57feef9a195a4"
+    },
+    "qiaoran": {
+      "catalogueSha256": "c3b88cbbac5185cdd818e06d7462d30292224cf0f8a21ca5a8ed3d6071dbed3a",
+      "indexSha256": "1f16c5941022fddcd56426648a6b4de2a0fc39e5cf66bc2e5d0ff36234972242",
+      "pdfObjectsSha256": "f8e4501b1eaa96d6a3ec7b0a86e2151870e21c1a857908bac2baffef148c4caa"
+    },
+    "qicai-zhihe": {
+      "catalogueSha256": "5a596801cdfc24f64034dd3f01a9cb64a029e5acc0fddc5de10662760e703e1f",
+      "indexSha256": "4a596cfd13d97ad7311da73cd1ebd154c067190e141cf650babba3e486c386af",
+      "pdfObjectsSha256": "abde874ae5bca70caf614cd05ca76dbafa2873094cd07bd954d842cd2e5f843d"
+    },
+    "qin-bingmayong": {
+      "catalogueSha256": "4a93943ac643cefa4df9590993493fd2d0476baf9ec2a12a2a92d83ad38a0d86",
+      "indexSha256": "9c6efc33ed86595c109f9d35d1c37cbfb22aaff40b0c5a59ccabb33914fc192e",
+      "pdfObjectsSha256": "9808567616343a3c7edea03cbc4aef6ec4c6152b438587f27463791691613718"
+    },
+    "qingdian-xuqu": {
+      "catalogueSha256": "cd33402d42aec0f1e3186f61d7be492011b42502a8ec2b3296384b50c1b3c543",
+      "indexSha256": "6e6de3f1181b566a426f852746e394f210bc93a265d9bb95feaffa2db3dddcc3",
+      "pdfObjectsSha256": "e6a0aa810f6775ec4bfe189fc9a946e60d8f9721df63445903e73837104bd9a1"
+    },
+    "qingqing-sinian": {
+      "catalogueSha256": "5bf858c1447b0819face7f984ece217496622d19f6c3ae0c9af918d3d0d6c547",
+      "indexSha256": "6340860fa2d78cad8b250869095a097a33a9429d31243915efc16f3985a1d773",
+      "pdfObjectsSha256": "db67fbf62d5051b5cbcbbc2e6d01dc0d6306a1fd9d7cdd428b39fd1c147d2080"
+    },
+    "ruoxuelinzhi": {
+      "catalogueSha256": "8dc0ae9316b51abeefaaa80ecb14b86066ebfdf629d7597e324abd87a860305a",
+      "indexSha256": "af8fa23164c692642172d83cdc7920f39674af28b194c061cf482aec79e3ba2a",
+      "pdfObjectsSha256": "ff41ae1e8a47768d3229f6f2a21bd71ae1388e7cbe05f538d9c4c6e9dac6dd79"
+    },
+    "rushi": {
+      "catalogueSha256": "eecab1f2848340787c1f9e71a99a8a8986f0e7cf784cdc01d35832b2dc957f3d",
+      "indexSha256": "1f6002e4697f100e95509eb3bd80f924b2d9e060ba9abb3f3ff01a2471bcb896",
+      "pdfObjectsSha256": "5dabc016be5d098fc8a7815fe08243214b126df815ad06773055c9c9c1cdec28"
+    },
+    "shanyu-huan": {
+      "catalogueSha256": "4958eb5ef531675f227bb8699a95b6cd68f0c762b1fcbcbb6c1c9e73a931a62b",
+      "indexSha256": "cafccd8f13a5b45bf89faf674cc3a2e6f6ee79279e95292f92531d816f1a40b4",
+      "pdfObjectsSha256": "c5dbc55e6cee5b9caf79f7af9568aa1b95c68a331e6d3e332e52bab063560ae3"
+    },
+    "shediao-yingxiongzhuan": {
+      "catalogueSha256": "a326a8d1b50a42e9cb35f50435ab36e408435d00cae2cefbacc2db3df943c1dd",
+      "indexSha256": "e1a06a833e14a17d335a616e6f1a46b5a0da20513365d6dd3c3a7c4592f7e4e6",
+      "pdfObjectsSha256": "44ecd8b7efb55aaeb9b2781d042fc5dd98c8f53288aaebb5bb750a9fcb79fd39"
+    },
+    "shengsheng-buxi": {
+      "catalogueSha256": "532019c4450a1b19fa0d2f7e5c28d863e4acfd7734ee9fe9ac1c26cca7f80284",
+      "indexSha256": "8490c3beab366584b7c8e175749215008e34bcac4c874de209ce7276f9a02230",
+      "pdfObjectsSha256": "13e7278bdd0462b1bb5c70ebaf5c1b0e8c5c01102064cd0daf73744dd1adeda1"
+    },
+    "sichou-zhilu": {
+      "catalogueSha256": "3926db1ab00a3c2e83861cc5f291d4f7358f02d90e64a28efcae8333af1f5a1b",
+      "indexSha256": "0453471cedf21e3cf39595203a99e6e8a8499c526ccfbc4b643988b3078132a5",
+      "pdfObjectsSha256": "4b4b064cdf76d8b249da4111141f158d718b7e93de0650e8557f376474c4b8f6"
+    },
+    "siji-zuqu": {
+      "catalogueSha256": "b9adf53f74ca0927cb82767cb4ebebf60f8e904d07881421fb71e2ca2270dfce",
+      "indexSha256": "4ed0a39ff31ac424984a3550e06fe209a1c9553c4e19b9f56aaa13b0214a72e7",
+      "pdfObjectsSha256": "e8e099e7d7a6201ee1a4871accd9d145c4b38b8a96711c86ead0fba9b21462e6"
+    },
+    "sizhu-jiaoxiang": {
+      "catalogueSha256": "0a4bc9e4a33780b198cf5a6c4d74d2e8abffbda738fbcf0d07adb9b040a2f65c",
+      "indexSha256": "f29bcf3738182bd2eea04b671bed283f17b7b97ee0bdc0ce530e8b0fecb80f0d",
+      "pdfObjectsSha256": "1ae6616ed94442e334df7ac383e52a6a6142efeed02d13101bd0b56e2be0d4e9"
+    },
+    "spring-suite": {
+      "catalogueSha256": "625133a677d514a3b6bb64e8afebafbcab75f4837354229a790a8c5366213dbc",
+      "indexSha256": "e411bafb8454eee6b463ead979bfef9b6fef8408366634e69ae48a45a5215248",
+      "pdfObjectsSha256": "36ab4828b08000c750d52a40c1f2379a6925bb680b3c234620426e5908479f1d"
+    },
+    "taiwan-zhuixiangqu": {
+      "catalogueSha256": "987a241056575fe70bc7df97f0aede510c466ba919b3cef4e76dd25e346ec1f7",
+      "indexSha256": "c4e7636fc5a26fa4c95f8d3c373387bfbf4db980093af31bf3232983d18a4dcb",
+      "pdfObjectsSha256": "faa2c247933d60a26e50854a27643ae37e1a08095407dee37549eddfe5215064"
+    },
+    "taiyang-song": {
+      "catalogueSha256": "c1afe27f1a1cacfe35c10d3a2db1283a597a9df21b2f1936d4e91f7d86cbb4f7",
+      "indexSha256": "e32383a2aa86c5b4cff36392b9147c01a32b6d99cbea6fece28a58dda2b6aa6e",
+      "pdfObjectsSha256": "b13f3eda510a07a50bd46b4ed56b68e7876cb39c2274da42a42fd314cac84d93"
+    },
+    "tianshan-shenghui": {
+      "catalogueSha256": "90ed6e1230b9e3641275b392e9eb190c7179d10caaaefd1e72ac62b52b326164",
+      "indexSha256": "99417aeec62fe4e5411aa4ee6dd9c8f1d93f704f5284844c3350bb99d508dd6f",
+      "pdfObjectsSha256": "0cdf2a73cb505c649769f678a6506e54f1b2ffca97b335cc7c8e344ad5207dc7"
+    },
+    "wang-chun-feng": {
+      "catalogueSha256": "b5cbcbb67c2ccd46335893af85799807239b6225fff42c3b198e8908d5024e0f",
+      "indexSha256": "c4214b939ba633c19d39b2b52a2b040be982957a2de425c4dcdbeab209d61c70",
+      "pdfObjectsSha256": "794b73e0baa02134c6058795233c8cc95922a112c33a14098f632146af1908e6"
+    },
+    "wode-zuguo": {
+      "catalogueSha256": "86f9523e59d85f337756cce9c7de52358c511ff2c4942a8616c049c594307410",
+      "indexSha256": "0b527f08942d88eeacf634053922a8e055dbae29627109fc0c8215843261d8d2",
+      "pdfObjectsSha256": "49ab72c9f6accbb698ae02490ff3a95eeac7603b5638e876896512a5147dde91"
+    },
+    "wusheng-zuqu": {
+      "catalogueSha256": "d38a4cdb8d5a0f7dea57ef75aceaa275fae61f43b9e8c20a46ce1d4f9fcc384e",
+      "indexSha256": "070c3a1a49434e2c4d442d6d56a6c108742d20106e0692e9e3c2a79d025d9fc3",
+      "pdfObjectsSha256": "58aa05aa6a34a3225b7d616dde2c61c1a0885e8cc110b82c9bde5cff2ec49ca5"
+    },
+    "xiangxi-fengqing": {
+      "catalogueSha256": "941f52c6a7997c5e2326b0e41ad9ccd3ab2a8bd18a484b0914b7b2dbaa75385b",
+      "indexSha256": "ee6a5b6dc7c2c6748d40ac5dde9adeaaa3ac50456db23568b6fa2bee3aba5253",
+      "pdfObjectsSha256": "1f813aa3fd1b3bec12e850a6d55071e4fe8e266f81b7c02f9bfe77617ed0a564"
+    },
+    "xibei-suite": {
+      "catalogueSha256": "aacfc5c861bdb098164956a1bc69e69fa004aa19cd5399654f6c1ef3142d8748",
+      "indexSha256": "64a02a83f90c7130ed524bfd4a12632b7ecebb6d6011ef988f7d8da6023e64e4",
+      "pdfObjectsSha256": "6f3d330073a285436bcf03a806f78d8909a5f70a335262693b17e5ed6e28af53"
+    },
+    "xibu-gequ-lianzou": {
+      "catalogueSha256": "606a091a6abdcc199cecf13976cad6b36643ae13ae49bc0027ff8674f44f3fac",
+      "indexSha256": "01cb15a7fdab61f9e0c9c592392884d840405ca7ccc425168d4bb693b8143761",
+      "pdfObjectsSha256": "957c24c5605bea160d9eb8d54cbce1e0251c55369e0058c492bb99cc36d276f5"
+    },
+    "xieyi-shanshui": {
+      "catalogueSha256": "5181fa699b0d3dc1b668f444d65ff592080b40e9e27398b9f5e7ac9b83a6a6fe",
+      "indexSha256": "e812a268542198745eb26771fcc16e328280b1016b5a6233caf6fc3043f0ce38",
+      "pdfObjectsSha256": "67f6e5c1e06c06e0016434ade6844a40a583300ddc04401b0a454d6c07688b40"
+    },
+    "yao-zu-wu-qu": {
+      "catalogueSha256": "7d7a9bbfafc21fab6094deb17d546c2798744f5d2e3c25feecbed4791e0f491c",
+      "indexSha256": "fc5bc843732d717620a75eaf0dee6a739dfb218f2eb798fbecc45f5cc7f3967a",
+      "pdfObjectsSha256": "d193ef6b0c4e6c3142922a89c83167d19d420ff2443be8bcd4e2cb9df118d14f"
+    },
+    "yinxiang-guoyue": {
+      "catalogueSha256": "2a83f1c4c9d4387b1fdc94adbeec8b218ae2c39ff0a706bc32845e96a06331ea",
+      "indexSha256": "b1dfec459fe5124ddf880259d99b942d06226255078ce6d817bc2a833f9addaf",
+      "pdfObjectsSha256": "ed0d2815b90a6250173ec4cf7a957a7ccd3dbd33479b432446a28e34e52d8c1d"
+    },
+    "yongheng-de-dongfeng": {
+      "catalogueSha256": "2d27e6e2a250ae66a6acc57efc85f24fe14047d895e0d374c748c442cc32897f",
+      "indexSha256": "3b45dec210874a77fd1a9987f5f453aeadf4cdfbf2308dd8162e800d88830e75",
+      "pdfObjectsSha256": "11ee2020cced5911d9f2cc59eac74f2848927609fc92ed71b2a8238b513372f9"
+    },
+    "yunnan-yinxiang": {
+      "catalogueSha256": "445e996115516b6b492fc74b02f2fde4f41490087f952b1da1f0e09587658e3b",
+      "indexSha256": "0e9d7109f6a786e190fbf560ff6a67963c50c724510d09a636eaefa45b8301fc",
+      "pdfObjectsSha256": "23b4dfab19d8c746c9369d87361e5cc2313f1645245f3d9395038157654c5730"
+    },
+    "zai-na-yao-yuan-de-di-fang": {
+      "catalogueSha256": "90881d089e9ae0fd4fe35f0fd048f9e63a70949f87357e9d416ea04abf57de54",
+      "indexSha256": "d7452903d4df0215fb3cd24e00b62acac0cd26051ac562f69730c4d1df7e82f0",
+      "pdfObjectsSha256": "5f73317c3852e20394f0e3a5985fd433b77a78040311048113c83287b2aa7813"
+    },
+    "zhushi": {
+      "catalogueSha256": "b7e72f23529d4e823c2a3eb75e3e4cc2cbf87793ff020401f2d162eba00ea818",
+      "indexSha256": "e05254eb92f13d433760dd388ebed2235016b6d13a39b7c387afd131b9bc2f3f",
+      "pdfObjectsSha256": "d0313ae31bc656efd4100d33bdc152ae5e5ae2b4a52b112746c010958dd12eef"
+    }
+  }
+}
