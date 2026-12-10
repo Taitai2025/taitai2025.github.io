@@ -201,6 +201,11 @@
       "indexSha256": "f8a27746432decd795b2b0ca9f9d0b8cffe140a924305ec05eeff5b0695a0bd2",
       "pdfObjectsSha256": "27b0bb847ad945987a0f8e494a947c8d042883e2455c9f1e604f1dc86f1ac965"
     },
+    "mengwu-dunhuang": {
+      "catalogueSha256": "7ffe04f2c60c8c461327ea9a0859bb5cb4260d95839950ab4244e209555cae0b",
+      "indexSha256": "17e32025b4d0ef8dbd0ac0131d018eb303587118cef85c9a598bd0db16aa7edd",
+      "pdfObjectsSha256": "71d4c08a05798f7934463c45d07debdc1267ac21b17f9525b433f5013f0231a0"
+    },
     "mengxun-changan": {
       "catalogueSha256": "e4d299cf81a9e321e2ec06b353210979e419557621ee8c41dee5d907fe25d7e4",
       "indexSha256": "788ec583037f384efeefd1a8c50a92e1f932a80db95393a67a85b579cf14e93e",
