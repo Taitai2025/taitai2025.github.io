@@ -171,6 +171,9 @@ function showSeats() {
     remove.addEventListener('click',()=>{
       state.seats=state.seats.filter(item=>seat.id!==item.id);
       showSeats();flagStale();
+      const remaining=el('seats').querySelectorAll('.seat');
+      const next=remaining[Math.min(index,remaining.length-1)];
+      (next?.querySelector('select')||el('add-seat')).focus();
     });
     row.append(field('乐器',instrument),field('实音下限',low),field('实音上限',high),field('预计作用',role),remove);
     display.append(row);
