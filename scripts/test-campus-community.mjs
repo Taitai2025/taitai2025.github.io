@@ -25,6 +25,19 @@ test('community front door retains working search, catalogue, planner and actual
     assert.equal(d.querySelectorAll('.campus-frontdesk').length,0);
     assert.equal(d.querySelectorAll('.campus-four').length,1);
     assert.ok(d.querySelectorAll('.campus-editions a[href^="/scores/work/"]').length>=3);
+    const directory = page('/scores/orchestras/');
+    try {
+      const cardPaths = doc => [...doc.querySelectorAll('article h3 a[href^="/scores/orchestras/"]')]
+        .map(link => new URL(link.href).pathname);
+      const directoryCards = directory.window.document.querySelector('#orchestra-list');
+      const homeCards = d.querySelector('.campus-orchestra-grid');
+      assert.deepEqual(cardPaths(homeCards), cardPaths(directoryCards));
+      assert.ok(d.querySelector('.campus-hero-actions a[href="/scores/community/"]'));
+      assert.ok(d.querySelector('.campus-hero-actions a[href="/scores/events/"]'));
+    } finally {
+      directory.window.close();
+    }
+
     assert.ok(d.querySelector('.campus-hero-photo img[width][height][alt]'));
     assert.equal(d.querySelectorAll('.campus-hero-photo [data-photo-frame]').length,4);
     assert.ok(d.querySelector('.campus-hero-photo [data-photo-frame]:nth-child(4) a[href="/scores/orchestras/hzau-xinxian-orchestra/"]'));
