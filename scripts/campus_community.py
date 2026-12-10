@@ -62,8 +62,7 @@ def home(api, contributions):
     catalogue = json.loads((api.SCORES/'collection-index.json').read_text())['records']
     showcase = json.loads((api.SCORES/'orchestras/data.json').read_text(encoding='utf-8'))
     orchestras = showcase['orchestras']
-    lede = ('查找高校乐团档案、民乐总谱、简谱分谱和历年节目单。也可以在讨论区交流选曲、编制和排练。'
-            if showcase.get('pilotOnly') else '欢迎各地高校的民族乐团、民乐重奏团与民族、管弦混编乐团。一起分享曲谱和排练经验，发布自己的演出与节目单。')
+    lede = '找民乐总谱和简谱分谱，看看各校乐团演过什么，也来聊聊选曲和排练。'
     invitation = '补充本团资料' if showcase.get('pilotOnly') else '让你的乐团加入'
     works = json.loads((api.SCORES/'data/works.json').read_text())
     version_count = sum(x['kind']=='已发布简谱' for x in catalogue)
@@ -73,28 +72,51 @@ def home(api, contributions):
                  if slug not in legacy_slugs and record['profile']['state']=='ready'}
     selections = orchestra_showcase.ensemble_photographs(orchestras, additions, 'hero')
     photo = orchestra_showcase.photo_story_html(selections, identifier='campus-home-photos', label='高校乐团演出照片', extra_class='orchestra-directory-photo campus-hero-photo')
-    body = f'''<div class="campus-page"><section class="campus-home"><div class="frame campus-home-grid"><div><h1>{BRAND}</h1><p class="campus-platform">全球高校民族乐团共建平台</p><p class="campus-lede">{e(lede)}</p><div class="actions campus-hero-actions">{a('/scores/orchestras/submit/',invitation,'button primary')}{a(DISCUSSIONS,'进入讨论区 ↗','button')}<a href="/scores/en/" class="text-link" lang="en" hreflang="en">English</a></div><form class="home-search" method="get" action="/scores/search/"><label class="sr-only" for="home-q">搜索曲名、作曲家、乐器、谱式或机构</label><input id="home-q" name="q" type="search" maxlength="180" placeholder="曲名、作曲家、乐器或机构"><button class="button primary" type="submit">找谱</button></form><div class="quick-search"><span>试试</span>'''
+    body = f'''<div class="campus-page"><section class="campus-home"><div class="frame campus-home-grid"><div><h1>{BRAND}</h1><p class="campus-platform">全球高校民族乐团共建平台</p><p class="campus-lede">{e(lede)}</p><div class="actions campus-hero-actions">{a('/scores/events/','看近期演出','button primary')}{a('/scores/community/','逛讨论区','button')}<a href="/scores/en/" class="text-link" lang="en" hreflang="en">English</a></div><form class="home-search" method="get" action="/scores/search/"><label class="sr-only" for="home-q">按曲名、作曲家、乐器、谱式或机构找谱</label><input id="home-q" name="q" type="search" maxlength="180" placeholder="曲名、作曲家、乐器或谱式"><button class="button primary" type="submit">找谱</button></form><div class="quick-search"><span>试试</span>'''
     body += ''.join(a('/scores/search/?'+urlencode({'q':q}),q,'quick-link') for q in ['秦兵马俑','高音笙 首调','拉德茨基'])
     body += '</div></div>'+photo+'</div></section>'
     body += '<section class="shell"><div class="campus-four">'
-    for url,title,copy in [('/scores/repertoire-index/','选曲与用谱','查其他校园演过的曲目、节目单和谱源。'),('/scores/campus-events/','各校演出','各校乐团更新日期、场地和节目。'),('/scores/orchestras/','乐团风采','从演出和排练认识不同校园的乐团。'),('/scores/community/','交流共建','分享资源、请教问题、交流排练。')]:
+    for url,title,copy in [('/scores/repertoire-index/','各校演过什么','按曲名或乐团查历年节目单，给下一场演出找灵感。'),
+                           ('/scores/campus-events/','校园演出','看各校演出的日期、地点和节目。'),
+                           ('/scores/orchestras/','认识各校乐团','看演出照片，了解各团怎么排练、有哪些声部。'),
+                           ('/scores/community/','交流排练经验','问选曲、聊配器，也可以写下自己的民乐故事。')]:
         body += f'<article><h2>{a(url,title)}</h2><p>{e(copy)}</p></article>'
-    body += '</div><p class="campus-note">'+a('/scores/events/','查看全国重点演出日历 →','text-link')+'</p></section><section class="shell">'+heading('', '国乐谱汇',a('/scores/library/','全部已发布简谱 →','text-link'))
+    body += '</div></section><section class="shell">'+heading('', '国乐谱汇',a('/scores/library/','浏览全部简谱','text-link'))
     body += '<div class="cards campus-editions">'
     featured_order = {slug: index for index, slug in enumerate(('taiyang-song', 'qin-bingmayong', 'qicai-zhihe'))}
     for work in sorted(works, key=lambda item: (featured_order.get(item['slug'], len(featured_order)), item['priority']))[:3]:
         body += api.card(work['title'],work['summary'],'/scores/work/'+work['slug']+'/',meta=work['version']+' · '+str(work['partCount'])+' 份分谱')
-    body += f'</div><p class="campus-note">现有 {version_count} 个已发布简谱版本、{open_count} 份原站开放谱本；具体来源与查阅方式见对应条目。</p><div class="campus-resource-links">'
-    for url,title,copy in [('/scores/library/','专业谱库','版本、声部与查阅方式'),('/scores/library/jiumeng/','久梦总谱','凭访问密码进入内部参考目录'),('/scores/open/','免费谱库','按具体原谱与许可取用'),('/scores/sources/','官方总谱来源','出版、乐团与馆藏入口'),('/scores/arrangements/','编配案例','不同编制与谱式'),('/scores/tools/','排练工具','编制与MusicXML试配'),('/scores/guides/study/','配器与制谱资料','国标、音域与参考资料'),('/scores/guides/','排练指南','校谱与版本交接')]:
+    body += f'</div><p class="campus-note">谱库有 {version_count} 个简谱版本和 {open_count} 份由原站开放的谱本。打开曲目可查看分谱和来源。</p><div class="campus-resource-links">'
+    for url,title,copy in [('/scores/library/','专业谱库','按曲目查合订本和各乐器分谱'),
+                           ('/scores/library/jiumeng/','久梦总谱','输入访问密码，浏览总谱目录'),
+                           ('/scores/open/','免费谱库','看原站开放下载的谱本和许可'),
+                           ('/scores/sources/','官方总谱来源','到出版社、乐团和图书馆查总谱'),
+                           ('/scores/arrangements/','编配案例','参考不同编制的曲谱和声部安排'),
+                           ('/scores/tools/','排练工具','核对乐器编制，试配 MusicXML 谱件'),
+                           ('/scores/guides/study/','配器与制谱资料','查简谱国标、乐器音域和配器教材'),
+                           ('/scores/guides/','排练指南','从选曲、校谱到把谱发给团员')]:
         body += f'<a href="{url}"><h3>{e(title)}</h3><p>{e(copy)}</p><span aria-hidden="true">↗</span></a>'
     body += '</div></section>'
-    tiles=[]
-    for orchestra in orchestras[:2]:
-        image=orchestra.get('hero') or orchestra['cover']
-        route='/scores/orchestras/'+orchestra['slug']+'/'
-        tiles.append(f'<article class="campus-orchestra-card"><a class="campus-orchestra-photo" href="{route}"><img src="{e(image["src"])}" alt="{e(image["alt"])}" width="{image["width"]}" height="{image["height"]}" loading="lazy" decoding="async"></a><div><h3>{a(route,orchestra["name"])}</h3><p>{e(orchestra["summary"])}</p>{a(route,"查看乐团介绍 →")}</div></article>')
-    body += '<section class="campus-tinted"><div class="shell">'+heading('', '认识校园里的乐团',a('/scores/orchestras/','全部乐团 →','text-link'))+'<div class="campus-orchestra-grid">'+''.join(tiles)+'</div></div></section>'
-    body += '<section class="shell"><div class="campus-callout"><div><h2>补充你们的乐团资料</h2><p>各团可整理和补充自己的介绍、演出、海报及节目单。维护者核对来源后统一发布。</p></div><div class="actions">'+a('/scores/orchestras/contribution-guide.md','查看资料征集说明','button')+a('/scores/community/share/','分享资料和排练经验','button primary')+'</div></div></section></div>'
+    photo_by_slug = {entry['slug']: image for entry, image in selections}
+    profiles = [(item['slug'], item) for item in orchestras]
+    profiles.extend((slug, record['profile']) for slug, record in additions.items())
+    tiles = []
+    for slug, profile in profiles:
+        route = '/scores/orchestras/' + slug + '/'
+        image = photo_by_slug.get(slug)
+        photo_link = ''
+        if image:
+            photo_link = (f'<a class="campus-orchestra-photo" href="{route}">'
+                          f'{orchestra_showcase.photo_html(image)}</a>')
+        tiles.append(f'<article class="campus-orchestra-card">{photo_link}<div>'
+                     f'<h3>{a(route, profile["name"])}</h3><p>{e(profile["summary"])}</p></div></article>')
+    directory = a('/scores/orchestras/', '查看乐团目录', 'text-link')
+    body += ('<section class="campus-tinted"><div class="shell">'+heading('', '认识校园里的乐团', directory)
+             +'<div class="campus-orchestra-grid">'+''.join(tiles)+'</div></div></section>')
+    body += ('<section class="shell"><div class="campus-callout"><div><h2>分享你们的乐团</h2>'
+             '<p>发来一段乐团介绍，或分享一场演出的照片和节目单。写清照片拍的是哪场活动，并附上你希望刊出的署名。</p>'
+             '</div><div class="actions">'+a('/scores/orchestras/submit/', invitation, 'button primary')
+             +a('/scores/orchestras/contribution-guide.md', '看投稿需要哪些资料', 'button')+'</div></div></section></div>')
     return body
 
 def english_ensemble_links(api, contributions):
@@ -122,22 +144,22 @@ def english_home(api, contributions):
     )
     return f'''<div class="campus-page campus-english">
     <section class="campus-home"><div class="frame campus-home-grid"><div>
-    <h1>{ENGLISH_BRAND}</h1><p class="campus-platform">A community built by university Chinese music ensembles</p>
-    <p class="campus-lede">We welcome Chinese orchestras, chamber groups and ensembles that play Chinese and Western instruments together. Share what you play, how you rehearse and where your next concert will be.</p>
+    <h1>{ENGLISH_BRAND}</h1><p class="campus-platform">A community for Chinese music at universities</p>
+    <p class="campus-lede">Find scores, explore concert programmes and meet the students behind the music. Chinese orchestras, chamber groups and ensembles that play Chinese and Western instruments are welcome here.</p>
     <div class="actions">{a('#join','Contribute as an ensemble','button primary')}{a(DISCUSSIONS,'Open the discussion forum ↗','button')}</div>
     </div><aside class="campus-frontdesk"><a href="/scores/orchestras/"><div><strong>Meet the orchestras</strong><p>Profiles, photographs and performance archives (Chinese)</p></div><span aria-hidden="true">↗</span></a>
-    <a href="/scores/events/" hreflang="zh-CN"><div><strong>Concert calendar</strong><p>Selected major Chinese-music concerts (Chinese). Listed times are local, UTC+8.</p></div><span aria-hidden="true">↗</span></a>
-    <a href="/scores/campus-events/" hreflang="zh-CN"><div><strong>Campus notices and archives</strong><p>Ensemble announcements and past performances (Chinese). Check each record for its date and time zone.</p></div><span aria-hidden="true">↗</span></a></aside></div></section>
+    <a href="/scores/events/" hreflang="zh-CN"><div><strong>Concert calendar</strong><p>Find Chinese music concerts by city and date. The calendar is in Chinese and uses UTC+8.</p></div><span aria-hidden="true">↗</span></a>
+    <a href="/scores/campus-events/" hreflang="zh-CN"><div><strong>Campus notices and archives</strong><p>Find upcoming campus concerts and browse past performances. The listings are in Chinese.</p></div><span aria-hidden="true">↗</span></a></aside></div></section>
     <section class="shell"><h2>Find scores for your ensemble</h2><div class="campus-three" data-english-score-paths>
     <article><h3><a href="/scores/arrangements/licensed/" hreflang="zh-CN">Licensed numbered-notation scores</a></h3><p>Download numbered-notation (jianpu) editions with source and licence details (Chinese). Follow each edition’s stated terms.</p></article>
     <article><h3><a href="/scores/open/" hreflang="zh-CN">Open and historical score sources</a></h3><p>Find original editions at their source institutions (Chinese). Check the specific edition, licence and access conditions on the original site.</p></article>
     <article><h3><a href="/scores/library/" hreflang="zh-CN">Professional score catalogue</a></h3><p>Browse versions and instrument parts (Chinese). The PDFs require an access password; contact the maintainer to arrange access.</p></article>
     </div></section>
-    <section class="shell"><h2>Ensembles in the directory</h2><p>Names and cities are shown as supplied; all profile pages are in Chinese.</p>{english_ensemble_links(api, contributions)}</section>
+    <section class="shell"><h2>Ensembles in the directory</h2><p>Read each ensemble’s story in Chinese.</p>{english_ensemble_links(api, contributions)}</section>
     <section class="shell campus-guide" id="join"><article><h2>Contribute as an ensemble</h2><ol class="campus-steps"><li><strong>Introduce your ensemble</strong><p>Send your university, ensemble name, city and country or region, a short description and a public link. English and Chinese submissions are welcome.</p></li>
     <li><strong>Share a concert or programme</strong><p>Include your local date, time zone, venue, programme and a public event link. For images or files, include the photographer or author and permission for public display.</p></li>
     <li><strong>Keep your page current</strong><p>Send new concert notices, programme details or edits to the site owner. A maintainer checks the information and publishes updates.</p></li></ol></article>
-    <aside><h2>Submission options</h2><div class="actions">{a(mail,'Submit by email','button primary')}{a('/scores/orchestras/contribution-guide.md','Read the submission guide (Chinese)','button')}</div><p class="campus-note">If your mail app does not open, copy this email address: <a href="mailto:{e(recipient)}" data-english-email>{e(recipient)}</a>.</p><p class="campus-note">The main catalogue and community guides are currently in Chinese. You can send your ensemble’s information in English using the email template here.</p></aside></section></div>'''
+    <aside><h2>Submission options</h2><div class="actions">{a(mail,'Submit by email','button primary')}{a('/scores/orchestras/contribution-guide.md','Read the submission guide (Chinese)','button')}</div><p class="campus-note">You can also write to <a href="mailto:{e(recipient)}" data-english-email>{e(recipient)}</a>.</p><p class="campus-note">The email template is in English. You can send your introduction in either English or Chinese.</p></aside></section></div>'''
 
 def build(api, contributions):
     for route,title,description,body in [
