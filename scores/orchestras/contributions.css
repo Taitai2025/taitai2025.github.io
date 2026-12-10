@@ -14,3 +14,5 @@
 .campus-event-card h3 {font-size:1.1rem;margin-block:.45rem;overflow-wrap:anywhere}
 .campus-event-card p {margin-block:.4rem}
 .campus-event-finder [hidden] {display:none}
+
+.orchestra-media-note{scroll-margin-top:8rem;max-width:65rem;margin-block:1.5rem}.orchestra-media-note h4{font-size:1rem;margin:0 0 .4rem}.orchestra-media-note p,.orchestra-media-note li{font-size:.9rem;line-height:1.8}.orchestra-media-note ul{padding-left:1.25rem}.orchestra-media-note a{overflow-wrap:anywhere}

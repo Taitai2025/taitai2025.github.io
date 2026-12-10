@@ -309,3 +309,5 @@ section.orchestra-section{padding-block:4rem}
   .orchestra-source-note{margin-top:1rem;break-inside:avoid}.orchestra-showcase [data-showcase-entry][hidden]{display:block!important}
   .orchestra-directory-card{display:grid!important;break-inside:avoid}.orchestra-card-image{min-height:0;max-height:18rem}
 }
+
+.orchestra-history[id]{scroll-margin-top:8rem}

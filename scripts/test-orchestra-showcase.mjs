@@ -440,9 +440,9 @@ await check('NPU submission keeps its provenance, uncertain founding date and ev
     const note = s.q('.orchestra-source-note').textContent;
     assert.match(note, /2005/);
     assert.match(note, /口述/);
-    assert.match(note, /不将其作为已核实成立日期/);
+    assert.match(note, /2005年成立说法为口述.*尚缺可核对的团史依据/);
     assert.match(note, /2026 年 11 月/);
-    assert.match(note, /(?:允许|授权).*展示/);
+    assert.match(note, /可在本站的乐团介绍中展示.*转载.*联系资料提供者/);
     const graph = JSON.parse(s.q('script[type="application/ld+json"]').textContent)['@graph'];
     const group = graph.find(item => item['@type'] === 'MusicGroup');
     assert.equal(group.foundingDate, undefined);
@@ -450,9 +450,9 @@ await check('NPU submission keeps its provenance, uncertain founding date and ev
     assert.equal(s.q('a[href="https://space.bilibili.com/64643274"]'), null, 'NPU must not inherit NMOU official-account links');
     assert.equal(s.all('.orchestra-honor').length, 0, 'Participation must not become an unverified award');
     const performances = s.q('#performances');
-    assert.match(performances.textContent, /不等同于实际演出日/);
+    assert.match(performances.textContent, /2026 新年音乐会的演出节选.*2025 年 12 月 25 日/);
     assert.match(performances.textContent, /2025\.12\.25/);
-    assert.match(performances.textContent, /未将上传账号认定为乐团官方账号/);
+    assert.match(performances.textContent, /视频链接由乐队供稿/);
     for (const card of s.all('.orchestra-video')) {
       const url = new URL(card.querySelector('h3 a').href);
       assert.equal(url.search, '');

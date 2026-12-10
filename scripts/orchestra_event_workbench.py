@@ -17,7 +17,7 @@ def build(api,records):
                     f'{escape(r["profile"]["name"])}</option>' for slug,r in records.items())
     if not options:
         return
-    intro='整理本团介绍、演出和节目资料，在浏览器生成可随邮件提交的投稿文件。核对后由站主统一发布。'
+    intro='整理本团介绍、演出和节目资料，下载草稿后随邮件发送。站主核对后更新到网站。'
     heading=api.hero('高校乐团共建','乐团资料工作台',intro)
     body='''<section class="shell workbench" id="workbench">
   <div class="workbench-start">
@@ -52,16 +52,16 @@ def build(api,records):
         <label class="community-field"><span>官方入口 HTTPS 链接（可选）</span><input name="officialUrl" type="url" maxlength="2000"></label>
       </div>
       <p class="workbench-hint" id="workbench-profile-sources"></p>
-      <label class="workbench-check"><input name="ready" type="checkbox"> 提交审核后申请展示这份介绍</label>
+      <label class="workbench-check"><input name="ready" type="checkbox"> 发送后申请公开展示这份介绍</label>
     </fieldset>
-    <button class="button primary" type="submit">生成本团介绍文件</button>
+    <button class="button primary" type="submit">整理介绍草稿</button>
     <p id="workbench-profile-feedback" role="status" aria-live="polite"></p>
   </form>
   <section id="workbench-profile-result" class="workbench-result" hidden aria-labelledby="workbench-profile-title">
-    <h2 id="workbench-profile-title" tabindex="-1">本团介绍文件已生成</h2>
+    <h2 id="workbench-profile-title" tabindex="-1">介绍草稿已生成</h2>
     <p id="workbench-profile-label"></p>
     <p>下载后可随邮件发给站主。也可直接发送介绍文字与出处。</p>
-    <div class="actions"><a id="workbench-profile-download" class="button primary" download="profile.json">下载 profile.json</a><a class="button" id="workbench-profile-submit" href="/scores/orchestras/submit/">查看投稿方式</a></div>
+    <div class="actions"><a id="workbench-profile-download" class="button primary" download="profile.json">下载介绍草稿</a><a class="button" id="workbench-profile-submit" href="/scores/orchestras/submit/">查看投稿方式</a></div>
     <details><summary>查看生成的乐团介绍</summary><pre id="workbench-profile-preview"></pre></details>
   </section>
   <label class="community-field workbench-short" id="edit-existing-label" hidden><span>活动</span><select id="edit-existing"><option value="">新增一场活动</option></select></label>
@@ -102,14 +102,14 @@ def build(api,records):
         </div>
       </details>
     </fieldset>
-    <button class="button primary" type="submit">生成本团投稿文件</button>
+    <button class="button primary" type="submit">整理演出草稿</button>
     <p id="workbench-form-feedback" role="status" aria-live="polite"></p>
   </form>
   <section id="workbench-result" class="workbench-result" hidden aria-labelledby="workbench-result-title">
-    <h2 id="workbench-result-title" tabindex="-1">投稿文件已生成</h2>
+    <h2 id="workbench-result-title" tabindex="-1">演出草稿已生成</h2>
     <p id="workbench-result-label"></p>
-    <p>下载后可随邮件提交。请注明乐团、演出日期和资料出处。</p>
-    <div class="actions"><a id="workbench-events-download" class="button primary" download="events.json">下载 events.json</a><a id="workbench-media-download" class="button" download="media.json">下载 media.json</a><a class="button" id="workbench-submit" href="/scores/orchestras/submit/">查看投稿方式</a></div>
+    <p>下载后请随邮件发送，并注明乐团、演出日期和资料出处。</p>
+    <div class="actions"><a id="workbench-events-download" class="button primary" download="events.json">下载演出草稿</a><a id="workbench-media-download" class="button" download="media.json">下载图片与节目资料清单</a><a class="button" id="workbench-submit" href="/scores/orchestras/submit/">查看投稿方式</a></div>
     <details><summary>查看本次生成的活动</summary><pre id="workbench-preview"></pre></details>
   </section>
   <p><a href="/scores/orchestras/contribution-guide.md">查看资料征集说明</a> · <a href="/scores/orchestras/submit/">通过邮件等方式投稿</a> · <a href="/scores/campus-events/">查看各校演出</a></p>
