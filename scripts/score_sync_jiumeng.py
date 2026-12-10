@@ -96,7 +96,7 @@ def validate(data):
         work = text(item.get('work'))
         group_ids = plain_list(item.get('collections'))
         group_names = list(dict.fromkeys(collection_names.get(g, g) for g in group_ids))
-        row = {key: text(item.get(key)) for key in ('kind', 'composer', 'ensemble', 'duration', 'posted', 'versionNote', 'license', 'verification', 'sourceType')}
+        row = {key: text(item.get(key)) for key in ('kind', 'composer', 'ensemble', 'duration', 'posted', 'versionNote', 'license', 'verification', 'sourceType', 'checkedAt')}
         row.update(id=ident, title=title, url=original_url(item.get('url') or f'https://www.bilibili.com/video/{ident}/', video_id=ident), work=work, kind=row['kind'] or '未分类', collections=group_names, priority=priority_for(work, item.get('priority') is True), order=len(videos), aliases=plain_list(item.get('aliases')))
         # Any explicit file claim needs its own evidence. This directory links videos only.
         if item.get('scoreFileAvailable') is True:
@@ -150,6 +150,11 @@ def render(data):
     total = len(videos)
     priority_count = sum(v['priority'] for v in videos)
     checked = f'<span>核对日期 <time datetime="{data["checkedAt"]}">{data["checkedAt"]}</time></span>' if data['checkedAt'] else ''
+    entry_dates = [video['checkedAt'] for video in videos if re.fullmatch(r'\d{4}-\d{2}-\d{2}', video['checkedAt'])]
+    if entry_dates:
+        last = max(entry_dates)
+        if last > data['checkedAt']:
+            checked += f'<span>最近补录 <time datetime="{last}">{last}</time></span>'
     kind_counts = Counter(v['kind'] for v in videos)
     overview = ''.join(f'<span>{escape(kind)} <strong>{kind_counts[kind]}</strong></span>' for kind in kinds if kind != '未分类')
     group_filter = f'<label>合集<select name="collection"><option value="">全部合集</option>{options(groups)}</select></label>' if groups else ''
@@ -168,10 +173,10 @@ def render(data):
 <section class="shell jm-rights" aria-label="资料口径"><p><strong>看谱与取谱</strong> 本目录链接原站曲谱同步视频。谱件获取、编配、分享和售卖范围，请查看具体版本的许可。</p><p>未单列许可说明的条目，尚未登记谱件再分发许可。</p><a href="/scores/sources/publication/">查看出版与许可证据</a></section>
 {collection_html}
 <section class="shell jm-catalog" id="catalog" aria-labelledby="catalog-title"><div class="jm-section-heading"><div><p class="eyebrow">从作品开始</p><h2 id="catalog-title">查找曲谱同步</h2></div><p class="jm-muted">只收录可追溯的原视频入口</p></div>
-<form class="jm-filters" hidden data-jm-filters role="search" aria-label="筛选曲谱同步视频"><div class="jm-filter-fields"><label class="jm-query">曲名、作曲者、编制或合集<input type="search" name="q" maxlength="180" autocomplete="off" placeholder="七彩之和、彭修文、二胡" aria-controls="jm-results"></label><label>类别<select name="kind"><option value="">全部类别</option>{options(kinds)}</select></label>{group_filter}<label>排序<select name="sort"><option value="priority">重点作品优先</option><option value="source">整理顺序</option><option value="newest">有日期的近期视频优先</option></select></label></div><div class="jm-filter-bottom"><label class="jm-checkbox"><input type="checkbox" name="priority">只看重点作品</label><button type="reset" class="jm-reset">清除筛选</button></div></form>
+<form class="jm-filters" hidden data-jm-filters role="search" aria-label="筛选曲谱同步视频"><div class="jm-filter-fields"><label class="jm-query">曲名、作曲者、编制或合集<input type="search" name="q" maxlength="180" autocomplete="off" placeholder="七彩之和、彭修文、二胡" aria-controls="jm-results"></label><label>类别<select name="kind"><option value="">全部类别</option>{options(kinds)}</select></label>{group_filter}<label>排序<select name="sort"><option value="priority">重点作品优先</option><option value="source">整理顺序</option><option value="newest">按发布日期排序</option></select></label></div><div class="jm-filter-bottom"><label class="jm-checkbox"><input type="checkbox" name="priority">只看重点作品</label><button type="reset" class="jm-reset">清除筛选</button></div></form>
 <noscript><p class="jm-noscript">以下完整目录可直接浏览。也可使用浏览器的页内查找寻找曲名或作曲者。</p></noscript>
 <div class="jm-results-top"><p id="jm-status" role="status" aria-live="polite" aria-atomic="true">共 {total} 条视频入口</p><div class="jm-kind-counts">{overview}</div></div>
-<ul class="jm-results" id="jm-results">{''.join(video_html(v) for v in videos)}</ul>{empty}<p class="jm-empty" id="jm-empty" hidden>没有匹配条目。试试减少条件，或只输入曲名、作曲者或乐器名称。</p>
+<ul class="jm-results" id="jm-results">{''.join(video_html(v) for v in videos)}</ul>{empty}<p class="jm-empty" id="jm-empty" hidden>没找到符合条件的视频。可以缩短搜索词，或清除筛选。</p>
 <div class="jm-endnote"><p>视频页如有乐章、改编版或谱面与录音差异，本目录在对应条目保留说明。完整题名与最新说明请以原视频为准。</p><a href="/scores/contact/">补充条目或反馈版本信息</a></div></section>'''
 
 

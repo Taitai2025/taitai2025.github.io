@@ -13,6 +13,7 @@ const selectors = {
   '/scores/library/': '[data-entry]',
   '/scores/events/programmes/': '[data-entry]',
   '/scores/repertoire-index/': '[data-repertoire-card]',
+  '/scores/sources/jiumeng-quq/': '[data-video-id]',
 };
 function open(route, {query = '', fold = true, fixture = null} = {}) {
   const dom = new JSDOM(read(route.slice(1) + 'index.html'), {
@@ -23,7 +24,8 @@ function open(route, {query = '', fold = true, fixture = null} = {}) {
   if (fixture) fixture(w);
   if (fold && han) w.eval(han);
   const script = route === '/scores/events/' ? 'scores/events/calendar.js'
-    : route === '/scores/repertoire-index/' ? 'scores/repertoire-index/repertoire.js' : 'scores/filters.js';
+    : route === '/scores/repertoire-index/' ? 'scores/repertoire-index/repertoire.js'
+    : route === '/scores/sources/jiumeng-quq/' ? 'scores/sources/jiumeng-quq/catalog.js' : 'scores/filters.js';
   w.eval(read(script));
   const input = w.document.querySelector('input[type="search"]');
   const selector = selectors[route] || '[data-event]';
@@ -51,6 +53,10 @@ const groups = {
   '/scores/events/programmes/': [
     ['國樂尋音', '国乐寻音', '國乐尋音'],
     ['樂韻飛揚', '乐韵飞扬', '樂韵飛扬'],
+  ],
+  '/scores/sources/jiumeng-quq/': [
+    ['太阳颂', '太陽頌', '太陽颂'],
+    ['绿野 顾冠仁', '綠野 顧冠仁', '绿野 顧冠仁'],
   ],
   '/scores/repertoire-index/': [
     ['红楼梦', '紅樓夢', '红樓梦'],
@@ -98,7 +104,7 @@ for (const [route, cases] of Object.entries(groups)) {
         for (const q of queries) assert.deepEqual(page.search(q), ids, q);
       }
       assert.equal(page.search('不存在的演出曲目測試987654').length, 0);
-      assert.equal(doc.querySelector('[data-filter-empty],[data-repertoire-empty]').hidden, false);
+      assert.equal(doc.querySelector('[data-filter-empty],[data-repertoire-empty],#jm-empty').hidden, false);
       assert.deepEqual(page.search(''), all);
       assert.deepEqual([...doc.querySelectorAll(selectors[route])].map(e => e.textContent), textBefore);
       assert.deepEqual([...doc.querySelectorAll(selectors[route])].map(e => e.getAttribute('data-search')), dataBefore);
