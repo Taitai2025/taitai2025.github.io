@@ -1,7 +1,8 @@
 /* Progressive enhancement: every source entry is readable before this script runs. */
 (() => {
   'use strict';
-  const normalize = (value) => String(value || '').normalize('NFKC').toLocaleLowerCase('zh-CN').replace(/[《》〈〉「」『』【】〖〗()（）:：·—,，。.!！?？]/g, ' ').replace(/\s+/g, ' ').trim();
+  const foldHan = globalThis.GuoYueSearchFold || (value => value);
+  const normalize = (value) => foldHan(String(value || '').normalize('NFKC')).toLocaleLowerCase('zh-CN').replace(/[《》〈〉「」『』【】〖〗()（）:：·—,，。.!！?？]/g, ' ').replace(/\s+/g, ' ').trim();
   const terms = (query) => normalize(query).split(' ').filter(Boolean);
   const matches = (record, state) => terms(state.q).every(term => normalize(record.search).includes(term)) && (!state.kind || state.kind === record.kind) && (!state.collection || record.collections.includes(state.collection)) && (!state.priority || record.priority);
   const dateNumber = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value) ? Number(value.replace(/-/g, '')) : 0;

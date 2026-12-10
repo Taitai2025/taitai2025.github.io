@@ -113,7 +113,7 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
     if index:
         GENERATED_PAGES.add(route)
     canonical = BASE + route
-    search_scripts = {'/scores/filters.js', '/scores/events/calendar.js', '/scores/repertoire-index/repertoire.js', '/scores/community/forum.js'}
+    search_scripts = {'/scores/filters.js', '/scores/events/calendar.js', '/scores/repertoire-index/repertoire.js', '/scores/community/forum.js', '/scores/sources/jiumeng-quq/catalog.js'}
     scripts = [path for path in (script, extra_script) if path]
     if any(urlparse(path).path in search_scripts for path in scripts):
         helper = '/scores/search-han.js'

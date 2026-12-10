@@ -96,7 +96,12 @@ class PortalTests(unittest.TestCase):
             self.assertNotIn('<loc>https://taitai2025.github.io' + portal.ROUTE + '</loc>', text)
             self.assertIn('/scores/sources/jiumeng-quq/', text)
         videos = json.loads((ROOT / 'scores/sources/jiumeng-quq/catalog.json').read_text())
-        self.assertEqual(len(videos['videos']), 107)
+        ids = [video['id'] for video in videos['videos']]
+        self.assertTrue(ids)
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertTrue(all(not video.get('scoreFileAvailable') for video in videos['videos']))
+        html = (ROOT / 'scores/sources/jiumeng-quq/index.html').read_text(encoding='utf-8')
+        self.assertEqual(set(re.findall(r'data-video-id="(BV[A-Za-z0-9]{10})"', html)), set(ids))
 
     def test_exporter_refuses_to_put_full_data_back_in_the_public_repository(self):
         with tempfile.TemporaryDirectory() as scratch:
