@@ -417,45 +417,21 @@
     },
     {
       "id": "kpcaf-shine5-2027",
-      "name": "高雄市爱乐文化艺术基金会",
-      "url": "https://www.kpcaf.org.tw/index.php?id=1284&index=2&lang=cht&option=module&task=pageinfo",
-      "mode": "verify",
-      "adapter": "kpcaf",
-      "title": "就是爱炫5·华韵流彩",
-      "sourceTitle": "就是愛炫5－華韻流彩",
-      "venue": "大东文化艺术中心",
-      "sourceVenue": "大東文化藝術中心",
-      "performer": "高雄市国乐团附设青少年国乐团",
-      "kind": "民族管弦乐",
-      "approvedProgrammeSha256": "4575f405f4aa92354c20dacd3f21183cd672bf55a7cc8b247c216b5ea2c5476a"
+      "name": "OPENTIX 两厅院文化生活",
+      "url": "https://www.opentix.life/event/2120799522899263489",
+      "mode": "manual"
     },
     {
       "id": "kpcaf-good-year-2027",
-      "name": "高雄市爱乐文化艺术基金会",
-      "url": "https://www.kpcaf.org.tw/index.php?id=1275&index=5&lang=cht&option=module&task=pageinfo",
-      "mode": "verify",
-      "adapter": "kpcaf",
-      "title": "《好年》新年音乐会",
-      "sourceTitle": "《好年》新年音樂會",
-      "venue": "大东文化艺术中心",
-      "sourceVenue": "大東文化藝術中心",
-      "performer": "高雄市国乐团",
-      "kind": "民族管弦乐",
-      "approvedProgrammeSha256": "b0825dfb01c57047799df3f77a2a4aa932a17c99e019fbb194ac3a246bdfea95"
+      "name": "OPENTIX 两厅院文化生活",
+      "url": "https://www.opentix.life/event/2100525514221658113",
+      "mode": "manual"
     },
     {
       "id": "kpcaf-musical-legacy-2026",
-      "name": "高雄市爱乐文化艺术基金会",
-      "url": "https://www.kpcaf.org.tw/index.php?id=1269&index=3&lang=cht&option=module&task=pageinfo",
-      "mode": "verify",
-      "adapter": "kpcaf",
-      "title": "乐脉光流",
-      "sourceTitle": "樂脈光流",
-      "venue": "卫武营音乐厅",
-      "sourceVenue": "衛武營音樂廳",
-      "performer": "高雄市国乐团",
-      "kind": "民族管弦乐",
-      "approvedProgrammeSha256": "796b232fc5985f44286586f90d711bae39c8815d593f9c5e8e6990cbdb4bdf2a"
+      "name": "卫武营国家艺术文化中心",
+      "url": "https://venuehire.npac-weiwuying.org/programs/6a8696b936422a0008300116?lang=zh",
+      "mode": "manual"
     },
     {
       "id": "jscpa-suyun-huazhang-2027",
