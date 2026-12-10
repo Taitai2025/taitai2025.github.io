@@ -4147,5 +4147,139 @@
     ],
     "partCount": 8,
     "priority": 0
+  },
+  {
+    "title": "鹰·图腾",
+    "slug": "ying-tuteng",
+    "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+    "note": "依据指定的李博禅12声部总谱，第1—234小节连续编排。原谱未标调号，首调1=为明示的分段读谱参照；第53小节缺写半拍及提示线交接见编订说明。",
+    "combined": [
+      {
+        "bytes": 15676613,
+        "sha256": "aacf0681ed7f8b1477c57d9254f3494df1996f917408654ad84bf5ba9e0b2882",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ying-tuteng-20261210-v1/ying-tuteng-combined.pdf",
+        "label": "全部48份简谱分谱合订本",
+        "pages": 569
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 21666437,
+        "sha256": "633c9598c088845d26e9ab12bf00f188f3618b38ce475d8433d7239aee2d57da",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ying-tuteng-20261210-v1/ying-tuteng-parts-01.zip",
+        "label": "48份独立简谱 ZIP",
+        "count": 48
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 6045402,
+        "sha256": "4cd18aa1467aa40c96ea55a33157777d8db0a0aa2ecf918fda4f1a0a35fd0b95",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ying-tuteng-20261210-v1/ying-tuteng-staff-full-score.pdf",
+        "label": "全曲矢量五线谱总谱",
+        "pages": 46
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 39230901,
+        "sha256": "b2849a506981f706746fae1cab2423c7935350ce41f73929791926bb06575854",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-ying-tuteng-20261210-v1/ying-tuteng-complete-protected.zip",
+        "label": "完整交付 ZIP · 含MusicXML、SVG与编订复核记录"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "李博禅",
+    "ensemble": "高胡、二胡、中胡、中阮、大阮与打击乐（12声部）",
+    "tags": [
+      "鹰·图腾",
+      "李博禅",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "连续全曲"
+    ],
+    "summary": "12声部各四版，共48份独立简谱、567页音乐；合册569页。另附46页矢量五线总谱（44音乐页及2页说明）、全曲MusicXML、44页SVG与独立复核记录。",
+    "quality": "独立内容、排版及最终组合复核已完成；实际检查范围和明确编订处理随完整包提供。",
+    "contentReview": "简谱与五线谱分别按GB/T 46845—2025、GB/T 46846—2025所列适用条款核对。核验源事件、音高时值转换、合册与独立PDF对应和已列风险位置；43个五线系统首小节号方框逐一放大复验。完整包列明各轮原谱内容、实际谱面与文件完整性的检查范围，以及第53、96—97等处的处理。",
+    "rights": "密码查阅；原作品及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱与矢量排印文件。",
+    "creditSource": "李博禅作曲；依据维护者指定的久梦曲谱同步《鹰·图腾》12声部总谱。原作品、原谱及演奏材料的权利归相应权利人。",
+    "movements": [
+      "全曲（连续单曲，第1—234小节）"
+    ],
+    "partCount": 48,
+    "priority": 0
+  },
+  {
+    "title": "曾侯乙传奇",
+    "slug": "zenghouyi-chuanqi",
+    "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+    "note": "采用指定的李博禅“为二胡与钢琴而作”版本（原谱26页），不是民族管弦乐总谱版。连续单曲，源小节编号1—160；自由段按原谱载体保留。固定调1=C；首调1=D为编订读谱参照。",
+    "combined": [
+      {
+        "bytes": 7760982,
+        "sha256": "56e5ac49873389de56bbbd3fd8653ee977c189c1da414827810e98f7efa206f0",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zenghouyi-chuanqi-20261210-v1/zenghouyi-chuanqi-combined.pdf",
+        "label": "全部简谱及钢琴五线分谱合订本",
+        "pages": 230
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 8777123,
+        "sha256": "85993d594e72e17015a1e76d854932ca6b37c70e9b7646e2c7dac8dfc674036b",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zenghouyi-chuanqi-20261210-v1/zenghouyi-chuanqi-parts-01.zip",
+        "label": "8份简谱与2份钢琴五线分谱 ZIP",
+        "count": 10
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 2572886,
+        "sha256": "357b83724a704ec8a32bc0487fbdcca79f5f4d30929ba02cf573d7ce2aac940e",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zenghouyi-chuanqi-20261210-v1/zenghouyi-chuanqi-staff-full-score.pdf",
+        "label": "全曲矢量五线谱总谱",
+        "pages": 28
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 19524249,
+        "sha256": "fc0b5969346b013b65a0a5a6643f837466efe26de554a3b2de040b76174b46ee",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-zenghouyi-chuanqi-20261210-v1/zenghouyi-chuanqi-complete-protected.zip",
+        "label": "完整交付 ZIP · 含MusicXML、SVG与编订复核记录"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "李博禅",
+    "ensemble": "二胡与钢琴",
+    "tags": [
+      "曾侯乙传奇",
+      "李博禅",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "连续全曲"
+    ],
+    "summary": "二胡与钢琴各四版，共8份独立简谱、176页音乐；另有带／不带二胡参照的2份钢琴五线分谱。合册230页，矢量总谱28页；附全曲及二胡、钢琴MusicXML、52页SVG与编订复核记录。",
+    "quality": "独立内容、排版及最终组合复核已完成；实际检查范围和明确编订处理随完整包提供。",
+    "contentReview": "简谱与五线谱分别按GB/T 46845—2025、GB/T 46846—2025所列适用条款核对。独立复验八版全部源事件、实际数字与变音字形、关键不对称拍组型；176页简谱及两种26页五线音乐均覆盖版面概览，反复框和100个小节号框放大复查。230页合册逐页核对独立分谱并验证目录跳转。编订拍号、补附点、小节分界和自由段读法随谱明示。",
+    "rights": "密码查阅；原作品及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱与矢量排印文件。",
+    "creditSource": "李博禅作曲；依据维护者指定的26页久梦曲谱同步《曾侯乙传奇》二胡与钢琴总谱。原作品、原谱及演奏材料的权利归相应权利人。",
+    "movements": [
+      "全曲（连续单曲，二胡与钢琴版本）"
+    ],
+    "partCount": 10,
+    "priority": 0
   }
 ]

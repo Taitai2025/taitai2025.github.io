@@ -164,6 +164,19 @@ for _name in ['中国大鼓', '中音梆子', '京大锣（高音）', '京小�
         FAMILIES["打击乐"] += " " + _name
 # END LONGWU SOURCE LABELS
 
+# BEGIN EAGLE ZENG REVIEWED SOURCE LABELS
+SCOPE_NOTES["ying-tuteng"] = "保留原总谱12个声部；高胡I/II、二胡I—IV、中胡I/II独立成谱，中阮、大阮及打击乐I/II依原分工。打击乐的具体换器见谱面；文件索引不推定人数或兼奏。"
+WORK_SOURCE_GROUPS["ying-tuteng"] = {
+    "高胡I": (["高胡"], []), "高胡II": (["高胡"], []),
+    "二胡I": (["二胡"], []), "二胡II": (["二胡"], []),
+    "二胡III": (["二胡"], []), "二胡IV": (["二胡"], []),
+    "中胡I": (["中胡"], []), "中胡II": (["中胡"], []),
+    "打击乐I": (["中国大鼓", "吊镲", "小锣", "钢片琴"], []),
+    "打击乐II": (["木鱼", "排鼓", "吊镲", "颤音琴"], []),
+}
+SCOPE_NOTES["zenghouyi-chuanqi"] = "采用二胡与钢琴版；两件乐器各有四种简谱，另附两种钢琴五线分谱。十个PDF是谱式版本数，实际原谱乐器为二胡、钢琴。"
+# END EAGLE ZENG REVIEWED SOURCE LABELS
+
 def window_json(path):
     text = path.read_text(encoding="utf-8")
     return json.loads(text.split(" = ", 1)[1].strip().removesuffix(";"))

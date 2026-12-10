@@ -3835,6 +3835,75 @@
       ]
     },
     {
+      "id": "work:ying-tuteng",
+      "slug": "ying-tuteng",
+      "kind": "已发布简谱",
+      "title": "鹰·图腾",
+      "url": "/scores/work/ying-tuteng/",
+      "composer": "李博禅",
+      "ensemble": "高胡、二胡、中胡、中阮、大阮与打击乐（12声部）",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+      "partCount": 48,
+      "instruments": [
+        "高胡",
+        "二胡",
+        "中胡",
+        "中阮",
+        "大阮",
+        "中国大鼓",
+        "吊镲",
+        "小锣",
+        "钢片琴",
+        "木鱼",
+        "排鼓",
+        "颤音琴"
+      ],
+      "movements": [
+        "全曲（连续单曲，第1—234小节）"
+      ],
+      "summary": "12声部各四版，共48份独立简谱、567页音乐；合册569页。另附46页矢量五线总谱（44音乐页及2页说明）、全曲MusicXML、44页SVG与独立复核记录。",
+      "access": "需密码 · 联系维护者",
+      "quality": "独立内容、排版及最终组合复核已完成；实际检查范围和明确编订处理随完整包提供。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
+      "id": "work:zenghouyi-chuanqi",
+      "slug": "zenghouyi-chuanqi",
+      "kind": "已发布简谱",
+      "title": "曾侯乙传奇",
+      "url": "/scores/work/zenghouyi-chuanqi/",
+      "composer": "李博禅",
+      "ensemble": "二胡与钢琴",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+      "partCount": 10,
+      "instruments": [
+        "二胡",
+        "钢琴"
+      ],
+      "movements": [
+        "全曲（连续单曲，二胡与钢琴版本）"
+      ],
+      "summary": "二胡与钢琴各四版，共8份独立简谱、176页音乐；另有带／不带二胡参照的2份钢琴五线分谱。合册230页，矢量总谱28页；附全曲及二胡、钢琴MusicXML、52页SVG与编订复核记录。",
+      "access": "需密码 · 联系维护者",
+      "quality": "独立内容、排版及最终组合复核已完成；实际检查范围和明确编订处理随完整包提供。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "五线谱",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "open:shiliuban-xiansuo-beikao",
       "slug": "shiliuban-xiansuo-beikao",
       "kind": "原站开放谱本",
