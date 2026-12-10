@@ -795,6 +795,22 @@ window.RESEARCH_CONTENT = {
       "archive": true
     },
     {
+      "id": "four-node-ritz-termination",
+      "zh": "普通最速下降初始化下四点延迟 Ritz 迭代的最早终止",
+      "en": "Earliest termination of four-node delayed Ritz iteration after a steepest-descent start",
+      "version": "0.1",
+      "pages": 8,
+      "related": [
+        "four-node-ritz-residence-law",
+        "lmsd-finite-contraction-time",
+        "ritz-minimal-face"
+      ],
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "releaseDate": "2026.12.10",
+      "archive": true
+    },
+    {
       "id": "alternating-bb-four-phase-sharp-bound",
       "zh": "交替 BB 在大谱宽下的四相位尖锐上界",
       "en": "A sharp bound for period-dividing-four alternating BB at large spectral width",

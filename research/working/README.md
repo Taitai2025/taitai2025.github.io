@@ -40,6 +40,7 @@
 
 ## LMSD 与 Ritz 方法
 
+- [普通最速下降初始化下四点延迟 Ritz 迭代的最早终止](./four-node-ritz-termination/) · v0.1，8 页，含复算附件
 - [秩压缩 LMSD 的可计算收缩时间](./lmsd-finite-contraction-time/) · v0.1，8 页，含复算附件
 - [六周期调和 Ritz 返回的相容扰动与稳定流形](./ritz-compatible-stable-graph/) · v0.2，6 页，含复算附件
 - [四点调和 Ritz 六周期附近的停留时间](./ritz-six-sweep-exit-time/) · v0.1，6 页，含复算附件
