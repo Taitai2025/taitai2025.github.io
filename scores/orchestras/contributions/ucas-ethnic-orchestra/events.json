@@ -273,6 +273,40 @@
       "mediaIds": []
     },
     {
+      "id": "ucas-ethnic-orchestra-2026-instrumental-awards",
+      "title": "2026年北京大学生艺术节 · 民乐项目两项银奖",
+      "date": null,
+      "dateLabel": "2026年",
+      "time": null,
+      "city": "北京",
+      "venue": "器乐项目展演",
+      "status": "completed",
+      "description": "获奖名单分别列出合奏《云南音诗-火把节》和小合奏、重奏《千里》。两个组别各获一项银奖。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "云南音诗-火把节",
+          "note": "民乐（合奏）银奖"
+        },
+        {
+          "title": "千里",
+          "note": "民乐（小合奏、重奏）银奖"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "2026年北京大学生艺术节：民乐合奏银奖名单节选",
+          "url": "https://taitai2025.github.io/assets/documents/honors/beijing-university-arts-ensemble-silver-2026.pdf"
+        },
+        {
+          "label": "2026年北京大学生艺术节：民乐小合奏、重奏银奖名单节选",
+          "url": "https://taitai2025.github.io/assets/documents/honors/beijing-university-arts-chamber-silver-2026.pdf"
+        }
+      ],
+      "mediaIds": [],
+      "programmeIsSinglePerformance": false
+    },
+    {
       "id": "ucas-ethnic-orchestra-2024-music-festival",
       "title": "2024年北京大学生音乐节 · 器乐项目一金两银",
       "date": null,
@@ -635,6 +669,36 @@
         }
       ],
       "mediaIds": []
+    },
+    {
+      "id": "ucas-ethnic-orchestra-2018-music-festival",
+      "title": "2018年北京大学生音乐节 · 管弦乐合奏银奖",
+      "date": null,
+      "dateLabel": "2018年11月",
+      "time": null,
+      "city": "北京",
+      "venue": "清华大学新清华学堂",
+      "status": "completed",
+      "description": "据校团委报道，乐团在新清华学堂演奏《喜讯》和《末代皇帝》，获管弦乐合奏（普通甲组）银奖。两首作品均由乐团艺术总监李野改编并指挥。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "喜讯",
+          "note": "李野改编并指挥"
+        },
+        {
+          "title": "末代皇帝",
+          "note": "李野改编并指挥"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "国科大新闻网 · 校团委原始报道",
+          "url": "https://news.ucas.ac.cn/xydt/e6c3d3223551462b94c329d5b11b1639.htm"
+        }
+      ],
+      "mediaIds": [],
+      "programmeIsSinglePerformance": true
     },
     {
       "id": "ucas-ethnic-orchestra-2018-zhongxia-xianzhu",
