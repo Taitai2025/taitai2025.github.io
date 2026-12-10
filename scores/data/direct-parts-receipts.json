@@ -351,6 +351,11 @@
       "indexSha256": "fc5bc843732d717620a75eaf0dee6a739dfb218f2eb798fbecc45f5cc7f3967a",
       "pdfObjectsSha256": "d193ef6b0c4e6c3142922a89c83167d19d420ff2443be8bcd4e2cb9df118d14f"
     },
+    "ying-tuteng": {
+      "catalogueSha256": "b3e0b07800b86caecf83e1ed29d1a12fec93dc32ef6f49c9a75dab746c4d9341",
+      "indexSha256": "68c20dbcc3d9b6bea347f19df1bd3ecdedd71b002d0a5a10ee1df31b7f500844",
+      "pdfObjectsSha256": "77d88db0aff103706d41c1938b208bdb5674d139a8f8ed84782486185e9206c4"
+    },
     "yinxiang-guoyue": {
       "catalogueSha256": "2a83f1c4c9d4387b1fdc94adbeec8b218ae2c39ff0a706bc32845e96a06331ea",
       "indexSha256": "b1dfec459fe5124ddf880259d99b942d06226255078ce6d817bc2a833f9addaf",
@@ -370,6 +375,11 @@
       "catalogueSha256": "90881d089e9ae0fd4fe35f0fd048f9e63a70949f87357e9d416ea04abf57de54",
       "indexSha256": "d7452903d4df0215fb3cd24e00b62acac0cd26051ac562f69730c4d1df7e82f0",
       "pdfObjectsSha256": "5f73317c3852e20394f0e3a5985fd433b77a78040311048113c83287b2aa7813"
+    },
+    "zenghouyi-chuanqi": {
+      "catalogueSha256": "d32bc85d2427ac4db3774e2a6a5766bd9298dc78ff1fbeb4ee8e95d2c56686d3",
+      "indexSha256": "8f04ec8fc85cf8ca877c80201edc686f18618234c592bb68ae91516aed47bfea",
+      "pdfObjectsSha256": "839f5b269684a01ce8a5f337cd1dcebbf2347e9b90858e79d93818a7566eb681"
     },
     "zhushi": {
       "catalogueSha256": "b7e72f23529d4e823c2a3eb75e3e4cc2cbf87793ff020401f2d162eba00ea818",
