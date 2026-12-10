@@ -3779,6 +3779,33 @@
       ]
     },
     {
+      "id": "work:lianhua-yao",
+      "slug": "lianhua-yao",
+      "kind": "已发布简谱",
+      "title": "莲花谣",
+      "url": "/scores/work/lianhua-yao/",
+      "composer": "王建民",
+      "ensemble": "古筝与钢琴",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+      "partCount": 8,
+      "instruments": [
+        "古筝",
+        "钢琴"
+      ],
+      "movements": [],
+      "summary": "两件乐器各四种读谱版本，共8份独立简谱，含说明页累计238页；合订本228页。另附80页矢量五线总谱、可编辑MusicXML与75份逐页SVG。",
+      "access": "需密码 · 联系维护者",
+      "quality": "已完成独立内容与版面复核，校勘说明随谱提供。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "open:shiliuban-xiansuo-beikao",
       "slug": "shiliuban-xiansuo-beikao",
       "kind": "原站开放谱本",

@@ -4016,5 +4016,69 @@
     ],
     "partCount": 464,
     "priority": 0
+  },
+  {
+    "title": "莲花谣",
+    "slug": "lianhua-yao",
+    "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+    "note": "王建民曲，古筝与钢琴。按指定77页演奏谱重录，保留75页可见音乐正文、21主弦定弦及13项作者记号。单首连续作品；原编号跳转按源记录，未拼接其他版本的华彩。两个明示校勘为源29页钢琴补八分休止及源67页古筝括号还原号。",
+    "combined": [
+      {
+        "bytes": 4392378,
+        "sha256": "81dbe762ffc97f0535c938cc5c8f960bf8fab3d725b29452352877895c73cebb",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-lianhua-yao-20261210-v1/lianhua-yao-combined.pdf",
+        "label": "全部8份简谱合订本",
+        "pages": 228
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 5519385,
+        "sha256": "bd78bb99ba120cff80f7c80df0785c92977e7be5f773c40ae2b16fa5c5dd4dd1",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-lianhua-yao-20261210-v1/lianhua-yao-parts-01.zip",
+        "label": "古筝与钢琴 · 8份独立简谱 ZIP",
+        "count": 8
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 4367707,
+        "sha256": "749a8f178c4b7d917541ce30252acad39047d04f03e945ac699ba420686b0062",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-lianhua-yao-20261210-v1/lianhua-yao-staff-full-score.pdf",
+        "label": "全曲矢量五线谱总谱",
+        "pages": 80
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 14202772,
+        "sha256": "5cdd81f84446b9a84128f206cc8d0c11d9c8e495a3eca3e2791d6253ec27b4ca",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-lianhua-yao-20261210-v1/lianhua-yao-complete-protected.zip",
+        "label": "完整交付 ZIP · 含MusicXML、逐页SVG与校勘审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "王建民",
+    "ensemble": "古筝与钢琴",
+    "tags": [
+      "莲花谣",
+      "古筝",
+      "钢琴",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML"
+    ],
+    "summary": "两件乐器各四种读谱版本，共8份独立简谱，含说明页累计238页；合订本228页。另附80页矢量五线总谱、可编辑MusicXML与75份逐页SVG。",
+    "quality": "已完成独立内容与版面复核，校勘说明随谱提供。",
+    "contentReview": "按简谱与五线谱国标适用条款核对音高、节奏、连线、记号与谱面；作者的特殊自由图形另按原谱图例复核。附定弦、演奏记号、两处明示校勘处理和来源删节说明，可用于合奏排练对照。",
+    "rights": "密码查阅；原作品及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "王建民作曲；依据维护者指定的77页久梦《莲花谣》古筝与钢琴曲谱同步演奏谱，署名及可见音乐按源保留。",
+    "partCount": 8,
+    "priority": 0
   }
 ]
