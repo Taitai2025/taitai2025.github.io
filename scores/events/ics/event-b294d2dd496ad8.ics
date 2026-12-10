@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-b294d2dd496ad8-202701011930@taitai2025.github.io
+DTSTAMP:20261210T024130Z
+DTSTART:20270101T113000Z
+SUMMARY:2027盐城新春音乐会
+LOCATION:盐城 · 盐城市文化艺术中心大剧院
+DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n猫眼演出
+  · 豆瓣公开场次公告：https://www.douban.com/event/38204414/\n节
+ 目选摘：春节序曲、湖光、楚汉、百鸟朝凤
+URL:https://www.douban.com/event/38204414/
+END:VEVENT
+END:VCALENDAR

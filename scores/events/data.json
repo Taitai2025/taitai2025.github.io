@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-10T10:15:42+08:00",
+  "lastRefreshAttemptAt": "2026-12-10T11:09:01+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -243,7 +243,14 @@
       "lastAttemptAt": "2026-12-08T22:57:14+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "6ad853ad3fdc226ef242d69eff31f6b580b40825283567642d750b5307c55df4",
-      "reviewState": "source-verified"
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "明月三章",
+        "津津有味",
+        "征程",
+        "我的祖国"
+      ],
+      "summary": "李心草指挥，唐峰担任二胡独奏。音乐会将首演二胡与乐队作品《征程》。"
     },
     {
       "id": "event-badae2a7d59450",
@@ -1189,6 +1196,36 @@
       "summary": "节目依售票页公布，包括竹笛协奏《楚颂》、古筝协奏《如是》与《太阳颂》。"
     },
     {
+      "id": "event-4f3c51fe3e9bef",
+      "sourceId": "dec10c-hangzhou-tangshi-songci-20261228",
+      "sourceName": "大麦 · 浙江音乐厅具体场次公告",
+      "sourceUrl": "https://detail.damai.cn/item.htm?id=1107295920407",
+      "sourceTitle": "【杭州】《唐诗·宋词两座城》",
+      "sourceChannel": "ticketing",
+      "title": "《唐诗·宋词两座城》民族管弦乐音乐会",
+      "city": "杭州",
+      "venue": "浙江音乐厅",
+      "starts": [
+        "2026-12-28T19:30+08:00"
+      ],
+      "performer": "浙江民族乐团，陈瑱璇指挥",
+      "kind": "民族管弦乐",
+      "evidence": "大麦具体公告的场次数据明确2026年12月28日19:30、浙江音乐厅，正文列出7项节目及陈瑱璇、浙江民族乐团介绍。",
+      "firstVerifiedAt": "2026-12-10T11:09:01+08:00",
+      "verifiedAt": "2026-12-10T11:09:01+08:00",
+      "lastAttemptAt": "2026-12-10T11:09:01+08:00",
+      "verificationMethod": "ticketing-page-manual",
+      "sourceSha256": "45c9b4c0d6b8924ffe0353d99f461e56380ef6de96f38dd57b6d1961dc5d2adb",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "雄狮",
+        "观潮.观钱塘江",
+        "海棠四品",
+        "永远的山丹丹"
+      ],
+      "summary": "浙江民族乐团演出《唐诗·宋词两座城》中的部分乐章，另有《雄狮》和《永远的山丹丹》等作品。"
+    },
+    {
       "id": "event-3534ce54f4e0f7",
       "title": "《骏马奔腾》李波与神骏乐团马头琴新年音乐会",
       "sourceTitle": "李波与神骏乐团马头琴音乐会",
@@ -1211,6 +1248,34 @@
       "sourceSha256": "",
       "reviewState": "source-verified",
       "sourceChannel": "ticketing"
+    },
+    {
+      "title": "《国风雅韵·鼓乐齐鸣》2027上海新年民族交响音乐会",
+      "city": "上海",
+      "venue": "上海保利大剧院·大剧场",
+      "starts": [
+        "2026-12-31T19:30+08:00"
+      ],
+      "performer": "扬州歌舞剧院民族乐团",
+      "kind": "国乐舞台与跨界",
+      "id": "event-8c31269af4a84c",
+      "sourceId": "dec10-shanghai-poly-new-year-20261231",
+      "sourceName": "上海保利大剧院 · 演出公告",
+      "sourceUrl": "https://shpgt.polyt.cn/#/detail?productId=9984200",
+      "sourceTitle": "《国风雅韵·鼓乐齐鸣》 ——2027上海新年民族交响音乐会",
+      "sourceChannel": "organizer",
+      "evidence": "2026-12-31T19:30+08:00 · 上海保利大剧院·大剧场",
+      "firstVerifiedAt": "2026-12-10T10:53:29+08:00",
+      "verifiedAt": "2026-12-10T10:53:29+08:00",
+      "lastAttemptAt": "2026-12-10T10:53:29+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "破阵乐",
+        "春节序曲"
+      ],
+      "summary": "扬州歌舞剧院民族乐团在上海演出。剧院节目单的“民族华章”篇以《破阵乐》和《春节序曲》开场。"
     },
     {
       "sourceId": "langfang-guangbo-new-year-2027",
@@ -1333,6 +1398,66 @@
         "《欢乐颂》"
       ],
       "summary": "海心剧院开幕首演。节目以场馆演出为准。"
+    },
+    {
+      "title": "《国风雅韵·鼓乐齐鸣》2027新年民族交响音乐会",
+      "city": "临沂",
+      "venue": "临沂大剧院·歌剧厅",
+      "starts": [
+        "2027-01-01T19:30+08:00"
+      ],
+      "performer": "扬州市歌舞剧院民族乐团",
+      "kind": "国乐舞台与跨界",
+      "id": "event-e763dcf0eb286f",
+      "sourceId": "dec10b-linyi-guofeng-20270101",
+      "sourceName": "临沂大剧院 · 官方演出公告",
+      "sourceUrl": "https://www.lydjy.cn/Static/Bill/1063.html",
+      "sourceTitle": "《国风雅韵·鼓乐齐鸣》2027新年民族交响音乐会",
+      "sourceChannel": "organizer",
+      "evidence": "2027-01-01T19:30+08:00 · 临沂大剧院·歌剧厅",
+      "firstVerifiedAt": "2026-12-10T10:41:30+08:00",
+      "verifiedAt": "2026-12-10T10:41:30+08:00",
+      "lastAttemptAt": "2026-12-10T10:41:30+08:00",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "破阵乐",
+        "茉莉花",
+        "丝绸之路",
+        "金蛇狂舞"
+      ],
+      "summary": "扬州市歌舞剧院民族乐团的新年专场，节目分为“民族华章”与“跨界交融”，兼有传统国乐及跨界改编。"
+    },
+    {
+      "title": "2027盐城新春音乐会",
+      "city": "盐城",
+      "venue": "盐城市文化艺术中心大剧院",
+      "starts": [
+        "2027-01-01T19:30+08:00"
+      ],
+      "performer": "上海民族乐团，姚申申指挥，刘雯雯唢呐",
+      "kind": "民族管弦乐",
+      "id": "event-b294d2dd496ad8",
+      "sourceId": "dec10b-yancheng-shco-20270101",
+      "sourceName": "猫眼演出 · 豆瓣公开场次公告",
+      "sourceUrl": "https://www.douban.com/event/38204414/",
+      "sourceTitle": "2027盐城新春音乐会",
+      "sourceChannel": "ticketing",
+      "evidence": "2027-01-01T19:30+08:00 · 盐城市文化艺术中心大剧院",
+      "firstVerifiedAt": "2026-12-10T10:41:30+08:00",
+      "verifiedAt": "2026-12-10T10:41:30+08:00",
+      "lastAttemptAt": "2026-12-10T10:41:30+08:00",
+      "verificationMethod": "ticketing-page-manual",
+      "sourceSha256": "740056f1ac722e56d2de9df69c61a72386234f15fb2594858c2faa5eb0277784",
+      "reviewState": "source-verified",
+      "programmeHighlights": [
+        "春节序曲",
+        "湖光",
+        "楚汉",
+        "百鸟朝凤"
+      ],
+      "summary": "这场新春音乐会有民族管弦乐、器乐协奏和女声演唱。刘雯雯带来唢呐独奏《百鸟朝凤》。"
     },
     {
       "id": "event-2d9ccf50ed5bdb",
@@ -2716,6 +2841,46 @@
       "url": "https://www.cnjsjy.cn/article?from=zjy&id=623788",
       "mode": "manual",
       "checkedAt": "2026-12-10T10:14:58+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10b-linyi-guofeng-20270101",
+      "url": "https://www.lydjy.cn/Static/Bill/1063.html",
+      "mode": "manual",
+      "checkedAt": "2026-12-10T10:41:30+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10b-yancheng-shco-20270101",
+      "url": "https://www.douban.com/event/38204414/",
+      "mode": "manual",
+      "checkedAt": "2026-12-10T10:41:30+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10c-hangzhou-tangshi-songci-20261228",
+      "url": "https://detail.damai.cn/item.htm?id=1107295920407",
+      "mode": "manual",
+      "checkedAt": "2026-12-10T11:09:01+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "state": "manual-only",
+      "pastArchived": 0
+    },
+    {
+      "id": "dec10-shanghai-poly-new-year-20261231",
+      "url": "https://shpgt.polyt.cn/#/detail?productId=9984200",
+      "mode": "manual",
+      "checkedAt": "2026-12-10T10:53:29+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "manual-only",
