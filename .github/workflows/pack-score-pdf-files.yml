@@ -2,6 +2,18 @@ name: Pack password-protected score parts
 run-name: ${{ inputs.indexes_only && 'Backfill published per-edition PDF indexes' || 'Pack password-protected score parts' }}
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scores/data/works.json'
+      - 'scores/parts-index.js'
+      - 'scripts/pack-direct-parts.py'
+      - 'scripts/test-score-direct-parts.py'
+      - 'scripts/test-score-direct-reconcile.py'
+      - '.github/workflows/pack-score-pdf-files.yml'
+  schedule:
+    # Recover failed/skipped runs and GITHUB_TOKEN-originated catalogue commits.
+    - cron: '37 */6 * * *'
   workflow_dispatch:
     inputs:
       slugs:
@@ -23,7 +35,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.repository == 'Taitai2025/taitai2025.github.io' && github.ref == 'refs/heads/main'
+    if: github.repository == 'Taitai2025/taitai2025.github.io' && github.ref == 'refs/heads/main' && contains(fromJSON('["push","schedule","workflow_dispatch"]'), github.event_name)
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -31,6 +43,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Queue replacement and reruns must inspect the latest trusted catalogue.
+          ref: main
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -38,17 +52,36 @@ jobs:
       - name: Install PDF validation dependency
         run: python -m pip install "PyMuPDF==1.26.6"
       - name: Check direct PDF publishing and index behavior
-        run: python scripts/test-score-direct-parts.py
+        run: |
+          python scripts/test-score-direct-parts.py
+          python scripts/test-score-direct-reconcile.py
       - name: Verify and publish parts to the dedicated asset branch
+        id: publish_parts
         env:
           SCORE_ASSET_PUSH_TOKEN: ${{ github.token }}
           SCORE_WORK_SLUGS: ${{ inputs.slugs }}
           SCORE_INDEXES_ONLY: ${{ inputs.indexes_only }}
+          SCORE_TRIGGER: ${{ github.event_name }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$SCORE_INDEXES_ONLY" == "true" ]]; then
+          if [[ "$SCORE_TRIGGER" != "workflow_dispatch" ]]; then
+            python scripts/pack-direct-parts.py --reconcile
+          elif [[ "$SCORE_INDEXES_ONLY" == "true" ]]; then
             python scripts/pack-direct-parts.py --slugs "$SCORE_WORK_SLUGS" --indexes-only
           else
             python scripts/pack-direct-parts.py --slugs "$SCORE_WORK_SLUGS"
           fi
+      - name: Report direct PDF reconciliation result
+        if: always()
+        env:
+          SCORE_PUBLISH_OUTCOME: ${{ steps.publish_parts.outcome }}
+        shell: bash
+        run: |
+          {
+            printf '### Direct PDF publication\n\n'
+            printf 'Result: `%s`\n\n' "$SCORE_PUBLISH_OUTCOME"
+            printf 'Catalogue checkout: `%s`\n\n' "$(git rev-parse HEAD)"
+            printf 'Automatic runs scan every current work and reuse only matching verification receipts.\n\n'
+            printf 'On failure, fix the reported metadata/network issue and rerun this workflow on main; the next scheduled scan also retries. Existing versioned PDFs and indexes are never overwritten or deleted.\n'
+          } >> "$GITHUB_STEP_SUMMARY"
