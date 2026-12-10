@@ -112,6 +112,36 @@ def asset(root, filename):
     return ROUTE + filename + '?v=' + sha256(path.read_bytes()).hexdigest()[:12]
 
 
+def work_programmes(api, works, orchestras, programmes):
+    by_title = {}
+    for programme in programmes:
+        titles = {normalized_title(item['title']) for item in programme['items']}
+        for title in titles - {''}:
+            by_title.setdefault(title, []).append(programme)
+
+    sections = {}
+    for work in works:
+        title = work['title']
+        matches = by_title.get(normalized_title(title), [])
+        if not matches:
+            continue
+
+        rows = []
+        for programme in matches[:3]:
+            group = orchestras[programme['orchestra']]['shortName']
+            link = api.anchor(programme['source'], programme['event'])
+            rows.append(f'<li>{link} <small>{escape(group)} · {escape(programme["dateLabel"])}</small></li>')
+
+        query = urlencode({'q': title, 'match': 'title'})
+        link = api.anchor(f'{ROUTE}?{query}#repertoire-title', f'查看全部 {len(matches)} 份节目记录')
+        sections[work['slug']] = f'''<section class="shell" id="campus-programmes" aria-labelledby="campus-programme-title">
+  <article class="card"><h2 id="campus-programme-title">高校节目单里的同名曲目</h2>
+  <p>这些节目单列过《{escape(title)}》。各场使用的版本与编配可从节目出处查起。</p>
+  <ul>{''.join(rows)}</ul><p class="actions">{link}</p></article>
+</section>'''
+    return sections
+
+
 def programme_card(api, orchestra, entry):
     title = entry['event']
     track_rows = []
@@ -122,7 +152,8 @@ def programme_card(api, orchestra, entry):
         score = api.anchor('/scores/search/?' + query, '找谱')
         video = api.anchor(song['url'], song.get('linkLabel') or '回看') if song.get('url') else ''
         description = f'<small>{escape(tags)}</small>' if tags else ''
-        track_rows.append(f'<li data-repertoire-song="{escape(song_search, quote=True)}">'
+        track_rows.append(f'<li data-repertoire-song="{escape(song_search, quote=True)}"'
+                          f' data-repertoire-title="{escape(song["title"], quote=True)}">'
                           f'<div><strong>《{escape(song["title"])}》</strong>{description}</div>'
                           f'<span class="repertoire-track-links">{video}{score}</span></li>')
     scope = LABELS[entry['status']]
@@ -144,8 +175,7 @@ def programme_card(api, orchestra, entry):
 </details>'''
 
 
-def build(api, contributions=None):
-    orchestras, programmes = collect(api.REPO, contributions)
+def build(api, orchestras, programmes):
     slugs = {entry['orchestra'] for entry in programmes}
     years = sorted({entry['year'] for entry in programmes if entry['year']}, reverse=True)
     group_options = ''.join(f'<option value="{escape(slug, quote=True)}">{escape(group["name"])}</option>'
@@ -167,9 +197,10 @@ def build(api, contributions=None):
       <label>乐团<select name="orchestra"><option value="">全部乐团</option>{group_options}</select></label>
       <label>演出年份<select name="year"><option value="">全部年份</option>{year_options}</select></label>
       <button type="reset">清空筛选</button>
+      <label class="repertoire-filter-exact"><input type="checkbox" name="exact">只匹配完整曲名</label>
     </form>
     <p class="repertoire-count" role="status" data-repertoire-count hidden></p>
-    <p class="repertoire-empty" data-repertoire-empty hidden>没有符合当前筛选的节目。可缩短关键词或选择其他年份。</p>
+    <p class="repertoire-empty" data-repertoire-empty hidden>没找到符合条件的节目。可以换个关键词、取消完整曲名匹配，或试试其他年份。</p>
     <div class="repertoire-list">{cards}</div>
   </section>
 </div>'''

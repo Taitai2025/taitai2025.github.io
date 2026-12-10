@@ -348,11 +348,13 @@ def instruments_page(works, families, search_aliases, licensed=()):
     intro=hero('专业谱库','按乐器找简谱分谱','按乐器找到曲目，再核对具体乐章、固定调或首调、主旋律提示和页数。这里列出已发布文件中的乐器。')
     output('/scores/instruments/','按乐器找简谱分谱',desc,intro+filtered(cards,categories.values(),scope_label='乐器类别'),active='/scores/library/',script='/scores/filters.js')
 
-def work_pages(works, parts, publication, search_aliases=None):
+def work_pages(works, parts, publication, search_aliases=None, repertoire=None):
+    repertoire = repertoire or {}
     for w in works:
         route=get_details(w)
         score_label='简谱与五线谱分谱' if '五线谱' in w['variants'] else '简谱分谱'
-        h=hero(w['ensemble'],w['title']+score_label,w['summary'],f'<div class="hero-actions">{anchor(route+"#files","查看文件","button primary")}{anchor(route+"#voices","按声部找分谱","button")}</div>')
+        programme_link = anchor(route+"#campus-programmes", "查看高校节目单", "button") if w['slug'] in repertoire else ""
+        h=hero(w['ensemble'],w['title']+score_label,w['summary'],f'<div class="hero-actions">{anchor(route+"#files","查看文件","button primary")}{anchor(route+"#voices","按声部找分谱","button")}{programme_link}</div>')
         variants=parts.get(w['slug'],[])
         versions=w['variants']
         sections=w.get('movements',[])
@@ -371,7 +373,7 @@ def work_pages(works, parts, publication, search_aliases=None):
         desc=f'{w["title"]} {w["ensemble"]}。{w["partCount"]} 份{assets}。查看谱面、版次、声部搜索和发布范围。'
         schema={'@context':'https://schema.org','@type':'WebPage','name':w['title']+score_label,'url':BASE+route,'description':desc}
         evidence = score_publication.work_evidence(sys.modules[__name__], publication.get(w['slug'], []))
-        output(route,w['title']+score_label+' '+w['ensemble'],desc,h+score_community.access_notice(w['title'],w['version'])+detail+evidence+files+roster+feedback,active='/scores/library/',script='/scores/filters.js',extra_script='/scores/part-pdf.js',schema=schema)
+        output(route,w['title']+score_label+' '+w['ensemble'],desc,h+score_community.access_notice(w['title'],w['version'])+detail+evidence+files+roster+repertoire.get(w['slug'], "")+feedback,active='/scores/library/',script='/scores/filters.js',extra_script='/scores/part-pdf.js',schema=schema)
 
 def open_metadata(w):
     music_format=w.get('format','五线谱总谱')
@@ -562,7 +564,12 @@ def main():
     output('/scores/','高校民乐简谱与民族管弦乐总谱',desc,home,script='/scores/legacy-links.js',schema={'@context':'https://schema.org','@type':'WebSite','name':TITLE,'url':BASE+'/scores/'})
     edition_data, publication = score_publication.read(works)
     search_aliases=roster_data.get('searchAliases',{})
-    work_pages(works,parts,publication,search_aliases)
+    import campus_repertoire
+    import orchestra_contributions
+    contributions = orchestra_contributions.publication_records(REPO)
+    orchestras, programmes = campus_repertoire.collect(REPO, contributions)
+    work_programmes = campus_repertoire.work_programmes(sys.modules[__name__], works, orchestras, programmes)
+    work_pages(works,parts,publication,search_aliases,work_programmes)
     instruments_page(works,roster_data['families'],search_aliases,licensed_arrangements.collection_records())
     open_pages(opens)
     licensed_arrangements.build(sys.modules[__name__])
@@ -578,15 +585,12 @@ def main():
         output(key,title,copy+' 包含固定调和首调分谱、合订本及实际登记的简谱或五线谱总谱。',hero('曲目与版本',title,copy,link)+score_community.access_notice()+
             filtered([work_card(w) for w in subset],[w['kind'] for w in subset],[w['ensemble'] for w in subset],extra_filters=[('format','谱面版本',[v for w in subset for v in w['variants']]+list(dict.fromkeys(full_score_label(w,conductor=True) for w in subset if w['fullScores'])))]),script='/scores/filters.js')
     import orchestra_showcase
-    import orchestra_contributions
-    contributions = orchestra_contributions.publication_records(REPO)
     orchestra_showcase.build_showcase(sys.modules[__name__], contributions)
     score_community.build_community(sys.modules[__name__])
     import score_experience
     score_experience.build_experience(sys.modules[__name__],works,opens,sources)
-    import campus_repertoire
     import performance_calendar
-    campus_repertoire.build(sys.modules[__name__], contributions)
+    campus_repertoire.build(sys.modules[__name__], orchestras, programmes)
     performance_calendar.build(sys.modules[__name__])
     campus_community.build(sys.modules[__name__], contributions)
     import study_resources
