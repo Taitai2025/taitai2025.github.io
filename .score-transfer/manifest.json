@@ -1,0 +1,146 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "xiange-yin-piano",
+  "tag": "minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1",
+  "title": "弦歌吟（二胡与钢琴版） · 简谱与矢量总谱独立复核版",
+  "body": "李博禅作曲，依据二胡与钢琴版连续编排第1—259小节。\n\n两件乐器各有固定调／首调、带／不带主旋律提示四版，共8份独立简谱、280页音乐；合订本282页，矢量五线总谱37页。完整交付包另含MusicXML／MXL、37份逐页SVG、版本校勘说明及复核记录。\n\n本版修正五线总谱第203小节二胡人工泛音触点的空心显示，并同步更新可编辑源文件及SVG。两组新的独立审查已验收该处修正，并核对其余页面、音乐内容和简谱未改边界。既有源内容、转换与全页版面审查分别保留覆盖范围；本次局部复审不表述为重新逐音校对全曲。简谱与常规五线谱按GB/T 46845—2025及GB/T 46846—2025列明适用条款核对，具体编订说明随包提供。\n\n网站PDF及完整ZIP按既有方式加密，打开口令另行提供。",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "33f5b387effd5d3e943f372b97df08b4854f6cd8dd04678c976366316efbc470",
+  "content_review_sha256": "8a84466fdf91c27941ff353b3413cda674f281cfb026186e0047b354e503b7f6",
+  "layout_review_sha256": "9bf1f02c434767c550f8f82ee48bb87a9dfde67c14a6cd9b4b8d51931c157086",
+  "approved_reports": [
+    {
+      "kind": "harmonic_content",
+      "sha256": "8a84466fdf91c27941ff353b3413cda674f281cfb026186e0047b354e503b7f6",
+      "verdict": "PASS_SCOPED_REPAIR"
+    },
+    {
+      "kind": "harmonic_layout",
+      "sha256": "9bf1f02c434767c550f8f82ee48bb87a9dfde67c14a6cd9b4b8d51931c157086",
+      "verdict": "PASS_targeted_layout_revision"
+    }
+  ],
+  "base_delivery_manifest_sha256": "34ba205a7350e981e18fa384059f5e0fe162177335d3e0b2947916b0ac294b15",
+  "review_scope": "第203小节人工泛音触点显示修正及未改边界；其余既有审查范围见完整包。",
+  "part_count": 8,
+  "parts": [
+    {
+      "filename": "弦歌吟_钢琴版_二胡_固定调_带主旋律.pdf",
+      "bytes": 290972,
+      "sha256": "807978287f518f5ea158f6ca4a4cfb4beca488904a0bf24dc1a7ff28044d230c",
+      "pages": 27
+    },
+    {
+      "filename": "弦歌吟_钢琴版_钢琴_固定调_带主旋律.pdf",
+      "bytes": 468597,
+      "sha256": "47f9fbe65736e143ddce87ed07b249b79b2f03d1fe71215ee67476e18c42e578",
+      "pages": 62
+    },
+    {
+      "filename": "弦歌吟_钢琴版_二胡_首调_带主旋律.pdf",
+      "bytes": 264600,
+      "sha256": "2331767316808751700b33f47831ce0880498ae6838d86e00c77c3510a682902",
+      "pages": 27
+    },
+    {
+      "filename": "弦歌吟_钢琴版_钢琴_首调_带主旋律.pdf",
+      "bytes": 473658,
+      "sha256": "a0cfc73fe7e4fc2d41cbb5000f2071b15e5884754f8d67802ffbc2886b49478b",
+      "pages": 62
+    },
+    {
+      "filename": "弦歌吟_钢琴版_二胡_固定调_不带主旋律.pdf",
+      "bytes": 180304,
+      "sha256": "53c3dafb345dfa88c50096e21ff0f57d3482e5d0f3220ffbe1ceada5391e5e99",
+      "pages": 14
+    },
+    {
+      "filename": "弦歌吟_钢琴版_钢琴_固定调_不带主旋律.pdf",
+      "bytes": 342415,
+      "sha256": "0200f0950582b245acc86f588a5a28bd177af9610a82c658b4796fdcab9e8a46",
+      "pages": 37
+    },
+    {
+      "filename": "弦歌吟_钢琴版_二胡_首调_不带主旋律.pdf",
+      "bytes": 169528,
+      "sha256": "21bb1ecbbeb49392f7bc39b4e251a0072c3fe7546afbad2692a83de00de25c96",
+      "pages": 14
+    },
+    {
+      "filename": "弦歌吟_钢琴版_钢琴_首调_不带主旋律.pdf",
+      "bytes": 361890,
+      "sha256": "778e37edd66a6324e0eed578ec7701401b94dffacb43cf7a1a74575f1858a5fa",
+      "pages": 37
+    }
+  ],
+  "complete_member_count": 56,
+  "assets": [
+    {
+      "name": "xiange-yin-piano-combined.pdf",
+      "bytes": 2607587,
+      "sha256": "a2d44e7b80ee225c2de5dcd97f7f6bbd02f9de53c56b32eeb775f1de56e5c1e1",
+      "chunks": [
+        {
+          "path": "combined-001.b64",
+          "bytes": 3505758,
+          "sha256": "888a72cc56d3d057227c0d7325b4181d9e9ebcd4712662ba79e2c7ce0fc1d09c"
+        }
+      ],
+      "pages": 282
+    },
+    {
+      "name": "xiange-yin-piano-parts-01.zip",
+      "bytes": 2398505,
+      "sha256": "ba3c68111b800232ec5103aa05a43dc52ca3dd0d8ee9f0f15406a90183985aef",
+      "chunks": [
+        {
+          "path": "parts-001.b64",
+          "bytes": 3224659,
+          "sha256": "0903e6de031d9ea6ac5c36db8dd4bde80f96ba62401621bde7ac1f281cf08761"
+        }
+      ]
+    },
+    {
+      "name": "xiange-yin-piano-staff-full-score.pdf",
+      "bytes": 2312932,
+      "sha256": "6e50c777a0693ad87a30f0eeab1c75359ea46644b11bda60bde4843af4ae0bd9",
+      "chunks": [
+        {
+          "path": "staff-001.b64",
+          "bytes": 3109612,
+          "sha256": "129aab3ce84b50abe0d487b469b96bb9acdbc74b30af6d47282b34c68121c60a"
+        }
+      ],
+      "pages": 37
+    },
+    {
+      "name": "xiange-yin-piano-complete-protected.zip",
+      "bytes": 9927893,
+      "sha256": "498ed94728665855dadf985bd93e4c44e1ab7076f81f335d94b23bff2928d9d7",
+      "chunks": [
+        {
+          "path": "complete-001.b64",
+          "bytes": 4033334,
+          "sha256": "f729bdb7a6b5d51878d5b1e7be77d0b479aea252cf2c476b2dbd6f58b6ac2217"
+        },
+        {
+          "path": "complete-002.b64",
+          "bytes": 4033334,
+          "sha256": "996461b22cf3ac3993899984fdee81e33026a21827aca80b070a2d6964b4ef7f"
+        },
+        {
+          "path": "complete-003.b64",
+          "bytes": 4033334,
+          "sha256": "3a1d1a9b794615941a43a67c0fd824737ef650547820ee1bf6dc18f8df5e53cf"
+        },
+        {
+          "path": "complete-004.b64",
+          "bytes": 1247502,
+          "sha256": "1792b3ce7017dfac0300f311828260473a098259eb69da75f6170aed5262a25e"
+        }
+      ]
+    }
+  ]
+}
