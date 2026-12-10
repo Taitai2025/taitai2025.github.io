@@ -135,10 +135,10 @@
       if (document.activeElement !== focused && list.contains(focused)) focused.focus({preventScroll: true});
     }
     const reversed = from > to;
-    status.textContent = reversed ? '起始日期晚于结束日期，请调整日期范围。' : `找到 ${shows} 台演出，${sessions} 场 · 时间均为 UTC+8。`;
+    status.textContent = reversed ? '结束日期比开始日期更早。请重新选择日期。' : `找到 ${shows} 台演出，${sessions} 场 · 时间均为 UTC+8。`;
     empty.hidden = shows > 0 || reversed;
     exportButton.disabled = !eventsById || exportable === 0 || reversed;
-    if (sessions > exportable) status.textContent += ` ${sessions - exportable} 场待核验，暂不导出。`;
+    if (sessions > exportable) status.textContent += ` ${sessions - exportable} 场还要再核对，详情见原公告。`;
     const query = new URLSearchParams();
     for (const name of names) { const value = form.elements.namedItem(name).value; if (value && !(name === 'period' && value === 'upcoming')) query.set(name, value); }
     history.replaceState(null, '', `${location.pathname}${query.size ? `?${query}` : ''}${location.hash}`);
@@ -168,7 +168,7 @@
         lines.push(`SUMMARY:${escapeIcs(event.title)}`, `LOCATION:${escapeIcs(`${event.city} · ${event.venue}`)}`, `DESCRIPTION:${escapeIcs(description)}`, `URL:${event.sourceUrl}`, 'END:VEVENT');
       }
     }
-    if (!count) { status.textContent = '筛选结果均待复核，暂不导出。请先查看官方详情。'; return; }
+    if (!count) { status.textContent = '这次筛到的场次都还要再核对。可先查看各场的原公告。'; return; }
     lines.push('END:VCALENDAR');
     const blob = new Blob([`${lines.map(fold).join('\r\n')}\r\n`], { type: 'text/calendar;charset=utf-8' });
     const url = URL.createObjectURL(blob), a = document.createElement('a');
@@ -176,7 +176,7 @@
     a.download = filename;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    status.textContent = `已导出 ${count} 个已核验场次。日历文件不会自动同步变更。`;
+    status.textContent = `已下载 ${count} 场。想跟进改期或新场次，可订阅日历。`;
   }
   function exportIcs() {
     const today = apply();
@@ -190,7 +190,7 @@
     const start = save.dataset.calendarSession;
     const today = apply();
     if (card.dataset.stale === 'true') {
-      status.textContent = '这台演出需要再次核验，暂不下载场次日历。请先查看原始公告。';
+      status.textContent = '这场演出需要再次核对。请打开原公告查看时间。';
       return;
     }
     if (!matches.get(id)?.includes(start)) return;
@@ -211,7 +211,7 @@
       apply();
       if (card.dataset.stale === 'true') {
         event.preventDefault();
-        status.textContent = '这台演出需要再次核验，暂不下载节目日历。请先查看原始公告。';
+        status.textContent = '这台演出需要再次核对。请打开原公告查看场次。';
       }
     });
   }
@@ -227,7 +227,7 @@
     loadingExport = true;
     const retryHadFocus = document.activeElement === exportRetry;
     exportRetry.disabled = true;
-    if (!exportRetry.hidden) exportFeedback.textContent = '正在重新读取日历数据。';
+    if (!exportRetry.hidden) exportFeedback.textContent = '正在加载日历…';
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 12000);
     try {
@@ -243,7 +243,7 @@
       exportButton.disabled = true;
       exportRetry.hidden = false;
       exportFeedback.hidden = false;
-      exportFeedback.textContent = '暂时无法读取筛选及单场导出所需的数据。可重试，或使用节目卡片上的日历下载。';
+      exportFeedback.textContent = '日历下载暂时没准备好。可以重新加载，也可以从各场演出条目下载。';
     } finally {
       clearTimeout(timeout);
       loadingExport = false;

@@ -93,7 +93,7 @@ w.document.querySelector('#event-list').innerHTML = data.events.map(event => {
     + '" data-kind="' + event.kind + '" data-search="' + event.title + ' ' + event.performer + ' ' + event.city
     + '"><div class="calendar-date"><span></span><strong></strong></div><span class="calendar-check"></span>'
     + '<h2>' + event.title + '</h2><p>' + event.performer + '</p><ul class="calendar-sessions">'
-    + sessions + '</ul><a href="ics/' + event.id + '.ics" data-calendar-download download>下载本节目全部场次</a>'
+    + sessions + '</ul><a href="ics/' + event.id + '.ics" data-calendar-download download>下载这台演出的日历</a>'
     + '<span data-calendar-review hidden></span></article>';
 }).join('');
 const cityFilter = w.document.querySelector('#event-filters select[name="city"]');
@@ -167,7 +167,7 @@ change('q','');change('city','');change('period','custom');change('from','2026-1
 assert(visible().every(x=>JSON.parse(x.dataset.starts).some(s=>s.startsWith('2026-12-18'))));
 const torch=visible().find(x=>x.textContent.includes('薪火相傳'));
 assert(torch);assert.equal([...torch.querySelectorAll('.calendar-sessions li')].filter(x=>!x.hidden).length,1);
-change('from','2027-02-01');assert(w.document.querySelector('#event-status').textContent.includes('起始日期晚于'));
+change('from','2027-02-01');assert(w.document.querySelector('#event-status').textContent.includes('结束日期比开始日期更早'));
 assert.equal(w.document.querySelector('#export-filtered').disabled,true);
 change('from','2026-12-18');change('to','2026-12-19');
 w.document.querySelector('#export-filtered').click();assert(blob);assert.equal(blob.type,'text/calendar;charset=utf-8');
@@ -216,7 +216,7 @@ change('from', '2027-01-01');
 change('to', '2027-01-01');
 const macao = card('fixture-macao');
 const programFile = macao.querySelector('[data-calendar-download]');
-assert.equal(programFile.textContent, '下载本节目全部场次');
+assert.equal(programFile.textContent, '下载这台演出的日历');
 assert.equal(programFile.getAttribute('href'), 'ics/fixture-macao.ics');
 blob = null;
 exporter.click();
@@ -266,7 +266,7 @@ assert.equal(blob, null);
 assert.equal(firstSession.hidden, true);
 assert.equal(programFile.hidden, true);
 assert.equal(badge(macao), '待再次核对');
-assert.match(w.document.querySelector('#event-status').textContent, /需要再次核验/);
+assert.match(w.document.querySelector('#event-status').textContent, /需要再次核对/);
 change('freshness', 'review');
 assert.equal(visible().length, 1);
 assert.equal(badge(macao), '待再次核对');

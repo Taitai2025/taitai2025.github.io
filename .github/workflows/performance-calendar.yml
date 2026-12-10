@@ -27,8 +27,15 @@ jobs:
           python-version: '3.12'
       - name: Read explicitly configured public official sources
         run: python scripts/performance_calendar.py --refresh --report /tmp/calendar-refresh-report.json
+      - name: List source reviews needed before the next weekly update
+        if: always()
+        run: |
+          python scripts/performance_calendar_review.py --json /tmp/calendar-review-queue.json --markdown /tmp/calendar-review-queue.md
+          cat /tmp/calendar-review-queue.md >> "$GITHUB_STEP_SUMMARY"
       - name: Check parser, freshness, dates and calendar export
-        run: python scripts/test-performance-calendar.py
+        run: |
+          python scripts/test-performance-calendar.py
+          python scripts/test-performance-calendar-review.py
       - name: Regenerate only the calendar snapshot
         run: python scripts/performance_calendar.py --build
       - name: Retain the refresh evidence and proposed snapshot
@@ -38,6 +45,8 @@ jobs:
           name: official-calendar-refresh-${{ github.run_id }}
           path: |
             /tmp/calendar-refresh-report.json
+            /tmp/calendar-review-queue.json
+            /tmp/calendar-review-queue.md
             scores/events/data.json
             scores/events/calendar.json
             scores/events/calendar.ics
@@ -89,6 +98,7 @@ jobs:
               for proposal in proposals:
                   lines.append(f"- {proposal['eventId']}: {', '.join(proposal['changedFields'])}")
           lines += ['', 'Failed reads retain the last successful verification date and are marked for review. The run artifact contains the factual refresh report. Calendar exports contain start times only; unknown end times are not invented.']
+          lines += ['', Path('/tmp/calendar-review-queue.md').read_text(encoding='utf-8')]
           Path('/tmp/calendar-pr-body.txt').write_text('\n'.join(lines)+'\n')
           PY
           gh pr create --base main --head "$branch" --title 'Review weekly official performance calendar update' --body-file /tmp/calendar-pr-body.txt
