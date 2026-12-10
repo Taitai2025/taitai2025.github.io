@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-df1ffb77976df3-202612262000@taitai2025.github.io
+DTSTAMP:20261210T050247Z
+DTSTART:20261226T120000Z
+SUMMARY:《莞邑春声·月映湾区》东莞新年跨界器乐音乐会
+LOCATION:东莞 · 东城影剧院
+DESCRIPTION:官方信息最后核验：2026-12-10。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n东莞广播电
+ 视台 · 12 月观演指南：https://webzdg.sun0769.com/web/news/content
+ /954176?share=1\n节目选摘：喜气洋洋、彩云追月、灯火里的
+ 中国
+URL:https://webzdg.sun0769.com/web/news/content/954176?share=1
+END:VEVENT
+END:VCALENDAR

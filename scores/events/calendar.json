@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-10",
-  "lastRefreshAttemptAt": "2026-12-10T11:56:14+08:00",
+  "lastRefreshAttemptAt": "2026-12-10T13:02:47+08:00",
   "events": [
     {
       "id": "event-95512a2a1af2d8",
@@ -905,6 +905,59 @@
       "id": "event-5116ba198b6bb5"
     },
     {
+      "title": "《山海无界》HAYA乐团与中央民族乐团民族合唱队融合音乐会",
+      "city": "宝鸡",
+      "venue": "宝鸡大剧院·大剧场",
+      "performer": "HAYA乐团、中央民族乐团民族合唱队",
+      "starts": [
+        "2026-12-26T19:30+08:00"
+      ],
+      "kind": "国乐舞台与跨界",
+      "sourceUrl": "https://detail.damai.cn/item.htm?id=1102789095293",
+      "sourceName": "大麦 · 宝鸡大剧院·大剧场场次公告",
+      "sourceChannel": "ticketing",
+      "sourceTitle": "【宝鸡】2026.12.26《山海无界》HAYA乐团&中央民族乐团民族合唱队 融合音乐会 宝鸡站",
+      "verificationMethod": "official-page-manual",
+      "reviewState": "source-verified",
+      "verifiedAt": "2026-12-10T12:38:07+08:00",
+      "sourceSha256": "217b1394be8498e1c24d0e5781b6ff09f5dab6acd42936d1f4f68a658315cd1b",
+      "summary": "HAYA 乐团与中央民族乐团民族合唱队合作，将民族音乐与当代音乐放在同一场演出中。",
+      "id": "event-99ac7af5ef2444",
+      "sourceId": "dec10-haya-baoji",
+      "firstVerifiedAt": "2026-12-10T12:38:07+08:00",
+      "lastAttemptAt": "2026-12-10T12:38:07+08:00",
+      "evidence": "2026-12-26T19:30+08:00 · 宝鸡大剧院·大剧场",
+      "programmeHighlights": []
+    },
+    {
+      "title": "《莞邑春声·月映湾区》东莞新年跨界器乐音乐会",
+      "sourceTitle": "《莞邑春声·月映湾区》喜气洋洋·彩云·灯火里——东莞新年跨界器乐音乐会",
+      "city": "东莞",
+      "venue": "东城影剧院",
+      "performer": "民族乐器与西洋管弦合奏",
+      "starts": [
+        "2026-12-26T20:00+08:00"
+      ],
+      "kind": "国乐舞台与跨界",
+      "sourceUrl": "https://webzdg.sun0769.com/web/news/content/954176?share=1",
+      "sourceName": "东莞广播电视台 · 12 月观演指南",
+      "sourceSha256": "30600893e68fd02e662d4445ea20fc557d28e4ea35f3c39165ffeb0b9f860311",
+      "programmeHighlights": [
+        "喜气洋洋",
+        "彩云追月",
+        "灯火里的中国"
+      ],
+      "id": "event-df1ffb77976df3",
+      "sourceId": "dec10-old-year-dongguan",
+      "sourceChannel": "organizer",
+      "verificationMethod": "official-page-manual",
+      "reviewState": "source-verified",
+      "verifiedAt": "2026-12-10T13:02:47+08:00",
+      "firstVerifiedAt": "2026-12-10T13:02:47+08:00",
+      "lastAttemptAt": "2026-12-10T13:02:47+08:00",
+      "evidence": "2026-12-26T20:00+08:00 · 东城影剧院"
+    },
+    {
       "title": "少年國樂魔法師XV－TCO少年國樂團音樂會",
       "sourceTitle": "20261227【溫馨飛魔力系列】少年國樂魔法師XV－TCO 少年國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
@@ -1098,6 +1151,39 @@
         "永远的山丹丹"
       ],
       "summary": "浙江民族乐团演出《唐诗·宋词两座城》中的部分乐章，另有《雄狮》和《永远的山丹丹》等作品。"
+    },
+    {
+      "title": "重庆民族乐团2027新年音乐会",
+      "city": "成都",
+      "venue": "四川交响音乐厅",
+      "performer": "重庆民族乐团",
+      "starts": [
+        "2026-12-29T19:30+08:00"
+      ],
+      "kind": "民族管弦乐",
+      "sourceUrl": "https://detail.damai.cn/item.htm?id=1104050504584",
+      "sourceName": "大麦 · 四川交响音乐厅场次公告",
+      "sourceChannel": "ticketing",
+      "sourceTitle": "【成都】重庆民族乐团2027新年音乐会",
+      "verificationMethod": "official-page-manual",
+      "reviewState": "source-verified",
+      "verifiedAt": "2026-12-10T12:38:07+08:00",
+      "sourceSha256": "4a0d82caca9ebec3596d9faeb909cb484608834692dc83d13739a6d5693887b0",
+      "programmeHighlights": [
+        "龙跃东方",
+        "云南音诗 IV·火把节",
+        "梦逐山城",
+        "楚颂",
+        "印象三峡",
+        "如是",
+        "太阳颂"
+      ],
+      "summary": "何建国指挥，苏畅演奏古筝协奏曲《如是》，蔡修湛演奏竹笛协奏曲《楚颂》。",
+      "id": "event-09a33889926c9b",
+      "sourceId": "dec10-chongqing-national-chengdu",
+      "firstVerifiedAt": "2026-12-10T12:38:07+08:00",
+      "lastAttemptAt": "2026-12-10T12:38:07+08:00",
+      "evidence": "2026-12-29T19:30+08:00 · 四川交响音乐厅"
     },
     {
       "id": "event-3534ce54f4e0f7",
@@ -1388,6 +1474,31 @@
       "sourceSha256": "b37327252d2e26087079a3b735f71dd35d93742560b8508857fc2666e02606e8",
       "verificationMethod": "official-page-manual",
       "reviewState": "source-verified"
+    },
+    {
+      "title": "2027新年国风音乐会",
+      "sourceTitle": "2027新年国风音乐会",
+      "city": "深圳",
+      "venue": "深圳市华夏艺术中心大剧场",
+      "performer": "尊岭之秀乐团",
+      "starts": [
+        "2027-01-02T20:00+08:00"
+      ],
+      "kind": "国乐舞台与跨界",
+      "sourceUrl": "https://www.showstart.com/event/316296",
+      "sourceChannel": "ticketing",
+      "sourceName": "秀动 · 深圳华夏艺术中心场次公告",
+      "sourceSha256": "12ae4dc162d8979501a749056fe4cb710041189b36728ebb7166c120283e59fc",
+      "summary": "尊岭之秀乐团带来新年国风专场，由浩思文化主办。",
+      "id": "event-1da1c825b332cb",
+      "sourceId": "dec10-new-year-guofeng-shenzhen",
+      "verificationMethod": "official-page-manual",
+      "reviewState": "source-verified",
+      "verifiedAt": "2026-12-10T13:02:47+08:00",
+      "firstVerifiedAt": "2026-12-10T13:02:47+08:00",
+      "lastAttemptAt": "2026-12-10T13:02:47+08:00",
+      "evidence": "2027-01-02T20:00+08:00 · 深圳市华夏艺术中心大剧场",
+      "programmeHighlights": []
     },
     {
       "title": "樂韻飛揚－郭勇德 & TCO",

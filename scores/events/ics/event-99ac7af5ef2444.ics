@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-99ac7af5ef2444-202612261930@taitai2025.github.io
+DTSTAMP:20261210T043807Z
+DTSTART:20261226T113000Z
+SUMMARY:《山海无界》HAYA乐团与中央民族乐团民族合唱队融
+ 合音乐会
+LOCATION:宝鸡 · 宝鸡大剧院·大剧场
+DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n大麦 · 
+ 宝鸡大剧院·大剧场场次公告：https://detail.damai.cn/item.htm?
+ id=1102789095293
+URL:https://detail.damai.cn/item.htm?id=1102789095293
+END:VEVENT
+END:VCALENDAR

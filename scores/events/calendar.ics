@@ -615,6 +615,32 @@ DESCRIPTION:售票方公告最后核验：2026-12-08。仅记录开场时
 URL:https://www.piaoniu.com/activity/788429
 END:VEVENT
 BEGIN:VEVENT
+UID:event-99ac7af5ef2444-202612261930@taitai2025.github.io
+DTSTAMP:20261210T043807Z
+DTSTART:20261226T113000Z
+SUMMARY:《山海无界》HAYA乐团与中央民族乐团民族合唱队融
+ 合音乐会
+LOCATION:宝鸡 · 宝鸡大剧院·大剧场
+DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n大麦 · 
+ 宝鸡大剧院·大剧场场次公告：https://detail.damai.cn/item.htm?
+ id=1102789095293
+URL:https://detail.damai.cn/item.htm?id=1102789095293
+END:VEVENT
+BEGIN:VEVENT
+UID:event-df1ffb77976df3-202612262000@taitai2025.github.io
+DTSTAMP:20261210T050247Z
+DTSTART:20261226T120000Z
+SUMMARY:《莞邑春声·月映湾区》东莞新年跨界器乐音乐会
+LOCATION:东莞 · 东城影剧院
+DESCRIPTION:官方信息最后核验：2026-12-10。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n东莞广播电
+ 视台 · 12 月观演指南：https://webzdg.sun0769.com/web/news/content
+ /954176?share=1\n节目选摘：喜气洋洋、彩云追月、灯火里的
+ 中国
+URL:https://webzdg.sun0769.com/web/news/content/954176?share=1
+END:VEVENT
+BEGIN:VEVENT
 UID:event-6ff822c1de5330-202612271430@taitai2025.github.io
 DTSTAMP:20261210T034831Z
 DTSTART:20261227T063000Z
@@ -704,6 +730,19 @@ DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
  07295920407\n节目选摘：雄狮、观潮.观钱塘江、海棠四品、
  永远的山丹丹
 URL:https://detail.damai.cn/item.htm?id=1107295920407
+END:VEVENT
+BEGIN:VEVENT
+UID:event-09a33889926c9b-202612291930@taitai2025.github.io
+DTSTAMP:20261210T043807Z
+DTSTART:20261229T113000Z
+SUMMARY:重庆民族乐团2027新年音乐会
+LOCATION:成都 · 四川交响音乐厅
+DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n大麦 · 
+ 四川交响音乐厅场次公告：https://detail.damai.cn/item.htm?id=11
+ 04050504584\n节目选摘：龙跃东方、云南音诗 IV·火把节、
+ 梦逐山城、楚颂、印象三峡、如是、太阳颂
+URL:https://detail.damai.cn/item.htm?id=1104050504584
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3534ce54f4e0f7-202612301930@taitai2025.github.io
@@ -832,6 +871,18 @@ DESCRIPTION:售票方公告最后核验：2026-12-01。仅记录开场时
  烟台大剧院场次：https://www.showstart.com/event/316182\n节目选
  摘：瀛洲古调、金蛇狂舞、唱支山歌给党听
 URL:https://www.showstart.com/event/316182
+END:VEVENT
+BEGIN:VEVENT
+UID:event-1da1c825b332cb-202701022000@taitai2025.github.io
+DTSTAMP:20261210T050247Z
+DTSTART:20270102T120000Z
+SUMMARY:2027新年国风音乐会
+LOCATION:深圳 · 深圳市华夏艺术中心大剧场
+DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n秀动 · 
+ 深圳华夏艺术中心场次公告：https://www.showstart.com/event/316
+ 296
+URL:https://www.showstart.com/event/316296
 END:VEVENT
 BEGIN:VEVENT
 UID:event-eade4113d1f517-202701091930@taitai2025.github.io
