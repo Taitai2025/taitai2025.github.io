@@ -1,0 +1,254 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "qingmei-zhujiu",
+  "tag": "minyue-jianpu-gb2025-qingmei-zhujiu-20261210-v1",
+  "title": "青梅煮酒｜20份简谱、矢量总谱与MusicXML",
+  "body": "## 《青梅煮酒》完整制谱版\n\n朱杰作曲。原谱编制为箫、琵琶、大阮、古筝、二胡；箫可按原谱说明替换为新笛。全曲155小节，连续单乐章。\n\n- 20份独立简谱：每件乐器均有固定调／首调、带主旋律提示／不带提示四种。\n- 177页完整分谱合订本，含目录、连续页码和分层书签。\n- 55页规范记谱矢量五线总谱：3页原谱前言、作者简介和演奏说明，加52页音乐正文；大阮高八度记谱，实际发音低八度。\n- 完整保护包另含55页原谱实音布局总谱、两种MusicXML、音乐事件数据、阅读说明及独立审校记录。\n\n简谱与规范记谱五线总谱分别按GB/T 46845—2025、GB/T 46846—2025的适用条款复核。独立内容、版面和交付装配复验的必改项均已闭合。MusicXML通过4.0结构校验；现代自由图形、特殊奏法及精确分页以矢量PDF为准。\n\n校勘说明保留了来源中的不确定之处：第60小节掌击图形只重现六个可辨识点，第70小节归属不明的浮动力度不猜配声部；第85小节自由滑奏的细密纹理作了线段简化。原谱前言中的履历及评价按来源复录。详见完整包的阅读说明和逐项审查记录。\n\n来源：久梦quq收录总谱，BV1Jbp9ePEJV，原PDF55页。原作及原谱权利归相应权利人。本次按谱库维护者授权，沿用既有密码查阅方式发布翻谱与矢量排印文件；不扩张原作授权范围。\n",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "3255e79571f112ec655e2126c7661d8c9232154d10a0b7e108a2c25756cd5c16",
+  "content_review_sha256": "8189d603f476ef47019d2ae339c15b3c1260ed2459389b83d89f4b79c98e9e38",
+  "layout_review_sha256": "8189d603f476ef47019d2ae339c15b3c1260ed2459389b83d89f4b79c98e9e38",
+  "part_count": 20,
+  "complete_member_count": 111,
+  "parts": [
+    {
+      "filename": "青梅煮酒_箫_固定调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 348708,
+      "sha256": "3874c6de87452a72a68b0251a581e4c45fdca98e1404e40c2333c0dd72242327"
+    },
+    {
+      "filename": "青梅煮酒_琵琶_固定调_带主旋律.pdf",
+      "pages": 15,
+      "bytes": 398447,
+      "sha256": "610a15b93919b0ca924c6ecf0a0cde925eec8e4a48a264c8f10a15667990aa67"
+    },
+    {
+      "filename": "青梅煮酒_大阮_固定调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 359134,
+      "sha256": "1b16a8c76753857cf08fd3439632d11eebd599d5b1cada506a03683225e74268"
+    },
+    {
+      "filename": "青梅煮酒_古筝_固定调_带主旋律.pdf",
+      "pages": 13,
+      "bytes": 399730,
+      "sha256": "cde5c96ad4dbd307d18d5207349b4337e8f985010e97e3326f2cbf0237321c49"
+    },
+    {
+      "filename": "青梅煮酒_二胡_固定调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 359834,
+      "sha256": "fd84d066a55819e15a726589cee424de1ac31ef708a7a3c2da791b44ba4fa999"
+    },
+    {
+      "filename": "青梅煮酒_箫_首调_带主旋律.pdf",
+      "pages": 9,
+      "bytes": 350935,
+      "sha256": "e8dcd740afd3439682e8a45ad66402c53c912061833bcc305d26f3f8741e0161"
+    },
+    {
+      "filename": "青梅煮酒_琵琶_首调_带主旋律.pdf",
+      "pages": 14,
+      "bytes": 398111,
+      "sha256": "2c68cf3c2bf109a949e6135d7f701672cba00a7ccf78b3d4a5373baf6c1a472e"
+    },
+    {
+      "filename": "青梅煮酒_大阮_首调_带主旋律.pdf",
+      "pages": 10,
+      "bytes": 360743,
+      "sha256": "10848d3dc7209f6327ae346e451dfbcbc69fc9cc5589807e0697d680266aa0a0"
+    },
+    {
+      "filename": "青梅煮酒_古筝_首调_带主旋律.pdf",
+      "pages": 12,
+      "bytes": 401669,
+      "sha256": "fd4490e0b4ac02c5dde2928300035dc0808598c7b1dad6e860f7a48fc1c1a2d8"
+    },
+    {
+      "filename": "青梅煮酒_二胡_首调_带主旋律.pdf",
+      "pages": 11,
+      "bytes": 362578,
+      "sha256": "40874271135bd233775b2a631b6427d5d856093f9b6abfad5e76c31818342d63"
+    },
+    {
+      "filename": "青梅煮酒_箫_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 246319,
+      "sha256": "1597db26c9858ac0dc702f4bdb37c95a00918bd4e69d25d8c26efc23d94c00cd"
+    },
+    {
+      "filename": "青梅煮酒_琵琶_固定调_不带主旋律.pdf",
+      "pages": 10,
+      "bytes": 289114,
+      "sha256": "6e276e478ced27fa7b2e3f6236da69a087af31bb054e5e1017e0c3d87cddf140"
+    },
+    {
+      "filename": "青梅煮酒_大阮_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 246944,
+      "sha256": "635455d76a17adf80ce9af8f2f7f44ed9d1f0ba0639a9400d5e8adfe3ae6dbbb"
+    },
+    {
+      "filename": "青梅煮酒_古筝_固定调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 289646,
+      "sha256": "55d039b359829e4fedda573b40cbcdf8b9bcc78552183347343b45477e66c1eb"
+    },
+    {
+      "filename": "青梅煮酒_二胡_固定调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 249967,
+      "sha256": "cb2cb9510143e72094c133536723564617a53f151edb1912d1a6f8396e9677bd"
+    },
+    {
+      "filename": "青梅煮酒_箫_首调_不带主旋律.pdf",
+      "pages": 4,
+      "bytes": 249500,
+      "sha256": "e7bce937b87fecbee59bd4745d0f6d1cb811ac973887f1b30ecd2299717f20a1"
+    },
+    {
+      "filename": "青梅煮酒_琵琶_首调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 290483,
+      "sha256": "0137604526a62145a9923e68f5993c808d3ff12bf671ae09aa4aee3c744a1f1d"
+    },
+    {
+      "filename": "青梅煮酒_大阮_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 249197,
+      "sha256": "dda8c519184b893a14a99d29b95536f40e8e7cb9c8900026752495631e1d538e"
+    },
+    {
+      "filename": "青梅煮酒_古筝_首调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 293519,
+      "sha256": "ab1900900bbc606ff900d5c3c4067f3f449d4c121ed7fa7e7a841882055c2e64"
+    },
+    {
+      "filename": "青梅煮酒_二胡_首调_不带主旋律.pdf",
+      "pages": 5,
+      "bytes": 252577,
+      "sha256": "f78c2113eed35d18c76ba7f3be5b91b749b41be4739a4ca07190eb4d385ef5e4"
+    }
+  ],
+  "assets": [
+    {
+      "name": "qingmei-zhujiu-combined.pdf",
+      "bytes": 5923212,
+      "sha256": "6c9aeaeae08474f93504a1b31e28c6bb5f67a338ebfcbcb3bd34a05f538827f1",
+      "chunks": [
+        {
+          "path": "combined-001.b64",
+          "bytes": 4033334,
+          "sha256": "d454ad1410276c60393cfa11cf2a72482d80bccefef85e3352ddb715b567f90c"
+        },
+        {
+          "path": "combined-002.b64",
+          "bytes": 3930097,
+          "sha256": "841d60e1988f749cba3868e85e5a82e15f230ee53ad6a0153e0f1221d1fa0952"
+        }
+      ],
+      "pages": 177
+    },
+    {
+      "name": "qingmei-zhujiu-parts-01.zip",
+      "bytes": 6179143,
+      "sha256": "9de0adccd638bce0f6f059e934ce31c8b93db436ab949b6543ee3e0a6f72a3f9",
+      "chunks": [
+        {
+          "path": "parts-001.b64",
+          "bytes": 4033334,
+          "sha256": "9d40cc5a1b522b110e495b266c1d06d7bada0fc42d0a60c2b02f4635c56e2508"
+        },
+        {
+          "path": "parts-002.b64",
+          "bytes": 4033334,
+          "sha256": "895c585b1d9ce2577d3a6e03f539b43d2fed3febeed74c4a7e691e3afea10270"
+        },
+        {
+          "path": "parts-003.b64",
+          "bytes": 240851,
+          "sha256": "e42471b7908518c23e649b45acd60d66f75a5dea007737385981c3c218b94e63"
+        }
+      ]
+    },
+    {
+      "name": "qingmei-zhujiu-staff-full-score.pdf",
+      "bytes": 6472360,
+      "sha256": "b7d827493b218c43a256a43b994b2310722074cb029c0c1d4ad17eb3fc20d433",
+      "chunks": [
+        {
+          "path": "staff-001.b64",
+          "bytes": 4033334,
+          "sha256": "93c64daa29d571c763c470feed0987be315bc09f5d4e64128afed8583771f947"
+        },
+        {
+          "path": "staff-002.b64",
+          "bytes": 4033334,
+          "sha256": "d3138508abe3a208d69757e2fac42a13e3d94d9c579d8a3035e93bf6ff53792a"
+        },
+        {
+          "path": "staff-003.b64",
+          "bytes": 635065,
+          "sha256": "e20b465c32e9563742eba1ac9c11c2a4d3c2d6f6030cc7e1e670f5f05c1b188a"
+        }
+      ],
+      "pages": 55
+    },
+    {
+      "name": "qingmei-zhujiu-complete-protected.zip",
+      "bytes": 24931029,
+      "sha256": "47b555ec67844148a923d24ecb994093767283909850df50b10a999c15758f85",
+      "chunks": [
+        {
+          "path": "complete-001.b64",
+          "bytes": 4033334,
+          "sha256": "e98dcddf1ed55271b24abcaa23f77919308d8dce55866300e6131aca6c25e856"
+        },
+        {
+          "path": "complete-002.b64",
+          "bytes": 4033334,
+          "sha256": "a083b4ddc5194e75f35cae11c44168a133198091a98cb456607ef9b8eb5ac993"
+        },
+        {
+          "path": "complete-003.b64",
+          "bytes": 4033334,
+          "sha256": "1178a93ed28336d9204e98bf4093a862bb4ca1558fbea92c4baeb003669bc517"
+        },
+        {
+          "path": "complete-004.b64",
+          "bytes": 4033334,
+          "sha256": "d821e2947936af4591a639bde313d50dfb01d44eb60b7929e1a0b9b96ee3b158"
+        },
+        {
+          "path": "complete-005.b64",
+          "bytes": 4033334,
+          "sha256": "d353eb379f644e9b47243a55b7e7a546a02fe2736b7d577a71f141975ec5b8eb"
+        },
+        {
+          "path": "complete-006.b64",
+          "bytes": 4033334,
+          "sha256": "8b6db6afd5b697aff084d20d772391b6ed463a82dec89967a181a804842dedee"
+        },
+        {
+          "path": "complete-007.b64",
+          "bytes": 4033334,
+          "sha256": "ac5e6997d5665eddcd39497e67c38dee91d4d42d27d4fddf612e73b562e25a69"
+        },
+        {
+          "path": "complete-008.b64",
+          "bytes": 4033334,
+          "sha256": "c4f032c127df6e2c091a65682f657ef9b486170220ff013718613d6104284839"
+        },
+        {
+          "path": "complete-009.b64",
+          "bytes": 1251717,
+          "sha256": "6f9b2efba6975b3de311bb4ce9c562924222a277e3b8811dd8e5069f5efa74d8"
+        }
+      ]
+    }
+  ]
+}
