@@ -1,5 +1,73 @@
 [
   {
+    "title": "丝竹交响",
+    "slug": "sizhu-jiaoxiang",
+    "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+    "note": "据刘长远《丝竹交响》68页原总谱重录，保留两乐章及27个原谱声部组。固定调、首调各含带主旋律提示和不带新增提示两版，均提供分乐章与全曲。哼唱为原谱要求的演奏内容，在各简谱版本中保留；打击乐及大阮／三弦的换奏依原谱。四处编订复原与原谱矛盾处理随谱明示。",
+    "combined": [
+      {
+        "bytes": 54659813,
+        "sha256": "bfb3c6f8e23970cadf6958b6dd5ebcca569588ce44c57a3c101f087ec9ee2bec",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1/sizhu-jiaoxiang-combined.pdf",
+        "label": "全部简谱分谱合订本",
+        "pages": 3892
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 141554248,
+        "sha256": "34b64da08820e2d80fd6f5456caf38900a0225b803c5b867509a1b6cc84421ec",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1/sizhu-jiaoxiang-parts-01.zip",
+        "label": "全部324份独立简谱 ZIP",
+        "count": 324
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 23288670,
+        "sha256": "aa6350e55ff0d7718abfb3460f1be6a65661b31138d9d4f9b50969ca12b61e6a",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1/sizhu-jiaoxiang-staff-full-score.pdf",
+        "label": "全曲矢量五线谱总谱",
+        "pages": 70
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 218172432,
+        "sha256": "2729ebf286af8f93d41f91dc57dc3a3844f8bea5f6ac9b621b250144ba0e96aa",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1/sizhu-jiaoxiang-complete-protected.zip",
+        "label": "完整交付 ZIP · 含分乐章总谱、MusicXML及校勘审查"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "刘长远",
+    "ensemble": "民族管弦乐",
+    "tags": [
+      "丝竹交响",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "两乐章",
+      "全曲分谱",
+      "矢量五线谱",
+      "MusicXML"
+    ],
+    "summary": "27个原谱声部组，四种读谱版本各含第一乐章、第二乐章及全曲，共324份独立简谱、累计3888页；合订本3892页。另附70页全曲矢量五线总谱、两份分乐章总谱和三份可编辑MusicXML。",
+    "quality": "独立内容与版面复核完成；编订处理及实际审查范围随谱公开",
+    "contentReview": "按GB/T 46845—2025、GB/T 46846—2025适用条款核对，参照《太阳颂》紧凑排版并将谱行内容齐至右边界。独立源谱审校、音高时值及声部核验、实际PDF图面检查和最终装订检查分别记录覆盖范围。接受结论绑定最终文件哈希，不以机器守恒代替原谱读核，也不称作国家机构认证。I1–2水印复原、II135琵琶补休止、II327–328竖琴踏板矛盾及II343梆笛同度佐证复原均有明确校勘标识。2026-12-10复验核对335个冻结文件身份与PDF页数、324份公开分谱ZIP内的文件名和页数，以及四件公开附件的大小与SHA-256；音乐文件沿用该已审冻结稿。 2026-12-10恢复后再由独立内容与排版组复核：三份MusicXML全部音符与时间游标、324份分谱矩阵、合订本逐页一致性、全部独立简谱页的行末与字体再次核验通过；原谱高风险位置及典型成品另有目视复核。本轮新增必改项为0，仍保留四处编订说明及实际检查范围。",
+    "rights": "密码查阅；原作品及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "刘长远作曲；依据维护者指定的68页《丝竹交响》久梦曲谱同步扫描总谱，原页小节分配及署名照源保留。",
+    "movements": [
+      "第一乐章（204小节）",
+      "第二乐章（364小节）"
+    ],
+    "partCount": 324,
+    "priority": 0
+  },
+  {
     "title": "龙跃东方",
     "slug": "longyue-dongfang",
     "version": "2026-12-09 · 简谱与矢量总谱独立复核版",
