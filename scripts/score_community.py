@@ -53,8 +53,8 @@ def cooperation_contacts():
 def access_notice(work='', version=''):
     query = urlencode({k: v for k, v in {'intent': 'score', 'work': work, 'version': version}.items() if v})
     return f'''<section class="shell score-access-section" aria-labelledby="score-access-title"><div class="score-access-notice">
-    <div><p class="eyebrow">查阅前，先确认版本与使用范围</p><h2 id="score-access-title">乐谱正文暂不公开，查阅需要密码</h2><p>因版权与使用范围限制，专业谱库的 PDF 采用打开密码保护。如需查阅，请通过微信、QQ 或邮箱联系维护者，说明曲目、版本、所属乐团与用途。</p><p class="community-small">页面可公开浏览目录与声部信息。获取密码后，仍请按确认的使用范围取用资料；免费谱库按各原站许可提供入口。</p></div>
-    <div class="actions"><a class="button primary" href="/scores/contact/?{e(query)}#request">联系获取查阅方式</a><a class="button" href="/scores/contact/#wechat">加微信 / QQ</a></div></div></section>'''
+    <div><h2 id="score-access-title">怎样打开这里的 PDF</h2><p>可以先浏览曲目目录、乐章和声部。PDF 需要打开密码，可通过邮件、微信或 QQ 联系，写明曲名、需要的版本、所属乐团和用途。</p><p class="community-small">按确认的范围使用谱件。<a href="/scores/open/">免费谱库</a>另有原站开放的谱本。</p></div>
+    <div class="actions"><a class="button primary" href="/scores/contact/?{e(query)}#request">联系查谱</a><a class="button" href="/scores/contact/#wechat">加微信 / QQ</a></div></div></section>'''
 
 
 def support_strip():

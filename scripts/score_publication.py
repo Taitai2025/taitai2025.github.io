@@ -64,14 +64,14 @@ def read(works):
 def publication_status(rows):
     kinds = {kind for row in rows for kind in (row['kind'], *row.get('additionalKinds', []))}
     if 'published' in kinds:
-        return '已核得相关版本出版记录；具体版次与乐章范围见下方证据'
+        return '已查到原谱的出版记录。具体版次和对应乐章见下方。'
     if 'rental' in kinds:
-        return '出版机构租谱入口可查；正式出版版次待核'
+        return '可以向出版机构租谱。正式出版版次还在核对。'
     if kinds & {'publicScore', 'publicParts', 'publicReduction', 'listedScore'}:
-        return '原机构谱源可查；正式出版情况待核'
+        return '可以在原机构查到谱本。正式出版信息还在核对。'
     if 'programme' in kinds:
-        return '仅核得演出资料；乐谱出版情况待核'
-    return '待核：尚未登记可对应的出版版次'
+        return '已查到演出资料。原谱的出版信息还在核对。'
+    return '原谱的出版版次还在核对。'
 
 
 def work_access_status(rows):
@@ -81,25 +81,25 @@ def work_access_status(rows):
         for row in rows
     )
     if activity_limited:
-        return '含香港中乐团活动限定谱；可在原站查阅，转载与其他用途须按该版谱本条件核对。本站简谱的对外转载范围待核。'
-    return '可按本页既有入口查阅。原谱与本站简谱的数字转载、改编再发行及商业使用范围待核；出版记录或免费下载不代表已取得这些许可。'
+        return '香港中乐团的活动限定谱可以在原站查阅。用于其他活动或转载之前，请看对应谱本的说明。本站简谱的转载范围还在核对。'
+    return '可以按本页的方式查谱。转载电子谱、发行改编版或用于商业用途前，请向对应谱本的权利人确认。'
 
 
 def rights_facts(api, publication, access):
-    return api.fact_list([('出版情况', publication), ('转载／查阅范围', access)])
+    return api.fact_list([('出版情况', publication), ('怎样查阅与使用', access)])
 
 
 def work_evidence(api, works):
     summary = rights_facts(api, publication_status(works), work_access_status(works))
-    note = '<p class="meta">出版证据针对下列原谱版本；不自动证明本站简谱与该版逐页相同，也不代替转载授权。</p>'
+    note = '<p class="meta">下方的出版记录对应列出的原谱。对照版式和乐章时，请打开相应版次；转载请查该版许可。</p>'
     if not works:
-        return f'<section class="shell"><h2>原谱出处与许可</h2>{summary}<p>原谱来源待核。已收录的简谱版本仍按本条目列明的方式查阅。</p><p>{api.anchor(ROUTE, "浏览已核对的谱源")}</p></section>'
+        return f'<section class="shell"><h2>原谱出处与许可</h2>{summary}<p>{api.anchor(ROUTE, "查看已查到的谱源")}</p></section>'
     cards = ''.join(
         f'<article class="card"><h3>{escape(" / ".join(labels(row)))}</h3><p>{escape(row["edition"])}</p>'
         f'{source_links(api,row)}<p class="meta">{escape(row["terms"])}</p></article>'
         for row in works
     )
-    return f'<section class="shell"><h2>原谱出处与许可</h2>{summary}{note}<div class="cards two">{cards}</div><p>{api.anchor(ROUTE, "查阅版本证据索引")}</p></section>'
+    return f'<section class="shell"><h2>原谱出处与许可</h2>{summary}{note}<div class="cards two">{cards}</div><p>{api.anchor(ROUTE, "浏览出版与公开谱源")}</p></section>'
 
 
 CC_ACCESS = {
@@ -116,17 +116,17 @@ def free_access_status(record):
         name, scope = CC_ACCESS[license_url]
         if not declared.startswith('CC ') or declared == name:
             return scope
-        return '许可名称与链接不一致，转载范围待核；请先查看原始来源。'
+        return '这个版本的许可名称和链接需要再确认。使用前请查看原站说明。'
     if declared.startswith('公版（'):
-        return '来源标注公版。可到原站查阅或下载；转载前请核对适用地区及该扫描、排印版本的标注，不扩展到现代改编版。'
-    return '来源与转载许可待核。可查看本页已有原始来源，不据免费获取推定可转载、改编或售卖。'
+        return '原站将这一版标为公版，可以到原站查阅或下载。转载前请核对公版适用地区和该扫描或排印版本的说明。现代改编版请查看对应的许可。'
+    return '本页列有原始出处。转载、改编或售卖前，请到原站确认这个版本的使用许可。'
 
 
 def free_work_evidence(api, record, *, composer_source=False):
-    publication = ('作曲者公开原谱；正式出版情况未单独核验' if composer_source
-                   else '原谱版次已列明；正式出版记录未单独核验')
+    publication = ('作曲者公开了原谱。正式出版信息还在核对。' if composer_source
+                   else '页面已列出原谱版次。正式出版记录还在核对。')
     facts = rights_facts(api, publication, free_access_status(record))
-    return f'<section class="shell"><h2>出版与使用范围</h2>{facts}<p class="meta">以上范围仅针对本页列明的谱本与许可；完整条款及署名要求见下方原始来源。</p></section>'
+    return f'<section class="shell"><h2>出版与使用范围</h2>{facts}<p class="meta">本页说明适用于列出的谱本。完整许可和署名要求可以到原站查看。</p></section>'
 
 
 def source_links(api,row):
@@ -166,14 +166,14 @@ def build(api, data):
     body = api.hero('曲谱资料库', '出版与公开谱源', '核对具体乐谱版本的出版、原机构查阅入口与使用条件。',
                     '<div class="hero-actions">' + api.anchor(ROUTE+'#hkco','香港中乐团原谱目录','button') +
                     api.anchor(ROUTE+'#sco','新加坡华乐团教育总谱','button') + api.anchor('/scores/arrangements/licensed/','非商业授权简谱','button') + api.anchor('/scores/sources/','回到总谱导航','button') + '</div>')
-    body += '<section class="shell"><p class="callout">出版记录、免费查阅与使用权限分开记录。转发整套谱、制作改编、演出使用和售卖，请核对对应版本的授权。相近标题或同作者的不同编配，分别看版次。</p><h2>已对照的作品</h2>'
-    body += api.fields_search(scopes,scope_label='证据')
+    body += '<section class="shell"><p class="callout">找原谱时，先对一下作品、编配和版次。准备演出、分享整套谱、公开改编或售卖时，请打开所用版本的授权说明。</p><h2>已对照的作品</h2>'
+    body += api.fields_search(scopes,scope_label='谱源类型')
     body += api.grid(evidence['']) + '</section>'
     body += f'<section class="shell" id="sco"><h2>新加坡华乐团教育总谱</h2><p>{len(evidence[SCO])} 部已出版的简化版。符合条件的学校、社区中心和非专业乐团可依原站说明免费演出。演奏分谱请向新加坡华乐团申请。</p>{api.grid(evidence[SCO])}</section>'
     body += f'<section class="shell" id="hkco"><h2>香港中乐团公开谱源</h2><p>{len(data["hkco"])} 个原站曲谱版本。直接按版本查看总谱与分谱入口，使用条件按对应谱本说明。</p>'
     for group, cards in grouped.items():
         body += f'<h3>{escape(group)}</h3>' + api.grid(cards)
     body += f'</section><section class="shell"><p class="meta">最近核对 <time datetime="{escape(data["checkedAt"])}">{escape(data["checkedAt"])}</time>。</p></section>'
-    body += '<p hidden data-filter-empty class="shell callout">没有匹配记录。试试缩短曲名或清除条件。</p>'
+    body += '<p hidden data-filter-empty class="shell callout">试试只输入主标题，或清除当前筛选。</p>'
     api.output(ROUTE, '曲谱出版记录、原机构出处与许可', '查阅原谱出版与馆藏依据、香港中乐团与新加坡华乐团原谱及许可说明。', body,
                active='/scores/sources/', script='/scores/filters.js')
