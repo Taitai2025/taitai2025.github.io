@@ -228,8 +228,8 @@ await check('a complete orchestra intake produces an inspectable draft without c
   s.submit();
   const draft = s.q('[data-draft-text]').value;
   for (const text of ['测试大学民族乐团', 'https://example.edu/orchestra', '合照01', 'orchestra@example.edu', '可公开展示范围']) assert.ok(draft.includes(text));
-  assert.match(draft, /附件请.*手动添加/);
-  assert.match(s.q('[data-draft-status]').textContent, /尚未发送/);
+  assert.match(draft, /附件.*随邮件或消息一并发送/);
+  assert.match(s.q('[data-draft-status]').textContent, /草稿已准备好/);
   assert.doesNotMatch(s.q('[data-draft-status]').textContent, /发送成功|提交成功|已收到/);
   assert.deepEqual(s.outbound, []);
   assert.deepEqual(s.storageWrites, []);
@@ -287,7 +287,7 @@ await check('a short score request opens a correctly addressed email draft conta
   assert.equal(mail.pathname, config.email);
   assert.ok(mail.searchParams.get('subject').includes('山雪'));
   assert.equal(mail.searchParams.get('body'), s.q('[data-draft-text]').value);
-  assert.match(s.q('[data-draft-mail-note]').textContent, /由你发送/);
+  assert.match(s.q('[data-draft-mail-note]').textContent, /打开邮件后，检查草稿/);
   assert.deepEqual(s.outbound, []);
 });
 
@@ -299,7 +299,7 @@ await check('editing an input or changing a selection invalidates stale drafts a
   assert.equal(s.q('[data-draft-result]').hidden, true);
   assert.equal(s.q('[data-draft-text]').value, '');
   assert.equal(s.q('[data-draft-mail]').hasAttribute('href'), false);
-  assert.match(s.q('[data-draft-status]').textContent, /重新/);
+  assert.match(s.q('[data-draft-status]').textContent, /整理联系草稿.*生成新草稿/);
   s.submit();
   assert.match(s.q('[data-draft-text]').value, /古槐寻根/);
   assert.doesNotMatch(s.q('[data-draft-text]').value, /山雪/);
@@ -320,7 +320,7 @@ await check('long email drafts retain every character for copy and TXT while the
   assert.equal(mail.pathname, config.email);
   assert.equal(mail.searchParams.has('body'), false);
   assert.ok(mail.searchParams.has('subject'));
-  assert.match(s.q('[data-draft-mail-note]').textContent, /草稿较长/);
+  assert.match(s.q('[data-draft-mail-note]').textContent, /复制到邮件正文.*作为附件/);
   s.q('[data-copy-draft]').click();
   await tick();
   assert.equal(s.copied.at(-1), draft);
@@ -356,14 +356,18 @@ await check('clipboard denial and missing clipboard leave contact details and fu
     const button = s.all('[data-copy]').find(node => node.dataset.copy === config.email);
     button.click();
     await tick();
-    assert.match(s.q('[data-community-status]').textContent, /无法复制.*手动复制/);
+    assert.match(s.q('[data-community-status]').textContent, /选中页面上的邮箱.*复制/);
     assert.ok(s.q(`a[href="mailto:${config.email}"]`));
     fillScore(s);
     s.submit();
     const before = s.q('[data-draft-text]').value;
     s.q('[data-copy-draft]').click();
     await tick();
-    assert.match(s.q('[data-draft-status]').textContent, /无法复制.*手动复制/);
+    assert.match(s.q('[data-draft-status]').textContent, /已选中草稿/);
+    const preview = s.q('[data-draft-text]');
+    assert.equal(preview.ownerDocument.activeElement, preview);
+    assert.equal(preview.selectionStart, 0);
+    assert.equal(preview.selectionEnd, before.length);
     assert.equal(s.q('[data-draft-text]').value, before);
     assert.equal(s.q('[data-draft-result]').hidden, false);
     assert.equal(s.q('[data-draft-text]').readOnly, true);
