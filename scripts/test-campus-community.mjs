@@ -189,12 +189,48 @@ test('event drafts prefill and remain local; edits invalidate the old draft',()=
     assert.equal(form.querySelector('[data-draft-result]').hidden,false);
     assert.match(form.querySelector('[data-draft-text]').value,/演出线索/);
     assert.ok(form.querySelector('[data-draft-mail]').href.startsWith('mailto:'));
-    assert.match(form.querySelector('[data-draft-status]').textContent,/尚未发送/);
+    assert.match(form.querySelector('[data-draft-status]').textContent,/草稿已准备好/);
+    assert.equal(d.activeElement, form.querySelector('[data-draft-heading]'));
     form.elements.namedItem('作品名称').dispatchEvent(new w.Event('input',{bubbles:true}));
     assert.equal(form.querySelector('[data-draft-result]').hidden,true);
     assert.equal(form.querySelector('[data-draft-mail]').hasAttribute('href'),false);
     assert.equal(outbound.length,0);
   }finally{dom.window.close();}
+});
+test('first-hand experience needs no source link; event links and private details stay separate',async()=>{
+  const dom=page('/scores/community/share/');
+  try {
+    const {window:w}=dom;
+    const d=w.document;
+    w.history.replaceState({},'', '?type=rehearsal#share-draft');
+    w.eval(source);
+    const form=d.querySelector('[data-community-draft]');
+    const fields=form.elements;
+    const title=fields.namedItem('作品名称'), link=fields.namedItem('公开来源链接');
+    const body=fields.namedItem('内容简介'), attribution=fields.namedItem('来源与分享范围');
+    title.value='声部分开练'; body.value='每个声部先跟节拍器对齐。'; attribution.value='本团团员经验';
+    fields.namedItem('回复方式').value='test-recipient@example.invalid';
+    fields.namedItem('来源确认').checked=true;
+    assert.equal(link.required,false);
+    form.requestSubmit();
+    const preview=form.querySelector('[data-draft-text]');
+    assert.match(preview.value,/跟节拍器对齐/);
+    assert.doesNotMatch(preview.value,/example.invalid/);
+    assert.match(form.querySelector('[data-draft-private-text]').value,/example.invalid/);
+    form.querySelector('[data-copy-draft]').click();
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(d.activeElement,preview);
+    assert.equal(preview.selectionEnd,preview.value.length);
+    const kind=fields.namedItem('分享类型');
+    kind.value='演出线索'; kind.dispatchEvent(new w.Event('change',{bubbles:true}));
+    assert.ok(link.required);
+    assert.ok(form.querySelector('[data-draft-result]').hidden);
+    link.value='学校发布会'; form.requestSubmit();
+    assert.match(link.validationMessage,/https/);
+    link.value='https://example.edu/concert'; link.dispatchEvent(new w.Event('input',{bubbles:true}));
+    form.requestSubmit();
+    assert.match(preview.value,/example.edu/);
+  } finally { dom.window.close(); }
 });
 test('native nav closes with Escape and restores focus without remote calls',()=>{
   const dom=page('/scores/');try{

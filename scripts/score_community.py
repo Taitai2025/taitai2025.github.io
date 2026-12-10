@@ -73,7 +73,7 @@ def field(label, name, *, required=False, rows=0, maximum=200, placeholder='', k
 def draft_output(*, public=False):
     draft_label = '可复制到公开讨论的草稿' if public else '可复制的资料草稿'
     copy_label = '复制公开草稿' if public else '复制草稿'
-    download_label = '下载公开草稿 TXT' if public else '下载 TXT 草稿'
+    download_label = '下载公开草稿' if public else '下载草稿'
     private_output = (
         '<details data-draft-private hidden><summary>查看给维护者的邮件正文</summary>'
         '<label class="community-field"><span>邮件正文（含回复方式）</span>'
@@ -81,7 +81,7 @@ def draft_output(*, public=False):
         '<button type="button" class="button" data-copy-private-draft>复制邮件正文</button></details>'
         if public else ''
     )
-    return f'''<div class="community-draft" data-draft-result hidden><h3>核对草稿后，再选择发送方式</h3><label class="community-field"><span>{draft_label}</span><textarea rows="13" readonly data-draft-text></textarea></label><div class="actions"><button type="button" class="button" data-copy-draft>{copy_label}</button><button type="button" class="button" data-download-draft>{download_label}</button><a class="button primary" data-draft-mail>在邮件应用中打开</a></div><p class="community-small" data-draft-mail-note></p>{private_output}</div><p class="community-status" data-draft-status role="status" aria-live="polite"></p>'''
+    return f'''<div class="community-draft" data-draft-result hidden><h3 tabindex="-1" data-draft-heading>核对你的草稿</h3><label class="community-field"><span>{draft_label}</span><textarea rows="13" readonly data-draft-text></textarea></label><div class="actions"><button type="button" class="button" data-copy-draft>{copy_label}</button><button type="button" class="button" data-download-draft>{download_label}</button><a class="button primary" data-draft-mail>在邮件应用中打开</a></div><p class="community-small" data-draft-mail-note></p>{private_output}</div><p class="community-status" data-draft-status role="status" aria-live="polite"></p>'''
 
 
 def intake_body():
