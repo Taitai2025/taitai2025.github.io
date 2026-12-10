@@ -281,6 +281,51 @@ def e(value):return escape(str(value),quote=True)
 def source_html(rows):return '<ul class="contribution-sources">'+''.join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(x["label"])}</a></li>' for x in rows)+'</ul>'
 def media_url(slug,item):return '/'+DIRECTORY+'/'+slug+'/'+item['url'] if item['url'].startswith('media/') else item['url']
 
+def media_note_id(slug, item):
+    fingerprint = sha256((item['credit'] + '\0' + item['rights']).encode('utf-8')).hexdigest()[:12]
+    return slug + '-media-notes-' + fingerprint
+
+
+def media_note_href(slug, item):
+    return '/scores/orchestras/' + slug + '/#' + media_note_id(slug, item)
+
+
+def media_source_label(slug, item):
+    source = urlsplit(item['sourceUrl'])
+    local = source.hostname == 'taitai2025.github.io' and source.path == '/scores/orchestras/' + slug + '/'
+    return ('资料说明' if source.fragment == 'sources' else '活动记录') if local else '原始出处'
+
+
+def media_notes_html(record):
+    """Keep provenance and usage terms once per credited set, linked from every image."""
+    slug = record['profile']['orchestraSlug']
+    groups = {}
+    for item in record['media']:
+        groups.setdefault(media_note_id(slug, item), []).append(item)
+    notes = []
+    for identifier, items in groups.items():
+        first = items[0]
+        captions = []
+        for item in items:
+            url = media_url(slug, item)
+            source_label = media_source_label(slug, item)
+            source = ''
+            if source_label != '资料说明' and item['sourceUrl'] != url:
+                source = f' · <a href="{e(item["sourceUrl"])}">{source_label}</a>'
+            captions.append(f'<li><a href="{e(url)}">{e(item["caption"])}</a>{source}</li>')
+        notes.append(f'<article id="{e(identifier)}" class="orchestra-media-note">'
+                     f'<h4>{e(first["credit"])}</h4><p>{e(first["rights"])}</p>'
+                     f'<ul>{"".join(captions)}</ul></article>')
+    return '<div class="orchestra-media-notes"><h3>图片与节目资料说明</h3>' + ''.join(notes) + '</div>' if notes else ''
+
+
+def contribution_actions(slug):
+    editor = '/scores/orchestras/workbench/?orchestra=' + e(slug)
+    return (f'<p><a href="{editor}&amp;mode=profile">整理本团介绍更新</a> · '
+            f'<a href="{editor}">整理本团演出资料</a> · '
+            '<a href="/scores/orchestras/submit/">发送照片或更正资料</a></p>')
+
+
 def event_time_html(event):
     label = event['date'] or event['dateLabel']
     if event['time']:
@@ -310,7 +355,7 @@ def event_html(record,event):
                 dimensions = f' width="{width}" height="{height}"'
             image = (f'<a href="{e(url)}"><img src="{e(url)}" alt="{e(item["caption"])}"'
                      f'{dimensions} loading="lazy" decoding="async"></a>')
-        pictures+=f'<figure>{image}<figcaption><a href="{e(url)}">{e(item["caption"])}</a> · {e(item["credit"])} · <a href="{e(item["sourceUrl"])}">原始出处</a><p>{e(item["rights"])}</p></figcaption></figure>'
+        pictures+=f'<figure>{image}<figcaption><a href="{e(url)}">{e(item["caption"])}</a> · {e(item["credit"])} · <a href="{e(media_note_href(slug,item))}">图片与节目资料说明</a></figcaption></figure>'
     source_note=f'<p class="meta">{e(event["sourceNote"])}</p>' if event.get('sourceNote') else ''
     sources=source_html(event['sourceLinks']) if event['sourceLinks'] else ''
     return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {event_time_html(event)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_note}{sources}</article>'
@@ -331,8 +376,8 @@ def detail_section(record, *, include_summary=True, standalone=False, gallery=''
     official='<h3>本团公开入口</h3>'+source_html(p['officialLinks']) if p['officialLinks'] else ''
     title='公开资料与演出记录' if p.get('publicationBasis')=='public-source' else '乐团供稿与演出记录'
     summary=f'<p>{e(p["summary"])}</p>' if include_summary else ''
-    editor=f'/scores/orchestras/workbench/?orchestra={e(p["orchestraSlug"])}'
-    edit=f'<p><a href="{editor}&amp;mode=profile">补充本团介绍</a> · <a href="{editor}">补充本团演出</a></p>'
+    edit=contribution_actions(p['orchestraSlug'])
+    media_notes=media_notes_html(record)
     campus=f'<p><a href="{campus_events.ROUTE}?orchestra={e(p["orchestraSlug"])}#announced-campus-events">查看本团近期公告及订阅日历</a></p>' if any(event['date'] for event in record['events']) else ''
     if standalone:
         voices = ''.join(f'<li><strong>{e(name)}</strong></li>' for name in p['sections'])
@@ -379,9 +424,9 @@ def detail_section(record, *, include_summary=True, standalone=False, gallery=''
             f'<section class="shell orchestra-section" id="videos"><h2>演出回看与排练影像</h2>'
             f'{source_html(p["videoLinks"])}</section>' if p.get('videoLinks') else ''
         )
-        sources = f'<section class="shell orchestra-section orchestra-contribution" id="sources"><h2>参与与来源</h2>{source_html(p["sourceLinks"])}{official}{edit}</section>'
+        sources = f'<section class="shell orchestra-section orchestra-contribution" id="sources"><h2>参与与来源</h2><p>{e(p["credit"])}</p>{media_notes}<h3>文字与演出出处</h3>{source_html(p["sourceLinks"])}{official}{edit}</section>'
         return story + performances + honors + gallery + videos + sources
-    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{official}{edit}'+('<h2>本团演出与节目</h2>'+campus+events if events else '')+'</section>'
+    return f'<section class="shell orchestra-contribution" id="member-contribution"><h2>{title}</h2><p class="meta">{e(p["credit"])} · 更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p>{summary}{intro}{sections}{source_html(p["sourceLinks"])}{media_notes}{official}{edit}'+('<h2>本团演出与节目</h2>'+campus+events if events else '')+'</section>'
 
 def build(api,records=None,known_slugs=()):
     records=publication_records() if records is None else records
@@ -397,7 +442,7 @@ def build(api,records=None,known_slugs=()):
     for slug in known_slugs:
         if slug not in ready and slug in records:
             name=records[slug]['profile']['name']
-            intro+=f'<p><a href="/scores/orchestras/{e(slug)}/">{e(name)}活动档案</a> · <a href="{orchestra_event_workbench.ROUTE}?orchestra={e(slug)}">提交本团演出</a></p>'
+            intro+=f'<p><a href="/scores/orchestras/{e(slug)}/">{e(name)}活动档案</a> · <a href="{orchestra_event_workbench.ROUTE}?orchestra={e(slug)}">整理本团演出资料</a></p>'
     for slug, record in ready.items():
         profile=record['profile']
         basis='公开资料整理' if profile.get('publicationBasis')=='public-source' else '乐团供稿'

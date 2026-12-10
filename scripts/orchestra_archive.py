@@ -167,7 +167,7 @@ def history_html(data):
             copy = f'<p>{esc(record["note"])}</p>' if record.get('note') else ''
             records.append(f'''<li><span class="archive-year">{record['year']}</span><div><h4>{esc(record['title'])}</h4>{copy}<div class="archive-history-events">{''.join(titles)}</div>{source_links(data, record['sourceIds'])}</div></li>''')
         groups.append(f'<section class="archive-history-period" aria-labelledby="history-{start}"><p class="eyebrow">{start}—{end}</p><h3 id="history-{start}">{label}</h3><ol>{"".join(records)}</ol></section>')
-    return f'''<section class="shell orchestra-section archive-history" id="history" aria-labelledby="archive-history-title"><div class="orchestra-section-heading"><div><p class="eyebrow">一些留下来的时刻</p><h2 id="archive-history-title">从 2002 年开始</h2></div><p>把历年专场的名字留下，也把每一场演出连回当年的记录。点击音乐会名称，查看已整理的曲目、照片与报道。</p></div>{stats_html(data)}<div class="archive-history-grid">{''.join(groups)}</div><p class="archive-small">只记录已有材料能够支持的年份与活动；早年只查到名称的专场，保留当时的名称和来源。名称异写与日期差异在对应活动页说明。</p></section>'''
+    return f'''<section class="shell orchestra-section archive-history" id="history" aria-labelledby="archive-history-title"><div class="orchestra-section-heading"><div><p class="eyebrow">一些留下来的时刻</p><h2 id="archive-history-title">历年专场与活动</h2></div><p>把历年专场的名字留下，也把每一场演出连回当年的记录。点击音乐会名称，查看已整理的曲目、照片与报道。</p></div>{stats_html(data)}<div class="archive-history-grid">{''.join(groups)}</div><p class="archive-small">只记录已有材料能够支持的年份与活动；早年只查到名称的专场，保留当时的名称和来源。名称异写与日期差异在对应活动页说明。</p></section>'''
 
 
 def filter_form(data, *, kind='events'):

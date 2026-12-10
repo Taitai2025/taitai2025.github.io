@@ -85,7 +85,7 @@ def draft_output(*, public=False):
 
 
 def intake_body():
-    intro_mail = mailto('国乐谱汇 · 高校乐团收录', '乐团名称：\n所属高校：\n国家或地区 / 城市：\n介绍与官方链接：\n图片图注与可公开范围：\n回复方式：\n\n请手动添加照片原图或网盘分享链接。')
+    intro_mail = mailto('国乐同台 · 高校乐团收录', '乐团名称：\n所属高校：\n国家或地区 / 城市：\n介绍与官方链接：\n图片图注与可公开范围：\n回复方式：\n\n请手动添加照片原图或网盘分享链接。')
     c = config()
     form = ''.join([
         field('乐团正式名称', '乐团名称', required=True, maximum=100, placeholder='例如：中国科学技术大学学生民族乐团'),
@@ -100,10 +100,10 @@ def intake_body():
         field('供维护者回复的联系方式', '回复方式', required=True, maximum=200, placeholder='邮箱、微信或QQ；仅供此次投稿沟通'),
     ])
     return f'''<div class="community-page">
-    <section class="community-hero"><div class="shell"><nav class="community-breadcrumb" aria-label="面包屑"><a href="/scores/">国乐谱汇</a><span>/</span><a href="/scores/orchestras/">高校乐团风采</a><span>/</span><span aria-current="page">乐团投稿</span></nav><p class="eyebrow">分享属于你们的校园声音</p><h1>把你们的乐团，<br>介绍给更多人。</h1><p class="community-lede">欢迎已收录乐团的成员补充介绍、照片和演出出处，可发邮件或通过工作台提交。</p><div class="actions"><a class="button primary" href="{e(intro_mail)}">将资料发送到邮箱</a><a class="button" href="/scores/contact/#wechat">加微信 / QQ 发资料</a><a href="#prepare">先整理投稿草稿</a></div><p class="community-small">收件人：<a href="mailto:{e(c['email'])}">{e(c['email'])}</a> · 主题建议：国乐谱汇＋乐团名称</p></div></section>
+    <section class="community-hero"><div class="shell"><nav class="community-breadcrumb" aria-label="面包屑"><a href="/scores/">国乐同台</a><span>/</span><a href="/scores/orchestras/">高校乐团风采</a><span>/</span><span aria-current="page">乐团投稿</span></nav><p class="eyebrow">分享属于你们的校园声音</p><h1>把你们的乐团，<br>介绍给更多人。</h1><p class="community-lede">欢迎已收录乐团的成员补充介绍、照片和演出出处。可以直接发邮件，也可以先用工作台整理资料。</p><div class="actions"><a class="button primary" href="{e(intro_mail)}">将资料发送到邮箱</a><a class="button" href="/scores/contact/#wechat">加微信 / QQ 发资料</a><a href="#prepare">先整理投稿草稿</a></div><p class="community-small">收件人：<a href="mailto:{e(c['email'])}">{e(c['email'])}</a> · 主题建议：国乐同台＋乐团名称</p></div></section>
     <section class="shell"><div class="community-checklist"><article><h2>乐团介绍</h2><p>正式名称、所属高校、所在城市、声部与活动。可以附上成立时间的出处和介绍原文。</p></article><article><h2>真实照片</h2><p>建议精选 3–8 张演出、排练或校园照片，保留原图，逐张说明时间、内容、摄影署名与展示范围。</p></article><article><h2>后续入口</h2><p>官方主页、公开音乐会视频与适合展示的机构联系方式，让读者继续了解乐团。</p></article></div><div class="community-note"><p>文字和图片经核对后收录，必要时会联系你补充。私人回复方式只用于沟通；需要公开的机构联系渠道请另外注明。</p><p>图片不会随此表单上传。发送邮件时请手动添加附件，或附可访问的资料链接。</p></div></section>
     <section class="shell community-compose" id="prepare"><div><p class="eyebrow">整理后发送</p><h2>乐团收录资料草稿</h2><p>也可以<a href="/scores/orchestras/intake-template.txt" download>下载空白模板</a>，在自己的文档中填写。以下内容只在当前页面整理，不会自动提交或保存。</p></div><form class="community-form" data-community-draft="高校乐团收录" data-recipient="{e(c['email'])}"><fieldset disabled><legend class="sr-only">乐团收录资料</legend><div class="community-form-grid">{form}</div><label class="community-check"><input type="checkbox" name="来源确认" value="已说明文字与图片来源和可公开展示范围" required><span>我已说明文字与图片的来源和可公开展示范围，愿意配合后续资料核对。</span></label><button type="submit" class="button primary" data-draft-submit hidden>整理资料草稿</button><noscript><p>填写辅助工具需要 JavaScript。请下载模板，或使用上方邮箱、微信和 QQ 直接发送材料。</p></noscript></fieldset>{draft_output()}</form></section>
-    <section class="shell"><div class="community-note"><h2>收录以后，也欢迎持续更新</h2><p>已收录的乐团可以在工作台补充介绍、演出、节目单和海报链接。照片更正或失效链接也可以通过同一联系方式告知。</p><p>收录是校园文化展示。学校或乐团的联系与确认以其各自公布的渠道为准。</p><div class="actions"><a class="button primary" href="/scores/orchestras/workbench/">打开乐团共建工作台</a><a class="button" href="/scores/orchestras/ustc-nmou/">看看 NMOU 示例</a><a class="button" href="/scores/orchestras/">返回乐团目录</a></div></div></section></div>'''
+    <section class="shell"><div class="community-note"><h2>收录以后，也欢迎持续更新</h2><p>已收录的乐团可以在工作台整理介绍、演出、节目单和海报资料，下载草稿后再随邮件发送。照片更正或失效链接也可以通过同一联系方式告知。</p><p>收录是校园文化展示。学校或乐团的联系与确认以其各自公布的渠道为准。</p><div class="actions"><a class="button primary" href="/scores/orchestras/workbench/">整理本团资料</a><a class="button" href="/scores/orchestras/ustc-nmou/">看看 NMOU 示例</a><a class="button" href="/scores/orchestras/">返回乐团目录</a></div></div></section></div>'''
 
 
 def contact_body():

@@ -298,7 +298,7 @@ def contribution_photo(slug, record, media):
     event = next((event for event in record['events'] if event['id'] in media['eventIds']), None)
     return {'src': orchestra_contributions.media_url(slug, media), 'caption': media['caption'],
             'alt': media['caption'], 'width': media['width'], 'height': media['height'],
-            'fit': 'contain', 'sourceUrl': media['sourceUrl'], 'sourceLabel': media['credit'],
+            'fit': 'contain', 'sourceUrl': orchestra_contributions.media_note_href(slug, media), 'sourceLabel': '图片来源与说明',
             'dateLabel': event['dateLabel'] if event else ''}
 
 
@@ -470,8 +470,8 @@ def source_section_html(item):
     details.append(('档案整理日期', e(item.get('updatedAt', ''))))
     details_html = ''.join(f'<dt>{e(label)}</dt><dd>{value}</dd>' for label, value in details)
     references = ''.join(f'<li>{link(reference["url"], reference["label"], external=True)}<span>{e(reference.get("publicationDate") or "发布日期未确认")}</span></li>' for reference in sources.get('references', []))
-    references_html = f'<div class="orchestra-public-sources"><h3>公开核对入口</h3><ul>{references}</ul></div>' if references else ''
-    return f'''<section class="orchestra-source-section" id="sources" aria-labelledby="sources-title"><div class="shell orchestra-source-grid"><div><p class="eyebrow">把热爱继续下去</p><h2 id="sources-title">{e(sources.get('headline', '传承经典，创新未来。'))}</h2><p>{e(sources['outlook'])}</p><div class="actions">{actions}</div>{references_html}</div><aside class="orchestra-source-note"><h3>关于这份乐团档案</h3><p>{e(sources['note'])}</p><dl>{details_html}</dl><p>发现内容或图注需要更新？{link(CONTACT, '提交更正资料', 'orchestra-inline-link')}。</p></aside></div></section>'''
+    references_html = f'<div class="orchestra-public-sources"><h3>学校报道与公开资料</h3><ul>{references}</ul></div>' if references else ''
+    return f'''<section class="orchestra-source-section" id="sources" aria-labelledby="sources-title"><div class="shell orchestra-source-grid"><div><p class="eyebrow">把热爱继续下去</p><h2 id="sources-title">{e(sources.get('headline', '传承经典，创新未来。'))}</h2><p>{e(sources['outlook'])}</p><div class="actions">{actions}</div>{references_html}</div><aside class="orchestra-source-note"><h3>关于这份乐团档案</h3><p>{e(sources['note'])}</p><dl>{details_html}</dl><h3>一起补充乐团记录</h3>{orchestra_contributions.contribution_actions(item['slug'])}</aside></div></section>'''
 
 
 def detail_body(brand, item):
@@ -506,7 +506,7 @@ def detail_body(brand, item):
     english = f'<p class="orchestra-detail-english" lang="en">{e(item["englishName"])}</p>' if item.get('englishName') else ''
     monogram_class = ' orchestra-monogram-long' if len(item['shortName']) > 4 else ''
     monogram_note = '我们的' + item['nickname'] if item.get('nickname') else item['university']
-    history_title = item.get('historyTitle') or (f'从 {item["founded"][:4]} 年开始' if item.get('founded') else '一些留下来的时刻')
+    history_title = '几个重要时刻' if archive else item.get('historyTitle') or '历年演出与活动'
     official = source.get('officialBilibili')
     official_button = external_button(official['url'], official['label']) if official else '<a class="button" href="#sources">了解资料出处</a>'
     archive_intro = (orchestra_archive.history_html(archive) + orchestra_archive.activities_html(archive) + orchestra_archive.programmes_html(archive) + '\n    ') if archive else ''
@@ -516,8 +516,8 @@ def detail_body(brand, item):
     <div class="orchestra-detail-title"><div><p class="eyebrow">{e(item['country'])} · {e(item['province'])} · {e(item['city'])}</p><h1>{display_name}</h1>{english}</div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(item['shortName'])}"><span>{e(item['shortName'])}</span><p>{e(monogram_note)}</p></div></div>
     <p class="orchestra-detail-lede">{e(item.get('heroLine', '从一次合奏，到一段共同的大学时光。'))}</p><div class="actions"><a class="button orchestra-hero-button" href="#performances">听一场音乐会 <span aria-hidden="true">↓</span></a>{official_button}</div>
     {photo_story_html([(item, photo) for photo in hero_photos(item)], identifier=item['slug'] + '-hero-photographs', label=item['shortName'] + ' 舞台与日常精选', extra_class='orchestra-hero-photo')}</div></section>
-    <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{contribution_nav}{'<a href="#history">历年专场</a><a href="#activities">活动档案</a><a href="#programmes">曲目记录</a><a href="#albums">活动相册</a>' if archive else ''}{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">影像记录</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
-    <section class="shell orchestra-section" id="story" aria-labelledby="story-title"><div class="orchestra-story-grid"><article class="orchestra-story-copy"><p class="eyebrow">认识 {e(item['shortName'])}</p><h2 id="story-title">因为国乐，<br>我们在这里相遇。</h2>{story}<p class="orchestra-story-source">{link('#sources', '查看介绍与照片的资料出处', 'orchestra-inline-link')}</p><ul class="orchestra-voices" style="--voice-count:{len(item['sections'])}" aria-label="乐团声部">{sections}</ul></article><aside class="orchestra-history" aria-labelledby="history-title"><p class="eyebrow">一些留下来的时刻</p><h2 id="history-title">{e(history_title)}</h2><ol>{''.join(timeline)}</ol></aside></div>
+    <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{contribution_nav}{'<a href="#history">历年专场</a><a href="#activities">活动档案</a><a href="#programmes">曲目记录</a><a href="#albums">活动相册</a>' if archive else '<a href="#highlights">历年演出</a>'}{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">精选照片</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
+    <section class="shell orchestra-section" id="story" aria-labelledby="story-title"><div class="orchestra-story-grid"><article class="orchestra-story-copy"><p class="eyebrow">认识 {e(item['shortName'])}</p><h2 id="story-title">因为国乐，<br>我们在这里相遇。</h2>{story}<p class="orchestra-story-source">{link('#sources', '查看介绍与照片的资料出处', 'orchestra-inline-link')}</p><ul class="orchestra-voices" style="--voice-count:{len(item['sections'])}" aria-label="乐团声部">{sections}</ul></article><aside class="orchestra-history" id="highlights" aria-labelledby="history-title"><p class="eyebrow">一些留下来的时刻</p><h2 id="history-title">{e(history_title)}</h2><ol>{''.join(timeline)}</ol></aside></div>
     <div class="orchestra-life-grid">{life}</div></section>
 {orchestra_contributions.detail_section(item.get('_contribution'))}
     {archive_intro}{yearbook_html(item)}{gallery_html(item)}{orchestra_archive.albums_html(archive) if archive else ''}{videos_html(item)}
@@ -555,7 +555,7 @@ def emit_contribution_detail(api, slug, record):
     primary, label = jump_links[1] if record['events'] else jump_links[0]
     gallery = gallery_html({
         **item, 'gallery': photos, 'galleryTitle': '舞台与校园的真实片段',
-        'galleryNote': '图注保留资料所能确认的日期。有关原始出处和展示范围，请查看活动记录及来源。',
+        'galleryNote': '从舞台合奏到谢幕合影，留下校园里的共同记忆。日期、图注和出处可逐张查看。',
     }) if photos else ''
     nav = ''.join(link(href, title) for href, title in jump_links)
     monogram_class = ' orchestra-monogram-long' if len(short_name) > 4 else ''

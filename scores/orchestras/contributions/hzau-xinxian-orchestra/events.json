@@ -11,11 +11,11 @@
       "city": "举办城市未详载",
       "venue": "具体场地未详载",
       "status": "completed",
-      "description": "来稿提供毕业专场合奏照片。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "description": "来稿提供毕业专场合奏照片。",
       "programmeStatus": "not-announced",
       "programme": [],
       "sourceLinks": [],
-      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "sourceNote": "图文据乐团供稿的标题、图注与照片整理，日期精确到月份；具体日程与节目单尚未收录。",
       "mediaIds": [
         "hzau-xinxian-orchestra-2026-lukou-performance"
       ]
@@ -29,11 +29,11 @@
       "city": "举办城市未详载",
       "venue": "具体场地未详载",
       "status": "completed",
-      "description": "来稿提供器乐展演舞台、指挥及活动合影。材料未说明具体奖项。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "description": "来稿提供器乐展演舞台、指挥及活动合影。材料未说明具体奖项。",
       "programmeStatus": "not-announced",
       "programme": [],
       "sourceLinks": [],
-      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "sourceNote": "图文据乐团供稿的标题、图注与照片整理，日期精确到月份；具体日程与节目单尚未收录。",
       "mediaIds": [
         "hzau-xinxian-orchestra-2026-hubei-exhibition-group",
         "hzau-xinxian-orchestra-2026-hubei-exhibition-stage",
@@ -49,11 +49,11 @@
       "city": "举办城市未详载",
       "venue": "具体场地未详载",
       "status": "completed",
-      "description": "来稿以该标题记录迎新演出，并提供合奏现场及相邻合影。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "description": "来稿以该标题记录迎新演出，并提供合奏现场及相邻合影。",
       "programmeStatus": "not-announced",
       "programme": [],
       "sourceLinks": [],
-      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "sourceNote": "图文据乐团供稿的标题、图注与照片整理，日期精确到月份；具体日程与节目单尚未收录。",
       "mediaIds": [
         "hzau-xinxian-orchestra-2026-yiqi-performance",
         "hzau-xinxian-orchestra-2026-yiqi-group"
@@ -68,11 +68,11 @@
       "city": "举办城市未详载",
       "venue": "具体场地未详载",
       "status": "completed",
-      "description": "毕业专场的谢幕合影见来稿。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "description": "毕业专场的谢幕合影见来稿。",
       "programmeStatus": "not-announced",
       "programme": [],
       "sourceLinks": [],
-      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "sourceNote": "图文据乐团供稿的标题、图注与照片整理，日期精确到月份；具体日程与节目单尚未收录。",
       "mediaIds": [
         "hzau-xinxian-orchestra-2025-shaoguang-curtain-call"
       ]
@@ -86,11 +86,11 @@
       "city": "举办城市未详载",
       "venue": "具体场地未详载",
       "status": "completed",
-      "description": "来稿提供专场舞台合影。 来稿仅注明月份，具体日期和节目单尚未收录。",
+      "description": "来稿提供专场舞台合影。",
       "programmeStatus": "not-announced",
       "programme": [],
       "sourceLinks": [],
-      "sourceNote": "据本次乐团收录来稿的标题、图注及照片整理；月份按来稿保留。",
+      "sourceNote": "图文据乐团供稿的标题、图注与照片整理，日期精确到月份；具体日程与节目单尚未收录。",
       "mediaIds": [
         "hzau-xinxian-orchestra-2025-daxue-stage-group"
       ]
@@ -105,7 +105,7 @@
       "city": "武汉",
       "venue": "华中农业大学大学生活动中心剧场",
       "status": "completed",
-      "description": "学校团委报道的毕业季专场，分为四个篇章，包含民乐合奏与声部节目。以下为报道逐项提及的曲目，未标为原始完整节目单。",
+      "description": "学校团委报道的毕业季专场，分为四个篇章，包含民乐合奏与声部节目。下列曲目选自学校报道。",
       "programmeStatus": "selection",
       "programme": [
         {
@@ -243,7 +243,7 @@
           "publishedOn": "2024-04-07"
         }
       ],
-      "sourceNote": "曲目依据学校演出报道，未取得原始节目单；《红楼梦》按报道原名收录，不补写组曲或乐章。《花好月圆》为返场。",
+      "sourceNote": "曲目选自学校演出报道，原始节目单未收录；《红楼梦》沿用报道原名，组曲或乐章未详。《花好月圆》为返场。",
       "mediaIds": []
     },
     {
