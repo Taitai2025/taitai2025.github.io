@@ -1,5 +1,76 @@
 [
   {
+    "title": "愁空山",
+    "slug": "chou-kong-shan",
+    "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+    "note": "据郭文景《愁空山》竹笛与民族管弦乐队91页视频截页总谱整理。保留三个乐章、连续第1—486小节及26个原谱分谱单位；各有固定调／首调、带／不带主旋律导引四版，均提供分乐章和全曲本。兼奏与分奏按原谱，遮挡处的编订采用及特殊图形读法随谱说明。",
+    "combined": [
+      {
+        "bytes": 46997166,
+        "sha256": "b839bdf7a3fe3af726631e07f3793e2e3fe100c4e1289d7cb2b9b2ed4ed181e3",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chou-kong-shan-20261210-v1/chou-kong-shan-combined.pdf",
+        "label": "全部416份简谱分谱合订本",
+        "pages": 3518
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 137253220,
+        "sha256": "871c484df1ebb6304d3bf2de9840981c03212c22a2b16dab27c28e4234860678",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chou-kong-shan-20261210-v1/chou-kong-shan-parts-01.zip",
+        "label": "全部416份独立简谱 ZIP",
+        "count": 416
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 16590249,
+        "sha256": "94e113d209304b8d49d8105c1e90a9731cfc2290a5661de308b7db54ea29b656",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chou-kong-shan-20261210-v1/chou-kong-shan-staff-full-score.pdf",
+        "label": "全曲矢量五线谱总谱 · 87页音乐正文及校勘说明",
+        "pages": 92
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 202870852,
+        "sha256": "df1bab42eda9b9dbcbe8f4a39152800f748cbbc2439489c0d54015296d5f4849",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-chou-kong-shan-20261210-v1/chou-kong-shan-complete-protected.zip",
+        "label": "完整交付 ZIP · 含四份MusicXML、87页SVG及校勘说明"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "郭文景",
+    "ensemble": "竹笛与民族管弦乐队",
+    "tags": [
+      "愁空山",
+      "郭文景",
+      "竹笛协奏",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "三乐章",
+      "全曲分谱",
+      "矢量五线谱",
+      "MusicXML"
+    ],
+    "summary": "26个分谱单位，每单位四种读谱版本各含三个乐章及全曲，共416份独立简谱、累计3504页；合订本3518页。另附92页矢量五线总谱（87页音乐正文）、四份可编辑MusicXML、87页SVG及版本与校勘说明。",
+    "quality": "内容与实际谱面已分别复核；原谱难辨处的采用读法和检查范围见随谱说明。",
+    "contentReview": "依据 GB/T 46845—2025 与 GB/T 46846—2025，对本版适用的音高、时值、变化音、连线、反复、声部对位及谱面规则逐项核对；原谱歧义、自由节奏与特殊图形的采用读法及检查范围，见随附规范核对表和校勘说明。 内容、简谱版面、五线谱版面、装订和规范核对分别记录并绑定最终文件；原谱校勘与机器核验各自保留覆盖范围。简谱参照《太阳颂》采用紧凑谱组和统一行末，密集装饰音、自由节奏及复调处保留必要间距。第一、二乐章首调为编订阅读参照，第三乐章依原调号；主旋律导引注明来源。截图中难辨的音符、变音和器名按校勘记录保留限定，特殊现代图形以矢量谱面及说明为准。未登记实速合奏或全部翻页时机的排练确认。",
+    "rights": "密码查阅；原作品及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱及矢量排印文件；本记录不扩张原作授权范围。",
+    "creditSource": "郭文景作曲；依据维护者指定的91页《愁空山》竹笛与民族管弦乐队久梦曲谱同步总谱，原PDF第5—91页为87页音乐正文，署名、小节号及声部分工依源保留。",
+    "movements": [
+      "第一乐章（第1—127小节）",
+      "第二乐章（第128—257小节）",
+      "第三乐章（第258—486小节）"
+    ],
+    "partCount": 416,
+    "priority": 0
+  },
+  {
     "title": "丝竹交响",
     "slug": "sizhu-jiaoxiang",
     "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
