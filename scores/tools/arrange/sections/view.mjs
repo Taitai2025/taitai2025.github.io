@@ -76,7 +76,12 @@ export function renderPlayers(players,invalidated,repaint,scoreReady) {
     fields.append(label('席位备注',textInput(player.name,'席位 '+(i+1),v=>set('name',v))));
     for (const [key,title] of [['primary','主奏'],['secondary','兼奏']]) {
       const names=key==='primary'?instrumentLabels:{'':'无',...instrumentLabels};
-      const choice=select(names,player[key],v=>{player[key]=v;player[key+'Low']='';player[key+'High']='';repaint();});
+      const choice=select(names,player[key],v=>{
+        player[key]=v;player[key+'Low']='';player[key+'High']='';repaint();
+        el('player-settings').querySelectorAll('.player-fields')[i]
+          ?.querySelector(`[data-player-instrument="${key}"]`)?.focus();
+      });
+      choice.dataset.playerInstrument=key;
       fields.append(label(title+'乐器',choice));
       const profile=profiles[player[key]];
       if (!profile||profile.unpitched) continue;
@@ -96,7 +101,12 @@ export function renderPlayers(players,invalidated,repaint,scoreReady) {
     pageBreaks.append(make('summary','本席位的实际分页'),label('新页起始小节顺序',cuts),
       make('p','填写后覆盖本席位的默认分页。','meta'));
     const remove=make('button','移除','button');remove.type='button';remove.setAttribute('aria-label','移除演奏员 '+(i+1));
-    remove.addEventListener('click',()=>{players.splice(i,1);repaint();});
+    remove.addEventListener('click',()=>{
+      players.splice(i,1);repaint();
+      const remaining=el('player-settings').querySelectorAll('.player-fields');
+      const next=remaining[Math.min(i,remaining.length-1)];
+      (next?.querySelector('input')||el('add-player')).focus();
+    });
     buttons.append(remove);row.append(make('legend','演奏员 '+(i+1)),fields,pageBreaks,buttons);
     return row;
   });

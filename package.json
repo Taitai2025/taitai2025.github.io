@@ -6,7 +6,7 @@
     "build:scores": "python3 scores/tools/build_rosters.py && python3 scripts/build-score-site.py",
     "build": "npm run build:profile && npm run build:scores",
     "check:scores": "python3 scripts/verify-score-site.py && python3 scripts/test-catalogue.py && python3 scripts/test-jiumeng-gate.py && node --test scripts/test-score-turn-scope.mjs scripts/test-arrange-project.mjs scripts/test-arrange-comparison.mjs scripts/tests/test-jiumeng-vault-crypto.mjs scripts/tests/test-jiumeng-vault-download.mjs scripts/tests/test-jiumeng-vault-download-worker.mjs",
-    "check:scores:ui": "node --test scripts/test-experience.mjs scripts/test-licensed-planner.mjs scripts/test-score-file-search.mjs scripts/test-part-pdf.mjs",
+    "check:scores:ui": "node --test scripts/test-experience.mjs scripts/test-licensed-planner.mjs scripts/test-score-file-search.mjs scripts/test-part-pdf.mjs scripts/test-arrange-focus.mjs scripts/test-arrange-section-focus.mjs",
     "check:scores:orchestras": "python3 scripts/build-orchestra-showcase.py --check && python3 scripts/test-score-orchestra-archive.py && node --max-old-space-size=256 --max-semi-space-size=8 scripts/test-orchestra-showcase.mjs && node --max-old-space-size=256 --max-semi-space-size=8 --test scripts/test-score-orchestra-archive.mjs",
     "check:scores:community": "node --test scripts/test-score-community.mjs scripts/test-campus-community.mjs scripts/test-campus-repertoire.mjs scripts/test-performance-calendar.mjs scripts/test-orchestra-event-workbench.mjs",
     "check:scores:live": "python3 scripts/check-score-discovery.py --live"
