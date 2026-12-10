@@ -1,0 +1,249 @@
+{
+  "slug": "zenghouyi-chuanqi",
+  "tag": "minyue-jianpu-gb2025-zenghouyi-chuanqi-20261210-v1",
+  "title": "曾侯乙传奇 · 二胡与钢琴 · 简谱与矢量总谱复核版",
+  "body": "李博禅《曾侯乙传奇》，为二胡与钢琴而作。依据指定26页总谱，连续单曲，源小节编号1—160。两件乐器各四版简谱，共8份、176音乐页；另附带／不带二胡参照的2份钢琴五线分谱，各28页。完整分谱合册230页；矢量五线总谱28页（26音乐页与2页编订说明），全曲、二胡、钢琴MusicXML，以及52页SVG。\n\n固定调1=C；首调1=D为编订读谱参照，不表示全曲属于D大调。原谱拍号疑点、补附点、小节分界、自由图形及不对称拍组型的处理随谱明示。独立内容、排版和最终组合检查均已关闭必改项，实际国标核对及审查范围见随包记录。网站PDF及完整ZIP沿用密码查阅方式。原作品及原谱权利归相应权利人。",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "candidate_freeze_sha256": "e61ef11618fd209647782f1016b3824ba5cb32d2082e3a8559b8f30da5a3b0ef",
+  "content_review_sha256": "be2a467592ba3a3603be279f1fc704d553630925c2f135c8221c0497acae873b",
+  "layout_review_sha256": "e516625d6b590a5fecb1ccadafb829fe424af32ed0256e9b74d251eb645f6205",
+  "part_count": 10,
+  "parts": [
+    {
+      "filename": "P01_二胡_固定调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 288524,
+      "sha256": "7777a30f10f4a2acdef53f1bed1d5f56121f6c17a5845e92ba203abef3539128"
+    },
+    {
+      "filename": "P01_二胡_固定调_带主旋律.pdf",
+      "pages": 12,
+      "bytes": 399965,
+      "sha256": "c88e24029cff9e0f0547dceb5d4049afeba3d39d90e494426bd37b894db2bdfd"
+    },
+    {
+      "filename": "P01_二胡_首调_不带主旋律.pdf",
+      "pages": 7,
+      "bytes": 282192,
+      "sha256": "322708ab6c1084838d505535fb1ce988de299df3f35bbb0b6bdb86c22e456b9c"
+    },
+    {
+      "filename": "P01_二胡_首调_带主旋律.pdf",
+      "pages": 12,
+      "bytes": 385885,
+      "sha256": "4c6f64d3d6a90038e984cc6152f305fbe3bdf338d1a90ee664304205bf43b1e3"
+    },
+    {
+      "filename": "P02_钢琴_五线谱_不带主旋律.pdf",
+      "pages": 28,
+      "bytes": 2114433,
+      "sha256": "34ec4a0bd9baba028fde98df4c87276570a262f75f056ce3af7e8a87283f28f7"
+    },
+    {
+      "filename": "P02_钢琴_五线谱_带主旋律.pdf",
+      "pages": 28,
+      "bytes": 2573014,
+      "sha256": "7ee44a4bdd6e0aece3bb436bd1cc5147389e2c3b5477309e9e65a2918b1ed93f"
+    },
+    {
+      "filename": "P02_钢琴_固定调_不带主旋律.pdf",
+      "pages": 28,
+      "bytes": 607258,
+      "sha256": "81ac6014905e72e46c9ba635164e5b40c3a36fb8530f9bf0408ae0dd2cecbcfc"
+    },
+    {
+      "filename": "P02_钢琴_固定调_带主旋律.pdf",
+      "pages": 39,
+      "bytes": 741931,
+      "sha256": "2083fb637ccbe7c210e23bea35fa9fa4f534ed79423a9900bd557bc827374d56"
+    },
+    {
+      "filename": "P02_钢琴_首调_不带主旋律.pdf",
+      "pages": 31,
+      "bytes": 628220,
+      "sha256": "7718e05908e105d25ea6c9625ae29c6fa6eb25c9c05579255749bb98ac55f7da"
+    },
+    {
+      "filename": "P02_钢琴_首调_带主旋律.pdf",
+      "pages": 40,
+      "bytes": 754173,
+      "sha256": "86dba6f472dde2095366ae21a9bfd425b5a0e902a8b3a0ed6e03cba8e368e84f"
+    }
+  ],
+  "complete_member_count": 83,
+  "assets": [
+    {
+      "name": "zenghouyi-chuanqi-combined.pdf",
+      "bytes": 7760982,
+      "sha256": "56e5ac49873389de56bbbd3fd8653ee977c189c1da414827810e98f7efa206f0",
+      "chunks": [
+        {
+          "path": "combined-001.b64",
+          "bytes": 2000001,
+          "sha256": "272cb3ce5e54176864e7b70367e2bc9af9af747cb20237053a7b2f454c9ce653"
+        },
+        {
+          "path": "combined-002.b64",
+          "bytes": 2000001,
+          "sha256": "4d99c5ef31f36a49893bb3a2ce94579020c388925658d48a0286ea43815235eb"
+        },
+        {
+          "path": "combined-003.b64",
+          "bytes": 2000001,
+          "sha256": "782280c4a94288bdf7a2a5617aafbf11f8538252125e24a0b7e576fb9b380b63"
+        },
+        {
+          "path": "combined-004.b64",
+          "bytes": 2000001,
+          "sha256": "2a27e2f8d78159e6fa8205c75a6e3202ec334fdf5d016770c2859ba5f8d52dfb"
+        },
+        {
+          "path": "combined-005.b64",
+          "bytes": 2000001,
+          "sha256": "e5479620e09a355562cdaa1b17e8da6ba0b3e04276a5548a018cc00c3d6e5d97"
+        },
+        {
+          "path": "combined-006.b64",
+          "bytes": 347977,
+          "sha256": "f38a485b221f84ff96c10949ff14acc5d92285202e2d9aef3ddeedb810a2b759"
+        }
+      ],
+      "pages": 230
+    },
+    {
+      "name": "zenghouyi-chuanqi-parts-01.zip",
+      "bytes": 8777123,
+      "sha256": "85993d594e72e17015a1e76d854932ca6b37c70e9b7646e2c7dac8dfc674036b",
+      "chunks": [
+        {
+          "path": "parts-001.b64",
+          "bytes": 2000001,
+          "sha256": "dcfa2f2719ad0bb1dea5b02751ced256cf0c4726116585d9a30964bd4d072dda"
+        },
+        {
+          "path": "parts-002.b64",
+          "bytes": 2000001,
+          "sha256": "84df7023ef8ebb8cff6dc530f939e4110c6ebf5ac1f503573d43be872ba2c199"
+        },
+        {
+          "path": "parts-003.b64",
+          "bytes": 2000001,
+          "sha256": "4d22e30d57c90f7f712c22d2ac4e634825a72c98615a421b1ace7e66ef6cb373"
+        },
+        {
+          "path": "parts-004.b64",
+          "bytes": 2000001,
+          "sha256": "54eaeb744ec618f63c6a98bc913a388f9ffe629e6a6aedb0c79c6c296ba76f12"
+        },
+        {
+          "path": "parts-005.b64",
+          "bytes": 2000001,
+          "sha256": "eca8ff61bf4182c06fa11e3778fab207e9f067c6b499a05a6d43bc6e11d43987"
+        },
+        {
+          "path": "parts-006.b64",
+          "bytes": 1702833,
+          "sha256": "98b035529b6dd160685a2326fd065009f20db3f805e2b942509c99208bedeac7"
+        }
+      ]
+    },
+    {
+      "name": "zenghouyi-chuanqi-staff-full-score.pdf",
+      "bytes": 2572886,
+      "sha256": "357b83724a704ec8a32bc0487fbdcca79f5f4d30929ba02cf573d7ce2aac940e",
+      "chunks": [
+        {
+          "path": "staff-001.b64",
+          "bytes": 2000001,
+          "sha256": "68435ba2723222235324e604eeb09d44697e8743f9313d29cec07436900bb0df"
+        },
+        {
+          "path": "staff-002.b64",
+          "bytes": 1430517,
+          "sha256": "23338121d734bef723a692d15d0ca30c722de2c431598c3d75f954491dead313"
+        }
+      ],
+      "pages": 28
+    },
+    {
+      "name": "zenghouyi-chuanqi-complete-protected.zip",
+      "bytes": 19524249,
+      "sha256": "fc0b5969346b013b65a0a5a6643f837466efe26de554a3b2de040b76174b46ee",
+      "chunks": [
+        {
+          "path": "complete-001.b64",
+          "bytes": 2000001,
+          "sha256": "b48a355d98e31738d2a7b8c405e8ef3be5c4314df4280858a6fe699eac45b27d"
+        },
+        {
+          "path": "complete-002.b64",
+          "bytes": 2000001,
+          "sha256": "29a2cf03b805208b929ca4346427a6ffd6a09d9efccf94902e990f553931f089"
+        },
+        {
+          "path": "complete-003.b64",
+          "bytes": 2000001,
+          "sha256": "629753a78e649a3bef5f51f8f0cc6193b23ed479e0414fd1abb4a5da4b37c04d"
+        },
+        {
+          "path": "complete-004.b64",
+          "bytes": 2000001,
+          "sha256": "ed9dd6d49f7f362bf332262bbba5e8e226b0317e046382928fd35db700caaf66"
+        },
+        {
+          "path": "complete-005.b64",
+          "bytes": 2000001,
+          "sha256": "ec1968d8a35a972fd83b47de1ab2eeca5caa575ef682453a4fa14ab00f2c373d"
+        },
+        {
+          "path": "complete-006.b64",
+          "bytes": 2000001,
+          "sha256": "f4e8b121b69efba729f2dfd38fbe51aa775aca498cc1c663a1c28b35093e0364"
+        },
+        {
+          "path": "complete-007.b64",
+          "bytes": 2000001,
+          "sha256": "7f01ddae08a6b814eaa0cbc1fb0ca97a49e82a4f502f63b8bd265f798448d679"
+        },
+        {
+          "path": "complete-008.b64",
+          "bytes": 2000001,
+          "sha256": "b7396ba9af215892e42772ac26a5a4af15414362922f6b8e0f096503f506138e"
+        },
+        {
+          "path": "complete-009.b64",
+          "bytes": 2000001,
+          "sha256": "e9c6ae45fe87b351cc5aa42ce8b0af8721c95de391165813aad4e59f2965fcc5"
+        },
+        {
+          "path": "complete-010.b64",
+          "bytes": 2000001,
+          "sha256": "272075704e7ad1a607c487465beace90e44ea519c5399ebf94b4bf30fd62bfba"
+        },
+        {
+          "path": "complete-011.b64",
+          "bytes": 2000001,
+          "sha256": "fdd706fddc13ef39df062d2696a7e6c1d9fcfba52a34242309012641d2324eff"
+        },
+        {
+          "path": "complete-012.b64",
+          "bytes": 2000001,
+          "sha256": "9e62603e4e2468dd6832fc07ccb381fd1cb0f538daf93e5fe8068862eab7e5d4"
+        },
+        {
+          "path": "complete-013.b64",
+          "bytes": 2000001,
+          "sha256": "ce5329386ad25dc87ac18298e2d78491138628588b8c8147223018b639c1ec12"
+        },
+        {
+          "path": "complete-014.b64",
+          "bytes": 32333,
+          "sha256": "1456638eacec987803602e2f8192d70ae442f13cbfb6c4ed99b6735cba0bf402"
+        }
+      ]
+    }
+  ]
+}
