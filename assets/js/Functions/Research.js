@@ -240,7 +240,7 @@
         (p.guide ? protectedPdf(p.guide.replace(/\.pdf$/i, ''), zh, zh ? p.guideZh : p.guideEn, zh ? p.guideZh : p.guideEn) : '') +
         (p.archive ? protectedPdf(p.id, zh, zh ? '密码下载附件' : 'Unlock source archive', zh ? p.zh : p.en, 'zip') : '');
       const related = (p.related || []).filter(id => byId.has(id)).map(id =>
-        `<a href="#working-${esc(id)}">${esc(zh ? byId.get(id).zh : byId.get(id).en)}</a>`).join(' · ');
+        `<a href="/research/#working-${esc(id)}">${esc(zh ? byId.get(id).zh : byId.get(id).en)}</a>`).join(' · ');
       const pages = zh ? `${p.pages} 页` : `${p.pages} pages`;
       const meta = full
         ? [zh ? '全文整理版' : 'Archived full text', zh ? `${pages}正文，另附版本说明` : `${pages} of manuscript, plus a cover note`]
@@ -279,7 +279,7 @@
       <h2>${zh ? 'AI 辅助研究工作稿' : 'AI-assisted research working papers'}</h2>
       <p class="research-disclosure">${esc(notice)}</p>
       <nav class="research-topic-links" aria-label="${zh ? '工作稿主题' : 'Working-paper topics'}">
-        ${visibleTopics.map(t => `<a href="#research-topic-${t.id}">${esc(zh ? t.zh : t.en)}</a>`).join('')}
+        ${visibleTopics.map(t => `<a href="/research/#research-topic-${t.id}">${esc(zh ? t.zh : t.en)}</a>`).join('')}
       </nav>
       ${groups}
     </section>`;
@@ -334,7 +334,7 @@
       </header>
       <div class="research-layout">
         <nav class="research-page-nav" aria-label="${zh ? '科研目录' : 'Research contents'}">
-          ${toc.map(([id,label]) => `<a href="#${id}">${esc(label)}</a>`).join('')}
+          ${toc.map(([id,label]) => `<a href="/research/#${id}">${esc(label)}</a>`).join('')}
         </nav>
         <div class="research-main">
           ${papersSection(data, zh)}${archiveSection(data, zh)}${readingSection(zh)}

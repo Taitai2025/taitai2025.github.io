@@ -1407,13 +1407,29 @@ window.RESEARCH_CONTENT = {
       "groupZh": "LMSD 与 Ritz 方法",
       "groupEn": "LMSD and Ritz methods",
       "related": [
+        "ritz-six-sweep-exit-time",
         "narrow-ritz-six-sweep-bound",
         "narrow-ritz-sharp-three-sweep",
         "four-sweep-ritz-energy-cycles"
       ],
+      "version": "0.2",
+      "releaseDate": "2026.12.10",
+      "pages": 6,
+      "archive": true
+    },
+    {
+      "id": "ritz-six-sweep-exit-time",
+      "zh": "四点调和 Ritz 六周期附近的停留时间",
+      "en": "Residence time near a six-sweep harmonic Ritz cycle",
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "related": [
+        "ritz-compatible-stable-graph",
+        "narrow-ritz-local-residence-ratio"
+      ],
       "version": "0.1",
-      "releaseDate": "2026.11.30",
-      "pages": 5,
+      "releaseDate": "2026.12.10",
+      "pages": 6,
       "archive": true
     }
   ],
@@ -1481,15 +1497,15 @@ window.RESEARCH_CONTENT = {
     {
       "title": "基于行列式乘子表示的 LMSD 收敛证明及加权 Ritz 推广",
       "meta": "杨书泰 ·《蛙鸣》第 68 期 · 2026.07 · pp. 33–50",
-      "zh": "以完整 Ritz-sweep 的行列式乘子表示和 Cauchy–Binet 展开为工具，讨论 LMSD、harmonic-LMSD 及加权 Ritz 方法的全局收敛。",
-      "en": "A Chinese article on global convergence of LMSD, harmonic-LMSD and weighted Ritz methods via determinant multipliers and Cauchy–Binet expansions.",
+      "zh": "文章把一组迭代对梯度各谱分量的作用写成行列式之比，再用 Cauchy–Binet 公式展开。据此证明了有限记忆最速下降法（LMSD）、调和 LMSD 和一类固定正权重的 Ritz 方法在严格凸二次问题上全局收敛。",
+      "en": "The article expresses the effect of a full sweep on each spectral component of the gradient as a ratio of determinants. A Cauchy–Binet expansion then gives global convergence on strictly convex quadratics for limited-memory steepest descent (LMSD), its harmonic variant, and a class of Ritz methods with fixed positive weights.",
       "file": "assets/documents/warming-68-yang-shutai.pdf"
     },
     {
       "title": "对《三体》中数学问题的一点探究（初二）",
       "meta": "杨书泰 ·《数理天地：初中版》· 2018 年第 5 期 · p. 47",
-      "zh": "初二时期围绕《三体》中数学问题写下的早期探索文章。",
-      "en": "An early mathematical exploration inspired by The Three-Body Problem, written in the second year of junior secondary school.",
+      "zh": "一篇初二时写的短文，讨论刘慈欣小说《三体》引出的数学问题。",
+      "en": "A short essay written in eighth grade about mathematical questions inspired by Liu Cixin’s novel The Three-Body Problem.",
       "url": "https://www.zhangqiaokeyan.com/academic-journal-cn_mathematical-world-junior-high-school-edition_thesis/0201269840423.html"
     }
   ],
@@ -1497,59 +1513,59 @@ window.RESEARCH_CONTENT = {
     {
       "title": "谱梯度法的离散动力系统分析：收敛性、最坏收敛因子与 Lyapunov 函数",
       "meta": "2026.10 · 实用最优化算法 · 课程读书报告 · 37 页",
-      "zh": "从谱梯度法的离散动力系统表述出发，梳理收敛性、最坏收敛因子与 Lyapunov 函数。此项为课程学习报告，与研究论文分列。",
-      "en": "A course reading report on spectral gradient dynamics, convergence, worst-case convergence factors and Lyapunov functions, listed separately from research papers.",
+      "zh": "报告先推导 Barzilai 和 Borwein 1988 年论文中的二维递推，再说明 BB 和有限记忆最速下降法（LMSD）如何利用历史梯度，以及这类步长的收敛结果。",
+      "en": "The reading report works through the two-dimensional recurrence in Barzilai and Borwein’s 1988 paper. It then traces how the use of past gradients shapes convergence analyses of BB and limited-memory steepest descent (LMSD).",
       "file": "assets/documents/research/spectral-gradient-reading-report.pdf"
     },
     {
       "title": "谱梯度法的离散动力系统分析：课程汇报",
       "meta": "2026.10 · 实用最优化算法 · 课程展示 · 42 页（含附录）",
-      "zh": "课程汇报幻灯片，包含 27 页主体与 15 页附录，配合读书报告介绍谱梯度动力学和相关理论。",
-      "en": "Course presentation accompanying the reading report, with 27 main slides and 15 appendix slides on spectral gradient dynamics and related theory.",
+      "zh": "配套幻灯片从一条梯度范数反弹的 BB 轨道讲起，展示历史梯度怎样决定步长，以及如何构造沿迭代单调的 Lyapunov 函数。末尾附证明细节和参考文献。",
+      "en": "The companion slides open with a BB example in which the gradient norm can rise. They show how past gradients determine the step sizes and how to construct a Lyapunov function that is nonincreasing along the iterates. Proof details and references follow the main slides.",
       "file": "assets/documents/research/spectral-gradient-course-slides.pdf"
     },
     {
       "title": "数学与系统科学研究院开学典礼新生代表发言",
       "meta": "2026.09.29 · 新生代表 · 发言稿",
-      "zh": "关于数学研究、科研中的坚持，以及面对人工智能发展的思考。",
-      "en": "Remarks on mathematical research, persistence and the changing role of AI, delivered as a new-student representative.",
+      "zh": "我回顾了初做优化研究时反复推敲证明的经历，也谈到在人工智能时代，数学训练怎样帮助我们提出问题、检验论证并保持独立思考。",
+      "en": "In this opening ceremony speech, I reflect on starting out in optimization research and on how mathematical training helps us ask questions, check arguments, and think independently while using AI.",
       "file": "assets/documents/amss-2026-opening-speech.pdf",
       "url": "https://amss.cas.cn/ttxw/202609/t20260930_8288764.html"
     },
     {
-      "title": "块映射视角下固定记忆谱梯度法的统一收敛理论及应用",
+      "title": "块映射视角下固定记忆谱梯度法的统一收敛理论及应用（本科毕业论文）",
       "meta": "2026.05 · 中国科学技术大学 · 本科毕业论文 · 119 页",
-      "zh": "本科毕业论文全文，围绕闭锥上的齐次块映射、固定记忆谱梯度方法与收敛性展开，包含理论分析、数值实验与实现附录。保留毕业阶段的原始研究表述，后续进展见预印本。",
-      "en": "The full undergraduate thesis on homogeneous block maps on closed cones, fixed-memory spectral gradient methods and convergence, including numerical experiments and implementation appendices. This historical thesis text is retained; later developments appear in the preprints.",
+      "zh": "这篇本科论文把固定记忆谱梯度法的一组迭代写成一个映射，证明所研究的一类方法在严格凸二次问题上的收敛，并分析带非单调线搜索的非线性版本在何种条件下局部 R 线性收敛。附有数值实验和 MATLAB 代码。",
+      "en": "The full thesis treats each sweep of a fixed-memory spectral gradient method as a single update. It proves convergence on strictly convex quadratics and studies when a nonlinear variant with a nonmonotone line search converges locally at an R-linear rate. Numerical experiments and MATLAB code are included.",
       "file": "assets/documents/undergraduate-thesis.pdf"
     },
     {
-      "title": "块映射视角下固定记忆谱梯度法的统一收敛理论及应用",
+      "title": "块映射视角下固定记忆谱梯度法的统一收敛理论及应用（毕业设计答辩）",
       "meta": "2026.05 · 中国科学技术大学 · 毕业设计答辩 · 40 页",
-      "zh": "毕业设计答辩幻灯片：闭锥齐次块映射、固定记忆谱梯度法及 BB 紧渐近速率。",
-      "en": "Undergraduate thesis defense slides on homogeneous block dynamics, fixed-memory spectral gradient methods and sharp BB asymptotic rates.",
+      "zh": "本科毕设答辩用相邻两组迭代的起点梯度说明怎样分析固定记忆方法的收敛。一个二维算例展示了 BB1 在严格凸二次问题上怎样达到最坏的渐近收敛因子。",
+      "en": "The thesis defense slides show how the gradients at the start of two successive sweeps are used to analyze convergence. A two-dimensional example shows how BB1 attains its worst-case asymptotic convergence factor on a strictly convex quadratic.",
       "file": "assets/documents/undergraduate-thesis-slides.pdf"
     },
     {
-      "title": "加权 Ritz-sweep 谱梯度法的齐次块动力系统理论与收敛性分析",
+      "title": "加权 Ritz-sweep 谱梯度法的齐次块动力系统理论与收敛性分析（大创项目答辩）",
       "meta": "2026.05 · 国家级大创项目 · 答辩报告 · 40 页",
-      "zh": "大创项目答辩幻灯片，涵盖加权 Ritz-sweep 方法的统一框架、收敛分析与数值实验。",
-      "en": "Innovation project presentation on weighted Ritz-sweep methods, convergence analysis and numerical experiments.",
+      "zh": "大创答辩用标准和调和 LMSD 说明加权 Ritz 步长的取法，并比较了不同权重和记忆长度在二次算例中的表现。",
+      "en": "The project defense slides use standard and harmonic LMSD to illustrate how weighted Ritz steps are chosen, then compare weights and memory lengths on quadratic test problems.",
       "file": "assets/documents/innovation-project-slides.pdf"
     },
     {
-      "title": "加权 Ritz-sweep 谱梯度法的齐次块动力系统理论与收敛性分析",
+      "title": "加权 Ritz-sweep 谱梯度法的齐次块动力系统理论与收敛性分析（大创项目研究报告）",
       "meta": "2026.05.14 · 大学生创新训练计划 · 研究报告 · 119 页",
-      "zh": "项目研究报告，系统整理闭锥连续正齐次块映射理论、谱梯度方法及其收敛性分析。 原立项题目为《强Lyapunov框架下优化算法的全局收敛性研究与应用》，这里沿用后续研究题目；另附国家级项目立项通知节选。",
-      "en": "A research report on continuous positively homogeneous block maps on closed cones and their application to spectral gradient convergence. The original approved project concerned global convergence and applications of optimization algorithms under a strong Lyapunov framework; this report uses the subsequent research title. An excerpt from the national project approval notice is also available.",
+      "zh": "报告说明如何用已有的梯度信息计算一组加权 Ritz 步长，给出严格凸二次问题上的收敛证明，并附实验和实现代码。原立项题为《强 Lyapunov 框架下优化算法的全局收敛性研究与应用》，见所附通知节选。",
+      "en": "The full project report explains how past gradients determine weighted Ritz steps and gives convergence proofs for strictly convex quadratics, along with numerical experiments and implementation code. The attached approval notice records the original project title, “Global Convergence and Applications of Optimization Algorithms under a Strong Lyapunov Framework.”",
       "file": "assets/documents/weighted-ritz-sweep-research-report.pdf",
       "projectNotice": "assets/documents/research/ustc-national-innovation-project-approval-2025.pdf"
     },
     {
       "title": "最优化算法课程汇报：BB 方法的 R 线性收敛",
       "meta": "2026.05 · 中国科学技术大学本科课程 · 最优化算法 · 39 页",
-      "zh": "本科课程汇报，围绕 Dai–Liao（2002）的 BB 方法收敛性论文，梳理理论证明、数值复现与个人理解。保留当时汇报版本；后续研究进展见预印本。",
-      "en": "Undergraduate course presentation on Dai–Liao (2002), covering the convergence analysis of the BB method, numerical replication and personal observations. This historical presentation is preserved; see the preprints for subsequent research.",
+      "zh": "讲解 Dai 和 Liao（2002）怎样证明 BB 方法在严格凸二次问题上 R 线性收敛，并用本科毕设的 LMSD 算例说明梯度范数起伏时怎样看出整体的几何衰减。",
+      "en": "These slides explain Dai and Liao’s 2002 proof of R-linear convergence for BB on strictly convex quadratics. LMSD examples from the undergraduate thesis illustrate what a geometric decay envelope can look like when gradient norms fluctuate.",
       "file": "assets/documents/research/optimization-algorithms-course-presentation.pdf"
     }
   ],

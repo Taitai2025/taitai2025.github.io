@@ -103,3 +103,7 @@
 - [延迟 BB 前缀的末端量与最小谱维数](./bb-terminal-replay-dimension/)
 - [延迟 BB 前缀的多阶末端谱矩重放](./bb-terminal-spectral-moments/)
 - [六周期调和 Ritz 返回的相容扰动与稳定流形](./ritz-compatible-stable-graph/)
+
+## 2026 年 12 月 10 日
+
+- [四点调和 Ritz 六周期附近的停留时间](./ritz-six-sweep-exit-time/)
