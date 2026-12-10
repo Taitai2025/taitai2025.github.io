@@ -1,0 +1,389 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "shahai-yijing",
+  "tag": "minyue-jianpu-gb2025-shahai-yijing-20261210-v1",
+  "title": "沙海艺境 · 简谱、打击谱与矢量总谱独立复核版",
+  "body": "王丹红作曲，民乐八重奏，全曲第1—219小节连续编排。\n\n本版包含六件有音高乐器的固定调／首调、带／不带提示四版简谱24份，以及两件打击乐器的8份配套谱，共32份独立分谱、514页音乐；合订本517页，矢量五线总谱32页（含题名、编制2页和音乐30页）。完整交付包另含MusicXML／MXL、逐页SVG、自由图形附属数据、校勘说明和复核记录。\n\n源内容、编号谱、五线／打击谱及合订装配的独立复核分别记录实际范围；已登记必改项均已闭合。简谱与常规五线谱按GB/T 46845—2025及GB/T 46846—2025列明适用项目核对。现代自由图形、D/E阅读参照及未印完整的比例见随包说明，不据结构数量宣称全部逐音重抄或第三方标准认证。\n\n网站PDF及完整ZIP按既有方式加密，打开口令另行提供。",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "df7fe70a6f87d61a65771d237d98cd04397b340da9341cbf1a6791aaa1ccbfe0",
+  "content_review_sha256": "8c3f7409caf10483f9b7953507c54b09410589a62ddd296d8ed89679c7f48380",
+  "layout_review_sha256": "360c14007100ccc8e412f33719842deb7ce1a28739bdd1f9a5030bb30da4a42f",
+  "supplemental_review_identities": [
+    {
+      "kind": "numbered_acceptance",
+      "sha256": "67bbc48463c4a39f13ff2a374239ce62542d30e71bbf99664039a4b3d29c3b22"
+    },
+    {
+      "kind": "staff_final_layout",
+      "sha256": "0c13a70bc8faa3e6df3ad22e871727c5ce4be4c8d74b7269c37a1b1efadd6115"
+    },
+    {
+      "kind": "staff_final_acceptance",
+      "sha256": "c4caf8bcc28c17625796c8e56cc2bee0da0950f0ef92c106f7aa0ca17089b268"
+    },
+    {
+      "kind": "assembly_layout",
+      "sha256": "eec060fb7a720cbaf1acef0c532171715eff05891f17effe4a483bbfde21eec0"
+    },
+    {
+      "kind": "assembly_acceptance",
+      "sha256": "bda03b6b9940cb328cb4fbf3a0a74e75ab8d8c1c602e329e1a6153d776f54a56"
+    }
+  ],
+  "delivery_manifest_sha256": "e9febf4d14145b9ee1c7215358b1ba02062519117cbf3335d375a56c776df0ab",
+  "part_count": 32,
+  "parts": [
+    {
+      "filename": "沙海艺境_笛箫_固定调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 388044,
+      "sha256": "19524c694da99c8d00875076c47252e125687b141554333bd982f6b5876c59f1"
+    },
+    {
+      "filename": "沙海艺境_琵琶_固定调_带主旋律.pdf",
+      "pages": 30,
+      "bytes": 391077,
+      "sha256": "e520a323df003f614b030e3833c4e5503a65438b1fdb6d805c6808edc7168a25"
+    },
+    {
+      "filename": "沙海艺境_筝_固定调_带主旋律.pdf",
+      "pages": 43,
+      "bytes": 460514,
+      "sha256": "02650c4a8351edf2847fd507610767a96d4532bdde2213903f8cc6b6fa1161b8"
+    },
+    {
+      "filename": "沙海艺境_大阮_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 368007,
+      "sha256": "08d14821c2f5db7392b21d97918a8f1b66b3957fa4eb764801a984c1737ab8ff"
+    },
+    {
+      "filename": "沙海艺境_二胡_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 396375,
+      "sha256": "06b08501e29edd29e111462f4928bf307e646bfb96a55cc357b7c067e60c24fa"
+    },
+    {
+      "filename": "沙海艺境_中胡_固定调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 378260,
+      "sha256": "251a955ffbc86e3e62505aee54990cbb1acbaf27c63235980f6f53f76be0b2f5"
+    },
+    {
+      "filename": "沙海艺境_打击乐Ⅰ_固定调配套_带提示.pdf",
+      "pages": 10,
+      "bytes": 1640940,
+      "sha256": "3eea8d990374b8ec3ce7738a325908e81ec3248dacdcb79598fdb567696dd138"
+    },
+    {
+      "filename": "沙海艺境_打击乐Ⅱ_固定调配套_带提示.pdf",
+      "pages": 9,
+      "bytes": 1440224,
+      "sha256": "d0aefcaa5420a02d7cdf9d2a83883db8fb616c629d9c7d70947c16a172c77fc2"
+    },
+    {
+      "filename": "沙海艺境_笛箫_首调_带主旋律.pdf",
+      "pages": 19,
+      "bytes": 383759,
+      "sha256": "2669d06274c87078c8e991325ea941f15ec58bfeabf97585c0a484adc3a0aa17"
+    },
+    {
+      "filename": "沙海艺境_琵琶_首调_带主旋律.pdf",
+      "pages": 30,
+      "bytes": 386029,
+      "sha256": "0e32afe15e117e1978676a362224256c5c83a4d88cef9803bd8162ea814d8d7a"
+    },
+    {
+      "filename": "沙海艺境_筝_首调_带主旋律.pdf",
+      "pages": 43,
+      "bytes": 458309,
+      "sha256": "5481630d8b91ecd6533e645daf22547991e5cc298fb804517d86ddfe1e7b7ed1"
+    },
+    {
+      "filename": "沙海艺境_大阮_首调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 369931,
+      "sha256": "5ebdad3e66bb3d2d89cd8bd6a81dccb773cca814e21f2e6c9d5acf74bd80985b"
+    },
+    {
+      "filename": "沙海艺境_二胡_首调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 388735,
+      "sha256": "2571f350cc40f08e2a465f2193cf9f897d04f5a90b555cba55c489e5b1651a83"
+    },
+    {
+      "filename": "沙海艺境_中胡_首调_带主旋律.pdf",
+      "pages": 21,
+      "bytes": 373767,
+      "sha256": "78036364a56dba88ba80f98bc22d7c636c47ebcf181115704a245417f154657d"
+    },
+    {
+      "filename": "沙海艺境_打击乐Ⅰ_首调配套_带提示.pdf",
+      "pages": 10,
+      "bytes": 1640908,
+      "sha256": "825462a4de94088cf11160fe375e2631f0c1c739cebef356d92f02d785f5d78e"
+    },
+    {
+      "filename": "沙海艺境_打击乐Ⅱ_首调配套_带提示.pdf",
+      "pages": 9,
+      "bytes": 1440160,
+      "sha256": "8d162df0870e0196da1040e44d02a1bb6c24f4f13efa182e050c252fd8f25243"
+    },
+    {
+      "filename": "沙海艺境_笛箫_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 259664,
+      "sha256": "d20f0dba557a3aca2fc838fbd4fcab58b26e926812b543cc754582130bb0cfea"
+    },
+    {
+      "filename": "沙海艺境_琵琶_固定调_不带主旋律.pdf",
+      "pages": 16,
+      "bytes": 256561,
+      "sha256": "4f9d36a2f1ff1aee75f6b5ef37e0228e58a6d9938ac53d32b951d931a243b440"
+    },
+    {
+      "filename": "沙海艺境_筝_固定调_不带主旋律.pdf",
+      "pages": 21,
+      "bytes": 302751,
+      "sha256": "40d0cfb29c04c377863741062912e39082c865a7157b4bc085e9e9dbfcbd1ba1"
+    },
+    {
+      "filename": "沙海艺境_大阮_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 233343,
+      "sha256": "51a6d309c64ed7461e5792da5da8026c70ead2230328283147ed87f00856acb3"
+    },
+    {
+      "filename": "沙海艺境_二胡_固定调_不带主旋律.pdf",
+      "pages": 10,
+      "bytes": 275745,
+      "sha256": "e210c19bb0492e1c1dee41bd3c199d94050dc30a4859edcee9f751ea8e5e00dd"
+    },
+    {
+      "filename": "沙海艺境_中胡_固定调_不带主旋律.pdf",
+      "pages": 10,
+      "bytes": 261150,
+      "sha256": "94a577f6ece0837a4320438f13f82705ecae77a139d35decfd31ff67137435a8"
+    },
+    {
+      "filename": "沙海艺境_打击乐Ⅰ_固定调配套_无提示.pdf",
+      "pages": 4,
+      "bytes": 524329,
+      "sha256": "a44d1f8c228a658d5be7c21de3e23decea3622770472b0b2db22ff9c77824224"
+    },
+    {
+      "filename": "沙海艺境_打击乐Ⅱ_固定调配套_无提示.pdf",
+      "pages": 4,
+      "bytes": 490422,
+      "sha256": "6a1f5a54b2e4c2dd141a55c8bbb919836d1b4be99ff203358d19c0ca4ed145fc"
+    },
+    {
+      "filename": "沙海艺境_笛箫_首调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 258660,
+      "sha256": "541e3572a4c2ec2db64ea59d179bca151a41e9e469155ead90ec77d6cc8f06b0"
+    },
+    {
+      "filename": "沙海艺境_琵琶_首调_不带主旋律.pdf",
+      "pages": 16,
+      "bytes": 254613,
+      "sha256": "9f989583c52b0950e196524f2612d9b526147c908ddcef0149431672369bc1ae"
+    },
+    {
+      "filename": "沙海艺境_筝_首调_不带主旋律.pdf",
+      "pages": 21,
+      "bytes": 303487,
+      "sha256": "977e78f6a6f37814bd10c2e14f0b8c9d066aaa032fd2d44e4ddb898c611bccfc"
+    },
+    {
+      "filename": "沙海艺境_大阮_首调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 238159,
+      "sha256": "387f03ecd4d20e10e2173d3577c1198c926017a8832842e22326d78a0d16590b"
+    },
+    {
+      "filename": "沙海艺境_二胡_首调_不带主旋律.pdf",
+      "pages": 10,
+      "bytes": 271089,
+      "sha256": "2dc431a03eb463f0d82cf3350f4583bba6b99cf165aada09460483729da52f12"
+    },
+    {
+      "filename": "沙海艺境_中胡_首调_不带主旋律.pdf",
+      "pages": 10,
+      "bytes": 259634,
+      "sha256": "a6bd49162101a0e30750b55764644d2e86e75331c28d7d3118f23a4ae1b5ae27"
+    },
+    {
+      "filename": "沙海艺境_打击乐Ⅰ_首调配套_无提示.pdf",
+      "pages": 4,
+      "bytes": 524329,
+      "sha256": "db2bdd3c8bbdd8e7ef3af5eb4f02b362b1d4c44ea28c47de6a1daec0e0838913"
+    },
+    {
+      "filename": "沙海艺境_打击乐Ⅱ_首调配套_无提示.pdf",
+      "pages": 4,
+      "bytes": 490406,
+      "sha256": "7a9235ef22b9f5431ea2521048db1e68314835cb17b9d84fcca9a8b0c0e4b119"
+    }
+  ],
+  "complete_member_count": 83,
+  "assets": [
+    {
+      "name": "shahai-yijing-combined.pdf",
+      "bytes": 11538699,
+      "sha256": "2a299801d132a9cae46f3cfecf7e8877ce67ebf025a5a0c8d7415a59a5cdafe2",
+      "chunks": [
+        {
+          "path": "combined-001.b64",
+          "bytes": 4033334,
+          "sha256": "64fa02edc00f5bcc31bbaafbb440890e06996748c109f53ae7ca44eaab3467aa"
+        },
+        {
+          "path": "combined-002.b64",
+          "bytes": 4033334,
+          "sha256": "41b1a515bb5dbeaec615986c8f4b4f16d26ae2ea59878208e7832ef4a9404c0d"
+        },
+        {
+          "path": "combined-003.b64",
+          "bytes": 4033334,
+          "sha256": "ecbcb2e49562f74c0388dbfa5076c09a1a961f3c546f6fc118aaae9320b0c215"
+        },
+        {
+          "path": "combined-004.b64",
+          "bytes": 3413140,
+          "sha256": "57a530120a9f8d69d0855367b4fcdb39e05ac6ca32da1ee5b17d16df1bd7cc54"
+        }
+      ],
+      "pages": 517
+    },
+    {
+      "name": "shahai-yijing-parts-01.zip",
+      "bytes": 15610168,
+      "sha256": "da2afc94532f226c3a862bb5606c2ec3c2468a3dde20f423fdcd9907b4ac4f86",
+      "chunks": [
+        {
+          "path": "parts-001.b64",
+          "bytes": 4033334,
+          "sha256": "6fa21631097ebd3082bd240d441e59a1e360e2637a602e2c6ad0a2cecff27371"
+        },
+        {
+          "path": "parts-002.b64",
+          "bytes": 4033334,
+          "sha256": "eafed738ed2efd7ab848ef5b1d8e7ed2fc09e49f351e0985fe49347ab6b5fa6b"
+        },
+        {
+          "path": "parts-003.b64",
+          "bytes": 4033334,
+          "sha256": "f629a201898962f58610e05b9b1fa94c2c29a0bf3049616af5e06ff643d3395a"
+        },
+        {
+          "path": "parts-004.b64",
+          "bytes": 4033334,
+          "sha256": "47970dadcdcace072d7f7f0e6c3a12983319acf40e92d994caa48eb8b91b55ea"
+        },
+        {
+          "path": "parts-005.b64",
+          "bytes": 4033334,
+          "sha256": "2850294765047618fa408633ec6dc6b6f9ba14c921df29ab7badece8daeb3649"
+        },
+        {
+          "path": "parts-006.b64",
+          "bytes": 820340,
+          "sha256": "56044171099c4907dde8672bcc63088d9c9ccbabb9578dc63ef8ebbd3447633c"
+        }
+      ]
+    },
+    {
+      "name": "shahai-yijing-staff-full-score.pdf",
+      "bytes": 5064546,
+      "sha256": "677b3cf10831c91330152a43d54e37fe31f14d2f67a18a321f0d852b9a333531",
+      "chunks": [
+        {
+          "path": "staff-001.b64",
+          "bytes": 4033334,
+          "sha256": "47a8f7307d9b63822940b0aec740f4ce51522d3c9a1ebbb36fbf29f0c62e49e6"
+        },
+        {
+          "path": "staff-002.b64",
+          "bytes": 2775668,
+          "sha256": "b882cedbb8e88addf9842cca823e65bea299c5f8177e13d01dea79250a1964b2"
+        }
+      ],
+      "pages": 32
+    },
+    {
+      "name": "shahai-yijing-complete-protected.zip",
+      "bytes": 36595965,
+      "sha256": "55bb845713772e25c08d91083a3887573ab4f643466dc7bf878e6083742fdeff",
+      "chunks": [
+        {
+          "path": "complete-001.b64",
+          "bytes": 4033334,
+          "sha256": "8b0a4ada4bc4a6fd3b052da810bd38d54f52d192ad382706cbb7c474362bbf8a"
+        },
+        {
+          "path": "complete-002.b64",
+          "bytes": 4033334,
+          "sha256": "9d8c66bad4363ceea0d19370a6ea2ca0aaeb2c0981c7c258a9e90f1f28498e42"
+        },
+        {
+          "path": "complete-003.b64",
+          "bytes": 4033334,
+          "sha256": "edf0d2bb411bedbc60096140b21c44c4be80440852c5a26908da3a7861751bac"
+        },
+        {
+          "path": "complete-004.b64",
+          "bytes": 4033334,
+          "sha256": "70c49e25dfe2d83b8905d29765f231aeabe56c6dfb10c2059e908bc334e9e588"
+        },
+        {
+          "path": "complete-005.b64",
+          "bytes": 4033334,
+          "sha256": "2dd2218a59a3e974bdabee0801b8e110d962eab18d41b98e294bbe9c1795c5b3"
+        },
+        {
+          "path": "complete-006.b64",
+          "bytes": 4033334,
+          "sha256": "090517d5bc451b22342801c73b9a849a68ec0605709fba2e23cf56bce83c9cd5"
+        },
+        {
+          "path": "complete-007.b64",
+          "bytes": 4033334,
+          "sha256": "7c2f87a6777478ea005996b384625dfc683cd6c214f74dd22a24f57062c24461"
+        },
+        {
+          "path": "complete-008.b64",
+          "bytes": 4033334,
+          "sha256": "a13e10131dcebd7ffc4c8828002f88c2d0ebc7ed910f2fd1bb658488f62d7f6c"
+        },
+        {
+          "path": "complete-009.b64",
+          "bytes": 4033334,
+          "sha256": "10fc91ada7e202976e9eb3540b802ba8cddbbfd0a321165543b418b6e2f9111e"
+        },
+        {
+          "path": "complete-010.b64",
+          "bytes": 4033334,
+          "sha256": "8743e36a3e34670604c20b553a3d0a50df8b898cf5c26a9ded845dea28cb2735"
+        },
+        {
+          "path": "complete-011.b64",
+          "bytes": 4033334,
+          "sha256": "93ef3b47283eba6d82e75c905786ed61b303b7566261f600d91198cf0780f71e"
+        },
+        {
+          "path": "complete-012.b64",
+          "bytes": 4033334,
+          "sha256": "895268a378a486f2f75edd19bfea4ee4631bd95c43e487c840510874750472dc"
+        },
+        {
+          "path": "complete-013.b64",
+          "bytes": 801242,
+          "sha256": "490ddeb4f554bc76e564f84ba68406c5757dc2316e31479611348ac1d1e7c66e"
+        }
+      ]
+    }
+  ]
+}
