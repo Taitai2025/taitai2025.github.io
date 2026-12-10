@@ -273,7 +273,7 @@ def contribution_panel(*, compact=False):
     return f'''<section class="orchestra-contribute" id="contribute" aria-labelledby="contribute-title"><div class="shell">
     <div class="orchestra-section-heading"><div><h2 id="contribute-title">{title}</h2></div><p>{intro}</p></div>{requirements}
     <div class="actions"><a class="button primary" href="{CONTACT}">提交乐团资料</a><a class="button" href="{e(INTAKE_MAILTO)}">通过邮箱投稿</a><a class="button" href="{DIRECTORY}intake-template.txt" download>下载资料模板</a><a class="button" href="{DIRECTORY}contribution-guide.md">资料征集说明</a><a class="button" href="/scores/campus-events/">查看各校演出</a></div>
-    <p class="orchestra-fine">专属收录页面提供资料清单、邮件草稿与微信 / QQ 联系方式。也可直接将介绍与照片发至 <a href="{e(INTAKE_MAILTO)}">{e(INTAKE_EMAIL)}</a>，由维护者核对后收录。点击或下载不会自动提交资料。</p></div></section>'''
+    <p class="orchestra-fine">投稿页可以查资料清单、准备邮件草稿，也附有微信和 QQ 联系方式。填好模板后，可将介绍和照片发至 <a href="{e(INTAKE_MAILTO)}">{e(INTAKE_EMAIL)}</a>，也可通过微信或 QQ 发送。</p></div></section>'''
 
 
 def card_top(number, country, city):
@@ -388,7 +388,7 @@ def gallery_html(item):
     return f'''<section class="orchestra-gallery-section" id="photographs" aria-labelledby="photographs-title"><div class="shell">
     <div class="orchestra-section-heading"><div><p class="eyebrow">舞台 · 排练 · 校园</p><h2 id="photographs-title">{e(item.get('galleryTitle', '舞台与校园的真实片段'))}</h2></div><p>一场演出之前，是一次次练习与相聚。<br>横向滑动浏览，或点开照片查看原图。</p></div>
     <div class="orchestra-gallery" data-orchestra-gallery role="region" aria-roledescription="图片轮播" aria-label="{e(item['shortName'])} 影像记录">
-    <p class="sr-only" id="{track_id}-help">图片列表获得焦点时，可使用左右方向键切换，Home 回到第一张，End 前往最后一张。图片不会自动播放。</p>
+    <p class="sr-only" id="{track_id}-help">焦点落在相册时，可以用左右方向键翻看照片。Home 回到第一张，End 跳到最后一张。</p>
     <div class="orchestra-gallery-track" id="{track_id}" tabindex="0" aria-label="乐团照片列表" aria-describedby="{track_id}-help" data-gallery-track>{''.join(slides)}</div>
     <div class="orchestra-gallery-controls" hidden data-gallery-controls><div class="orchestra-gallery-arrows"><button type="button" data-gallery-prev aria-controls="{track_id}" aria-label="上一张照片"><span aria-hidden="true">←</span></button><button type="button" data-gallery-next aria-controls="{track_id}" aria-label="下一张照片"><span aria-hidden="true">→</span></button></div><div class="orchestra-gallery-dots" aria-label="选择照片">{''.join(dots)}</div><p class="orchestra-gallery-status" data-gallery-status role="status" aria-live="polite" aria-atomic="true">1 / {len(photos)}</p></div></div>
     <p class="orchestra-fine">{e(item.get('galleryNote', '图注与日期来自原有活动记录。照片未标日期时保留说明；点击“图像记录”可回到原出处。'))}</p></div></section>'''
@@ -408,7 +408,7 @@ def videos_html(item):
     <div class="orchestra-section-heading"><div><p class="eyebrow">从一场音乐会开始听</p><h2 id="performances-title">演出回看</h2></div><div><p>音乐会记录与精选演出片段，<br>按年份寻找一段想听的声音。</p>{official_button}</div></div>
     <form class="orchestra-filter" hidden data-showcase-form role="search" aria-label="筛选音乐会"><label class="orchestra-search">搜索音乐会<input type="search" name="vq" maxlength="180" data-showcase-search placeholder="音乐会名称、曲目或演出类型"></label><label>音乐会年份<select name="year" data-showcase-select><option value="">全部年份</option>{options}</select></label><button type="reset" class="button">清除筛选</button></form>
     <p class="orchestra-filter-status" data-showcase-status role="status" aria-live="polite">已整理 {len(item['videos'])} 场演出链接</p><div class="orchestra-video-grid">{''.join(cards)}</div><div class="orchestra-empty" data-showcase-empty hidden><h3>还没有匹配的演出</h3><p>试试更短的音乐会名称，或切换为全部年份。</p><button type="button" class="button" data-showcase-reset>清除筛选</button></div>
-    <p class="orchestra-fine">{e(item.get('videoNote', '以上为已整理的公开演出入口，不代表乐团完整演出史。视频在 B 站新窗口打开；播放与可用性以原平台为准。'))}</p></section>'''
+    <p class="orchestra-fine">{e(item.get('videoNote', '这里汇集了目前查到的部分公开演出视频。点击链接可在 B 站新窗口打开原视频。'))}</p></section>'''
 
 
 def yearbook_html(item):
