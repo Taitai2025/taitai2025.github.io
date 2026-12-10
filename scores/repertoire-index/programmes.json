@@ -39,5 +39,100 @@
         "note": "沿用演出录像题名"
       }
     ]
+  },
+  {
+    "orchestra": "npu-folk-orchestra",
+    "event": "七十春秋峥嵘路 国乐情燃新征程——民族管弦乐专场音乐会",
+    "date": "2019-11-23",
+    "dateLabel": "2019年11月23日晚",
+    "year": 2019,
+    "label": "校方报道记载的民乐队与联合节目",
+    "note": "西工大民乐队和长安民族乐团同台。这里列出校方报道中写明由民乐队演奏或两团合奏的节目。",
+    "ordered": false,
+    "source": "https://ysjyzx.nwpu.edu.cn/info/1001/2506.htm",
+    "sourceLabel": "西北工业大学艺术教育中心报道",
+    "items": [
+      {
+        "title": "庆典序曲",
+        "form": "民族管弦乐",
+        "note": "西工大民乐队与长安民族乐团联合演奏"
+      },
+      {
+        "title": "长安社火",
+        "form": "民族管弦乐",
+        "note": "西工大民乐队与长安民族乐团联合演奏"
+      },
+      {
+        "title": "山语幻",
+        "form": "民乐合奏",
+        "note": "西工大民乐队演奏"
+      },
+      {
+        "title": "敦煌新语",
+        "form": "民乐合奏",
+        "note": "西工大民乐队演奏"
+      },
+      {
+        "title": "我的祖国",
+        "form": "民族管弦乐",
+        "note": "西工大民乐队与长安民族乐团联合演奏"
+      }
+    ],
+    "detailAnchor": "event-npu-2019-national-day"
+  },
+  {
+    "orchestra": "npu-folk-orchestra",
+    "event": "粼夏清弦湖畔音乐会",
+    "date": "2021-06-10",
+    "dateLabel": "2021年6月10日下午",
+    "year": 2021,
+    "label": "校方报道记载的民乐队与联合节目",
+    "note": "民乐队与交响乐队共同举办；以下为报道中的民乐及联合节目节选。",
+    "ordered": false,
+    "source": "https://ysjyzx.nwpu.edu.cn/info/1063/3135.htm",
+    "sourceLabel": "西北工业大学艺术教育中心报道",
+    "items": [
+      {
+        "title": "山语幻",
+        "form": "民乐合奏",
+        "note": "西工大民乐队节目"
+      },
+      {
+        "title": "敦煌新语",
+        "form": "民乐合奏",
+        "note": "西工大民乐队节目"
+      },
+      {
+        "title": "盛世国乐",
+        "form": "古筝合奏",
+        "note": "西工大民乐队节目"
+      },
+      {
+        "title": "春到湘江",
+        "form": "笛子独奏",
+        "note": "西工大民乐队节目"
+      },
+      {
+        "title": "战马奔腾",
+        "form": "二胡合奏",
+        "note": "西工大民乐队节目"
+      },
+      {
+        "title": "权力的游戏",
+        "form": "民族乐器改编演奏",
+        "note": "西工大民乐队节目"
+      },
+      {
+        "title": "明月天涯",
+        "form": "民族乐器改编演奏",
+        "note": "西工大民乐队节目"
+      },
+      {
+        "title": "大鱼",
+        "form": "民乐与交响联合合奏",
+        "note": "民乐队与交响乐队联合演奏"
+      }
+    ],
+    "detailAnchor": "event-npu-2021-linxia-qingxian-lake"
   }
 ]
