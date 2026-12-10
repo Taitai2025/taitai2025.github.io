@@ -189,9 +189,9 @@ async function initialize() {
   function refresh(sync = false) {
     for (const name of store) if (!relevant.has(name)) store.delete(name);
     if (sync) syncOptions();
-    instrumentCount.textContent = store.size ? `已选 ${store.size} 种乐器。` : '尚未勾选乐器。也可直接展开查看谱件编制。';
+    instrumentCount.textContent = store.size ? `已选 ${store.size} 种乐器。` : '先勾选本次可用的乐器，或点“载入示例编制”试用。也可直接展开下方曲目查看编制。';
     const rows = filterRosters(data.works,store,piece.value,mode.value);
-    const message = rows.length ? `显示 ${rows.length} 个曲目或编制版本。` : '没有符合条件的谱件。可调整查询词或覆盖范围。';
+    const message = rows.length ? `显示 ${rows.length} 个曲目或编制版本。` : '没找到符合条件的谱件。可以清空曲名，或把“覆盖情况”改回“全部曲目”。';
     scoresCount.textContent = message;
     found.replaceChildren(...rows.map(resultItem));
     saveSelection(store);
@@ -214,5 +214,5 @@ async function initialize() {
 if (typeof module !== 'undefined') module.exports = {evaluateRoster,filterRosters};
 if (typeof document !== 'undefined') initialize().catch(() => {
   document.getElementById('instrument-groups').setAttribute('aria-busy','false');
-  document.getElementById('selection-count').textContent = '谱件编制索引暂不可用，请稍后刷新页面。';
+  document.getElementById('selection-count').textContent = '暂时载入不了编制索引。可以刷新重试，也可以到专业谱库打开曲目页，查看该版本的分谱。';
 });

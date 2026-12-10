@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>民乐乐团编制适配工具｜国乐谱汇</title>
+  <title>民乐乐团编制适配工具｜国乐同台</title>
   <meta name="description" content="按实际可用乐器比较民乐团队的现有谱件，查找缺席声部、待核的兼奏任务和可供排练验证的替代思路。">
   <link rel="canonical" href="https://taitai2025.github.io/scores/tools/">
   <link rel="stylesheet" href="/scores/style.css">
@@ -12,7 +12,12 @@
 <link rel="stylesheet" href="/scores/experience.css">
 <script src="/scores/experience.js" defer></script>
 <link rel="icon" type="image/svg+xml" href="/scores/mark.svg">
-<link rel="stylesheet" href="/scores/community/community.css?v=4f810dc124ad"><link rel="stylesheet" href="/scores/community/campus.css?v=6145a2eac980"><script src="/scores/community/campus-nav.js?v=878b7243b3d8" defer></script></head>
+<link rel="stylesheet" href="/scores/community/community.css?v=4f810dc124ad"><link rel="stylesheet" href="/scores/community/campus.css?v=6145a2eac980"><script src="/scores/community/campus-nav.js?v=878b7243b3d8" defer></script><meta property="og:type" content="website">
+<meta property="og:site_name" content="国乐同台">
+<meta property="og:title" content="民乐乐团编制适配工具｜国乐同台">
+<meta property="og:description" content="按实际可用乐器比较民乐团队的现有谱件，查找缺席声部、待核的兼奏任务和可供排练验证的替代思路。">
+<meta property="og:url" content="https://taitai2025.github.io/scores/tools/">
+</head>
 <body>
   <a class="skip" href="#main">跳到编制工具</a>
   <header class="site-header"><div class="frame"><a class="brand" href="/scores/"><span class="brand-seal" aria-hidden="true">同</span><span>国乐同台</span></a><nav class="nav" aria-label="主导航"><a href="/scores/">社区首页</a><a href="/scores/repertoire-index/">选曲与用谱</a><a href="/scores/events/">演出日历</a><a href="/scores/orchestras/">乐团风采</a><a href="/scores/community/">交流共建</a><a href="/scores/tools/" aria-current=page>排练工具</a><details class="campus-nav-more"><summary>谱库与指南</summary><div class="campus-nav-menu"><a href="/scores/library/">国乐谱汇 · 专业谱库</a><a href="/scores/library/jiumeng/">久梦总谱</a><a href="/scores/open/">免费谱库</a><a href="/scores/sources/">官方总谱来源</a><a href="/scores/instruments/">乐器与分谱</a><a href="/scores/arrangements/">编配案例</a><a href="/scores/guides/">排练指南</a><a href="/scores/campus-events/">各校演出</a><a href="/scores/updates/">版本动态</a></div></details></nav><a class="header-action" href="/scores/planner/">我的选曲单</a></div></header>
@@ -20,7 +25,7 @@
     <section class="hero tool-hero">
       <p class="eyebrow">高校乐团排练工具</p>
       <h1>编制适配</h1>
-      <p>勾选本次能到场的乐器，查看各版本在谱件索引中有哪些声部可以直接覆盖、哪些需要另作安排。</p>
+      <p>先勾选本次可用的乐器，再查曲名、展开结果，看缺少哪些乐器、哪些声部需要另作安排。若还没有具体名单，可以先载入示例编制试用。</p>
       <div class="actions"><a class="button primary" href="./arrange/sections/">分段编配与换页检查</a><a class="button" href="./arrange/">整曲试配</a><a class="button" href="./rehearsal/">排练验收清单</a></div>
     </section>
     <noscript><p class="tool-message">编制比较需要浏览器启用 JavaScript。排练清单和高校共建说明仍可直接查看。</p></noscript>
@@ -31,7 +36,7 @@
           <button class="button tool-button" type="button" id="load-sample">载入示例编制</button>
           <button class="button tool-button tool-secondary" type="button" id="clear-instruments">清空</button>
         </div>
-        <p class="muted tool-help">从第一声部到双声部分工，都请以当次到场名单为准。选择保存在本浏览器。</p>
+        <p class="muted tool-help">这里按乐器种类勾选，暂不登记人数。二胡Ⅰ、Ⅱ等同时演奏的分部及兼奏安排，还需对照到场名单核对。勾选保存在当前浏览器。</p>
         <label class="tool-field">
           <span>查找乐器</span>
           <input type="search" id="instrument-search" placeholder="如 长笛、中胡、定音鼓">
@@ -41,7 +46,7 @@
       </section>
       <section class="tool-panel" aria-labelledby="result-title">
         <h2 id="result-title">谱件编制对照</h2>
-        <p class="muted tool-help">依据已发布分谱的文件名提取乐器名称。文件索引的覆盖结果只用于选谱，不能替代分乐章编制与并发人数核对。</p>
+        <p class="muted tool-help">乐器名称来自已发布分谱的文件索引。展开曲目后先看缺席和待核声部，再对照各乐章总谱，确认同一时刻需要哪些演奏员。</p>
         <div class="tool-filters">
           <label class="tool-field">
             <span>查找曲目</span>
