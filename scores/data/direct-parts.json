@@ -69683,6 +69683,1952 @@
       "sha256": "3846e4fd1e5188a4aa30b7caeeec38d2acbf6bb60a6c6341a62519e142a01c59"
     }
   },
+  "sizhu-jiaoxiang": {
+    "001_全曲｜01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 842625,
+      "pages": 23,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0001.pdf",
+      "sha256": "d00bca33ecbcc94e2d22af22680e44422122d1b8d474890a0dcfb8f0dd89a048"
+    },
+    "002_全曲｜02_曲笛1–2_固定调_带主旋律.pdf": {
+      "bytes": 825058,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0002.pdf",
+      "sha256": "386e4cb3a4f217a9e55062154cc5c44cdd61269e048ef046f769894e7ae1ad87"
+    },
+    "003_全曲｜03_新笛1–2_固定调_带主旋律.pdf": {
+      "bytes": 853836,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0003.pdf",
+      "sha256": "c7945017f00d1a9d7e793fd72acda12b8a7ca93322cf8445186d905ec1fd214e"
+    },
+    "004_全曲｜04_高音笙1–3_固定调_带主旋律.pdf": {
+      "bytes": 1005020,
+      "pages": 29,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0004.pdf",
+      "sha256": "fca7e4a42a3452a63d6fc30bd555d3c00b0db3fa3d0c9520935de4c7adc84a5a"
+    },
+    "005_全曲｜05_中音笙1–2_固定调_带主旋律.pdf": {
+      "bytes": 892403,
+      "pages": 27,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0005.pdf",
+      "sha256": "c1a0bdb1aed58e6f654c0c37fbfe1520aebe7c5b39b1495e4eb3a6841fe23212"
+    },
+    "006_全曲｜06_低音笙1_固定调_带主旋律.pdf": {
+      "bytes": 783651,
+      "pages": 21,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0006.pdf",
+      "sha256": "60085f413bf54949b1354af968728b86ae6ab593ef7151c744e06e44ae1078db"
+    },
+    "007_全曲｜07_高音唢呐1–3_固定调_带主旋律.pdf": {
+      "bytes": 770266,
+      "pages": 22,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0007.pdf",
+      "sha256": "984b711cdad1ee7692be3a614a2dafd4c449aab1fca5e72e8f0a173bf607eb43"
+    },
+    "008_全曲｜08_中音唢呐1–2_固定调_带主旋律.pdf": {
+      "bytes": 694766,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0008.pdf",
+      "sha256": "65b8b279fe2aa7022e46d1620f7b5f9bb43d7408bb361b6d3db84f47b15f0ad4"
+    },
+    "009_全曲｜09_低音唢呐1_固定调_带主旋律.pdf": {
+      "bytes": 707283,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0009.pdf",
+      "sha256": "87f07fe2d25340f7631b2442025dcebda42fbe26a8b6599d4be7a2365a814ca9"
+    },
+    "010_全曲｜10_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 703155,
+      "pages": 21,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0010.pdf",
+      "sha256": "36447edcde50d3a4d2e3f17f877c7165e0c05055985f69235b84020037f5ad8e"
+    },
+    "011_全曲｜11_打击乐2（大军鼓）_固定调_带主旋律.pdf": {
+      "bytes": 666834,
+      "pages": 22,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0011.pdf",
+      "sha256": "eaae39aaa86f6718da6f28693feb4c9df529aff142b6b89c78bc49a104033778"
+    },
+    "012_全曲｜12_打击乐3（五排鼓／管钟）_固定调_带主旋律.pdf": {
+      "bytes": 713894,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0012.pdf",
+      "sha256": "b58f0e378a8f2d67e2790307f0fcefd7bf689512e78903bbf260af111b831fd3"
+    },
+    "013_全曲｜13_打击乐4（小军鼓）_固定调_带主旋律.pdf": {
+      "bytes": 673823,
+      "pages": 22,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0013.pdf",
+      "sha256": "90254127a5e0cbb7b98671330a5af406e0526d975dc5ca5ccab12fd3956e5289"
+    },
+    "014_全曲｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_固定调_带主旋律.pdf": {
+      "bytes": 727091,
+      "pages": 28,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0014.pdf",
+      "sha256": "77e2345eaee724503dd0fc122d0800050c076bc1f1ca1b9fd1a0026a5c26dcaf"
+    },
+    "015_全曲｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_固定调_带主旋律.pdf": {
+      "bytes": 716536,
+      "pages": 28,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0015.pdf",
+      "sha256": "64283e223a94e30370f5a89ae2eea56a29036ea618b0db4413be1c5006bf3fc5"
+    },
+    "016_全曲｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_固定调_带主旋律.pdf": {
+      "bytes": 823080,
+      "pages": 28,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0016.pdf",
+      "sha256": "9216cc0e2959667868c4222fa673e1b25166fe693d65e9faaa0b694cc62d32b0"
+    },
+    "017_全曲｜17_柳琴1–2_固定调_带主旋律.pdf": {
+      "bytes": 976538,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0017.pdf",
+      "sha256": "acde871f9b2415b38e9bb8f652eeef39d127a37e65d712d9f575ff2b89c71b39"
+    },
+    "018_全曲｜18_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 892986,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0018.pdf",
+      "sha256": "a2fb4e70f3c4f394c673d498e8f20c9d07ea1632befd85bd15ec7e639bcb2c6c"
+    },
+    "019_全曲｜19_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 798736,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0019.pdf",
+      "sha256": "8a4308337c8b7b0bd9ab286fa5baa747612b685ed0fdd93bba45c13906c440f3"
+    },
+    "020_全曲｜20_中阮_固定调_带主旋律.pdf": {
+      "bytes": 906999,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0020.pdf",
+      "sha256": "c9c8ff9147770202ace1299b9d6573f71c645decb237c01b9168c69316215a66"
+    },
+    "021_全曲｜21_大阮／三弦_固定调_带主旋律.pdf": {
+      "bytes": 906433,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0021.pdf",
+      "sha256": "8be06900e507dc9b4f6a1e9b6d17cf594a99e9270cf7a700d3cb9317f32aa493"
+    },
+    "022_全曲｜22_竖琴_固定调_带主旋律.pdf": {
+      "bytes": 949318,
+      "pages": 36,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0022.pdf",
+      "sha256": "68c1409e7af98b4976703193a763b3b8144ebf00296fbadc7c115d6c4dee12eb"
+    },
+    "023_全曲｜23_高胡_固定调_带主旋律.pdf": {
+      "bytes": 1012822,
+      "pages": 28,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0023.pdf",
+      "sha256": "63811da47e24cf63806e5c7d22ab7581b7b9bc8db531b413f79c5e4399debe86"
+    },
+    "024_全曲｜24_二胡_固定调_带主旋律.pdf": {
+      "bytes": 916423,
+      "pages": 27,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0024.pdf",
+      "sha256": "1fe48754c565779c15d7803685cb527613c9d3f808fd2709949757986088ec7c"
+    },
+    "025_全曲｜25_中胡_固定调_带主旋律.pdf": {
+      "bytes": 830106,
+      "pages": 29,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0025.pdf",
+      "sha256": "67fd75ff2139d451faa4181325c99bb4ab3a5d1b5d11de094206af6e7ee21c52"
+    },
+    "026_全曲｜26_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 920595,
+      "pages": 27,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0026.pdf",
+      "sha256": "9690bb30f73692367a9563492161d489af5e6a1efb33e190fea20714fee3a8fb"
+    },
+    "027_全曲｜27_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 870940,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0027.pdf",
+      "sha256": "3a51ce0db41fde125546793333c4e5851703e2c504d52e359296732a1306ec83"
+    },
+    "028_全曲｜01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 776299,
+      "pages": 22,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0028.pdf",
+      "sha256": "74afe27c6da708f6c6f454933812374e6b3d4475cec638ec45f39c0fd837e732"
+    },
+    "029_全曲｜02_曲笛1–2_首调_带主旋律.pdf": {
+      "bytes": 771787,
+      "pages": 24,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0029.pdf",
+      "sha256": "714600d78a4254a35176e46ce9f7ae8a89b6fd8dc893fd872bcb17091b72255c"
+    },
+    "030_全曲｜03_新笛1–2_首调_带主旋律.pdf": {
+      "bytes": 762595,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0030.pdf",
+      "sha256": "d49b4903dff543eecd254a6ac894f4691bcedd4065c3c9cd6610ebdd9ddcf788"
+    },
+    "031_全曲｜04_高音笙1–3_首调_带主旋律.pdf": {
+      "bytes": 822697,
+      "pages": 28,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0031.pdf",
+      "sha256": "b328d2607618a9f0e24ffc15c18ccecdd819ea2ba252e79436869733d8285450"
+    },
+    "032_全曲｜05_中音笙1–2_首调_带主旋律.pdf": {
+      "bytes": 791165,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0032.pdf",
+      "sha256": "a8761317ac8b603d3f0dfd8c70f3ff48cd6ecf89b5ed7eaab70c2ddf4d3582b8"
+    },
+    "033_全曲｜06_低音笙1_首调_带主旋律.pdf": {
+      "bytes": 763390,
+      "pages": 21,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0033.pdf",
+      "sha256": "985daa207b4e4d71bc58b8e6a5597d5f35965371895a51e894bbf2ee0044aa4b"
+    },
+    "034_全曲｜07_高音唢呐1–3_首调_带主旋律.pdf": {
+      "bytes": 706630,
+      "pages": 22,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0034.pdf",
+      "sha256": "1820e97603acb7b91a64a5b8637c50963cba0cc15182297552a643a09274b78a"
+    },
+    "035_全曲｜08_中音唢呐1–2_首调_带主旋律.pdf": {
+      "bytes": 662890,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0035.pdf",
+      "sha256": "22cbcbbddf60a604018e4c37feb98b977c421ff814a30f83d649d37ba4f3cb66"
+    },
+    "036_全曲｜09_低音唢呐1_首调_带主旋律.pdf": {
+      "bytes": 676804,
+      "pages": 19,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0036.pdf",
+      "sha256": "6f79d2a868448f8a14bb9e09adc95ae519e6f9d4a17bd6c17e2fc57c38caa613"
+    },
+    "037_全曲｜10_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 674751,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0037.pdf",
+      "sha256": "d02dad7c81de7c656067a10b960aec7c842766de482cbb800a7a36feda471af2"
+    },
+    "038_全曲｜11_打击乐2（大军鼓）_首调_带主旋律.pdf": {
+      "bytes": 631037,
+      "pages": 22,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0038.pdf",
+      "sha256": "d0845c316158397a3903bbba1936249ddb8b6fed8ed5542d530202368d47c71c"
+    },
+    "039_全曲｜12_打击乐3（五排鼓／管钟）_首调_带主旋律.pdf": {
+      "bytes": 671422,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0039.pdf",
+      "sha256": "5e836f23de126b1eab88be7ccbf49bfc519f66f79fba30e8ee8b39f6f9ac426f"
+    },
+    "040_全曲｜13_打击乐4（小军鼓）_首调_带主旋律.pdf": {
+      "bytes": 636763,
+      "pages": 22,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0040.pdf",
+      "sha256": "8a6278f2b36c5bf3dc2e2c7a6d546c57525289da97b5ba1df0afbdda6a07ab04"
+    },
+    "041_全曲｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_首调_带主旋律.pdf": {
+      "bytes": 684677,
+      "pages": 28,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0041.pdf",
+      "sha256": "785fc9be88ac13efb9976539f223ba5ceeb18b8e9151a06ce2e809676609f777"
+    },
+    "042_全曲｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_首调_带主旋律.pdf": {
+      "bytes": 675259,
+      "pages": 28,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0042.pdf",
+      "sha256": "1e7a0662f4af5beb187c3c2ff897f92dddf115cb6337b08e7ca792797278cc12"
+    },
+    "043_全曲｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_首调_带主旋律.pdf": {
+      "bytes": 763447,
+      "pages": 29,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0043.pdf",
+      "sha256": "db44066b8493336d5c6ea0aa0ddd67676be2f56da354726e6b9266167e576949"
+    },
+    "044_全曲｜17_柳琴1–2_首调_带主旋律.pdf": {
+      "bytes": 882053,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0044.pdf",
+      "sha256": "8e287f4ea6a07497f2660728af72add1b5e7dd22c776138b13fdb5e992d8d9f6"
+    },
+    "045_全曲｜18_琵琶_首调_带主旋律.pdf": {
+      "bytes": 795445,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0045.pdf",
+      "sha256": "9939ad991fdfd9a1dc33f688e06b45a016a4b67c67a11d78f9d652238747bb8f"
+    },
+    "046_全曲｜19_扬琴_首调_带主旋律.pdf": {
+      "bytes": 790348,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0046.pdf",
+      "sha256": "98cd1bef83fa4d8bc3fd090a25b1980ea29e205ada38ce6f85f499c16732e839"
+    },
+    "047_全曲｜20_中阮_首调_带主旋律.pdf": {
+      "bytes": 822596,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0047.pdf",
+      "sha256": "b6a7a68043d888f759679c5582f8164faf544f3986f599f32461d5ad8980a955"
+    },
+    "048_全曲｜21_大阮／三弦_首调_带主旋律.pdf": {
+      "bytes": 892926,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0048.pdf",
+      "sha256": "701c831dcee048358fe4d9f59fe6eb6859d2dc73ae840c921e543288596ddebd"
+    },
+    "049_全曲｜22_竖琴_首调_带主旋律.pdf": {
+      "bytes": 914277,
+      "pages": 35,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0049.pdf",
+      "sha256": "e08c1cde3ec2787644b7c9fa9c316bd662fedaf0218fdef677261be4002f6cfe"
+    },
+    "050_全曲｜23_高胡_首调_带主旋律.pdf": {
+      "bytes": 915604,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0050.pdf",
+      "sha256": "f5f1103da8e821b13bb828b55b3291e5b0c5f44edc0b08fd702b048742b5bbfd"
+    },
+    "051_全曲｜24_二胡_首调_带主旋律.pdf": {
+      "bytes": 827487,
+      "pages": 28,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0051.pdf",
+      "sha256": "99ffe5f942a9bcc240356d05de8505b23804b836f1a07a3966eea800d02746c5"
+    },
+    "052_全曲｜25_中胡_首调_带主旋律.pdf": {
+      "bytes": 855970,
+      "pages": 30,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0052.pdf",
+      "sha256": "bbd7f49019fbd75d3c5e99a8975d681d3d95f00f3da2ae41bcc18e64f6980037"
+    },
+    "053_全曲｜26_大提琴_首调_带主旋律.pdf": {
+      "bytes": 918175,
+      "pages": 27,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0053.pdf",
+      "sha256": "1f41ef996931e2f54ab36cc36935bc40b3f41abe7130a2926d4c07ee9ae3e969"
+    },
+    "054_全曲｜27_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 863656,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0054.pdf",
+      "sha256": "cb9480f356cf66b9cddd0f6cff464dbcc72aa07ebd3fa0cf845fc6174c245aec"
+    },
+    "055_第一乐章｜01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 336265,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0055.pdf",
+      "sha256": "8fe1bb55ede5af9f817fbd9486fb0e17e7088ef59e520f8e04ede6a8bee332e9"
+    },
+    "056_第一乐章｜02_曲笛1–2_固定调_带主旋律.pdf": {
+      "bytes": 323641,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0056.pdf",
+      "sha256": "edd2bc59a9b620561cd64a6c7fb67023402385a914c96ea27337fb59fbd4d717"
+    },
+    "057_第一乐章｜03_新笛1–2_固定调_带主旋律.pdf": {
+      "bytes": 324366,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0057.pdf",
+      "sha256": "4711f6537f39d11647f941d043b856f005aaa805b45822b01a05d250d654d3ad"
+    },
+    "058_第一乐章｜04_高音笙1–3_固定调_带主旋律.pdf": {
+      "bytes": 331717,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0058.pdf",
+      "sha256": "d3ccbcf81a04afa8c9665efa605ac56c48572f4032d1f855c4774a9215457929"
+    },
+    "059_第一乐章｜05_中音笙1–2_固定调_带主旋律.pdf": {
+      "bytes": 324800,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0059.pdf",
+      "sha256": "d1afcc89f758ad7e788c64ad97ab82396b52c30d7aaaef3df5c06974d3987ba3"
+    },
+    "060_第一乐章｜06_低音笙1_固定调_带主旋律.pdf": {
+      "bytes": 304121,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0060.pdf",
+      "sha256": "c01d112b9912f1475274ea60363b8dc4837e77fdc688e3f05c3fa6b23c1e7f07"
+    },
+    "061_第一乐章｜07_高音唢呐1–3_固定调_带主旋律.pdf": {
+      "bytes": 297732,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0061.pdf",
+      "sha256": "86cc7f8dfc5f15281ed444a0f894fa6f64bc9e317c65adb57f24520639c44436"
+    },
+    "062_第一乐章｜08_中音唢呐1–2_固定调_带主旋律.pdf": {
+      "bytes": 292979,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0062.pdf",
+      "sha256": "2c6c5ac4633fdf9dcad248ecdb269c54a35dd2c4efb87613874e41e7d3c60d57"
+    },
+    "063_第一乐章｜09_低音唢呐1_固定调_带主旋律.pdf": {
+      "bytes": 288617,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0063.pdf",
+      "sha256": "fca81f6b1b4d5220a682f92a57d92b883b54392aee919db4055795e3b6e7f96e"
+    },
+    "064_第一乐章｜10_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 289609,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0064.pdf",
+      "sha256": "0b1652aab325a66bff98d70293f2ba0bac653ed5772a1d2cb8bec9921cc4055a"
+    },
+    "065_第一乐章｜11_打击乐2（大军鼓）_固定调_带主旋律.pdf": {
+      "bytes": 283506,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0065.pdf",
+      "sha256": "3fa51bb7a40c2b30f27b6c1a4884f19d7db88176429ae46f79bf8b72b17d7d21"
+    },
+    "066_第一乐章｜12_打击乐3（五排鼓／管钟）_固定调_带主旋律.pdf": {
+      "bytes": 294921,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0066.pdf",
+      "sha256": "f803514f0d820002bfbbdc5b24291b186e171177871ff4fcd3918e0d47dd4213"
+    },
+    "067_第一乐章｜13_打击乐4（小军鼓）_固定调_带主旋律.pdf": {
+      "bytes": 285462,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0067.pdf",
+      "sha256": "41e89675454cd729fb4fab433ee22576d69b1f1e4721073b7dcbeb5d3356b861"
+    },
+    "068_第一乐章｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_固定调_带主旋律.pdf": {
+      "bytes": 302441,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0068.pdf",
+      "sha256": "2e539075f8d902de8d1cf1a122eeb35653c78e692358cbbd3b724c31ea9d3a1a"
+    },
+    "069_第一乐章｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_固定调_带主旋律.pdf": {
+      "bytes": 302103,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0069.pdf",
+      "sha256": "15c1a9334f558f4116f50b575b9b23cd731d182e65b4b1570f3c2a6ce58e1f39"
+    },
+    "070_第一乐章｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_固定调_带主旋律.pdf": {
+      "bytes": 311830,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0070.pdf",
+      "sha256": "ca89dfdd751b091dcd3cf311332347c6ca99486b990f335de95da2831ff5cd08"
+    },
+    "071_第一乐章｜17_柳琴1–2_固定调_带主旋律.pdf": {
+      "bytes": 350702,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0071.pdf",
+      "sha256": "ef40e1afa8a480adb65b66ea6ff3e8d9eaaa2c570e50891e988f919c865e2f9d"
+    },
+    "072_第一乐章｜18_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 337038,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0072.pdf",
+      "sha256": "add2bd0c865c77834e8dead68051b6d466cb1dd6a95851af1158027272a7a14e"
+    },
+    "073_第一乐章｜19_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 319475,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0073.pdf",
+      "sha256": "aa0f8f7dbfef807b4d7d434e951e71291dc723e20291645dec4246a1761c3442"
+    },
+    "074_第一乐章｜20_中阮_固定调_带主旋律.pdf": {
+      "bytes": 366984,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0074.pdf",
+      "sha256": "100b3dbaa144f011bdeb835c845aef710fa8af6bce1a52f7a75ab297ec0a4523"
+    },
+    "075_第一乐章｜21_大阮／三弦_固定调_带主旋律.pdf": {
+      "bytes": 348797,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0075.pdf",
+      "sha256": "9e2be82daf3d6e7d6094fd2b9491b72a076a89e926825d2cbc21b6cc4306b68e"
+    },
+    "076_第一乐章｜22_竖琴_固定调_带主旋律.pdf": {
+      "bytes": 354448,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0076.pdf",
+      "sha256": "b39a1360e5ec75c5b92759f84077a3319f9754db0adc647b31c2bb89df51aa5c"
+    },
+    "077_第一乐章｜23_高胡_固定调_带主旋律.pdf": {
+      "bytes": 369651,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0077.pdf",
+      "sha256": "7de1d215d36e5026a1114b0582549e22c7b7ffc7009c9adc5208ef066859b0d3"
+    },
+    "078_第一乐章｜24_二胡_固定调_带主旋律.pdf": {
+      "bytes": 350515,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0078.pdf",
+      "sha256": "0aad855f175987109fde4885cb6cfc8f6859afa6b0b3166c521f3770a62421b1"
+    },
+    "079_第一乐章｜25_中胡_固定调_带主旋律.pdf": {
+      "bytes": 330323,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0079.pdf",
+      "sha256": "63558f42a91766ffe21c6eef024ea2a21251b29df16a49b9115e833f7b918937"
+    },
+    "080_第一乐章｜26_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 352035,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0080.pdf",
+      "sha256": "675309d1cd4b964eb5c3f70acc4df35d0418a27072c18d9d59e1012128942bd6"
+    },
+    "081_第一乐章｜27_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 342007,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0081.pdf",
+      "sha256": "c063cac37c3373e60b818a3e84493226c4ba8ce94f91bd8377168efe5e92003f"
+    },
+    "082_第一乐章｜01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 334836,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0082.pdf",
+      "sha256": "92adcc7e1e3a4f849aafb1c04f71b6be771ac8371203a5cda4d687a35bc6be98"
+    },
+    "083_第一乐章｜02_曲笛1–2_首调_带主旋律.pdf": {
+      "bytes": 314676,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0083.pdf",
+      "sha256": "c858c41a78d5bdb6eb990cd03140df30e656c5517062063821f5f91377a6ebc7"
+    },
+    "084_第一乐章｜03_新笛1–2_首调_带主旋律.pdf": {
+      "bytes": 320142,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0084.pdf",
+      "sha256": "7afb68adddf302a8b661e05e60bdec90c72429de6561528741b631aca5d7811a"
+    },
+    "085_第一乐章｜04_高音笙1–3_首调_带主旋律.pdf": {
+      "bytes": 324693,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0085.pdf",
+      "sha256": "f10f1fe55671a5fb6d937666fca095d689ee9a980901741df23036b15e159232"
+    },
+    "086_第一乐章｜05_中音笙1–2_首调_带主旋律.pdf": {
+      "bytes": 317409,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0086.pdf",
+      "sha256": "4b799af97f3c38f8470f752b8de023558bc5b2cad5461d88e742fab913b9e8c6"
+    },
+    "087_第一乐章｜06_低音笙1_首调_带主旋律.pdf": {
+      "bytes": 305524,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0087.pdf",
+      "sha256": "8e50c08593038b1bcd99382a0292be453918e067d2eaec1e93ebfee91fb6e2b2"
+    },
+    "088_第一乐章｜07_高音唢呐1–3_首调_带主旋律.pdf": {
+      "bytes": 293759,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0088.pdf",
+      "sha256": "6ef178ca5c0ea503e2f73c258d04eba8652e1fcabea0ab832d19830c56fb88da"
+    },
+    "089_第一乐章｜08_中音唢呐1–2_首调_带主旋律.pdf": {
+      "bytes": 291887,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0089.pdf",
+      "sha256": "15b99f660a3783edbc69bee0b623c9da210ab0a001e49607c0f048ec47c3d28c"
+    },
+    "090_第一乐章｜09_低音唢呐1_首调_带主旋律.pdf": {
+      "bytes": 291300,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0090.pdf",
+      "sha256": "40f040f04e20a163d6458a3ef506f7c3c9f1869f77452defc2596de5dc126df6"
+    },
+    "091_第一乐章｜10_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 291897,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0091.pdf",
+      "sha256": "dffa17fa616452179a42c47bb91830f51375539885a28272c085a8e669d3d7d2"
+    },
+    "092_第一乐章｜11_打击乐2（大军鼓）_首调_带主旋律.pdf": {
+      "bytes": 285217,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0092.pdf",
+      "sha256": "7d7b9b5ee28077ef1a3c5b6b68d977179735ee1dd0a6b33555c8057a9c7edac8"
+    },
+    "093_第一乐章｜12_打击乐3（五排鼓／管钟）_首调_带主旋律.pdf": {
+      "bytes": 294512,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0093.pdf",
+      "sha256": "bda380e48a679f12b4b2a217c35862af29a889b6f462acb1a166780ecfef2d38"
+    },
+    "094_第一乐章｜13_打击乐4（小军鼓）_首调_带主旋律.pdf": {
+      "bytes": 285633,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0094.pdf",
+      "sha256": "57df787c7cdb755b480eb6506dd40861966b5bc84354a82321fd5a8309f9158c"
+    },
+    "095_第一乐章｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_首调_带主旋律.pdf": {
+      "bytes": 301536,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0095.pdf",
+      "sha256": "5a7e6f64db943649cf4950456447019e56f145c626e01d3f9a66b7d2397201d4"
+    },
+    "096_第一乐章｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_首调_带主旋律.pdf": {
+      "bytes": 301956,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0096.pdf",
+      "sha256": "59b50d556f2b9918ca78470e9aabb0706d633dbb108f5bf1c947f7949030674f"
+    },
+    "097_第一乐章｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_首调_带主旋律.pdf": {
+      "bytes": 308589,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0097.pdf",
+      "sha256": "202531c31998309cbdfbb527a52e425fd3b3259e179df4a013b6764eaf988742"
+    },
+    "098_第一乐章｜17_柳琴1–2_首调_带主旋律.pdf": {
+      "bytes": 345753,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0098.pdf",
+      "sha256": "4298a4c50aa53988c5ebf0fb9c46e1c4f9f39a5957490ad85d87fb5b1d66dc70"
+    },
+    "099_第一乐章｜18_琵琶_首调_带主旋律.pdf": {
+      "bytes": 327625,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0099.pdf",
+      "sha256": "81ded2e7bae797cee574c1689a4de0073fc0e5435795d048154d245ee8b356cf"
+    },
+    "100_第一乐章｜19_扬琴_首调_带主旋律.pdf": {
+      "bytes": 326190,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0100.pdf",
+      "sha256": "44e14ab2ca389bf135d80429207749dcb3c6c98ab8fc587948eb6c654e170483"
+    },
+    "101_第一乐章｜20_中阮_首调_带主旋律.pdf": {
+      "bytes": 361923,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0101.pdf",
+      "sha256": "5f0af4db22bf0be2a575ff91a127b39fcfe5900bd1c4a934619d632bf31a5a89"
+    },
+    "102_第一乐章｜21_大阮／三弦_首调_带主旋律.pdf": {
+      "bytes": 350584,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0102.pdf",
+      "sha256": "4efdb4bfc021fbe66c7f385d315eb735cc51c066ab228d6e8955e389af9c41fc"
+    },
+    "103_第一乐章｜22_竖琴_首调_带主旋律.pdf": {
+      "bytes": 353608,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0103.pdf",
+      "sha256": "7cdddc388d56158675a693f69f989d6cecfaa25dff41083790c4d0343454fc20"
+    },
+    "104_第一乐章｜23_高胡_首调_带主旋律.pdf": {
+      "bytes": 367086,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0104.pdf",
+      "sha256": "6880a377586e766c20b06a925cca2a756fcc0ea1bf846fb79be11cbd09fe1040"
+    },
+    "105_第一乐章｜24_二胡_首调_带主旋律.pdf": {
+      "bytes": 342371,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0105.pdf",
+      "sha256": "501de9b5eaf5b3b9894e756710e204ecd893b8f4deb601d45e2c40fa9a4dd6c2"
+    },
+    "106_第一乐章｜25_中胡_首调_带主旋律.pdf": {
+      "bytes": 335971,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0106.pdf",
+      "sha256": "80fd50fed1ab2162f0386007bd38654760e71c899edc2b54433b3ebae79c8a32"
+    },
+    "107_第一乐章｜26_大提琴_首调_带主旋律.pdf": {
+      "bytes": 355822,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0107.pdf",
+      "sha256": "a9dc950cc194bb70302f47f7207475e0d52287712aa9a658137cb6d299808609"
+    },
+    "108_第一乐章｜27_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 344114,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0108.pdf",
+      "sha256": "c85ffb45a7b7a30b4fafad257c8440cfe578d533a370d7cf3d6651db19b78673"
+    },
+    "109_第二乐章｜01_梆笛_固定调_带主旋律.pdf": {
+      "bytes": 587009,
+      "pages": 16,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0109.pdf",
+      "sha256": "f9ea44081e95fbd1df70d1205b5ca999d0d19ff7911e263474ca9bc064ee8dac"
+    },
+    "110_第二乐章｜02_曲笛1–2_固定调_带主旋律.pdf": {
+      "bytes": 580983,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0110.pdf",
+      "sha256": "0259024fb08729516ed40f8e5c27b9ad7c48400268881943c9662ff3e7c06b41"
+    },
+    "111_第二乐章｜03_新笛1–2_固定调_带主旋律.pdf": {
+      "bytes": 609036,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0111.pdf",
+      "sha256": "8963ea79725bd042146cfdc0c341cff3b292e95837ac0bbcfdbdbc48df66c350"
+    },
+    "112_第二乐章｜04_高音笙1–3_固定调_带主旋律.pdf": {
+      "bytes": 675175,
+      "pages": 21,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0112.pdf",
+      "sha256": "eeaf61a7d2eb3008148960f60d6304832bd41db8d7797df852881d35a7d2ac12"
+    },
+    "113_第二乐章｜05_中音笙1–2_固定调_带主旋律.pdf": {
+      "bytes": 646038,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0113.pdf",
+      "sha256": "a4a142763c1130563ac9385e2a0156892b76ea0dd0d6c5bac04f5de415e4abda"
+    },
+    "114_第二乐章｜06_低音笙1_固定调_带主旋律.pdf": {
+      "bytes": 557963,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0114.pdf",
+      "sha256": "f909157ab7657a16be936c32235a952773b67060dd6929bb804a9aa584f57e98"
+    },
+    "115_第二乐章｜07_高音唢呐1–3_固定调_带主旋律.pdf": {
+      "bytes": 550938,
+      "pages": 16,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0115.pdf",
+      "sha256": "96ca8a80fbea77048adfebb2b585af54e2bdbaa274dff3137d8f3d7c26f47041"
+    },
+    "116_第二乐章｜08_中音唢呐1–2_固定调_带主旋律.pdf": {
+      "bytes": 480182,
+      "pages": 14,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0116.pdf",
+      "sha256": "a1b52eb198aee3c1f12eae2aa8589e6ba839bc618c35ec42427ca4ffebe348fe"
+    },
+    "117_第二乐章｜09_低音唢呐1_固定调_带主旋律.pdf": {
+      "bytes": 497094,
+      "pages": 14,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0117.pdf",
+      "sha256": "acc17ee49b6194d526f9bfe8451873b3f03d6054d6e107c85b493fefdc82fe97"
+    },
+    "118_第二乐章｜10_定音鼓_固定调_带主旋律.pdf": {
+      "bytes": 494186,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0118.pdf",
+      "sha256": "217c2bdf0653792f8972d1c3a521ea46c3ca5cccae36bd07f475364d85ab704e"
+    },
+    "119_第二乐章｜11_打击乐2（大军鼓）_固定调_带主旋律.pdf": {
+      "bytes": 461732,
+      "pages": 16,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0119.pdf",
+      "sha256": "fe15e571c13ff031fac809937ab84afebe87058a8b1097654bda998b86c8d813"
+    },
+    "120_第二乐章｜12_打击乐3（五排鼓／管钟）_固定调_带主旋律.pdf": {
+      "bytes": 497428,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0120.pdf",
+      "sha256": "76c2a8d7479f5a7060ab98400e471eafe1155f958516269e8a7e99c858bc8759"
+    },
+    "121_第二乐章｜13_打击乐4（小军鼓）_固定调_带主旋律.pdf": {
+      "bytes": 466767,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0121.pdf",
+      "sha256": "0a654e395d1f45951782cb34487aff10f0e3ffe268540753c67eb3e07459ed1d"
+    },
+    "122_第二乐章｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_固定调_带主旋律.pdf": {
+      "bytes": 504235,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0122.pdf",
+      "sha256": "daf83d4de21ca5a5d3939cc273c8bc76eb8329344fd56564e8375a0dd580d9f2"
+    },
+    "123_第二乐章｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_固定调_带主旋律.pdf": {
+      "bytes": 495146,
+      "pages": 19,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0123.pdf",
+      "sha256": "15bb352ade16deac1dc7cc65c3acb634af5059df354d617f357914537f000b66"
+    },
+    "124_第二乐章｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_固定调_带主旋律.pdf": {
+      "bytes": 590835,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0124.pdf",
+      "sha256": "c44401cd3e882861b7fd181255fa84b1615b4c20ecbb2cd5b53088b82367474e"
+    },
+    "125_第二乐章｜17_柳琴1–2_固定调_带主旋律.pdf": {
+      "bytes": 724958,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0125.pdf",
+      "sha256": "a89f40e65bf4a38c90dd25bb9dab7ee67e568b4a782cb3a20e4d839fb5daef65"
+    },
+    "126_第二乐章｜18_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 655006,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0126.pdf",
+      "sha256": "37205eaf654d4475630c4925cd8e8ba024794f5eb9e9644a18d4461e6767800c"
+    },
+    "127_第二乐章｜19_扬琴_固定调_带主旋律.pdf": {
+      "bytes": 578313,
+      "pages": 17,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0127.pdf",
+      "sha256": "b8b65e845f7eafa0364649bc0b8aff90ccb1dbfc0ff4d3cd9d2ef06989d7f0d7"
+    },
+    "128_第二乐章｜20_中阮_固定调_带主旋律.pdf": {
+      "bytes": 619525,
+      "pages": 17,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0128.pdf",
+      "sha256": "31c7b534dc6a990cb2649f19a5bdb8fc0e127334b6c27a9c6f4f1fc1ef3d6b73"
+    },
+    "129_第二乐章｜21_大阮／三弦_固定调_带主旋律.pdf": {
+      "bytes": 637210,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0129.pdf",
+      "sha256": "e0b1e4b776f63d2ab2172f574eed228547227fbd957099f4f9f078f19043a764"
+    },
+    "130_第二乐章｜22_竖琴_固定调_带主旋律.pdf": {
+      "bytes": 695150,
+      "pages": 26,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0130.pdf",
+      "sha256": "4266c01457a76840754ab55e62aa26f77fb6ec6f01932cc6ef1a8367e35d5d14"
+    },
+    "131_第二乐章｜23_高胡_固定调_带主旋律.pdf": {
+      "bytes": 743400,
+      "pages": 19,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0131.pdf",
+      "sha256": "adb2f7f0aae69b85671b80e5caa8be2ec4f4c6d6580eb117d2ec357c5b794cf1"
+    },
+    "132_第二乐章｜24_二胡_固定调_带主旋律.pdf": {
+      "bytes": 666132,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0132.pdf",
+      "sha256": "d42fcf67fc488aec3d4960874751becce74fa7a33ebdba508e6ee3636242bdf9"
+    },
+    "133_第二乐章｜25_中胡_固定调_带主旋律.pdf": {
+      "bytes": 600019,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0133.pdf",
+      "sha256": "33e5a0e469da2ea02562fa4673c83ae728e620b3b1f640cfccab260032d28779"
+    },
+    "134_第二乐章｜26_大提琴_固定调_带主旋律.pdf": {
+      "bytes": 646929,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0134.pdf",
+      "sha256": "073d0b147c60562c7e53b3f5186ef5a2c0f2d48a972983ff74b7332ffcf7540e"
+    },
+    "135_第二乐章｜27_低音提琴_固定调_带主旋律.pdf": {
+      "bytes": 607360,
+      "pages": 17,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0135.pdf",
+      "sha256": "76866a60cc7d7e14fbd07cd20f13cf853467820aec6eded0a545129876301385"
+    },
+    "136_第二乐章｜01_梆笛_首调_带主旋律.pdf": {
+      "bytes": 522109,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0136.pdf",
+      "sha256": "6940065a4b3d5bcd604ec6ead39adf4574d5eb560ba3a74bec8a1c0ce4684632"
+    },
+    "137_第二乐章｜02_曲笛1–2_首调_带主旋律.pdf": {
+      "bytes": 536671,
+      "pages": 17,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0137.pdf",
+      "sha256": "b966bb0548d84c5189b63f9b8fb03f0b9b186394dbd705be42cd82459b76b486"
+    },
+    "138_第二乐章｜03_新笛1–2_首调_带主旋律.pdf": {
+      "bytes": 522020,
+      "pages": 17,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0138.pdf",
+      "sha256": "5a2dfa918b6b5a142e88f9a21ee630b8e490640967884298c019c6ad5b399327"
+    },
+    "139_第二乐章｜04_高音笙1–3_首调_带主旋律.pdf": {
+      "bytes": 576478,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0139.pdf",
+      "sha256": "7ba1596cd0a75c2466fd7b4799d6c2cbb5d209f7412d9ba56991727495c5530c"
+    },
+    "140_第二乐章｜05_中音笙1–2_首调_带主旋律.pdf": {
+      "bytes": 552211,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0140.pdf",
+      "sha256": "e997cd6ab7273ef228c9b88de5c252713dc45347a03495686fdf08feb66eca11"
+    },
+    "141_第二乐章｜06_低音笙1_首调_带主旋律.pdf": {
+      "bytes": 536235,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0141.pdf",
+      "sha256": "e2e6bf7b91337fa5325b545d0bf26a0a3acbeca61f9687bb796e95213cf518e4"
+    },
+    "142_第二乐章｜07_高音唢呐1–3_首调_带主旋律.pdf": {
+      "bytes": 491275,
+      "pages": 16,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0142.pdf",
+      "sha256": "e89777d17ef8deee84921fb0df6161bc39e0968899ef5b20d95209f5ea8f2ece"
+    },
+    "143_第二乐章｜08_中音唢呐1–2_首调_带主旋律.pdf": {
+      "bytes": 449399,
+      "pages": 14,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0143.pdf",
+      "sha256": "f68c9b538ccf993bb11c3d277681e2bef14ce6998cd9ddce054ebf0830b59664"
+    },
+    "144_第二乐章｜09_低音唢呐1_首调_带主旋律.pdf": {
+      "bytes": 463922,
+      "pages": 13,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0144.pdf",
+      "sha256": "a748e29dd6b5c4a67a1c8fad14e85de222ecfb30f2585b033b942f332015128e"
+    },
+    "145_第二乐章｜10_定音鼓_首调_带主旋律.pdf": {
+      "bytes": 463484,
+      "pages": 14,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0145.pdf",
+      "sha256": "a9bc55c4c18cde28784ee5175425f68f9fcc8b395e308cbcdc4ddf0ff277bfe3"
+    },
+    "146_第二乐章｜11_打击乐2（大军鼓）_首调_带主旋律.pdf": {
+      "bytes": 424225,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0146.pdf",
+      "sha256": "70871bc2ae02f78b853867198f502e6ea141700859ddf94ec77cf2616fc46c54"
+    },
+    "147_第二乐章｜12_打击乐3（五排鼓／管钟）_首调_带主旋律.pdf": {
+      "bytes": 455333,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0147.pdf",
+      "sha256": "f7605bca0f894e06d85fcda8975899114e5329d278f7f991dfc40c698a52cdd5"
+    },
+    "148_第二乐章｜13_打击乐4（小军鼓）_首调_带主旋律.pdf": {
+      "bytes": 429525,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0148.pdf",
+      "sha256": "f1215b36d896ef02a30af2f59420e6961b387a77f9b0127711a4402cda8b13aa"
+    },
+    "149_第二乐章｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_首调_带主旋律.pdf": {
+      "bytes": 462694,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0149.pdf",
+      "sha256": "d0cbc705404d3b2c33de1612ee4ca71a7ef54a31f78e0303b20e11991943be4a"
+    },
+    "150_第二乐章｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_首调_带主旋律.pdf": {
+      "bytes": 454048,
+      "pages": 19,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0150.pdf",
+      "sha256": "96a1104df735ae13bc5a309ebc516798fed8d52138d173c03797217f28ab391c"
+    },
+    "151_第二乐章｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_首调_带主旋律.pdf": {
+      "bytes": 534446,
+      "pages": 21,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0151.pdf",
+      "sha256": "e2aa2e2dcae614b83f38d4036b747640d48e738c70572e45f4edf6283594edbd"
+    },
+    "152_第二乐章｜17_柳琴1–2_首调_带主旋律.pdf": {
+      "bytes": 635422,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0152.pdf",
+      "sha256": "171544796f9d2ba4953ee6a6d5b0d0f634e630c87c25b721caf71e0bf4ad4590"
+    },
+    "153_第二乐章｜18_琵琶_首调_带主旋律.pdf": {
+      "bytes": 566878,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0153.pdf",
+      "sha256": "e2fe04843ca0697316329397da9613fcf61eca133d33ea824ee06e6d99ddec34"
+    },
+    "154_第二乐章｜19_扬琴_首调_带主旋律.pdf": {
+      "bytes": 563210,
+      "pages": 17,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0154.pdf",
+      "sha256": "a9220f87138bcb99dcb09f2a3f4bdcd48dc07c7e37e9d65b98c5b468d87bf7e6"
+    },
+    "155_第二乐章｜20_中阮_首调_带主旋律.pdf": {
+      "bytes": 540177,
+      "pages": 16,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0155.pdf",
+      "sha256": "a50b827949c56bbb14d828281265ee7a6feedc8ef2505a9c3f14d1d5b2075afe"
+    },
+    "156_第二乐章｜21_大阮／三弦_首调_带主旋律.pdf": {
+      "bytes": 621915,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0156.pdf",
+      "sha256": "070288ef8b34565bb4ef625cdfa45b21413b3c0939348666ac72756d88530868"
+    },
+    "157_第二乐章｜22_竖琴_首调_带主旋律.pdf": {
+      "bytes": 660943,
+      "pages": 25,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0157.pdf",
+      "sha256": "545ec999e686fdc7620b086a09e82aad6cfa1a84a48c85ce414f6aef1a51ea46"
+    },
+    "158_第二乐章｜23_高胡_首调_带主旋律.pdf": {
+      "bytes": 648736,
+      "pages": 17,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0158.pdf",
+      "sha256": "47a4183132acc54286cb0996e1878de6628bb26fe2dc509eae83940f6452224b"
+    },
+    "159_第二乐章｜24_二胡_首调_带主旋律.pdf": {
+      "bytes": 585348,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0159.pdf",
+      "sha256": "6bf4732b9fe012fa9446af7888dca43ff3e3b4fec65689e1ecefc53c85243451"
+    },
+    "160_第二乐章｜25_中胡_首调_带主旋律.pdf": {
+      "bytes": 620243,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0160.pdf",
+      "sha256": "18fd4851e06566a80d11bc12a2ba35c978610ea00736de93da84bcdade72405b"
+    },
+    "161_第二乐章｜26_大提琴_首调_带主旋律.pdf": {
+      "bytes": 640722,
+      "pages": 18,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0161.pdf",
+      "sha256": "7bbcd57e5b112ab8f7c4c2a30cce112e311d7b153d9fd482d564a4f19d3a728e"
+    },
+    "162_第二乐章｜27_低音提琴_首调_带主旋律.pdf": {
+      "bytes": 597905,
+      "pages": 17,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0162.pdf",
+      "sha256": "ba73a703273d49f6bbeac6b941256df864aa74d33b9e658bf410830c10e938b2"
+    },
+    "163_全曲｜01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 469642,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0163.pdf",
+      "sha256": "f53d170c6eb37ff3a268f37f20797c676ed07cb8ff0b97919bc599d721d9fcd9"
+    },
+    "164_全曲｜02_曲笛1–2_固定调_不带主旋律.pdf": {
+      "bytes": 435127,
+      "pages": 11,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0164.pdf",
+      "sha256": "cb5dd3596f0af82c065470fdcf5fb776ae38870f77fccd13b7d25d8b4dddf57e"
+    },
+    "165_全曲｜03_新笛1–2_固定调_不带主旋律.pdf": {
+      "bytes": 461548,
+      "pages": 11,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0165.pdf",
+      "sha256": "43558698685e92bebe6a07714387ab9ee09a15baadd63d25d0e4ea79d7d0896e"
+    },
+    "166_全曲｜04_高音笙1–3_固定调_不带主旋律.pdf": {
+      "bytes": 619447,
+      "pages": 14,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0166.pdf",
+      "sha256": "3b175fe687660e95e37dcf4af3ec9483ac939f4eadb4400c0f081d753c22bc0e"
+    },
+    "167_全曲｜05_中音笙1–2_固定调_不带主旋律.pdf": {
+      "bytes": 507125,
+      "pages": 13,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0167.pdf",
+      "sha256": "346ab58e2ded37f8d15822595430be0a73883b3f3bdb28bbe568a55f7c41c445"
+    },
+    "168_全曲｜06_低音笙1_固定调_不带主旋律.pdf": {
+      "bytes": 389586,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0168.pdf",
+      "sha256": "03919c5b0909ae9301269d4bc399373746539a342d2f80bf668a7205fe7adc0a"
+    },
+    "169_全曲｜07_高音唢呐1–3_固定调_不带主旋律.pdf": {
+      "bytes": 368191,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0169.pdf",
+      "sha256": "2ef066b549e9770d5c4855d4d19261dfc1c65e7ae026cbf583a0c5bf49c80970"
+    },
+    "170_全曲｜08_中音唢呐1–2_固定调_不带主旋律.pdf": {
+      "bytes": 293812,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0170.pdf",
+      "sha256": "8e31f00d35e6f813254994ebb0dbaf070290df26079d935574ff2e1c12f568b7"
+    },
+    "171_全曲｜09_低音唢呐1_固定调_不带主旋律.pdf": {
+      "bytes": 285771,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0171.pdf",
+      "sha256": "3ea2508f381113761fc7f1e6780077a349d5abc64d6c742fc81c685dac1a1084"
+    },
+    "172_全曲｜10_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 279925,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0172.pdf",
+      "sha256": "5999bd010049c1e36eb795a3c4856baf9835cb1e2ffc501edcf155d3b7b24149"
+    },
+    "173_全曲｜11_打击乐2（大军鼓）_固定调_不带主旋律.pdf": {
+      "bytes": 236470,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0173.pdf",
+      "sha256": "6a57279668dfbcdeb967aec2e8d8cb237bfbd587d8fba74f2334f4942b30e033"
+    },
+    "174_全曲｜12_打击乐3（五排鼓／管钟）_固定调_不带主旋律.pdf": {
+      "bytes": 294496,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0174.pdf",
+      "sha256": "c4d5880c2df193d4572e55696fbc928ceb2c930245e81f2cd82ecb2fec834dd9"
+    },
+    "175_全曲｜13_打击乐4（小军鼓）_固定调_不带主旋律.pdf": {
+      "bytes": 241726,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0175.pdf",
+      "sha256": "44b8ea0abd09edc3b31ccc9f718ee3305a32db8d3d8c208d0f074159c0f15d72"
+    },
+    "176_全曲｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_固定调_不带主旋律.pdf": {
+      "bytes": 302846,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0176.pdf",
+      "sha256": "02ce4278317fb8ed270588a846877c5da5466012c28798e86c22b3b5491e1466"
+    },
+    "177_全曲｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_固定调_不带主旋律.pdf": {
+      "bytes": 314711,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0177.pdf",
+      "sha256": "4eb010902f6a0acc8910fd4981201312b9c7ad24c9cce786ae08a30cbedea506"
+    },
+    "178_全曲｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_固定调_不带主旋律.pdf": {
+      "bytes": 416621,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0178.pdf",
+      "sha256": "a232ee5852cb5c489b8d45adb69bc6a71fe1c9a6a3c4141d974d8c0f28a4a760"
+    },
+    "179_全曲｜17_柳琴1–2_固定调_不带主旋律.pdf": {
+      "bytes": 581687,
+      "pages": 13,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0179.pdf",
+      "sha256": "59273837058aef5cbc2c12e063f721c2f2aebb01d98d5dd5bd6ef5da451528d6"
+    },
+    "180_全曲｜18_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 503438,
+      "pages": 13,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0180.pdf",
+      "sha256": "f07b9acea0963e59a7fd3ba35bbe380819614f76c646c43afbfc0385960e18bb"
+    },
+    "181_全曲｜19_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 404797,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0181.pdf",
+      "sha256": "10ad87445279ac1c77e4d44a80509e06d48cf844d1ab7e4c5fe99e6529f8fa61"
+    },
+    "182_全曲｜20_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 519325,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0182.pdf",
+      "sha256": "b5a62bbfc835a87523e641ed69844452b15c32d749ff4c73ac08c24bea03fe5c"
+    },
+    "183_全曲｜21_大阮／三弦_固定调_不带主旋律.pdf": {
+      "bytes": 520316,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0183.pdf",
+      "sha256": "00e417b08af1211dee80f56efaa1aedccd08386e2fee03b638641911afbf256f"
+    },
+    "184_全曲｜22_竖琴_固定调_不带主旋律.pdf": {
+      "bytes": 550157,
+      "pages": 19,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0184.pdf",
+      "sha256": "6f2870fffcdbf5c7be516b9c395bd55fef7a23770c422888c90c58f687da54ca"
+    },
+    "185_全曲｜23_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 630364,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0185.pdf",
+      "sha256": "090f84bd8f967546879cb4ef1791b37a76b6a70da14ef583afe73a502712c187"
+    },
+    "186_全曲｜24_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 536460,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0186.pdf",
+      "sha256": "bb3e0f081e88411d0c05df7d73d688e6aae6795ca5fc0ceef7d35b5b97014121"
+    },
+    "187_全曲｜25_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 436492,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0187.pdf",
+      "sha256": "071a3e68c88a9194f6d77d602c9c0846743794c8f7d6f1abda435e7f20fc32d8"
+    },
+    "188_全曲｜26_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 533268,
+      "pages": 13,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0188.pdf",
+      "sha256": "ca2094270b17fd47934c71b1c1f30c5fa68c31e1c29546d8141a76e8e161c10a"
+    },
+    "189_全曲｜27_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 483933,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0189.pdf",
+      "sha256": "c22a79558ec71137c32a04b1816e3c248c797e115f6a3b0f726b51400ff6f57e"
+    },
+    "190_全曲｜01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 451507,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0190.pdf",
+      "sha256": "9ee0c27cf9cdec6578ead658abc979a39b1c984bf380c668a9e536ef3110b1d5"
+    },
+    "191_全曲｜02_曲笛1–2_首调_不带主旋律.pdf": {
+      "bytes": 433110,
+      "pages": 11,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0191.pdf",
+      "sha256": "c3205a65cf3c98306e5c1ce433ddb037f6d37599a094809b198a3aa4384a9a65"
+    },
+    "192_全曲｜03_新笛1–2_首调_不带主旋律.pdf": {
+      "bytes": 419851,
+      "pages": 11,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0192.pdf",
+      "sha256": "827fac2019a36f05987d9d7d3dfdbcd7e215e672bf94efcc555d15acd21d69d4"
+    },
+    "193_全曲｜04_高音笙1–3_首调_不带主旋律.pdf": {
+      "bytes": 481258,
+      "pages": 13,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0193.pdf",
+      "sha256": "a9a7beb2ea3f42f69233e749c26cb5a976632d9b91d28987455a860b336157c7"
+    },
+    "194_全曲｜05_中音笙1–2_首调_不带主旋律.pdf": {
+      "bytes": 449122,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0194.pdf",
+      "sha256": "297e0c0a6fbe8aeecf5d719d974f1c849cfe1ee03a68e629535d3417c2c1868d"
+    },
+    "195_全曲｜06_低音笙1_首调_不带主旋律.pdf": {
+      "bytes": 418303,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0195.pdf",
+      "sha256": "d2e2b9104c9d9142861e59cc971fe0d084e2ba52d6cf918e5812f0a7e7a1ae7b"
+    },
+    "196_全曲｜07_高音唢呐1–3_首调_不带主旋律.pdf": {
+      "bytes": 354935,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0196.pdf",
+      "sha256": "1a04fc9e153eafa960a14da90cc48801929eae970b532a32306ca2caf5278342"
+    },
+    "197_全曲｜08_中音唢呐1–2_首调_不带主旋律.pdf": {
+      "bytes": 290801,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0197.pdf",
+      "sha256": "d88e25404c984408d062c58b270172b6ff2ed11b79b8c6c55eb68b2c9e666ab1"
+    },
+    "198_全曲｜09_低音唢呐1_首调_不带主旋律.pdf": {
+      "bytes": 327572,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0198.pdf",
+      "sha256": "77f611f25c91a585cdef97b03b2bcf0cac8120283f380668601f6044ac68fb75"
+    },
+    "199_全曲｜10_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 302449,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0199.pdf",
+      "sha256": "426734770ec5809afd3faad67140f5bc8a9715e56380fe706256e6ddfd707164"
+    },
+    "200_全曲｜11_打击乐2（大军鼓）_首调_不带主旋律.pdf": {
+      "bytes": 229223,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0200.pdf",
+      "sha256": "01b16f6a26041f2fc312cab79edf73e3b52f7a7ea230a282e7115805d0453330"
+    },
+    "201_全曲｜12_打击乐3（五排鼓／管钟）_首调_不带主旋律.pdf": {
+      "bytes": 273025,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0201.pdf",
+      "sha256": "12b973acae30fdde0de3dfce1b273184eaf56ff3f39ae885217e0267a8c3a5bf"
+    },
+    "202_全曲｜13_打击乐4（小军鼓）_首调_不带主旋律.pdf": {
+      "bytes": 234335,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0202.pdf",
+      "sha256": "7e54fe597e22674bc090fe57fe8af4e06d64b9136f6021e4532ff73c5fbe12ea"
+    },
+    "203_全曲｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_首调_不带主旋律.pdf": {
+      "bytes": 282699,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0203.pdf",
+      "sha256": "25fec524d9b35985286d2f7e441338511dbb0e4773ef9ef337a090b77ff673ea"
+    },
+    "204_全曲｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_首调_不带主旋律.pdf": {
+      "bytes": 315869,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0204.pdf",
+      "sha256": "6375812d2bf723aa988355848fc298bde1a8aa73cbabb94e5cfce96877578c63"
+    },
+    "205_全曲｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_首调_不带主旋律.pdf": {
+      "bytes": 404866,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0205.pdf",
+      "sha256": "67fd2d38ec9da2af49ee89b4f79c6a5935b32b2416bb904ce285221a82102192"
+    },
+    "206_全曲｜17_柳琴1–2_首调_不带主旋律.pdf": {
+      "bytes": 538488,
+      "pages": 13,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0206.pdf",
+      "sha256": "190d2bef64be9513b1f71943a7c15675b11160641dc8d8a8f2cbfd1936239c3d"
+    },
+    "207_全曲｜18_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 456314,
+      "pages": 13,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0207.pdf",
+      "sha256": "439f0e4afc4b4b590df643e02e4015988c524f1ca0111524b0546ae837341873"
+    },
+    "208_全曲｜19_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 446191,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0208.pdf",
+      "sha256": "a8a3c5f33a2b908b129c55b1b843ada163c344b2742e6f9d1d9b82e0409cfaa6"
+    },
+    "209_全曲｜20_中阮_首调_不带主旋律.pdf": {
+      "bytes": 484256,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0209.pdf",
+      "sha256": "af191696e47db322e1454b0cf26c96092798d7293ac766bf5465645652e46baa"
+    },
+    "210_全曲｜21_大阮／三弦_首调_不带主旋律.pdf": {
+      "bytes": 552975,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0210.pdf",
+      "sha256": "939c4816d50fa95f2a7481db761ee71b165f4091f300e97eb75bcb51605ce35c"
+    },
+    "211_全曲｜22_竖琴_首调_不带主旋律.pdf": {
+      "bytes": 560286,
+      "pages": 20,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0211.pdf",
+      "sha256": "4f53dba5dfe182bece71010cd43c0c543f526fd67aa1c6791984b0ce490e0e63"
+    },
+    "212_全曲｜23_高胡_首调_不带主旋律.pdf": {
+      "bytes": 585422,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0212.pdf",
+      "sha256": "c1a91ba72bbcf57c8874870a565c0a469de39e728fb4b6c60181ab379c78ad3d"
+    },
+    "213_全曲｜24_二胡_首调_不带主旋律.pdf": {
+      "bytes": 495613,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0213.pdf",
+      "sha256": "5f17607e6775a53f5da5205d67d9fdb30e803f9f930e236dc373b1bd5d2eb499"
+    },
+    "214_全曲｜25_中胡_首调_不带主旋律.pdf": {
+      "bytes": 509742,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0214.pdf",
+      "sha256": "9c569dc0064227536338b090127f4563b208a1e44dab4b48d74468b15992a4b4"
+    },
+    "215_全曲｜26_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 581163,
+      "pages": 14,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0215.pdf",
+      "sha256": "700dda9a44b756c433d57fb641a360b7af5329389c1a31600a353c975176391d"
+    },
+    "216_全曲｜27_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 526505,
+      "pages": 12,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0216.pdf",
+      "sha256": "ccb571aa7f97c12d54756d63401db3a4a5764e5c8570d322ce7baa707f62f8ef"
+    },
+    "217_第一乐章｜01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 209766,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0217.pdf",
+      "sha256": "6cd2f0f3ac623d2ca6b6d65f7923231f96943ef0ead8389da27e2d44e252bf7f"
+    },
+    "218_第一乐章｜02_曲笛1–2_固定调_不带主旋律.pdf": {
+      "bytes": 186321,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0218.pdf",
+      "sha256": "6c7d495d77704d05d81f9011c383da75db9f4e6bb768d338b1d6c0d4fd7f2a72"
+    },
+    "219_第一乐章｜03_新笛1–2_固定调_不带主旋律.pdf": {
+      "bytes": 186865,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0219.pdf",
+      "sha256": "2788d699404a2fdca4f4ca76c38fe573e49d197dfdfe06bc5e2aba9bdd41b189"
+    },
+    "220_第一乐章｜04_高音笙1–3_固定调_不带主旋律.pdf": {
+      "bytes": 206576,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0220.pdf",
+      "sha256": "4ff23fc2f18765517562b28faab409c78f5e717895b6ad2b096079ea1f19a5ce"
+    },
+    "221_第一乐章｜05_中音笙1–2_固定调_不带主旋律.pdf": {
+      "bytes": 198287,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0221.pdf",
+      "sha256": "fb617f7d5b9649d9b57dd97c5283747946fab9212edd33b7e7ba92136cc38f77"
+    },
+    "222_第一乐章｜06_低音笙1_固定调_不带主旋律.pdf": {
+      "bytes": 166942,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0222.pdf",
+      "sha256": "d10fca63359a883cf1750da23a6c5b621d35fd800ec79d3ccd39eafca2852a06"
+    },
+    "223_第一乐章｜07_高音唢呐1–3_固定调_不带主旋律.pdf": {
+      "bytes": 158536,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0223.pdf",
+      "sha256": "357c3e20474dd686f692f264f13e518cfc9f460fc82a2063838b601a8b34cc88"
+    },
+    "224_第一乐章｜08_中音唢呐1–2_固定调_不带主旋律.pdf": {
+      "bytes": 153672,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0224.pdf",
+      "sha256": "19da648f0a8e4f88b1fbd37ea7a7c57ab0bd155f81c37ae9a79dc0a109984add"
+    },
+    "225_第一乐章｜09_低音唢呐1_固定调_不带主旋律.pdf": {
+      "bytes": 128857,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0225.pdf",
+      "sha256": "9204b321596b22a0d2646552db37ec5fa711b8c3864d97a1d1e41edd021f247a"
+    },
+    "226_第一乐章｜10_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 130249,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0226.pdf",
+      "sha256": "6ff6cec1be3578903f79230b0ef39b5c4333159beb019352fe54990bc65c5e4e"
+    },
+    "227_第一乐章｜11_打击乐2（大军鼓）_固定调_不带主旋律.pdf": {
+      "bytes": 121464,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0227.pdf",
+      "sha256": "9cfed40f5648f3ad78b2bc900b7ab84e5d1349432cebabf8016a0504c70e9d17"
+    },
+    "228_第一乐章｜12_打击乐3（五排鼓／管钟）_固定调_不带主旋律.pdf": {
+      "bytes": 142662,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0228.pdf",
+      "sha256": "b5499874c59c536bb27eae96e16d37fe3cd5f017024693f3b770cf86c2a3b5c0"
+    },
+    "229_第一乐章｜13_打击乐4（小军鼓）_固定调_不带主旋律.pdf": {
+      "bytes": 123176,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0229.pdf",
+      "sha256": "083318f5816aa7605a3c53ff048a4ba34c8dc4e4b3d75545e6a454d2d7f791fe"
+    },
+    "230_第一乐章｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_固定调_不带主旋律.pdf": {
+      "bytes": 151565,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0230.pdf",
+      "sha256": "4b79b6991b2c28c7856b481e15ca2082c5174891ef7dc948b4805d0d78808187"
+    },
+    "231_第一乐章｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_固定调_不带主旋律.pdf": {
+      "bytes": 171205,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0231.pdf",
+      "sha256": "936e3f16eedc311f4be3e3cb25ffe7f4f5f9b618710068850a7a22d76f14570f"
+    },
+    "232_第一乐章｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_固定调_不带主旋律.pdf": {
+      "bytes": 169166,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0232.pdf",
+      "sha256": "a74a77a888d3a7aa2ab07798b63a090bfcf241c58117e46bc2411f8725d80745"
+    },
+    "233_第一乐章｜17_柳琴1–2_固定调_不带主旋律.pdf": {
+      "bytes": 213314,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0233.pdf",
+      "sha256": "c6387bd3efae7dd865ff79ff2024fb74630bf5d3bda5247b53cbc9e3ab9d9f21"
+    },
+    "234_第一乐章｜18_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 202504,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0234.pdf",
+      "sha256": "20433dc144ff95d5f7f3a410732896303e2e0e7080bb6e4f906b0620a636d811"
+    },
+    "235_第一乐章｜19_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 184995,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0235.pdf",
+      "sha256": "7803ea7b5864e8139f940ae664a1756c4a83a7bfd6aaa2629a8170e7e24e7d16"
+    },
+    "236_第一乐章｜20_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 231624,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0236.pdf",
+      "sha256": "079eb5cd581ebce05661220a0869344113e3342f0f39d29a9dcb8dacc2a84622"
+    },
+    "237_第一乐章｜21_大阮／三弦_固定调_不带主旋律.pdf": {
+      "bytes": 213443,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0237.pdf",
+      "sha256": "ad4ef5ace4d61b752ab5e6035bcd43cc5cc697f0728c0a14aaf6adb401d0aed1"
+    },
+    "238_第一乐章｜22_竖琴_固定调_不带主旋律.pdf": {
+      "bytes": 226559,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0238.pdf",
+      "sha256": "d74de846c9fab23d8670fcaec808af87226439360d8b5e2cff33803455ee01b8"
+    },
+    "239_第一乐章｜23_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 238844,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0239.pdf",
+      "sha256": "65578cdaaf9aa48e5b21dcf45192f414de24876e392bf60427a99d6e62ca155e"
+    },
+    "240_第一乐章｜24_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 219260,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0240.pdf",
+      "sha256": "1114e8227cab302a719019db84590eae7353cc763a2edf43141296f82d722a04"
+    },
+    "241_第一乐章｜25_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 197596,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0241.pdf",
+      "sha256": "4f06931d1b1f5e79d862e68afe1eb378269c94bd15d2e6e2ed96bb1065deb4ef"
+    },
+    "242_第一乐章｜26_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 217896,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0242.pdf",
+      "sha256": "2af210b74cc123009543d2a5110044a52375e5fa759bda72fcbf4983a7c1538c"
+    },
+    "243_第一乐章｜27_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 206887,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0243.pdf",
+      "sha256": "f95b4034ba0d96b61bb1c6fffb88cf47bfa5482548a285afc1c115d68af53be3"
+    },
+    "244_第一乐章｜01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 220177,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0244.pdf",
+      "sha256": "4dafa5f468a1bfd6480ddb91accfb7dcee52b6dcd16274615eb402ee0b559a62"
+    },
+    "245_第一乐章｜02_曲笛1–2_首调_不带主旋律.pdf": {
+      "bytes": 189552,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0245.pdf",
+      "sha256": "77a541d3e7b766c68c95c78e88aee4a49453fa109c90a76e8f92357c76efcc33"
+    },
+    "246_第一乐章｜03_新笛1–2_首调_不带主旋律.pdf": {
+      "bytes": 193504,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0246.pdf",
+      "sha256": "49d5bcbd28661d3b3ac44ecea60ffc8dff6665ecc09810f5875894bc1ba22a3a"
+    },
+    "247_第一乐章｜04_高音笙1–3_首调_不带主旋律.pdf": {
+      "bytes": 202836,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0247.pdf",
+      "sha256": "3ce74afb3410a7cfd725ad676d2b382e30b6544cf03fd735d279c45196179974"
+    },
+    "248_第一乐章｜05_中音笙1–2_首调_不带主旋律.pdf": {
+      "bytes": 194435,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0248.pdf",
+      "sha256": "cbb1085015b70ff8893510af7489f210eebdabbd355b4594bb174c82cf9ef9ff"
+    },
+    "249_第一乐章｜06_低音笙1_首调_不带主旋律.pdf": {
+      "bytes": 180445,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0249.pdf",
+      "sha256": "ecdc77ca0e02530867b4b197544efd335f9d4cf5f194e85bc88c2bf6d3b9e384"
+    },
+    "250_第一乐章｜07_高音唢呐1–3_首调_不带主旋律.pdf": {
+      "bytes": 166327,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0250.pdf",
+      "sha256": "d025ebb2f3ade548ef3b35e0fb44c8ed77301fc4e3ebea0dfa790971ab5a67be"
+    },
+    "251_第一乐章｜08_中音唢呐1–2_首调_不带主旋律.pdf": {
+      "bytes": 164247,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0251.pdf",
+      "sha256": "117197d306b62897315db6a363493c6ce9ffd7831c867c95a71fa006743df6a3"
+    },
+    "252_第一乐章｜09_低音唢呐1_首调_不带主旋律.pdf": {
+      "bytes": 164296,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0252.pdf",
+      "sha256": "94d7b45d110ceccb26d6872445ce2c844dc620e4723f21ed5237ea72dcfc67ee"
+    },
+    "253_第一乐章｜10_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 165416,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0253.pdf",
+      "sha256": "dcf354634562c619463120cd437e48c8e916e399b2f3138325dd54068c56a5f9"
+    },
+    "254_第一乐章｜11_打击乐2（大军鼓）_首调_不带主旋律.pdf": {
+      "bytes": 133543,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0254.pdf",
+      "sha256": "9625298c098367899c9202a9a69c86b8888e51bb3ea0ab1295b31a1682a2dcd0"
+    },
+    "255_第一乐章｜12_打击乐3（五排鼓／管钟）_首调_不带主旋律.pdf": {
+      "bytes": 144882,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0255.pdf",
+      "sha256": "c4331b5857753bd6d2360162da006074c7d196d8e9458fdbc30a40fd2a3e5bf1"
+    },
+    "256_第一乐章｜13_打击乐4（小军鼓）_首调_不带主旋律.pdf": {
+      "bytes": 135223,
+      "pages": 1,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0256.pdf",
+      "sha256": "936c12ad39f82236963ce305ae205c6a3a2b39b2c3f6536da296f57a28976b5f"
+    },
+    "257_第一乐章｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_首调_不带主旋律.pdf": {
+      "bytes": 153673,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0257.pdf",
+      "sha256": "ca80f645d1c17c6b87c18526c18ffd5164a1aadcd49ece7d6d1086559a75a43f"
+    },
+    "258_第一乐章｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_首调_不带主旋律.pdf": {
+      "bytes": 173782,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0258.pdf",
+      "sha256": "80ca2df9ae35f393055bd2062ebe56a47e2d8cba37c9be04ad8292ce8aea60a2"
+    },
+    "259_第一乐章｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_首调_不带主旋律.pdf": {
+      "bytes": 177981,
+      "pages": 2,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0259.pdf",
+      "sha256": "bf75b0c3f35adbfee31e75299075e8c88009d76e5590b4e8e688412c8a0b5f69"
+    },
+    "260_第一乐章｜17_柳琴1–2_首调_不带主旋律.pdf": {
+      "bytes": 221494,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0260.pdf",
+      "sha256": "daeb97c7af7ef41ad21fc9520163aeae807982786d794c42a959430436f24fc6"
+    },
+    "261_第一乐章｜18_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 204967,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0261.pdf",
+      "sha256": "503f2ad8c4d105bc75728e1a3f7908af02626e9ad431ec942103b4435d78bbaa"
+    },
+    "262_第一乐章｜19_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 203394,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0262.pdf",
+      "sha256": "e4d443bde4d62c6b67edfa6e0392e546d0f882f8016f5c4db45972e128ef805a"
+    },
+    "263_第一乐章｜20_中阮_首调_不带主旋律.pdf": {
+      "bytes": 238871,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0263.pdf",
+      "sha256": "0c9e91f0ad90ac8a1f45b170fafc09cc26ae25c3ba9d43881f6cd336140d838a"
+    },
+    "264_第一乐章｜21_大阮／三弦_首调_不带主旋律.pdf": {
+      "bytes": 227138,
+      "pages": 3,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0264.pdf",
+      "sha256": "731827a56419f2277cdb21c33e74009f25c49d5c03b8feb780e30d2e4883373b"
+    },
+    "265_第一乐章｜22_竖琴_首调_不带主旋律.pdf": {
+      "bytes": 229365,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0265.pdf",
+      "sha256": "d29ffe064682eb6db9810717f6e008ad68f4f6b803331dbc0f99db7673dd02c3"
+    },
+    "266_第一乐章｜23_高胡_首调_不带主旋律.pdf": {
+      "bytes": 247851,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0266.pdf",
+      "sha256": "821b1d59c658de36b66499ad6dfa0de61e71c0d564257b6ebdf4d5934e370d62"
+    },
+    "267_第一乐章｜24_二胡_首调_不带主旋律.pdf": {
+      "bytes": 222283,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0267.pdf",
+      "sha256": "be209b3a1ba5a5661b2ed0077551681bfcfd9cca11caa219d637561664b9394f"
+    },
+    "268_第一乐章｜25_中胡_首调_不带主旋律.pdf": {
+      "bytes": 213867,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0268.pdf",
+      "sha256": "90310c0742e5ecf62006cb7d70c9b09a952da96d8faf56cee305d964460644ee"
+    },
+    "269_第一乐章｜26_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 233143,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0269.pdf",
+      "sha256": "ee9fb7153f05d577bb18bcd8639cb04f55c05fbcc2b79c8f2861cf151cbb3f57"
+    },
+    "270_第一乐章｜27_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 220613,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0270.pdf",
+      "sha256": "d42a13379c8db11789b99edb78c3c6608cad15da36763aa83aaa1ab559385d3c"
+    },
+    "271_第二乐章｜01_梆笛_固定调_不带主旋律.pdf": {
+      "bytes": 336986,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0271.pdf",
+      "sha256": "0993494df94750bb761067b000c6e8a80915d97b8d2890568d00d9d132914484"
+    },
+    "272_第二乐章｜02_曲笛1–2_固定调_不带主旋律.pdf": {
+      "bytes": 325959,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0272.pdf",
+      "sha256": "3b7e1ee8dc1a1d447b22a631cf0c7f7c5992514facbef096f4158c3edf6ddfc4"
+    },
+    "273_第二乐章｜03_新笛1–2_固定调_不带主旋律.pdf": {
+      "bytes": 351836,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0273.pdf",
+      "sha256": "98c57fcd9c5ce7485d410e6e97cb7be708cadda9d5d6131cac951f839d1ad9ad"
+    },
+    "274_第二乐章｜04_高音笙1–3_固定调_不带主旋律.pdf": {
+      "bytes": 414652,
+      "pages": 11,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0274.pdf",
+      "sha256": "afd1eb14e6b38a95e3625b0cbedacd8541028bafb5d4f136a6c24ac6bc7b7edf"
+    },
+    "275_第二乐章｜05_中音笙1–2_固定调_不带主旋律.pdf": {
+      "bytes": 386016,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0275.pdf",
+      "sha256": "bed51056be47fc938c44b4348945e260890ffe1d1036c63683569bf37854c69a"
+    },
+    "276_第二乐章｜06_低音笙1_固定调_不带主旋律.pdf": {
+      "bytes": 300956,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0276.pdf",
+      "sha256": "b7d099d3809a97ffb7b4890131112c8357950a69bc4ee3b02d3faa0bd96f67ea"
+    },
+    "277_第二乐章｜07_高音唢呐1–3_固定调_不带主旋律.pdf": {
+      "bytes": 286767,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0277.pdf",
+      "sha256": "4af06390e9462c1424761276f1e8168452e214ca79e5a6016ba0a7a28cda5f11"
+    },
+    "278_第二乐章｜08_中音唢呐1–2_固定调_不带主旋律.pdf": {
+      "bytes": 218399,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0278.pdf",
+      "sha256": "87e9e1b62d4982c5c15b1889a3ae18ae1b1a6d64ed63b7870ae6115fa4d19f2e"
+    },
+    "279_第二乐章｜09_低音唢呐1_固定调_不带主旋律.pdf": {
+      "bytes": 235159,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0279.pdf",
+      "sha256": "c787fe26bc1538943805da9f2d9791463b5f2a6b016f18ab0382b3390ff7c344"
+    },
+    "280_第二乐章｜10_定音鼓_固定调_不带主旋律.pdf": {
+      "bytes": 209545,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0280.pdf",
+      "sha256": "7681f0c5a86a1277eb69444b3618ae86294797f398f2c914c63db3dc164d69c6"
+    },
+    "281_第二乐章｜11_打击乐2（大军鼓）_固定调_不带主旋律.pdf": {
+      "bytes": 193261,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0281.pdf",
+      "sha256": "834a214743dc4069cc0a37499ef93b42ad41b9e106327a8dbd8ec3694174e4b9"
+    },
+    "282_第二乐章｜12_打击乐3（五排鼓／管钟）_固定调_不带主旋律.pdf": {
+      "bytes": 230144,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0282.pdf",
+      "sha256": "86a6889c94e5a2ccf619248c5c5091e8155111ea79f37c67c04d40a23c027943"
+    },
+    "283_第二乐章｜13_打击乐4（小军鼓）_固定调_不带主旋律.pdf": {
+      "bytes": 196795,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0283.pdf",
+      "sha256": "eb91e1566ec75db327494f7b3011b41f4f12278c1d97a7ac6aee4b2fcd520508"
+    },
+    "284_第二乐章｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_固定调_不带主旋律.pdf": {
+      "bytes": 213497,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0284.pdf",
+      "sha256": "a16db2bef017715df1deca1b39eafec2abdf2e94c92164302107e908153e56dd"
+    },
+    "285_第二乐章｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_固定调_不带主旋律.pdf": {
+      "bytes": 205748,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0285.pdf",
+      "sha256": "b021b5980cdf5d050b022b1dc4f6356ae9cd72654181bf1ed26fbbb830b38c6b"
+    },
+    "286_第二乐章｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_固定调_不带主旋律.pdf": {
+      "bytes": 307346,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0286.pdf",
+      "sha256": "e09d0ca59d72f1a0fdcd6cfe0c5fe1a217993f450ec87184186060f6fefd2a65"
+    },
+    "287_第二乐章｜17_柳琴1–2_固定调_不带主旋律.pdf": {
+      "bytes": 465088,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0287.pdf",
+      "sha256": "580dac84d5bc1a6fcf2118be449bbcbaf70ca7d524ec262665e4a0da1d42abd2"
+    },
+    "288_第二乐章｜18_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 397617,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0288.pdf",
+      "sha256": "249562a8d032175932018738cbcc8d4399630a308925adbdab7eb78e4b59321e"
+    },
+    "289_第二乐章｜19_扬琴_固定调_不带主旋律.pdf": {
+      "bytes": 316474,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0289.pdf",
+      "sha256": "5350e47c38fc4ddb8f9bb751135eeb28a1ea77d74bd60e6bddc9daa040a3611e"
+    },
+    "290_第二乐章｜20_中阮_固定调_不带主旋律.pdf": {
+      "bytes": 364833,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0290.pdf",
+      "sha256": "dee5730eac999997d159537b30d87c6030466b10bb66b8c6e40950325f7c891d"
+    },
+    "291_第二乐章｜21_大阮／三弦_固定调_不带主旋律.pdf": {
+      "bytes": 384036,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0291.pdf",
+      "sha256": "55bb21f22e49c3e1a439cfe659c6ae423c79c1d482f78de5d708c6e7cd28b050"
+    },
+    "292_第二乐章｜22_竖琴_固定调_不带主旋律.pdf": {
+      "bytes": 405398,
+      "pages": 14,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0292.pdf",
+      "sha256": "6e8f271e7d22cf452b43c95aaddc8f2d3433ff6b860d1fcdcb260192b2f8dbbc"
+    },
+    "293_第二乐章｜23_高胡_固定调_不带主旋律.pdf": {
+      "bytes": 488225,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0293.pdf",
+      "sha256": "13c2a65ac407010d1a375996c1fa4c1b35b8b11f72fd1e3524601a8fe9c66d2a"
+    },
+    "294_第二乐章｜24_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 413905,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0294.pdf",
+      "sha256": "4f35e7e7ae290a71fd55de8875db8554669a9f072da2ce4410e2781ca63e9428"
+    },
+    "295_第二乐章｜25_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 335601,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0295.pdf",
+      "sha256": "23b59320999497b3b426eaf82bd2d48af79b535047dfef3fe5bcdd93949ef8ec"
+    },
+    "296_第二乐章｜26_大提琴_固定调_不带主旋律.pdf": {
+      "bytes": 392578,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0296.pdf",
+      "sha256": "fd7809a25fb776501174b89fa66f8df18b3a91cf4a500660bf1c2f3480108850"
+    },
+    "297_第二乐章｜27_低音提琴_固定调_不带主旋律.pdf": {
+      "bytes": 354242,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0297.pdf",
+      "sha256": "b9ae0838ffc437cce04ae953cd07928a2fd2243182f55e35f38fe473a6f0b580"
+    },
+    "298_第二乐章｜01_梆笛_首调_不带主旋律.pdf": {
+      "bytes": 311856,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0298.pdf",
+      "sha256": "b617c91758746326b4ed1ea23f44f915fb10bec3b62e3efbdc282211d9cc05b8"
+    },
+    "299_第二乐章｜02_曲笛1–2_首调_不带主旋律.pdf": {
+      "bytes": 323049,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0299.pdf",
+      "sha256": "1b2ff90307576cf905e0730ba3cba3ade0edebb9b54abe27116b62b4ed55818a"
+    },
+    "300_第二乐章｜03_新笛1–2_首调_不带主旋律.pdf": {
+      "bytes": 305838,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0300.pdf",
+      "sha256": "00749a3acd3e2999aa400e564fad651487aa68b50a50b3f8ad588d2d156e7343"
+    },
+    "301_第二乐章｜04_高音笙1–3_首调_不带主旋律.pdf": {
+      "bytes": 356745,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0301.pdf",
+      "sha256": "0def9d42cef80c7335e9e27825bc87d692e823a20bd0508098841918625d8751"
+    },
+    "302_第二乐章｜05_中音笙1–2_首调_不带主旋律.pdf": {
+      "bytes": 332996,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0302.pdf",
+      "sha256": "da73053b42b142e485622546094ed8701eb5febe2135fcbf417b83390ea420f9"
+    },
+    "303_第二乐章｜06_低音笙1_首调_不带主旋律.pdf": {
+      "bytes": 316162,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0303.pdf",
+      "sha256": "589a187745daa6e0970c0dd9068876e7b251389b0f4bdf9cb43132c208158500"
+    },
+    "304_第二乐章｜07_高音唢呐1–3_首调_不带主旋律.pdf": {
+      "bytes": 266869,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0304.pdf",
+      "sha256": "769d48384cca7bb0a0f096d8bfdb45655045c1372a51621a7231f99125743be2"
+    },
+    "305_第二乐章｜08_中音唢呐1–2_首调_不带主旋律.pdf": {
+      "bytes": 226117,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0305.pdf",
+      "sha256": "a948eba4e7d5e11816df8753c384d2bfee71a71c17c758f9e98f18d337ea0596"
+    },
+    "306_第二乐章｜09_低音唢呐1_首调_不带主旋律.pdf": {
+      "bytes": 241549,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0306.pdf",
+      "sha256": "01a740d4a23fddd58c155726d4e7f97d84b4436e9943ceb3049a88d7fe82cab6"
+    },
+    "307_第二乐章｜10_定音鼓_首调_不带主旋律.pdf": {
+      "bytes": 219028,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0307.pdf",
+      "sha256": "ce71c7fba5be393d40ef752478293d3750f4b393e2eac79b12755a797bc86f08"
+    },
+    "308_第二乐章｜11_打击乐2（大军鼓）_首调_不带主旋律.pdf": {
+      "bytes": 173923,
+      "pages": 5,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0308.pdf",
+      "sha256": "87057912c85556caff65ef85b583dffe95420e37d224072dd7c4e12697ca4755"
+    },
+    "309_第二乐章｜12_打击乐3（五排鼓／管钟）_首调_不带主旋律.pdf": {
+      "bytes": 206449,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0309.pdf",
+      "sha256": "0b80d8092e13323fa26da4c5f4a2e140603fa2374f95f90750deaf899c0a9fc3"
+    },
+    "310_第二乐章｜13_打击乐4（小军鼓）_首调_不带主旋律.pdf": {
+      "bytes": 177345,
+      "pages": 4,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0310.pdf",
+      "sha256": "0dced4ad0a8239fcbb07734b8eaf6003fe90103b4c58b35f5d947584b14f56fe"
+    },
+    "311_第二乐章｜14_打击乐5（五木鱼／钟琴／云锣／大钹）_首调_不带主旋律.pdf": {
+      "bytes": 191238,
+      "pages": 7,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0311.pdf",
+      "sha256": "a4e4a2608a8a533cd2c8f2ef2a40dee567a9fcc5a838215d52a1c16862b39b31"
+    },
+    "312_第二乐章｜15_打击乐6（吊钹／三角铁／颤音琴／响板／大钹）_首调_不带主旋律.pdf": {
+      "bytes": 204265,
+      "pages": 6,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0312.pdf",
+      "sha256": "c5d2d01c277c70217d5d8cdf0d4e6922747b56a1f327ea28bb4c9ba6eef238a1"
+    },
+    "313_第二乐章｜16_打击乐7（木琴／钟琴／管钟／大锣／颤音琴）_首调_不带主旋律.pdf": {
+      "bytes": 289114,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0313.pdf",
+      "sha256": "0cb377291bc078bae074760fbe61ec76764e64ddcf17d5027de37100bf429b83"
+    },
+    "314_第二乐章｜17_柳琴1–2_首调_不带主旋律.pdf": {
+      "bytes": 416047,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0314.pdf",
+      "sha256": "3974184a76ce9588fc4c8a7f5e647e002891679d7997ef5b4519f6990446c8ed"
+    },
+    "315_第二乐章｜18_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 350336,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0315.pdf",
+      "sha256": "59e1588a6ffd5377b917daeabf2a57d9db0a5a9c628099a6948efad1d3b8dd6f"
+    },
+    "316_第二乐章｜19_扬琴_首调_不带主旋律.pdf": {
+      "bytes": 341775,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0316.pdf",
+      "sha256": "6b553f954e3d9be68f51d8996f453bc561ac87a2ee91f01f0ac6c43ab950311c"
+    },
+    "317_第二乐章｜20_中阮_首调_不带主旋律.pdf": {
+      "bytes": 324823,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0317.pdf",
+      "sha256": "0966c4de970016403ac65677e7b8aff06beea5087699928fdf321249ec777462"
+    },
+    "318_第二乐章｜21_大阮／三弦_首调_不带主旋律.pdf": {
+      "bytes": 405338,
+      "pages": 9,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0318.pdf",
+      "sha256": "5f8a546bc3e74c7a9046d71477f6edc115b738af39feff77d26e11d0abe7d0c0"
+    },
+    "319_第二乐章｜22_竖琴_首调_不带主旋律.pdf": {
+      "bytes": 412731,
+      "pages": 15,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0319.pdf",
+      "sha256": "525e38b3d58ddccc3c3767435e9181665207afb605ac73c05c83528b01ebf5c9"
+    },
+    "320_第二乐章｜23_高胡_首调_不带主旋律.pdf": {
+      "bytes": 436582,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0320.pdf",
+      "sha256": "473d725bbeda3b6a342b19c48c8af5815690cf2711979982969d5519641d68e7"
+    },
+    "321_第二乐章｜24_二胡_首调_不带主旋律.pdf": {
+      "bytes": 372341,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0321.pdf",
+      "sha256": "e3e45123adea4227482b4587e5bbe18ea64a54490231840199a5584f9176a546"
+    },
+    "322_第二乐章｜25_中胡_首调_不带主旋律.pdf": {
+      "bytes": 394886,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0322.pdf",
+      "sha256": "fd9860c735723d1903eae97e904fc9c6117f4d1507af6788865f34ce0fa9500e"
+    },
+    "323_第二乐章｜26_大提琴_首调_不带主旋律.pdf": {
+      "bytes": 425177,
+      "pages": 10,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0323.pdf",
+      "sha256": "17186f4a8f4b5dbcd0d52be9b2c4684da76e16d2058adc7330469eea9edf7ded"
+    },
+    "324_第二乐章｜27_低音提琴_首调_不带主旋律.pdf": {
+      "bytes": 383091,
+      "pages": 8,
+      "path": "parts/sizhu-jiaoxiang/minyue-jianpu-gb2025-sizhu-jiaoxiang-20261210-v1-34b64da08820e2d8/0324.pdf",
+      "sha256": "158aab3dcfdc16820597c88168f953efb99b64106cb562f2b6c81ea4b7ad393d"
+    }
+  },
   "spring-suite": {
     "001_第1乐章 杜鹃花开｜01_梆笛 I、II_固定调_带主旋律.pdf": {
       "bytes": 237354,
