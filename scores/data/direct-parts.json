@@ -64257,6 +64257,200 @@
       "sha256": "c53a16ba1389e1960dce73cc018586dcacbaeeaf1f4c46f08d95fda37de29446"
     }
   },
+  "shahai-yijing": {
+    "沙海艺境_中胡_固定调_不带主旋律.pdf": {
+      "bytes": 261150,
+      "pages": 10,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0022.pdf",
+      "sha256": "94a577f6ece0837a4320438f13f82705ecae77a139d35decfd31ff67137435a8"
+    },
+    "沙海艺境_中胡_固定调_带主旋律.pdf": {
+      "bytes": 378260,
+      "pages": 21,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0006.pdf",
+      "sha256": "251a955ffbc86e3e62505aee54990cbb1acbaf27c63235980f6f53f76be0b2f5"
+    },
+    "沙海艺境_中胡_首调_不带主旋律.pdf": {
+      "bytes": 259634,
+      "pages": 10,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0030.pdf",
+      "sha256": "a6bd49162101a0e30750b55764644d2e86e75331c28d7d3118f23a4ae1b5ae27"
+    },
+    "沙海艺境_中胡_首调_带主旋律.pdf": {
+      "bytes": 373767,
+      "pages": 21,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0014.pdf",
+      "sha256": "78036364a56dba88ba80f98bc22d7c636c47ebcf181115704a245417f154657d"
+    },
+    "沙海艺境_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 275745,
+      "pages": 10,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0021.pdf",
+      "sha256": "e210c19bb0492e1c1dee41bd3c199d94050dc30a4859edcee9f751ea8e5e00dd"
+    },
+    "沙海艺境_二胡_固定调_带主旋律.pdf": {
+      "bytes": 396375,
+      "pages": 21,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0005.pdf",
+      "sha256": "06b08501e29edd29e111462f4928bf307e646bfb96a55cc357b7c067e60c24fa"
+    },
+    "沙海艺境_二胡_首调_不带主旋律.pdf": {
+      "bytes": 271089,
+      "pages": 10,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0029.pdf",
+      "sha256": "2dc431a03eb463f0d82cf3350f4583bba6b99cf165aada09460483729da52f12"
+    },
+    "沙海艺境_二胡_首调_带主旋律.pdf": {
+      "bytes": 388735,
+      "pages": 21,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0013.pdf",
+      "sha256": "2571f350cc40f08e2a465f2193cf9f897d04f5a90b555cba55c489e5b1651a83"
+    },
+    "沙海艺境_大阮_固定调_不带主旋律.pdf": {
+      "bytes": 233343,
+      "pages": 9,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0020.pdf",
+      "sha256": "51a6d309c64ed7461e5792da5da8026c70ead2230328283147ed87f00856acb3"
+    },
+    "沙海艺境_大阮_固定调_带主旋律.pdf": {
+      "bytes": 368007,
+      "pages": 21,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0004.pdf",
+      "sha256": "08d14821c2f5db7392b21d97918a8f1b66b3957fa4eb764801a984c1737ab8ff"
+    },
+    "沙海艺境_大阮_首调_不带主旋律.pdf": {
+      "bytes": 238159,
+      "pages": 9,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0028.pdf",
+      "sha256": "387f03ecd4d20e10e2173d3577c1198c926017a8832842e22326d78a0d16590b"
+    },
+    "沙海艺境_大阮_首调_带主旋律.pdf": {
+      "bytes": 369931,
+      "pages": 21,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0012.pdf",
+      "sha256": "5ebdad3e66bb3d2d89cd8bd6a81dccb773cca814e21f2e6c9d5acf74bd80985b"
+    },
+    "沙海艺境_打击乐Ⅰ_固定调配套_带提示.pdf": {
+      "bytes": 1640940,
+      "pages": 10,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0007.pdf",
+      "sha256": "3eea8d990374b8ec3ce7738a325908e81ec3248dacdcb79598fdb567696dd138"
+    },
+    "沙海艺境_打击乐Ⅰ_固定调配套_无提示.pdf": {
+      "bytes": 524329,
+      "pages": 4,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0023.pdf",
+      "sha256": "a44d1f8c228a658d5be7c21de3e23decea3622770472b0b2db22ff9c77824224"
+    },
+    "沙海艺境_打击乐Ⅰ_首调配套_带提示.pdf": {
+      "bytes": 1640908,
+      "pages": 10,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0015.pdf",
+      "sha256": "825462a4de94088cf11160fe375e2631f0c1c739cebef356d92f02d785f5d78e"
+    },
+    "沙海艺境_打击乐Ⅰ_首调配套_无提示.pdf": {
+      "bytes": 524329,
+      "pages": 4,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0031.pdf",
+      "sha256": "db2bdd3c8bbdd8e7ef3af5eb4f02b362b1d4c44ea28c47de6a1daec0e0838913"
+    },
+    "沙海艺境_打击乐Ⅱ_固定调配套_带提示.pdf": {
+      "bytes": 1440224,
+      "pages": 9,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0008.pdf",
+      "sha256": "d0aefcaa5420a02d7cdf9d2a83883db8fb616c629d9c7d70947c16a172c77fc2"
+    },
+    "沙海艺境_打击乐Ⅱ_固定调配套_无提示.pdf": {
+      "bytes": 490422,
+      "pages": 4,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0024.pdf",
+      "sha256": "6a1f5a54b2e4c2dd141a55c8bbb919836d1b4be99ff203358d19c0ca4ed145fc"
+    },
+    "沙海艺境_打击乐Ⅱ_首调配套_带提示.pdf": {
+      "bytes": 1440160,
+      "pages": 9,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0016.pdf",
+      "sha256": "8d162df0870e0196da1040e44d02a1bb6c24f4f13efa182e050c252fd8f25243"
+    },
+    "沙海艺境_打击乐Ⅱ_首调配套_无提示.pdf": {
+      "bytes": 490406,
+      "pages": 4,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0032.pdf",
+      "sha256": "7a9235ef22b9f5431ea2521048db1e68314835cb17b9d84fcca9a8b0c0e4b119"
+    },
+    "沙海艺境_琵琶_固定调_不带主旋律.pdf": {
+      "bytes": 256561,
+      "pages": 16,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0018.pdf",
+      "sha256": "4f9d36a2f1ff1aee75f6b5ef37e0228e58a6d9938ac53d32b951d931a243b440"
+    },
+    "沙海艺境_琵琶_固定调_带主旋律.pdf": {
+      "bytes": 391077,
+      "pages": 30,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0002.pdf",
+      "sha256": "e520a323df003f614b030e3833c4e5503a65438b1fdb6d805c6808edc7168a25"
+    },
+    "沙海艺境_琵琶_首调_不带主旋律.pdf": {
+      "bytes": 254613,
+      "pages": 16,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0026.pdf",
+      "sha256": "9f989583c52b0950e196524f2612d9b526147c908ddcef0149431672369bc1ae"
+    },
+    "沙海艺境_琵琶_首调_带主旋律.pdf": {
+      "bytes": 386029,
+      "pages": 30,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0010.pdf",
+      "sha256": "0e32afe15e117e1978676a362224256c5c83a4d88cef9803bd8162ea814d8d7a"
+    },
+    "沙海艺境_笛箫_固定调_不带主旋律.pdf": {
+      "bytes": 259664,
+      "pages": 9,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0017.pdf",
+      "sha256": "d20f0dba557a3aca2fc838fbd4fcab58b26e926812b543cc754582130bb0cfea"
+    },
+    "沙海艺境_笛箫_固定调_带主旋律.pdf": {
+      "bytes": 388044,
+      "pages": 19,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0001.pdf",
+      "sha256": "19524c694da99c8d00875076c47252e125687b141554333bd982f6b5876c59f1"
+    },
+    "沙海艺境_笛箫_首调_不带主旋律.pdf": {
+      "bytes": 258660,
+      "pages": 9,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0025.pdf",
+      "sha256": "541e3572a4c2ec2db64ea59d179bca151a41e9e469155ead90ec77d6cc8f06b0"
+    },
+    "沙海艺境_笛箫_首调_带主旋律.pdf": {
+      "bytes": 383759,
+      "pages": 19,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0009.pdf",
+      "sha256": "2669d06274c87078c8e991325ea941f15ec58bfeabf97585c0a484adc3a0aa17"
+    },
+    "沙海艺境_筝_固定调_不带主旋律.pdf": {
+      "bytes": 302751,
+      "pages": 21,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0019.pdf",
+      "sha256": "40d0cfb29c04c377863741062912e39082c865a7157b4bc085e9e9dbfcbd1ba1"
+    },
+    "沙海艺境_筝_固定调_带主旋律.pdf": {
+      "bytes": 460514,
+      "pages": 43,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0003.pdf",
+      "sha256": "02650c4a8351edf2847fd507610767a96d4532bdde2213903f8cc6b6fa1161b8"
+    },
+    "沙海艺境_筝_首调_不带主旋律.pdf": {
+      "bytes": 303487,
+      "pages": 21,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0027.pdf",
+      "sha256": "977e78f6a6f37814bd10c2e14f0b8c9d066aaa032fd2d44e4ddb898c611bccfc"
+    },
+    "沙海艺境_筝_首调_带主旋律.pdf": {
+      "bytes": 458309,
+      "pages": 43,
+      "path": "parts/shahai-yijing/minyue-jianpu-gb2025-shahai-yijing-20261210-v1-da2afc94532f226c/0011.pdf",
+      "sha256": "5481630d8b91ecd6533e645daf22547991e5cc298fb804517d86ddfe1e7b7ed1"
+    }
+  },
   "shanyu-huan": {
     "山语·幻_二胡_固定调_不带主旋律.pdf": {
       "bytes": 228638,
@@ -94521,6 +94715,56 @@
       "pages": 10,
       "path": "parts/wusheng-zuqu/minyue-jianpu-20261127-1ff9086f1e3accdf/0592.pdf",
       "sha256": "4989c115928d6e985a95e6ccfccd4d81a157d14348874ca0a4eec1f83cd022ea"
+    }
+  },
+  "xiange-yin-piano": {
+    "弦歌吟_钢琴版_二胡_固定调_不带主旋律.pdf": {
+      "bytes": 180304,
+      "pages": 14,
+      "path": "parts/xiange-yin-piano/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1-ba3c68111b800232/0005.pdf",
+      "sha256": "53c3dafb345dfa88c50096e21ff0f57d3482e5d0f3220ffbe1ceada5391e5e99"
+    },
+    "弦歌吟_钢琴版_二胡_固定调_带主旋律.pdf": {
+      "bytes": 290972,
+      "pages": 27,
+      "path": "parts/xiange-yin-piano/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1-ba3c68111b800232/0001.pdf",
+      "sha256": "807978287f518f5ea158f6ca4a4cfb4beca488904a0bf24dc1a7ff28044d230c"
+    },
+    "弦歌吟_钢琴版_二胡_首调_不带主旋律.pdf": {
+      "bytes": 169528,
+      "pages": 14,
+      "path": "parts/xiange-yin-piano/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1-ba3c68111b800232/0007.pdf",
+      "sha256": "21bb1ecbbeb49392f7bc39b4e251a0072c3fe7546afbad2692a83de00de25c96"
+    },
+    "弦歌吟_钢琴版_二胡_首调_带主旋律.pdf": {
+      "bytes": 264600,
+      "pages": 27,
+      "path": "parts/xiange-yin-piano/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1-ba3c68111b800232/0003.pdf",
+      "sha256": "2331767316808751700b33f47831ce0880498ae6838d86e00c77c3510a682902"
+    },
+    "弦歌吟_钢琴版_钢琴_固定调_不带主旋律.pdf": {
+      "bytes": 342415,
+      "pages": 37,
+      "path": "parts/xiange-yin-piano/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1-ba3c68111b800232/0006.pdf",
+      "sha256": "0200f0950582b245acc86f588a5a28bd177af9610a82c658b4796fdcab9e8a46"
+    },
+    "弦歌吟_钢琴版_钢琴_固定调_带主旋律.pdf": {
+      "bytes": 468597,
+      "pages": 62,
+      "path": "parts/xiange-yin-piano/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1-ba3c68111b800232/0002.pdf",
+      "sha256": "47f9fbe65736e143ddce87ed07b249b79b2f03d1fe71215ee67476e18c42e578"
+    },
+    "弦歌吟_钢琴版_钢琴_首调_不带主旋律.pdf": {
+      "bytes": 361890,
+      "pages": 37,
+      "path": "parts/xiange-yin-piano/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1-ba3c68111b800232/0008.pdf",
+      "sha256": "778e37edd66a6324e0eed578ec7701401b94dffacb43cf7a1a74575f1858a5fa"
+    },
+    "弦歌吟_钢琴版_钢琴_首调_带主旋律.pdf": {
+      "bytes": 473658,
+      "pages": 62,
+      "path": "parts/xiange-yin-piano/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1-ba3c68111b800232/0004.pdf",
+      "sha256": "a0cfc73fe7e4fc2d41cbb5000f2071b15e5884754f8d67802ffbc2886b49478b"
     }
   },
   "xiangxi-fengqing": {

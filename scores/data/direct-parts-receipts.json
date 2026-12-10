@@ -266,6 +266,11 @@
       "indexSha256": "1f6002e4697f100e95509eb3bd80f924b2d9e060ba9abb3f3ff01a2471bcb896",
       "pdfObjectsSha256": "5dabc016be5d098fc8a7815fe08243214b126df815ad06773055c9c9c1cdec28"
     },
+    "shahai-yijing": {
+      "catalogueSha256": "fd115a7ba6ec49509ea48e7ef196ca144c8fa598020d473342912d236603a4ee",
+      "indexSha256": "47babe944b06e502c54ad15b765a8451a0109b129975cbe2b1e4f76e7b6226f9",
+      "pdfObjectsSha256": "65ed3033bd10c2b9d59ec41b123daefe6681d7ffe3198b1ff9c7bd5d2f9c043e"
+    },
     "shanyu-huan": {
       "catalogueSha256": "4958eb5ef531675f227bb8699a95b6cd68f0c762b1fcbcbb6c1c9e73a931a62b",
       "indexSha256": "cafccd8f13a5b45bf89faf674cc3a2e6f6ee79279e95292f92531d816f1a40b4",
@@ -330,6 +335,11 @@
       "catalogueSha256": "d38a4cdb8d5a0f7dea57ef75aceaa275fae61f43b9e8c20a46ce1d4f9fcc384e",
       "indexSha256": "070c3a1a49434e2c4d442d6d56a6c108742d20106e0692e9e3c2a79d025d9fc3",
       "pdfObjectsSha256": "58aa05aa6a34a3225b7d616dde2c61c1a0885e8cc110b82c9bde5cff2ec49ca5"
+    },
+    "xiange-yin-piano": {
+      "catalogueSha256": "4c3459dd7c2382e9764af2a19ee7f985d2d02b585cf3b944b179e5624ea50e84",
+      "indexSha256": "b37710b0191bfda054f917657a5c402b8c77d0bc2cdf161f5cd55cebf75c235e",
+      "pdfObjectsSha256": "cdd7e9391159d5d80010e705b7a5975a5c074a176c7ffe870e7564dbd82dcebe"
     },
     "xiangxi-fengqing": {
       "catalogueSha256": "941f52c6a7997c5e2326b0e41ad9ccd3ab2a8bd18a484b0914b7b2dbaa75385b",
