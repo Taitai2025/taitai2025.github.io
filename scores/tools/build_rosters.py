@@ -238,7 +238,11 @@ for _name in ["双镲", "小鼓"]:
 
 # These release filenames prefix the unchanged source voice with the title.
 WORK_FILE_TITLE_PREFIXES = {"zhushi": "竹石_", "chama-xuanduan": "茶马（选段）_"}
+WORK_FILE_TITLE_PREFIXES.update({
+    "mengwu-dunhuang": "梦舞敦煌_",
+})
 WORK_SOURCE_GROUPS.update({
+    "mengwu-dunhuang": {"笛子": (["笛"], [])},
     "zhushi": {"竹笛": (["笛"], [])},
     "chama-xuanduan": {"竹笛": (["笛"], []), "板胡独奏": (["板胡"], [])},
 })

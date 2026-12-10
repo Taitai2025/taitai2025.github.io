@@ -3806,6 +3806,35 @@
       ]
     },
     {
+      "id": "work:mengwu-dunhuang",
+      "slug": "mengwu-dunhuang",
+      "kind": "已发布简谱",
+      "title": "梦舞敦煌",
+      "url": "/scores/work/mengwu-dunhuang/",
+      "composer": "王瑞",
+      "ensemble": "笛子与琵琶",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+      "partCount": 8,
+      "instruments": [
+        "笛",
+        "琵琶"
+      ],
+      "movements": [
+        "全曲（连续单乐章，第1—194小节）"
+      ],
+      "summary": "两件乐器各四版，共8份独立简谱、141页音乐；合订本143页。另附29页矢量五线总谱、可编辑MusicXML/MXL、逐页SVG及校勘核对说明。",
+      "access": "需密码 · 联系维护者",
+      "quality": "已完成独立内容、转换与定稿版面核对，具体覆盖范围及编订说明随谱提供。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "open:shiliuban-xiansuo-beikao",
       "slug": "shiliuban-xiansuo-beikao",
       "kind": "原站开放谱本",

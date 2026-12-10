@@ -4080,5 +4080,72 @@
     "creditSource": "王建民作曲；依据维护者指定的77页久梦《莲花谣》古筝与钢琴曲谱同步演奏谱，署名及可见音乐按源保留。",
     "partCount": 8,
     "priority": 0
+  },
+  {
+    "title": "梦舞敦煌",
+    "slug": "mengwu-dunhuang",
+    "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+    "note": "全曲连续编排为第1—194小节。来源PDF共30页，第14、15页音乐重复；第15页叠有视频字幕。五线总谱保留29个不同音乐页，不重复演奏该段。",
+    "combined": [
+      {
+        "bytes": 2727905,
+        "sha256": "76562ca4ecb04540de9c23052c7a020a060827b73f2d55b67aa5c5148923faaf",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-mengwu-dunhuang-20261210-v1/mengwu-dunhuang-combined.pdf",
+        "label": "全部8份简谱分谱合订本",
+        "pages": 143
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 2563446,
+        "sha256": "a0e55643be81a1e2a8a7fe70d7b336630dbd1dcf3dba06ec24ce3d896dc7afb5",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-mengwu-dunhuang-20261210-v1/mengwu-dunhuang-parts-01.zip",
+        "label": "8份独立简谱 ZIP",
+        "count": 8
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 1949376,
+        "sha256": "4e220b52d28a71740f02378e7c76de35ab02971892cafcd5e5adbaca7b018a71",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-mengwu-dunhuang-20261210-v1/mengwu-dunhuang-staff-full-score.pdf",
+        "label": "全曲矢量五线谱总谱",
+        "pages": 29
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 9280885,
+        "sha256": "ac67647aec95728cd8c2bb6dd065e7d05b9fa5b63b4d754cb6f5d5fbcf507d31",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-mengwu-dunhuang-20261210-v1/mengwu-dunhuang-complete-protected.zip",
+        "label": "完整交付 ZIP · 含MusicXML、逐页SVG与校勘核对"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "王瑞",
+    "ensemble": "笛子与琵琶",
+    "tags": [
+      "梦舞敦煌",
+      "王瑞",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "连续全曲"
+    ],
+    "summary": "两件乐器各四版，共8份独立简谱、141页音乐；合订本143页。另附29页矢量五线总谱、可编辑MusicXML/MXL、逐页SVG及校勘核对说明。",
+    "quality": "已完成独立内容、转换与定稿版面核对，具体覆盖范围及编订说明随谱提供。",
+    "contentReview": "简谱与五线谱分别依GB/T 46845—2025、GB/T 46846—2025的已列适用条款核对。定稿独立版面组实际概览172个不同页面、核对合订与分册对应，并复验已确认的高风险位置；内容审查、结构转换检查与版面检查分别记录范围。源特殊写法和编辑性处理见完整包，不作第三方标准认证，尚未登记实际合奏试奏。",
+    "rights": "密码查阅；原作品及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱与矢量排印文件。",
+    "creditSource": "王瑞作曲；依据维护者指定的30页久梦曲谱同步总谱，原谱身份与编订处理随完整包说明。",
+    "movements": [
+      "全曲（连续单乐章，第1—194小节）"
+    ],
+    "partCount": 8,
+    "priority": 0
   }
 ]
