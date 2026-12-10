@@ -41,6 +41,7 @@ def render():
     names = {category: name for _, name, category, _ in BOARDS}
     names['announcements'] = '站务公告'
     snapshot = json.loads(SNAPSHOT.read_text(encoding='utf-8'))
+    initial_data = json.dumps(snapshot, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     initial = []
     for item in snapshot['threads']:
         number = int(item['number'])
@@ -62,6 +63,7 @@ def render():
         </form>
         <p class="meta" data-forum-status aria-live="polite">打开主题即可阅读。登录 GitHub 后可以发帖、回复和关注讨论。</p>
         <ul class="forum-threads" data-forum-list>{''.join(initial)}</ul>
+        <script type="application/json" data-forum-initial>{initial_data}</script>
       </section>
       <section class="forum-section" id="signature" aria-labelledby="signature-heading">
         <details class="forum-signature" data-forum-signature hidden><summary id="signature-heading">设置发帖签名</summary>

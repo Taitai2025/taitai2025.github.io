@@ -13,8 +13,14 @@
   const repository = 'https://github.com/Taitai2025/taitai2025.github.io/discussions/';
   const formatDate = new Intl.DateTimeFormat('zh-CN', {timeZone: 'Asia/Shanghai'});
   let threads;
+  let liveReady = false;
+  let livePending = true;
+  let liveFailed = false;
 
-  const normalized = value => value.normalize('NFKC').trim().toLocaleLowerCase();
+  const normalized = value => {
+    const text = value.normalize('NFKC');
+    return (globalThis.GuoYueSearchFold?.(text) ?? text).trim().toLocaleLowerCase();
+  };
   const valid = item => item && Number.isSafeInteger(item.number) && item.number > 0
     && typeof item.title === 'string' && item.title.length <= 300
     && typeof item.author === 'string' && item.author.length <= 80
@@ -43,7 +49,10 @@
       row.append(link, info, time);
       return row;
     }));
-    status.textContent = matches.length ? '显示 ' + matches.length + ' 个近期话题。' : '近期列表里暂无符合条件的话题。可到对应版块浏览完整讨论。';
+    const result = matches.length ? '显示 ' + matches.length + ' 个近期话题。' : '没找到符合条件的近期话题。可以清空关键词，或到分区浏览更多讨论。';
+    const freshness = liveReady ? '' : livePending ? ' 正在获取最新讨论。'
+      : liveFailed ? ' 当前是上次保存的内容，可到分区查看最新讨论。' : '';
+    status.textContent = result + freshness;
   }
 
   function readLocation() {
@@ -64,24 +73,57 @@
     render();
   }
 
-  async function update(url) {
-    const response = await fetch(url, {credentials: 'omit', signal: AbortSignal.timeout(5500)});
-    if (!response.ok) throw Error('Discussion index unavailable');
-    const index = await response.json();
+  function accept(index, live = false) {
     if (index?.version !== 1 || !Array.isArray(index.threads) || index.threads.length > 60
         || !index.threads.every(valid)) throw Error('Malformed discussion index');
+    if (!live && liveReady) return;
     const found = new Map(index.threads.map(item => [item.number, item]));
     threads = [...found.values()].sort((a,b) => b.updated.localeCompare(a.updated));
+    if (live) liveReady = true;
     form.hidden = false;
     render();
+  }
+
+  async function load(url) {
+    const controller = typeof AbortController === 'function' ? new AbortController() : null;
+    let timer;
+    try {
+      return await Promise.race([
+        (async () => {
+          const response = await fetch(url, {credentials: 'omit', ...(controller ? {signal: controller.signal} : {})});
+          if (!response.ok) throw Error('Discussion index unavailable');
+          return response.json();
+        })(),
+        new Promise((resolve, reject) => {
+          timer = window.setTimeout(() => {
+            controller?.abort();
+            reject(Error('Discussion index timed out'));
+          }, 5500);
+        }),
+      ]);
+    } finally { window.clearTimeout(timer); }
   }
 
   form.addEventListener('submit', event => {event.preventDefault(); syncLocation();});
   form.addEventListener('input', syncLocation);
   window.addEventListener('popstate', readLocation);
   readLocation();
-  update(forum.dataset.snapshot).catch(() => {}).then(() => update(forum.dataset.feed)).catch(() => {
-    if (!threads) status.textContent = '实时列表暂不可用，可通过分区入口查看所有讨论。';
+  let initialLoaded = false;
+  try {
+    const initial = forum.querySelector('[data-forum-initial]');
+    if (initial) { accept(JSON.parse(initial.textContent)); initialLoaded = true; }
+  } catch {}
+  // The generated page already contains a useful offline list. Older cached
+  // pages can load their snapshot alongside the live feed, never ahead of it.
+  if (!initialLoaded) {
+    load(forum.dataset.snapshot).then(index => accept(index)).catch(() => {});
+  }
+  load(forum.dataset.feed).then(index => accept(index, true)).catch(() => {
+    liveFailed = true;
+  }).finally(() => {
+    livePending = false;
+    if (threads) render();
+    else status.textContent = '最新讨论暂时没能更新。下方话题和分区入口仍可打开。';
   });
 })();
 
@@ -95,11 +137,14 @@
   const status = form.querySelector('[data-signature-status]');
   const copy = form.querySelector('[data-signature-copy]');
   const key = 'guoyue-forum-signature-v1';
+  let revision = 0;
+  let copying = false;
 
   function show(parts) {
+    revision += 1;
     output.textContent = parts.join('-');
     preview.hidden = !parts.length;
-    copy.disabled = !parts.length;
+    copy.disabled = copying || !parts.length;
   }
 
   try {
@@ -128,12 +173,50 @@
       status.textContent = '当前浏览器无法保存，仍可复制本次生成的签名。';
     }
   });
+  form.addEventListener('input', () => {
+    if (output.textContent) {
+      show([]);
+      status.textContent = '信息已修改，请保存签名后再复制。';
+    }
+  });
   copy.addEventListener('click', async () => {
+    const text = output.textContent;
+    const current = revision;
+    if (copying || copy.disabled || !text) return;
+    const hadFocus = document.activeElement === copy;
+    let restoreCopyFocus = false;
+    copying = true;
+    copy.disabled = true;
+    const done = () => { status.textContent = '已复制。发帖时可粘贴在正文末尾。'; };
     try {
-      await navigator.clipboard.writeText(output.textContent);
-      status.textContent = '已复制。发帖时可粘贴在正文末尾。';
+      if (!navigator.clipboard?.writeText) throw Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(text);
+      if (current === revision) done();
     } catch {
-      status.textContent = '请选中上方的签名手动复制。';
+      if (current !== revision) return;
+      let selected = false;
+      try {
+        const selection = window.getSelection();
+        const range = document.createRange();
+        output.setAttribute('tabindex', '-1');
+        output.focus();
+        range.selectNodeContents(output);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        selected = selection.toString() === text;
+        if (selected && document.execCommand?.('copy')) {
+          done();
+          restoreCopyFocus = true;
+          return;
+        }
+      } catch {}
+      status.textContent = selected ? '已选中签名，可以用复制快捷键或长按复制。'
+        : '请选中上方的签名，用复制快捷键或长按复制。';
+    } finally {
+      copying = false;
+      copy.disabled = !output.textContent;
+      if (current === revision && !copy.disabled
+          && (restoreCopyFocus || (hadFocus && document.activeElement === document.body))) copy.focus();
     }
   });
   form.addEventListener('reset', () => {
