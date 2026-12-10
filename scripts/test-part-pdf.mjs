@@ -177,7 +177,7 @@ test('compact mode preserves both original-file actions when the local reader fa
   assert.equal(dialog.open, true);
   assert.equal(dialog.querySelector('iframe').hidden, true);
   assert.equal(dialog.querySelector('input'), null);
-  assert.match(dialog.querySelector('#part-pdf-status').textContent, /无法在线预览/);
+  assert.match(dialog.querySelector('#part-pdf-status').textContent, /暂时打不开预览/);
   const download = dialog.querySelector('[data-part-pdf-download]');
   assert.equal(download.download, valid.dataset.filename);
   assert.equal(dialog.querySelector('[data-part-pdf-new-tab]').href, download.href);
@@ -239,7 +239,7 @@ test('the link index explains pending and failed reads, then restores the origin
     assert.equal(retry.hidden, true);
     completeFirst(503);
     await settle();
-    assert.match(message.textContent, /下载本曲全集/);
+    assert.match(message.textContent, /下载分谱压缩包/);
     assert.equal(retry.hidden, false);
     assert.ok([...doc.querySelectorAll('#voices a')].some(link => link.textContent === '下载本曲全集'));
     retry.click();

@@ -21,7 +21,9 @@
   }
   const list = document.querySelector('#event-list');
   const cards = [...list.querySelectorAll('[data-event]')];
-  const normalize = value => value.normalize('NFKC').toLocaleLowerCase().replace(/[《》「」“”·]/gu, '').trim();
+  // Fall back to the previous search if an older cached page lacks the shared table.
+  const foldHan = globalThis.GuoYueSearchFold || (value => value);
+  const normalize = value => foldHan(value.normalize('NFKC')).toLocaleLowerCase().replace(/[《》「」“”·]/gu, '').trim();
   const keywords = new Map(cards.map(card => [card, normalize(card.dataset.search)]));
   const status = document.querySelector('#event-status');
   const empty = document.querySelector('#event-empty');

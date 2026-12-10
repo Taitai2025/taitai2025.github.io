@@ -6,7 +6,9 @@ if (filters) {
   const groups = [...document.querySelectorAll('[data-filter-group]')];
   const status = document.querySelector('[data-filter-status]');
   const empty = document.querySelector('[data-filter-empty]');
-  const normalize = (value) => value.normalize('NFKC').toLocaleLowerCase().replace(/[《》「」『』“”‘’"'·•・]/g, '');
+  // Fall back to the previous search if an older cached page lacks the shared table.
+  const foldHan = globalThis.GuoYueSearchFold || (value => value);
+  const normalize = (value) => foldHan(value.normalize('NFKC')).toLocaleLowerCase().replace(/[《》「」『』“”‘’"'·•・]/g, '');
   const romanNumbers = new Map([
     ['i', '1'], ['ii', '2'], ['iii', '3'], ['iv', '4'], ['v', '5'], ['vi', '6'],
     ['vii', '7'], ['viii', '8'], ['ix', '9'], ['x', '10'], ['xi', '11'], ['xii', '12'],

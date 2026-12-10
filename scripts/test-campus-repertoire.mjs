@@ -6,7 +6,8 @@ import {JSDOM} from 'jsdom';
 const route = '/scores/repertoire-index/';
 const origin = 'https://taitai2025.github.io';
 const html = readFileSync(new URL('../scores/repertoire-index/index.html', import.meta.url), 'utf8');
-const code = readFileSync(new URL('../scores/repertoire-index/repertoire.js', import.meta.url), 'utf8');
+const code = readFileSync(new URL('../scores/search-han.js', import.meta.url), 'utf8') + '\n'
+  + readFileSync(new URL('../scores/repertoire-index/repertoire.js', import.meta.url), 'utf8');
 
 function openPage(parameters = '') {
   return new JSDOM(html, {url: `${origin}${route}${parameters}`, runScripts: 'outside-only'}).window;

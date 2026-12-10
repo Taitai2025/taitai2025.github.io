@@ -52,13 +52,21 @@
     const controller = new AbortController();
     request = controller;
     dialog.showModal();
+    let timedOut = false;
     try {
-      const response = await fetch(link.href, {
-        signal: controller.signal,
-        referrerPolicy: 'no-referrer',
-      });
-      if (!response.ok) throw new Error('PDF unavailable');
-      const bytes = await response.arrayBuffer();
+      // Bound only transfer/body reads, never password entry or reading time.
+      const timeout = setTimeout(() => { timedOut = true; controller.abort(); }, 30_000);
+      let bytes;
+      try {
+        const response = await fetch(link.href, {
+          signal: controller.signal,
+          referrerPolicy: 'no-referrer',
+        });
+        if (!response.ok) throw new Error('PDF unavailable');
+        bytes = await response.arrayBuffer();
+      } finally {
+        clearTimeout(timeout);
+      }
       const header = new Uint8Array(bytes, 0, Math.min(bytes.byteLength, 5));
       if (bytes.byteLength !== record.bytes || String.fromCharCode(...header) !== '%PDF-') {
         throw new Error('PDF does not match the catalogue');
@@ -81,16 +89,17 @@
           await previewMobilePdf(dialog, bytes, controller.signal, status, record.pages);
         } catch {
           if (controller.signal.aborted) return;
-          status.textContent = '此浏览器暂时无法在线预览。可以在新标签页打开原 PDF，或下载后使用原口令。';
+          status.textContent = '这里暂时打不开预览。可以在新标签页打开 PDF，或下载后输入这份谱的口令。';
         }
       } else {
         frame.src = objectUrl;
         frame.hidden = false;
-        status.textContent = '如浏览器提示，请输入该版原有 PDF 口令。';
+        status.textContent = '看到浏览器的口令提示后，请输入这份 PDF 的口令。';
       }
     } catch (error) {
-      if (controller.signal.aborted) return;
-      status.textContent = '暂时无法在线查看。下载后可用原有口令打开。';
+      // A closed/reopened dialog belongs to a different preview request.
+      if (request !== controller || (controller.signal.aborted && !timedOut)) return;
+      status.textContent = 'PDF 暂时打开不了。可下载这份 PDF，再用口令打开。';
     }
   }
 
@@ -165,7 +174,7 @@
         index.querySelector('input[type="search"]')?.focus({preventScroll: true});
       }
       if (linkState) linkState.hidden = available;
-      if (linkMessage) linkMessage.textContent = available ? '' : '暂未取得独立 PDF 链接，可重试或下载本曲全集。';
+      if (linkMessage) linkMessage.textContent = available ? '' : '单份 PDF 链接暂时没加载出来。可以重试，或下载分谱压缩包。';
       if (linkRetry) {
         linkRetry.hidden = available;
         linkRetry.removeAttribute('aria-disabled');
