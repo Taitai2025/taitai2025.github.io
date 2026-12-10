@@ -70,6 +70,15 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(updated['events'][0]['sourceUrl'],original_link)
         self.assertEqual(updated['sources'][0]['eventsVerified'],1)
 
+    def test_hash_routed_theatre_notices_have_separate_identity(self):
+        landing = 'https://example.org/'
+        first_notice = landing + '#/detail?productId=9984200&lang=zh'
+        duplicate = landing + '#/detail?lang=zh&productId=9984200'
+        second_notice = landing + '#/detail?lang=zh&productId=9984201'
+        self.assertEqual(pc.source_key(first_notice), pc.source_key(duplicate))
+        self.assertNotEqual(pc.source_key(first_notice), pc.source_key(second_notice))
+        self.assertEqual(pc.source_key(landing+'#programme'),pc.source_key(landing+'#seats'))
+
     def test_distinct_poster_programs_survive_weekly_refresh(self):
         url='https://example.org/festival'
         now='2026-11-30T12:00:00+08:00'
@@ -424,7 +433,7 @@ class RegionalRecheckTests(unittest.TestCase):
     def test_post_results_are_scoped_to_one_known_id_and_preserve_approved_labels(self):
         left,left_row,first = self.xinghai('22047')
         right,right_row,second = self.xinghai('22048')
-        self.assertEqual(pc.source_key(left['url']), pc.source_key(right['url']))
+        self.assertNotEqual(pc.event_source_key(left_row), pc.event_source_key(right_row))
         calls = []
         def post(source):
             calls.append(source['programId'])

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-4f3c51fe3e9bef-202612281930@taitai2025.github.io
+DTSTAMP:20261210T030901Z
+DTSTART:20261228T113000Z
+SUMMARY:《唐诗·宋词两座城》民族管弦乐音乐会
+LOCATION:杭州 · 浙江音乐厅
+DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n大麦 · 
+ 浙江音乐厅具体场次公告：https://detail.damai.cn/item.htm?id=11
+ 07295920407\n节目选摘：雄狮、观潮.观钱塘江、海棠四品、
+ 永远的山丹丹
+URL:https://detail.damai.cn/item.htm?id=1107295920407
+END:VEVENT
+END:VCALENDAR

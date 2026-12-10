@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-e763dcf0eb286f-202701011930@taitai2025.github.io
+DTSTAMP:20261210T024130Z
+DTSTART:20270101T113000Z
+SUMMARY:《国风雅韵·鼓乐齐鸣》2027新年民族交响音乐会
+LOCATION:临沂 · 临沂大剧院·歌剧厅
+DESCRIPTION:官方信息最后核验：2026-12-10。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n临沂大剧院
+  · 官方演出公告：https://www.lydjy.cn/Static/Bill/1063.html\n节
+ 目选摘：破阵乐、茉莉花、丝绸之路、金蛇狂舞
+URL:https://www.lydjy.cn/Static/Bill/1063.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-8c31269af4a84c-202612311930@taitai2025.github.io
+DTSTAMP:20261210T025329Z
+DTSTART:20261231T113000Z
+SUMMARY:《国风雅韵·鼓乐齐鸣》2027上海新年民族交响音乐
+ 会
+LOCATION:上海 · 上海保利大剧院·大剧场
+DESCRIPTION:官方信息最后核验：2026-12-10。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n上海保利大
+ 剧院 · 演出公告：https://shpgt.polyt.cn/#/detail?productId=9984200
+ \n节目选摘：破阵乐、春节序曲
+URL:https://shpgt.polyt.cn/#/detail?productId=9984200
+END:VEVENT
+END:VCALENDAR

@@ -558,9 +558,14 @@ def record_id(url, entry=''):
     return 'event-'+sha256(key.encode()).hexdigest()[:14]
 
 def source_key(url):
+    def canonical_query(query):
+        return tuple(sorted(parse_qsl(query, keep_blank_values=True), key=lambda item: item[0]))
+
     parsed = urlparse(url)
-    query = tuple(sorted(parse_qsl(parsed.query, keep_blank_values=True), key=lambda item: item[0]))
-    return parsed.scheme.lower(), parsed.netloc.lower(), parsed.path, query
+    # A theatre may use a fragment as its route, while ordinary section links point to the same notice.
+    route = urlparse(parsed.fragment) if parsed.fragment.startswith('/') else None
+    route_key = (route.path, canonical_query(route.query)) if route else None
+    return parsed.scheme.lower(), parsed.netloc.lower(), parsed.path, canonical_query(parsed.query), route_key
 
 def event_source_key(row):
     return source_key(row['sourceUrl']), row.get('sourceEntry', '')
