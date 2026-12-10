@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-13026090202d13-202612201930@taitai2025.github.io
+DTSTAMP:20261210T021458Z
+DTSTART:20261220T113000Z
+SUMMARY:江苏女子民族乐团民族管弦乐音乐会
+LOCATION:江阴 · 江阴音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-10。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n江阴发布／
+ 江阴网：https://www.cnjsjy.cn/article?from=zjy&id=623788\n节目选摘
+ ：连云山海、千秋孔望、松为舞、欢沁
+URL:https://www.cnjsjy.cn/article?from=zjy&id=623788
+END:VEVENT
+END:VCALENDAR

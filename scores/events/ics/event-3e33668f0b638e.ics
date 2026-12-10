@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-3e33668f0b638e-202703261930@taitai2025.github.io
+DTSTAMP:20261210T021456Z
+DTSTART:20270326T113000Z
+SUMMARY:《胡笳十八拍》——龚琳娜琴歌音乐会
+LOCATION:南京 · 江苏大剧院·音乐厅
+DESCRIPTION:官方信息最后核验：2026-12-10。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n江苏大剧院
+ 官方微博 · 新浪公开正文：https://www.sina.cn/news/detail/53721
+ 47382095294.html\n节目选摘：胡笳十八拍、阳关三叠、凤凰
+ 台上忆吹箫、平沙落雁
+URL:https://www.sina.cn/news/detail/5372147382095294.html
+END:VEVENT
+END:VCALENDAR
