@@ -1,5 +1,5 @@
 # LMSD 在最小活跃谱上的精确速率
 
-AI 辅助研究工作稿，待作者逐项人工核阅。
+AI 辅助研究工作稿，待作者逐项人工核阅。v0.3.1，共 8 页。
 
-[前往主页密码阅读](https://taitai2025.github.io/research/#working-ritz-minimal-face)
+[输入口令阅读 PDF 与下载复算附件](https://taitai2025.github.io/research/#working-ritz-minimal-face)

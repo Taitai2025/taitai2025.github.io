@@ -3,15 +3,18 @@ window.RESEARCH_CONTENT = {
   "working": [
     {
       "id": "ritz-minimal-face",
-      "version": "0.3.0",
       "zh": "LMSD 在最小活跃谱上的精确速率",
-      "en": "Exact rates of LMSD on the smallest active spectra",
+      "en": "Exact convergence rates of fixed-weight LMSD on minimal active spectra",
+      "version": "0.3.1",
+      "pages": 8,
+      "related": [
+        "ritz-reuse",
+        "lmsd-finite-contraction-time"
+      ],
       "groupZh": "谱梯度与 Ritz",
       "groupEn": "Spectral gradients and Ritz values",
-      "related": [
-        "ritz-reuse"
-      ],
-      "pages": 7
+      "releaseDate": "2026.12.10",
+      "archive": true
     },
     {
       "id": "ritz-reuse",
@@ -897,6 +900,22 @@ window.RESEARCH_CONTENT = {
       "version": "0.1",
       "releaseDate": "2026.11.29",
       "pages": 10,
+      "archive": true
+    },
+    {
+      "id": "lmsd-finite-contraction-time",
+      "zh": "秩压缩 LMSD 的可计算收缩时间",
+      "en": "Computable contraction times for rank-compressed LMSD",
+      "version": "0.1",
+      "pages": 8,
+      "related": [
+        "lmsd-hilbert-explicit-convergence",
+        "ritz-minimal-face",
+        "lmsd-hilbert-strict-rate-gap"
+      ],
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "releaseDate": "2026.12.10",
       "archive": true
     },
     {
