@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-1da1c825b332cb-202701022000@taitai2025.github.io
+DTSTAMP:20261210T050247Z
+DTSTART:20270102T120000Z
+SUMMARY:2027新年国风音乐会
+LOCATION:深圳 · 深圳市华夏艺术中心大剧场
+DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n秀动 · 
+ 深圳华夏艺术中心场次公告：https://www.showstart.com/event/316
+ 296
+URL:https://www.showstart.com/event/316296
+END:VEVENT
+END:VCALENDAR

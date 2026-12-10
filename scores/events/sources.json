@@ -645,6 +645,30 @@
       "name": "上海保利大剧院 · 演出公告",
       "url": "https://shpgt.polyt.cn/#/detail?productId=9984200",
       "mode": "manual"
+    },
+    {
+      "id": "dec10-chongqing-national-chengdu",
+      "name": "大麦 · 四川交响音乐厅场次公告",
+      "url": "https://detail.damai.cn/item.htm?id=1104050504584",
+      "mode": "manual"
+    },
+    {
+      "id": "dec10-haya-baoji",
+      "name": "大麦 · 宝鸡大剧院·大剧场场次公告",
+      "url": "https://detail.damai.cn/item.htm?id=1102789095293",
+      "mode": "manual"
+    },
+    {
+      "id": "dec10-old-year-dongguan",
+      "name": "东莞广播电视台 · 12 月观演指南",
+      "url": "https://webzdg.sun0769.com/web/news/content/954176?share=1",
+      "mode": "manual"
+    },
+    {
+      "id": "dec10-new-year-guofeng-shenzhen",
+      "name": "秀动 · 深圳华夏艺术中心场次公告",
+      "url": "https://www.showstart.com/event/316296",
+      "mode": "manual"
     }
   ]
 }

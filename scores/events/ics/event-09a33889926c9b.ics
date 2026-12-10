@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-09a33889926c9b-202612291930@taitai2025.github.io
+DTSTAMP:20261210T043807Z
+DTSTART:20261229T113000Z
+SUMMARY:重庆民族乐团2027新年音乐会
+LOCATION:成都 · 四川交响音乐厅
+DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n大麦 · 
+ 四川交响音乐厅场次公告：https://detail.damai.cn/item.htm?id=11
+ 04050504584\n节目选摘：龙跃东方、云南音诗 IV·火把节、
+ 梦逐山城、楚颂、印象三峡、如是、太阳颂
+URL:https://detail.damai.cn/item.htm?id=1104050504584
+END:VEVENT
+END:VCALENDAR
