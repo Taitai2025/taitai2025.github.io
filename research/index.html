@@ -223,7 +223,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       </header>
       <div class="research-layout">
         <nav class="research-page-nav" aria-label="科研目录">
-          <a href="#research-papers">论文与预印本</a><a href="#research-working">AI 辅助工作稿</a><a href="#research-reading">导读与复现</a><a href="#research-articles">文章与早期探索</a><a href="#research-talks">学位论文与报告</a>
+          <a href="/research/#research-papers">论文与预印本</a><a href="/research/#research-working">AI 辅助工作稿</a><a href="/research/#research-reading">导读与复现</a><a href="/research/#research-articles">文章与早期探索</a><a href="/research/#research-talks">学位论文与报告</a>
         </nav>
         <div class="research-main">
           <section id="research-papers" class="research-section">
@@ -232,7 +232,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>The Sharp Worst-Case Asymptotic Rate of the Barzilai–Borwein Method in ℝ^d and Hilbert Spaces</h3>
         <p class="research-meta">Shutai Yang, Ya-Xiang Yuan · 2026-08 · arXiv:2608.07839</p>
-        <p class="research-result">研究 BB1 与 BB2 在有限维及 Hilbert 空间上一致正定二次问题的最紧渐近速率，并建立非线性问题驻点附近的局部速率结论。</p>
+        <p class="research-result">在有限维一致正定二次问题上，BB1 和 BB2 从任意正首步出发，梯度的渐近收敛因子至多为 (b₀−a₀)/(b₀+a₀)，其中 a₀ 和 b₀ 是初始梯度的谱支撑端点。谱有至少两个不同特征值时，匹配的首步和平衡的端点梯度轨迹达到最坏界。论文还研究 Hilbert 空间上有界自伴一致正定算子，以及驻点处梯度严格 Fréchet 可微且其导数自伴一致正定时的局部速率。</p>
 
         <details class="research-citation"><summary>引用信息</summary><p>Shutai Yang, Ya-Xiang Yuan. The Sharp Worst-Case Asymptotic Rate of the Barzilai–Borwein Method in ℝ^d and Hilbert Spaces. arXiv:2608.07839 (2026).</p></details>
       </div>
@@ -241,7 +241,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>Lyapunov Functions and R-Linear Convergence for Quadratic Barzilai-Borwein Dynamics</h3>
         <p class="research-meta">Shutai Yang, Ya-xiang Yuan · 2026-09 · arXiv:2609.12084</p>
-        <p class="research-result">为二次 BB 动力系统构造显式的当前点 Lyapunov 函数，给出端点单项式中的极小极大指数，并由此讨论 R-线性收敛。</p>
+        <p class="research-result">若初始活跃谱的两个端点在首步后仍有梯度分量，这两个分量范数的加权乘积可作为 Lyapunov 函数。论文求出端点单项式中唯一的极小极大指数，并据此证明有限维二次问题上 BB 法的 R 线性收敛。</p>
 
         <details class="research-citation"><summary>引用信息</summary><p>Shutai Yang, Ya-xiang Yuan. Lyapunov Functions and R-Linear Convergence for Quadratic Barzilai-Borwein Dynamics. arXiv:2609.12084 (2026).</p></details>
       </div>
@@ -250,7 +250,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>R-Linear Convergence of Barzilai-Borwein Methods on Strictly Convex Quadratics via Closed-Cone Homogeneous Dynamics</h3>
         <p class="research-meta">Shutai Yang, Ya-xiang Yuan · 2026-09 · arXiv:2609.12100</p>
-        <p class="research-result">在连续梯度对构成的相容闭锥上刻画齐次动力系统，通过紧性将逐点稳定性转化为统一有限步收缩，证明 BB1、BB2 及固定正谱权重变体的 R-线性收敛。</p>
+        <p class="research-result">把相邻两步的梯度合成一个状态后，BB 法在相容状态的闭锥上成为连续的正齐次迭代。论文由逐轨道收敛推出有限步的一致收缩，并给出有限维严格凸二次问题上 BB1、BB2 及固定正谱权变体的 R 线性收敛界。</p>
 
         <details class="research-citation"><summary>引用信息</summary><p>Shutai Yang, Ya-xiang Yuan. R-Linear Convergence of Barzilai-Borwein Methods on Strictly Convex Quadratics via Closed-Cone Homogeneous Dynamics. arXiv:2609.12100 (2026).</p></details>
       </div>
@@ -259,7 +259,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>Global and Unconditional R-Linear Convergence of Rank-Compressed Weighted LMSD Sweeps for Strictly Convex Quadratics</h3>
         <p class="research-meta">Shutai Yang, Ya-xiang Yuan · 2026-09 · arXiv:2609.12114</p>
-        <p class="research-result">以精确秩压缩处理 LMSD 梯度历史，通过完整 sweep 的行列式与 Cauchy–Binet 表示处理秩退化，在严格凸二次模型上建立全局、无条件的 R-线性收敛。</p>
+        <p class="research-result">在严格凸二次问题上，每轮先取梯度历史的列空间，再由其中的 Ritz 值确定下一轮步长。整轮的行列式公式给出精确秩压缩下的全局收敛。将相邻端点写成闭锥上的状态后，由紧性得到对相容初态一致的 R 线性界。结果涵盖固定正谱权和调和 Ritz 步长。</p>
 
         <details class="research-citation"><summary>引用信息</summary><p>Shutai Yang, Ya-xiang Yuan. Global and Unconditional R-Linear Convergence of Rank-Compressed Weighted LMSD Sweeps for Strictly Convex Quadratics. arXiv:2609.12114 (2026).</p></details>
       </div>
@@ -270,7 +270,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <h2>AI 辅助研究工作稿</h2>
       <p class="research-disclosure">以下工作稿经 AI 辅助整理，尚待作者逐项人工核阅。标题与版本信息公开保留，全文需输入密码阅览。</p>
       <nav class="research-topic-links" aria-label="工作稿主题">
-        <a href="#research-topic-spectral">谱步长与 BB 方法</a><a href="#research-topic-ritz">LMSD 与 Ritz 方法</a><a href="#research-topic-stepsizes">曲率、线搜索与停止</a><a href="#research-topic-query">等谱查询与复杂度</a><a href="#research-topic-low-rank">矩阵分解与 ADMM</a><a href="#research-topic-numerical-range">数值域与共形映射</a><a href="#research-topic-design">最优实验设计</a>
+        <a href="/research/#research-topic-spectral">谱步长与 BB 方法</a><a href="/research/#research-topic-ritz">LMSD 与 Ritz 方法</a><a href="/research/#research-topic-stepsizes">曲率、线搜索与停止</a><a href="/research/#research-topic-query">等谱查询与复杂度</a><a href="/research/#research-topic-low-rank">矩阵分解与 ADMM</a><a href="/research/#research-topic-numerical-range">数值域与共形映射</a><a href="/research/#research-topic-design">最优实验设计</a>
       </nav>
       <section class="research-work-group" aria-labelledby="research-topic-spectral">
           <h3 id="research-topic-spectral">谱步长与 BB 方法</h3><article class="research-entry" id="manuscript-bb-asymptotic">
@@ -297,7 +297,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v1.1 · 2026.11.26 · 46 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="periodic-bb" data-document-kind="pdf" data-document-lang="zh" data-document-title="周期 BB 切换的相位平衡与精确局部速率" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-periodic-bb-optimal-word">
@@ -306,7 +306,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 4 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-periodic-bb">周期 BB 切换的相位平衡与精确局部速率</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-periodic-bb">周期 BB 切换的相位平衡与精确局部速率</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="periodic-bb-optimal-word" data-document-kind="pdf" data-document-lang="zh" data-document-title="周期 BB 切换的最优三次改进系数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="periodic-bb-optimal-word" data-document-kind="zip" data-document-lang="zh" data-document-title="周期 BB 切换的最优三次改进系数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-two-point-bb-optimal-selector">
@@ -315,7 +315,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 12 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-periodic-bb-optimal-word">周期 BB 切换的最优三次改进系数</a> · <a href="#working-periodic-bb">周期 BB 切换的相位平衡与精确局部速率</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-periodic-bb-optimal-word">周期 BB 切换的最优三次改进系数</a> · <a href="/research/#working-periodic-bb">周期 BB 切换的相位平衡与精确局部速率</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-point-bb-optimal-selector" data-document-kind="pdf" data-document-lang="zh" data-document-title="两点谱上 BB1/BB2 切换的最优五步序列" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-point-bb-optimal-selector" data-document-kind="zip" data-document-lang="zh" data-document-title="两点谱上 BB1/BB2 切换的最优五步序列" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-large-spectrum-bb-switching">
@@ -324,7 +324,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="#working-periodic-bb-optimal-word">周期 BB 切换的最优三次改进系数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="/research/#working-periodic-bb-optimal-word">周期 BB 切换的最优三次改进系数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="large-spectrum-bb-switching" data-document-kind="pdf" data-document-lang="zh" data-document-title="大谱宽下两点谱 BB 切换的最优指数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="large-spectrum-bb-switching" data-document-kind="zip" data-document-lang="zh" data-document-title="大谱宽下两点谱 BB 切换的最优指数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-two-point-first-hitting">
@@ -333,7 +333,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="#working-large-spectrum-bb-switching">大谱宽下两点谱 BB 切换的最优指数</a> · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="/research/#working-large-spectrum-bb-switching">大谱宽下两点谱 BB 切换的最优指数</a> · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-two-point-first-hitting" data-document-kind="pdf" data-document-lang="zh" data-document-title="两特征值下 BB 法的首次达标步数与最速下降法的比较" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-two-point-first-hitting" data-document-kind="zip" data-document-lang="zh" data-document-title="两特征值下 BB 法的首次达标步数与最速下降法的比较" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bounded-delay-bb-sharp-rate">
@@ -342,7 +342,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="#working-large-spectrum-bb-switching">大谱宽下两点谱 BB 切换的最优指数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="/research/#working-large-spectrum-bb-switching">大谱宽下两点谱 BB 切换的最优指数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bounded-delay-bb-sharp-rate" data-document-kind="pdf" data-document-lang="zh" data-document-title="有界滞后谱步长的尖锐收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bounded-delay-bb-sharp-rate" data-document-kind="zip" data-document-lang="zh" data-document-title="有界滞后谱步长的尖锐收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-unlimited-lag-bb-sharp-envelope">
@@ -351,7 +351,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a> · <a href="#working-bb-two-point-first-hitting">两特征值下 BB 法的首次达标步数与最速下降法的比较</a> · <a href="#working-noisy-ritz-history">带误差的梯度历史与 Ritz 整轮更新</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a> · <a href="/research/#working-bb-two-point-first-hitting">两特征值下 BB 法的首次达标步数与最速下降法的比较</a> · <a href="/research/#working-noisy-ritz-history">带误差的梯度历史与 Ritz 整轮更新</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="unlimited-lag-bb-sharp-envelope" data-document-kind="pdf" data-document-lang="zh" data-document-title="无滞后上限谱步长的尖锐最坏界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="unlimited-lag-bb-sharp-envelope" data-document-kind="zip" data-document-lang="zh" data-document-title="无滞后上限谱步长的尖锐最坏界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-two-spectrum-fixed-orbit-envelope">
@@ -360,7 +360,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 2 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-unlimited-lag-bb-sharp-envelope">无滞后上限谱步长的尖锐最坏界</a> · <a href="#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-unlimited-lag-bb-sharp-envelope">无滞后上限谱步长的尖锐最坏界</a> · <a href="/research/#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-spectrum-fixed-orbit-envelope" data-document-kind="pdf" data-document-lang="zh" data-document-title="两点谱固定轨道的尖锐对数衰减" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-spectrum-fixed-orbit-envelope" data-document-kind="zip" data-document-lang="zh" data-document-title="两点谱固定轨道的尖锐对数衰减" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-nested-log-delay-envelope">
@@ -369,7 +369,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-spectrum-fixed-orbit-envelope">两点谱固定轨道的尖锐对数衰减</a> · <a href="#working-unlimited-lag-bb-sharp-envelope">无滞后上限谱步长的尖锐最坏界</a> · <a href="#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-spectrum-fixed-orbit-envelope">两点谱固定轨道的尖锐对数衰减</a> · <a href="/research/#working-unlimited-lag-bb-sharp-envelope">无滞后上限谱步长的尖锐最坏界</a> · <a href="/research/#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="nested-log-delay-envelope" data-document-kind="pdf" data-document-lang="zh" data-document-title="两点谱无界滞后的迭代对数收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="nested-log-delay-envelope" data-document-kind="zip" data-document-lang="zh" data-document-title="两点谱无界滞后的迭代对数收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-continuous-spectrum-sublinear-delay">
@@ -378,7 +378,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a> · <a href="#working-unlimited-lag-bb-sharp-envelope">无滞后上限谱步长的尖锐最坏界</a> · <a href="#working-nested-log-delay-envelope">两点谱无界滞后的迭代对数收敛界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a> · <a href="/research/#working-unlimited-lag-bb-sharp-envelope">无滞后上限谱步长的尖锐最坏界</a> · <a href="/research/#working-nested-log-delay-envelope">两点谱无界滞后的迭代对数收敛界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="continuous-spectrum-sublinear-delay" data-document-kind="pdf" data-document-lang="zh" data-document-title="连续谱滞后梯度法及两点谱的尖锐年龄常数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="continuous-spectrum-sublinear-delay" data-document-kind="zip" data-document-lang="zh" data-document-title="连续谱滞后梯度法及两点谱的尖锐年龄常数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-alternating-bb-fixed-score-potential">
@@ -387,7 +387,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.10 · 2026.11.30 · 46 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a> · <a href="#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="/research/#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a> · <a href="/research/#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="alternating-bb-fixed-score-potential" data-document-kind="pdf" data-document-lang="zh" data-document-title="交替 BB 固定谱分数的统一前缀界与零容差势" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="alternating-bb-fixed-score-potential" data-document-kind="zip" data-document-lang="zh" data-document-title="交替 BB 固定谱分数的统一前缀界与零容差势" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-variable-reuse-spectral-gradient">
@@ -396,7 +396,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 11 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a> · <a href="#working-unlimited-lag-bb-sharp-envelope">无滞后上限谱步长的尖锐最坏界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a> · <a href="/research/#working-unlimited-lag-bb-sharp-envelope">无滞后上限谱步长的尖锐最坏界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="variable-reuse-spectral-gradient" data-document-kind="pdf" data-document-lang="zh" data-document-title="高阶谱步长的可变复用与端点渐近" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="variable-reuse-spectral-gradient" data-document-kind="zip" data-document-lang="zh" data-document-title="高阶谱步长的可变复用与端点渐近" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-three-step-endpoint-extremizers">
@@ -405,7 +405,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.5 · 2026.11.29 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-step-bb-warm-ratios">任意谱区间的两步延迟 BB 尖锐比</a> · <a href="#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a> · <a href="#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-step-bb-warm-ratios">任意谱区间的两步延迟 BB 尖锐比</a> · <a href="/research/#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a> · <a href="/research/#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-three-step-endpoint-extremizers" data-document-kind="pdf" data-document-lang="zh" data-document-title="三步 BB 谱前缀的端点极值" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-three-step-endpoint-extremizers" data-document-kind="zip" data-document-lang="zh" data-document-title="三步 BB 谱前缀的端点极值" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-critical-dini-prefactor">
@@ -414,7 +414,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a> · <a href="#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a> · <a href="/research/#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-critical-dini-prefactor" data-document-kind="pdf" data-document-lang="zh" data-document-title="BB 割线区间法的临界渐近率与可指定前因子" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-critical-dini-prefactor" data-document-kind="zip" data-document-lang="zh" data-document-title="BB 割线区间法的临界渐近率与可指定前因子" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-arbitrary-spectrum-prefix">
@@ -423,7 +423,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-alternating-bb-fixed-score-potential">交替 BB 固定谱分数的统一前缀界与零容差势</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-alternating-bb-fixed-score-potential">交替 BB 固定谱分数的统一前缀界与零容差势</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-arbitrary-spectrum-prefix" data-document-kind="pdf" data-document-lang="zh" data-document-title="交替 BB 谱动力学的任意谱统一前缀界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-arbitrary-spectrum-prefix" data-document-kind="zip" data-document-lang="zh" data-document-title="交替 BB 谱动力学的任意谱统一前缀界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-alternating-bb-four-phase-sharp-bound">
@@ -432,7 +432,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a> · <a href="#working-alternating-bb-fixed-score-potential">交替 BB 固定谱分数的统一前缀界与零容差势</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a> · <a href="/research/#working-alternating-bb-fixed-score-potential">交替 BB 固定谱分数的统一前缀界与零容差势</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="alternating-bb-four-phase-sharp-bound" data-document-kind="pdf" data-document-lang="zh" data-document-title="交替 BB 在大谱宽下的四相位尖锐上界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="alternating-bb-four-phase-sharp-bound" data-document-kind="zip" data-document-lang="zh" data-document-title="交替 BB 在大谱宽下的四相位尖锐上界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb1-three-spectrum-root-superlinear">
@@ -441,7 +441,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a> · <a href="#working-alternating-bb-four-phase-sharp-bound">交替 BB 在大谱宽下的四相位尖锐上界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a> · <a href="/research/#working-alternating-bb-four-phase-sharp-bound">交替 BB 在大谱宽下的四相位尖锐上界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb1-three-spectrum-root-superlinear" data-document-kind="pdf" data-document-lang="zh" data-document-title="三谱二次型上真实 BB1 的满支撑根超线性轨道" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb1-three-spectrum-root-superlinear" data-document-kind="zip" data-document-lang="zh" data-document-title="三谱二次型上真实 BB1 的满支撑根超线性轨道" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-two-point-bb-five-word-boundary">
@@ -450,7 +450,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.5 · 2026.11.29 · 16 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="#working-alternating-bb-four-phase-sharp-bound">交替 BB 在大谱宽下的四相位尖锐上界</a> · <a href="#working-large-spectrum-bb-switching">大谱宽下两点谱 BB 切换的最优指数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a> · <a href="/research/#working-alternating-bb-four-phase-sharp-bound">交替 BB 在大谱宽下的四相位尖锐上界</a> · <a href="/research/#working-large-spectrum-bb-switching">大谱宽下两点谱 BB 切换的最优指数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-point-bb-five-word-boundary" data-document-kind="pdf" data-document-lang="zh" data-document-title="两点谱上五步 BB 切换的首次失效界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-point-bb-five-word-boundary" data-document-kind="zip" data-document-lang="zh" data-document-title="两点谱上五步 BB 切换的首次失效界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-spectral-gradient-query-crossings">
@@ -459,7 +459,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 11 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a> · <a href="#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a> · <a href="#working-two-spectrum-fixed-orbit-envelope">两点谱固定轨道的尖锐对数衰减</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a> · <a href="/research/#working-bounded-delay-bb-sharp-rate">有界滞后谱步长的尖锐收敛界</a> · <a href="/research/#working-two-spectrum-fixed-orbit-envelope">两点谱固定轨道的尖锐对数衰减</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="spectral-gradient-query-crossings" data-document-kind="pdf" data-document-lang="zh" data-document-title="历史查询跨越权重与谱梯度的尖锐收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="spectral-gradient-query-crossings" data-document-kind="zip" data-document-lang="zh" data-document-title="历史查询跨越权重与谱梯度的尖锐收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-two-step-bb-warm-ratios">
@@ -468,7 +468,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 11 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a> · <a href="#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a> · <a href="/research/#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-step-bb-warm-ratios" data-document-kind="pdf" data-document-lang="zh" data-document-title="任意谱区间的两步延迟 BB 尖锐比" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-step-bb-warm-ratios" data-document-kind="zip" data-document-lang="zh" data-document-title="任意谱区间的两步延迟 BB 尖锐比" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-variable-reuse-norm-prefactors">
@@ -477,7 +477,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 11 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-variable-reuse-spectral-gradient">高阶谱步长的可变复用与端点渐近</a> · <a href="#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a> · <a href="#working-spectral-gradient-query-crossings">历史查询跨越权重与谱梯度的尖锐收敛界</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-variable-reuse-spectral-gradient">高阶谱步长的可变复用与端点渐近</a> · <a href="/research/#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a> · <a href="/research/#working-spectral-gradient-query-crossings">历史查询跨越权重与谱梯度的尖锐收敛界</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="variable-reuse-norm-prefactors" data-document-kind="pdf" data-document-lang="zh" data-document-title="变复用谱步长的梯度范数前因子" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="variable-reuse-norm-prefactors" data-document-kind="zip" data-document-lang="zh" data-document-title="变复用谱步长的梯度范数前因子" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-variable-reuse-zero-critical">
@@ -486,7 +486,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 12 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-variable-reuse-norm-prefactors">变复用谱步长的梯度范数前因子</a> · <a href="#working-variable-reuse-spectral-gradient">高阶谱步长的可变复用与端点渐近</a> · <a href="#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-variable-reuse-norm-prefactors">变复用谱步长的梯度范数前因子</a> · <a href="/research/#working-variable-reuse-spectral-gradient">高阶谱步长的可变复用与端点渐近</a> · <a href="/research/#working-continuous-spectrum-sublinear-delay">连续谱滞后梯度法及两点谱的尖锐年龄常数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="variable-reuse-zero-critical" data-document-kind="pdf" data-document-lang="zh" data-document-title="变复用谱步长在零与临界指数之间的收敛" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="variable-reuse-zero-critical" data-document-kind="zip" data-document-lang="zh" data-document-title="变复用谱步长在零与临界指数之间的收敛" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb112-large-spectrum-support">
@@ -495,7 +495,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a> · <a href="#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a> · <a href="#working-two-step-bb-warm-ratios">任意谱区间的两步延迟 BB 尖锐比</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a> · <a href="/research/#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a> · <a href="/research/#working-two-step-bb-warm-ratios">任意谱区间的两步延迟 BB 尖锐比</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb112-large-spectrum-support" data-document-kind="pdf" data-document-lang="zh" data-document-title="三步 BB112 的大谱宽支撑与锐渐近常数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb112-large-spectrum-support" data-document-kind="zip" data-document-lang="zh" data-document-title="三步 BB112 的大谱宽支撑与锐渐近常数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-mixed-exponent-spectral-reuse">
@@ -504,7 +504,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-variable-reuse-zero-critical">变复用谱步长在零与临界指数之间的收敛</a> · <a href="#working-variable-reuse-norm-prefactors">变复用谱步长的梯度范数前因子</a> · <a href="#working-variable-reuse-spectral-gradient">高阶谱步长的可变复用与端点渐近</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-variable-reuse-zero-critical">变复用谱步长在零与临界指数之间的收敛</a> · <a href="/research/#working-variable-reuse-norm-prefactors">变复用谱步长的梯度范数前因子</a> · <a href="/research/#working-variable-reuse-spectral-gradient">高阶谱步长的可变复用与端点渐近</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="mixed-exponent-spectral-reuse" data-document-kind="pdf" data-document-lang="zh" data-document-title="含超临界指数的混合复用与端点平衡" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="mixed-exponent-spectral-reuse" data-document-kind="zip" data-document-lang="zh" data-document-title="含超临界指数的混合复用与端点平衡" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb112-initialization-scale">
@@ -513,7 +513,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 7 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a> · <a href="#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a> · <a href="/research/#working-bb-three-step-endpoint-extremizers">三步 BB 谱前缀的端点极值</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb112-initialization-scale" data-document-kind="pdf" data-document-lang="zh" data-document-title="三步 BB112 的初始化尺度与锐渐近系数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb112-initialization-scale" data-document-kind="zip" data-document-lang="zh" data-document-title="三步 BB112 的初始化尺度与锐渐近系数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb112-fixed-scale-certificates">
@@ -522,7 +522,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 7 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb112-initialization-scale">三步 BB112 的初始化尺度与锐渐近系数</a> · <a href="#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb112-initialization-scale">三步 BB112 的初始化尺度与锐渐近系数</a> · <a href="/research/#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb112-fixed-scale-certificates" data-document-kind="pdf" data-document-lang="zh" data-document-title="三步 BB112 的全局最优初始化尺度" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb112-fixed-scale-certificates" data-document-kind="zip" data-document-lang="zh" data-document-title="三步 BB112 的全局最优初始化尺度" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-alternating-bb-six-phase-sharp-bound">
@@ -531,7 +531,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-alternating-bb-four-phase-sharp-bound">交替 BB 在大谱宽下的四相位尖锐上界</a> · <a href="#working-alternating-bb-fixed-score-potential">交替 BB 固定谱分数的统一前缀界与零容差势</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-alternating-bb-four-phase-sharp-bound">交替 BB 在大谱宽下的四相位尖锐上界</a> · <a href="/research/#working-alternating-bb-fixed-score-potential">交替 BB 固定谱分数的统一前缀界与零容差势</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="alternating-bb-six-phase-sharp-bound" data-document-kind="pdf" data-document-lang="zh" data-document-title="交替 Barzilai–Borwein 法的六相位上界与均分闭合" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="alternating-bb-six-phase-sharp-bound" data-document-kind="zip" data-document-lang="zh" data-document-title="交替 Barzilai–Borwein 法的六相位上界与均分闭合" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb1-three-spectrum-transverse-growth">
@@ -540,7 +540,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 4 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb1-three-spectrum-root-superlinear">三谱二次型上真实 BB1 的满支撑根超线性轨道</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb1-three-spectrum-root-superlinear">三谱二次型上真实 BB1 的满支撑根超线性轨道</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb1-three-spectrum-transverse-growth" data-document-kind="pdf" data-document-lang="zh" data-document-title="三谱匹配 BB1 端点轨道的横向增长" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb1-three-spectrum-transverse-growth" data-document-kind="zip" data-document-lang="zh" data-document-title="三谱匹配 BB1 端点轨道的横向增长" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb1-armijo-sharp-spectral-threshold">
@@ -549,7 +549,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-armijo-attracting-cycle">两特征值 BB 法单调回溯中的吸引四周期</a> · <a href="#working-gll-bb1-persistent-backtracking">严格凸二次函数上 BB1 与 GLL 的反复回溯</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-armijo-attracting-cycle">两特征值 BB 法单调回溯中的吸引四周期</a> · <a href="/research/#working-gll-bb1-persistent-backtracking">严格凸二次函数上 BB1 与 GLL 的反复回溯</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb1-armijo-sharp-spectral-threshold" data-document-kind="pdf" data-document-lang="zh" data-document-title="BB1 单调回溯的尖锐谱比阈值" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb1-armijo-sharp-spectral-threshold" data-document-kind="zip" data-document-lang="zh" data-document-title="BB1 单调回溯的尖锐谱比阈值" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-fixed-spectrum-replay">
@@ -558,7 +558,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a> · <a href="#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a> · <a href="#working-two-step-bb-warm-ratios">任意谱区间的两步延迟 BB 尖锐比</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a> · <a href="/research/#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a> · <a href="/research/#working-two-step-bb-warm-ratios">任意谱区间的两步延迟 BB 尖锐比</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-fixed-spectrum-replay" data-document-kind="pdf" data-document-lang="zh" data-document-title="固定谱点上的延迟 BB 前缀重放" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-fixed-spectrum-replay" data-document-kind="zip" data-document-lang="zh" data-document-title="固定谱点上的延迟 BB 前缀重放" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-moving-spectrum-dimension">
@@ -567,7 +567,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-fixed-spectrum-replay">固定谱点上的延迟 BB 前缀重放</a> · <a href="#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a> · <a href="#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-fixed-spectrum-replay">固定谱点上的延迟 BB 前缀重放</a> · <a href="/research/#working-bb-arbitrary-spectrum-prefix">交替 BB 谱动力学的任意谱统一前缀界</a> · <a href="/research/#working-bb112-large-spectrum-support">三步 BB112 的大谱宽支撑与锐渐近常数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-moving-spectrum-dimension" data-document-kind="pdf" data-document-lang="zh" data-document-title="可移动谱上延迟 BB 前缀的维数判据" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-moving-spectrum-dimension" data-document-kind="zip" data-document-lang="zh" data-document-title="可移动谱上延迟 BB 前缀的维数判据" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-terminal-replay-dimension">
@@ -576,7 +576,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 7 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-fixed-spectrum-replay">固定谱点上的延迟 BB 前缀重放</a> · <a href="#working-bb-moving-spectrum-dimension">可移动谱上延迟 BB 前缀的维数判据</a> · <a href="#working-two-step-bb-warm-ratios">任意谱区间的两步延迟 BB 尖锐比</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-fixed-spectrum-replay">固定谱点上的延迟 BB 前缀重放</a> · <a href="/research/#working-bb-moving-spectrum-dimension">可移动谱上延迟 BB 前缀的维数判据</a> · <a href="/research/#working-two-step-bb-warm-ratios">任意谱区间的两步延迟 BB 尖锐比</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-terminal-replay-dimension" data-document-kind="pdf" data-document-lang="zh" data-document-title="延迟 BB 前缀的末端量与最小谱维数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-terminal-replay-dimension" data-document-kind="zip" data-document-lang="zh" data-document-title="延迟 BB 前缀的末端量与最小谱维数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-terminal-spectral-moments">
@@ -585,7 +585,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.30 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-bb-terminal-replay-dimension">延迟 BB 前缀的末端量与最小谱维数</a> · <a href="#working-bb-moving-spectrum-dimension">可移动谱上延迟 BB 前缀的维数判据</a> · <a href="#working-bb-fixed-spectrum-replay">固定谱点上的延迟 BB 前缀重放</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-bb-terminal-replay-dimension">延迟 BB 前缀的末端量与最小谱维数</a> · <a href="/research/#working-bb-moving-spectrum-dimension">可移动谱上延迟 BB 前缀的维数判据</a> · <a href="/research/#working-bb-fixed-spectrum-replay">固定谱点上的延迟 BB 前缀重放</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-terminal-spectral-moments" data-document-kind="pdf" data-document-lang="zh" data-document-title="延迟 BB 前缀的多阶末端谱矩重放" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-terminal-spectral-moments" data-document-kind="zip" data-document-lang="zh" data-document-title="延迟 BB 前缀的多阶末端谱矩重放" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article>
@@ -614,7 +614,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.3.0 · 2026.11.25 · 7 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-ritz-reuse">历史 Ritz 值怎样重用才更快</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-reuse">历史 Ritz 值怎样重用才更快</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-minimal-face" data-document-kind="pdf" data-document-lang="zh" data-document-title="LMSD 在最小活跃谱上的精确速率" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-ritz-reuse">
@@ -623,7 +623,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.3.0 · 2026.11.25 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-reuse" data-document-kind="pdf" data-document-lang="zh" data-document-title="历史 Ritz 值怎样重用才更快" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-smooth-ritz">
@@ -632,7 +632,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v1.1 · 2026.11.26 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="#working-ritz-reuse">历史 Ritz 值怎样重用才更快</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="/research/#working-ritz-reuse">历史 Ritz 值怎样重用才更快</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="smooth-ritz" data-document-kind="pdf" data-document-lang="zh" data-document-title="周期 Ritz 步长的光滑非二次实现" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-noisy-ritz-history">
@@ -641,7 +641,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 11 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-ritz-reuse">历史 Ritz 值怎样重用才更快</a> · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-reuse">历史 Ritz 值怎样重用才更快</a> · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="noisy-ritz-history" data-document-kind="pdf" data-document-lang="zh" data-document-title="带误差的梯度历史与 Ritz 整轮更新" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="noisy-ritz-history" data-document-kind="zip" data-document-lang="zh" data-document-title="带误差的梯度历史与 Ritz 整轮更新" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-memory-three-five-point">
@@ -650,7 +650,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="#working-ritz-reuse">历史 Ritz 值怎样重用才更快</a> · <a href="#working-smooth-ritz">周期 Ritz 步长的光滑非二次实现</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="/research/#working-ritz-reuse">历史 Ritz 值怎样重用才更快</a> · <a href="/research/#working-smooth-ritz">周期 Ritz 步长的光滑非二次实现</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="memory-three-five-point" data-document-kind="pdf" data-document-lang="zh" data-document-title="三记忆 LMSD 中五点固定线的不可达性" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="memory-three-five-point" data-document-kind="zip" data-document-lang="zh" data-document-title="三记忆 LMSD 中五点固定线的不可达性" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-narrow-ritz-slow-block">
@@ -659,7 +659,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="#working-noisy-ritz-history">带误差的梯度历史与 Ritz 整轮更新</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="/research/#working-noisy-ritz-history">带误差的梯度历史与 Ritz 整轮更新</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="narrow-ritz-slow-block" data-document-kind="pdf" data-document-lang="zh" data-document-title="四点谱延迟 Ritz 迭代的慢块概率与局部驻留" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="narrow-ritz-slow-block" data-document-kind="zip" data-document-lang="zh" data-document-title="四点谱延迟 Ritz 迭代的慢块概率与局部驻留" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-ritz-vanishing-spectral-support">
@@ -668,7 +668,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a> · <a href="#working-variable-reuse-spectral-gradient">高阶谱步长的可变复用与端点渐近</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a> · <a href="/research/#working-variable-reuse-spectral-gradient">高阶谱步长的可变复用与端点渐近</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-vanishing-spectral-support" data-document-kind="pdf" data-document-lang="zh" data-document-title="Ritz 多项式在谱支撑退化时的极限" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-vanishing-spectral-support" data-document-kind="zip" data-document-lang="zh" data-document-title="Ritz 多项式在谱支撑退化时的极限" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-four-node-ritz-residence-law">
@@ -677,7 +677,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a> · <a href="#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a> · <a href="/research/#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="four-node-ritz-residence-law" data-document-kind="pdf" data-document-lang="zh" data-document-title="四点谱延迟 Ritz 慢块的概率与驻留时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="four-node-ritz-residence-law" data-document-kind="zip" data-document-lang="zh" data-document-title="四点谱延迟 Ritz 慢块的概率与驻留时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-ritz-finite-width-residence">
@@ -686,7 +686,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.3 · 2026.11.29 · 13 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-four-node-ritz-residence-law">四点谱延迟 Ritz 慢块的概率与驻留时间</a> · <a href="#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a> · <a href="#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-four-node-ritz-residence-law">四点谱延迟 Ritz 慢块的概率与驻留时间</a> · <a href="/research/#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a> · <a href="/research/#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-finite-width-residence" data-document-kind="pdf" data-document-lang="zh" data-document-title="四点延迟 Ritz 的有限谱宽与长驻留共同极限" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-finite-width-residence" data-document-kind="zip" data-document-lang="zh" data-document-title="四点延迟 Ritz 的有限谱宽与长驻留共同极限" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-gll-two-secant-persistent-backtracking">
@@ -695,7 +695,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 4 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-gll-window">GLL 线搜索的收敛界与持续回溯</a> · <a href="#working-gll-bb1-persistent-backtracking">严格凸二次函数上 BB1 与 GLL 的反复回溯</a> · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-gll-window">GLL 线搜索的收敛界与持续回溯</a> · <a href="/research/#working-gll-bb1-persistent-backtracking">严格凸二次函数上 BB1 与 GLL 的反复回溯</a> · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="gll-two-secant-persistent-backtracking" data-document-kind="pdf" data-document-lang="zh" data-document-title="满秩双割线谱梯度法的持续 GLL 回溯" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="gll-two-secant-persistent-backtracking" data-document-kind="zip" data-document-lang="zh" data-document-title="满秩双割线谱梯度法的持续 GLL 回溯" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-lmsd-hilbert-explicit-convergence">
@@ -704,7 +704,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="/research/#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="lmsd-hilbert-explicit-convergence" data-document-kind="pdf" data-document-lang="zh" data-document-title="Hilbert 空间上延迟 Ritz 扫掠的显式收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="lmsd-hilbert-explicit-convergence" data-document-kind="zip" data-document-lang="zh" data-document-title="Hilbert 空间上延迟 Ritz 扫掠的显式收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-lmsd-hilbert-strict-rate-gap">
@@ -713,7 +713,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 11 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-lmsd-hilbert-explicit-convergence">Hilbert 空间上延迟 Ritz 扫掠的显式收敛界</a> · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-lmsd-hilbert-explicit-convergence">Hilbert 空间上延迟 Ritz 扫掠的显式收敛界</a> · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="/research/#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="lmsd-hilbert-strict-rate-gap" data-document-kind="pdf" data-document-lang="zh" data-document-title="延迟 Ritz 扫掠的维数无关严格收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="lmsd-hilbert-strict-rate-gap" data-document-kind="zip" data-document-lang="zh" data-document-title="延迟 Ritz 扫掠的维数无关严格收敛界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-four-sweep-ritz-energy-cycles">
@@ -722,7 +722,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.3 · 2026.11.29 · 13 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-lmsd-hilbert-strict-rate-gap">延迟 Ritz 扫掠的维数无关严格收敛界</a> · <a href="#working-ritz-finite-width-residence">四点延迟 Ritz 的有限谱宽与长驻留共同极限</a> · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-lmsd-hilbert-strict-rate-gap">延迟 Ritz 扫掠的维数无关严格收敛界</a> · <a href="/research/#working-ritz-finite-width-residence">四点延迟 Ritz 的有限谱宽与长驻留共同极限</a> · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="four-sweep-ritz-energy-cycles" data-document-kind="pdf" data-document-lang="zh" data-document-title="四点谱上延迟 Ritz 扫掠的四周期排除" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="four-sweep-ritz-energy-cycles" data-document-kind="zip" data-document-lang="zh" data-document-title="四点谱上延迟 Ritz 扫掠的四周期排除" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-seven-node-spectral-product-certificates">
@@ -731,7 +731,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 4 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-minimal-face">LMSD 在最小活跃谱上的精确速率</a> · <a href="/research/#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="seven-node-spectral-product-certificates" data-document-kind="pdf" data-document-lang="zh" data-document-title="两类七点谱的乘积极小极大值" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="seven-node-spectral-product-certificates" data-document-kind="zip" data-document-lang="zh" data-document-title="两类七点谱的乘积极小极大值" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-narrow-ritz-local-residence-ratio">
@@ -740,7 +740,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-four-node-ritz-residence-law">四点谱延迟 Ritz 慢块的概率与驻留时间</a> · <a href="#working-ritz-finite-width-residence">四点延迟 Ritz 的有限谱宽与长驻留共同极限</a> · <a href="#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-four-node-ritz-residence-law">四点谱延迟 Ritz 慢块的概率与驻留时间</a> · <a href="/research/#working-ritz-finite-width-residence">四点延迟 Ritz 的有限谱宽与长驻留共同极限</a> · <a href="/research/#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="narrow-ritz-local-residence-ratio" data-document-kind="pdf" data-document-lang="zh" data-document-title="四点延迟 Ritz 的局部驻留首项与相邻概率比" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="narrow-ritz-local-residence-ratio" data-document-kind="zip" data-document-lang="zh" data-document-title="四点延迟 Ritz 的局部驻留首项与相邻概率比" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-narrow-ritz-sharp-three-sweep">
@@ -749,7 +749,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a> · <a href="#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a> · <a href="#working-narrow-ritz-local-residence-ratio">四点延迟 Ritz 的局部驻留首项与相邻概率比</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-narrow-ritz-slow-block">四点谱延迟 Ritz 迭代的慢块概率与局部驻留</a> · <a href="/research/#working-ritz-vanishing-spectral-support">Ritz 多项式在谱支撑退化时的极限</a> · <a href="/research/#working-narrow-ritz-local-residence-ratio">四点延迟 Ritz 的局部驻留首项与相邻概率比</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="narrow-ritz-sharp-three-sweep" data-document-kind="pdf" data-document-lang="zh" data-document-title="四点延迟 Ritz 的三扫锐常数与全局速率上界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="narrow-ritz-sharp-three-sweep" data-document-kind="zip" data-document-lang="zh" data-document-title="四点延迟 Ritz 的三扫锐常数与全局速率上界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-narrow-ritz-six-sweep-bound">
@@ -758,18 +758,27 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.30 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-narrow-ritz-sharp-three-sweep">四点延迟 Ritz 的三扫锐常数与全局速率上界</a> · <a href="#working-narrow-ritz-local-residence-ratio">四点延迟 Ritz 的局部驻留首项与相邻概率比</a> · <a href="#working-four-node-ritz-residence-law">四点谱延迟 Ritz 慢块的概率与驻留时间</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-narrow-ritz-sharp-three-sweep">四点延迟 Ritz 的三扫锐常数与全局速率上界</a> · <a href="/research/#working-narrow-ritz-local-residence-ratio">四点延迟 Ritz 的局部驻留首项与相邻概率比</a> · <a href="/research/#working-four-node-ritz-residence-law">四点谱延迟 Ritz 慢块的概率与驻留时间</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="narrow-ritz-six-sweep-bound" data-document-kind="pdf" data-document-lang="zh" data-document-title="四点延迟 Ritz 的三扫极值历史与六扫上界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="narrow-ritz-six-sweep-bound" data-document-kind="zip" data-document-lang="zh" data-document-title="四点延迟 Ritz 的三扫极值历史与六扫上界" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-ritz-compatible-stable-graph">
       <div class="research-entry-main">
         <h4>六周期调和 Ritz 返回的相容扰动与稳定流形</h4>
-        <p class="research-meta">v0.1 · 2026.11.30 · 5 页</p>
+        <p class="research-meta">v0.2 · 2026.12.10 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-narrow-ritz-six-sweep-bound">四点延迟 Ritz 的三扫极值历史与六扫上界</a> · <a href="#working-narrow-ritz-sharp-three-sweep">四点延迟 Ritz 的三扫锐常数与全局速率上界</a> · <a href="#working-four-sweep-ritz-energy-cycles">四点谱上延迟 Ritz 扫掠的四周期排除</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-six-sweep-exit-time">四点调和 Ritz 六周期附近的停留时间</a> · <a href="/research/#working-narrow-ritz-six-sweep-bound">四点延迟 Ritz 的三扫极值历史与六扫上界</a> · <a href="/research/#working-narrow-ritz-sharp-three-sweep">四点延迟 Ritz 的三扫锐常数与全局速率上界</a> · <a href="/research/#working-four-sweep-ritz-energy-cycles">四点谱上延迟 Ritz 扫掠的四周期排除</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-compatible-stable-graph" data-document-kind="pdf" data-document-lang="zh" data-document-title="六周期调和 Ritz 返回的相容扰动与稳定流形" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-compatible-stable-graph" data-document-kind="zip" data-document-lang="zh" data-document-title="六周期调和 Ritz 返回的相容扰动与稳定流形" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
+    </article><article class="research-entry" id="working-ritz-six-sweep-exit-time">
+      <div class="research-entry-main">
+        <h4>四点调和 Ritz 六周期附近的停留时间</h4>
+        <p class="research-meta">v0.1 · 2026.12.10 · 6 页</p>
+
+
+        <p class="research-related">相关稿件 · <a href="/research/#working-ritz-compatible-stable-graph">六周期调和 Ritz 返回的相容扰动与稳定流形</a> · <a href="/research/#working-narrow-ritz-local-residence-ratio">四点延迟 Ritz 的局部驻留首项与相邻概率比</a></p>
+      </div>
+      <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-six-sweep-exit-time" data-document-kind="pdf" data-document-lang="zh" data-document-title="四点调和 Ritz 六周期附近的停留时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="ritz-six-sweep-exit-time" data-document-kind="zip" data-document-lang="zh" data-document-title="四点调和 Ritz 六周期附近的停留时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article>
          </section><section class="research-work-group" aria-labelledby="research-topic-stepsizes">
           <h3 id="research-topic-stepsizes">曲率、线搜索与停止</h3><article class="research-entry" id="working-restart-projected-bb">
@@ -778,7 +787,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.3.0 · 2026.11.25 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-gll-window">GLL 线搜索的收敛界与持续回溯</a> · <a href="#working-gradient-restart-return">单一弱曲率谱值下的梯度重启时间</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-gll-window">GLL 线搜索的收敛界与持续回溯</a> · <a href="/research/#working-gradient-restart-return">单一弱曲率谱值下的梯度重启时间</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="restart-projected-bb" data-document-kind="pdf" data-document-lang="zh" data-document-title="二次模型上的梯度重启与投影 BB1" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-gradient-restart-return">
@@ -787,7 +796,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.26 · 7 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-restart-projected-bb">二次模型上的梯度重启与投影 BB1</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-restart-projected-bb">二次模型上的梯度重启与投影 BB1</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="gradient-restart-return" data-document-kind="pdf" data-document-lang="zh" data-document-title="单一弱曲率谱值下的梯度重启时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-gll-window">
@@ -796,7 +805,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.3.0 · 2026.11.25 · 3 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-restart-projected-bb">二次模型上的梯度重启与投影 BB1</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-restart-projected-bb">二次模型上的梯度重启与投影 BB1</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="gll-window" data-document-kind="pdf" data-document-lang="zh" data-document-title="GLL 线搜索的收敛界与持续回溯" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-trial-firsthit">
@@ -805,7 +814,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v1.0 · 2026.11.26 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-periodic-bb">周期 BB 切换的相位平衡与精确局部速率</a> · <a href="#working-gll-window">GLL 线搜索的收敛界与持续回溯</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-periodic-bb">周期 BB 切换的相位平衡与精确局部速率</a> · <a href="/research/#working-gll-window">GLL 线搜索的收敛界与持续回溯</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="trial-firsthit" data-document-kind="pdf" data-document-lang="zh" data-document-title="用线搜索试探值重选步长" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-coordinate-query">
@@ -814,7 +823,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v1.1 · 2026.11.26 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a> · <a href="#working-curvature-query-budget">固定方向的曲率查询预算</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a> · <a href="/research/#working-curvature-query-budget">固定方向的曲率查询预算</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="coordinate-query" data-document-kind="pdf" data-document-lang="zh" data-document-title="一次曲率查询如何决定坐标步长" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-curvature-query-budget">
@@ -823,7 +832,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 12 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-coordinate-query">一次曲率查询如何决定坐标步长</a> · <a href="#working-noisy-missing-curvature">已知谱重数时未查询方向的曲率误差</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-coordinate-query">一次曲率查询如何决定坐标步长</a> · <a href="/research/#working-noisy-missing-curvature">已知谱重数时未查询方向的曲率误差</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="curvature-query-budget" data-document-kind="pdf" data-document-lang="zh" data-document-title="固定方向的曲率查询预算" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="curvature-query-budget" data-document-kind="zip" data-document-lang="zh" data-document-title="固定方向的曲率查询预算" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-certified-chord">
@@ -832,7 +841,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v1.1 · 2026.11.26 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a> · <a href="#working-gll-window">GLL 线搜索的收敛界与持续回溯</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a> · <a href="/research/#working-gll-window">GLL 线搜索的收敛界与持续回溯</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="certified-chord" data-document-kind="pdf" data-document-lang="zh" data-document-title="用两个梯度样本判定弦点可停止" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-cold-window">
@@ -841,7 +850,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v1.1 · 2026.11.26 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a> · <a href="#working-certified-chord">用两个梯度样本判定弦点可停止</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a> · <a href="/research/#working-certified-chord">用两个梯度样本判定弦点可停止</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="cold-window" data-document-kind="pdf" data-document-lang="zh" data-document-title="下一步梯度更小，ABBmin1 为何反而晚停" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-threshold-curvature-risk">
@@ -859,7 +868,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 4 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-curvature-query-budget">固定方向的曲率查询预算</a> · <a href="#working-coordinate-query">一次曲率查询如何决定坐标步长</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-curvature-query-budget">固定方向的曲率查询预算</a> · <a href="/research/#working-coordinate-query">一次曲率查询如何决定坐标步长</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="noisy-missing-curvature" data-document-kind="pdf" data-document-lang="zh" data-document-title="已知谱重数时未查询方向的曲率误差" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="noisy-missing-curvature" data-document-kind="zip" data-document-lang="zh" data-document-title="已知谱重数时未查询方向的曲率误差" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-two-weak-mode-restart">
@@ -868,7 +877,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-gradient-restart-return">单一弱曲率谱值下的梯度重启时间</a> · <a href="#working-continuous-spectrum-restart">固定谱带下的梯度重启与维数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-gradient-restart-return">单一弱曲率谱值下的梯度重启时间</a> · <a href="/research/#working-continuous-spectrum-restart">固定谱带下的梯度重启与维数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-weak-mode-restart" data-document-kind="pdf" data-document-lang="zh" data-document-title="两模态二次目标的梯度重启时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-weak-mode-restart" data-document-kind="zip" data-document-lang="zh" data-document-title="两模态二次目标的梯度重启时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-continuous-spectrum-restart">
@@ -877,7 +886,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 7 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-gradient-restart-return">单一弱曲率谱值下的梯度重启时间</a> · <a href="#working-two-weak-mode-restart">两模态二次目标的梯度重启时间</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-gradient-restart-return">单一弱曲率谱值下的梯度重启时间</a> · <a href="/research/#working-two-weak-mode-restart">两模态二次目标的梯度重启时间</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="continuous-spectrum-restart" data-document-kind="pdf" data-document-lang="zh" data-document-title="固定谱带下的梯度重启与维数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="continuous-spectrum-restart" data-document-kind="zip" data-document-lang="zh" data-document-title="固定谱带下的梯度重启与维数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-threshold-binomial-information">
@@ -886,7 +895,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 7 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-threshold-curvature-risk">阈值选择后的条件曲率估计</a> · <a href="#working-cold-window">下一步梯度更小，ABBmin1 为何反而晚停</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-threshold-curvature-risk">阈值选择后的条件曲率估计</a> · <a href="/research/#working-cold-window">下一步梯度更小，ABBmin1 为何反而晚停</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="threshold-binomial-information" data-document-kind="pdf" data-document-lang="zh" data-document-title="二项阈值选择后的条件信息" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="threshold-binomial-information" data-document-kind="zip" data-document-lang="zh" data-document-title="二项阈值选择后的条件信息" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-separated-mode-restart">
@@ -895,7 +904,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 12 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-weak-mode-restart">两模态二次目标的梯度重启时间</a> · <a href="#working-continuous-spectrum-restart">固定谱带下的梯度重启与维数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-weak-mode-restart">两模态二次目标的梯度重启时间</a> · <a href="/research/#working-continuous-spectrum-restart">固定谱带下的梯度重启与维数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="separated-mode-restart" data-document-kind="pdf" data-document-lang="zh" data-document-title="分离曲率尺度下的梯度重启时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="separated-mode-restart" data-document-kind="zip" data-document-lang="zh" data-document-title="分离曲率尺度下的梯度重启时间" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-bb-armijo-attracting-cycle">
@@ -904,7 +913,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-gll-window">GLL 线搜索的收敛界与持续回溯</a> · <a href="#working-smooth-ritz">周期 Ritz 步长的光滑非二次实现</a> · <a href="#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-gll-window">GLL 线搜索的收敛界与持续回溯</a> · <a href="/research/#working-smooth-ritz">周期 Ritz 步长的光滑非二次实现</a> · <a href="/research/#working-two-point-bb-optimal-selector">两点谱上 BB1/BB2 切换的最优五步序列</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-armijo-attracting-cycle" data-document-kind="pdf" data-document-lang="zh" data-document-title="两特征值 BB 法单调回溯中的吸引四周期" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="bb-armijo-attracting-cycle" data-document-kind="zip" data-document-lang="zh" data-document-title="两特征值 BB 法单调回溯中的吸引四周期" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-projected-bb-sharp-two-step">
@@ -913,7 +922,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-restart-projected-bb">二次模型上的梯度重启与投影 BB1</a> · <a href="#working-bb-armijo-attracting-cycle">两特征值 BB 法单调回溯中的吸引四周期</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-restart-projected-bb">二次模型上的梯度重启与投影 BB1</a> · <a href="/research/#working-bb-armijo-attracting-cycle">两特征值 BB 法单调回溯中的吸引四周期</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb-sharp-two-step" data-document-kind="pdf" data-document-lang="zh" data-document-title="齐次凸锥约束下投影 Barzilai–Borwein 法的收缩与两步回归" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb-sharp-two-step" data-document-kind="zip" data-document-lang="zh" data-document-title="齐次凸锥约束下投影 Barzilai–Borwein 法的收缩与两步回归" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-two-point-restart-rotation">
@@ -922,7 +931,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-weak-mode-restart">两模态二次目标的梯度重启时间</a> · <a href="#working-continuous-spectrum-restart">固定谱带下的梯度重启与维数</a> · <a href="#working-separated-mode-restart">分离曲率尺度下的梯度重启时间</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-weak-mode-restart">两模态二次目标的梯度重启时间</a> · <a href="/research/#working-continuous-spectrum-restart">固定谱带下的梯度重启与维数</a> · <a href="/research/#working-separated-mode-restart">分离曲率尺度下的梯度重启时间</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-point-restart-rotation" data-document-kind="pdf" data-document-lang="zh" data-document-title="两点谱梯度重启的无理旋转与精确调用速率" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-point-restart-rotation" data-document-kind="zip" data-document-lang="zh" data-document-title="两点谱梯度重启的无理旋转与精确调用速率" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-restart-three-interval-exchange">
@@ -931,7 +940,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-two-point-restart-rotation">两点谱梯度重启的无理旋转与精确调用速率</a> · <a href="#working-separated-mode-restart">分离曲率尺度下的梯度重启时间</a> · <a href="#working-continuous-spectrum-restart">固定谱带下的梯度重启与维数</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-two-point-restart-rotation">两点谱梯度重启的无理旋转与精确调用速率</a> · <a href="/research/#working-separated-mode-restart">分离曲率尺度下的梯度重启时间</a> · <a href="/research/#working-continuous-spectrum-restart">固定谱带下的梯度重启与维数</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="restart-three-interval-exchange" data-document-kind="pdf" data-document-lang="zh" data-document-title="三种梯度重启间隔的区间交换与临界速率" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="restart-three-interval-exchange" data-document-kind="zip" data-document-lang="zh" data-document-title="三种梯度重启间隔的区间交换与临界速率" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-accepted-chord-stopping-certificates">
@@ -940,7 +949,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-certified-chord">用两个梯度样本判定弦点可停止</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-certified-chord">用两个梯度样本判定弦点可停止</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="accepted-chord-stopping-certificates" data-document-kind="pdf" data-document-lang="zh" data-document-title="已接受梯度步内的停止证书" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="accepted-chord-stopping-certificates" data-document-kind="zip" data-document-lang="zh" data-document-title="已接受梯度步内的停止证书" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-projected-bb-critical-cone">
@@ -949,7 +958,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-projected-bb-sharp-two-step">齐次凸锥约束下投影 Barzilai–Borwein 法的收缩与两步回归</a> · <a href="#working-restart-projected-bb">二次模型上的梯度重启与投影 BB1</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-projected-bb-sharp-two-step">齐次凸锥约束下投影 Barzilai–Borwein 法的收缩与两步回归</a> · <a href="/research/#working-restart-projected-bb">二次模型上的梯度重启与投影 BB1</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb-critical-cone" data-document-kind="pdf" data-document-lang="zh" data-document-title="投影 BB 在约束驻点附近的局部收缩" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb-critical-cone" data-document-kind="zip" data-document-lang="zh" data-document-title="投影 BB 在约束驻点附近的局部收缩" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-gll-bb1-persistent-backtracking">
@@ -958,7 +967,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-gll-window">GLL 线搜索的收敛界与持续回溯</a> · <a href="#working-gll-two-secant-persistent-backtracking">满秩双割线谱梯度法的持续 GLL 回溯</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-gll-window">GLL 线搜索的收敛界与持续回溯</a> · <a href="/research/#working-gll-two-secant-persistent-backtracking">满秩双割线谱梯度法的持续 GLL 回溯</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="gll-bb1-persistent-backtracking" data-document-kind="pdf" data-document-lang="zh" data-document-title="严格凸二次函数上 BB1 与 GLL 的反复回溯" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="gll-bb1-persistent-backtracking" data-document-kind="zip" data-document-lang="zh" data-document-title="严格凸二次函数上 BB1 与 GLL 的反复回溯" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-projected-bb-two-update-stability">
@@ -967,7 +976,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-projected-bb-critical-cone">投影 BB 在约束驻点附近的局部收缩</a> · <a href="#working-projected-bb-sharp-two-step">齐次凸锥约束下投影 Barzilai–Borwein 法的收缩与两步回归</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-projected-bb-critical-cone">投影 BB 在约束驻点附近的局部收缩</a> · <a href="/research/#working-projected-bb-sharp-two-step">齐次凸锥约束下投影 Barzilai–Borwein 法的收缩与两步回归</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb-two-update-stability" data-document-kind="pdf" data-document-lang="zh" data-document-title="投影 BB 的两步欧氏收缩与纯 BB2 扩张例" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb-two-update-stability" data-document-kind="zip" data-document-lang="zh" data-document-title="投影 BB 的两步欧氏收缩与纯 BB2 扩张例" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-projected-bb1-sharp-threshold">
@@ -976,7 +985,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 10 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-projected-bb-two-update-stability">投影 BB 的两步欧氏收缩与纯 BB2 扩张例</a> · <a href="#working-projected-bb-critical-cone">投影 BB 在约束驻点附近的局部收缩</a> · <a href="#working-projected-bb-sharp-two-step">齐次凸锥约束下投影 Barzilai–Borwein 法的收缩与两步回归</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-projected-bb-two-update-stability">投影 BB 的两步欧氏收缩与纯 BB2 扩张例</a> · <a href="/research/#working-projected-bb-critical-cone">投影 BB 在约束驻点附近的局部收缩</a> · <a href="/research/#working-projected-bb-sharp-two-step">齐次凸锥约束下投影 Barzilai–Borwein 法的收缩与两步回归</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb1-sharp-threshold" data-document-kind="pdf" data-document-lang="zh" data-document-title="投影 BB1 的两步锐阈值与三步收缩" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb1-sharp-threshold" data-document-kind="zip" data-document-lang="zh" data-document-title="投影 BB1 的两步锐阈值与三步收缩" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-noisy-warm-start-objective-drop">
@@ -985,7 +994,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.30 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-accepted-chord-stopping-certificates">已接受梯度步内的停止证书</a> · <a href="#working-curvature-query-budget">固定方向的曲率查询预算</a> · <a href="#working-noisy-missing-curvature">已知谱重数时未查询方向的曲率误差</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-accepted-chord-stopping-certificates">已接受梯度步内的停止证书</a> · <a href="/research/#working-curvature-query-budget">固定方向的曲率查询预算</a> · <a href="/research/#working-noisy-missing-curvature">已知谱重数时未查询方向的曲率误差</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="noisy-warm-start-objective-drop" data-document-kind="pdf" data-document-lang="zh" data-document-title="两次含噪梯度观测下的暖启动降幅" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="noisy-warm-start-objective-drop" data-document-kind="zip" data-document-lang="zh" data-document-title="两次含噪梯度观测下的暖启动降幅" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-two-step-terminal-risk">
@@ -994,7 +1003,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a> · <a href="#working-accepted-chord-stopping-certificates">已接受梯度步内的停止证书</a> · <a href="#working-certified-chord">用两个梯度样本判定弦点可停止</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a> · <a href="/research/#working-accepted-chord-stopping-certificates">已接受梯度步内的停止证书</a> · <a href="/research/#working-certified-chord">用两个梯度样本判定弦点可停止</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-step-terminal-risk" data-document-kind="pdf" data-document-lang="zh" data-document-title="给定梯度历史的两步末步风险" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="two-step-terminal-risk" data-document-kind="zip" data-document-lang="zh" data-document-title="给定梯度历史的两步末步风险" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-midpoint-stopping-information">
@@ -1003,7 +1012,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-accepted-chord-stopping-certificates">已接受梯度步内的停止证书</a> · <a href="#working-midpoint-jet-recovery">两端完整观测下的中点导数最优恢复</a> · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-accepted-chord-stopping-certificates">已接受梯度步内的停止证书</a> · <a href="/research/#working-midpoint-jet-recovery">两端完整观测下的中点导数最优恢复</a> · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="midpoint-stopping-information" data-document-kind="pdf" data-document-lang="zh" data-document-title="中点梯度阈值的有限查询判定" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="midpoint-stopping-information" data-document-kind="zip" data-document-lang="zh" data-document-title="中点梯度阈值的有限查询判定" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-midpoint-jet-recovery">
@@ -1012,7 +1021,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 3 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-midpoint-stopping-information">中点梯度阈值的有限查询判定</a> · <a href="#working-certified-chord">用两个梯度样本判定弦点可停止</a> · <a href="#working-curvature-query-budget">固定方向的曲率查询预算</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-midpoint-stopping-information">中点梯度阈值的有限查询判定</a> · <a href="/research/#working-certified-chord">用两个梯度样本判定弦点可停止</a> · <a href="/research/#working-curvature-query-budget">固定方向的曲率查询预算</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="midpoint-jet-recovery" data-document-kind="pdf" data-document-lang="zh" data-document-title="两端完整观测下的中点导数最优恢复" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="midpoint-jet-recovery" data-document-kind="zip" data-document-lang="zh" data-document-title="两端完整观测下的中点导数最优恢复" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-terminal-half-firsthit-cost">
@@ -1021,7 +1030,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-midpoint-stopping-information">中点梯度阈值的有限查询判定</a> · <a href="#working-midpoint-jet-recovery">两端完整观测下的中点导数最优恢复</a> · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-midpoint-stopping-information">中点梯度阈值的有限查询判定</a> · <a href="/research/#working-midpoint-jet-recovery">两端完整观测下的中点导数最优恢复</a> · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="terminal-half-firsthit-cost" data-document-kind="pdf" data-document-lang="zh" data-document-title="终止半步的首次达标与查询次数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="terminal-half-firsthit-cost" data-document-kind="zip" data-document-lang="zh" data-document-title="终止半步的首次达标与查询次数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-rejected-trial-curvature">
@@ -1030,7 +1039,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.30 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-terminal-half-firsthit-cost">终止半步的首次达标与查询次数</a> · <a href="#working-midpoint-jet-recovery">两端完整观测下的中点导数最优恢复</a> · <a href="#working-trial-firsthit">用线搜索试探值重选步长</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-terminal-half-firsthit-cost">终止半步的首次达标与查询次数</a> · <a href="/research/#working-midpoint-jet-recovery">两端完整观测下的中点导数最优恢复</a> · <a href="/research/#working-trial-firsthit">用线搜索试探值重选步长</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="rejected-trial-curvature" data-document-kind="pdf" data-document-lang="zh" data-document-title="拒绝试探值的曲率信息与首停反例" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="rejected-trial-curvature" data-document-kind="zip" data-document-lang="zh" data-document-title="拒绝试探值的曲率信息与首停反例" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-twin-gradient-firsthit">
@@ -1039,7 +1048,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 5 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-terminal-half-firsthit-cost">终止半步的首次达标与查询次数</a> · <a href="#working-rejected-trial-curvature">拒绝试探值的曲率信息与首停反例</a> · <a href="#working-midpoint-jet-recovery">两端完整观测下的中点导数最优恢复</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-terminal-half-firsthit-cost">终止半步的首次达标与查询次数</a> · <a href="/research/#working-rejected-trial-curvature">拒绝试探值的曲率信息与首停反例</a> · <a href="/research/#working-midpoint-jet-recovery">两端完整观测下的中点导数最优恢复</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="twin-gradient-firsthit" data-document-kind="pdf" data-document-lang="zh" data-document-title="双点梯度选择可能推迟首次达标" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="twin-gradient-firsthit" data-document-kind="zip" data-document-lang="zh" data-document-title="双点梯度选择可能推迟首次达标" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-projected-bb-short-cycles">
@@ -1048,7 +1057,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.30 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-projected-bb-two-update-stability">投影 BB 的两步欧氏收缩与纯 BB2 扩张例</a> · <a href="#working-projected-bb1-sharp-threshold">投影 BB1 的两步锐阈值与三步收缩</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-projected-bb-two-update-stability">投影 BB 的两步欧氏收缩与纯 BB2 扩张例</a> · <a href="/research/#working-projected-bb1-sharp-threshold">投影 BB1 的两步锐阈值与三步收缩</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb-short-cycles" data-document-kind="pdf" data-document-lang="zh" data-document-title="投影 BB 的短周期与共同 Hessian" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="projected-bb-short-cycles" data-document-kind="zip" data-document-lang="zh" data-document-title="投影 BB 的短周期与共同 Hessian" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article>
@@ -1059,7 +1068,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 11 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-curvature-query-budget">固定方向的曲率查询预算</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-curvature-query-budget">固定方向的曲率查询预算</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="exact-isospectral-query-recovery" data-document-kind="pdf" data-document-lang="zh" data-document-title="已知谱时实对称矩阵的精确查询恢复" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="exact-isospectral-query-recovery" data-document-kind="zip" data-document-lang="zh" data-document-title="已知谱时实对称矩阵的精确查询恢复" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-finite-seed-isospectral-query">
@@ -1068,7 +1077,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.29 · 7 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-curvature-query-budget">固定方向的曲率查询预算</a> · <a href="#working-exact-isospectral-query-recovery">已知谱时实对称矩阵的精确查询恢复</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-curvature-query-budget">固定方向的曲率查询预算</a> · <a href="/research/#working-exact-isospectral-query-recovery">已知谱时实对称矩阵的精确查询恢复</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="finite-seed-isospectral-query" data-document-kind="pdf" data-document-lang="zh" data-document-title="有限随机种子下的等谱矩阵查询" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="finite-seed-isospectral-query" data-document-kind="zip" data-document-lang="zh" data-document-title="有限随机种子下的等谱矩阵查询" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-four-spectrum-minimum-random-branches">
@@ -1077,7 +1086,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.3 · 2026.11.30 · 13 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-exact-isospectral-query-recovery">已知谱时实对称矩阵的精确查询恢复</a> · <a href="#working-finite-seed-isospectral-query">有限随机种子下的等谱矩阵查询</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-exact-isospectral-query-recovery">已知谱时实对称矩阵的精确查询恢复</a> · <a href="/research/#working-finite-seed-isospectral-query">有限随机种子下的等谱矩阵查询</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="four-spectrum-minimum-random-branches" data-document-kind="pdf" data-document-lang="zh" data-document-title="四维等谱随机查询的最少路径数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="four-spectrum-minimum-random-branches" data-document-kind="zip" data-document-lang="zh" data-document-title="四维等谱随机查询的最少路径数" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article>
@@ -1088,7 +1097,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v1.2 · 2026.11.25 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-pcp-computation">PCP 的等价计算、最优性核验与重复尺度</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-pcp-computation">PCP 的等价计算、最优性核验与重复尺度</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="pcp-rectangle" data-document-kind="pdf" data-document-lang="zh" data-document-title="常数背景上静止矩形目标的 PCP 最优性判据" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-pcp-computation">
@@ -1097,7 +1106,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v1.0 · 2026.11.25 · 15 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-pcp-rectangle">常数背景上静止矩形目标的 PCP 最优性判据</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-pcp-rectangle">常数背景上静止矩形目标的 PCP 最优性判据</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="pcp-computation" data-document-kind="pdf" data-document-lang="zh" data-document-title="PCP 的等价计算、最优性核验与重复尺度" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button></div>
     </article><article class="research-entry" id="working-admm-alternating">
@@ -1115,7 +1124,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.28 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-admm-alternating">交替罚参数下的二次 ADMM</a> · <a href="#working-pcp-computation">PCP 的等价计算、最优性核验与重复尺度</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-admm-alternating">交替罚参数下的二次 ADMM</a> · <a href="/research/#working-pcp-computation">PCP 的等价计算、最优性核验与重复尺度</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="admm-residual-feedback" data-document-kind="pdf" data-document-lang="zh" data-document-title="二次 ADMM 的周期罚参数与残差反馈发散" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="admm-residual-feedback" data-document-kind="zip" data-document-lang="zh" data-document-title="二次 ADMM 的周期罚参数与残差反馈发散" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-pcp-rectangle-sharp-stability">
@@ -1124,7 +1133,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.4 · 2026.11.28 · 12 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-pcp-rectangle">常数背景上静止矩形目标的 PCP 最优性判据</a> · <a href="#working-pcp-computation">PCP 的等价计算、最优性核验与重复尺度</a> · <a href="#working-admm-residual-feedback">二次 ADMM 的周期罚参数与残差反馈发散</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-pcp-rectangle">常数背景上静止矩形目标的 PCP 最优性判据</a> · <a href="/research/#working-pcp-computation">PCP 的等价计算、最优性核验与重复尺度</a> · <a href="/research/#working-admm-residual-feedback">二次 ADMM 的周期罚参数与残差反馈发散</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="pcp-rectangle-sharp-stability" data-document-kind="pdf" data-document-lang="zh" data-document-title="静止矩形 PCP 的最优性端点与唯一恢复" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="pcp-rectangle-sharp-stability" data-document-kind="zip" data-document-lang="zh" data-document-title="静止矩形 PCP 的最优性端点与唯一恢复" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article><article class="research-entry" id="working-pcp-growth-noise-classification">
@@ -1133,7 +1142,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 9 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-pcp-rectangle-sharp-stability">静止矩形 PCP 的最优性端点与唯一恢复</a> · <a href="#working-pcp-rectangle">常数背景上静止矩形目标的 PCP 最优性判据</a> · <a href="#working-admm-residual-feedback">二次 ADMM 的周期罚参数与残差反馈发散</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-pcp-rectangle-sharp-stability">静止矩形 PCP 的最优性端点与唯一恢复</a> · <a href="/research/#working-pcp-rectangle">常数背景上静止矩形目标的 PCP 最优性判据</a> · <a href="/research/#working-admm-residual-feedback">二次 ADMM 的周期罚参数与残差反馈发散</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="pcp-growth-noise-classification" data-document-kind="pdf" data-document-lang="zh" data-document-title="矩形 PCP 唯一分解的增长阶与噪声稳定性" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="pcp-growth-noise-classification" data-document-kind="zip" data-document-lang="zh" data-document-title="矩形 PCP 唯一分解的增长阶与噪声稳定性" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article>
@@ -1153,7 +1162,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.2 · 2026.11.29 · 8 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-convex-cap-conformal-radius">圆盘凸帽的共形半径</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-convex-cap-conformal-radius">圆盘凸帽的共形半径</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="disk-calculus-scalar-complete-separation" data-document-kind="pdf" data-document-lang="zh" data-document-title="圆盘函数演算的标量与完全范数分离" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="disk-calculus-scalar-complete-separation" data-document-kind="zip" data-document-lang="zh" data-document-title="圆盘函数演算的标量与完全范数分离" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article>
@@ -1173,7 +1182,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
         <p class="research-meta">v0.1 · 2026.11.28 · 6 页</p>
 
 
-        <p class="research-related">相关稿件 · <a href="#working-delayed-design">滞后乘法更新与实验设计</a></p>
+        <p class="research-related">相关稿件 · <a href="/research/#working-delayed-design">滞后乘法更新与实验设计</a></p>
       </div>
       <div class="research-entry-links"><button type="button" class="document-link research-pdf research-protected" data-protected-document="cached-design-certificate" data-document-kind="pdf" data-document-lang="zh" data-document-title="有限实验设计中的滞后拟合与误差证书" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码阅览 PDF</button><button type="button" class="document-link research-pdf research-protected" data-protected-document="cached-design-certificate" data-document-kind="zip" data-document-lang="zh" data-document-title="有限实验设计中的滞后拟合与误差证书" aria-haspopup="dialog"><span aria-hidden="true">🔒</span> 密码下载附件</button></div>
     </article>
@@ -1206,7 +1215,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>基于行列式乘子表示的 LMSD 收敛证明及加权 Ritz 推广</h3>
         <p class="research-meta">杨书泰 ·《蛙鸣》第 68 期 · 2026.07 · pp. 33–50</p>
-        <p class="research-result">以完整 Ritz-sweep 的行列式乘子表示和 Cauchy–Binet 展开为工具，讨论 LMSD、harmonic-LMSD 及加权 Ritz 方法的全局收敛。</p>
+        <p class="research-result">文章把一组迭代对梯度各谱分量的作用写成行列式之比，再用 Cauchy–Binet 公式展开。据此证明了有限记忆最速下降法（LMSD）、调和 LMSD 和一类固定正权重的 Ritz 方法在严格凸二次问题上全局收敛。</p>
 
 
       </div>
@@ -1215,7 +1224,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>对《三体》中数学问题的一点探究（初二）</h3>
         <p class="research-meta">杨书泰 ·《数理天地：初中版》· 2018 年第 5 期 · p. 47</p>
-        <p class="research-result">初二时期围绕《三体》中数学问题写下的早期探索文章。</p>
+        <p class="research-result">一篇初二时写的短文，讨论刘慈欣小说《三体》引出的数学问题。</p>
 
 
       </div>
@@ -1227,7 +1236,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>谱梯度法的离散动力系统分析：收敛性、最坏收敛因子与 Lyapunov 函数</h3>
         <p class="research-meta">2026.10 · 实用最优化算法 · 课程读书报告 · 37 页</p>
-        <p class="research-result">从谱梯度法的离散动力系统表述出发，梳理收敛性、最坏收敛因子与 Lyapunov 函数。此项为课程学习报告，与研究论文分列。</p>
+        <p class="research-result">报告先推导 Barzilai 和 Borwein 1988 年论文中的二维递推，再说明 BB 和有限记忆最速下降法（LMSD）如何利用历史梯度，以及这类步长的收敛结果。</p>
 
 
       </div>
@@ -1236,7 +1245,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>谱梯度法的离散动力系统分析：课程汇报</h3>
         <p class="research-meta">2026.10 · 实用最优化算法 · 课程展示 · 42 页（含附录）</p>
-        <p class="research-result">课程汇报幻灯片，包含 27 页主体与 15 页附录，配合读书报告介绍谱梯度动力学和相关理论。</p>
+        <p class="research-result">配套幻灯片从一条梯度范数反弹的 BB 轨道讲起，展示历史梯度怎样决定步长，以及如何构造沿迭代单调的 Lyapunov 函数。末尾附证明细节和参考文献。</p>
 
 
       </div>
@@ -1245,43 +1254,43 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>数学与系统科学研究院开学典礼新生代表发言</h3>
         <p class="research-meta">2026.09.29 · 新生代表 · 发言稿</p>
-        <p class="research-result">关于数学研究、科研中的坚持，以及面对人工智能发展的思考。</p>
+        <p class="research-result">我回顾了初做优化研究时反复推敲证明的经历，也谈到在人工智能时代，数学训练怎样帮助我们提出问题、检验论证并保持独立思考。</p>
 
 
       </div>
       <div class="research-entry-links"><a class="document-link research-pdf" href="assets/documents/amss-2026-opening-speech.pdf" target="_blank" rel="noopener noreferrer">阅览 PDF <span aria-hidden="true">↗</span></a><a class="document-link" href="https://amss.cas.cn/ttxw/202609/t20260930_8288764.html" target="_blank" rel="noopener noreferrer">原文 <span aria-hidden="true">↗</span></a></div>
     </article><article class="research-entry">
       <div class="research-entry-main">
-        <h3>块映射视角下固定记忆谱梯度法的统一收敛理论及应用</h3>
+        <h3>块映射视角下固定记忆谱梯度法的统一收敛理论及应用（本科毕业论文）</h3>
         <p class="research-meta">2026.05 · 中国科学技术大学 · 本科毕业论文 · 119 页</p>
-        <p class="research-result">本科毕业论文全文，围绕闭锥上的齐次块映射、固定记忆谱梯度方法与收敛性展开，包含理论分析、数值实验与实现附录。保留毕业阶段的原始研究表述，后续进展见预印本。</p>
+        <p class="research-result">这篇本科论文把固定记忆谱梯度法的一组迭代写成一个映射，证明所研究的一类方法在严格凸二次问题上的收敛，并分析带非单调线搜索的非线性版本在何种条件下局部 R 线性收敛。附有数值实验和 MATLAB 代码。</p>
 
 
       </div>
       <div class="research-entry-links"><a class="document-link research-pdf" href="assets/documents/undergraduate-thesis.pdf" target="_blank" rel="noopener noreferrer">阅览 PDF <span aria-hidden="true">↗</span></a></div>
     </article><article class="research-entry">
       <div class="research-entry-main">
-        <h3>块映射视角下固定记忆谱梯度法的统一收敛理论及应用</h3>
+        <h3>块映射视角下固定记忆谱梯度法的统一收敛理论及应用（毕业设计答辩）</h3>
         <p class="research-meta">2026.05 · 中国科学技术大学 · 毕业设计答辩 · 40 页</p>
-        <p class="research-result">毕业设计答辩幻灯片：闭锥齐次块映射、固定记忆谱梯度法及 BB 紧渐近速率。</p>
+        <p class="research-result">本科毕设答辩用相邻两组迭代的起点梯度说明怎样分析固定记忆方法的收敛。一个二维算例展示了 BB1 在严格凸二次问题上怎样达到最坏的渐近收敛因子。</p>
 
 
       </div>
       <div class="research-entry-links"><a class="document-link research-pdf" href="assets/documents/undergraduate-thesis-slides.pdf" target="_blank" rel="noopener noreferrer">阅览 PDF <span aria-hidden="true">↗</span></a></div>
     </article><article class="research-entry">
       <div class="research-entry-main">
-        <h3>加权 Ritz-sweep 谱梯度法的齐次块动力系统理论与收敛性分析</h3>
+        <h3>加权 Ritz-sweep 谱梯度法的齐次块动力系统理论与收敛性分析（大创项目答辩）</h3>
         <p class="research-meta">2026.05 · 国家级大创项目 · 答辩报告 · 40 页</p>
-        <p class="research-result">大创项目答辩幻灯片，涵盖加权 Ritz-sweep 方法的统一框架、收敛分析与数值实验。</p>
+        <p class="research-result">大创答辩用标准和调和 LMSD 说明加权 Ritz 步长的取法，并比较了不同权重和记忆长度在二次算例中的表现。</p>
 
 
       </div>
       <div class="research-entry-links"><a class="document-link research-pdf" href="assets/documents/innovation-project-slides.pdf" target="_blank" rel="noopener noreferrer">阅览 PDF <span aria-hidden="true">↗</span></a></div>
     </article><article class="research-entry">
       <div class="research-entry-main">
-        <h3>加权 Ritz-sweep 谱梯度法的齐次块动力系统理论与收敛性分析</h3>
+        <h3>加权 Ritz-sweep 谱梯度法的齐次块动力系统理论与收敛性分析（大创项目研究报告）</h3>
         <p class="research-meta">2026.05.14 · 大学生创新训练计划 · 研究报告 · 119 页</p>
-        <p class="research-result">项目研究报告，系统整理闭锥连续正齐次块映射理论、谱梯度方法及其收敛性分析。 原立项题目为《强Lyapunov框架下优化算法的全局收敛性研究与应用》，这里沿用后续研究题目；另附国家级项目立项通知节选。</p>
+        <p class="research-result">报告说明如何用已有的梯度信息计算一组加权 Ritz 步长，给出严格凸二次问题上的收敛证明，并附实验和实现代码。原立项题为《强 Lyapunov 框架下优化算法的全局收敛性研究与应用》，见所附通知节选。</p>
 
 
       </div>
@@ -1290,7 +1299,7 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
       <div class="research-entry-main">
         <h3>最优化算法课程汇报：BB 方法的 R 线性收敛</h3>
         <p class="research-meta">2026.05 · 中国科学技术大学本科课程 · 最优化算法 · 39 页</p>
-        <p class="research-result">本科课程汇报，围绕 Dai–Liao（2002）的 BB 方法收敛性论文，梳理理论证明、数值复现与个人理解。保留当时汇报版本；后续研究进展见预印本。</p>
+        <p class="research-result">讲解 Dai 和 Liao（2002）怎样证明 BB 方法在严格凸二次问题上 R 线性收敛，并用本科毕设的 LMSD 算例说明梯度范数起伏时怎样看出整体的几何衰减。</p>
 
 
       </div>
@@ -1336,8 +1345,8 @@ body[data-initial-page="research"] #research,body[data-initial-page="meditations
   <script src="./assets/js/Content/ZH/schedule_ZH.js?v=f1da2644d52b" defer></script>
   <script src="./assets/js/Functions/Schedule.js?v=e27a12391a00" defer></script>
 
-  <script src="./assets/js/Content/research.js?v=eb3669b54b5c" defer></script>
-  <script src="./assets/js/Functions/Research.js?v=bb85a0174feb" defer></script>
+  <script src="./assets/js/Content/research.js?v=0d24e4b026b5" defer></script>
+  <script src="./assets/js/Functions/Research.js?v=a165d3515a88" defer></script>
   <script src="./assets/js/Functions/Bootstrap.js?v=706bad10cd9b" defer></script>
   <script src="./assets/js/Functions/Clock.js?v=60b1cd151ec4" defer></script>
   <script src="./assets/js/Functions/Theme.js?v=f549ce65b8f4" defer></script>
