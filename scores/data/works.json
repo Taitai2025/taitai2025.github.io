@@ -4352,5 +4352,146 @@
     ],
     "partCount": 10,
     "priority": 0
+  },
+  {
+    "title": "沙海艺境",
+    "slug": "shahai-yijing",
+    "version": "2026-12-10 · 简谱、打击谱与矢量总谱独立复核版",
+    "note": "全曲第1—219小节连续编排，不另造乐章。六件有音高乐器各有固定调／首调、带／不带提示四种简谱，共24份、460页；打击乐Ⅰ、Ⅱ各有四种配套打击谱，共8份、54页。32份分谱合计514页，合订本517页（含3页卷首）；五线总谱32页（原题名、编制两页及30页音乐）。",
+    "combined": [
+      {
+        "bytes": 11538699,
+        "sha256": "2a299801d132a9cae46f3cfecf7e8877ce67ebf025a5a0c8d7415a59a5cdafe2",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shahai-yijing-20261210-v1/shahai-yijing-combined.pdf",
+        "label": "全部32份分谱合订本",
+        "pages": 517
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 15610168,
+        "sha256": "da2afc94532f226c3a862bb5606c2ec3c2468a3dde20f423fdcd9907b4ac4f86",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shahai-yijing-20261210-v1/shahai-yijing-parts-01.zip",
+        "label": "32份独立分谱 ZIP · 含8份打击谱",
+        "count": 32
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 5064546,
+        "sha256": "677b3cf10831c91330152a43d54e37fe31f14d2f67a18a321f0d852b9a333531",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shahai-yijing-20261210-v1/shahai-yijing-staff-full-score.pdf",
+        "label": "全曲矢量五线谱总谱",
+        "pages": 32
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 36595965,
+        "sha256": "55bb845713772e25c08d91083a3887573ab4f643466dc7bf878e6083742fdeff",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-shahai-yijing-20261210-v1/shahai-yijing-complete-protected.zip",
+        "label": "完整交付 ZIP · 含MusicXML、SVG与自由图形附属数据"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "王丹红",
+    "ensemble": "民乐八重奏",
+    "tags": [
+      "沙海艺境",
+      "王丹红",
+      "笛子",
+      "箫",
+      "琵琶",
+      "筝",
+      "大阮",
+      "二胡",
+      "中胡",
+      "打击乐",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML"
+    ],
+    "summary": "24份有音高简谱460页、8份配套打击谱54页，共32份；合订本517页。另附32页矢量五线总谱、MusicXML/MXL、逐页SVG和自由图形附属数据。",
+    "quality": "已完成独立内容、转换与定稿版面复核；实际覆盖范围及编辑解释随谱提供。",
+    "contentReview": "简谱及常规五线谱分别按GB/T 46845—2025、GB/T 46846—2025已列适用项目核对。源内容、编号谱、五线／打击谱和装订核验分列范围；不将结构总数等同每轮全源逐音重抄。现代自由图形、D/E阅读参照和未印完整的比例按校勘说明处理，不作第三方标准认证，尚未登记合奏试奏。",
+    "rights": "密码查阅；原作品及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱与矢量排印文件。",
+    "creditSource": "王丹红作曲；依据维护者指定的32页久梦曲谱同步总谱，原谱身份、编辑解释及图形处理随完整包说明。",
+    "movements": [
+      "全曲（连续单乐章，第1—219小节）"
+    ],
+    "partCount": 32,
+    "priority": 0
+  },
+  {
+    "title": "弦歌吟（二胡与钢琴版）",
+    "slug": "xiange-yin-piano",
+    "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+    "note": "依据37页二胡与钢琴版连续编排第1—259小节，不与另一乐队版本混排，不另造乐章。钢琴上下谱表与独立声部在同一分册中保留。",
+    "combined": [
+      {
+        "bytes": 2607587,
+        "sha256": "a2d44e7b80ee225c2de5dcd97f7f6bbd02f9de53c56b32eeb775f1de56e5c1e1",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1/xiange-yin-piano-combined.pdf",
+        "label": "全部8份简谱分谱合订本",
+        "pages": 282
+      }
+    ],
+    "parts": [
+      {
+        "bytes": 2398505,
+        "sha256": "ba3c68111b800232ec5103aa05a43dc52ca3dd0d8ee9f0f15406a90183985aef",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1/xiange-yin-piano-parts-01.zip",
+        "label": "8份独立简谱 ZIP",
+        "count": 8
+      }
+    ],
+    "fullScores": [
+      {
+        "bytes": 2312932,
+        "sha256": "6e50c777a0693ad87a30f0eeab1c75359ea46644b11bda60bde4843af4ae0bd9",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1/xiange-yin-piano-staff-full-score.pdf",
+        "label": "全曲矢量五线谱总谱",
+        "pages": 37
+      }
+    ],
+    "fullScoreNotation": "staff",
+    "packages": [
+      {
+        "bytes": 9927893,
+        "sha256": "498ed94728665855dadf985bd93e4c44e1ab7076f81f335d94b23bff2928d9d7",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-xiange-yin-piano-20261210-v1/xiange-yin-piano-complete-protected.zip",
+        "label": "完整交付 ZIP · 含MusicXML、逐页SVG与校勘核对"
+      }
+    ],
+    "kind": "专业制谱",
+    "composer": "李博禅",
+    "ensemble": "二胡与钢琴",
+    "tags": [
+      "弦歌吟（二胡与钢琴版）",
+      "李博禅",
+      "固定调简谱",
+      "首调简谱",
+      "带主旋律",
+      "不带主旋律",
+      "矢量五线谱",
+      "MusicXML",
+      "连续全曲"
+    ],
+    "summary": "两件乐器各四版，共8份独立简谱、280页音乐；合订本282页。另附37页矢量五线总谱、可编辑MusicXML/MXL、逐页SVG及校勘核对说明。",
+    "quality": "已完成独立内容、转换与定稿版面核对，具体覆盖范围及编订说明随谱提供。",
+    "contentReview": "简谱与五线谱分别依GB/T 46845—2025、GB/T 46846—2025的已列适用条款核对。定稿独立版面组实际概览319个不同页面、核对合订与分册对应，并复验已确认的高风险位置；内容审查、结构转换检查与版面检查分别记录范围。源特殊写法和编辑性处理见完整包，不作第三方标准认证，尚未登记实际合奏试奏。 本版另修正五线总谱第203小节二胡人工泛音触点的空心显示，并同步更新MusicXML及SVG；该处修正和未改边界已由新的独立内容、版面审查复验。",
+    "rights": "密码查阅；原作品及原谱权利归相应权利人",
+    "rightsBasis": "谱库维护者已授权按既有密码查阅方式发布本次翻谱与矢量排印文件。",
+    "creditSource": "李博禅作曲；依据维护者指定的37页久梦曲谱同步总谱，原谱身份与编订处理随完整包说明。",
+    "movements": [
+      "全曲（连续单乐章，第1—259小节）"
+    ],
+    "partCount": 8,
+    "priority": 0
   }
 ]

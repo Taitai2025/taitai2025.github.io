@@ -3977,6 +3977,77 @@
       ]
     },
     {
+      "id": "work:shahai-yijing",
+      "slug": "shahai-yijing",
+      "kind": "已发布简谱",
+      "title": "沙海艺境",
+      "url": "/scores/work/shahai-yijing/",
+      "composer": "王丹红",
+      "ensemble": "民乐八重奏",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-10 · 简谱、打击谱与矢量总谱独立复核版",
+      "partCount": 32,
+      "instruments": [
+        "笛",
+        "箫",
+        "琵琶",
+        "古筝",
+        "大阮",
+        "二胡",
+        "中胡",
+        "手鼓",
+        "音树",
+        "碰铃",
+        "大锣",
+        "吊镲",
+        "三角铁",
+        "木鱼",
+        "邦戈鼓"
+      ],
+      "movements": [
+        "全曲（连续单乐章，第1—219小节）"
+      ],
+      "summary": "24份有音高简谱460页、8份配套打击谱54页，共32份；合订本517页。另附32页矢量五线总谱、MusicXML/MXL、逐页SVG和自由图形附属数据。",
+      "access": "需密码 · 联系维护者",
+      "quality": "已完成独立内容、转换与定稿版面复核；实际覆盖范围及编辑解释随谱提供。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
+      "id": "work:xiange-yin-piano",
+      "slug": "xiange-yin-piano",
+      "kind": "已发布简谱",
+      "title": "弦歌吟（二胡与钢琴版）",
+      "url": "/scores/work/xiange-yin-piano/",
+      "composer": "李博禅",
+      "ensemble": "二胡与钢琴",
+      "format": "简谱分谱、独立五线谱总谱",
+      "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
+      "partCount": 8,
+      "instruments": [
+        "二胡",
+        "钢琴"
+      ],
+      "movements": [
+        "全曲（连续单乐章，第1—259小节）"
+      ],
+      "summary": "两件乐器各四版，共8份独立简谱、280页音乐；合订本282页。另附37页矢量五线总谱、可编辑MusicXML/MXL、逐页SVG及校勘核对说明。",
+      "access": "需密码 · 联系维护者",
+      "quality": "已完成独立内容、转换与定稿版面核对，具体覆盖范围及编订说明随谱提供。",
+      "rehearsal": "尚未登记实际试奏",
+      "variants": [
+        "首调",
+        "固定调",
+        "带主旋律",
+        "不带主旋律"
+      ]
+    },
+    {
       "id": "open:shiliuban-xiansuo-beikao",
       "slug": "shiliuban-xiansuo-beikao",
       "kind": "原站开放谱本",

@@ -249,6 +249,10 @@ def melody_variants(parts, *, infer_pairs):
     for name in names:
         if re.search(r'(?:_|｜|^)主旋律备用(?=[_｜.]|$)', name):
             variants[name] = 'reserve'
+        elif name.endswith('_无提示.pdf'):
+            variants[name] = 'without'
+        elif name.endswith('_带提示.pdf'):
+            variants[name] = 'with'
         elif re.search(r'(?:_|｜|^)(?:不带|无)主旋律(?:提示)?(?=[_｜.]|$)', name) or name in inferred_without:
             variants[name] = 'without'
         elif re.search(r'(?:_|｜|^)带主旋律(?:／主奏提示|提示)?(?=[_｜.]|$)', name):

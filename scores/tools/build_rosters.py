@@ -536,6 +536,33 @@ for _family, _names in {
         if _name not in FAMILIES[_family].split():
             FAMILIES[_family] += " " + _name
 
+# Preserve the source groups and version prefix of the two restored editions.
+WORK_FILE_TITLE_PREFIXES.update({
+    "shahai-yijing": "沙海艺境_",
+    "xiange-yin-piano": "弦歌吟_钢琴版_",
+})
+WORK_SOURCE_GROUPS["shahai-yijing"] = {
+    "笛箫": (["笛", "箫"], []),
+    "琵琶": (["琵琶"], []),
+    "筝": (["古筝"], []),
+    "大阮": (["大阮"], []),
+    "二胡": (["二胡"], []),
+    "中胡": (["中胡"], []),
+    "打击乐Ⅰ": (["手鼓", "音树"], []),
+    "打击乐Ⅱ": (["碰铃", "大锣", "吊镲", "三角铁", "木鱼", "邦戈鼓"], []),
+}
+SCOPE_NOTES["shahai-yijing"] = (
+    "按原谱保留八个声部分组；笛子兼箫为同一声部，筝双谱表仍属同一分谱。"
+    "六件有音高乐器各有固定调／首调与带／不带提示四版简谱；两组打击谱本体无定音高，"
+    "模式名称只对应配套，带提示版使用书写音高五线提示。手鼓与音树、打击乐Ⅱ各器种的换奏依谱；"
+    "15种已见器种不等于演奏人数，文件索引不推定兼奏安排。"
+)
+SCOPE_NOTES["xiange-yin-piano"] = (
+    "采用二胡与钢琴版，保留两件乐器各四种读谱版本；钢琴上下谱表和各独立声部在同一分册内。"
+    "八份PDF是读谱版本数，原编制仍为二胡与钢琴；不与乐队版混排。"
+)
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if slug == "chou-kong-shan":
