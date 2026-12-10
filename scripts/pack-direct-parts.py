@@ -25,6 +25,7 @@ RELEASE = "https://github.com/Taitai2025/taitai2025.github.io/releases/download"
 BRANCH = "refs/heads/score-pdf-files"
 MANIFEST = "scores/data/direct-parts.json"
 VERSIONED_INDEX = "scores/data/direct-parts"
+RECEIPTS = "scores/data/direct-parts-receipts.json"
 MIB = 1024 ** 2
 BATCH_LIMIT = 420 * MIB
 PUSH_MAX = 450 * MIB
@@ -38,6 +39,54 @@ USER_AGENT = "Taitai2025 score catalogue publication"
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def json_digest(value):
+    data = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return sha256(data.encode("utf-8")).hexdigest()
+
+
+def publication_receipt(work, expected, rows, members):
+    """Bind prior verification to publishing data, never editorial wording."""
+    archives = [{key: asset[key] for key in ("url", "bytes", "count", "sha256") if key in asset}
+                for asset in work["parts"]]
+    return {
+        "catalogueSha256": json_digest({"slug": work["slug"], "files": expected,
+                                        "archives": sorted(archives, key=lambda item: item["url"])}),
+        "indexSha256": json_digest(rows),
+        "pdfObjectsSha256": json_digest({row["path"]: members.get(row["path"])
+                                         for row in rows.values()}),
+    }
+
+
+def require_immutable_receipt(work, expected, rows, receipt, members):
+    """Do not silently bless changed Git objects through indexed()'s fast path."""
+    if not isinstance(receipt, dict) or receipt.get("indexSha256") != json_digest(rows):
+        return
+    # Missing files are recoverable by the existing verified ZIP path. Its add()
+    # collision guard still catches any other existing object that has changed.
+    if any(row.get("path") not in members for row in rows.values()):
+        return
+    current = publication_receipt(work, expected, rows, members)
+    require(receipt.get("pdfObjectsSha256") == current["pdfObjectsSha256"],
+            f"Immutable PDF objects changed for {work['slug']}; review the asset branch before retrying")
+
+
+def receipt_current(work, expected, rows, receipt, members):
+    """A fast path only for the same previously verified immutable PDF rows."""
+    if not isinstance(rows, dict) or not rows or rows.keys() != expected.keys():
+        return False
+    for name, row in rows.items():
+        if not isinstance(row, dict):
+            return False
+        path = row.get("path")
+        match = PDF_PATH.fullmatch(path) if isinstance(path, str) else None
+        if not (match and match[1] == work["slug"] and int(match[3]) and
+                row["path"] in members and row.get("pages") == expected[name] and
+                type(row.get("bytes")) is int and 0 < row["bytes"] <= MAX_PDF and
+                isinstance(row.get("sha256"), str) and HEX_DIGEST.fullmatch(row["sha256"])):
+            return False
+    return receipt == publication_receipt(work, expected, rows, members)
 
 
 def versioned_manifests(manifest):
@@ -229,6 +278,12 @@ class AssetBranch:
             self.members = {}
         self.manifest = (json.loads(self.git("show", f"{self.tip}:{MANIFEST}"))
                          if MANIFEST in self.members else {})
+        state = (json.loads(self.git("show", f"{self.tip}:{RECEIPTS}"))
+                 if RECEIPTS in self.members else {"schemaVersion": 1, "works": {}})
+        require(state.get("schemaVersion") == 1 and isinstance(state.get("works"), dict),
+                "Unsupported direct-part verification receipts; run with a supported publisher")
+        self.receipts = state["works"]
+        self.original_receipts = dict(self.receipts)
         self.pending = 0
 
     def git(self, *args, stdin=None, env=None, trim=True):
@@ -319,7 +374,15 @@ class AssetBranch:
             target.write_bytes(data.encode("utf-8"))
             self.set_blob(MANIFEST, self.git("hash-object", "-w", "--", str(target)))
             self.pending += target.stat().st_size
+        receipts = getattr(self, "receipts", {})
+        if receipts != getattr(self, "original_receipts", {}):
+            data = json.dumps({"schemaVersion": 1, "works": receipts},
+                              ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+            target.write_bytes(data.encode("utf-8"))
+            self.set_blob(RECEIPTS, self.git("hash-object", "-w", "--", str(target)))
+            self.pending += target.stat().st_size
         self.commit("Publish direct score part indexes")
+        self.original_receipts = dict(receipts)
 
 
 def main():
@@ -328,9 +391,13 @@ def main():
     parser.add_argument("--output", help="Write a local asset tree instead of pushing.")
     parser.add_argument("--indexes-only", action="store_true",
                         help="Backfill versioned indexes from the published legacy index; do not retrieve PDFs.")
+    parser.add_argument("--reconcile", action="store_true",
+                        help="Scan all current works; reuse unchanged verified metadata without retrieving Releases.")
     parser.add_argument("--root", default=Path(__file__).resolve().parents[1], type=Path,
                         help="Catalogue source checkout.")
     args = parser.parse_args()
+    require(not args.reconcile or not (args.output or args.slugs or args.indexes_only),
+            "Reconciliation must scan the full current catalogue on the asset branch")
     token = os.environ.get("SCORE_ASSET_PUSH_TOKEN", "")
     require(args.output or token, "A write token is required for GitHub publication")
     if args.indexes_only:
@@ -343,7 +410,6 @@ def main():
         return
     selection = {slug.strip() for slug in args.slugs.split(",") if slug.strip()}
     works, expected = catalogue(args.root, selection)
-    sources = release_sources(works)
     with TemporaryDirectory(prefix="score-raw-branch-") as directory:
         branch = None if args.output else AssetBranch(Path(directory), token)
         if branch:
@@ -352,10 +418,34 @@ def main():
             output = Path(args.output) / MANIFEST
             reset_manifest = json.loads(output.read_text(encoding="utf-8")) if output.exists() else {}
         manifest = dict(reset_manifest)
-        samples = []
+        pending_works = []
+        revalidate_indexes = set()
         for work in works:
             slug = work["slug"]
-            if branch and branch.indexed(slug, sources[slug], expected[slug]):
+            if branch:
+                require_immutable_receipt(work, expected[slug], manifest.get(slug, {}),
+                                          branch.receipts.get(slug), branch.members)
+                previous = branch.receipts.get(slug)
+                if isinstance(previous, dict) and previous.get("indexSha256") != json_digest(manifest.get(slug, {})):
+                    revalidate_indexes.add(slug)
+            if args.reconcile and receipt_current(work, expected[slug], manifest.get(slug, {}),
+                                                   branch.receipts.get(slug), branch.members):
+                print(f"{slug}: unchanged verified publishing metadata; no Release or ZIP download", flush=True)
+            else:
+                pending_works.append(work)
+        # This remains the sole official Release metadata and encrypted-PDF path.
+        # An absent/invalid receipt only costs verification, never weakens it.
+        sources = release_sources(pending_works)
+        release_count = len({asset["url"].rsplit("/", 2)[1]
+                             for work in pending_works for asset in work["parts"]})
+        print(f"Current works: {len(works)}; metadata reused: {len(works) - len(pending_works)}; "
+              f"works requiring official verification: {len(pending_works)}; "
+              f"Release API requests: {release_count}", flush=True)
+        samples = []
+        for work in pending_works:
+            slug = work["slug"]
+            if branch and slug not in revalidate_indexes and branch.indexed(slug, sources[slug], expected[slug]):
+                branch.receipts[slug] = publication_receipt(work, expected[slug], manifest[slug], branch.members)
                 print(f"{slug}: verified current published index; skipped", flush=True)
                 continue
             with TemporaryDirectory(prefix="score-part-pack-") as temp:
@@ -378,6 +468,8 @@ def main():
                                 copyfile(source / path, partial)
                                 partial.replace(target)
                 manifest[slug] = parts
+                if branch:
+                    branch.receipts[slug] = publication_receipt(work, expected[slug], parts, branch.members)
                 samples.append(next(iter(parts.values())))
                 print(f"{slug}: verified {len(parts)} password-protected PDFs", flush=True)
         if branch:

@@ -30,13 +30,13 @@ SUFFIXES = ('-combined.pdf', '-parts-01.zip', '-staff-full-score.pdf', '-complet
 EVIDENCE = ('candidate_freeze_sha256', 'content_review_sha256', 'layout_review_sha256')
 WORKFLOWS = {'publish_complete': 'publish-complete-score-transfer.yml',
              'pack_direct_parts': 'pack-score-pdf-files.yml'}
-# Reviewed at main ef8da9683f13301d6ef022cdc4f4c5536913d45e. A change requires
-# actual code review and an explicit bridge update; it is never auto-accepted.
+# Each digest identifies a reviewed workflow or script. Review code changes
+# and update the corresponding Git blob only after checking that change.
 TRUSTED_BLOBS = {
     '.github/workflows/publish-complete-score-transfer.yml': 'f64dab9b75d786c27683b37ce9c073bb0edc02d4',
     'scripts/publish-complete-score-transfer.py': '66e64d0c94506c3178db1a306b03324f74ff53e0',
-    '.github/workflows/pack-score-pdf-files.yml': '2eb88d15cb26a15f0e21fba9b16b8675bc8b4931',
-    'scripts/pack-direct-parts.py': '89dd57864b06809fec9e1f4e6392841bfe1ec846',
+    '.github/workflows/pack-score-pdf-files.yml': 'f37f2e5f5fa85e2a52b18d9bad0f9c4a98b5a48a',
+    'scripts/pack-direct-parts.py': 'eb70dbf877dd57ef14d48b90ef0913d90e0ff811',
 }
 
 def require(value, message):
