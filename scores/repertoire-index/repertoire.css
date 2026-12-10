@@ -72,6 +72,22 @@
 }
 
 .repertoire-filter button { cursor: pointer; background: #e8eee5; }
+.repertoire-filter .repertoire-filter-exact {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  grid-column: 1 / -1;
+  width: fit-content;
+  min-height: 2rem;
+  cursor: pointer;
+}
+.repertoire-filter .repertoire-filter-exact input {
+  min-height: auto;
+  inline-size: 1.1rem;
+  block-size: 1.1rem;
+  margin: 0;
+  accent-color: var(--repertoire-ink);
+}
 .repertoire-filter :focus-visible, .repertoire-card summary:focus-visible { outline: 2px solid #32715e; outline-offset: 3px; }
 .repertoire-count { margin: .9rem 0 .6rem; color: var(--repertoire-muted); font-size: .9rem; }
 .repertoire-empty { padding: 1rem; background: #f5eee4; border-radius: .4rem; }
