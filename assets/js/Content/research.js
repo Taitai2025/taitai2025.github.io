@@ -676,6 +676,21 @@ window.RESEARCH_CONTENT = {
       "archive": true
     },
     {
+      "id": "projected-bb-explicit-critical-cone-rate",
+      "zh": "由三步锥收缩得到投影 BB 的局部线性率",
+      "en": "A local linear rate for projected BB from a three-update cone contraction",
+      "related": [
+        "projected-bb-critical-cone",
+        "projected-bb1-sharp-threshold"
+      ],
+      "pages": 5,
+      "groupZh": "重启、投影与线搜索",
+      "groupEn": "Restart, projection and line search",
+      "version": "0.1",
+      "releaseDate": "2026.12.10",
+      "archive": true
+    },
+    {
       "id": "convex-cap-conformal-radius",
       "zh": "圆盘凸帽的共形半径",
       "en": "The conformal radius of the unit disk with a convex cap",
@@ -1430,6 +1445,21 @@ window.RESEARCH_CONTENT = {
       "version": "0.1",
       "releaseDate": "2026.12.10",
       "pages": 6,
+      "archive": true
+    },
+    {
+      "id": "ritz-random-angle-exit",
+      "zh": "四点调和 Ritz 六周期的随机方向停留概率",
+      "en": "Residence probabilities for random directions near a six-sweep harmonic Ritz cycle",
+      "related": [
+        "ritz-six-sweep-exit-time",
+        "ritz-compatible-stable-graph"
+      ],
+      "pages": 8,
+      "groupZh": "LMSD 与 Ritz 方法",
+      "groupEn": "LMSD and Ritz methods",
+      "version": "0.1",
+      "releaseDate": "2026.12.10",
       "archive": true
     }
   ],
