@@ -1,0 +1,301 @@
+{
+  "format": 2,
+  "repository": "Taitai2025/taitai2025.github.io",
+  "slug": "pin-libochan",
+  "tag": "minyue-jianpu-gb2025-pin-libochan-20261210-v1",
+  "title": "品｜12份简谱、矢量总谱与MusicXML",
+  "body": "## 《品》完整制谱版\n\n李博禅作曲，2015，Op.40。原谱编制为琵琶Ⅰ、琵琶Ⅱ与大阮，全曲170小节，连续单乐章。\n\n- 12份独立简谱：各乐器固定调／首调、带主旋律提示／不带提示四种。\n- 133页完整分谱合订本，含目录、连续页码和分层书签。\n- 24页规范记谱矢量五线总谱：大阮高八度记谱，实际发音低八度。\n- 完整保护包另含24页原谱实音布局总谱、两种MusicXML、音乐事件数据、阅读说明及独立审校记录。\n\n已按GB/T 46845—2025与GB/T 46846—2025的适用条款复核；独立内容与版面终审的必改项均已闭合。具体范围、现代图形记法及冻结文件哈希详见包内记录。MusicXML通过4.0结构校验；特殊图形和精确分页以矢量PDF为准。\n\n来源：久梦quq收录的《品》，BV1yu4y1U7E5，原总谱24页。原作及原谱权利归相应权利人。本次按谱库维护者授权，沿用既有密码查阅方式发布翻谱与矢量排印文件；不扩张原作授权范围。\n",
+  "independent_content_required_changes": 0,
+  "independent_layout_required_changes": 0,
+  "candidate_freeze_sha256": "2bf7f38e2ad759884f3df7b4bf4bc93edb0d05c40fe0cc59920fd06e0735ebaa",
+  "content_review_sha256": "9394c5ec8a8558e9917ee3e31e2c99095b1695b697aa72b4b730ac353f130440",
+  "layout_review_sha256": "9394c5ec8a8558e9917ee3e31e2c99095b1695b697aa72b4b730ac353f130440",
+  "part_count": 12,
+  "complete_member_count": 40,
+  "parts": [
+    {
+      "filename": "品_琵琶Ⅰ_固定调_带主旋律.pdf",
+      "pages": 15,
+      "bytes": 414655,
+      "sha256": "27408d5f9e2f99bca0f54af0356b4c1146ed98b23971deb1602d44a67eb58c86"
+    },
+    {
+      "filename": "品_琵琶Ⅱ_固定调_带主旋律.pdf",
+      "pages": 15,
+      "bytes": 420656,
+      "sha256": "3eadb2b0f78b69a28d81eee76382c1749288dbcebd6c9fd6bec72cde5f874f01"
+    },
+    {
+      "filename": "品_大阮_固定调_带主旋律.pdf",
+      "pages": 14,
+      "bytes": 430949,
+      "sha256": "22bf1a7b58ad2fd8ea7967fb8b8c3f489422da8f958705dd29f5230fc3b90880"
+    },
+    {
+      "filename": "品_琵琶Ⅰ_首调_带主旋律.pdf",
+      "pages": 14,
+      "bytes": 432990,
+      "sha256": "1a0a8d70d35aa839d91bafcadd3db6cf66f1796a20af18b9ed907b76f34f192e"
+    },
+    {
+      "filename": "品_琵琶Ⅱ_首调_带主旋律.pdf",
+      "pages": 15,
+      "bytes": 448323,
+      "sha256": "bec1d9a65291b51fe202cd5720a5756fc22d1ddf875cc9ac974f0bd0573bef91"
+    },
+    {
+      "filename": "品_大阮_首调_带主旋律.pdf",
+      "pages": 13,
+      "bytes": 482441,
+      "sha256": "e5f97b27228bcca861a5bb6e580e1aa35c0eeb617d174f817a86e8603b48372e"
+    },
+    {
+      "filename": "品_琵琶Ⅰ_固定调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 278523,
+      "sha256": "73c0d6f0c5e1ce5eb4b0ac20448bb9dd43583ac9bc7dbe1af79c0a43fccce1b3"
+    },
+    {
+      "filename": "品_琵琶Ⅱ_固定调_不带主旋律.pdf",
+      "pages": 9,
+      "bytes": 286752,
+      "sha256": "84468296fb5bd306675f70ba611c2f29db67e3159f3c5af4a20ca86c04f54009"
+    },
+    {
+      "filename": "品_大阮_固定调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 289363,
+      "sha256": "2e1a6c0e3a1ef63cbaa06d46d4bb96ba5868de5926e0d13959d9f5cab35c299e"
+    },
+    {
+      "filename": "品_琵琶Ⅰ_首调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 298354,
+      "sha256": "0ecdc979a1eac753e04e82c0d034c03fdf72bea5eefd8ca3565b7db1a80ca5ca"
+    },
+    {
+      "filename": "品_琵琶Ⅱ_首调_不带主旋律.pdf",
+      "pages": 8,
+      "bytes": 313506,
+      "sha256": "9347d0f09c2361d81ed95fdceed66291721c89439ed602a6a099b2d9f0e30de5"
+    },
+    {
+      "filename": "品_大阮_首调_不带主旋律.pdf",
+      "pages": 6,
+      "bytes": 340750,
+      "sha256": "b4fe389db68d17f8161b0c0b1a72635582d5dfb9fa249a94fb7a6e753a661985"
+    }
+  ],
+  "assets": [
+    {
+      "name": "pin-libochan-combined.pdf",
+      "bytes": 4034886,
+      "sha256": "6a5cd7a713098eff4d1b7f79a4309ded75f51e59f86cca712cd40398e278f549",
+      "chunks": [
+        {
+          "path": "combined-001.b64",
+          "bytes": 1008334,
+          "sha256": "052a6c5554deff507c8f442c65409ede090dc71fb624d3d57833d56b5262cdfa"
+        },
+        {
+          "path": "combined-002.b64",
+          "bytes": 1008334,
+          "sha256": "66d792d24ab90ea760cb62a885117c6605ac54d7cb9fc644f297dfdbfed1f878"
+        },
+        {
+          "path": "combined-003.b64",
+          "bytes": 1008334,
+          "sha256": "d9fa7ee5ae08671d10539786ab6c41d0484f1dd2a197ee96d9e755af2cc05af7"
+        },
+        {
+          "path": "combined-004.b64",
+          "bytes": 1008334,
+          "sha256": "4b123259f9c3f334f1f5670c2b6d303d7097c9b1c056a594ebda4fb27783efb6"
+        },
+        {
+          "path": "combined-005.b64",
+          "bytes": 1008334,
+          "sha256": "8b82485c57468c909dda48706a6d642d49e59963d8675fa05c24244283d6637f"
+        },
+        {
+          "path": "combined-006.b64",
+          "bytes": 383014,
+          "sha256": "c6f0e36f0a2c3b1ff7d8a7cd47454d32b1f5eb87dcfcca1157571188e849b758"
+        }
+      ],
+      "pages": 133
+    },
+    {
+      "name": "pin-libochan-parts-01.zip",
+      "bytes": 4315514,
+      "sha256": "8ed248775858bf081f0fff628520d8e8243876a3edd3877477293f7da72eeb0a",
+      "chunks": [
+        {
+          "path": "parts-001.b64",
+          "bytes": 1008334,
+          "sha256": "1252e09621a2a5eb6852c02e1c53f26496d15c4697ca7bbf8a876f80b41344d9"
+        },
+        {
+          "path": "parts-002.b64",
+          "bytes": 1008334,
+          "sha256": "b91216f2d3f7d1de47d40e66c653457044d6e1d9597d2a2e3d6836709b422375"
+        },
+        {
+          "path": "parts-003.b64",
+          "bytes": 1008334,
+          "sha256": "f811ab9cf879369e89e3a690965bf67cef76b7589af253a4f67f99d23ba80917"
+        },
+        {
+          "path": "parts-004.b64",
+          "bytes": 1008334,
+          "sha256": "a2d21aab27b0a075120e83911caec02011819d1025f29db45d5328b03e141e65"
+        },
+        {
+          "path": "parts-005.b64",
+          "bytes": 1008334,
+          "sha256": "793d035440c9460e223f73c217cffdc5878e26c3f690a129ea88f98171eb145f"
+        },
+        {
+          "path": "parts-006.b64",
+          "bytes": 760304,
+          "sha256": "beb7cf9e61c6ec5cb0e490595a6ef50497f62d1381d33ca77354597c212e2fb5"
+        }
+      ]
+    },
+    {
+      "name": "pin-libochan-staff-full-score.pdf",
+      "bytes": 3329247,
+      "sha256": "30d28dd6d2a29d2184b1d7a83c38d1d59237688f8bc2707187ea9322affad026",
+      "chunks": [
+        {
+          "path": "staff-001.b64",
+          "bytes": 1008334,
+          "sha256": "80346435b3d346b1fbae5f580ef232dfbdb046cfbca0ebb793110757e7c2a548"
+        },
+        {
+          "path": "staff-002.b64",
+          "bytes": 1008334,
+          "sha256": "a4be92919d55dc515d2d2e0205c232ba779156bfb0f70f550108d5c622078773"
+        },
+        {
+          "path": "staff-003.b64",
+          "bytes": 1008334,
+          "sha256": "802d439d911a772d2257ec128a4a600fa702e6612435e320da8b7eee65e54f33"
+        },
+        {
+          "path": "staff-004.b64",
+          "bytes": 1008334,
+          "sha256": "bb132f62c0b8515cf87b04a69db26963c11344c37868109e33fbe5bfc6f2cf69"
+        },
+        {
+          "path": "staff-005.b64",
+          "bytes": 442655,
+          "sha256": "59cf41aa9fd1f3a5bd6aae105a94ec8aa8588eed2a0e8b50430d938f7a74dc90"
+        }
+      ],
+      "pages": 24
+    },
+    {
+      "name": "pin-libochan-complete-protected.zip",
+      "bytes": 14205648,
+      "sha256": "b454da496d383058990f75c84179d1a3629c94db9dadf9546ecdde8d21c0afaf",
+      "chunks": [
+        {
+          "path": "complete-001.b64",
+          "bytes": 1008334,
+          "sha256": "bc0095b9941aba170d25391663a22707b24a46510bf76f286fbfb0338be51817"
+        },
+        {
+          "path": "complete-002.b64",
+          "bytes": 1008334,
+          "sha256": "09af6e54b58e23e497337f32e0841bcf1544f4e4a49c76cdb2afdbdbbbfa9c95"
+        },
+        {
+          "path": "complete-003.b64",
+          "bytes": 1008334,
+          "sha256": "6cf1347143027295fec5c112088e92cd2991593b3cc1ec68f08c352656f5e4b8"
+        },
+        {
+          "path": "complete-004.b64",
+          "bytes": 1008334,
+          "sha256": "f9d1d4e92b1d3d0bbe144ee6f9990794c02d77d34d90c77710a3e1e40cdd7e8b"
+        },
+        {
+          "path": "complete-005.b64",
+          "bytes": 1008334,
+          "sha256": "d38cb2034b0f75fc417f59c2d22ae8037616740fa063c93e541298296ba49e81"
+        },
+        {
+          "path": "complete-006.b64",
+          "bytes": 1008334,
+          "sha256": "21f9a9e056e93e3ceb2ac109c67732e51b02916dc8bec7d9a5ac5da873f802c2"
+        },
+        {
+          "path": "complete-007.b64",
+          "bytes": 1008334,
+          "sha256": "158dc263fdc8cc76688b59558b5777bb8779fb77c6a422d8596a412d2e933756"
+        },
+        {
+          "path": "complete-008.b64",
+          "bytes": 1008334,
+          "sha256": "78f3141492ac7a8b40b7406a302b3c42ad24cd4a7357cb17b87ff2fa97777602"
+        },
+        {
+          "path": "complete-009.b64",
+          "bytes": 1008334,
+          "sha256": "b2b5a5a38d2210f45cfed229a454e2e80b1a3049dee162b0bda58925c4fb7a3a"
+        },
+        {
+          "path": "complete-010.b64",
+          "bytes": 1008334,
+          "sha256": "2b3746c43be70da83a70af26234b643c72fcb11640dbd39c996591ae5df2f1e8"
+        },
+        {
+          "path": "complete-011.b64",
+          "bytes": 1008334,
+          "sha256": "37b7ea6ad8b00d3334d7d7b15b39b17110b844e2d329be7ce00c41f7f9e1f98a"
+        },
+        {
+          "path": "complete-012.b64",
+          "bytes": 1008334,
+          "sha256": "0430021a6ab9fa25a0130e98c453d5f240cf0eae4f905a327a211c13ad87b40b"
+        },
+        {
+          "path": "complete-013.b64",
+          "bytes": 1008334,
+          "sha256": "5e4bdfb01a2b1b662ad13701daddb592ca644827f3e91785239f4ff52ce9f8c3"
+        },
+        {
+          "path": "complete-014.b64",
+          "bytes": 1008334,
+          "sha256": "2a42be9d563d69541babfb6a997e1f73638482cbb28dd4471ff2a3ee02905b39"
+        },
+        {
+          "path": "complete-015.b64",
+          "bytes": 1008334,
+          "sha256": "a3acbb37d4ad4adc744d903ab1f7b83fa624f64df315c2cbb585d4ff266efe46"
+        },
+        {
+          "path": "complete-016.b64",
+          "bytes": 1008334,
+          "sha256": "7d759c250c4b65491b84e3775ee064464ec107a1e0a1f680dd231654cfb07146"
+        },
+        {
+          "path": "complete-017.b64",
+          "bytes": 1008334,
+          "sha256": "15866fed142f3476cf575fd4144988c6251a692e7e19df165a1b6c339053268b"
+        },
+        {
+          "path": "complete-018.b64",
+          "bytes": 1008334,
+          "sha256": "670d1366144cc5f0c85b6a20f222b699dfc48a06b9955f8a7388ff8690029915"
+        },
+        {
+          "path": "complete-019.b64",
+          "bytes": 948705,
+          "sha256": "eb9d2f2e6e4dcd4add57a14d7e9229f3f2bbfd8044f457dcd679859873bfe57e"
+        }
+      ]
+    }
+  ]
+}
