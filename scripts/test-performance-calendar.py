@@ -529,9 +529,9 @@ class RegionalRecheckTests(unittest.TestCase):
         pc.build_programme_archive(page,[past,future],pc.snapshot_time('2026-12-25'))
         upcoming_body,earlier_body = page.body.split('<h2>较早公告</h2>')
         self.assertIn(future['id'],upcoming_body)
-        self.assertIn('已超过 14 天未复核',upcoming_body)
+        self.assertIn('距离上次核对已超过 14 天',upcoming_body)
         self.assertIn(past['id'],earlier_body)
-        self.assertNotIn('已超过 14 天未复核',earlier_body)
+        self.assertNotIn('距离上次核对已超过 14 天',earlier_body)
 
 
 if __name__=='__main__':unittest.main()

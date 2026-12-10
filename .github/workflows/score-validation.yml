@@ -9,6 +9,7 @@ on:
       - 'scripts/*campus*'
       - 'scripts/*performance-calendar*'
       - 'scripts/performance_calendar.py'
+      - 'scripts/performance_calendar_review.py'
       - 'assets/images/music/**'
       - 'assets/documents/honors/nmou-archive-source-excerpts-20261129.pdf'
       - 'scripts/score_experience.py'
@@ -36,6 +37,7 @@ on:
       - 'scripts/*campus*'
       - 'scripts/*performance-calendar*'
       - 'scripts/performance_calendar.py'
+      - 'scripts/performance_calendar_review.py'
       - 'assets/images/music/**'
       - 'assets/documents/honors/nmou-archive-source-excerpts-20261129.pdf'
       - 'scripts/score_experience.py'
@@ -112,6 +114,8 @@ jobs:
       - name: Check community and repertoire interactions
         run: npm run check:scores:community
       - name: Check calendar extraction and iCal export
-        run: python3 scripts/test-performance-calendar.py
+        run: |
+          python3 scripts/test-performance-calendar.py
+          python3 scripts/test-performance-calendar-review.py
       - name: Check scoped campus orchestra contributions
         run: python3 scripts/test-orchestra-contributions.py

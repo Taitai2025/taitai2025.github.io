@@ -802,9 +802,9 @@ def build_programme_archive(api, events, cutoff):
             for start in event['starts']
         )
         label = '售票方公告' if event.get('sourceChannel') == 'ticketing' else '官方公告'
-        state = '<p class="meta">上次复核发现此条需再次确认，请查看原公告。</p>' if event['reviewState'] == 'needs-review' else ''
+        state = '<p class="meta">这场的信息还要再核对。可以打开原公告查看。</p>' if event['reviewState'] == 'needs-review' else ''
         if not state and future_starts(event,cutoff) and needs_review(event,cutoff.date()):
-            state = '<p class="meta">这台演出仍在日历快照的未来范围，已超过 14 天未复核。请查看原公告。</p>'
+            state = '<p class="meta">距离上次核对已超过 14 天。请打开原公告查看演出安排。</p>'
         programme = event.get('programmeHighlights', [])
         years = '|'.join(sorted({start[:4] for start in event['starts']}))
         search = ' '.join(filter(None, [event['title'], event.get('sourceTitle'), event['city'], event['venue'],
@@ -828,9 +828,9 @@ def build_programme_archive(api, events, cutoff):
         entries = upcoming if any(datetime.fromisoformat(start) > cutoff for start in event['starts']) else earlier
         entries.append(announcement_card(event))
     intro = api.hero('按公告查节目资料', '国乐演出资料',
-                     '保存全国演出日历收录过的节目、公告时间和出处。节目标题有独立链接，场次过后也可回查来源。',
+                     '在这里查已公布的曲目、演出地点和原公告。点击节目标题后，可以从地址栏复制这场演出的链接。',
                      f'<div class="hero-actions"><a class="button primary" href="{ROUTE}#calendar">返回近期演出</a></div>')
-    current = '<section class="shell" data-filter-group><h2>本次快照的近期公告</h2><div class="calendar-list">' + ''.join(upcoming) + '</div></section>' if upcoming else ''
+    current = '<section class="shell" data-filter-group><h2>上次更新时还未开场的演出</h2><div class="calendar-list">' + ''.join(upcoming) + '</div></section>' if upcoming else ''
     older = '<section class="shell" data-filter-group><h2>较早公告</h2><div class="calendar-list">' + ''.join(earlier) + '</div></section>' if earlier else ''
     cities = sorted({event['city'] for event in events})
     years = sorted({start[:4] for event in events for start in event['starts']}, reverse=True)
@@ -844,8 +844,8 @@ def build_programme_archive(api, events, cutoff):
                '</form><p class="filtered-count" role="status" data-filter-status></p>'
                '<p class="callout" hidden data-filter-empty>没有找到匹配的节目。试试其他曲名、城市或年份。</p>')
     note = ('<div class="calendar-page"><div class="shell"><p class="callout">'
-            '以下为公开公告记录，排序按最近一次站点更新快照。较早公告保留原定时间，实际举行情况以主办方后续消息为准。'
-            '预约与订阅请使用近期日历。</p>' + filters + '</div>')
+            '较早公告保留公布时的场次。如需了解后来是否改期或如期演出，请查看主办方消息。'
+            '想看近期还有哪些场次，可以返回演出日历。</p>' + filters + '</div>')
     api.output(ARCHIVE_ROUTE, '国乐演出资料与官方公告',
                '查阅全国国乐演出日历收录过的民乐演出、公告时间、演出场馆、节目选摘与原始来源。',
                intro + note + current + older + '</div>', active=ROUTE, script='/scores/filters.js', styles=('/scores/events/calendar.css',))
@@ -866,15 +866,15 @@ def build(api, as_of=None):
     cities = sorted(set(row['city'] for row in visible))
     count = sum(len(row['starts']) for row in visible)
     e=lambda x:escape(str(x),quote=True)
-    intro=api.hero('去现场听中国声音','全国国乐演出日历','从乐团、场馆、主办方及售票方的公开公告中，精选民族管弦乐、国乐名家与跨界舞台。按城市和日期，安排下一次现场聆听。',
-        f'<div class="hero-actions"><a class="button primary" href="#calendar">查演出</a><a class="button" href="#subscribe">订阅更新</a><a class="button" href="calendar.ics" download>下载全部 iCal</a><a class="button" href="{ARCHIVE_ROUTE}">查节目资料</a><a class="button" href="#sources">查看来源与周更</a></div>')
-    intro+=f'<section class="shell"><div class="calendar-overview"><p><strong>{len(visible)} 台演出 · {count} 场 · {len(cities)} 个城市</strong><br>本次快照收录：{e("、".join(cities) or "等待官方公告")}。这是精选目录，持续补充全国各地场次。</p><p class="meta">最后一次更新尝试：<time datetime="{e(data.get("lastRefreshAttemptAt",""))}">{e(data.get("lastRefreshAttemptAt","")[:10])}</time>。逐条核验日期见卡片；读取失败会保留上次核验日期。</p></div><p class="callout">演出时间均为当地时间（UTC+8）。票价、余票、入场及变更请以官方页面为准；本站只整理观演信息，不代售门票。</p></section>'
+    intro=api.hero('去现场听中国声音','全国国乐演出日历','按城市和日期找近期国乐演出，包括民族管弦乐专场、名家独奏和跨界音乐会。每场都附剧院、主办方或售票方公告。',
+        f'<div class="hero-actions"><a class="button primary" href="#calendar">查演出</a><a class="button" href="#subscribe">订阅更新</a><a class="button" href="calendar.ics" download>下载日历文件</a><a class="button" href="{ARCHIVE_ROUTE}">查节目资料</a><a class="button" href="#sources">演出来源</a></div>')
+    intro+=f'<section class="shell"><div class="calendar-overview"><p><strong>{len(visible)} 台演出 · {count} 场 · {len(cities)} 个城市</strong></p><p class="meta">最近检查公告 <time datetime="{e(data.get("lastRefreshAttemptAt",""))}">{e(data.get("lastRefreshAttemptAt","")[:10])}</time>。每场的上次核对日期都标在演出条目上。</p></div><p class="callout">演出按场馆当地时间显示（UTC+8）。想查票价、余票、入场要求或改期消息，可以打开对应的演出公告。</p></section>'
     feed_url = api.BASE + ROUTE + 'calendar.ics'
     webcal_url = feed_url.replace('https://', 'webcal://', 1)
     intro += (
         '<section class="shell calendar-subscribe" id="subscribe" aria-labelledby="calendar-subscribe-title">'
         '<div class="calendar-subscribe-panel"><h2 id="calendar-subscribe-title">在日历应用里订阅</h2>'
-        '<p>用日历应用打开订阅，或将地址粘贴到日历的「通过网址添加」功能。应用会按自己的频率读取网站更新。</p>'
+        '<p>点击「在日历中打开」，或复制地址，在日历应用里选择「通过网址添加」。各应用读取更新的时间不同。</p>'
         '<label for="calendar-subscription-address">订阅地址</label><div class="calendar-subscribe-actions">'
         f'<input id="calendar-subscription-address" type="url" value="{e(feed_url)}" readonly spellcheck="false">'
         '<button id="calendar-subscription-copy" class="button" type="button" hidden>复制订阅地址</button>'
@@ -882,7 +882,7 @@ def build(api, as_of=None):
         '<p id="calendar-subscription-feedback" class="meta" role="status"></p>'
         '</div></section>'
     )
-    filters='<form hidden id="event-filters" class="calendar-filters" aria-label="筛选演出"><label>关键词<input name="q" type="search" placeholder="演出、曲目、乐团或场馆" maxlength="120"></label><label>城市<select name="city"><option value="">全国 · 全部城市</option>'+''.join(f'<option>{e(c)}</option>' for c in cities)+'</select></label><label>时间<select name="period"><option value="upcoming">即将上演</option><option value="7">未来 7 天</option><option value="30">未来 30 天</option><option value="month">本月</option><option value="next">下月</option><option value="custom">自选日期</option></select></label><label>从<input name="from" type="date"></label><label>至<input name="to" type="date"></label><label>形式<select name="kind"><option value="">全部形式</option>'+''.join(f'<option>{e(k)}</option>' for k in sorted(set(r['kind'] for r in visible)))+'</select></label><label>核验<select name="freshness"><option value="">全部记录</option><option value="fresh">14 天内已核验</option><option value="review">需再次核对</option></select></label><div class="calendar-filter-actions"><button type="reset" class="button">清除筛选</button><button type="button" class="button" id="export-filtered">导出筛选结果 iCal</button><button type="button" class="button" id="calendar-export-retry" hidden>重试读取日历数据</button></div><p class="calendar-export-feedback" id="calendar-export-feedback" role="status" hidden></p></form>'
+    filters='<form hidden id="event-filters" class="calendar-filters" aria-label="筛选演出"><label>关键词<input name="q" type="search" placeholder="演出、曲目、乐团或场馆" maxlength="120"></label><label>城市<select name="city"><option value="">全国 · 全部城市</option>'+''.join(f'<option>{e(c)}</option>' for c in cities)+'</select></label><label>时间<select name="period"><option value="upcoming">即将上演</option><option value="7">未来 7 天</option><option value="30">未来 30 天</option><option value="month">本月</option><option value="next">下月</option><option value="custom">自选日期</option></select></label><label>从<input name="from" type="date"></label><label>至<input name="to" type="date"></label><label>演出形式<select name="kind"><option value="">全部形式</option>'+''.join(f'<option>{e(k)}</option>' for k in sorted(set(r['kind'] for r in visible)))+'</select></label><label>公告核对<select name="freshness"><option value="">全部记录</option><option value="fresh">14 天内已核验</option><option value="review">需再次核对</option></select></label><div class="calendar-filter-actions"><button type="reset" class="button">清除筛选</button><button type="button" class="button" id="export-filtered">下载筛选结果</button><button type="button" class="button" id="calendar-export-retry" hidden>重新加载日历</button></div><p class="calendar-export-feedback" id="calendar-export-feedback" role="status" hidden></p></form>'
     source_metadata = {source['id']: source for source in sources}
     cards=[]
     for r in visible:
@@ -910,22 +910,22 @@ def build(api, as_of=None):
         if highlights:
             details+=f'<p class="meta">节目选摘 · {e("、".join(highlights))}</p>'
         schedule=f'<ul class="calendar-sessions">{sessions}</ul>' if len(starts)<3 else f'<details><summary>查看 {len(starts)} 个场次</summary><ul class="calendar-sessions">{sessions}</ul></details>'
-        review_note = f'<span class="meta" data-calendar-review{"" if stale else " hidden"}>待再次核验，暂不导出</span>'
+        review_note = f'<span class="meta" data-calendar-review{"" if stale else " hidden"}>请先查看原公告</span>'
         export_link = review_note
         if not stale:
-            export_link = f'<a class="button" href="ics/{e(r["id"])}.ics" data-calendar-download download>下载本节目全部场次</a>' + review_note
+            export_link = f'<a class="button" href="ics/{e(r["id"])}.ics" data-calendar-download download>下载这台演出的日历</a>' + review_note
         details_label = '查看售票方公告' if source_channel == 'ticketing' else '查看官方详情'
         cards.append(f'<article class="calendar-card" {attrs}>{stamp}<div class="calendar-card-body"><div class="tags"><span class="pill">{e(r["kind"])}</span><span class="pill calendar-check">{label}</span></div><h2><a href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{e(r["title"])}</a></h2>{details}{schedule}<p class="meta">{e(r["sourceName"])} · 核验 {e(r["verifiedAt"][:10])}</p><div class="actions"><a class="button" href="{e(r["sourceUrl"])}" target="_blank" rel="noopener noreferrer">{details_label} <span aria-hidden="true">↗</span></a><a class="button" data-programme-link href="{ARCHIVE_ROUTE}#{e(r["id"])}">节目资料</a>{export_link}</div></div></article>')
-    body=intro+f'<section class="shell" id="calendar"><h2 class="calendar-heading">近期现场</h2>{filters}<p id="event-status" role="status" aria-live="polite">共 {len(visible)} 台演出，{count} 场。</p><div id="event-list" class="calendar-list">'+''.join(cards)+'</div><p id="event-empty" class="callout" hidden>这个范围暂未收录场次。试试其他日期，或推荐一条官方演出线索。</p><noscript><p class="callout">当前展示已生成页面中的场次。启用 JavaScript 可按城市、日期筛选并自动隐藏过期日期；也可直接查看各卡片的原始公告。</p></noscript></section>'
+    body=intro+f'<section class="shell" id="calendar"><h2 class="calendar-heading">近期现场</h2>{filters}<p id="event-status" role="status" aria-live="polite">共 {len(visible)} 台演出，{count} 场。</p><div id="event-list" class="calendar-list">'+''.join(cards)+'</div><p id="event-empty" class="callout" hidden>这里还没有符合条件的演出。试试放宽日期、换个城市或清除筛选。</p><noscript><p class="callout">可以直接打开各场演出的公告。开启 JavaScript 后，页面会隐藏已经开场的场次，也可以按城市和日期筛选。</p></noscript></section>'
     rows=[]
     attempts={r['id']:r for r in data.get('sources',[])}
     for s in sources:
         run=attempts.get(s['id'],{});state=run.get('state','not-run')
-        mode={'discover':'每周读取官方列表与详情','verify':'每周复核已收录官方页','manual':'人工核验公开公告','recheck':'每周复核已收录节目'}[s['mode']]
-        status={'ok':'本次取得可核验场次','manual-only':'人工补充','no-verified-upcoming-record':'本次未取得明确的未来场次','unavailable':'本次未能读取；保留旧核验日期','source-changed':'官方公告有变化，等待人工核对','not-run':'尚未运行'}.get(state,state)
+        mode={'discover':'每周查看演出列表','verify':'每周查看这份公告','manual':'由编辑核对公告','recheck':'每周核对这场演出'}[s['mode']]
+        status={'ok':'本次已核对场次','manual-only':'见相应演出条目','no-verified-upcoming-record':'这次没找到日期和时间都明确的场次','unavailable':'这次打不开原公告','source-changed':'公告有变动，编辑会再核对','not-run':'待首次检查'}.get(state,state)
         rows.append(f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["name"])}</a><span>{mode} · {status}</span></li>')
-    body+='<section class="shell" id="sources"><h2>从哪里来，怎样更新</h2><p>收录有明确日期、时间、场馆及公开出处的公告，优先大型专业民族乐团、院校国乐专场和国乐名家演出。跨界节目及售票方来源均有标注。每周一北京时间 09:20 尝试读取设为周更的来源，新场次与变更经审核后发布。</p><ul class="calendar-sources">'+''.join(rows)+'</ul><p>页面按当前日期提示超过 14 天未成功复核的条目，暂停这些条目的节目卡片下载与筛选导出，并隐藏已经开场的场次。节目卡片的整份下载使用最近发布的全部场次。多场次节目可下载其中一场，筛选导出则汇总当前范围内尚未开场且已核验的场次。“订阅更新”和“下载全部 iCal”使用最近发布的静态快照，不会随网页时钟自动变化；只有重新核验、生成并发布后，订阅内容才会更新。待核验场次可能在后续发布的快照中暂时移除。日历应用按自身刷新频率读取已发布快照。</p><p class="meta">来源页面的文字、海报和演出录像归相关权利人所有。本站整理演出事实、提供原公告链接。</p></section>'
-    body+='<section class="shell" id="submit"><h2>推荐一场值得听的国乐现场</h2><p>提供官方演出链接、城市、场馆及开演时间即可。收到线索后，会对照主办方或场馆公告核实。</p><p class="actions"><a class="button primary" href="/scores/community/share/?type=event#share-draft">推荐演出线索</a></p></section>'
+    body+='<section class="shell" id="sources"><h2>演出来源与更新时间</h2><p>日历优先收录大型民族乐团的音乐会、高校专场和名家演出。每周一北京时间 09:20 检查列入周更的公告。新场次或改期消息核对后会发布。</p><ul class="calendar-sources">'+''.join(rows)+'</ul><ul><li>网页只显示还没开场的场次。距离上次核对超过 14 天的演出会标为「待再次核对」，这时可直接查看原公告。</li><li>想带走一份日历，可下载某台演出的全部场次、只下载其中一场，或下载筛选结果。</li><li>想跟着网站接收后续场次和改期，请使用订阅。订阅和整份日历文件都取自最近一次发布。</li></ul><p class="meta">演出原文、海报和录像可到原公告查看。</p></section>'
+    body+='<section class="shell" id="submit"><h2>推荐一场值得听的国乐现场</h2><p>欢迎补充主办方或场馆的演出链接，以及城市、剧场和开场时间。</p><p class="actions"><a class="button primary" href="/scores/community/share/?type=event#share-draft">推荐演出线索</a></p></section>'
     # The shared output helper keeps canonical/navigation/sitemap consistent.
     api.output(ROUTE,'全国国乐演出日历','按城市、日期查找有官方来源的民族管弦乐、国乐名家与跨界演出，查看核验日期并下载 iCal。',body,active=ROUTE,script='/scores/events/calendar.js',styles=('/scores/events/calendar.css',))
     AREA.mkdir(parents=True,exist_ok=True)
