@@ -51,6 +51,11 @@
       "indexSha256": "6a5c704acbc65f0e8cff4feeaaa9ecc7ce0eb445e006b9ca407f46fcc521f693",
       "pdfObjectsSha256": "1fa61d6c7e691e51f39953916d46bddf197a541454b9eef38fee85bad90a565d"
     },
+    "chou-kong-shan": {
+      "catalogueSha256": "37ff50a124d33287d6a29b3009e5c8e16eb136d037c542b7ffa8bb1236d5bc66",
+      "indexSha256": "d5e76c8460f51ba939e017a4b5968454a49564a6e143e6a389e9879628a07dd3",
+      "pdfObjectsSha256": "dd7598d70b90d3fe7362f7dac472cc5fdad3b8adb5f9a767660d1022cab73a54"
+    },
     "chunhua-qiushi": {
       "catalogueSha256": "632b6a6f2b4c46e27c9a1528d28694fb53bbf9b0305b9e8d099841f697cb6a71",
       "indexSha256": "2278f0dc2e2519e6fda3d52935f2a853b0677c96ca325053e896df3e87119413",
