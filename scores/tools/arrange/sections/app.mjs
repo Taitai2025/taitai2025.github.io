@@ -157,16 +157,17 @@ function flattenSections() {
 }
 function flattenTurns() {
   const statusLabels={possible:'时长达到要求',short:'休止太短',none:'没有可用休止',review:'待复核'};
+  const showSeconds=state.result.context.bpm!==null;
   return state.result.timing.candidates.map(candidate=>({
     player:state.result.seatNames.get(candidate.playerId)??candidate.playerId,playerId:candidate.playerId,bar:candidate.beforeMeasure+1,
     originalBar:measureLabel(candidate.beforeMeasure),
     source:candidate.source==='embedded'?'源谱提示':candidate.scope==='seat'?'席位实际分页':'默认分页',
-    beats:candidate.availableBeats,seconds:candidate.availableSeconds,status:candidate.status,
+    beats:candidate.availableBeats,seconds:showSeconds?candidate.availableSeconds:null,status:candidate.status,
     outcome:statusLabels[candidate.status]??'待复核',reasons:describe(candidate.reasons),
     visits:(candidate.visits??[]).map(visit=>({
       from:visit.fromMeasure+1,to:visit.toMeasure+1,boundaryBeat:visit.boundaryBeat,
       releaseBeat:visit.releaseBeat,attackBeat:visit.attackBeat,
-      beats:visit.availableBeats,seconds:visit.availableSeconds,reasons:describe(visit.reasons),
+      beats:visit.availableBeats,seconds:showSeconds?visit.availableSeconds:null,reasons:describe(visit.reasons),
     })),
   }));
 }
