@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-10T13:02:47+08:00",
+  "lastRefreshAttemptAt": "2026-12-14T23:39:50+08:00",
   "scope": "精选的官方公告元数据；非全国完整票务清单。初始核验未把私人Page文字作为公开来源。",
   "events": [
     {
@@ -492,10 +492,10 @@
       "evidence": "2026-12-16T20:00+08:00 · 星海音乐厅·室内乐演奏厅；场馆正式场次及节目公告",
       "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
       "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "sourceSha256": "fa2dce9f73d62ecadd82857fb6b6ef2cc0bc0dbdb1eafcca8a674b1ca0274b4f",
       "verificationMethod": "official-page-manual",
-      "reviewState": "source-verified",
+      "reviewState": "needs-review",
       "sourceEntry": "22047"
     },
     {
@@ -629,10 +629,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Passing-The-Torch.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "a87d4dd005ac6126fff7bb280dcad3fa12fe7465a3f4a65b162f225b29b9247b",
+      "sourceSha256": "2b586f551bedb95df9a21ac4405650906d4f7b77c7b79e710f7861f11d2c6d0f",
       "reviewState": "source-verified"
     },
     {
@@ -685,8 +685,8 @@
       ],
       "evidence": "2026-12-19T15:00+08:00 · 深圳音乐厅二楼金树大厅；场馆正式场次及节目公告",
       "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "sourceSha256": "ed1edf0f517468b1ba0aac7c61f42816bc0dafb2be9fe400d83295b73358068d",
       "verificationMethod": "official-page-manual",
       "reviewState": "source-verified"
@@ -707,11 +707,12 @@
       "sourceName": "北京大学百周年纪念讲堂 · 音乐",
       "sourceUrl": "https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd704b4840eb99919e8f788aa5eb.htm",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "40b9c902d5769a589d742028be2764fc420984798e56e05284cb39341116bc25",
       "reviewState": "source-verified",
+      "summary": "公告列有校外票价。校外观众请按讲堂流程实名预约，由北大东南门凭有效身份证件核验入校。",
       "programmeHighlights": [
         "春节序曲",
         "逐梦",
@@ -720,8 +721,7 @@
         "炎黄风情·江南雨丝",
         "二泉映月",
         "丝竹交响"
-      ],
-      "summary": "公告列有校外票价。校外观众请按讲堂流程实名预约，由北大东南门凭有效身份证件核验入校。"
+      ]
     },
     {
       "sourceName": "重庆市文化和旅游发展委员会 · 12月演出表",
@@ -828,7 +828,7 @@
     },
     {
       "title": "青少好聲音Ⅺ－TCO青少年國樂團音樂會",
-      "sourceTitle": "20261220【溫馨飛魔力系列】青少好聲音Ⅺ－TCO青少年國樂團音樂會",
+      "sourceTitle": "青少好聲音Ⅺ－TCO青少年國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -842,10 +842,10 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=82B9A2F2F6175C82&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:15:39+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "b838025ae2f94396f77dfde7790dbde02cb7d2a793176750576127557f2d7b88",
+      "sourceSha256": "8c411ac3d4ae9fad7cadeb9b1d34c9437997c221344049486089d4f7b6bb9ab1",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "青銅樂舞",
@@ -899,10 +899,10 @@
       "sourceName": "郑州大学 · 校园演出通知",
       "sourceUrl": "https://www.zzu.edu.cn/info/1442/89603.htm",
       "firstVerifiedAt": "2026-12-08T14:26:50+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "d90318f63b51cf7ff3dc009e324f59cc643dcf07bd1673c1799e876d67d96137",
+      "sourceSha256": "70950136b22d4cae6b61a4f89637a6662962d8989857d3036ba32a4e99af3329",
       "reviewState": "source-verified",
       "summary": "郑州大学迎新年系列校园专场，入场安排以校方通知为准。"
     },
@@ -954,8 +954,8 @@
       "sourceName": "澳门伦敦人 · 官方演出公告",
       "sourceUrl": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "ca8324d3b01d4d969a4cfba885ed0662af6902b6c5758ba7f670639baea3b62e",
       "reviewState": "source-verified"
@@ -999,10 +999,10 @@
       "sourceName": "台北市立国乐团 · 官方演出信息",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E25D586D5E5D&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "3861ff9ae6f6132c7a77a4fe18b1a916d9054f41fbe3c4c0a1961449dc12c56c",
+      "sourceSha256": "20190033a7a18b21f3dc8252e608ec9791c4b474caadbdcbdc61843addb04a46",
       "reviewState": "source-verified"
     },
     {
@@ -1097,7 +1097,7 @@
     },
     {
       "title": "少年國樂魔法師XV－TCO少年國樂團音樂會",
-      "sourceTitle": "20261227【溫馨飛魔力系列】少年國樂魔法師XV－TCO 少年國樂團音樂會",
+      "sourceTitle": "少年國樂魔法師XV－TCO少年國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -1111,10 +1111,10 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=8B0854945AF4577E&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:15:42+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "3eae49561fdccda53da6bfc75ec49f9a2538380b6e574d2c05b44c2b126efdf1",
+      "sourceSha256": "c3dbfc2528702872d1e316f03f258e8f89d6953b878fb4ae0435ce48f0ef9d9d",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "慶典序曲",
@@ -1460,10 +1460,10 @@
       "evidence": "2026-12-31T20:00+08:00 · 星海音乐厅·交响乐演奏大厅；场馆正式场次及节目公告",
       "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
       "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "sourceSha256": "e4b2726f789fc8e05c20aaec26399f6f9aa315773162dc2a6187ee5e5716011b",
       "verificationMethod": "official-page-manual",
-      "reviewState": "source-verified",
+      "reviewState": "needs-review",
       "sourceEntry": "22095"
     },
     {
@@ -1482,11 +1482,12 @@
       "sourceName": "上海普陀文旅 · 海心剧院演出公告",
       "sourceUrl": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
       "firstVerifiedAt": "2026-11-30T03:17:05+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
       "reviewState": "source-verified",
+      "summary": "海心剧院开幕首演。节目以场馆演出为准。",
       "programmeHighlights": [
         "《命运》（选段）",
         "《月光》（选段）",
@@ -1494,8 +1495,7 @@
         "《太空流水》",
         "《九-酒-久》（合唱协奏曲）",
         "《欢乐颂》"
-      ],
-      "summary": "海心剧院开幕首演。节目以场馆演出为准。"
+      ]
     },
     {
       "title": "《国风雅韵·鼓乐齐鸣》2027新年民族交响音乐会",
@@ -1640,7 +1640,7 @@
     },
     {
       "title": "樂韻飛揚－郭勇德 & TCO",
-      "sourceTitle": "20270109【名家系列】樂韻飛揚－郭勇德 & TCO",
+      "sourceTitle": "樂韻飛揚－郭勇德 & TCO",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -1654,10 +1654,10 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=5364532BD49FD13E&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:42+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "dfecdf516597abb02429210fff77859762422185d8954d59458a718fabcddf02",
+      "sourceSha256": "793fe3f32b7587a2081bb3b41a39f64caca5fb3d33cc235c9cf19e5ac3a62a0c",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "山水頌",
@@ -1724,9 +1724,9 @@
       ],
       "evidence": "2027-01-13T20:00+08:00 · 星海音乐厅·室内乐演奏厅；场馆正式场次及节目公告",
       "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
-      "sourceSha256": "628d242a816212a60e13c6bf7234ea001bec32c3e75a25cba3c3d9bce46461e7",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
+      "sourceSha256": "8724d8c0dde9e802929c728a3ef0ba90a20c29faa6876141f0ee491e230c7bfe",
       "verificationMethod": "official-page-manual",
       "reviewState": "source-verified",
       "sourceEntry": "22048"
@@ -1748,10 +1748,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Commander-Hu.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "a828881b7e7407412c58c45df8ea0357946ee490bff1a6945e5374936f55ce07",
+      "sourceSha256": "838911f8e24374df27c725c66d75458ade9f252213e474077be179e50ac5adfa",
       "reviewState": "source-verified"
     },
     {
@@ -1769,10 +1769,10 @@
       "summary": "五部作品的民族管弦乐专场，含打击协奏曲、琵琶与二胡双协奏曲，以及关廼忠第四交响乐台湾首演。",
       "evidence": "官方活动页列明2027/01/16 14:30、臺灣戲曲中心大表演廳，并逐项列出五部作品与演出团队。",
       "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "8ad085d332c523b27af6298c1c9566e26eb9987a98c39aa1749ec74fb2d3ff8a",
+      "sourceSha256": "d5886678d2dba8e1d96834ce46acc09ffd930df5adaa34ff80019a2519e361be",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "風馳",
@@ -1839,7 +1839,7 @@
     },
     {
       "title": "無界．旅人Ⅵ－莊東杰 & TCO",
-      "sourceTitle": "20270123【名家系列】無界．旅人Ⅵ－莊東杰 & TCO",
+      "sourceTitle": "無界．旅人Ⅵ－莊東杰 & TCO",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -1853,17 +1853,17 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=B7691AD5BF47006D&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:48+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "15e2fbdf9699d9ff8e24067f87a5c0bf0ca6e7715d14b85eecea0605f6b06bbb",
+      "sourceSha256": "50c1b520c1376876440f50aa939b2fe009adc89ff5b70281942ab00984a2477c",
       "reviewState": "source-verified",
+      "summary": "莊東杰指挥，莊子慧演奏琵琶，王于真演奏筝。节目包括《七彩之和》组曲。",
       "programmeHighlights": [
         "雲湧阿里山",
         "晚秋",
         "山河頌"
-      ],
-      "summary": "莊東杰指挥，莊子慧演奏琵琶，王于真演奏筝。节目包括《七彩之和》组曲。"
+      ]
     },
     {
       "title": "周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前⾳樂會",
@@ -1881,10 +1881,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "019e67e1c5d402b96c78ba1e0d4924bd69d82901291918211436b2e9a708431b",
+      "sourceSha256": "120ab2b745ff75962314e231550046058bd44f5c01ae9a535aea297d42af90a3",
       "reviewState": "source-verified"
     },
     {
@@ -1914,7 +1914,7 @@
     },
     {
       "title": "國樂尋音－TCO市民國樂團音樂會",
-      "sourceTitle": "20270130【溫馨飛魔力系列】國樂尋音－TCO市民國樂團音樂會",
+      "sourceTitle": "國樂尋音－TCO市民國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -1928,18 +1928,18 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=330D14B519E533C8&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:50+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "14af64a9035b28a77d650d642706c92c75980ab2e06c7f891a9feeaf317108eb",
+      "sourceSha256": "8b3c49a92bc91457233cd8f217ba4757b26acdadf6ff158d6e3b8cc16e602626",
       "reviewState": "source-verified",
+      "summary": "許益誠担任二胡独奏，羅方妤演奏笛子协奏曲《白蛇传》第一乐章〈许白结缘〉。",
       "programmeHighlights": [
         "詠江南",
         "溟",
         "弦意嶺南",
         "澳門印象"
-      ],
-      "summary": "許益誠担任二胡独奏，羅方妤演奏笛子协奏曲《白蛇传》第一乐章〈许白结缘〉。"
+      ]
     },
     {
       "title": "2027香港青年中乐团周年音乐会「中乐珍选」",
@@ -1957,8 +1957,8 @@
       "sourceName": "香港康文署音乐事务处",
       "sourceUrl": "https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2027YCO.html",
       "firstVerifiedAt": "2026-12-08T14:58:46+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "647570a843a8bae22055c37a25b4ff3c258229ba04723b81b159094d4dc02048",
       "reviewState": "source-verified",
@@ -2102,10 +2102,10 @@
       "summary": "传统经典与新作交织的新春专场，包含太鼓与国乐合作以及大提琴、唢呐协奏。",
       "evidence": "乐团演出详情页主信息列明2027.02.20、19:30、中壢藝術館音樂廳；官方乐季公告亦一致。",
       "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "3b2df61932dd32e7b06b6358896519e7832bb67cacdbb283bc28d427bb462793",
+      "sourceSha256": "90f93cd59780aefc9405e961e81bc0edc191a49306a60c322b97b2667533cea4",
       "reviewState": "source-verified",
       "programmeHighlights": [],
       "sourceId": "taoyuan-orchestra-spring-2027",
@@ -2127,8 +2127,8 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Musics-From-The-Heart---Budding-Composers.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "f6c4bf3215b832329465e6c3e64a932b3fa14261db786da988df75dfeae08d93",
       "reviewState": "source-verified"
@@ -2149,15 +2149,15 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/The-Flower-Princess.html",
       "firstVerifiedAt": "2026-12-07T17:50:45+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "82845ecaed18da453283e426f0d13a10945689ec61eee111805471e1f51c6c85",
       "reviewState": "source-verified"
     },
     {
       "title": "墨染絲弦－2027臺北市傳統藝術季開幕音樂會",
-      "sourceTitle": "20270324【名家系列】墨染絲弦－2027臺北市傳統藝術季開幕音樂會",
+      "sourceTitle": "墨染絲弦－2027臺北市傳統藝術季開幕音樂會",
       "venue": "臺北國家音樂廳",
       "city": "台北",
       "starts": [
@@ -2171,17 +2171,17 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=AEE3FDE30031670B&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:52+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "55be715c1ef8a65f7c3487bd7682b7d4f1e1cc632e89b6a2cd749dba93c2073f",
+      "sourceSha256": "7e4ec595583a606c29daa8dbd8697278bf56fdd9fe66169525e9e8f5b72a2817",
       "reviewState": "source-verified",
+      "summary": "苏文庆指挥台北市立国乐团，与合唱团一同演出。导聆从 18:50 开始，音乐会 19:30 开场。",
       "programmeHighlights": [
         "香蕉熟了",
         "荔枝紅了",
         "美麗的藍海故鄉"
-      ],
-      "summary": "苏文庆指挥台北市立国乐团，与合唱团一同演出。导聆从 18:50 开始，音乐会 19:30 开场。"
+      ]
     },
     {
       "id": "event-302cc5c2e69388",
@@ -2237,7 +2237,7 @@
     },
     {
       "title": "史詩與交響－TCO學院國樂團音樂會",
-      "sourceTitle": "20270327【溫馨飛魔力系列】史詩與交響－TCO學院國樂團音樂會",
+      "sourceTitle": "史詩與交響－TCO學院國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -2251,10 +2251,10 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=108CCC65A6763293&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:55+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "d93613948ef305520d6376c4d4c951104c3c0dedfeedb03a27079d22d5eab5c8",
+      "sourceSha256": "9d5fd4b57867bd6c6ef21eadfc6eb645cbf377bbc236121e24845bb0f48c7ba1",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "太行印象",
@@ -2278,10 +2278,10 @@
       "summary": "桃園之星系列青年演奏家专场，包含二胡、古筝演奏与双阮协奏。",
       "evidence": "官方独立详情列明2027.03.28、14:30、中壢藝術館音樂廳，官方乐季与主办方OPENTIX详情交叉一致。",
       "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "9d7836b2fd2aa67979af2cb02469a1fe96a56b5d3a46f09e2821145ad5d870a7",
+      "sourceSha256": "39cbdb5d47cf98b6e7df0cb4652e7000b89834110e8f8d6cf1d5f446e0b8fc58",
       "reviewState": "source-verified",
       "programmeHighlights": [],
       "sourceId": "taoyuan-orchestra-young-stars-2027",
@@ -2293,7 +2293,7 @@
       "id": "dec10-tco-youth-20261220",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=82B9A2F2F6175C82&sms=778856C209BCE527",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2304,7 +2304,7 @@
       "id": "dec10-tco-children-20261227",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=8B0854945AF4577E&sms=778856C209BCE527",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2315,7 +2315,7 @@
       "id": "dec10-tco-wings-20270109",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=5364532BD49FD13E&sms=778856C209BCE527",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2326,7 +2326,7 @@
       "id": "dec10-tco-travelers-20270123",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=B7691AD5BF47006D&sms=778856C209BCE527",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2337,7 +2337,7 @@
       "id": "dec10-tco-quest-20270130",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=330D14B519E533C8&sms=778856C209BCE527",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2348,7 +2348,7 @@
       "id": "dec10-tco-tribute-20270324",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=AEE3FDE30031670B&sms=778856C209BCE527",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2359,7 +2359,7 @@
       "id": "dec10-tco-epics-20270327",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=108CCC65A6763293&sms=778856C209BCE527",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2390,8 +2390,8 @@
       "id": "cnto",
       "url": "https://www.cnto.net.cn/ccno/ycyg/yanchuzixun_list.shtml",
       "mode": "discover",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
-      "eventsVerified": 1,
+      "checkedAt": "2026-12-14T23:39:50+08:00",
+      "eventsVerified": 0,
       "errors": [
         {
           "url": "https://www.cnto.net.cn/ccno/ycyg/202609/f45f7c698dab4035967216cccb12f351.shtml",
@@ -2415,14 +2415,14 @@
         }
       ],
       "detailCount": 8,
-      "state": "ok",
-      "pastArchived": 0
+      "state": "no-verified-upcoming-record",
+      "pastArchived": 1
     },
     {
       "id": "pku",
       "url": "https://hall.pku.edu.cn/hdgp/zxyc/l/index.htm",
       "mode": "discover",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2433,7 +2433,7 @@
       "id": "hkco",
       "url": "https://www.hkco.org/tc/Concerts/Events.html",
       "mode": "discover",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 5,
       "errors": [
         {
@@ -2473,7 +2473,7 @@
       "id": "tco",
       "url": "https://www.tco.gov.taipei/",
       "mode": "discover",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2484,7 +2484,7 @@
       "id": "londoner",
       "url": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2495,7 +2495,7 @@
       "id": "sycm",
       "url": "https://www.sycm.edu.cn/display_son.aspx?DWid=60&Nid=34476&Vid=-1",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 0,
       "errors": [],
       "detailCount": 1,
@@ -2506,7 +2506,7 @@
       "id": "jscpa",
       "url": "https://m.weibo.cn/2/detail/5364505309611275",
       "mode": "manual",
-      "checkedAt": "2026-11-30T00:50:43+08:00",
+      "checkedAt": "2026-12-10T11:38:07+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "manual-only",
@@ -2516,7 +2516,7 @@
       "id": "jscpa-new-year-2027",
       "url": "https://m.weibo.cn/2/detail/5363830126282264",
       "mode": "manual",
-      "checkedAt": "2026-11-30T03:13:41+08:00",
+      "checkedAt": "2026-12-10T11:38:07+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "manual-only",
@@ -2526,17 +2526,17 @@
       "id": "xinjiang-silk-road-2026",
       "url": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
       "mode": "manual",
-      "checkedAt": "2026-11-30T03:13:41+08:00",
-      "eventsVerified": 5,
+      "checkedAt": "2026-12-10T11:38:07+08:00",
+      "eventsVerified": 2,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 1
+      "pastArchived": 4
     },
     {
       "id": "ncpa-beijing-orchestra-dec-2026",
       "url": "https://www.bjnews.com.cn/detail/1794910566019093.html",
       "mode": "manual",
-      "checkedAt": "2026-11-30T05:15:45+08:00",
+      "checkedAt": "2026-12-10T11:38:07+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "manual-only",
@@ -2556,7 +2556,7 @@
       "id": "shanghai-putuo-tan-dun",
       "url": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2567,11 +2567,11 @@
       "id": "ncpa-beijing-arts-weekend-2026-27",
       "url": "https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/",
       "mode": "manual",
-      "checkedAt": "2026-12-08T21:56:32+08:00",
-      "eventsVerified": 3,
+      "checkedAt": "2026-12-10T11:38:06+08:00",
+      "eventsVerified": 2,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 1
     },
     {
       "id": "chongqing-orchestra-new-year-2027",
@@ -2587,11 +2587,11 @@
       "id": "chengdu-orchestra-lesheng-2026",
       "url": "https://www.douban.com/event/38197314/",
       "mode": "manual",
-      "checkedAt": "2026-11-30T08:50:08+08:00",
-      "eventsVerified": 1,
+      "checkedAt": "2026-12-10T11:38:05+08:00",
+      "eventsVerified": 0,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 1
     },
     {
       "id": "shanghai-new-year-2027",
@@ -2617,11 +2617,11 @@
       "id": "beijing-culture-list-2026-dec13-stage-giants",
       "url": "https://whlyj.beijing.gov.cn/spxx/content/202305/t20230519_3108207.html",
       "mode": "manual",
-      "checkedAt": "2026-12-08T14:10:45+08:00",
-      "eventsVerified": 1,
+      "checkedAt": "2026-12-10T11:38:06+08:00",
+      "eventsVerified": 0,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 1
     },
     {
       "id": "ncpa-guoyun-youzhang-new-year-2027",
@@ -2667,7 +2667,7 @@
       "id": "zzuniv-henan-fenghua-guoyun-2026",
       "url": "https://www.zzu.edu.cn/info/1442/89603.htm",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2688,7 +2688,7 @@
       "id": "hkyco-annual-2027",
       "url": "https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2027YCO.html",
       "mode": "verify",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "detailCount": 1,
@@ -2739,17 +2739,17 @@
       "id": "chengdu-yongling-tianzi-xuntang-2026",
       "url": "https://m.weibo.cn/2/detail/5372440129573028",
       "mode": "manual",
-      "checkedAt": "2026-12-08T16:11:33+08:00",
-      "eventsVerified": 1,
+      "checkedAt": "2026-12-10T11:38:06+08:00",
+      "eventsVerified": 0,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 1
     },
     {
       "id": "syopera-libo-works-dec-2026",
       "url": "https://ticketimg.syoperahouse.com/pic/theatre/edae76d03dc81ff1.jpg",
       "mode": "manual",
-      "checkedAt": "2026-12-08T17:17:06+08:00",
+      "checkedAt": "2026-12-10T11:38:06+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "manual-only",
@@ -2809,21 +2809,21 @@
       "id": "hrbcm-folk-festival-2026-guandong",
       "url": "https://www.hrbcm.edu.cn/info/1052/11129.htm",
       "mode": "manual",
-      "checkedAt": "2026-12-08T18:37:29+08:00",
-      "eventsVerified": 1,
+      "checkedAt": "2026-12-10T11:38:05+08:00",
+      "eventsVerified": 0,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 1
     },
     {
       "id": "hrbcm-folk-festival-2026-concertos",
       "url": "https://www.hrbcm.edu.cn/info/1052/11130.htm",
       "mode": "manual",
-      "checkedAt": "2026-12-08T18:37:29+08:00",
-      "eventsVerified": 1,
+      "checkedAt": "2026-12-10T11:38:05+08:00",
+      "eventsVerified": 0,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 1
     },
     {
       "id": "tjyy8-junma-2026",
@@ -2839,27 +2839,37 @@
       "id": "gz-xinghai-22047",
       "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22047",
       "mode": "recheck",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
-      "eventsVerified": 1,
-      "errors": [],
-      "state": "ok",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
+      "eventsVerified": 0,
+      "errors": [
+        {
+          "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22047",
+          "reason": "<urlopen error timed out>"
+        }
+      ],
+      "state": "unavailable",
       "pastArchived": 0
     },
     {
       "id": "gz-xinghai-22095",
       "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22095",
       "mode": "recheck",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
-      "eventsVerified": 1,
-      "errors": [],
-      "state": "ok",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
+      "eventsVerified": 0,
+      "errors": [
+        {
+          "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22095",
+          "reason": "<urlopen error timed out>"
+        }
+      ],
+      "state": "unavailable",
       "pastArchived": 0
     },
     {
       "id": "gz-xinghai-22048",
       "url": "https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail/22048",
       "mode": "recheck",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "ok",
@@ -2869,7 +2879,7 @@
       "id": "szyyt-nanfeng-pipa-2026-dec",
       "url": "https://www.szyyt.com/public/afternoon_100000500759196.html",
       "mode": "recheck",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "ok",
@@ -2879,11 +2889,11 @@
       "id": "hubei-tourism-wuhan-jianghan-2026",
       "url": "https://weibo.com/ttarticle/p/show?id=2309405373453313638685",
       "mode": "manual",
-      "checkedAt": "2026-12-08T21:02:24+08:00",
-      "eventsVerified": 1,
+      "checkedAt": "2026-12-10T11:38:05+08:00",
+      "eventsVerified": 0,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 1
     },
     {
       "id": "csyyt-wanli-changzheng-2026",
@@ -2909,17 +2919,17 @@
       "id": "cq-culture-december-2026",
       "url": "https://whlyw.cq.gov.cn/zjwl/yzq_486357/zyycyg/202612/t20261204_16531538.html",
       "mode": "manual",
-      "checkedAt": "2026-12-08T21:33:06+08:00",
-      "eventsVerified": 2,
+      "checkedAt": "2026-12-10T11:38:06+08:00",
+      "eventsVerified": 1,
       "errors": [],
       "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 1
     },
     {
       "id": "taiwan-nco-cultural-events",
       "url": "https://event.culture.tw/mocweb/reg/NCFTA/Detail.init.ctr?actId=65113",
       "mode": "recheck",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "ok",
@@ -2939,7 +2949,7 @@
       "id": "taoyuan-orchestra-spring-2027",
       "url": "https://tyuco.taoyuancf.org.tw/Event/Detail/451",
       "mode": "recheck",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "ok",
@@ -2949,7 +2959,7 @@
       "id": "taoyuan-orchestra-young-stars-2027",
       "url": "https://tyuco.taoyuancf.org.tw/Event/Detail/452",
       "mode": "recheck",
-      "checkedAt": "2026-12-10T11:48:31+08:00",
+      "checkedAt": "2026-12-14T23:39:50+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "ok",
