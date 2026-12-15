@@ -149,6 +149,9 @@ def build_experience(api, works, opens, sources):
     for path in sorted(api.SCORES.rglob('index.html')):
         if '/archive/' in path.as_posix():
             continue
+        # The standalone concert player has its own access gate, styles and scripts.
+        if path == api.SCORES / 'review' / 'index.html':
+            continue
         text = path.read_text(encoding='utf-8')
         route = '/' + str(path.parent.relative_to(api.REPO)).replace('\\', '/') + '/'
         additions = []
