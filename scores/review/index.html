@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN" data-quality="hd">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src blob:; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; font-src 'none'; worker-src 'none'">
+<meta name="theme-color" content="#132a29">
+<title>音乐会审片室 · 国乐同台</title>
+<link rel="icon" type="image/svg+xml" href="./seal.svg">
+<link rel="stylesheet" href="./room.css?v=20261216r1">
+<script type="module" src="./room.js?v=20261216r1"></script>
+</head>
+<body>
+<div id="gate">
+ <div class="door">
+  <a class="home" href="/scores/"><img width="34" height="34" alt="" src="./seal.svg">国乐同台</a>
+  <div class="doorArt" aria-hidden="true">
+   <svg viewBox="0 0 820 950" preserveAspectRatio="xMidYMid slice">
+    <defs>
+     <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f8deab"/><stop offset="1" stop-color="#bc7859"/></linearGradient>
+     <linearGradient id="bronze" x2="1" y2="0.5"><stop stop-color="#907153"/><stop offset=".6" stop-color="#eac18b"/><stop offset="1" stop-color="#7e6645"/></linearGradient>
+     <filter id="paper"><feTurbulence baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/></filter>
+     <clipPath id="round"><circle cx="512" cy="316" r="171"/></clipPath>
+    </defs>
+    <circle cx="512" cy="316" r="171" fill="url(#sun)"/>
+    <g clip-path="url(#round)" fill="#243f38"><path d="M320 436L443 315L463 321L517 264L519 287L531 270L574 316L616 290L693 360V560H320Z" opacity=".24"/><path d="M323 365L391 396L529 343L589 374L642 346L720 390V560H323Z" opacity=".53"/><path d="M320 433L500 414L616 379L707 409V545H320Z" opacity=".93"/></g>
+    <g id="strings" fill="none" stroke="url(#bronze)" stroke-width="1"></g>
+    <g fill="none" stroke="#eab973" stroke-width="1" opacity=".6"><circle cx="512" cy="316" r="192"/><path d="M512 55V900 M67 862H741"/></g>
+    <path d="M531 539Q544 649 543 788L514 820L512 654Z" fill="#b5503b"/><path d="M514 540L505 804L495 813Z" fill="#e19563"/>
+    <rect width="820" height="950" opacity=".13" filter="url(#paper)"/>
+   </svg>
+  </div>
+  <div class="doorCaption"><span>映</span><i></i><span>听</span><i></i><span>选</span></div>
+ </div>
+ <section class="invitation">
+   <form id="gateForm" autocomplete="off">
+    <div class="kicker"><i></i> 乐团内部 · 受邀访问</div>
+    <h1>音乐会审片室</h1>
+    <p class="sub">观看演出，挑选封面与片头片尾。<br>遇到需要调整的地方，随时记下时间和意见。</p>
+    <label for="pass">访问口令</label>
+    <div class="entry"><input id="pass" type="password" aria-describedby="gateHint" placeholder="请向乐团索取" required maxlength="128" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" id="showPass" aria-pressed="false">显示</button></div>
+    <button class="primary open" id="enter" type="submit">进入审片室 <span aria-hidden="true">→</span></button>
+    <div id="gateHint" role="status"></div>
+    <p class="hint" id="privacy">内容在此设备上解密。请勿公开转发口令和录屏。<br>请用新版 Safari、Chrome 或 Edge 打开。<br>播放和看图需能连接 GitHub 附件服务。</p>
+    <noscript>请在支持 JavaScript 的浏览器中打开本页。</noscript>
+   </form>
+   <a class="back" href="/scores/">← 返回国乐同台</a>
+ </section>
+</div>
+<main id="app" hidden>
+ <header class="mast">
+  <div class="mastInner">
+   <a class="home" href="/scores/"><img width="32" height="32" alt="" src="./seal.svg">国乐同台</a>
+   <span class="event" id="edition"></span>
+   <button class="bare small" id="copyRoom">分享本页</button><button class="soft small" id="lock">锁定</button>
+  </div>
+ </header>
+ <div class="work">
+  <div id="shade" hidden></div>
+  <aside id="catalogue" aria-label="节目目录">
+   <div class="catHead"><h2>节目目录</h2><button class="bare" id="catClose">关闭</button></div>
+   <label class="search"><span class="assist">查找节目</span><input type="search" placeholder="搜索曲名或编号" id="find" maxlength="80"></label>
+   <div id="list"></div>
+  </aside>
+  <section class="desk">
+   <div id="saveWarn" role="status" hidden class="notice bad"></div>
+   <div class="bar">
+    <button id="contents" class="soft" aria-controls="catalogue" aria-expanded="false">☰ 目录</button>
+    <nav aria-label="工作区" class="tabs"><button data-mode="film">审片</button><button data-mode="art">选稿</button><button data-mode="book">回执<span id="nBadge"></span></button></nav>
+    <span id="saved" role="status"></span>
+   </div>
+   <div class="subject" id="subject"><span id="num"></span><h1 id="title"></h1><button id="goOther" class="link"></button></div>
+   <section id="watch" aria-label="审片">
+    <div class="stage" id="stage">
+     <video id="film" playsinline preload="none" controls controlslist="nodownload" aria-label="音乐会视频"></video>
+     <button id="launch" aria-label="播放当前片目"><img id="poster" alt=""><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4l13 8-13 8Z"/></svg><b id="launchText">开始播放</b></span></button>
+    </div>
+    <div class="notice" id="load" hidden><span id="streamMsg" role="status"></span><button id="cancelStream" class="link" hidden>停止载入</button><button id="retry" class="link" hidden>从此处重试</button><button id="readyCopy" class="link" hidden>保存已载入的 MP4</button><button id="startSet" class="link" hidden>从第 1 首顺播</button></div>
+    <div class="transport">
+     <span class="counter"><b id="time">00:00</b> / <span id="end"></span></span>
+     <label><span class="assist">画质</span><select id="quality" aria-label="画质"></select></label>
+     <button class="bare" id="fromStart" hidden>从头</button><button class="bare replay" id="rewind" title="后退五秒">−5 秒</button>
+     <button class="bare replay" id="advance" title="前进五秒">+5 秒</button>
+     <button class="primary" id="mark">＋ 记意见<kbd>M</kbd></button>
+    </div>
+    <div class="fileBar">
+     <button class="link" id="listenWav">试听 WAV</button><button class="link" id="saveWav">混音 WAV ↓</button><button class="link" id="saveCover">封面 JPG ↓</button><button class="link" id="saveMovie">审片 MP4 ↓</button>
+     <label class="nextOn"><input type="checkbox" id="sequence"> 顺播</label>
+    </div>
+    <div id="fileState" hidden class="notice"><span id="fileMsg" role="status"></span><button id="stopDownload" class="link">取消</button></div>
+    <audio id="listen" hidden controls preload="none"></audio>
+    <section id="wavPanel" aria-label="原混音分段试听" hidden>
+     <div class="waveHead"><b>无损试听</b><span id="wavStatus" role="status"></span><button id="wavClose" class="link">关闭 ×</button></div>
+     <input id="wavSeek" type="range" min="0" step="0.01" value="0" aria-label="混音位置">
+     <div class="waveHead"><button id="wavToggle" class="primary">播放</button><span id="wavTime"></span><label>音量 <input id="wavGain" type="range" min="0" max="1" step="0.01" value="1" aria-label="试听音量"></label><button id="wavBack" class="link">同一位置看视频 →</button></div>
+     <p class="hint">可以拖动试听。按 M 或点上方「记意见」标记此处。单听不计入声画复验。</p>
+    </section>
+    <div class="chapterHeading"><h2>章节</h2><button class="link" id="loop">循环本章</button></div>
+    <div id="chapters"></div>
+    <div class="sectionHeading"><h2>本片意见</h2><button id="seeAll" class="link">查看回执 →</button></div>
+    <div id="notes"></div>
+    <details id="ledger">
+     <summary>复验记录　<span id="viewed"></span></summary>
+     <div class="ledgerBody">
+      <div class="row"><span id="eligible"></span><button id="resetClock" class="link">重置本片</button></div>
+      <p id="continuous"></p>
+      <details id="places"><summary>未播区间 · 点击时间回看</summary><div id="holes"></div></details>
+      <p class="hint">仅统计前台窗口中画面至少 95% 可见、非画中画、播放器未静音、原速播放的区间。重复部分按并集计算。切换窗口、跳转、缓冲或更改倍速会打断连续记录。丢帧统计含跳转。记录不能证明实际听见、注视或通过验收。</p>
+     </div>
+    </details>
+   </section>
+   <section id="pick" hidden aria-label="演奏员选稿">
+    <div class="artIntro"><p>三项可分别选。点图放大或并排比较，选好后请从回执页发回。<strong id="pickCount"></strong></p></div>
+    <p id="artRule" class="hint" hidden></p>
+    <div class="shortcuts"><button class="link" id="allA">本曲全选 A</button><button class="link" id="clearArt">清空本曲选择</button><button class="link" id="copyCurrent">复制本曲意见</button><button class="link" id="saveCurrent">保存本曲意见</button></div>
+    <div class="artDock" id="selections"></div>
+    <div id="artBody"></div>
+    <div class="endBar"><button class="soft" id="artNote">写选稿意见</button><button class="primary" id="toBook">整理回执 →</button></div>
+   </section>
+   <section id="book" hidden aria-label="回执">
+    <div class="row bookHead"><h1>回执</h1><div class="switch"><button id="mine">我填写的</button><button id="theirs">收到的</button></div></div>
+    <div id="mineView">
+     <p class="callout">选择和意见只存在这台设备。请把加密回执链接或文件私发给剪辑负责人，才算交回。不要把口令一起发在公开群里。</p><p class="hint">共用设备时，请先交回上一人的回执，再点「清空我的记录」开始新的一份。只改署名会沿用原编号。</p>
+     <label class="name">署名 <input id="who" type="text" placeholder="姓名或昵称（选填）" maxlength="36" autocomplete="off"></label>
+     <div class="barActions">
+      <button class="primary" id="copyReceipt">复制加密回执链接</button>
+      <button class="soft" id="download">下载加密回执</button>
+      <button class="link" id="plain">复制文字版</button>
+     </div>
+     <div id="summary"></div>
+     <details id="exports"><summary>导出全部反馈与播放记录</summary><p class="hint">仅用于自行留档或交给剪辑负责人。下列文件未加密，包含本机的播放统计，不包含其他人的回执。</p><div class="barActions"><button class="soft" id="reportText">导出 TXT</button><button class="soft" id="reportJSON">导出 JSON</button></div></details>
+     <label class="remember"><input type="checkbox" id="keep" checked> 在这台设备上加密保留我填写的记录和播放进度</label>
+     <div class="endBar"><button id="clearMine" class="link danger">清空我的记录</button><button id="backNow" class="soft">返回节目</button></div>
+    </div>
+    <div id="theirView" hidden>
+     <p class="callout">收到的回执在此浏览器单独加密保存。清空个人记录不会移除收件。请使用自己的设备，备份后可在其他设备点「导入回执文件」恢复。</p>
+     <div class="barActions"><button class="primary" id="paste">粘贴回执</button><button class="soft" id="bring">导入回执文件</button><input hidden id="files" type="file" multiple accept=".nmou,.txt,text/plain"><button class="soft" id="backupInbox">备份收到的回执</button><button class="soft" id="csv">导出明细 CSV</button></div>
+     <p class="hint" id="inboxState" role="status"></p><div id="inbox"></div>
+    </div>
+   </section>
+   <div class="pager" id="pager"><button id="prevItem" class="link">← 上一支</button><button id="nextItem" class="link">下一支 →</button></div>
+   <footer><span id="foot"></span><button class="link" id="guide">使用说明</button></footer>
+  </section>
+ </div>
+</main>
+<dialog id="viewer" aria-labelledby="artTitle">
+ <div class="viewTop"><strong id="artTitle"></strong><button class="bare" id="rawImage">存原图</button><button class="bare" id="full">查看 4K</button><button class="bare" id="zoom">放大</button><button class="bare" id="exitView">关闭 ×</button></div>
+ <div class="canvas" id="canvas"></div>
+ <div class="viewFoot"><button class="soft" id="prevArt" aria-label="上一张">←</button><button class="soft" id="nextArt" aria-label="下一张">→</button><label>对比 <select id="compare" aria-label="并排对比"></select></label><button class="primary" id="vote"></button><button class="primary" id="voteOther" hidden></button></div>
+</dialog>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="row"><h2 id="modalTitle"></h2><button class="bare" id="dismiss" aria-label="关闭">×</button></div><div id="fields"></div><div id="modalButtons"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
