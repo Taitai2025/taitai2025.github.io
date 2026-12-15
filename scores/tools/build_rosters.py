@@ -563,6 +563,22 @@ SCOPE_NOTES["xiange-yin-piano"] = (
 )
 
 
+
+# Preserve this edition's original combined parts and written transpositions.
+SCOPE_NOTES["kuaile-de-nvzhanshi"] = (
+    "保留原总谱30个演奏声部组，古筝与钢琴各自的上下谱表同册。"
+    "铃鼓／三角铁为原同组换奏；合并吹管和合成低音依原称，分谱文件数不推定演奏员人数。"
+)
+WORK_SOURCE_GROUPS["kuaile-de-nvzhanshi"] = {
+    "降B调单簧管1与2": (["单簧管"], []),
+    "降B调低音单簧管": (["低音单簧管"], []),
+    "降B调高音萨克斯": (["高音萨克斯"], []),
+    "降E调中音萨克斯": (["中音萨克斯"], []),
+    "降B调小号1与2": (["小号"], []),
+    "铃鼓_三角铁": (["铃鼓", "三角铁"], []),
+}
+
+
 def observed_label(filename, slug=None):
     stem = filename.removesuffix(".pdf").split("｜")[-1]
     if slug == "chou-kong-shan":
