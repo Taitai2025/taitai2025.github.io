@@ -181,6 +181,11 @@
       "indexSha256": "4955d23fc2361e7b73e9f442ad44fd078aa369e876ea7fd2217a459232137018",
       "pdfObjectsSha256": "42c5c6a895c78596aeaa2f7ce2e490bb198dcbe6d4a007e76041559c6c1c9ce0"
     },
+    "kuaile-de-nvzhanshi": {
+      "catalogueSha256": "db3fb5d526795e5849e0e6f854aebb4431712a755b3757594ca2e7b56512af57",
+      "indexSha256": "2acb2f3ffb5413b250ad15117824818b913cb46a6909775f370ad04857ffffd8",
+      "pdfObjectsSha256": "3a290b669af00ebb1275a6647e8b4ff7acaab7756b4d3798fd15a77091fd4a3c"
+    },
     "la-la-land": {
       "catalogueSha256": "d41a39d92bd39c93cf90727cb3f693b8d5d5a7bda1812d596dde1a37e9ae41ec",
       "indexSha256": "c8984d5cb17791be77f73cb9a6a9d3e1095014caea3202481991189b5d9d2475",
