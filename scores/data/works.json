@@ -1,5 +1,54 @@
 [
   {
+    "title": "快乐的女战士",
+    "slug": "kuaile-de-nvzhanshi",
+    "version": "2026-12-15 · 学年谱式与独立复核版",
+    "note": "保留原总谱的主旋律行、移调和合并声部。古筝与钢琴各用双谱表。三角铁与铃鼓同谱，第 50 小节换铃鼓。扬琴、二胡第 9 小节及第 10 小节首音的一划照原谱作定量反复，每个八分音符分奏两个十六分音符。",
+    "combined": [
+      {
+        "label": "全套80份分谱合订本",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-kuaile-de-nvzhanshi-20261215-v1/kuaile-de-nvzhanshi-combined.pdf",
+        "bytes": 5819173,
+        "sha256": "b662dddef5211d7c58cf944ba27b77e48c77c7e248b9959b3261cdb52ef00d71",
+        "pages": 452
+      }
+    ],
+    "parts": [
+      {
+        "label": "全部80份独立分谱 ZIP",
+        "url": "https://github.com/Taitai2025/taitai2025.github.io/releases/download/minyue-jianpu-gb2025-kuaile-de-nvzhanshi-20261215-v1/kuaile-de-nvzhanshi-parts-01.zip",
+        "bytes": 10714312,
+        "sha256": "662bd70706a4ca78f18984c7fe51acdd73c19bf2c58c90f592634dd6f5aafe08",
+        "count": 80
+      }
+    ],
+    "fullScores": [],
+    "kind": "专业制谱",
+    "composer": "吴祖强、杜鸣心、王燕樵、施万春、戴宏威 作曲；李野 改编",
+    "ensemble": "中西混合管弦乐",
+    "tags": [
+      "快乐的女战士",
+      "红色娘子军",
+      "2026-2027学年谱子",
+      "固定调简谱",
+      "首调简谱",
+      "西洋五线谱",
+      "带主旋律",
+      "不带主旋律"
+    ],
+    "summary": "《红色娘子军》音乐会组曲第 7 曲，全曲 109 小节。30 个演奏组均有带主旋律和不带主旋律两版。10 组民乐另分首调与固定调，共 80 份分谱。合订本 452 页，附可点击目录和分层书签。",
+    "quality": "80 份分谱和合订本均核对了页数及文件校验值。带主旋律和不带主旋律各 40 份。",
+    "contentReview": "简谱按 GB/T 46845—2025 适用条款核对。首调 1=G，固定调 1=C。对照总谱检查了音高、节奏、变音和奏法，并对变拍、跨行连线、倚音及琶音等位置放大复核。",
+    "rights": "凭口令查阅。原作与原谱权利归相应权利人。",
+    "rightsBasis": "按谱库维护者授权提供带打开口令的分谱及合订本。演出、翻印或转载请另行核对授权范围。",
+    "creditSource": "作曲、改编及原谱制谱名单均据2026-12-14完整总谱PDF；陈骥、马茂云、杨宇轩、张植竣、许赢嬴、张柏榕及中国科学院大学民族管弦乐团2026年11月署名保留于每份分谱末页。",
+    "movements": [
+      "全曲（第1—109小节）"
+    ],
+    "partCount": 80,
+    "priority": 0
+  },
+  {
     "title": "愁空山",
     "slug": "chou-kong-shan",
     "version": "2026-12-10 · 简谱与矢量总谱独立复核版",
