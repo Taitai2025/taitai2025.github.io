@@ -1,10 +1,10 @@
 {
-  "format": 1,
+  "format": 3,
   "repository": "Taitai2025/taitai2025.github.io",
   "slug": "kuaile-de-nvzhanshi",
-  "tag": "minyue-jianpu-gb2025-kuaile-de-nvzhanshi-20261215-v1",
+  "tag": "minyue-jianpu-gb2025-kuaile-de-nvzhanshi-20261215-v2",
   "title": "快乐的女战士｜学年版演奏分谱与合订本",
-  "body": "《红色娘子军》音乐会组曲第 7 曲，李野改编。全曲 109 小节，30 个演奏组，共 80 份独立分谱。民乐首调和固定调简谱、西洋五线谱及打击乐谱均有带与不带主旋律两版。合订本 452 页，附可点击目录。ZIP 可直接解压，PDF 沿用谱库打开口令。",
+  "body": "《红色娘子军》音乐会组曲第 7 曲，李野改编。全曲 109 小节，30 个演奏组，共 80 份独立分谱。民乐首调和固定调简谱、西洋五线谱及打击乐谱均有带与不带主旋律两版。合订本 452 页，附可点击目录。ZIP 可直接解压，PDF 沿用谱库打开口令。 本版新增附校勘记录的完整交付包，合订本与各分谱内容不变。",
   "independent_content_required_changes": 0,
   "independent_layout_required_changes": 0,
   "candidate_freeze_sha256": "1661a43f0b2eac278a9b28871e8acb9613de31a8a9ee537d44a3c89ec4814cd2",
@@ -573,6 +573,444 @@
       "sha256": "a91f258313e79cfb683f8a3214a455471e2e5486cf1c6079b04c62c7edcfb9d8"
     }
   ],
+  "combined_member": "快乐的女战士_全套分谱合订本.pdf",
+  "complete_members": [
+    {
+      "path": "使用与校勘说明.md",
+      "bytes": 2227,
+      "sha256": "c5c521e3fe213c381765f6b25da8f60b935595b620ab041a57ae1fe1458c9804"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/04_短笛_五线谱_不带主旋律.pdf",
+      "bytes": 75175,
+      "sha256": "90ef717d9f1d7113f33522a653acf393724d3d59accf0aac15777271c2dd3c91"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/05_长笛1与2_五线谱_不带主旋律.pdf",
+      "bytes": 103615,
+      "sha256": "b8a24cf1465a81312b5465edd104a4064e0681b69ebe25a941a7a2e488dcc567"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/06_双簧管1与2_五线谱_不带主旋律.pdf",
+      "bytes": 96822,
+      "sha256": "7f0410a8e8f3b821e451892b306983801110398f07a49870958f4ec0add0b5c2"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/07_降B调单簧管1与2_五线谱_不带主旋律.pdf",
+      "bytes": 110704,
+      "sha256": "911b92b3664f62cfbbde54f0ebbbd87fb54a1f846264b9f8bef86b6106f9bd69"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/08_降B调低音单簧管_五线谱_不带主旋律.pdf",
+      "bytes": 106418,
+      "sha256": "019ee7318601f0561a5675618722ce58405e9cf2edcb8878877fddc1093a16cb"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/09_大管1与2_五线谱_不带主旋律.pdf",
+      "bytes": 100835,
+      "sha256": "6872784f539f5dbac448b439484d84899329a29d9aa1d2f398af69c3f82fd94f"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/10_降B调高音萨克斯_五线谱_不带主旋律.pdf",
+      "bytes": 94050,
+      "sha256": "539246b5d1cfa6eb32712cc2f2ac4115149cee1f1e422a51cfa17905c6a61164"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/11_降E调中音萨克斯_五线谱_不带主旋律.pdf",
+      "bytes": 94493,
+      "sha256": "25ee706b19dbfb00cdc2b9d9411b3f6ae65a3f6bdf0a77ad025671fec628115e"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/12_F调圆号1与2_五线谱_不带主旋律.pdf",
+      "bytes": 85480,
+      "sha256": "c31f077fb095dc6be2a9673d4a8adf8c3de9714b156c2e7eff824f0dd714ad04"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/13_降B调小号1与2_五线谱_不带主旋律.pdf",
+      "bytes": 92963,
+      "sha256": "53002cd835792bf6da6cb9712037b7f3d0a6fb03b6ab8b1021df597091b7d41d"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/14_长号_五线谱_不带主旋律.pdf",
+      "bytes": 102526,
+      "sha256": "89b249d3f949b04513e292c6ba876f434d73d7c11a0859a6a9078186f1553ed9"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/15_上低音号_五线谱_不带主旋律.pdf",
+      "bytes": 95195,
+      "sha256": "03377a53066ab747db9be1ede4be64c65c4c86d8910656a81142fa0c607df831"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/16_大号_五线谱_不带主旋律.pdf",
+      "bytes": 82322,
+      "sha256": "71a4c5177a7a40a5ae170197c3c81f7798f87d9521f59f6466b0c053c0670b64"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/24_铃鼓_三角铁_五线谱_不带主旋律.pdf",
+      "bytes": 80224,
+      "sha256": "d157f32acd52835a3f0e221332fde5564a4fcdbf20dbdae95aff2f623b4f86f6"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/25_钢琴_五线谱_不带主旋律.pdf",
+      "bytes": 103388,
+      "sha256": "5d43bb9cba9b7b480a9b32870d9d8681ac72eb8d778e927ce87b854fc51c20f0"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/28_小提琴1_五线谱_不带主旋律.pdf",
+      "bytes": 123152,
+      "sha256": "aa10375265e4b375afd6db91ab1d97f12f33e12ab8dba334b1d3394f4f154b55"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/29_小提琴2_五线谱_不带主旋律.pdf",
+      "bytes": 119017,
+      "sha256": "b0d52b766304b9d0e521ac3387cb79d3a889c31b48b2d15fa945603795f1907f"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/30_中提琴_五线谱_不带主旋律.pdf",
+      "bytes": 100765,
+      "sha256": "de8df01ff12f39dead9ea14c7e0607989f937204c8c28b761ca0f904a6228bd6"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/31_大提琴加合成低音I_五线谱_不带主旋律.pdf",
+      "bytes": 108517,
+      "sha256": "39e0a7e2782b54be6ca5b6d9ecf176b5d13203fa571679ea3c44e2ca15adff41"
+    },
+    {
+      "path": "分谱/五线谱_不带主旋律/32_低音提琴加合成低音II_五线谱_不带主旋律.pdf",
+      "bytes": 98816,
+      "sha256": "a91f258313e79cfb683f8a3214a455471e2e5486cf1c6079b04c62c7edcfb9d8"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/04_短笛_五线谱_带主旋律.pdf",
+      "bytes": 146916,
+      "sha256": "4ef3c92da29c8fd7e9b2afb203432db42cff07cabb4ca501f01359c9a89540fe"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/05_长笛1与2_五线谱_带主旋律.pdf",
+      "bytes": 162407,
+      "sha256": "bec35e56200f220225cb3995f22cd579cd3f9879d371eff767fdcacfbd369ece"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/06_双簧管1与2_五线谱_带主旋律.pdf",
+      "bytes": 156262,
+      "sha256": "c6dd97a401f072836af9367856421ec33eb96b035317383bde62da0a9a504983"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/07_降B调单簧管1与2_五线谱_带主旋律.pdf",
+      "bytes": 166013,
+      "sha256": "ef82e42b8a2613a43825a111e88096a7fd0f0490f392efffc4f2869745e35871"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/08_降B调低音单簧管_五线谱_带主旋律.pdf",
+      "bytes": 163386,
+      "sha256": "628f74bea33542a98b4bc725ab5a1414bc264311710018f916ed771a73b8febb"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/09_大管1与2_五线谱_带主旋律.pdf",
+      "bytes": 160688,
+      "sha256": "50621691db94e2c07aa828fd8507585dc1999f953980499459409a41b7bcdbf6"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/10_降B调高音萨克斯_五线谱_带主旋律.pdf",
+      "bytes": 153579,
+      "sha256": "bb14d501a6042fd8947f2208d45aa1668084a6f5f2409261131a289f88f80d9c"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/11_降E调中音萨克斯_五线谱_带主旋律.pdf",
+      "bytes": 153798,
+      "sha256": "3a717dd8a038d59efcda983872041605ff03194d531d948b7d8112d0f5f3f540"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/12_F调圆号1与2_五线谱_带主旋律.pdf",
+      "bytes": 154492,
+      "sha256": "3c9747c3e13b913c1366e094d82f2ccec425b5d192d77bd6eefefb22c48a5f3c"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/13_降B调小号1与2_五线谱_带主旋律.pdf",
+      "bytes": 152555,
+      "sha256": "2142c9027412cc76ba16b86491ce7945b26556409cc82a815fd197411e143714"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/14_长号_五线谱_带主旋律.pdf",
+      "bytes": 162059,
+      "sha256": "f73cbf3659073fe1eac16e857ce77eead453b110345bb94079303553ee7f8bf2"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/15_上低音号_五线谱_带主旋律.pdf",
+      "bytes": 162994,
+      "sha256": "9762e6680a0fd7a1a96ea7b128f6bb9803c58faa19fbe038112f9a96c884954c"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/16_大号_五线谱_带主旋律.pdf",
+      "bytes": 153698,
+      "sha256": "76ae2e172bcfc91c7179afd2c99383f596f142c6931d32c5668d57c8d34748c9"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/24_铃鼓_三角铁_五线谱_带主旋律.pdf",
+      "bytes": 145666,
+      "sha256": "ffd5acc8f556bd5773a58e421289f5eacefb786c58bd4126004f19c1ae4fb78d"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/25_钢琴_五线谱_带主旋律.pdf",
+      "bytes": 173134,
+      "sha256": "7cc7ef2d453ea1a190a76358c76d3220467d825aab3909d73436ce7e3b6fa5d4"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/28_小提琴1_五线谱_带主旋律.pdf",
+      "bytes": 181355,
+      "sha256": "e8e947bb8be08b96b76ca3a2b6931421879afdfc97e2a09e65033f7ef6406753"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/29_小提琴2_五线谱_带主旋律.pdf",
+      "bytes": 177123,
+      "sha256": "a2c01808ed3083cd9ebd7e48fa6a5d4da363bd562b202650584024c378d541ce"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/30_中提琴_五线谱_带主旋律.pdf",
+      "bytes": 160052,
+      "sha256": "d5abf39d06fefb216aa65146a642ce7b9692f7b2f579e4ed63cc57df05714fd0"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/31_大提琴加合成低音I_五线谱_带主旋律.pdf",
+      "bytes": 164042,
+      "sha256": "0f35f00ea71ec743f915a813bd135ccfb395e57395e89c80f3d062f5767c09c3"
+    },
+    {
+      "path": "分谱/五线谱_带主旋律/32_低音提琴加合成低音II_五线谱_带主旋律.pdf",
+      "bytes": 155456,
+      "sha256": "e848c892e753e1cff01276664e0e4009bd08f5dbaddd1b572d9db03ab7853f76"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/01_梆笛_固定调_不带主旋律.pdf",
+      "bytes": 125399,
+      "sha256": "71d7a03be987790b81325c84dc3553d8bc02b03d86b45de1bf94f63a9d4150fb"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/01_梆笛_首调_不带主旋律.pdf",
+      "bytes": 120951,
+      "sha256": "a7707e6a7ca9c2956515cbf778ad638d8d1a57e09f21914121f838cfac29154b"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/02_曲笛_固定调_不带主旋律.pdf",
+      "bytes": 116450,
+      "sha256": "c7b1644669c0e56c4b1211a69b4fee301de40b5d3715a6c663fce4519da9b998"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/02_曲笛_首调_不带主旋律.pdf",
+      "bytes": 111617,
+      "sha256": "f7ea1dcb52061d7e3b0b45e3bf7a6ef428b9f4a4ec0d0b87ed42eb15b70d623a"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/03_高音笙_固定调_不带主旋律.pdf",
+      "bytes": 124172,
+      "sha256": "3da319854a1057c4146dfc5c604f73fb7b57ad5da142466ba1fa2ba420ca67e9"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/03_高音笙_首调_不带主旋律.pdf",
+      "bytes": 120123,
+      "sha256": "38154a7e4dc1e82bc1d59923c504ff6a25b6674cedcb055ce167afeb428ec976"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/17_扬琴_固定调_不带主旋律.pdf",
+      "bytes": 134792,
+      "sha256": "f8c5a28994cdcb0cffcc6cc31f7ce6870fccf01f0c2c77fd05b4c2cc727ac9b1"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/17_扬琴_首调_不带主旋律.pdf",
+      "bytes": 128184,
+      "sha256": "53c8cdfb0f226df281839ad7cd796e35b3ce107adc482f59497a97004fbc0005"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/18_柳琴_固定调_不带主旋律.pdf",
+      "bytes": 129960,
+      "sha256": "ecef4b54b64317ec6e02673fd25653bed0c5b3daf93df2f30b8ab5cfc0124bc6"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/18_柳琴_首调_不带主旋律.pdf",
+      "bytes": 131160,
+      "sha256": "e2648ad6f2f26ab58466ef79b71e0ed8319a55b41c1d40544a74463f680b876f"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/19_琵琶_固定调_不带主旋律.pdf",
+      "bytes": 133369,
+      "sha256": "79607907c847663c1df57dd028974a2bb968ddf3162547d3b65e8dbbc0040568"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/19_琵琶_首调_不带主旋律.pdf",
+      "bytes": 133640,
+      "sha256": "811ff15240d271ff1f1b957f2f95838bf6e1e1ee70e8f8ad56222d4df251c4fa"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/20_古筝_固定调_不带主旋律.pdf",
+      "bytes": 122482,
+      "sha256": "5ccd3df4b321300078d62af9c47e0f776c2ff2aa1df1a35bd3a0cb0bbfb893ce"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/20_古筝_首调_不带主旋律.pdf",
+      "bytes": 128450,
+      "sha256": "184e945a2637611ec7989e555c12e8dabba6e3e1beb38f15c63f40c4156ea208"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/22_中阮_固定调_不带主旋律.pdf",
+      "bytes": 133252,
+      "sha256": "b2fe732c329ee792475191138e958ab859c23541a2443be08d1edf6490afadd7"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/22_中阮_首调_不带主旋律.pdf",
+      "bytes": 133505,
+      "sha256": "1f765d03620ff51e2fcc6ff17aefc27a3a5d7a2775b31ceb1b21677dec81e567"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/23_大阮_固定调_不带主旋律.pdf",
+      "bytes": 144628,
+      "sha256": "082c11c45781ee7e064fcdee5c73e07a777cb3559bc6c6f6c5e436bdd81e9211"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/23_大阮_首调_不带主旋律.pdf",
+      "bytes": 157396,
+      "sha256": "f2e0b5db595ab1893ccf76c19279a2f63bbdde08c64bd393720975714da93516"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/27_二胡_固定调_不带主旋律.pdf",
+      "bytes": 141174,
+      "sha256": "e483911a65cfd33a52faad201c0857e42ff3201308dc0883f42ab6a05d9d6686"
+    },
+    {
+      "path": "分谱/简谱_不带主旋律/27_二胡_首调_不带主旋律.pdf",
+      "bytes": 129989,
+      "sha256": "faebb906036ce4caa3c71b74676e588ff36a00a7824bcc023b9284099170c624"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/01_梆笛_固定调_带主旋律.pdf",
+      "bytes": 190090,
+      "sha256": "12916db8035a6e62b0c2d047fa14904883c5c4c311a94ef2c7f0b912fe4ee72d"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/01_梆笛_首调_带主旋律.pdf",
+      "bytes": 173788,
+      "sha256": "7409ae7913d0b3167d4ccf1604411b9b528ed70b7da1487eac0e62c57d583c46"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/02_曲笛_固定调_带主旋律.pdf",
+      "bytes": 182212,
+      "sha256": "2bbbad1fa863b8acad1493a6b10c49ecae31eec6786450e856506a6c87e0b523"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/02_曲笛_首调_带主旋律.pdf",
+      "bytes": 165429,
+      "sha256": "66a85440d5c51895e59433285325c3c80b0387a30a4cdd7b448afea98a5899ea"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/03_高音笙_固定调_带主旋律.pdf",
+      "bytes": 187406,
+      "sha256": "8589feb28a0446b19657e8abeed74690e2cb1401c77f536e84b74f118d47d885"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/03_高音笙_首调_带主旋律.pdf",
+      "bytes": 171935,
+      "sha256": "aad08bcb768db8fd0e4cd829a7708bb2dd88dad6b268dc0f586f39ca7c2834ae"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/17_扬琴_固定调_带主旋律.pdf",
+      "bytes": 197689,
+      "sha256": "df6b584df6387142664311925a4f1d0b5166235e5a37d664f192ef85b883cb57"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/17_扬琴_首调_带主旋律.pdf",
+      "bytes": 179756,
+      "sha256": "cbb31426603e83f929b0a1c353b8cfdad5fae30bc3106a2d99ee69b33a860faf"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/18_柳琴_固定调_带主旋律.pdf",
+      "bytes": 191516,
+      "sha256": "e12ebd568c4a478fc794c65d037f3ff09c514a3b50e86f4261444c85b1b9e9aa"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/18_柳琴_首调_带主旋律.pdf",
+      "bytes": 182092,
+      "sha256": "2cc58a8564e9916d54582ac0b3330a8705ba9d321de64385ce3138f0fc8ea996"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/19_琵琶_固定调_带主旋律.pdf",
+      "bytes": 194988,
+      "sha256": "aeeb5335fe6609740ea5aa31ab120ca412f2848b41cba89a2dea15565dffcc43"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/19_琵琶_首调_带主旋律.pdf",
+      "bytes": 184652,
+      "sha256": "d89f2f6b36bb2ba6462085fc775647564ae3d2dc985f7b46fdf068730544e19f"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/20_古筝_固定调_带主旋律.pdf",
+      "bytes": 190309,
+      "sha256": "23b30e7a1ebcd38cbe9b9393e363b56de0624a45af535ae8d8a2261c77b73e91"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/20_古筝_首调_带主旋律.pdf",
+      "bytes": 185171,
+      "sha256": "0ddef025df1009740b2e58fcfa9d1482554317ed5fb7c8819c9c3fa78f7c0f6d"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/22_中阮_固定调_带主旋律.pdf",
+      "bytes": 194855,
+      "sha256": "e927dcacf225b7c0d14a3d61447b6491daddb005574dadd9861f5d77fddd10dd"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/22_中阮_首调_带主旋律.pdf",
+      "bytes": 184519,
+      "sha256": "51cf4d14d8008b8add185831d93a5e672789be4e5c98ac009fed015e34bd909f"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/23_大阮_固定调_带主旋律.pdf",
+      "bytes": 206165,
+      "sha256": "640578b9f2dbaec76dc52ebbce3cd0e22ef13dc5b460348e2910248a960feaca"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/23_大阮_首调_带主旋律.pdf",
+      "bytes": 207127,
+      "sha256": "10ac07b8c23e96a7231c825b088ec7711f7b029494934d06c3050cb676181c70"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/27_二胡_固定调_带主旋律.pdf",
+      "bytes": 203655,
+      "sha256": "a8e0430a7effc3b6bd07d6304fb1685b4963fe1e96ad6f7d7bae890ecbcf8098"
+    },
+    {
+      "path": "分谱/简谱_带主旋律/27_二胡_首调_带主旋律.pdf",
+      "bytes": 181750,
+      "sha256": "050d439c68863b7fc0a822f13f67737ddbb711d80cbd6e855d887bc102b2d65f"
+    },
+    {
+      "path": "快乐的女战士_全套分谱合订本.pdf",
+      "bytes": 5819173,
+      "sha256": "b662dddef5211d7c58cf944ba27b77e48c77c7e248b9959b3261cdb52ef00d71"
+    },
+    {
+      "path": "文件校验表.json",
+      "bytes": 41130,
+      "sha256": "a2da7bc50b7538763045605f1d2c48b46020a6868e8fe3af23ae70c76941a2e6"
+    },
+    {
+      "path": "校勘与审查/内容审查结论.json",
+      "bytes": 37851,
+      "sha256": "e04f0ef067abcdedcea13329d997c8af816f9c65a3d70def66c8796eaa1afc7d"
+    },
+    {
+      "path": "校勘与审查/排版审查结论.json",
+      "bytes": 24917,
+      "sha256": "3e333b1b6c3f22e45a92d4f674cdb76184cbf2a1aca5e3efcad857752bda091d"
+    },
+    {
+      "path": "校勘与审查/独立内容审查.md",
+      "bytes": 19899,
+      "sha256": "a8facabf3fc5b3b954cb37a907d2e89b726286d2385f7b835c3233885080beac"
+    },
+    {
+      "path": "校勘与审查/独立排版审查.md",
+      "bytes": 7035,
+      "sha256": "8e2e1415ed81804fb98913639184e51fe6a93d3d7be324757316182bb1144ccb"
+    }
+  ],
   "assets": [
     {
       "name": "kuaile-de-nvzhanshi-combined.pdf",
@@ -636,6 +1074,168 @@
         }
       ],
       "pages": 452
+    },
+    {
+      "name": "kuaile-de-nvzhanshi-complete.zip",
+      "bytes": 16274175,
+      "sha256": "0b767097c5f3eb33c144e498525ca315f13ed8596951bf366ebd6cd978f65a1e",
+      "chunks": [
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-001.b64",
+          "bytes": 720001,
+          "sha256": "60e573f4fd30d5e37db62d48ebdf5af8bedec4c85f53ad8673723d21158e7b81"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-002.b64",
+          "bytes": 720001,
+          "sha256": "10ab4a75667e6fd7846e117921db13b306f3239de01bb0aae015fe5e2fa80bce"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-003.b64",
+          "bytes": 720001,
+          "sha256": "e79204cfd8f0c1eee4b17d0c3abcf5c6020071c399086551fcdf2ed282c8c1a5"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-004.b64",
+          "bytes": 720001,
+          "sha256": "d1b91723559b553df9c7584cba24ba31c0dfa7ddf48c95a544fe6dcda3c467c4"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-005.b64",
+          "bytes": 720001,
+          "sha256": "4470b000b05f7e2f15d4ae4a18556e693a03e84ab36d9abd6cec88331004e835"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-006.b64",
+          "bytes": 720001,
+          "sha256": "893a5ff8d9d5544178fb067ce7b4f6c2b10a07dea2b7456ec8b818c858d1b48b"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-007.b64",
+          "bytes": 720001,
+          "sha256": "e76e36f5fefcb9bfe9ca86080802e51caac1f826ab2428edfe88dd5b34f54ea8"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-008.b64",
+          "bytes": 720001,
+          "sha256": "530ae40f636632f94268c3d8fed322ee25e36aa4a799e4d2c88fa609d92d1953"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-009.b64",
+          "bytes": 720001,
+          "sha256": "b10e403ca3a7eb0098078c48bae0347543a07471f978818817884594a5523989"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-010.b64",
+          "bytes": 720001,
+          "sha256": "8bd96bd27b358160831b1eb53482d3a958c6613d033937962be3ae2498c32b11"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-011.b64",
+          "bytes": 720001,
+          "sha256": "1f8064f65ecab211b0b7d142f59c13dd072f62db48fc1f1fa1e43700ce6bd7ec"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-012.b64",
+          "bytes": 720001,
+          "sha256": "c5277179b44b4854b280ba6b24888445fe80605da56364260fef085a48ad4aff"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-013.b64",
+          "bytes": 720001,
+          "sha256": "799e39ada4d3c51bfbdaf85978b335967bff698bf4815ca65cca379d0c511580"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-014.b64",
+          "bytes": 720001,
+          "sha256": "f94e178df35f325e2436f0cc1038c4a3ef994ad77552e91aee92ee4ad4ecd96d"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-015.b64",
+          "bytes": 720001,
+          "sha256": "7ac4036194b560be70566feadf29c3aa7da3f37a89e9ec0c3e1e5fb2b21c4ae8"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-016.b64",
+          "bytes": 720001,
+          "sha256": "77736c3036d76eea05acb985786e7e3951e811f3088e5e25613aa358194f4938"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-017.b64",
+          "bytes": 720001,
+          "sha256": "6814ba503728d0900da21b351fe06f25dff39de0d41106ae03d4f523202b8412"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-018.b64",
+          "bytes": 720001,
+          "sha256": "1fbb0afd275330a393c93c46d5261a0ab9db476c23c9edcd56e0aec1730d69f5"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-019.b64",
+          "bytes": 720001,
+          "sha256": "e79056300460425f639082f98d093a9dafa69b35b9aa252a40c488daee717541"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-020.b64",
+          "bytes": 720001,
+          "sha256": "c450944e16635ce4787224adbc44c037a3639052f7a2daee75dc462dee43f8d7"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-021.b64",
+          "bytes": 720001,
+          "sha256": "72ac13d6c751a4db772ae7351f610c8231be63eee667234ee0e615ef753af4af"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-022.b64",
+          "bytes": 720001,
+          "sha256": "5c5bc0d5918694f9c2d009ae90b12aed164270e3f3473670a1d33368bb7d0cf4"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-023.b64",
+          "bytes": 720001,
+          "sha256": "0a60f05322c8b607a8248403a9245096619744a3fc93e4c41a9b77b6e9c04f65"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-024.b64",
+          "bytes": 720001,
+          "sha256": "d1682c757ab0b0f254155600ef81a8eb8002a42133dc0395f10ffe8157cb1d02"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-025.b64",
+          "bytes": 720001,
+          "sha256": "537114361788c877ea3e19cf5eeddf840bda0a92d546f3dd28a4f3da395b1c95"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-026.b64",
+          "bytes": 720001,
+          "sha256": "1e78403544ced4032c46b0cde9235415f09816ef461760036a931ce0b0781317"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-027.b64",
+          "bytes": 720001,
+          "sha256": "5984c833090299638e5bd2b3a6902331ad8f5e04b3224e8d16f4b5a1ed6b39e7"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-028.b64",
+          "bytes": 720001,
+          "sha256": "b24f1f55c268d3067785f2780b9f03ece936059d26ba7e160c5662111d1d03e6"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-029.b64",
+          "bytes": 720001,
+          "sha256": "413db1d7960c882ee76891455a992f605fd599976d4926dade62f0be782bd3be"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-030.b64",
+          "bytes": 720001,
+          "sha256": "2c6257afa7b1240c859f4473968ed6a3c56931f9f0d9df7e6d3828bd1cd58fc6"
+        },
+        {
+          "path": "kuaile-de-nvzhanshi-complete-zip-031.b64",
+          "bytes": 98901,
+          "sha256": "ca02454b1396125da6f1923a46ea016dfb953678d2c65e70ebb90ab4bcba26e2"
+        }
+      ]
     },
     {
       "name": "kuaile-de-nvzhanshi-parts-01.zip",
