@@ -1,5 +1,5 @@
 import {read} from './vault.js?v=20261216r1';
-import {roles} from './records.js?v=20261216r1';
+import {roles} from './records.js?v=20261216r2';
 import {$,btn,el,toast,options} from './ui.js?v=20261216r1';
 export function gallery(api){
  let row,ctl,zoomCtl,urls=[],map=[],large=[],pane=0,index=0,hd=false,progress=0;
@@ -157,5 +157,5 @@ export function gallery(api){
    body.replaceChildren(el('p','图稿暂时无法打开，请检查 GitHub 附件连接。','empty'),btn('重新载入','soft',()=>show(item)));
   }
  }
- return {show,leave,showVote};
+ return {show,leave,showVote:()=>{showVote();if(viewer.open)caption()}};
 }

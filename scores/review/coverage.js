@@ -1,6 +1,6 @@
 import L from './ledger.js?v=20261216r1';
 import {$,el,btn,time,download,confirmAction,toast} from './ui.js?v=20261216r1';
-import {asText} from './records.js?v=20261216r1';
+import {asText} from './records.js?v=20261216r2';
 export function coverage(api){
  const v=$('film'),s=api.state;
  let running=null,record,clock,limit,oldQuality,qualityKey='',dirty=false,then=0;

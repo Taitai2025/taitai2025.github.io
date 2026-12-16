@@ -1,9 +1,10 @@
 import {$,el,btn,modal,close,toast,confirmAction,label,options,copy,download,time} from './ui.js?v=20261216r1';
-import {categories,asText,report,roles,describe,fresh,count} from './records.js?v=20261216r1';
+import {categories,asText,report,roles,describe,fresh,count} from './records.js?v=20261216r2';
 import {uid} from './vault.js?v=20261216r1';
 export function comments(api){
  const s=api.state,rows=api.rows;
  let receiving=false;
+ const sameNote=(a,b)=>a.id===b.id&&a.time===b.time&&a.category===b.category&&a.text===b.text&&a.source===b.source;
  const name=r=>r.name.trim()||'未署名 · '+r.id.slice(0,5);
  function edit(i,existing=null,art=false){
   const wav=api.mode()==='film'&&!art?api.noteAudio():null;
@@ -22,7 +23,10 @@ export function comments(api){
    const t=api.entry(i,true);
    const n={time:at,source,id:existing?.id||uid(),category:cat.value,text:field.value.trim()};
    const pos=t.notes.findIndex(k=>k.id===n.id);
-   if(pos>=0)t.notes[pos]=n;else t.notes.push(n);
+   if(existing&&(pos<0||!sameNote(t.notes[pos],existing))){
+     n.id=uid();t.notes.push(n);
+     s.onShared?.('另一页也改动过这条意见，本页修改已另存为新意见，请在回执中核对。');
+   }else if(pos>=0)t.notes[pos]=n;else t.notes.push(n);
    t.notes.sort((a,b)=>a.time-b.time);
    close();api.update();renderNotes();if(api.mode()==='book')render();
    if(play&&api.mode()==='film'){if(wav)wav.resume();else api.play()}
@@ -46,7 +50,9 @@ export function comments(api){
   if(n.source&&n.source!=='选稿')top.append(el('span',n.source));
   if(own)top.append(btn('编辑','link',()=>edit(i,n)),btn('删除','link danger',()=>{
    confirmAction('删除这条意见？',n.text,()=>{
-    const t=api.entry(i,true);t.notes=t.notes.filter(x=>x.id!==n.id);api.update();renderNotes();render();
+    const t=api.entry(i,true);
+     if(t.notes.some(x=>x.id===n.id&&!sameNote(x,n))){toast('另一页已修改该意见，请重新核对后再删除');renderNotes();render();return}
+     t.notes=t.notes.filter(x=>x.id!==n.id);api.update();renderNotes();render();
    },'删除');
   }));
   part.append(top,el('p',n.text));
@@ -89,9 +95,10 @@ export function comments(api){
   if(!s.inbox.length){inbox.append(el('p','等待导入。可以一次选择多份回执。','empty'));return}
   const head=el('div',null,'row');
   head.append(el('h2','选稿合计'),btn('清空收到的回执','link danger',()=>{
-   confirmAction('清空汇总？','请先保存回执文件或导出 CSV。此操作不影响你填写的内容。',()=>{s.editInbox({remove:s.inbox.slice()});render()},'清空');
+   const remove=s.inbox.slice();
+   confirmAction('清空已核对的 '+remove.length+' 份收件？','请先点「备份收到的回执」，在其他设备确认能从 .nmou 恢复。CSV 只能查看，无法导回。清空收件不影响你填写的内容。',()=>{s.editInbox({remove});render()},'清空');
   }));
-  inbox.append(head,el('p','同一浏览器交回的相同编号只计一次。回执不验证真实身份。','hint'));
+  inbox.append(head,el('p','同一编号只计最新整份。换设备或另开独立回执后，请核对署名和节目，防止重复计票。','hint'));
   for(const [i,row] of rows){
     const a=s.inbox.map(r=>r.items[i]).filter(Boolean);
     if(!a.length)continue;
@@ -149,8 +156,11 @@ export function comments(api){
   const r={...s.me,items:{[i]:api.entry(i)}};
   if(!count(r)){toast('请先选稿或填写意见');return}
   const text=asText(r,rows,time);
-  if(save)download(i+' '+rows.get(i).title+' · 我的意见.txt','\uFEFF'+text);
-  else copy(text,'本曲意见已复制，请私发给剪辑负责人');
+  if(save){
+   download(i+' '+rows.get(i).title+' · 我的意见.txt','\uFEFF'+text);
+   toast('文字稿仅供查看，无法导入。请到「回执」交回加密链接或文件。');
+  }
+  else copy(text,'已复制明文，仅供查看。请到「回执」交回加密链接或文件。');
  }
  function ensure(){
   if(!count(s.me)){toast('请先选稿或填写意见');return false}return true;
@@ -159,7 +169,11 @@ export function comments(api){
  $('who').oninput=()=>{s.me.name=$('who').value;s.save()};
  $('download').onclick=async()=>{
   if(!ensure())return;
-  try{download('音乐会回执-'+s.me.id.slice(0,8)+'.nmou',await s.receipt());toast('请把回执文件私发给剪辑负责人')}catch{toast('未能生成回执，请复制文字版')}
+  try{
+   const data=await s.receipt();
+   download((s.separate?'音乐会独立回执-':'音乐会回执-')+s.me.id.slice(0,8)+'.nmou',data);
+   toast(s.separate?'这是独立回执，请私发并提醒负责人核对重复署名。':'请把回执文件私发给剪辑负责人');
+  }catch{toast('生成失败，请保留本页。可复制文字让负责人手工核对。')}
  };
  $('copyReceipt').onclick=async()=>{
   if(!ensure())return;
@@ -169,14 +183,19 @@ export function comments(api){
    if(url.length>1850){
     confirmAction('这份回执比较长','聊天软件可能截断链接。建议改用加密回执文件。',()=>$('download').click(),'下载回执');return;
    }
-   await copy(url,'已复制加密回执链接，请私发给剪辑负责人');
-  }catch{toast('请改用加密文件或复制文字')}
+   await copy(url,s.separate?'已复制独立回执链接，请私发并提醒负责人核对重复署名。':'已复制加密回执链接，请私发给剪辑负责人');
+  }catch{toast('请下载加密回执。文字版仅供手工核对。')}
   finally{$('copyReceipt').textContent='复制加密回执链接';$('copyReceipt').disabled=!count(s.me)}
  };
- $('plain').onclick=()=>{if(ensure())copy(asText(s.me,rows,time),'文字已复制，内容未加密，请私发')};
- $('clearMine').onclick=()=>confirmAction('清空我的记录？','移除本机的署名、选稿、意见和播放进度。收到的回执会保留。',()=>{
-   s.me=fresh();api.resetHistory();api.update();render();renderNotes();
- },'清空');
+ $('plain').onclick=()=>{if(ensure())copy(asText(s.me,rows,time),'已复制明文，无法导入。请私发加密回执链接或文件。')};
+ $('clearMine').onclick=()=>{
+   const {id,at}=s.me;
+   confirmAction('清空我的记录？','移除本机的署名、选稿、意见和播放进度。收到的回执会保留。',async()=>{
+    await s.refreshPersonal();
+    if(s.me.id!==id||s.me.at!==at){toast('确认期间记录有变化，已保留。请先核对，再决定是否清空。');render();return}
+    s.me=fresh();api.resetHistory();api.update();render();renderNotes();
+   },'清空');
+ };
  $('bring').onclick=()=>$('files').click();
  $('files').onchange=async e=>{
   let ok=[],bad=0;
@@ -184,7 +203,7 @@ export function comments(api){
     try{if(f.size>4500012)throw Error();ok.push(...await s.readFile(await f.text()))}catch{bad++}
   }
   e.target.value='';
-  if(!ok.length){toast('没有可导入的回执，请核对文件');return}
+  if(!ok.length){toast('请导入 .nmou 加密回执或备份。明文 TXT 和 CSV 无法导入。');return}
   confirmAction('导入 '+ok.length+' 份回执？',(bad?'另有 '+bad+' 个文件无法识别。':'')+'将加密保存在这台设备的收件箱，同一编号只保留最新版本。',()=>install(ok),'导入');
  };
  $('paste').onclick=()=>{

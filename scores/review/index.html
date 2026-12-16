@@ -10,7 +10,7 @@
 <title>音乐会审片室 · 国乐同台</title>
 <link rel="icon" type="image/svg+xml" href="./seal.svg">
 <link rel="stylesheet" href="./room.css?v=20261216r1">
-<script type="module" src="./room.js?v=20261216r1"></script>
+<script type="module" src="./room.js?v=20261216r2"></script>
 </head>
 <body>
 <div id="gate">
@@ -65,6 +65,7 @@
    <div id="list"></div>
   </aside>
   <section class="desk">
+   <div id="sharedDraft" role="status" hidden class="notice"></div>
    <div id="saveWarn" role="status" hidden class="notice bad"></div>
    <div class="bar">
     <button id="contents" class="soft" aria-controls="catalogue" aria-expanded="false">☰ 目录</button>
@@ -112,9 +113,9 @@
     </details>
    </section>
    <section id="pick" hidden aria-label="演奏员选稿">
-    <div class="artIntro"><p>三项可分别选。点图放大或并排比较，选好后请从回执页发回。<strong id="pickCount"></strong></p></div>
+    <div class="artIntro"><p>三项可自由搭配，点图可放大对比。文字稿仅供查看，交回请到「回执」。<strong id="pickCount"></strong></p></div>
     <p id="artRule" class="hint" hidden></p>
-    <div class="shortcuts"><button class="link" id="allA">本曲全选 A</button><button class="link" id="clearArt">清空本曲选择</button><button class="link" id="copyCurrent">复制本曲意见</button><button class="link" id="saveCurrent">保存本曲意见</button></div>
+    <div class="shortcuts"><button class="link" id="allA">本曲全选 A</button><button class="link" id="clearArt">清空本曲选择</button><button class="link" id="copyCurrent">复制文字稿</button><button class="link" id="saveCurrent">保存文字稿</button></div>
     <div class="artDock" id="selections"></div>
     <div id="artBody"></div>
     <div class="endBar"><button class="soft" id="artNote">写选稿意见</button><button class="primary" id="toBook">整理回执 →</button></div>
@@ -127,15 +128,16 @@
      <div class="barActions">
       <button class="primary" id="copyReceipt">复制加密回执链接</button>
       <button class="soft" id="download">下载加密回执</button>
-      <button class="link" id="plain">复制文字版</button>
+      <button class="link" id="plain">复制明文留档</button>
      </div>
+     <p class="hint">多首请在同一页切换节目。交回前核对下方全部内容，同一编号只保留最新整份。文字稿不能导入汇总。</p>
      <div id="summary"></div>
      <details id="exports"><summary>导出全部反馈与播放记录</summary><p class="hint">仅用于自行留档或交给剪辑负责人。下列文件未加密，包含本机的播放统计，不包含其他人的回执。</p><div class="barActions"><button class="soft" id="reportText">导出 TXT</button><button class="soft" id="reportJSON">导出 JSON</button></div></details>
      <label class="remember"><input type="checkbox" id="keep" checked> 在这台设备上加密保留我填写的记录和播放进度</label>
      <div class="endBar"><button id="clearMine" class="link danger">清空我的记录</button><button id="backNow" class="soft">返回节目</button></div>
     </div>
     <div id="theirView" hidden>
-     <p class="callout">收到的回执在此浏览器单独加密保存。清空个人记录不会移除收件。请使用自己的设备，备份后可在其他设备点「导入回执文件」恢复。</p>
+     <p class="callout">收到的回执在此浏览器单独加密保存。清空个人记录不会移除收件。换设备前请备份收到的回执，用 .nmou 文件恢复。CSV 仅供查看，不能导入。</p>
      <div class="barActions"><button class="primary" id="paste">粘贴回执</button><button class="soft" id="bring">导入回执文件</button><input hidden id="files" type="file" multiple accept=".nmou,.txt,text/plain"><button class="soft" id="backupInbox">备份收到的回执</button><button class="soft" id="csv">导出明细 CSV</button></div>
      <p class="hint" id="inboxState" role="status"></p><div id="inbox"></div>
     </div>

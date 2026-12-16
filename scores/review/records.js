@@ -1,3 +1,4 @@
+import L from './ledger.js?v=20261216r1';
 import {uid,seal,openBox} from './vault.js?v=20261216r1';
 const KEY='concert-room/20261216/v1';
 export const roles=['封面','片头','片尾'];
@@ -43,33 +44,147 @@ export async function storeFor(room,rows,display){
   }catch{
     live=false;display('本机记录不可用，请导出回执',true);
   }
-  state.save=(change=true)=>{
-    if(change)state.me.at=Date.now();
-    if(!live||!enabled)return pending;
-    const run=++seq;
-    if(change)display('正在保存…');
-    pending=pending.then(async()=>{
-      if(!live||run!==seq)return;
-      const body=await seal(key,'local',{me:state.me,progress:state.progress,history:state.history});
-      if(!live||run!==seq)return;
-      if(localStorage.getItem(KEY)!==last){
-        live=false;display('另一窗口已修改记录，请先导出本页回执',true);return;
+  // Keep the shared inbox independent of personal history. A second open link
+  // may point at a different programme in the same encrypted personal draft.
+  const ownLock=fn=>navigator.locks?.request?navigator.locks.request(KEY,fn):fn();
+  const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+  const clone=x=>JSON.parse(JSON.stringify(x));
+  const snapshot=()=>({me:clean(state.me,rows),progress:clone(state.progress),history:clone(state.history)});
+  let previous=snapshot(),detached=false,contention=false;
+  state.contended=()=>contention;
+  function detachedDraft(message){
+    live=false;contention=false;
+    if(!detached){detached=true;state.me.id=uid();state.me.at=Date.now()}
+    state.separate=true;
+    display(message||'其他标签页已清空记录或更换填写人。本页不会覆盖它。请导出独立回执并告知负责人核对署名，避免重复计票。',true);
+  }
+  function combine(raw,remote){
+    const mine=clean(state.me,rows),base=previous.me,peer=clean(remote.me,rows);
+    if(!raw||mine.id!==base.id||(last&&peer.id!==base.id))return false;
+    if(mine.name!==peer.name&&mine.name&&peer.name&&mine.name!==base.name&&peer.name!==base.name)return false;
+    const conflicts=new Set();
+    const liveEdit=!eq(mine.items,base.items)||mine.name!==base.name;
+    const changed=mine.name!==peer.name||!eq(mine.items,peer.items);
+    const together={id:peer.id,at:liveEdit?Math.max(Date.now(),mine.at,peer.at+1):peer.at,
+        name:mine.name!==base.name?mine.name:peer.name,items:{}};
+    for(const [i] of rows){
+      const was=base.items[i]||empty(),a=mine.items[i]||empty(),b=peer.items[i]||empty();
+      const votes=a.votes.map((v,j)=>{
+        if(v===was.votes[j])return b.votes[j];
+        if(v!==b.votes[j]&&b.votes[j]!==was.votes[j])conflicts.add(i+' '+roles[j]);
+        return v;
+      });
+      const dict=p=>new Map(p.notes.map(n=>[n.id,n]));
+      const [old,local,other]=[was,a,b].map(dict);
+      const notes=[];
+      for(const id of new Set([...old.keys(),...local.keys(),...other.keys()])){
+        const o=old.get(id),x=local.get(id),y=other.get(id);
+        if(eq(o,x)){if(y)notes.push(y);continue}
+        if(eq(o,y)||eq(x,y)){if(x)notes.push(x);continue}
+        // Concurrent edits to a note retain both versions for manual review.
+        conflicts.add(i+' 意见');
+        if(y)notes.push(y);
+        if(x)notes.push(y?{...x,id:uid()}:x);
       }
-      localStorage.setItem(KEY,body);last=body;
-      display('已加密保存在本机');
-    }).catch(()=>{live=false;display('未能保存，请及时导出回执',true)});
+      if(votes.some(Boolean)||notes.length)together.items[i]={votes,notes:notes.sort((x,y)=>x.time-y.time)};
+    }
+    state.me=clean(together,rows);
+    for(const [i,r] of rows){
+      const x=state.progress[i],y=remote.progress?.[i],o=previous.progress[i];
+      if(x===o&&y!==o){
+        if(Number.isFinite(y)&&y>=0&&y<r.duration)state.progress[i]=y;
+        else delete state.progress[i];
+      }
+      const a=state.history[i],b=remote.history?.[i],baseRow=previous.history[i];
+      if(eq(baseRow,b)||eq(a,b))continue;
+      if(!a&&baseRow)continue;
+      // Preserve the active player clock's reference. Joining intervals must
+      // never manufacture a longest continuous play across different tabs.
+      const end=L.duration(r.frames),here=L.restore(a,end),there=L.restore(b,end);
+      if(a&&!eq(a,baseRow)&&b){
+        for(const [s,e] of here.ranges)L.include(there.ranges,s,e);
+        if(L.span(here.longest)>L.span(there.longest))there.longest=here.longest.slice();
+        there.profiles=[...new Set([...(there.profiles||[]),...(here.profiles||[])])];
+        if(here.quality){
+          const q=there.quality=there.quality||{total:0,dropped:0};
+          for(const prop of ['total','dropped'])q[prop]+=Math.max(0,here.quality[prop]-(baseRow?.quality?.[prop]||0));
+          q.dropped=Math.min(q.dropped,q.total);
+        }
+      }
+      if(a){delete a.profiles;Object.assign(a,there)}
+      else if(b)state.history[i]=there;
+    }
+    last=raw;previous={me:peer,progress:remote.progress||{},history:remote.history||{}};
+    if(changed||conflicts.size){
+      const detail=conflicts.size?'多页同时修改了 '+[...conflicts].join('、')+'。同一选项保留最后一次保存，意见有分歧时保留可见版本。请复核。':'本浏览器的其他标签页也在填写。已合并选择与意见，请在交回前核对全部节目。';
+      state.onShared?.(detail);
+    }
+    return true;
+  }
+  function transact(refreshOnly=false){
+    if(!live||!enabled)return pending;
+    const run=refreshOnly?seq:++seq;
+    pending=pending.then(()=>ownLock(async()=>{
+      if(!live||!enabled||run!==seq)return;
+      for(let n=0;n<14;n++){
+        if(n>0)await new Promise(go=>setTimeout(go,Math.min(n*19,180)+Math.random()*30));
+        if(!live||!enabled||run!==seq)return;
+        const raw=localStorage.getItem(KEY);
+        if(raw!==last){
+          const remote=raw?await openBox(key,'local',raw):null;
+          if(!live||!enabled||run!==seq)return;
+          if(localStorage.getItem(KEY)!==raw)continue;
+          if(!remote||!combine(raw,remote)){detachedDraft();return}
+        }
+        if(refreshOnly)return;
+        const data=snapshot();
+        const body=await seal(key,'local',data);
+        if(!live||!enabled||run!==seq)return;
+        if(localStorage.getItem(KEY)!==raw)continue;
+        localStorage.setItem(KEY,body);last=body;previous=data;
+        if(localStorage.getItem(KEY)!==body)continue;
+        contention=false;display('已加密保存在本机');return;
+      }
+      // Heavy contention is not a second reviewer. Preserve the original ID.
+      contention=true;
+      display('其他窗口正在频繁更新，此页尚未保存。请暂停其他窗口，核对选择后重新下载回执。',true);
+    })).catch(()=>{
+      detachedDraft('本机保存失败。请先下载本页独立回执，并提醒负责人按姓名核对旧回执，避免重复计票。');
+    });
     return pending;
+  }
+  state.save=(change=true)=>{
+    if(change)state.me.at=Math.max(Date.now(),state.me.at+1);
+    if(change&&live&&enabled)display('正在保存…');
+    return transact(false);
   };
+  window.addEventListener('storage',e=>{
+    if(e.key===KEY||e.key===null)transact(true);
+  });
   state.toggle=async yes=>{
     if(!live)return false;
     await pending;
     if(!live)return false;
     if(!yes){
-      if(localStorage.getItem(KEY)!==last)return false;
-      localStorage.removeItem(KEY);last=null;enabled=false;seq++;
-      display('我的记录仅保留到本页关闭');return true;
+      return ownLock(()=>{
+        if(localStorage.getItem(KEY)!==last)return false;
+        localStorage.removeItem(KEY);last=null;enabled=false;seq++;
+        previous=snapshot();display('我的记录仅保留到本页关闭');return true;
+      });
     }
+    if(localStorage.getItem(KEY)!==last){detachedDraft();return false}
     enabled=true;await state.save(false);return live;
+  };
+  state.refreshPersonal=async()=>{
+    await transact(true);
+    await pending;
+  };
+  state.prepareReply=async()=>{
+    if(contention)await transact(false);
+    await state.refreshPersonal();
+    if(contention)throw Error('请稍后重试');
+    if(!count(state.me))throw Error('回执为空');
+    return clean(state.me,rows);
   };
   // Personal playback records can be switched off without removing collected replies.
   const inboxKey=KEY+'/collection';
@@ -158,9 +273,15 @@ export async function storeFor(room,rows,display){
   window.addEventListener('storage',e=>{
     if(e.key===inboxKey||e.key===null)syncCollection();
   });
-  state.flush=()=>Promise.all([pending,queue]);
-  state.canSave=()=>live;
-  state.receipt=()=>seal(key,'reply',clean(state.me,rows),true);
+  state.flush=async()=>{
+    let personal,received;
+    do{
+      personal=pending;received=queue;await Promise.all([personal,received]);
+    }while(personal!==pending||received!==queue);
+  };
+  state.keeping=()=>enabled;
+  state.canSave=()=>live&&!state.contended();
+  state.receipt=async()=>seal(key,'reply',await state.prepareReply(),true);
   state.read=async s=>{
     const raw=s.trim().replace(/^https:\/\/taitai2025\.github\.io\/scores\/review\/#r=/,'').replace(/[\r\n]/g,'');
     if(raw.length>4500000)throw Error('请拆分回执');
@@ -177,7 +298,7 @@ export function describe(p,row){
  }).join('　');
 }
 export function asText(r,rows,clock){
- const out=['独奏音乐会 · 选稿与审片回执',r.name.trim()||'未署名'];
+ const out=['独奏音乐会 · 个人意见明文留档（无法导入）',r.name.trim()||'未署名'];
  for(const [i,row] of rows){
    const t=r.items[i];if(!t||!t.notes.length&&!t.votes.some(Boolean))continue;
    out.push('','【'+i+' '+row.title+'】');

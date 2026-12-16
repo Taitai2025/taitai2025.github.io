@@ -1,9 +1,9 @@
 import {unlock} from './vault.js?v=20261216r1';
 import {Film} from './film.js?v=20261216r1';
-import {storeFor,empty,count} from './records.js?v=20261216r1';
-import {coverage} from './coverage.js?v=20261216r1';
-import {gallery} from './gallery.js?v=20261216r1';
-import {comments} from './comments.js?v=20261216r1';
+import {storeFor,empty,count} from './records.js?v=20261216r2';
+import {coverage} from './coverage.js?v=20261216r2';
+import {gallery} from './gallery.js?v=20261216r2';
+import {comments} from './comments.js?v=20261216r2';
 import {files} from './files.js?v=20261216r1';
 import {$,el,btn,options,time,toast,copy,guide,confirmAction} from './ui.js?v=20261216r1';
 const entrance=$('gateForm'),input=$('pass'),hint=$('gateHint');
@@ -78,6 +78,13 @@ async function mount(room){
   $('listenWav').scrollIntoView({block:'center'});
  },noteAudio:()=>fx.pauseForNote(),original:f=>fx.get(f,false,true),resetHistory:()=>{stop();fx.pause();initial=0;state.progress={};state.history={};setup()}};
  const art=gallery(api),notes=comments(api),fx=files(api),ledger=coverage(api);
+ state.onShared=detail=>{
+  if(disposed)return;
+  $('sharedDraft').textContent=detail;$('sharedDraft').hidden=false;
+  badges();art.showVote();notes.renderNotes();
+  if(mode==='book')notes.render();
+ };
+
  const isSmall=()=>window.matchMedia('(max-width:880px)').matches;
  function menu(open){
   document.body.classList.toggle('drawer',open);
@@ -248,7 +255,7 @@ async function mount(room){
  let locking=false;
  async function lock(allowLoss=false){
    if(disposed||locking)return;
-   locking=true;$('lock').disabled=true;
+   locking=true;$('lock').disabled=true;$('app').inert=true;
    api.pause();fx.pause();ledger.flush();
    // Encrypted local storage writes happen asynchronously. Recheck the
    // actual result after the last queued write, including other-tab races.
@@ -265,7 +272,7 @@ async function mount(room){
     disposed=true;film?.close();art.leave();fx.cancel();
     $('app').hidden=true;document.title='音乐会审片室 · 国乐同台';
     location.replace(appHome+'?lock=1');
-   }finally{locking=false;$('lock').disabled=false}
+   }finally{locking=false;$('lock').disabled=false;if(!disposed)$('app').inert=false}
  }
  function askLock(){
    const manual=!$('keep').checked||!state.canSave();
@@ -280,7 +287,10 @@ async function mount(room){
    const success=await state.toggle($('keep').checked);
    if(!success)throw Error();
    toast($('keep').checked?'将加密保留在本机':'已移除本机副本，请在退出前导出');
-  }catch{toast('设备拒绝访问本地存储，请导出回执');$('keep').checked=false}
+  }catch{
+   $('keep').checked=state.keeping();
+   toast('设置没有更改，本机旧记录可能仍在。请核对其他窗口，先备份再重试。');
+  }
  };
  $('guide').onclick=guide;
  $('lock').onclick=askLock;
