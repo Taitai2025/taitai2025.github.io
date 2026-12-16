@@ -1,9 +1,9 @@
 import {$,el,btn,modal,close,toast,confirmAction,label,options,copy,download,time} from './ui.js?v=20261216r1';
-import {categories,asText,report,roles,describe,fresh,count} from './records.js?v=20261216r2';
+import {categories,asText,report,roles,describe,fresh,count} from './records.js?v=20261216r4';
 import {uid} from './vault.js?v=20261216r1';
 export function comments(api){
  const s=api.state,rows=api.rows;
- let receiving=false;
+ let receiving=false,conflictMessage='';
  const sameNote=(a,b)=>a.id===b.id&&a.time===b.time&&a.category===b.category&&a.text===b.text&&a.source===b.source;
  const name=r=>r.name.trim()||'未署名 · '+r.id.slice(0,5);
  function edit(i,existing=null,art=false){
@@ -99,6 +99,14 @@ export function comments(api){
    confirmAction('清空已核对的 '+remove.length+' 份收件？','请先点「备份收到的回执」，在其他设备确认能从 .nmou 恢复。CSV 只能查看，无法导回。清空收件不影响你填写的内容。',()=>{s.editInbox({remove});render()},'清空');
   }));
   inbox.append(head,el('p','同一编号只计最新整份。换设备或另开独立回执后，请核对署名和节目，防止重复计票。','hint'));
+  if(conflictMessage)inbox.append(el('p',conflictMessage,'danger'));
+  const byId=new Map();
+  for(const r of s.inbox)for(const [i,item]of Object.entries(r.items))for(const n of item.notes){
+    const key=i+'/'+n.id;if(!byId.has(key))byId.set(key,new Set());
+    byId.get(key).add(r.id);
+  }
+  const linked=Array.from(new Set(Array.from(byId.values()).filter(ids=>ids.size>1).flatMap(ids=>[...ids])));
+  if(linked.length)inbox.append(el('p','不同回执含相同意见编号，可能重复交回。请在「逐份查看」核对 '+linked.map(id=>id.slice(0,8)).join('、')+'。暂按各份计入。移除前请先备份。','danger'));
   for(const [i,row] of rows){
     const a=s.inbox.map(r=>r.items[i]).filter(Boolean);
     if(!a.length)continue;
@@ -118,7 +126,7 @@ export function comments(api){
   inbox.append(el('h2','逐份查看'));
   for(const r of s.inbox){
    const box=el('details',null,'bundle');
-   box.append(el('summary',name(r)+'　'+new Date(r.at).toLocaleString('zh-CN')+' · '+count(r)+' 项'),...list(r,false),btn('移除此份回执','link danger',()=>{
+   box.append(el('summary',name(r)+'　编号 '+r.id.slice(0,8)+'　'+new Date(r.at).toLocaleString('zh-CN')+' · '+count(r)+' 项'),...list(r,false),btn('移除此份回执','link danger',()=>{
      confirmAction('移除此份回执？',name(r),()=>{s.editInbox({remove:[r]});render()},'移除');
    }));inbox.append(box);
   }
@@ -128,16 +136,21 @@ export function comments(api){
    if(api.mode()==='book'&&receiving)render();
  };
  async function install(records){
-  const latest=new Map(s.inbox.map(r=>[r.id,r.at]));
-  let added=0,skipped=0;
+  const latest=new Map(s.inbox.map(r=>[r.id,r])),conflicts=new Set();
+  let skipped=0;
   for(const r of records){
-    if(!latest.has(r.id)||latest.get(r.id)<r.at){added++;latest.set(r.id,r.at)}
-    else skipped++;
+    const prev=latest.get(r.id);
+    if(!prev||prev.at<r.at)latest.set(r.id,r);
+    else{
+      if(prev.at===r.at&&(prev.name!==r.name||JSON.stringify(prev.items)!==JSON.stringify(r.items)))conflicts.add(r.id.slice(0,8));
+      skipped++;
+    }
   }
+  conflictMessage=conflicts.size?'编号 '+[...conflicts].join('、')+' 有同一时间的不同版本。相同时间保留先收到的版本。请先保留原文件和备份，核对后再决定是否移除并单独导入。':'';
   const saved=s.editInbox({add:records});
   toInbox();
   if(await saved)toast('已保存 '+s.inbox.length+' 份回执'+(skipped?'，跳过旧版或重复回执 '+skipped+' 份':''));
-  else toast('收件未保存，请先备份并保留原始文件或链接');
+  else toast(s.inboxMessage||'收件未保存，请先备份并保留原始文件或链接');
  }
  $('backupInbox').onclick=async()=>{
    try{
@@ -146,11 +159,14 @@ export function comments(api){
      toast('已生成加密备份。可从「导入回执文件」恢复，请私下保管。');
    }catch{toast('备份未完成。请导出明细 CSV，并保留原始回执。')}
  };
- async function incoming(str){
+ async function incoming(str,fromPaste=false){
   try{
    const r=await s.read(str);
    confirmAction('收到一份加密回执',name(r)+' 交回 '+count(r)+' 项。确认后将加密保存在这台设备的收件箱，较新的同编号回执会更新旧版。',()=>install([r]),'导入回执');
-  }catch{modal('无法导入回执',[el('p','请确认链接完整且属于本次音乐会。也可以让对方发送加密回执文件。')],[btn('关闭','primary',close)])}
+  }catch{
+   if(fromPaste){pasteReceipt(str,'无法识别，请检查链接是否完整。也可以请对方发送加密回执文件。');return}
+   modal('无法导入回执',[el('p','请确认链接完整且属于本次音乐会。也可以让对方发送加密回执文件。')],[btn('关闭','primary',close)])
+  }
  }
  function one(i,save=false){
   const r={...s.me,items:{[i]:api.entry(i)}};
@@ -179,7 +195,7 @@ export function comments(api){
   if(!ensure())return;
   try{
    $('copyReceipt').disabled=true;$('copyReceipt').textContent='正在生成…';
-   const url=location.origin+location.pathname+'#r='+await s.receipt();
+   const url=location.origin+location.pathname.replace(/index\.html$/,'')+'#r='+await s.receipt();
    if(url.length>1850){
     confirmAction('这份回执比较长','聊天软件可能截断链接。建议改用加密回执文件。',()=>$('download').click(),'下载回执');return;
    }
@@ -206,10 +222,13 @@ export function comments(api){
   if(!ok.length){toast('请导入 .nmou 加密回执或备份。明文 TXT 和 CSV 无法导入。');return}
   confirmAction('导入 '+ok.length+' 份回执？',(bad?'另有 '+bad+' 个文件无法识别。':'')+'将加密保存在这台设备的收件箱，同一编号只保留最新版本。',()=>install(ok),'导入');
  };
- $('paste').onclick=()=>{
-  const field=el('textarea');field.placeholder='在这里粘贴一份完整的加密回执链接或文件文本。';
-  modal('粘贴回执',[field],[btn('读取','primary',()=>{const val=field.value;close();incoming(val)})],field);
- };
+ function pasteReceipt(previous='',error=''){
+  const field=el('textarea');field.placeholder='在这里粘贴一份完整的加密回执链接或单份回执文本。';
+  field.value=previous;field.spellcheck=false;field.autocomplete='off';
+  const fields=error?[el('p',error,'danger'),field]:[field];
+  modal('粘贴回执',fields,[btn('读取','primary',()=>{const val=field.value;close();incoming(val,true)})],field);
+ }
+ $('paste').onclick=()=>pasteReceipt();
  $('csv').onclick=()=>{
   if(!s.inbox.length)return;
   confirmAction('导出明文汇总','表格包含署名、选稿、意见和时间码。请只提供给负责本次审片的人员。',()=>download('音乐会审片与选稿汇总.csv',report(s.inbox,rows,time),'text/csv;charset=utf-8'),'导出 CSV');

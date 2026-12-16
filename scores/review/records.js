@@ -203,6 +203,7 @@ export async function storeFor(room,rows,display){
     }
     return list;
   }
+  const fits=list=>list.length<=5000&&new TextEncoder().encode(JSON.stringify(list)).byteLength<=3200000;
   const ready=()=>!unreadable&&!edits.length;
   function signal(text){
     state.inboxMessage=text;
@@ -224,7 +225,7 @@ export async function storeFor(room,rows,display){
         const take=edits.slice(),next=take.reduce(merge,list);
         let result=raw;
         if(take.length){
-          if(next.length>5000)throw Error('收件过多');
+          if(!fits(next))throw Error('收件过多');
           result=next.length?await seal(key,'collection',next,true):null;
         }
         // Fallback for browsers without Web Locks. Never knowingly overwrite a later collection.
@@ -249,8 +250,13 @@ export async function storeFor(room,rows,display){
     return queue;
   }
   state.editInbox=job=>{
+    const next=merge(state.inbox,job);
+    if(!fits(next)){
+      signal('本批超出容量，未加入。请备份原收件，另用断网收件台或新浏览器分批汇总，保留原始回执。');
+      return Promise.resolve(false);
+    }
     edits.push(job);
-    state.inbox=merge(state.inbox,job);
+    state.inbox=next;
     signal('正在加密保存…');
     return syncCollection();
   };
@@ -258,7 +264,12 @@ export async function storeFor(room,rows,display){
   state.inboxDirty=()=>edits.length>0;
   state.exportCollection=async()=>{
     if(!state.inbox.length)throw Error('没有收到的回执');
-    return 'B1.'+await seal(key,'backup',state.inbox.map(r=>clean(r,rows)),true);
+    const list=state.inbox.map(r=>clean(r,rows));
+    if(!fits(list))throw Error('请分批备份');
+    const encrypted=await seal(key,'backup',list,true);
+    const verified=await readCollection(encrypted,'backup');
+    if(JSON.stringify(verified)!==JSON.stringify(list))throw Error('回读失败');
+    return 'B1.'+encrypted;
   };
   state.readFile=async s=>{
     const raw=s.trim();
@@ -283,7 +294,7 @@ export async function storeFor(room,rows,display){
   state.canSave=()=>live&&!state.contended();
   state.receipt=async()=>seal(key,'reply',await state.prepareReply(),true);
   state.read=async s=>{
-    const raw=s.trim().replace(/^https:\/\/taitai2025\.github\.io\/scores\/review\/#r=/,'').replace(/[\r\n]/g,'');
+    const raw=s.trim().replace(/[\r\n]/g,'').replace(/^https:\/\/taitai2025\.github\.io\/scores\/review\/(?:index\.html)?#r=/,'');
     if(raw.length>4500000)throw Error('请拆分回执');
     const value=clean(await openBox(key,'reply',raw),rows);
     if(count(value)<1)throw Error('空白回执');

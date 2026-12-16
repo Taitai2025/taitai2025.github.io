@@ -1,5 +1,5 @@
 import {read} from './vault.js?v=20261216r1';
-import {roles} from './records.js?v=20261216r2';
+import {roles} from './records.js?v=20261216r4';
 import {$,btn,el,toast,options} from './ui.js?v=20261216r1';
 export function gallery(api){
  let row,ctl,zoomCtl,urls=[],map=[],large=[],pane=0,index=0,hd=false,progress=0;
