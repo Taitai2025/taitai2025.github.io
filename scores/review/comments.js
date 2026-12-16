@@ -135,7 +135,23 @@ export function comments(api){
  s.inboxChanged=()=>{
    if(api.mode()==='book'&&receiving)render();
  };
- async function install(records){
+ async function install(records,confirmed=null){
+  // Keeping an ID while changing the name can be a correction or a shared browser.
+  const named=new Map(s.inbox.map(r=>[r.id,r])),changes=new Map();
+  for(const r of records){
+   const prev=named.get(r.id);
+   if(prev&&prev.name.trim()!==r.name.trim()){
+    changes.set(r.id,{older:prev,submitted:r});
+   }
+   if(!prev||prev.at<r.at)named.set(r.id,r);
+  }
+  if(changes.size){
+   const sample=[...changes.values()].slice(0,4).map(({older,submitted})=>older.id.slice(0,8)+'　'+(older.name.trim()||'未署名')+' / '+(submitted.name.trim()||'未署名')).join('、');
+   const stamp=JSON.stringify([...changes.values()].map(({older,submitted})=>[older.id,older.at,older.name,submitted.at,submitted.name]));
+   if(stamp!==confirmed){
+    confirmAction('同一编号出现不同署名',sample+'。共 '+changes.size+' 个编号。确定是同一人改署名时，才按时间保留较新整份。如果是两位团员共用设备，请取消本次导入，保留原件，请后一位清空个人记录后另交新回执。',()=>install(records,stamp),'确认同一人并合并');return;
+   }
+  }
   const latest=new Map(s.inbox.map(r=>[r.id,r])),conflicts=new Set();
   let skipped=0;
   for(const r of records){

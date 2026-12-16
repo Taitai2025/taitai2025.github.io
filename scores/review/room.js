@@ -3,7 +3,7 @@ import {Film} from './film.js?v=20261216r1';
 import {storeFor,empty,count} from './records.js?v=20261216r4';
 import {coverage} from './coverage.js?v=20261216r4';
 import {gallery} from './gallery.js?v=20261216r4';
-import {comments} from './comments.js?v=20261216r4';
+import {comments} from './comments.js?v=20261216r5';
 import {files} from './files.js?v=20261216r1';
 import {$,el,btn,options,time,toast,copy,guide,confirmAction} from './ui.js?v=20261216r1';
 const entrance=$('gateForm'),input=$('pass'),hint=$('gateHint');
