@@ -10,7 +10,17 @@
 <title>音乐会审片室 · 国乐同台</title>
 <link rel="icon" type="image/svg+xml" href="./seal.svg">
 <link rel="stylesheet" href="./room.css?v=20261216r1">
-<script type="module" src="./room.js?v=20261216r2"></script>
+<link rel="modulepreload" href="./comments.js?v=20261216r2">
+<link rel="modulepreload" href="./coverage.js?v=20261216r2">
+<link rel="modulepreload" href="./files.js?v=20261216r1">
+<link rel="modulepreload" href="./film.js?v=20261216r1">
+<link rel="modulepreload" href="./gallery.js?v=20261216r2">
+<link rel="modulepreload" href="./ledger.js?v=20261216r1">
+<link rel="modulepreload" href="./pcm.js?v=20261216r1">
+<link rel="modulepreload" href="./records.js?v=20261216r2">
+<link rel="modulepreload" href="./ui.js?v=20261216r1">
+<link rel="modulepreload" href="./vault.js?v=20261216r1">
+<script type="module" src="./room.js?v=20261216r3"></script>
 </head>
 <body>
 <div id="gate">
@@ -40,9 +50,9 @@
     <h1>音乐会审片室</h1>
     <p class="sub">观看演出，挑选封面与片头片尾。<br>遇到需要调整的地方，随时记下时间和意见。</p>
     <label for="pass">访问口令</label>
-    <div class="entry"><input id="pass" type="password" aria-describedby="gateHint" placeholder="请向乐团索取" required maxlength="128" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" id="showPass" aria-pressed="false">显示</button></div>
-    <button class="primary open" id="enter" type="submit">进入审片室 <span aria-hidden="true">→</span></button>
-    <div id="gateHint" role="status"></div>
+    <div class="entry"><input id="pass" disabled type="password" aria-describedby="gateHint" placeholder="请向乐团索取" required maxlength="128" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" id="showPass" disabled aria-pressed="false">显示</button></div>
+    <button class="primary open" id="enter" disabled type="submit">进入审片室 <span aria-hidden="true">→</span></button>
+    <div id="gateHint" role="status">正在加载审片室。若长时间无法输入，请刷新或改用系统浏览器。</div>
     <p class="hint" id="privacy">内容在此设备上解密。请勿公开转发口令和录屏。<br>请用新版 Safari、Chrome 或 Edge 打开。<br>播放和看图需能连接 GitHub 附件服务。</p>
     <noscript>请在支持 JavaScript 的浏览器中打开本页。</noscript>
    </form>

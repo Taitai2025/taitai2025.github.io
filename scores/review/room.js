@@ -50,6 +50,8 @@ entrance.addEventListener('submit',async e=>{
   $('enter').disabled=false;input.focus();
  }
 });
+if(!fragment.has('r'))hint.textContent='';
+input.disabled=false;$('enter').disabled=false;$('showPass').disabled=false;
 async function mount(room){
  // A staged release may offer all artwork and lossless sound before UHD playback.
  if(document.documentElement.dataset.quality==='hd'){
