@@ -315,3 +315,15 @@
 .playbill .stage .orchestra-photo-controls { pointer-events: none }
 .playbill .stage .orchestra-photo-controls button { pointer-events: auto }
 .playbill .front-end .button:hover { color: var(--ink); background: #f7dfb4; border-color: #f7dfb4 }
+
+/* Give a direct link to the music the same canvas as the expanded view. */
+@media screen {
+  html:has(.playbill #listen:target) { scroll-padding-top:0 }
+  .playbill #listen:target:not(:has(.still-listen)),
+  .playbill #listen:target .ink-concert {
+    scroll-margin-top:0;
+    height:100vh;
+    height:100dvh;
+    min-height:20rem;
+  }
+}
