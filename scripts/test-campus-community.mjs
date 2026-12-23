@@ -393,3 +393,30 @@ test('the lead stage, Tsinghua photograph and musical interlude are separate',()
       assert(fs.statSync(path.join(root,'scores/sound',name)).size>2000);
   }finally{ home.window.close();thu.window.close(); }
 });
+
+test('a late schedule keeps the music in view and respects search focus',async()=>{
+  const cover=fs.readFileSync(path.join(root,'scores/community/cover.js'),'utf8');
+  for(const [top,anchored,expected] of [[0,false,416],[.4375,false,416],[-95,false,416],[0,true,0],[860,false,0]]){
+    const {window:w}=page('/scores/');
+    try{
+      const d=w.document,art=d.getElementById('listen'),search=d.getElementById('home-q');
+      const sheet=d.createElement('section');
+      sheet.className='ink-concert';art.append(sheet);
+      w.history.replaceState(null,'','/scores/#listen');
+      Object.defineProperty(d,'hidden',{value:false});
+      if(top!==0)search.focus();
+      let correction=0;
+      w.scrollBy=options=>{correction+=options.top;};
+      art.getBoundingClientRect=()=>({top:top+(!anchored && d.querySelector('[data-front-schedule] ol')?416:0)});
+      w.fetch=async()=>({ok:true,json:async()=>({events:[
+        {id:'event-abc',title:'专场音乐会',city:'北京',venue:'音乐厅',starts:['2099-03-03T19:30+08:00']}
+      ]})});
+      w.eval(cover);
+      w.dispatchEvent(new w.Event('pageshow'));
+      await new Promise(done=>setImmediate(done));
+      assert.equal(d.querySelector('[data-front-schedule] strong')?.textContent,'专场音乐会');
+      assert.equal(correction,expected);
+      assert.equal(d.activeElement,top===0?sheet:search);
+    }finally{ w.close(); }
+  }
+});

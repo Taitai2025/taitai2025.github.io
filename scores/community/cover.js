@@ -4,6 +4,30 @@
   'use strict';
   const target = document.querySelector('[data-front-schedule]');
   if (!target) return;
+  // Keep the reader's place when a late feed, or a change of date, replaces
+  // the schedule entirely above the viewport. Respect native anchoring first.
+  const art = document.getElementById('listen');
+  function updateSchedule(content) {
+    const before = art?.getBoundingClientRect().top;
+    target.replaceChildren(content);
+    // The fragment position can round to a fraction of a CSS pixel.
+    if (before <= 1) {
+      const delta = art.getBoundingClientRect().top - before;
+      if (Math.abs(delta) > .5) window.scrollBy({ top:delta, behavior:'instant' });
+    }
+  }
+  // A visitor arriving via the music link can play with the number keys
+  // immediately. Leave any existing focus (including the search field) alone.
+  function focusMusic() {
+    if (location.hash !== '#listen' || document.activeElement !== document.body) return;
+    const panel = art?.querySelector('.ink-concert');
+    if (panel) {
+      panel.tabIndex = -1;
+      panel.focus({preventScroll:true});
+    }
+  }
+  window.addEventListener('pageshow', focusMusic);
+  window.addEventListener('hashchange', focusMusic);
   const base = '/scores/events/';
   const create = (tag, text, cls) => {
     const node = document.createElement(tag);
@@ -23,7 +47,7 @@
     if (!upcoming.length) {
       const archive = create('a','浏览往期演出与节目单 →');
       archive.href = base + 'programmes/';
-      target.replaceChildren(archive);
+      updateSchedule(archive);
       return;
     }
     const signature = upcoming.map(({show,time}) => show.id+time).join(',');
@@ -44,7 +68,7 @@
         item.append(link);
         list.append(item);
       }
-      target.replaceChildren(list);
+      updateSchedule(list);
       previous = signature;
     }
     timer = setTimeout(render,Math.max(250,Math.min(300000,Date.parse(upcoming[0].time)-now+100)));
