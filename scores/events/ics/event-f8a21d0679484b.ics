@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-f8a21d0679484b-202704162000@taitai2025.github.io
+DTSTAMP:20261223T080657Z
+DTSTART:20270416T120000Z
+SUMMARY:金韻新章 俞峰與香港中樂團
+LOCATION:香港 · 香港文化中心音樂廳
+DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/New-Chapter-Of-Gold
+ en-Tone.html\n节目选摘：喚鳳、時空的漣漪、長河如歌、春
+ 江花月夜、太陽頌
+URL:https://www.hkco.org/tc/Concerts/New-Chapter-Of-Golden-Tone.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-f8a21d0679484b-202704171700@taitai2025.github.io
+DTSTAMP:20261223T080657Z
+DTSTART:20270417T090000Z
+SUMMARY:金韻新章 俞峰與香港中樂團
+LOCATION:香港 · 香港文化中心音樂廳
+DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/New-Chapter-Of-Gold
+ en-Tone.html\n节目选摘：喚鳳、時空的漣漪、長河如歌、春
+ 江花月夜、太陽頌
+URL:https://www.hkco.org/tc/Concerts/New-Chapter-Of-Golden-Tone.html
+END:VEVENT
+END:VCALENDAR

@@ -25,9 +25,9 @@ from score_section_search import part_section_aliases
 BASE = 'https://taitai2025.github.io'
 TITLE = campus_community.BRAND
 NAV = [
-    ('/scores/', '社区首页'), ('/scores/repertoire-index/', '选曲与用谱'),
-    ('/scores/events/', '演出日历'), ('/scores/orchestras/', '乐团风采'),
-    ('/scores/community/', '交流共建'), ('/scores/tools/', '排练工具'),
+    ('/scores/', '首页'), ('/scores/events/', '民乐演出'),
+    ('/scores/orchestras/', '高校乐团'), ('/scores/repertoire-index/', '演出曲目'),
+    ('/scores/library/', '国乐谱汇'), ('/scores/community/', '交流共建'),
 ]
 GENERATED_PAGES = set()
 LIBRARY_SUITE_ORDER = (
@@ -91,17 +91,31 @@ def hero(eyebrow, title, copy, more='', sidebar=''):
     cls = ' hero-layout' if sidebar else ''
     return f'<section class="hero"><div class="frame{cls}">{inner}{sidebar}</div></section>'
 
+def sheet(name):
+    digest = sha256((SCORES / name).read_bytes()).hexdigest()[:12]
+    return f'<link rel="stylesheet" href="/scores/{name}?v={digest}">'
+
+def shared_styles():
+    return sheet('edition.css')
+
 def head_links(active, lang='zh-CN'):
+    toggle = ('<button class="menu-toggle" type="button" aria-expanded="false" '
+              'aria-controls="site-navigation" hidden><span aria-hidden="true"></span>'
+              '<span class="sr-only">'+('Menu' if lang=='en' else '导航菜单')+'</span></button>')
     if lang == 'en':
-        return f'''<header class="site-header"><div class="frame"><a class="brand" href="/scores/en/"><span class="brand-seal" aria-hidden="true">同</span><span>{campus_community.ENGLISH_BRAND}</span></a><nav class="nav" aria-label="Main menu"><a href="/scores/en/" aria-current="page">Community</a><a href="#join">Contribute</a><details class="campus-nav-more"><summary>Browse in Chinese</summary><div class="campus-nav-menu"><a href="/scores/orchestras/" lang="zh-CN">乐团风采</a><a href="/scores/campus-events/" lang="zh-CN">各校演出</a><a href="/scores/library/" lang="zh-CN">国乐谱汇</a></div></details></nav><a class="header-action" href="/scores/" lang="zh-CN" hreflang="zh-CN">中文</a></div></header>'''
+        return f'''<header class="site-header"><div class="frame"><a class="brand" href="/scores/en/"><span class="brand-seal" aria-hidden="true">同</span><span>{campus_community.ENGLISH_BRAND}</span></a>{toggle}<nav class="nav" id="site-navigation" aria-label="Main menu"><a href="/scores/en/" aria-current="page">Community</a><a href="#join">Contribute</a><details class="campus-nav-more"><summary>Browse in Chinese</summary><div class="campus-nav-menu"><a href="/scores/orchestras/" lang="zh-CN">乐团风采</a><a href="/scores/campus-events/" lang="zh-CN">各校演出</a><a href="/scores/library/" lang="zh-CN">国乐谱汇</a></div></details></nav><a class="header-action" href="/scores/" lang="zh-CN" hreflang="zh-CN">中文</a></div></header>'''
     def selected(path):
         return active == path or (path != '/scores/' and active.startswith(path))
     links = ''.join(f'<a href="{path}"{" aria-current=page" if selected(path) else ""}>{label}</a>' for path,label in NAV)
-    legacy = [('/scores/library/','国乐谱汇 · 专业谱库'),(jiumeng_full_scores.ROUTE,'久梦总谱'),('/scores/open/','免费谱库'),('/scores/sources/','官方总谱来源'),('/scores/instruments/','乐器与分谱'),('/scores/arrangements/','编配案例'),('/scores/guides/','排练指南'),('/scores/campus-events/','各校演出'),('/scores/updates/','版本动态')]
-    more = '<details class="campus-nav-more"><summary>谱库与指南</summary><div class="campus-nav-menu">'+''.join(f'<a href="{p}"{" aria-current=page" if selected(p) else ""}>{label}</a>' for p,label in legacy)+'</div></details>'
+    legacy = [('/scores/tools/','排练工具'),('/scores/instruments/','乐器与分谱'),(jiumeng_full_scores.ROUTE,'久梦总谱'),('/scores/open/','免费谱库'),('/scores/sources/','官方总谱来源'),('/scores/arrangements/','编配案例'),('/scores/guides/','排练指南'),('/scores/campus-events/','各校演出'),('/scores/review/','音乐会审片室'),('/scores/updates/','版本动态'),('/scores/en/', 'English')]
+    more = '<details class="campus-nav-more"><summary>更多</summary><div class="campus-nav-menu">'+''.join(f'<a href="{p}"{" aria-current=page" if selected(p) else ""}>{label}</a>' for p,label in legacy)+'</div></details>'
     brand = f'<a class="brand" href="/scores/"><span class="brand-seal" aria-hidden="true">同</span><span>{TITLE}</span></a>'
-    planner = '<a class="header-action" href="/scores/planner/">我的选曲单</a>'
-    return f'<header class="site-header"><div class="frame">{brand}<nav class="nav" aria-label="主导航">{links}{more}</nav>{planner}</div></header>'
+    search_path = '#home-q' if active == '/scores/' else '/scores/search/'
+    planner = (f'<div class="header-end"><a class="site-lookup" href="{search_path}" aria-label="查找曲谱">'
+               '<svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></svg></a>'
+               '<a class="header-action" href="/scores/planner/"><svg aria-hidden="true" width="19" height="21" viewBox="0 0 20 22">'
+               '<path d="M4 2h12v17l-6-4-6 4z"/></svg>我的选曲单</a></div>')
+    return f'<header class="site-header"><div class="frame">{brand}{toggle}<nav class="nav" id="site-navigation" aria-label="主导航">{links}{more}</nav>{planner}</div></header>'
 
 def footer_links(lang='zh-CN'):
     if lang == 'en':
@@ -113,7 +127,7 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
     if index:
         GENERATED_PAGES.add(route)
     canonical = BASE + route
-    search_scripts = {'/scores/filters.js', '/scores/events/calendar.js', '/scores/repertoire-index/repertoire.js', '/scores/community/forum.js', '/scores/sources/jiumeng-quq/catalog.js'}
+    search_scripts = {'/scores/filters.js', '/scores/events/calendar.js', '/scores/campus-events/campus-events.js', '/scores/repertoire-index/repertoire.js', '/scores/community/forum.js', '/scores/sources/jiumeng-quq/catalog.js'}
     scripts = [path for path in (script, extra_script) if path]
     if any(urlparse(path).path in search_scripts for path in scripts):
         helper = '/scores/search-han.js'
@@ -123,6 +137,8 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
             if urlparse(path).path in search_scripts or path == helper else path
             for path in scripts
         ]
+    if route == '/scores/':
+        scripts.append(campus_community.asset_url('cover.js'))
     js = ''.join(f'<script src="{path}" defer></script>' for path in scripts)
     robots = '' if index else '<meta name="robots" content="noindex, follow">'
     data = f'<script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace("<",chr(92)+"u003c")}</script>' if schema else ''
@@ -134,7 +150,7 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
     metadata = f'<meta property="og:type" content="website"><meta property="og:site_name" content="{site_name}"><meta property="og:title" content="{escape(final_title,quote=True)}"><meta property="og:description" content="{escape(desc,quote=True)}"><meta property="og:url" content="{canonical}">'
     if social_image:
         source, alt, width, height = social_image
-        assert source.startswith('/assets/') and '..' not in urlparse(source).path.split('/')
+        assert source.startswith(('/assets/', '/scores/orchestras/contributions/')) and '..' not in urlparse(source).path.split('/')
         props = {'image': BASE + source, 'image:alt': alt, 'image:width': width, 'image:height': height}
         metadata += ''.join(f'<meta property="og:{key}" content="{escape(str(value), quote=True)}">' for key, value in props.items())
         metadata += '<meta name="twitter:card" content="summary_large_image">'
@@ -148,7 +164,7 @@ def output(route, title, desc, body, *, active='', script='', extra_script='', s
     skip_text = 'Skip to content' if lang == 'en' else '跳到正文'
     html = f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{early_style}<title>{escape(final_title)}</title>
-<meta name="description" content="{escape(desc,quote=True)}"><link rel="canonical" href="{canonical}">{alternates}{metadata}{robots}<link rel="icon" href="/scores/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/scores/style.css"><link rel="stylesheet" href="/scores/experience.css"><link rel="stylesheet" href="{score_community.asset_url('community.css')}"><link rel="stylesheet" href="{campus_community.asset_url('campus.css')}">{page_styles}{data}{js}<script src="/scores/experience.js" defer></script><script src="{campus_community.asset_url('campus-nav.js')}" defer></script></head>
+<meta name="description" content="{escape(desc,quote=True)}"><link rel="canonical" href="{canonical}">{alternates}{metadata}{robots}<link rel="icon" href="/scores/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/scores/style.css"><link rel="stylesheet" href="/scores/experience.css"><link rel="stylesheet" href="{score_community.asset_url('community.css')}"><link rel="stylesheet" href="{campus_community.asset_url('campus.css')}">{page_styles}{shared_styles()}{data}{js}<script src="/scores/experience.js" defer></script><script src="{campus_community.asset_url('campus-nav.js')}" defer></script></head>
 <body><a class="skip" href="#main">{skip_text}</a>{head_links(active or route, lang)}<main id="main">{body}</main>
 {footer_links(lang)}</body></html>
 """
@@ -498,7 +514,11 @@ def refresh_shared_shell():
     """Use one public navigation on authored helpers as well as generated pages."""
     css = f'<link rel="stylesheet" href="{campus_community.asset_url("campus.css")}">'
     script = f'<script src="{campus_community.asset_url("campus-nav.js")}" defer></script>'
+    instrument = (f'<link rel="stylesheet" href="{campus_community.asset_url("soundscape.css")}">'
+                  f'<script src="{campus_community.asset_url("soundscape.js")}" defer></script>')
     for path in sorted(SCORES.rglob('index.html')):
+        if path.relative_to(SCORES).parts[0] in ('review', 'winter-review'):
+            continue
         route = '/' + path.parent.relative_to(REPO).as_posix() + '/'
         text = path.read_text(encoding='utf-8')
         if f'<link rel="canonical" href="{BASE}{route}"' not in text or '<header class="site-header">' not in text:
@@ -507,12 +527,25 @@ def refresh_shared_shell():
         lang = 'en' if route == '/scores/en/' else 'zh-CN'
         if route.startswith(('/scores/work/','/scores/edition/')):
             active = '/scores/library/'
+        # Folio drawings are decorative and never replace programme material.
+        if lang == 'zh-CN':
+            section = route.removeprefix('/scores/').split('/')[0]
+            picture = ('pipa' if section in ('library','instruments','search','edition','arrangements','contact') else
+                       'zheng' if section in ('work','sources','planner','repertoire-index','updates') else 'dizi')
+            title_match = re.search(r'<h1>([^<>]{1,6})</h1>', text)
+            small = ' data-small-plate' if title_match else ''
+            text = re.sub(r'<body(?: data-plate="(?:pipa|zheng|dizi)"(?: data-small-plate)?)?>',
+                          f'<body data-plate="{picture}"{small}>', text, count=1)
         text = re.sub(r'<header class="site-header">.*?</header>', lambda match:head_links(active, lang), text, count=1, flags=re.S)
         text = re.sub(r'<footer class="site-footer">.*?</footer>', lambda match:footer_links(lang), text, count=1, flags=re.S)
         css_pattern = r'<link\b[^>]*href="/scores/community/campus\.css(?:\?[^\"]*)?"[^>]*>'
         script_pattern = r'<script\b[^>]*src="/scores/community/campus-nav\.js(?:\?[^\"]*)?"[^>]*></script>'
         text = re.sub(css_pattern, lambda match:css, text, count=1) if re.search(css_pattern,text) else text.replace('</head>',css+'</head>',1)
-        text = re.sub(script_pattern, lambda match:script, text, count=1) if re.search(script_pattern,text) else text.replace('</head>',script+'</head>',1)
+        edition_pattern = r'<link rel="stylesheet" href="/scores/edition\.css(?:\?v=[a-f0-9]+)?">'
+        text = (re.sub(edition_pattern, shared_styles(), text, count=1) if re.search(edition_pattern,text)
+                else text.replace('</head>',shared_styles()+'</head>',1))
+        text = re.sub(r'<link rel="stylesheet" href="/scores/community/soundscape\.css[^"]*"><script src="/scores/community/soundscape\.js[^"]*" defer></script>', '', text)
+        text = re.sub(script_pattern, lambda match:script+instrument, text, count=1) if re.search(script_pattern,text) else text.replace('</head>',script+instrument+'</head>',1)
         path.write_text(text,encoding='utf-8',newline='\n')
 
 def prepare_works(works, roster_data, parts):

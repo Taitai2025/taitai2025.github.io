@@ -129,6 +129,8 @@ def build_experience(api, works, opens, sources):
     about += '''<section class="shell"><div class="cards two">
       <article class="card"><h2>已发布简谱</h2><p>进入曲目详情，先确认作品、编制和版本。合订本汇集各声部分谱，独立分谱可按声部打开。需要指挥总谱时，请查看单列的总谱文件。</p><p>分谱索引可查固定调、首调、带或不带主旋律提示，以及乐章和实际页数。已有口令资料沿用原领取方式。</p><a href="/scores/library/">浏览专业谱库</a></article>
       <article class="card"><h2>开放谱本与总谱导航</h2><p>开放谱库按谱种和出处整理，可查历史工尺谱、古琴减字谱和西洋管弦乐总谱。找现代民乐分谱时，可以到专业谱库按乐器查。</p><p>原站提供免费下载。改编、分享或商用前，请查看这一版谱本的使用许可。</p><a href="/scores/sources/">查看原机构入口</a></article>
+      <article class="card" id="sound"><h2>拨弦入画</h2><p>在首页点「聆听配乐」或「拨弦入画」，也可以从页首的声波图标进入。滑过五个音，或在画卷里用数字键 1、2、3、5、6 演奏。点击「静止画面」可以保留声音、停下水纹。</p><p>《弦上春山》是 Sound 生成的网站配乐，不是各校乐团的演出录音。五个弦音取自开篇的拨弦，经剪辑与变调制成。画面读取播放中的音量与频谱，不使用麦克风。</p><a href="/scores/#listen">打开画卷</a></article>
+      <article class="card"><h2>字与画</h2><p>首页沿用个人主页的鸿雷行书题字。乐团故事用霞鹜文楷，标题用思源宋体，画卷题字用马善政，演出日期用 Cormorant Garamond。</p><p>山水横卷、乐器插画和随音乐起伏的金线为本站绘制。演出照片的出处标在各校档案中。</p><a href="/scores/fonts/credits.txt">字体来源与许可</a></article>
       <article class="card"><h2>选曲单与版本比较</h2><p>在曲目卡片或详情页点击“加入选曲单”。选曲单可调整曲序、记录时长和备注、比较最多四个版本，并导出 JSON、CSV 或打印。</p><p>清单保存在当前浏览器。想发给团员或换设备继续整理，可下载 JSON 备份，再在另一台设备导入。清除浏览器数据前也请先备份。</p><a href="/scores/planner/">打开我的选曲单</a></article>
       <article class="card"><h2>按手头的材料选择工具</h2><ul><li>想看看本团能演哪些曲子？打开<a href="/scores/tools/">编制适配</a>，勾选到场乐器，查看缺少或待核的声部。</li><li>已有 MusicXML 总谱，想分配整曲声部？打开<a href="/scores/tools/arrange/">整曲试配</a>，载入原谱，填写演奏席位后计算。</li><li>遇到分段缺席、兼奏或翻页？打开<a href="/scores/tools/arrange/sections/">分段编配</a>，按段填写演奏员和实际分页。</li></ul><p>试配结果用于排练前核对。发谱前请对照原谱检查实音、音域、奏法与音乐层次，再由实际演奏员试奏。</p></article>
     </div></section>
@@ -149,8 +151,8 @@ def build_experience(api, works, opens, sources):
     for path in sorted(api.SCORES.rglob('index.html')):
         if '/archive/' in path.as_posix():
             continue
-        # The standalone concert player has its own access gate, styles and scripts.
-        if path == api.SCORES / 'review' / 'index.html':
+        # The two standalone concert players maintain their own styles and scripts.
+        if path.relative_to(api.SCORES).parts[0] in ('review', 'winter-review'):
             continue
         text = path.read_text(encoding='utf-8')
         route = '/' + str(path.parent.relative_to(api.REPO)).replace('\\', '/') + '/'

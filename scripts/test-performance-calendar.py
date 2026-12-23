@@ -335,6 +335,16 @@ class CalendarTests(unittest.TestCase):
         self.assertEqual(result['sources'][0]['pastArchived'], 1)
         self.assertEqual(result['events'], records)
 
+    def test_hkco_additional_show_has_its_own_time_and_calendar_entry(self):
+        for day, hour, suffix in [(9, 15, ''), (23, 14, 'pm')]:
+            with self.subTest(day=day):
+                data = f'2027年5月{day-1}日(六) 晚上8:00{suffix} 2027年5月{day}日(日) 下午{hour - 12}:00{suffix}、晚上8:00{suffix}'
+                self.assertEqual(pc.hkco_starts(data), [
+                    f'2027-05-{day-1:02}T20:00+08:00', f'2027-05-{day:02}T{hour}:00+08:00',
+                    f'2027-05-{day:02}T20:00+08:00'])
+        for extra in ('–晚上8:00', '、8:00', '（晚上8:00散場）'):
+            self.assertEqual(pc.hkco_starts('2027年5月9日(日) 下午3：00' + extra), ['2027-05-09T15:00+08:00'])
+
     def test_hkco_current_notice_is_checked_without_scanning_unrelated_copy(self):
         html = '<h1>2020年的另一場演出已取消</h1><div id="ctitle"><h1>絲竹之聲</h1></div>'
         def field(label, text):
@@ -527,7 +537,7 @@ class RegionalRecheckTests(unittest.TestCase):
         _, past, _ = self.xinghai('22048')
         page = PublicPage()
         pc.build_programme_archive(page,[past,future],pc.snapshot_time('2026-12-25'))
-        upcoming_body,earlier_body = page.body.split('<h2>较早公告</h2>')
+        upcoming_body,earlier_body = page.body.split('<h2>往期公告</h2>')
         self.assertIn(future['id'],upcoming_body)
         self.assertIn('距离上次核对已超过 14 天',upcoming_body)
         self.assertIn(past['id'],earlier_body)

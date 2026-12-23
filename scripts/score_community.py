@@ -53,8 +53,9 @@ def cooperation_contacts():
 def access_notice(work='', version=''):
     query = urlencode({k: v for k, v in {'intent': 'score', 'work': work, 'version': version}.items() if v})
     return f'''<section class="shell score-access-section" aria-labelledby="score-access-title"><div class="score-access-notice">
-    <div><h2 id="score-access-title">怎样打开这里的 PDF</h2><p>可以先浏览曲目目录、乐章和声部。PDF 需要打开密码，可通过邮件、微信或 QQ 联系，写明曲名、需要的版本、所属乐团和用途。</p><p class="community-small">按确认的范围使用谱件。<a href="/scores/open/">免费谱库</a>另有原站开放的谱本。</p></div>
-    <div class="actions"><a class="button primary" href="/scores/contact/?{e(query)}#request">联系查谱</a><a class="button" href="/scores/contact/#wechat">加微信 / QQ</a></div></div></section>'''
+    <details><summary id="score-access-title"><span aria-hidden="true"></span>PDF 需要打开密码</summary>
+    <p>曲目、乐章和声部可以直接浏览。查阅 PDF 时，请通过邮件、微信或 QQ 说明曲名、版本、所属乐团和用途，按确认的范围使用谱件。</p></details>
+    <div class="actions"><a href="/scores/contact/?{e(query)}#request">联系查谱</a><a href="/scores/contact/#wechat">微信或 QQ</a><a href="/scores/open/">免费谱库</a></div></div></section>'''
 
 
 def support_strip():

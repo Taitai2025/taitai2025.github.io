@@ -39,9 +39,15 @@ test('community front door retains working search, catalogue, planner and actual
     }
 
     assert.ok(d.querySelector('.campus-hero-photo img[width][height][alt]'));
-    assert.equal(d.querySelectorAll('.campus-hero-photo [data-photo-frame]').length,4);
-    assert.ok(d.querySelector('.campus-hero-photo [data-photo-frame]:nth-child(4) a[href="/scores/orchestras/hzau-xinxian-orchestra/"]'));
-    assert.ok(d.querySelector('.campus-hero-photo [data-photo-frame]:nth-child(3) a[href="/scores/orchestras/ucas-ethnic-orchestra/"]'));
+    const frames = [...d.querySelectorAll('.campus-hero-photo [data-photo-frame]')];
+    assert.deepEqual(frames.map(frame => frame.dataset.ensemble),
+      ['ustc-nmou', 'npu-folk-orchestra', 'ucas-ethnic-orchestra', 'hzau-xinxian-orchestra', 'tsinghua-folk-orchestra']);
+    for (const frame of frames) assert.ok(frame.querySelector('a[href="/scores/orchestras/' + frame.dataset.ensemble + '/"]'));
+    assert.equal(frames[0].hidden, false);
+    assert.match(frames[0].querySelector('img').getAttribute('src'), /\/assets\/images\/music\/nmou-/);
+    assert.equal(frames[4].querySelector('img').getAttribute('data-photo-src'),
+        '/scores/orchestras/contributions/tsinghua-folk-orchestra/media/ensemble.jpg');
+    assert.ok(frames.slice(1).every(frame => frame.hidden && frame.querySelector('img[data-photo-src]')));
     assert.ok(d.querySelector('.campus-hero-photo [data-photo-controls][hidden]'));
   }finally{dom.window.close();}
 });
@@ -257,7 +263,7 @@ test('native nav keeps its focus target visible after focus, Escape and resize',
     assert.equal(scrolls.length,before+1);
   }finally{dom.window.close();}
 });
-test('the campus pilot links the three archives and offers the campus subscription',()=>{
+test('the campus pilot links the ensemble archives and offers the campus subscription',()=>{
   const dom=page('/scores/campus-events/');
   try {
     const w=dom.window,d=w.document;
@@ -308,4 +314,82 @@ test('forum has real board links, safely filters discussion titles and remembers
     signature.reset();
     assert.equal(w.localStorage.getItem('guoyue-forum-signature-v1'),null);
   }finally{dom.window.close();}
+});
+
+test('cover, archive, contribution workbench, English directory and filter order stay aligned',()=>{
+  const order=['ustc-nmou','npu-folk-orchestra','ucas-ethnic-orchestra','hzau-xinxian-orchestra','tsinghua-folk-orchestra'];
+  for(const [route,selector,key] of [
+    ['/scores/','.campus-hero-photo [data-ensemble]','data-ensemble'],
+    ['/scores/','.campus-orchestra-grid h3 a','href'],
+    ['/scores/orchestras/','#orchestra-list article h3 a','href'],
+    ['/scores/orchestras/','[data-photo-frame][data-ensemble]','data-ensemble'],
+    ['/scores/en/','[data-english-ensembles] h3 a','href'],
+    ['/scores/campus-events/','#campus-archive li a:first-child','href'],
+    ['/scores/campus-events/','option','value'],
+    ['/scores/repertoire-index/','option','value'],
+    ['/scores/orchestras/workbench/','option','value']
+  ]){
+    const dom=page(route);
+    try {
+      const found=[...dom.window.document.querySelectorAll(selector)].map(a=>a.getAttribute(key)||'')
+        .map(value=>order.find(slug=>value===slug||value.includes('/'+slug+'/'))).filter(Boolean);
+      assert.deepEqual(found,order,route+' '+selector);
+    } finally {dom.window.close();}
+  }
+});
+test('campus archives support deep links, Han variants, date precision and group calendars',async()=>{
+  const dom=page('/scores/campus-events/'); const w=dom.window, d=w.document;
+  try {
+    const group='tsinghua-folk-orchestra';
+    w.history.replaceState(null,'','?orchestra='+group+'#announced-campus-events');
+    for (const file of ['search-han.js','campus-events/campus-events.js']) {
+      w.eval(fs.readFileSync(path.join(root,'scores',file),'utf8'));
+    }
+    const {orchestra,archive,q}=d.querySelector('[data-campus-filter]').elements;
+    const visible=()=>[...d.querySelectorAll('[data-campus-event]')].filter(e=>!e.hidden);
+    const fire=(el,type='change')=>el.dispatchEvent(new w.Event(type,{bubbles:true}));
+    assert.equal(orchestra.value,group);
+    assert(visible().length>=12);
+    assert(visible().every(e=>e.dataset.campusEvent===group));
+    assert(visible().some(e=>e.textContent.includes('百年弦歌')));
+    const camp=visible().find(e=>e.textContent.includes('天涯共此时'));
+    assert(camp && camp.textContent.includes('2025年7月'));
+    assert.equal(camp.dataset.campusDate,'');
+    q.value='中外青年国乐交流营';fire(q,'input');
+    assert(visible().includes(camp));
+    const feed=d.querySelector('[data-campus-download]');
+    assert.equal(new URL(feed.href).pathname,'/scores/campus-events/ics/'+group+'.ics');
+    assert.equal(d.querySelector('[data-campus-subscribe]').protocol,'webcal:');
+    q.value='花好月圓';fire(q,'input');
+    assert(visible().length>0&&visible().length<12);
+    assert.equal(new URL(w.location.href).searchParams.get('q'),q.value);
+    archive.checked=false;fire(archive);
+    assert.equal(visible().length,0);
+    assert.match(d.querySelector('[data-campus-status]').textContent,/包含往期/);
+    q.value='';archive.checked=true;orchestra.value='ustc-nmou';fire(orchestra);
+    assert(visible().length>0&&visible().every(e=>e.dataset.campusEvent==='ustc-nmou'));
+    assert.equal(d.querySelector('[data-campus-feed]').hidden,true);
+    d.querySelector('[data-campus-filter]').reset();
+    await new Promise(resolve=>w.setTimeout(resolve,10));
+    assert.equal(visible().length,d.querySelectorAll('[data-campus-event]').length);
+    assert.equal(d.activeElement,q);
+    assert.equal(d.querySelector('[data-campus-feed]').hidden,false);
+    assert.equal(new URL(feed.href).pathname,'/scores/campus-events/calendar.ics');
+  } finally {w.close();}
+});
+test('the lead stage, Tsinghua photograph and musical interlude are separate',()=>{
+  const home=page('/scores/'),thu=page('/scores/orchestras/tsinghua-folk-orchestra/');
+  try{
+    const d=home.window.document,profile=thu.window.document;
+    const photo=doc=>doc.querySelector('meta[property="og:image"]').content;
+    assert.equal(new URL(photo(d)).pathname,d.querySelector('.campus-hero-photo img').getAttribute('src'));
+    assert.equal(new URL(photo(profile)).pathname,'/scores/orchestras/contributions/tsinghua-folk-orchestra/media/ensemble.jpg');
+    assert.equal(profile.querySelector('h1').textContent,'清华大学学生艺术团民乐队');
+    for(const text of ['1924','中乐部','2013','连续九届','卡内基音乐厅','百年弦歌','中外青年国乐交流营'])assert(profile.body.textContent.includes(text),text);
+    assert.equal(d.querySelectorAll('audio[autoplay]').length,0);
+    assert.match(d.querySelector('#listen noscript').textContent,/Sound/);
+    assert.equal(d.querySelectorAll('script[src*="soundscape.js"]').length,1);
+    for(const name of ['spring.mp3','pluck.mp3','river.webp','river-tall.webp','river-mid.webp'])
+      assert(fs.statSync(path.join(root,'scores/sound',name)).size>2000);
+  }finally{ home.window.close();thu.window.close(); }
 });

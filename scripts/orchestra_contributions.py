@@ -134,13 +134,17 @@ def validate_one(tree,slug,paths):
     require({'profile.json','events.json','media.json'}<=set(names),'每团需有profile.json、events.json、media.json')
     profile=tree.json(base+'profile.json',LIMITS['profile.json']);events=tree.json(base+'events.json',LIMITS['events.json']);media=tree.json(base+'media.json',LIMITS['media.json'])
     profile_required=('schemaVersion','orchestraSlug','state','name','university','country','city','summary','intro','sections','sourceLinks','officialLinks','credit','updatedOn')
-    fields(profile,(*profile_required,'coverMediaId','publicationBasis','aliases','honors','videoLinks'),profile_required,'简介')
+    fields(profile,(*profile_required,'coverMediaId','publicationBasis','aliases','honors','videoLinks','founded'),profile_required,'简介')
     fields(events,('schemaVersion','orchestraSlug','events'),('schemaVersion','orchestraSlug','events'),'活动')
     fields(media,('schemaVersion','orchestraSlug','media'),('schemaVersion','orchestraSlug','media'),'媒体')
     for obj in (profile,events,media):require(type(obj['schemaVersion']) is int and obj['schemaVersion']==1 and obj['orchestraSlug']==slug,'文件slug必须与本团目录完全一致')
     require(profile['state'] in {'draft','ready'},'state只允许draft或ready')
     require(profile.get('publicationBasis','member') in {'member','public-source'},'publicationBasis无效')
-    date.fromisoformat(profile['updatedOn'])
+    updated = date.fromisoformat(profile['updatedOn'])
+    if 'founded' in profile:
+        year = profile['founded']
+        require(isinstance(year,str) and bool(re.fullmatch(r'[1-9][0-9]{3}', year))
+                and int(year) <= updated.year, '成立年份需为不晚于更新年份的四位数字')
     for key in ('name','university','country','city','credit'):text(profile[key],key,240)
     aliases=profile.get('aliases',[])
     require(isinstance(aliases,list) and len(aliases)<=12,'aliases应为不超过12个公开别名')
@@ -358,7 +362,7 @@ def event_html(record,event):
         pictures+=f'<figure>{image}<figcaption><a href="{e(url)}">{e(item["caption"])}</a> · {e(item["credit"])} · <a href="{e(media_note_href(slug,item))}">图片与节目资料说明</a></figcaption></figure>'
     source_note=f'<p class="meta">{e(event["sourceNote"])}</p>' if event.get('sourceNote') else ''
     sources=source_html(event['sourceLinks']) if event['sourceLinks'] else ''
-    return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{e(status)} · {event_time_html(event)} · {e(event["city"])}</p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_note}{sources}</article>'
+    return f'<article class="contributed-event" id="{e(event["id"])}"><p class="meta">{event_time_html(event)}<span>{e(event["city"])} · {e(status)}</span></p><h3>{e(event["title"])}</h3><p>{e(event["venue"])}</p><p>{e(event["description"])}</p>{programme}{pictures}{source_note}{sources}</article>'
 
 def archive_event_key(event):
     if event['date']:
@@ -378,7 +382,7 @@ def detail_section(record, *, include_summary=True, standalone=False, gallery=''
     summary=f'<p>{e(p["summary"])}</p>' if include_summary else ''
     edit=contribution_actions(p['orchestraSlug'])
     media_notes=media_notes_html(record)
-    campus=f'<p><a href="{campus_events.ROUTE}?orchestra={e(p["orchestraSlug"])}#announced-campus-events">查看本团近期公告及订阅日历</a></p>' if any(event['date'] for event in record['events']) else ''
+    campus=f'<p><a href="{campus_events.ROUTE}?orchestra={e(p["orchestraSlug"])}#announced-campus-events">本团演出日历 ↗</a></p>' if any(event['date'] for event in record['events']) else ''
     if standalone:
         voices = ''.join(f'<li><strong>{e(name)}</strong></li>' for name in p['sections'])
         voices = (
@@ -387,8 +391,7 @@ def detail_section(record, *, include_summary=True, standalone=False, gallery=''
         )
         timeline = ''.join(
             f'<li><span class="orchestra-timeline-date">{event_time_html(event)}</span>'
-            f'<h3>{e(event["title"])}</h3>'
-            f'<a class="orchestra-source-link" href="#{e(event["id"])}">查看活动详情</a></li>'
+            f'<h3><a href="#{e(event["id"])}">{e(event["title"])}</a></h3></li>'
             for event in ordered_events[:5]
         )
         timeline = (
@@ -401,13 +404,13 @@ def detail_section(record, *, include_summary=True, standalone=False, gallery=''
             '<div class="orchestra-story-grid"><article class="orchestra-story-copy">'
             f'<h2 id="story-title">乐团故事</h2>{summary}{intro}{voices}'
             f'<p class="orchestra-story-source"><a href="#sources" class="orchestra-inline-link">'
-            f'查看介绍与照片出处</a></p><p class="meta">{e(p["credit"])} · '
+            f'文字与照片出处</a></p><p class="meta">'
             f'更新于 <time datetime="{p["updatedOn"]}">{p["updatedOn"]}</time></p></article>'
             f'{timeline}</div></section>'
         )
         performances = (
             f'<section class="shell orchestra-section orchestra-contribution" id="performances">'
-            f'<h2>历年演出与节目</h2>{campus}{events}</section>'
+            f'<div class="performance-index"><h2>历年演出与节目</h2>{campus}</div>{events}</section>'
             if events else ''
         )
         honors = ''.join(
@@ -434,21 +437,30 @@ def build(api,records=None,known_slugs=()):
     import orchestra_event_workbench
     editable={slug:record for slug,record in records.items() if slug in ready or slug in known_slugs}
     orchestra_event_workbench.build(api,editable)
-    actions = '<div class="hero-actions">'+api.anchor('/scores/orchestras/submit/','提交本团资料','button primary')+api.anchor(orchestra_event_workbench.ROUTE,'整理投稿文件','button')+api.anchor('/scores/en/#join','English submissions','button')+'</div>'
-    intro=api.hero('高校乐团档案','各校演出与资料征集','查找各校公布的日期、场地和曲目。乐团投稿由站主核对发布。演出时间以举办地当地时间显示。',actions)
-    calendar_records={slug:record if slug in ready else {**record,'events':[]} for slug,record in editable.items()}
-    intro+=campus_events.announced(calendar_records,event_time_html)
-    intro+='<section class="shell" id="campus-archive"><h2>各团活动档案</h2><p><a href="/scores/orchestras/contribution-guide.md">下载可转发的乐团维护指南</a> · <a href="/scores/events/">全国主要乐团演出日历</a> · <a href="/scores/orchestras/">高校乐团风采</a></p>'
-    for slug in known_slugs:
-        if slug not in ready and slug in records:
-            name=records[slug]['profile']['name']
-            intro+=f'<p><a href="/scores/orchestras/{e(slug)}/">{e(name)}活动档案</a> · <a href="{orchestra_event_workbench.ROUTE}?orchestra={e(slug)}">整理本团演出资料</a></p>'
-    for slug, record in ready.items():
-        profile=record['profile']
-        basis='公开资料整理' if profile.get('publicationBasis')=='public-source' else '乐团供稿'
-        intro+='<h2><a href="/scores/orchestras/'+slug+'/#member-contribution">'+e(profile['name'])+'</a></h2>'
-        intro+='<p class="meta">'+basis+'</p>'+''.join(event_html(record,x) for x in record['events'])
+    from performance_calendar import calendar_header, calendar_style
+    intro = calendar_header(campus_events.ROUTE, '<p>校园演出　演出时间以举办地当地时间为准。</p>')
+    calendar_records = {slug: record if slug in ready else {**record, 'events': []}
+                        for slug, record in editable.items()}
+    archive = []
+    if known_slugs:
+        import campus_repertoire
+        legacy, programmes = campus_repertoire.collect(ROOT)
+        for slug in known_slugs:
+            if slug in legacy and slug not in calendar_records:
+                calendar_records[slug] = {'profile': legacy[slug], 'events': []}
+        archive = [row for row in programmes if row['orchestra'] in known_slugs and row['orchestra'] not in ready]
+    intro += campus_events.announced(calendar_records, event_time_html, archive)
+    intro += '<section class="shell" id="campus-archive"><h2>各团档案与资料补充</h2><ul>'
+    for slug, record in calendar_records.items():
+        name = e(record['profile']['name'])
+        anchor = '#member-contribution' if slug in ready else ''
+        intro += (f'<li><a href="/scores/orchestras/{slug}/{anchor}">{name}</a>'
+                  f'<a href="{orchestra_event_workbench.ROUTE}?orchestra={slug}">整理本团演出资料 ↗</a></li>')
+    intro += ('</ul><div class="actions"><a href="/scores/orchestras/submit/" class="button">提交本团资料</a>'
+              '<a href="/scores/orchestras/contribution-guide.md">资料整理指南</a>'
+              '<a href="/scores/repertoire-index/">按曲目查演出</a>'
+              '<a href="/scores/en/#join" lang="en">English submissions</a></div>')
     if hasattr(api,'REPO'):
         campus_events.write_feeds(api.REPO,ready)
-    api.output(campus_events.ROUTE,'各校演出与资料征集','查找各高校民族乐团的演出时间、场地与曲目，按团订阅并查看原始公告。',intro+'</section>',active='/scores/orchestras/',styles=(asset_url(),),extra_script=campus_events.asset_url(ROOT))
+    api.output(campus_events.ROUTE,'各校演出与资料征集','查找各高校民族乐团的演出时间、场地与曲目，按团订阅并查看原始公告。',intro+'</section>',active='/scores/events/',styles=(asset_url(), calendar_style()),extra_script=campus_events.asset_url(ROOT))
     return ready

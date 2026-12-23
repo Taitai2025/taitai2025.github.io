@@ -1,0 +1,254 @@
+/* Soft gold over walnut on the cover; moonlight on mineral blues in the scroll. */
+.stage-strings {
+  position: absolute; inset: 14.7% 0 auto; height: 25%; width: 100%; pointer-events: none; z-index: 2;
+}
+.playbill .stage-listen {
+  display: flex; align-items: center; gap: 1.04rem; color: #ffecd1; pointer-events: auto;
+  margin-top: clamp(.36rem,.83vw,.92rem); font: 400 clamp(.91rem,1.05vw,1.03rem)/1.4 var(--script);
+  letter-spacing: .11em; text-shadow: 0 1px 6px #1a0c05;
+}
+:where(.stage-listen,.ink-concert,.music-strip) button, .site-header .music-open {
+  display: inline-flex; align-items: center; justify-content: center; gap: .64rem;
+  line-height: 1.35; font-weight: 400; font-size: inherit; font-family: inherit;
+  letter-spacing: inherit; border-radius: 0; min-height: 2.75rem; min-width: 2.75rem;
+  border: none; background: none; box-shadow: none; padding: 0; color: inherit;
+  text-shadow: inherit; user-select: none; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.stage-listen button { min-width: auto; padding: .12rem .38rem }
+.stage-listen .music-divide { height: .8rem; width: 1px; background: #fce2b575 }
+.stage-listen button:hover, .music-strip button:hover, .ink-concert button:hover { color: #ffd58c }
+:where(.stage-listen,.music-strip,.ink-concert) :is(button,input):focus-visible { outline: 2px solid #f5ce89; outline-offset: 1px }
+.music-symbol { display: block; width: .76rem; height: .89rem; position: relative }
+.music-symbol::before { content: ""; position: absolute; inset: 0; background: currentColor; clip-path: polygon(7% 0,100% 50%,7% 100%) }
+.is-sounding .music-symbol::before { clip-path: none; background: none; border-inline: .185rem solid; inset-inline: 6% }
+.music-lines { display: inline-flex; gap: 3px; justify-content: center; align-items: center; height: 1.4em; width: 1.31rem }
+.music-lines i { display: block; width: 1.4px; height: 36%; background: currentColor; transform-origin: center }
+.music-lines i:nth-child(2) { height: 68%; animation-delay: -.62s !important }
+.music-lines i:nth-child(3) { height: 94%; animation-delay: -.38s !important }
+.music-lines i:nth-child(4) { height: 61%; animation-delay: -.7s !important }
+.music-lines i:nth-child(5) { height: 28%; animation-delay: -.16s !important }
+.music-on:not(.still) .music-lines i { animation: guoyue-sound 1s ease-in-out infinite alternate }
+@keyframes guoyue-sound { 0% { transform: scaleY(.52) } 48% { transform: scaleY(1.2) } 100% { transform: scaleY(.42) } }
+.site-header .music-open { color: inherit; font-size: 1.07rem }
+.site-header .music-open:is(:hover,.music-on) { color: var(--nav-active) }
+.site-header .header-end:has(.music-open) { gap: .27rem }
+@media (min-width:67.01rem) and (max-width:74rem) {
+  .site-header .nav { gap: 1rem }
+  .site-header .frame { width:94%; gap: .7rem }
+  .site-header .brand { font-size: 1.24rem }
+}
+@media (max-width: 67rem) {
+  .stage-strings { top: 17%; height: 22% }
+  .playbill .stage-listen { margin-top: .4rem }
+}
+@media (max-width: 44rem) {
+  .site-header .header-end:has(.music-open) { gap: 0 }
+  .site-header .music-open { min-width: 2.44rem; font-size: .93rem }
+  .site-header .header-end:has(.music-open) .header-action svg { display: none }
+  .playbill .stage-title { top:clamp(4.9rem,10.6svh,6.85rem) }
+  .playbill .stage-title .campus-platform { margin-top:.68rem }
+  .playbill .stage-listen { margin-top:.27rem; gap: .65rem; font-size:.93rem; letter-spacing: .04em }
+  .playbill .stage-listen button { gap: .46rem }
+  .stage-listen .music-lines { width:1rem; height:1.2rem; gap:2px }
+  .stage-listen .music-symbol { width:.64rem; height:.78rem }
+  .stage-strings { top: 27%; height: 14% }
+}
+@media (max-width: 23.4rem) {
+  .site-header .header-end:has(.music-open) .header-action { font-size: 0; width: 2.6rem; min-width: 2.6rem }
+  .site-header .header-end:has(.music-open) .header-action svg { display: block }
+}
+@media (max-height: 40rem) and (max-width: 55rem) {
+  .playbill .stage-title { top:4.78rem }
+  .playbill .stage-title h1 { width:min(62vw,15rem) }
+  .stage-strings { top: 25%; }
+}
+.music-strip {
+  position:fixed; display:flex; align-items:center; bottom: max(1.3rem,env(safe-area-inset-bottom));
+  left:var(--edge); padding: .08rem .34rem; background:#0a2729f5; color:#f7e4bb;
+  z-index:75; box-shadow:0 2px 25px #091a1c22; font:400 1rem/1.4 var(--script); border:1px solid #dab8796b;
+}
+.music-strip [data-show] { font-size: .94rem; margin: 0 .5rem 0 .14rem; letter-spacing: .1em }
+.music-strip [data-stop] { color:#e7dbbc }
+.music-strip [data-stop] svg { width:1.1rem }
+.music-strip .music-lines { height:1.2rem; width:1rem;gap:2px }
+.still-listen { padding:2rem 0 }
+html.scroll-open { overflow: hidden }
+.ink-modal {
+  padding:0; margin:0; position:fixed; inset:0; width:100%; height:100%;
+  max-width:none; max-height:none; overflow:auto; background:#06191d; color: #ffefd3;
+  border:0; border-radius:0; overscroll-behavior: contain;
+}
+.ink-modal::backdrop { background:#04191e }
+#listen { min-width:0; scroll-margin-top: 1.5rem }
+#listen:empty { height: auto }
+#listen:not(:has(.still-listen)), .playbill #listen .ink-concert { height:clamp(33rem,47vw,64rem) }
+.ink-modal .ink-concert { height:100%; min-height: 24rem }
+.playbill .ink-concert,.ink-modal .ink-concert {
+  --silk:#fbe4b5; --tint:#fff1d1; --silver:#e1e7d6;
+  width:100%; max-width:none; margin:0; padding:0;
+  position:relative; isolation:isolate; overflow:hidden; container-type:size;
+  color:var(--tint); background:#061d20; font-family: var(--sans);
+  border:0; border-radius:0; box-shadow:none;
+}
+.ink-sheet,.ink-composition,.ink-water,.ink-wash { position:absolute; width:100%; height:100%; inset:0; display:block }
+.ink-sheet { --inset:max(var(--edge), (100% - 78rem)/2); --pad:clamp(1.55rem,5.6cqh,4.75rem) }
+.ink-water,.ink-wash { pointer-events:none }
+.ink-wash {
+  background: #09282b url('/scores/sound/river.webp') 50% 34% / cover no-repeat;
+  z-index:-2;
+}
+.ink-water { z-index:-1 }
+.ink-sheet::before {
+  content:""; position:absolute; pointer-events:none; inset:0; z-index:-1;
+  background:linear-gradient(180deg,#04151721, transparent 22%,transparent 63%,#01151459 79%,#031416df 100%);
+}
+.ink-concert .ink-title {
+  position:absolute; top:calc(var(--pad) + .8rem); left:var(--inset); color:var(--tint);
+  text-shadow: 0 1px 7px #021e21b5;
+}
+.ink-concert .ink-title h2 {
+  margin:0; color:var(--tint); font:400 clamp(3.3rem,min(5.7cqw,12cqh),7.2rem)/1.28 "Guoyue Ink",var(--script);
+  letter-spacing:.052em; margin-inline-start:-.09em;
+}
+.ink-concert .ink-title p {
+  color: var(--silver); margin:.76rem 0 0; letter-spacing:.08em;
+  font:400 clamp(1.02rem,1.34cqw,1.32rem)/1.7 var(--script); text-wrap:pretty;
+}
+.ink-corner { display:flex; align-items:center; gap: 1.6rem; position:absolute;right:var(--inset); top:var(--pad) }
+.ink-corner button { text-shadow: 0 1px 6px #021517 }
+.ink-corner [data-motion] { font:400 .875rem/1.4 var(--sans); letter-spacing:.07em }
+.ink-corner [data-zoom] { margin-right:-.65rem }
+.ink-corner [data-zoom] svg { width:1.55rem;height:1.55rem }
+.ink-keyboard {
+  position:absolute; bottom: max(14.25%,5.7rem); left:50%; transform:translateX(-50%);
+  width:min(73%,55rem); height: clamp(4.75rem,14%,8.7rem);
+  display:grid; grid-template-columns:repeat(5,1fr);
+  touch-action: pan-y pinch-zoom; user-select:none;
+}
+.ink-concert .ink-keyboard button {
+  position:relative; flex-direction:column; gap:.38rem; touch-action:pan-y pinch-zoom;
+  font:400 clamp(1.95rem,min(3cqw,5.9cqh),3.4rem)/1.15 "Guoyue Ink",var(--script);
+  color:#fff0cf; text-shadow:0 2px 5px #031a1a,0 1px 14px #011715;
+  transition:color .28s;
+}
+.ink-keyboard button::before {
+  content:""; position:absolute; inset: .21rem auto auto; left:50%; width:5px; height:5px;
+  border-radius:50%; background:var(--silk); transform: translate(-50%,-50%);
+  box-shadow:0 0 .44rem #ffefa4bf,0 0 1.25rem #f4af5dcc;
+}
+.ink-keyboard button::after {
+  content:""; position:absolute; inset: -.25rem 0; pointer-events:none;
+  background:radial-gradient(closest-side,#eac46a70,transparent); opacity:0;
+  transition: opacity .46s;
+}
+.ink-concert .ink-keyboard small {
+  font: 500 1.06rem/1 var(--western); color:var(--silk); letter-spacing: .04em;
+}
+.ink-keyboard button span { margin-top:.7rem; transition: transform .44s cubic-bezier(.16,.7,.4,1) }
+.ink-keyboard button[data-strike]::after { opacity:.76; transition:none }
+.ink-keyboard button[data-strike] span { color:#ffe6a6;transform: translateY(-.17em); transition-duration:.065s }
+@media (hover:hover) {
+  .ink-keyboard button:hover { color:#ffdc90 }
+  .ink-keyboard button:hover::after { opacity:.48 }
+  .ink-keyboard button:hover span { transform:translateY(-.1em) }
+}
+.ink-concert.still .ink-keyboard button span { transition:none; transform:none }
+.ink-concert .music-message {
+  position:absolute; left:50%; transform:translateX(-50%); bottom: 31%;
+  color:#fff2db; font-size:.89rem; background:#05191ce6; margin:0; padding:.52rem .89rem;
+  width:max-content; max-width:89%; pointer-events:none;
+}
+.ink-controls {
+  display:flex; gap:1rem; align-items:center; color:var(--silk);
+  position:absolute; inset:auto var(--inset) max(env(safe-area-inset-bottom),3.4%,1.1rem);
+  padding: 0; min-height:2.75rem;
+}
+.ink-controls [data-play] { border: 1px solid #fff0c585; width:2.75rem; height:2.75rem; border-radius:50% }
+.ink-controls [data-play]:hover { border-color:currentColor }
+.ink-controls [data-play]:not(.is-sounding) .music-symbol { margin-left:.15rem }
+.ink-concert .ink-credit { display:grid; gap:.25rem; color:var(--tint); line-height:1.15; margin-right:.65rem; white-space:nowrap }
+.ink-credit span { font-size:.87rem; letter-spacing:.1em }
+.ink-credit small { color:var(--silver); font-size:.72rem; letter-spacing:.06em }
+.ink-controls time { font:500 1.14rem/1 var(--western); min-width:2em; text-align:center; color:var(--tint); font-variant-numeric: tabular-nums lining-nums }
+.ink-concert .ink-controls input {
+  --progress:0%; margin:0; padding:0; border:0; border-radius:0; min-width:0; max-width:none;
+  appearance:none; -webkit-appearance:none; cursor:pointer; height:2.75rem; background:transparent;
+  box-shadow:none; background-image: linear-gradient(to right,var(--silk) var(--progress),#e7efda5c var(--progress));
+  background-size: 100% 2px; background-position:center; background-repeat:no-repeat;
+}
+.ink-concert input[type=range]::-webkit-slider-thumb { appearance:none; background:var(--silk); border:0; width:10px; height:10px; border-radius:50% }
+.ink-concert input[type=range]::-moz-range-thumb { appearance:none; width:10px; height:10px; border-radius:50%; background:var(--silk); border:0 }
+.ink-controls [data-seek] { flex:1 1 0; width:auto }
+.ink-controls [data-volume] { flex:0 1 6.3rem; width:6.3rem }
+.ink-controls [data-mute] { margin-left:.3rem; margin-right:-.6rem }
+.ink-controls [data-mute][aria-pressed=true] .on,.ink-controls [data-mute][aria-pressed=false] .off { display:none }
+@media (max-width:44rem) {
+  #listen:not(:has(.still-listen)),.playbill #listen .ink-concert { height:clamp(35rem,149vw,46rem) }
+}
+@container (min-aspect-ratio: 5/2) {
+  .ink-wash { width:247cqh; left:50%; transform:translateX(-50%); mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent); }
+  .ink-sheet { --inset:max(5%, (100% - 210cqh)/2) }
+}
+@container (max-aspect-ratio: 8/5) {
+  .ink-wash { background-image:url('/scores/sound/river-mid.webp') }
+  .ink-title { max-width:52% }
+}
+@container (max-aspect-ratio: 9/10) {
+  .ink-wash { background-image:url('/scores/sound/river-tall.webp'); background-position:51% 42% }
+}
+@container (max-width: 49rem) {
+  .ink-sheet { --inset:6%; --pad:max(env(safe-area-inset-top),1.24rem,4.9cqh) }
+  .ink-concert .ink-title { max-width:77%;top:calc(var(--pad) + 1.06rem) }
+  .ink-concert .ink-title h2 { font-size:clamp(2.4rem,10.3cqw,3.35rem) }
+  .ink-concert .ink-title p { letter-spacing:.035em; font-size:clamp(.92rem,3.65cqw,1.08rem); margin-top:.65rem }
+  .ink-corner { top:max(env(safe-area-inset-top),.8rem); gap: .88rem }
+  .ink-corner [data-motion] { font-size:.81rem }
+  .ink-keyboard { width:91%;height:clamp(4.6rem,14.2%,7rem);bottom:max(13.35%,4.9rem) }
+  .ink-concert .ink-keyboard button { gap:.29rem; font-size:clamp(1.8rem,7.3cqw,2.1rem) }
+  .ink-concert .ink-keyboard small { font-size:.95rem }
+  .ink-controls { gap:.6rem; bottom:max(env(safe-area-inset-bottom),1rem) }
+  .ink-controls [data-volume] { display:none }
+  .ink-controls [data-mute] { margin-left:0 }
+  .ink-controls time { font-size:.98rem; min-width:1.94em }
+  .ink-concert .ink-credit { margin-right:.12rem }
+  .ink-credit span { font-size:.78rem }
+  .ink-credit small { font-size:.68rem; letter-spacing:.015em }
+}
+@container (max-width: 31rem) {
+  .ink-concert .ink-title { top:calc(var(--pad) + 1.7rem);max-width:90% }
+  .ink-corner { top:max(env(safe-area-inset-top),.53rem) }
+  .ink-controls {gap:.46rem}
+}
+@container (max-width: 22.4rem) {
+  .ink-controls { gap:.27rem }
+  .ink-controls time:not([data-time]) { display:none }
+}
+@container (max-height: 29rem) {
+  .ink-sheet { --pad:.7rem }
+  .ink-concert .ink-title { top:.95rem }
+  .ink-concert .ink-title h2 { font-size:2.33rem }
+  .ink-concert .ink-title p { font-size:.92rem; margin-top:.15rem }
+  .ink-keyboard { bottom:3.7rem; height:4.3rem }
+  .ink-concert .ink-keyboard button { font-size:1.7rem; gap:.18rem }
+  .ink-controls { bottom:.3rem }
+}
+@media print {
+  #listen,.stage-strings,.stage-listen,.music-open,.ink-modal,.music-strip { display:none !important }
+}
+
+@media (pointer:coarse) { .ink-title .with-keys { display:none } }
+@container (max-width: 57rem) {
+  .ink-title .with-keys { display:none }
+}
+@container (max-height:24rem) {
+  .ink-concert .ink-title p { display:none }
+  .ink-concert .ink-title h2 { font-size:2.15rem }
+  .ink-concert .ink-keyboard { bottom:3.6rem;height:3.9rem; }
+  .ink-concert .ink-keyboard button { font-size:1.58rem }
+  .ink-controls {bottom:.25rem}
+}
+@media (max-height:24rem) { .ink-modal .ink-concert { min-height:19rem } }
+@media (min-width:44.01rem) and (max-width:55rem) {
+  .playbill .stage-title h1 { width:min(42vw,19rem) }
+  .stage-strings { top:20%; height:20% }
+}

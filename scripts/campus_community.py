@@ -61,65 +61,102 @@ def participate():
     return '''<div class="campus-page"><section class="campus-banner compact"><div class="shell"><h1>参与指南</h1><p class="campus-lede">演奏者、指挥、老师、编配者和刚加入乐团的同学，都可以带着自己的经验加入。</p></div></section><section class="shell campus-guide"><article><h2>投稿与收录流程</h2><ol class="campus-steps"><li><strong>找到合适的入口</strong><p>想听听大家的意见，发起公开讨论；分享资料，可使用分享草稿；乐团介绍可以到投稿页整理。</p></li><li><strong>把事实和经验说清楚</strong><p>资料写明作者、版本和原站；排练经验注明编制与使用场景；照片附上活动名、日期和摄影署名；只知道月份时写到月份就好。</p></li><li><strong>让讨论可以继续</strong><p>有补充或更正，可以接着在原帖回复，让后来的人也能看到来龙去脉。</p></li><li><strong>资料整理到哪里</strong><p>核对过的资料会整理到对应的曲目、演出或乐团页，并附上原出处。你也可以随时补上新的节目单或更正。</p></li></ol></article><aside><h2>讨论约定</h2><ul><li>讨论作品与做法，尊重不同水平和编制的乐团。</li><li>引用别人的内容时保留署名与出处。</li><li>演出信息写明主办方，资源分享说明使用范围。</li><li>需要更正或移除内容，可联系维护者并附页面链接。</li></ul><div class="actions">'''+a(NEW_TOPIC,'发起讨论 ↗','button primary')+a('/scores/community/share/','分享资源','button')+'''</div><p class="campus-note">登录 GitHub 后可以发帖和回复。投稿也可以发邮件，或通过微信、QQ 联系。</p>'''+a('/scores/contact/','查看联系方式 →')+'''</aside></section></div>'''
 
 def home(api, contributions):
-    catalogue = json.loads((api.SCORES/'collection-index.json').read_text())['records']
     showcase = json.loads((api.SCORES/'orchestras/data.json').read_text(encoding='utf-8'))
-    orchestras = showcase['orchestras']
-    lede = '找民乐总谱和简谱分谱，看看各校乐团演过什么，也来聊聊选曲和排练。'
-    invitation = '补充本团资料' if showcase.get('pilotOnly') else '让你的乐团加入'
-    works = json.loads((api.SCORES/'data/works.json').read_text())
-    version_count = sum(x['kind']=='已发布简谱' for x in catalogue)
-    open_count = sum(x['kind']=='原站开放谱本' for x in catalogue)
-    legacy_slugs = {item['slug'] for item in orchestras}
-    additions = {slug:record for slug, record in contributions.items()
-                 if slug not in legacy_slugs and record['profile']['state']=='ready'}
-    selections = orchestra_showcase.ensemble_photographs(orchestras, additions, 'hero')
-    photo = orchestra_showcase.photo_story_html(selections, identifier='campus-home-photos', label='高校乐团演出照片', extra_class='orchestra-directory-photo campus-hero-photo')
-    body = f'''<div class="campus-page"><section class="campus-home"><div class="frame campus-home-grid"><div><h1>{BRAND}</h1><p class="campus-platform">全球高校民族乐团共建平台</p><p class="campus-lede">{e(lede)}</p><div class="actions campus-hero-actions">{a('/scores/events/','看近期演出','button primary')}{a('/scores/community/','逛讨论区','button')}{a('/scores/review/','音乐会审片室','button')}<a href="/scores/en/" class="text-link" lang="en" hreflang="en">English</a></div><form class="home-search" method="get" action="/scores/search/"><label class="sr-only" for="home-q">按曲名、作曲家、乐器、谱式或机构找谱</label><input id="home-q" name="q" type="search" maxlength="180" placeholder="曲名、作曲家、乐器或谱式"><button class="button primary" type="submit">找谱</button></form><div class="quick-search"><span>试试</span>'''
-    body += ''.join(a('/scores/search/?'+urlencode({'q':q}),q,'quick-link') for q in ['秦兵马俑','高音笙 首调','拉德茨基'])
-    body += '</div></div>'+photo+'</div></section>'
-    body += '<section class="shell"><div class="campus-four">'
-    for url,title,copy in [('/scores/repertoire-index/','各校演过什么','按曲名或乐团查历年节目单，给下一场演出找灵感。'),
-                           ('/scores/campus-events/','校园演出','看各校演出的日期、地点和节目。'),
-                           ('/scores/orchestras/','认识各校乐团','看演出照片，了解各团怎么排练、有哪些声部。'),
-                           ('/scores/community/','交流排练经验','问选曲、聊配器，也可以写下自己的民乐故事。')]:
-        body += f'<article><h2>{a(url,title)}</h2><p>{e(copy)}</p></article>'
-    body += '</div></section><section class="shell">'+heading('', '国乐谱汇',a('/scores/library/','浏览全部简谱','text-link'))
-    body += '<div class="cards campus-editions">'
-    featured_order = {slug: index for index, slug in enumerate(('taiyang-song', 'qin-bingmayong', 'qicai-zhihe'))}
-    for work in sorted(works, key=lambda item: (featured_order.get(item['slug'], len(featured_order)), item['priority']))[:3]:
-        body += api.card(work['title'],work['summary'],'/scores/work/'+work['slug']+'/',meta=work['version']+' · '+str(work['partCount'])+' 份分谱')
-    body += f'</div><p class="campus-note">谱库有 {version_count} 个简谱版本和 {open_count} 份由原站开放的谱本。打开曲目可查看分谱和来源。</p><div class="campus-resource-links">'
-    for url,title,copy in [('/scores/library/','专业谱库','按曲目查合订本和各乐器分谱'),
-                           ('/scores/library/jiumeng/','久梦总谱','输入访问密码，浏览总谱目录'),
-                           ('/scores/open/','免费谱库','看原站开放下载的谱本和许可'),
-                           ('/scores/sources/','官方总谱来源','到出版社、乐团和图书馆查总谱'),
-                           ('/scores/arrangements/','编配案例','参考不同编制的曲谱和声部安排'),
-                           ('/scores/tools/','排练工具','核对乐器编制，试配 MusicXML 谱件'),
-                           ('/scores/guides/study/','配器与制谱资料','查简谱国标、乐器音域和配器教材'),
-                           ('/scores/guides/','排练指南','从选曲、校谱到把谱发给团员')]:
-        body += f'<a href="{url}"><h3>{e(title)}</h3><p>{e(copy)}</p><span aria-hidden="true">↗</span></a>'
-    body += '</div></section>'
-    photo_by_slug = {entry['slug']: image for entry, image in selections}
-    profiles = [(item['slug'], item) for item in orchestras]
+    entries = showcase['orchestras']
+    known = {item['slug'] for item in entries}
+    additions = {slug: record for slug, record in orchestra_contributions.publication_records(
+        api.REPO, records=contributions).items() if slug not in known and record['profile']['state']=='ready'}
+    profiles = [(item['slug'], item) for item in entries]
     profiles.extend((slug, record['profile']) for slug, record in additions.items())
+    selections = orchestra_showcase.ensemble_photographs(entries, additions, 'hero')
+    photos = {entry['slug']: image for entry, image in selections}
+    # Keep the cover, cards and all programme selectors in directory order.
+    titles = {slug: profile['name'] for slug, profile in profiles}
+    sequence = [({**entry, 'shortName': titles[entry['slug']]}, image)
+                for entry, image in selections]
+    photo = orchestra_showcase.photo_story_html(sequence, identifier='campus-home-photos',
+              label='高校乐团演出照片', extra_class='campus-hero-photo')
+    quick = ''.join(a('/scores/search/?'+urlencode({'q':q}),q) for q in ['秦兵马俑','高音笙 首调','拉德茨基'])
+    invitation = '补充本团资料' if showcase.get('pilotOnly') else '让你的乐团加入'
+    body = f'''<div class="campus-page playbill">
+    <section class="stage" aria-labelledby="front-title">
+      <div class="stage-title"><h1 id="front-title"><span class="sr-only">{BRAND}</span><img src="/scores/wordmark.svg" width="3820" height="995" alt="" aria-hidden="true"></h1>
+      <p class="campus-platform">全球高校民族乐团共建平台</p>
+      <div class="stage-listen" hidden></div></div>
+      {photo}
+      <canvas class="stage-strings" aria-hidden="true"></canvas>
+    </section>
+    <div class="shell front-index">
+      <div class="front-search">
+        <form method="get" action="/scores/search/" role="search">
+          <label for="home-q">查找曲谱</label>
+          <input id="home-q" name="q" type="search" maxlength="180" placeholder="曲名、作曲家或乐器">
+          <button type="submit" aria-label="搜索曲谱"><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.25"/><path d="m15.5 15.5 6 6"/></svg></button>
+        </form>
+        <div class="front-examples"><span>试试</span>{quick}</div>
+      </div>
+      <nav class="campus-four campus-hero-actions" aria-label="常用入口">
+        <a href="/scores/events/">演出日历</a>
+        <a href="/scores/repertoire-index/">各校演出曲目</a>
+        <a href="/scores/community/">乐团讨论区</a>
+        <a href="/scores/review/">音乐会审片室</a>
+      </nav>
+    </div>
+    <section class="shell front-programme" aria-labelledby="next-shows">
+      <div class="front-heading"><h2 id="next-shows">近期演出</h2>
+        <nav><a href="/scores/campus-events/">校园演出</a><a href="/scores/events/">全部演出 <span aria-hidden="true">→</span></a></nav>
+      </div>
+      <div data-front-schedule><p class="meta"><a href="/scores/events/">按城市、日期和曲目查找近期演出</a></p></div>
+    </section>
+    <div id="listen"><noscript><section class="shell still-listen">
+      <h2>弦上春山</h2><p>网站配乐，由 Sound 生成。与各乐团的演出无关。</p>
+      <audio controls preload="none" src="/scores/sound/spring.mp3"></audio>
+    </section></noscript></div>'''
     tiles = []
     for slug, profile in profiles:
         route = '/scores/orchestras/' + slug + '/'
-        image = photo_by_slug.get(slug)
-        photo_link = ''
-        if image:
-            photo_link = (f'<a class="campus-orchestra-photo" href="{route}">'
-                          f'{orchestra_showcase.photo_html(image)}</a>')
+        image = photos.get(slug)
+        photo_link = (f'<a class="campus-orchestra-photo" href="{route}" tabindex="-1" aria-hidden="true">'
+                      f'{orchestra_showcase.photo_html(image)}</a>') if image else ''
+        university = profile['university']
+        name = profile['name']
+        display = e(name)
+        if name.startswith(university) and len(name)>len(university):
+            display = e(university)+'<wbr>'+e(name[len(university):])
         tiles.append(f'<article class="campus-orchestra-card">{photo_link}<div>'
-                     f'<h3>{a(route, profile["name"])}</h3><p>{e(profile["summary"])}</p></div></article>')
-    directory = a('/scores/orchestras/', '查看乐团目录', 'text-link')
-    body += ('<section class="campus-tinted"><div class="shell">'+heading('', '认识校园里的乐团', directory)
-             +'<div class="campus-orchestra-grid">'+''.join(tiles)+'</div></div></section>')
-    body += ('<section class="shell"><div class="campus-callout"><div><h2>分享你们的乐团</h2>'
-             '<p>发来一段乐团介绍，或分享一场演出的照片和节目单。写清照片拍的是哪场活动，并附上你希望刊出的署名。</p>'
-             '</div><div class="actions">'+a('/scores/orchestras/submit/', invitation, 'button primary')
-             +a('/scores/orchestras/contribution-guide.md', '看投稿需要哪些资料', 'button')+'</div></div></section></div>')
+                     f'<p>{e(profile["city"])}</p><h3><a href="{route}">{display}</a></h3></div></article>')
+    body += ('<section class="front-ensembles"><div class="shell"><div class="front-heading">'
+             '<h2>高校乐团</h2><a href="/scores/orchestras/">乐团目录 <span aria-hidden="true">→</span></a></div>'
+             '<div class="campus-orchestra-grid">'+''.join(tiles)+'</div></div></section>')
+    catalogue = json.loads((api.SCORES/'collection-index.json').read_text(encoding='utf-8'))['records']
+    versions = sum(x['kind']=='已发布简谱' for x in catalogue)
+    opened = sum(x['kind']=='原站开放谱本' for x in catalogue)
+    works = {w['slug']:w for w in json.loads((api.SCORES/'data/works.json').read_text(encoding='utf-8'))}
+    body += f'''<section class="shell front-library">
+        <div class="front-heading"><h2>国乐谱汇</h2><a href="/scores/library/">浏览谱库 <span aria-hidden="true">→</span></a></div>
+        <div class="library-columns"><div>
+        <p class="front-stat">{versions} 个简谱版本　·　{opened} 份开放谱本</p>
+        <div class="campus-editions">'''
+    for slug in ('taiyang-song','qin-bingmayong','qicai-zhihe'):
+        if slug not in works:
+            continue
+        work = works[slug]
+        body += (f'<article class="card"><h3><a href="/scores/work/{slug}/">{e(work["title"])}</a></h3>'
+                 f'<p>{e(work["composer"])} <span>{work["partCount"]:,} 份分谱</span></p></article>')
+    body += '</div></div><div class="library-index">'
+    for url,title in [('library/','专业谱库'),('open/','免费谱库'),('sources/','官方总谱来源'),
+                      ('library/jiumeng/','久梦总谱'),('instruments/','乐器与分谱'),('arrangements/','编配案例'),
+                      ('guides/study/','配器与制谱资料'),('guides/','排练指南'),('tools/','排练工具'),
+                      ('planner/','我的选曲单')]:
+        body += a('/scores/'+url,title)
+    body += f'''</div></div></section>
+        <section class="front-end"><div class="shell">
+          <div><h2>分享你们的乐团</h2><p>寄来一张舞台照、一份节目单，或一段乐团的故事。请附上照片的场次和署名。</p></div>
+          <div class="actions">{a('/scores/orchestras/submit/',invitation,'button primary')}
+          {a('/scores/orchestras/contribution-guide.md','投稿指南','text-link')}</div>
+        </div></section></div>'''
     return body
+
 
 def english_ensemble_links(api, contributions):
     """Use the same published profiles as the Chinese directory, without a second roster."""
@@ -178,7 +215,8 @@ def build(api, contributions):
     showcase = ROOT / 'scores/orchestras'
     photo_script = '/scores/orchestras/showcase.js?v=' + sha256((showcase / 'showcase.js').read_bytes()).hexdigest()[:12]
     photo_css = '/scores/orchestras/showcase.css?v=' + sha256((showcase / 'showcase.css').read_bytes()).hexdigest()[:12]
-    api.output('/scores/','高校民族乐团社区 · 民乐总谱与简谱','国乐同台面向高校民族乐团、民乐重奏团和混编乐团。查找民族管弦乐总谱、简谱分谱、全国民乐演出和历年节目单，浏览各校乐团档案，交流选曲与排练经验。',home(api, contributions),script='/scores/legacy-links.js',extra_script=photo_script,styles=(photo_css,),schema={'@context':'https://schema.org','@type':'WebSite','name':BRAND,'alternateName':ENGLISH_BRAND,'url':api.BASE+'/scores/','inLanguage':['zh-CN','en']},
-               social_image=('/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp', '中国科学技术大学学生民族乐团在合肥大剧院演出', 1800, 1201))
+    lead = json.loads((showcase/'data.json').read_text(encoding='utf-8'))['orchestras'][0]['hero']
+    api.output('/scores/','高校民族乐团社区 · 民乐总谱与简谱','国乐同台面向高校民族乐团、民乐重奏团和混编乐团。查找民族管弦乐总谱、简谱分谱、全国民乐演出和历年节目单，浏览各校乐团档案，交流选曲与排练经验。',home(api, contributions),script='/scores/legacy-links.js',extra_script=photo_script,styles=(photo_css,asset_url('cover.css')),schema={'@context':'https://schema.org','@type':'WebSite','name':BRAND,'alternateName':ENGLISH_BRAND,'url':api.BASE+'/scores/','inLanguage':['zh-CN','en']},
+               social_image=(lead['src'], lead['alt'], lead['width'], lead['height']))
     api.output('/scores/en/','Chinese orchestral scores and university ensembles','Find Chinese orchestra scores, numbered-notation parts, concert listings and university ensemble profiles. A community for Chinese orchestras, chamber groups and mixed ensembles worldwide.',english_home(api,contributions),lang='en',schema={'@context':'https://schema.org','@type':'WebPage','name':ENGLISH_BRAND,'url':api.BASE+'/scores/en/','inLanguage':'en'},
                social_image=('/assets/images/music/nmou-archive-p-ustc-2023-heyinian-01.webp', 'University of Science and Technology of China student orchestra performing at Hefei Grand Theatre', 1800, 1201))

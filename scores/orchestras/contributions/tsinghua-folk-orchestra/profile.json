@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "tsinghua-folk-orchestra",
+  "state": "ready",
+  "publicationBasis": "public-source",
+  "name": "清华大学学生艺术团民乐队",
+  "university": "清华大学",
+  "aliases": [
+    "清华民乐队",
+    "清华大学民乐队",
+    "清华大学",
+    "清华",
+    "THU",
+    "Tsinghua",
+    "Tsinghua University"
+  ],
+  "country": "中国",
+  "city": "北京",
+  "founded": "1924",
+  "summary": "乐队的前身是中乐部。2024 年，队员们在新清华学堂以一场“荷塘乐梦·百年弦歌”专场音乐会，纪念建队一百周年。",
+  "intro": [
+    "清华大学学生艺术团民乐队始建于 1924 年，是中国高校历史最悠久的民族音乐团体之一。乐队设一队和学员队，秉承“以乐育人”的传统。学生在这里学习乐器、参加合奏，也为自己的乐队编曲和创作。",
+    "2024 年初，清华学子在香港中文大学演奏《山语·幻》《敦煌》，也带去队员改编的《一生所爱》。同年 12 月，乐队登上纽约卡内基音乐厅的舞台，在第 79 届联合国大会年度晚会（UN GALA）上演奏《花好月圆》和《敦煌》。",
+    "乐队曾赴美国、日本、爱尔兰、马来西亚和澳大利亚等国交流。2025 年 7 月，清华民乐队在北京主办中外青年国乐交流营。来自北京、澳门、新加坡和马来西亚八所高校的八十多位乐手在新清华学堂同台。音乐会名为《天涯共此时》，在指挥刘炬的带领下，大家用一曲《花好月圆》作结。",
+    "据乐队简介，2013 年，教育部授予乐队“北京市大学生艺术团民族管弦乐团”称号。自 2010 年起，乐队连续九届获得北京市大学生艺术展演一等奖。"
+  ],
+  "sections": [
+    "吹管",
+    "弹拨",
+    "拉弦",
+    "打击"
+  ],
+  "sourceLinks": [
+    {
+      "label": "清华大学艺术教育中心｜学生艺术团民乐队",
+      "url": "https://www.arts.tsinghua.edu.cn/info/1084/1494.htm",
+      "publishedOn": "2010-12-20"
+    },
+    {
+      "label": "清华新闻网｜赴香港中文大学交流演出",
+      "url": "https://www.tsinghua.edu.cn/info/1180/109452.htm",
+      "publishedOn": "2024-01-23"
+    },
+    {
+      "label": "四校联合音乐会预告与曲目介绍",
+      "url": "https://www.sohu.com/a/759992518_121124008"
+    },
+    {
+      "label": "清华新闻网｜《花好月圆》和《敦煌》在卡内基音乐厅上演",
+      "url": "https://www.tsinghua.edu.cn/info/1660/116297.htm",
+      "publishedOn": "2024-12-30"
+    },
+    {
+      "label": "清华新闻网｜中外青年国乐交流营",
+      "url": "https://www.tsinghua.edu.cn/info/1660/120519.htm",
+      "publishedOn": "2025-08-14"
+    },
+    {
+      "label": "清华新闻网｜2026 马来西亚中国青年文化艺术节",
+      "url": "https://www.tsinghua.edu.cn/info/1660/127897.htm",
+      "publishedOn": "2026-08-27"
+    }
+  ],
+  "officialLinks": [
+    {
+      "label": "清华大学艺术教育中心",
+      "url": "https://www.arts.tsinghua.edu.cn/"
+    },
+    {
+      "label": "清华大学学生艺术团",
+      "url": "https://www.tsinghua.edu.cn/xtw/sdfg/xsystwe.htm"
+    }
+  ],
+  "credit": "据来稿中的乐队简介、清华大学艺术教育中心资料及清华新闻网报道整理。2013 年称号及连续九届获奖记录据来稿。",
+  "updatedOn": "2026-12-23",
+  "coverMediaId": "tsinghua-folk-orchestra-ensemble",
+  "honors": [
+    {
+      "dateLabel": "2024 年",
+      "title": "北京市大学生音乐节器乐类金奖",
+      "description": "民乐队参加音乐节市级器乐类赛事。清华大学在本届音乐节报送的作品均获金奖。",
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜2024 年北京市大学生音乐节获奖情况",
+          "url": "https://www.tsinghua.edu.cn/info/1660/116815.htm",
+          "publishedOn": "2025-01-24"
+        }
+      ]
+    }
+  ]
+}

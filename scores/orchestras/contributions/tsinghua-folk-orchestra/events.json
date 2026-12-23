@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "tsinghua-folk-orchestra",
+  "events": [
+    {
+      "id": "tsinghua-folk-orchestra-2026-malaysia",
+      "title": "马来西亚中国青年文化艺术节收官音乐会",
+      "date": "2026-08-22",
+      "dateLabel": "2026-08-22",
+      "time": null,
+      "city": "马来西亚",
+      "venue": "马来西亚中国青年文化艺术节",
+      "status": "completed",
+      "description": "清华民乐队部分队员与马来西亚国油科技大学等高校的青年乐手联合排练，参加了 8 月 22 日的收官演出。以下为中马学生同场演出的选曲。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "童年的回忆"
+        },
+        {
+          "title": "无畏"
+        },
+        {
+          "title": "婆罗洲民族素描"
+        },
+        {
+          "title": "写意山水"
+        },
+        {
+          "title": "神游浯洲醉金城"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜2026 马来西亚中国青年文化艺术节",
+          "url": "https://www.tsinghua.edu.cn/info/1660/127897.htm",
+          "publishedOn": "2026-08-27"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2025-new-year",
+      "title": "清华大学新年联欢晚会《风起·江南》",
+      "date": "2025-12-31",
+      "dateLabel": "2025-12-31",
+      "time": null,
+      "city": "北京",
+      "venue": "清华大学综合体育馆",
+      "status": "completed",
+      "description": "在迎接 2026 年的跨年晚会上，民乐队与非我日乐队把《江风》和原创曲《水乡回音》编在一起，用民乐与电声乐器写江南水乡。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "江风"
+        },
+        {
+          "title": "水乡回音"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜2026 年清华大学新年联欢晚会",
+          "url": "https://www.tsinghua.edu.cn/info/1660/123684.htm",
+          "publishedOn": "2026-01-02"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2025-youth-camp",
+      "title": "《天涯共此时》中外青年国乐音乐会",
+      "date": null,
+      "dateLabel": "2025年7月",
+      "time": null,
+      "city": "北京",
+      "venue": "新清华学堂",
+      "status": "completed",
+      "description": "八所高校的青年演奏者在刘炬指挥下同台。《花好月圆》是当晚的最后一曲。交流营还开设了唢呐大师班和民乐沙龙。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "花好月圆"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜中外青年国乐交流营",
+          "url": "https://www.tsinghua.edu.cn/info/1660/120519.htm",
+          "publishedOn": "2025-08-14"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2025-malaysia",
+      "title": "“华夏炫音·南洋续情”闭幕音乐会",
+      "date": "2025-02-15",
+      "dateLabel": "2025-02-15",
+      "time": null,
+      "city": "马来西亚",
+      "venue": "首届马中青年华乐交流营",
+      "status": "completed",
+      "description": "中马四校青年乐手合演。清华民乐队队员杜弘毅演奏唢呐协奏曲《百鸟朝凤》，全体演奏者最后合奏《花好月圆》。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "丝绸之路"
+        },
+        {
+          "title": "春华秋实"
+        },
+        {
+          "title": "印象国乐·大曲"
+        },
+        {
+          "title": "瑶族舞曲"
+        },
+        {
+          "title": "百鸟朝凤"
+        },
+        {
+          "title": "太阳颂"
+        },
+        {
+          "title": "花好月圆"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜首届马中青年华乐交流营",
+          "url": "https://www.tsinghua.edu.cn/info/1178/117013.htm",
+          "publishedOn": "2025-02-19"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2024-un-gala",
+      "title": "联合国大会年度晚会（UN GALA）",
+      "date": "2024-12-17",
+      "dateLabel": "2024-12-17",
+      "time": null,
+      "city": "纽约",
+      "venue": "卡内基音乐厅",
+      "status": "completed",
+      "description": "清华民乐队应邀参加第 79 届联合国大会年度晚会。身着红黑队服的队员们为现场约 2,800 名观众演奏了两首作品。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "花好月圆"
+        },
+        {
+          "title": "敦煌"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜《花好月圆》和《敦煌》在卡内基音乐厅上演",
+          "url": "https://www.tsinghua.edu.cn/info/1660/116297.htm",
+          "publishedOn": "2024-12-30"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2024-centenary",
+      "title": "“荷塘乐梦·百年弦歌”建队百年专场音乐会",
+      "date": null,
+      "dateLabel": "2024年",
+      "time": null,
+      "city": "北京",
+      "venue": "新清华学堂",
+      "status": "completed",
+      "description": "从 1924 年到 2024 年，乐队以一场专场音乐会纪念建队一百周年。",
+      "programmeStatus": "not-announced",
+      "programme": [],
+      "sourceLinks": [],
+      "mediaIds": [],
+      "sourceNote": "音乐会名称、年份与场地据本次来稿中的乐队简介。"
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2024-four-universities",
+      "title": "“大学之声·民族之夜”四校联合音乐会",
+      "date": "2024-03-06",
+      "dateLabel": "2024-03-06",
+      "time": null,
+      "city": "北京",
+      "venue": "北京音乐厅",
+      "status": "completed",
+      "description": "清华大学、浙江大学、北京大学和澳门大学的 180 余位师生共同演出。全场共八首，以下摘录校方演后报道点名的五首。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "国风",
+          "composer": "赵季平"
+        },
+        {
+          "title": "良宵",
+          "composer": "刘天华",
+          "note": "阎惠昌编曲"
+        },
+        {
+          "title": "澳门印象",
+          "composer": "赵季平"
+        },
+        {
+          "title": "水乡船歌",
+          "composer": "蒋国基"
+        },
+        {
+          "title": "太阳颂",
+          "composer": "王丹红"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜四校在北京音乐厅同台",
+          "url": "https://www.tsinghua.edu.cn/info/1180/110117.htm",
+          "publishedOn": "2024-03-14"
+        },
+        {
+          "label": "四校联合音乐会预告与曲目介绍",
+          "url": "https://www.sohu.com/a/759992518_121124008"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2024-cuhk",
+      "title": "“国际妙韵贺中大”环球学生音乐会",
+      "date": "2024-01-12",
+      "dateLabel": "2024-01-12",
+      "time": null,
+      "city": "香港",
+      "venue": "香港中文大学利希慎音乐厅",
+      "status": "completed",
+      "description": "清华民乐队以三首室内乐参加香港中文大学六十周年校庆音乐会，并和其他学校的乐手一起演绎《茉莉花》。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "山语·幻"
+        },
+        {
+          "title": "敦煌"
+        },
+        {
+          "title": "一生所爱",
+          "composer": "",
+          "note": "队员创作改编"
+        },
+        {
+          "title": "茉莉花",
+          "composer": "",
+          "note": "多校合作"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜赴香港中文大学交流演出",
+          "url": "https://www.tsinghua.edu.cn/info/1180/109452.htm",
+          "publishedOn": "2024-01-23"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2024-melodies",
+      "title": "Melodies in the Air 校园路演",
+      "date": "2024-01-11",
+      "dateLabel": "2024-01-11",
+      "time": null,
+      "city": "香港",
+      "venue": "香港中文大学",
+      "status": "completed",
+      "description": "二胡四重奏与唢呐独奏在同一场校园路演中亮相。演出期间，清华与曼彻斯特大学的同学还交流了民族乐器的演奏方法。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "战马奔腾",
+          "composer": "",
+          "note": "二胡四重奏"
+        },
+        {
+          "title": "百鸟朝凤",
+          "composer": "",
+          "note": "唢呐独奏"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜赴香港中文大学交流演出",
+          "url": "https://www.tsinghua.edu.cn/info/1180/109452.htm",
+          "publishedOn": "2024-01-23"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2022-anniversary",
+      "title": "“校庆遇见民乐”露天音乐会",
+      "date": "2022-04-24",
+      "dateLabel": "2022-04-24",
+      "time": null,
+      "city": "北京",
+      "venue": "清华大学艺术博物馆前",
+      "status": "completed",
+      "description": "“知音雅集”清华校友民乐团第六次与学生艺术团民乐队在校庆日同台。这里收录的是两团一起演奏的曲目。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "金蛇狂舞"
+        },
+        {
+          "title": "花好月圆"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华校友总会｜校庆遇见民乐",
+          "url": "https://www.tsinghua.org.cn/info/1016/37029.htm",
+          "publishedOn": "2022-04-24"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2017-anniversary",
+      "title": "清华大学建校 106 周年校友招待音乐会",
+      "date": "2017-04-29",
+      "dateLabel": "2017-04-29",
+      "time": null,
+      "city": "北京",
+      "venue": "新清华学堂",
+      "status": "completed",
+      "description": "陈克指挥民乐队演奏上半场，以姜莹的《丝绸之路》开场。下半场由交响乐队演出。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "丝绸之路",
+          "composer": "姜莹"
+        },
+        {
+          "title": "瑶族舞曲"
+        },
+        {
+          "title": "弦上秧歌"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华新闻网｜建校 106 周年校友招待演出",
+          "url": "https://www.tsinghua.edu.cn/info/1750/71503.htm",
+          "publishedOn": "2017-04-30"
+        }
+      ],
+      "mediaIds": []
+    },
+    {
+      "id": "tsinghua-folk-orchestra-2013-three-schools",
+      "title": "“三声缘”三校联合专场民族音乐会",
+      "date": "2013-12-22",
+      "dateLabel": "2013-12-22",
+      "time": null,
+      "city": "北京",
+      "venue": "新清华学堂音乐大厅",
+      "status": "completed",
+      "description": "清华大学与附中、附小的乐手同台。下半场，大学民乐队在张大森指挥下演奏两首民族管弦乐，最后与附中同学合奏《赛马》。",
+      "programmeStatus": "selection",
+      "programme": [
+        {
+          "title": "踏歌"
+        },
+        {
+          "title": "古槐寻根",
+          "composer": "赵季平",
+          "note": "《华夏之根》第六乐章"
+        },
+        {
+          "title": "赛马",
+          "composer": "",
+          "note": "与清华附中学生合奏"
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "清华附中｜三校民族乐团联合专场",
+          "url": "https://qhfz.edu.cn/info/1071/8168.htm"
+        }
+      ],
+      "mediaIds": []
+    }
+  ]
+}

@@ -7,14 +7,17 @@ X-WR-CALNAME:国乐演出日历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:event-83b9a07dd73f9f-202612271930@taitai2025.github.io
-DTSTAMP:20261130T163643Z
+DTSTAMP:20261223T073920Z
 DTSTART:20261227T113000Z
 SUMMARY:“阖家欢乐”系列上海民族乐团2027新年音乐会
 LOCATION:上海 · 凯迪拉克·上海音乐厅大厅
-DESCRIPTION:售票方公告最后核验：2026-12-01。仅记录开场时
- 间，结束时间未填。以主办方最新通知为准。\n购票通 ·
-  上海音乐厅场次：https://www.goupiaotong.com.cn/mobile/Product/708
- 92.shtml\n节目选摘：春节序曲、江南、梁祝、蜂飞
+DESCRIPTION:排期交叉核对：2026-12-23。仅记录开场时间，结
+ 束时间未填。以主办方最新通知为准。\n购票通 · 上海
+ 音乐厅场次：https://www.goupiaotong.com.cn/mobile/Product/70892.shtm
+ l\\n上海黄浦 · 音乐厅排期：https://finance.sina.com.cn/jjxw/202
+ 6-12-21/doc-inkewzhs2984379.shtml\n节目选摘：春节序曲、江南、
+ 梁祝、蜂飞、大宅门写意—卢沟晓月、飞歌、丝绸之路
+ 、凤舞、龙腾虎跃
 URL:https://www.goupiaotong.com.cn/mobile/Product/70892.shtml
 END:VEVENT
 END:VCALENDAR
