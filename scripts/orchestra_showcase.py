@@ -26,7 +26,7 @@ INTAKE_WECHAT = CONTACT_DETAILS['wechat']
 INTAKE_QQ = CONTACT_DETAILS['qq']
 INTAKE_MAILTO = 'mailto:' + INTAKE_EMAIL + '?subject=' + quote('【国乐谱汇·高校乐团投稿】学校与乐团名称')
 
-INTAKE_TEMPLATE = f'''高校乐团风采 · 收录资料草稿
+INTAKE_TEMPLATE = f'''高校乐团 · 收录资料草稿
 
 此文件是资料准备模板；下载或填写不会自动提交。
 请核对后，将资料与照片作为附件发至 {INTAKE_EMAIL}。
@@ -205,14 +205,29 @@ def photo_story_html(selections, *, identifier, label, extra_class=''):
     Each selection retains the original caption/date/source. Further photos are
     already available in each orchestra's ordinary gallery without JavaScript.
     """
+    if len(selections) == 1 and extra_class == 'orchestra-hero-photo':
+        item, photo = selections[0]
+        credit = link(photo['sourceUrl'], '照片出处')
+        date = f' · {e(photo["dateLabel"])}' if photo['dateLabel'] else ''
+        return (f'<div class="orchestra-photo-story orchestra-hero-photo" id="photographs"><figure class="folio-print">'
+                f'<a href="{e(photo["src"])}" aria-label="查看原图，{e(photo["caption"])}">{photo_html(photo, eager=True)}</a>'
+                f'<figcaption><span>{e(photo["caption"])}{date}</span><span>{credit}'
+                f'<a href="{e(photo["src"])}" target="_blank" rel="noopener noreferrer">原图 ↗</a></span>'
+                '</figcaption></figure></div>')
     frames = []
     count = len(selections)
     for index, (item, photo) in enumerate(selections):
         route = DIRECTORY + item['slug'] + '/'
         source = route + '#sources' if photo['sourceUrl'] == '#sources' else photo['sourceUrl']
         hidden = '' if index == 0 else ' hidden aria-hidden="true" inert'
-        frames.append(f'''<figure class="orchestra-feature-frame{' is-current' if index == 0 else ''}" data-photo-frame role="group" aria-roledescription="幻灯片" aria-label="第 {index + 1} 张，共 {count} 张"{hidden}>
-        {photo_html(photo, eager=index == 0, deferred=index > 0)}<figcaption><div><span class="orchestra-feature-owner">{link(route, item['shortName'])}</span><span class="orchestra-feature-caption" data-photo-caption>{e(photo['caption'])}</span><span class="orchestra-feature-date">{e(photo['dateLabel'])}</span></div>{link(source, photo.get('sourceLabel', '图像出处'), 'orchestra-feature-source')}</figcaption></figure>''')
+        cover = identifier == 'campus-home-photos'
+        caption = ('<span class="orchestra-feature-caption" data-photo-caption>'
+                   + e(photo['caption']) + '</span>')
+        if cover:
+            caption = caption.replace('orchestra-feature-caption', 'orchestra-feature-caption sr-only')
+        credit = '照片出处' if cover else photo.get('sourceLabel', '图像出处')
+        frames.append(f'''<figure data-ensemble="{e(item['slug'])}" class="orchestra-feature-frame{' is-current' if index == 0 else ''}" data-photo-frame role="group" aria-roledescription="幻灯片" aria-label="第 {index + 1} 张，共 {count} 张"{hidden}>
+        {photo_html(photo, eager=index == 0, deferred=index > 0)}<figcaption><div><span class="orchestra-feature-owner">{link(route, item['shortName'])}</span>{caption}<span class="orchestra-feature-date">{e(photo['dateLabel'])}</span></div>{link(source, credit, 'orchestra-feature-source')}</figcaption></figure>''')
     return f'''<div class="orchestra-photo-story {e(extra_class)}" data-photo-story data-photo-interval="10000" role="region" aria-roledescription="图片轮播" aria-label="{e(label)}">
     <p class="sr-only" id="{identifier}-help">照片缓慢淡入切换。可暂停或手动选择；键盘聚焦图片区域后可按左右方向键、Home、End。键盘操作后自动切换暂停；减少动态效果时仅手动切换。</p>
     <div class="orchestra-photo-stack" id="{identifier}" data-photo-stack tabindex="0" aria-describedby="{identifier}-help">{''.join(frames)}</div>
@@ -257,7 +272,10 @@ def emit(api, route, title, description, body, schema, photo):
             if file.exists():
                 version = sha256(file.read_bytes()).hexdigest()[:12]
                 head += f'<link rel="stylesheet" href="{asset}?v={version}">' if filename.endswith('.css') else f'<script src="{asset}?v={version}" defer></script>'
-    html = path.read_text(encoding='utf-8').replace('</head>', head + '</head>', 1)
+    folio = '/scores/orchestras/folio.css'
+    version = sha256((ROOT / folio.lstrip('/')).read_bytes()).hexdigest()[:12]
+    head += f'<link rel="stylesheet" href="{folio}?v={version}">'
+    html = path.read_text(encoding='utf-8').replace(api.shared_styles(), head + api.shared_styles(), 1)
     path.write_text(html, encoding='utf-8',newline='\n')
 
 
@@ -266,9 +284,9 @@ def contribution_panel(*, compact=False):
     title='补充本团资料' if pilot else '分享你们的乐团'
     intro='已收录乐团的成员可补充本团介绍、演出和节目资料，由维护者核对后更新。' if pilot else '欢迎世界各地的高校民族乐团分享自己的故事，提交的资料经核对后收录。'
     requirements = '' if compact else '''<ol class="orchestra-intake-list">
-    <li><span>01</span><div><h3>一份有出处的介绍</h3><p>正式名称、所属高校、城市、成立时间与日常活动；易变化的数据请注明统计时点。</p></div></li>
-    <li><span>02</span><div><h3>几张真实的乐团照片</h3><p>演出、排练或校园生活均可。说明图注、时间、出处及可公开展示的范围。</p></div></li>
-    <li><span>03</span><div><h3>可以继续了解的入口</h3><p>乐团官方页面与音乐会视频，帮助读者找到后续活动与公开联系渠道。</p></div></li>
+    <li><span>01</span><div><h3>乐团简介和出处</h3><p>请注明正式名称、所属高校、所在城市、成立时间及日常活动。</p></div></li>
+    <li><span>02</span><div><h3>演出与排练照片</h3><p>演出、排练或校园生活均可。说明图注、时间、出处及可公开展示的范围。</p></div></li>
+    <li><span>03</span><div><h3>乐团主页与录像</h3><p>乐团官方页面与音乐会视频，帮助读者找到后续活动与公开联系渠道。</p></div></li>
     </ol>'''
     return f'''<section class="orchestra-contribute" id="contribute" aria-labelledby="contribute-title"><div class="shell">
     <div class="orchestra-section-heading"><div><h2 id="contribute-title">{title}</h2></div><p>{intro}</p></div>{requirements}
@@ -311,6 +329,11 @@ def ensemble_photographs(entries, additions, photo_key):
     return selections
 
 
+def image_link_name(name, short_name):
+    # Name the pictured ensemble and include the visible abbreviated label.
+    return e('走进' + name if short_name in name else f'{short_name}，走进{name}')
+
+
 def contribution_card(slug, record, country_codes, number):
     profile = record['profile']
     route = DIRECTORY + slug + '/'
@@ -325,20 +348,21 @@ def contribution_card(slug, record, country_codes, number):
         dimensions = ''
         if all(type(cover.get(key)) is int and 0<cover[key]<=10000 for key in ('width','height')):
             dimensions = f' width="{cover["width"]}" height="{cover["height"]}"'
-        image = f'<a href="{route}" class="orchestra-card-image" aria-label="走进{e(profile["name"])}"><img src="{e(src)}" alt="{e(cover["caption"])}"{dimensions} loading="lazy" decoding="async"><span class="orchestra-image-label">{e(short_name)} <span aria-hidden="true">↗</span></span></a>'
+        image = f'<a href="{route}" class="orchestra-card-image" aria-label="{image_link_name(profile["name"], short_name)}"><img src="{e(src)}" alt="{e(cover["caption"])}"{dimensions} loading="lazy" decoding="async"><span class="orchestra-image-label">{e(short_name)} <span aria-hidden="true">↗</span></span></a>'
         credit = f'<p class="orchestra-card-fact">照片 {link(cover["sourceUrl"],cover["credit"])}</p>'
         variant = ''
+    founded = f'<p class="orchestra-founded">始于 {e(profile["founded"])} 年</p>' if profile.get('founded') else ''
     names = name_search_values([profile['name'], profile['university'], *profile.get('aliases', [])])
     return f'''<article class="orchestra-directory-card{variant}" data-showcase-entry data-search="{e(search)}" data-exact-names="{names}" data-country="{e(country)}">
         {image}<div class="orchestra-card-copy">{card_top(number, profile['country'], profile['city'])}
-        <h3>{link(route,profile['name'])}</h3><p>{e(profile['university'])}</p><p>{e(profile['summary'])}</p>{credit}
+        <h3>{link(route,profile['name'])}</h3>{founded}<p>{e(profile['summary'])}</p>{credit}
         <a href="{route}" class="orchestra-story-link">走进 {e(short_name)}<span aria-hidden="true">→</span></a></div></article>'''
 
 
 def directory_body(brand, entries, additions=None, *, pilot=False):
     additions = additions or {}
     total = len(entries) + len(additions)
-    enrollment=f'试运行 · 当前收录 {total} 支乐团' if pilot else f'面向全球高校持续征集 · 当前收录 {total} 支乐团'
+    enrollment = f'当前收录 {total} 支乐团'
     empty_hint='试试学校简称、城市或英文缩写。' if pilot else '试试学校简称、城市或英文缩写，也欢迎补充尚未收录的高校乐团。'
     country_codes = {item['country']: item['countryCode'] for item in entries}
     for record in additions.values():
@@ -355,18 +379,20 @@ def directory_body(brand, entries, additions=None, *, pilot=False):
         group_type = e(item.get('groupType', '高校学生民族乐团'))
         names = name_search_values([item['name'], item['university'], item['shortName'], item.get('nickname'), item.get('englishName'), *item.get('aliases', [])])
         cards.append(f'''<article class="orchestra-directory-card" data-showcase-entry data-search="{e(search)}" data-exact-names="{names}" data-country="{e(item['countryCode'])}">
-        <a href="{route}" class="orchestra-card-image" aria-label="走进{e(item['name'])}">{photo_html(item['hero'])}<span class="orchestra-image-label">{e(item['shortName'])} <span aria-hidden="true">↗</span></span></a>
+        <a href="{route}" class="orchestra-card-image" aria-label="{image_link_name(item['name'], item['shortName'])}">{photo_html(item['hero'])}<span class="orchestra-image-label">{e(item['shortName'])} <span aria-hidden="true">↗</span></span></a>
         <div class="orchestra-card-copy">{card_top(n, item['country'], item['city'])}<h3>{link(route, item['name'])}</h3>{english}<p>{e(item['summary'])}</p><p class="orchestra-card-fact">{founding}{group_type}</p><a href="{route}" class="orchestra-story-link">走进 {e(item['shortName'])}<span aria-hidden="true">→</span></a></div></article>''')
     cards.extend(contribution_card(slug, record, country_codes, number)
                  for number, (slug, record) in enumerate(additions.items(), len(cards)+1))
     photo_selections = ensemble_photographs(entries, additions, 'cover')
     return f'''<div class="orchestra-showcase">
     <section class="orchestra-directory-hero"><div class="shell orchestra-directory-intro"><div>
-    {breadcrumbs(brand, [('高校乐团风采', '')])}<p class="eyebrow">UNIVERSITY CHINESE ORCHESTRAS</p><h1>高校乐团风采</h1><p class="orchestra-hero-line">在世界的校园里，<br>听见中国乐器。</p><p class="orchestra-lede">走进一支乐团，听它的舞台，也看它的日常。这里收集高校民族乐团的故事、实景照片与音乐会回看，让校园里的热爱彼此相见。</p>
-    <div class="actions"><a href="#orchestra-list" class="button primary">浏览乐团档案 <span aria-hidden="true">↓</span></a><a href="#contribute" class="orchestra-inline-link">参与本团共建</a></div><p class="orchestra-collection-note">{enrollment}</p></div>
+    {breadcrumbs(brand, [('高校乐团', '')])}<h1>高校乐团</h1>
+    <p class="orchestra-collection-note">{enrollment}</p>
+    <p class="orchestra-lede">每所学校都有自己的曲目和排练传统。在这里读乐团的故事，翻看演出照片和历年节目单。</p>
+    <div class="actions"><a href="#orchestra-list" class="orchestra-inline-link">查找乐团 ↓</a><a href="/scores/campus-events/" class="orchestra-inline-link">校园演出 ↗</a><a href="#contribute" class="orchestra-inline-link">补充资料</a></div></div>
     {photo_story_html(photo_selections, identifier='directory-photographs', label='高校乐团舞台精选', extra_class='orchestra-directory-photo')}</div></section>
     <section class="shell orchestra-section" id="orchestra-list" aria-labelledby="orchestra-list-title" data-showcase-filter data-query-key="q" data-facet-key="country" data-unit="支乐团">
-    <div class="orchestra-section-heading"><div><p class="eyebrow">从真实的校园故事开始</p><h2 id="orchestra-list-title">遇见一支乐团</h2></div><p>每一份介绍都有可追溯的出处。<br>从一座校园走向另一座校园，留下各自的声音。</p></div>
+    <h2 id="orchestra-list-title">乐团名录</h2>
     <form class="orchestra-filter" hidden data-showcase-form role="search" aria-label="筛选高校乐团"><label class="orchestra-search">搜索乐团或学校<input type="search" maxlength="180" name="q" data-showcase-search placeholder="乐团、学校、简称或城市"></label><label>国家或地区<select name="country" data-showcase-select><option value="">全部已收录地区</option>{options}</select></label><button type="reset" class="button">清除筛选</button></form>
     <p class="orchestra-filter-status" role="status" aria-live="polite" data-showcase-status>当前收录 {total} 支乐团</p><div class="orchestra-directory-list">{''.join(cards)}</div>
     <div class="orchestra-empty" data-showcase-empty hidden><h3>还没有匹配的乐团</h3><p>{empty_hint}</p><div class="actions"><button type="button" class="button" data-showcase-reset>清除筛选</button></div></div>
@@ -386,7 +412,7 @@ def gallery_html(item):
         <figcaption><div><span class="orchestra-photo-date">{e(photo['dateLabel'])}</span><h3>{e(photo['caption'])}</h3></div><a href="{e(photo['sourceUrl'])}" class="orchestra-photo-source">{e(photo.get('sourceLabel', '图像记录'))} <span aria-hidden="true">↗</span></a></figcaption></figure>''')
         dots.append(f'<button type="button" data-gallery-to="{index}" aria-controls="{track_id}" aria-label="转到第 {number} 张：{e(photo["caption"])}"><span>{number:02d}</span></button>')
     return f'''<section class="orchestra-gallery-section" id="photographs" aria-labelledby="photographs-title"><div class="shell">
-    <div class="orchestra-section-heading"><div><p class="eyebrow">舞台 · 排练 · 校园</p><h2 id="photographs-title">{e(item.get('galleryTitle', '舞台与校园的真实片段'))}</h2></div><p>一场演出之前，是一次次练习与相聚。<br>横向滑动浏览，或点开照片查看原图。</p></div>
+    <div class="orchestra-section-heading"><div><p class="eyebrow">舞台 · 排练 · 校园</p><h2 id="photographs-title">{e(item.get('galleryTitle', '活动相册'))}</h2></div><p>一场演出之前，是一次次练习与相聚。<br>横向滑动浏览，或点开照片查看原图。</p></div>
     <div class="orchestra-gallery" data-orchestra-gallery role="region" aria-roledescription="图片轮播" aria-label="{e(item['shortName'])} 影像记录">
     <p class="sr-only" id="{track_id}-help">焦点落在相册时，可以用左右方向键翻看照片。Home 回到第一张，End 跳到最后一张。</p>
     <div class="orchestra-gallery-track" id="{track_id}" tabindex="0" aria-label="乐团照片列表" aria-describedby="{track_id}-help" data-gallery-track>{''.join(slides)}</div>
@@ -471,7 +497,7 @@ def source_section_html(item):
     details_html = ''.join(f'<dt>{e(label)}</dt><dd>{value}</dd>' for label, value in details)
     references = ''.join(f'<li>{link(reference["url"], reference["label"], external=True)}<span>{e(reference.get("publicationDate") or "发布日期未确认")}</span></li>' for reference in sources.get('references', []))
     references_html = f'<div class="orchestra-public-sources"><h3>学校报道与公开资料</h3><ul>{references}</ul></div>' if references else ''
-    return f'''<section class="orchestra-source-section" id="sources" aria-labelledby="sources-title"><div class="shell orchestra-source-grid"><div><p class="eyebrow">把热爱继续下去</p><h2 id="sources-title">{e(sources.get('headline', '传承经典，创新未来。'))}</h2><p>{e(sources['outlook'])}</p><div class="actions">{actions}</div>{references_html}</div><aside class="orchestra-source-note"><h3>关于这份乐团档案</h3><p>{e(sources['note'])}</p><dl>{details_html}</dl><h3>一起补充乐团记录</h3>{orchestra_contributions.contribution_actions(item['slug'])}</aside></div></section>'''
+    return f'''<section class="orchestra-source-section" id="sources" aria-labelledby="sources-title"><div class="shell orchestra-source-grid"><div><h2 id="sources-title">参与与来源</h2><p>{e(sources['outlook'])}</p><div class="actions">{actions}</div>{references_html}</div><aside class="orchestra-source-note"><h3>关于这份乐团档案</h3><p>{e(sources['note'])}</p><dl>{details_html}</dl><h3>一起补充乐团记录</h3>{orchestra_contributions.contribution_actions(item['slug'])}</aside></div></section>'''
 
 
 def detail_body(brand, item):
@@ -504,20 +530,20 @@ def detail_body(brand, item):
     sections = ''.join(f'<li><strong>{e(section["name"])}</strong><span>{e(section["line"])}</span></li>' for section in item['sections'])
     life = ''.join(f'<article><span class="orchestra-life-number">0{index}</span><p class="eyebrow">{e(record["label"])}</p><h3>{e(record["title"])}</h3><p>{e(record["copy"])}</p></article>' for index, record in enumerate(item['life'], 1))
     english = f'<p class="orchestra-detail-english" lang="en">{e(item["englishName"])}</p>' if item.get('englishName') else ''
-    monogram_class = ' orchestra-monogram-long' if len(item['shortName']) > 4 else ''
-    monogram_note = '我们的' + item['nickname'] if item.get('nickname') else item['university']
-    history_title = '几个重要时刻' if archive else item.get('historyTitle') or '历年演出与活动'
+    founding = f' · 始于 {e(item["foundedLabel"])}' if item.get('founded') else ''
+    history_title = '乐团纪事' if archive else item.get('historyTitle') or '历年演出与活动'
     official = source.get('officialBilibili')
     official_button = external_button(official['url'], official['label']) if official else '<a class="button" href="#sources">了解资料出处</a>'
     archive_intro = (orchestra_archive.history_html(archive) + orchestra_archive.activities_html(archive) + orchestra_archive.programmes_html(archive) + '\n    ') if archive else ''
     archive_sources = (orchestra_archive.sources_html(archive) + '\n    ') if archive else ''
     return f'''<div class="orchestra-showcase">
-    <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs(brand, [('高校乐团风采', DIRECTORY), (item['shortName'], '')])}
-    <div class="orchestra-detail-title"><div><p class="eyebrow">{e(item['country'])} · {e(item['province'])} · {e(item['city'])}</p><h1>{display_name}</h1>{english}</div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(item['shortName'])}"><span>{e(item['shortName'])}</span><p>{e(monogram_note)}</p></div></div>
-    <p class="orchestra-detail-lede">{e(item.get('heroLine', '从一次合奏，到一段共同的大学时光。'))}</p><div class="actions"><a class="button orchestra-hero-button" href="#performances">听一场音乐会 <span aria-hidden="true">↓</span></a>{official_button}</div>
+    <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs(brand, [('高校乐团', DIRECTORY), (item['shortName'], '')])}
+    <div class="orchestra-heading-copy"><div class="orchestra-detail-title"><p class="eyebrow">{e(item['country'])} · {e(item['city'])}{founding}</p><h1>{display_name}</h1>{english}</div>
+    <p class="orchestra-detail-lede">{e(item['summary'])}</p>
+    <div class="actions"><a class="button orchestra-hero-button" href="#performances">演出回看 <span aria-hidden="true">↓</span></a>{official_button}</div></div>
     {photo_story_html([(item, photo) for photo in hero_photos(item)], identifier=item['slug'] + '-hero-photographs', label=item['shortName'] + ' 舞台与日常精选', extra_class='orchestra-hero-photo')}</div></section>
     <div class="orchestra-jump"><nav class="shell" aria-label="本页章节"><a href="#story">乐团故事</a>{contribution_nav}{'<a href="#history">历年专场</a><a href="#activities">活动档案</a><a href="#programmes">曲目记录</a><a href="#albums">活动相册</a>' if archive else '<a href="#highlights">历年演出</a>'}{'<a href="#yearbook">年度记录</a>' if item.get('yearbook') else ''}<a href="#photographs">精选照片</a><a href="#performances">演出回看</a><a href="#sources">参与与来源</a></nav></div>
-    <section class="shell orchestra-section" id="story" aria-labelledby="story-title"><div class="orchestra-story-grid"><article class="orchestra-story-copy"><p class="eyebrow">认识 {e(item['shortName'])}</p><h2 id="story-title">因为国乐，<br>我们在这里相遇。</h2>{story}<p class="orchestra-story-source">{link('#sources', '查看介绍与照片的资料出处', 'orchestra-inline-link')}</p><ul class="orchestra-voices" style="--voice-count:{len(item['sections'])}" aria-label="乐团声部">{sections}</ul></article><aside class="orchestra-history" id="highlights" aria-labelledby="history-title"><p class="eyebrow">一些留下来的时刻</p><h2 id="history-title">{e(history_title)}</h2><ol>{''.join(timeline)}</ol></aside></div>
+    <section class="shell orchestra-section" id="story" aria-labelledby="story-title"><div class="orchestra-story-grid"><article class="orchestra-story-copy"><p class="eyebrow">认识 {e(item['shortName'])}</p><h2 id="story-title">乐团故事</h2>{story}<p class="orchestra-story-source">{link('#sources', '查看介绍与照片的资料出处', 'orchestra-inline-link')}</p><ul class="orchestra-voices" style="--voice-count:{len(item['sections'])}" aria-label="乐团声部">{sections}</ul></article><aside class="orchestra-history" id="highlights" aria-labelledby="history-title"><h2 id="history-title">{e(history_title)}</h2><ol>{''.join(timeline)}</ol></aside></div>
     <div class="orchestra-life-grid">{life}</div></section>
 {orchestra_contributions.detail_section(item.get('_contribution'))}
     {archive_intro}{yearbook_html(item)}{gallery_html(item)}{orchestra_archive.albums_html(archive) if archive else ''}{videos_html(item)}
@@ -547,23 +573,24 @@ def emit_contribution_detail(api, slug, record):
         jump_links.append(('#performances', '历年演出'))
     if profile.get('honors'):
         jump_links.append(('#honors', '获奖记录'))
-    if photos:
+    if len(photos) > 1:
         jump_links.append(('#photographs', '活动相册'))
     if profile.get('videoLinks'):
         jump_links.append(('#videos', '演出回看'))
     jump_links.append(('#sources', '参与与来源'))
     primary, label = jump_links[1] if record['events'] else jump_links[0]
     gallery = gallery_html({
-        **item, 'gallery': photos, 'galleryTitle': '舞台与校园的真实片段',
-        'galleryNote': '从舞台合奏到谢幕合影，留下校园里的共同记忆。日期、图注和出处可逐张查看。',
-    }) if photos else ''
+        **item, 'gallery': photos, 'galleryTitle': '活动相册',
+        'galleryNote': '按照片查看日期与出处。',
+    }) if len(photos) > 1 else ''
     nav = ''.join(link(href, title) for href, title in jump_links)
-    monogram_class = ' orchestra-monogram-long' if len(short_name) > 4 else ''
-    crumbs = [('高校乐团风采', DIRECTORY), (short_name, '')]
+    crumbs = [('高校乐团', DIRECTORY), (short_name, '')]
+    founded = f' · 始于 {e(profile["founded"])} 年' if profile.get('founded') else ''
     body = f"""<div class="orchestra-showcase">
     <section class="orchestra-detail-hero"><div class="shell">{breadcrumbs(api.TITLE, crumbs)}
-    <div class="orchestra-detail-title"><div><p class="eyebrow">{e(profile['country'])} · {e(profile['city'])}</p><h1>{display_name}</h1></div><div class="orchestra-monogram{monogram_class}" aria-label="简称 {e(short_name)}"><span>{e(short_name)}</span><p>{e(university)}</p></div></div>
-    <p class="orchestra-detail-lede">{e(profile['summary'])}</p><div class="actions"><a class="button orchestra-hero-button" href="{primary}">查看{e(label)} <span aria-hidden="true">↓</span></a>{link('#sources', '了解资料出处', 'button')}</div>
+    <div class="orchestra-heading-copy"><div class="orchestra-detail-title"><p class="eyebrow">{e(profile['country'])} · {e(profile['city'])}{founded}</p><h1>{display_name}</h1></div>
+    <p class="orchestra-detail-lede">{e(profile['summary'])}</p>
+    <div class="actions"><a class="button orchestra-hero-button" href="{primary}">{e(label)} <span aria-hidden="true">↓</span></a>{link('#sources', '资料出处', 'button')}</div></div>
     {photo_story}</div></section>
     <div class="orchestra-jump"><nav class="shell" aria-label="本页章节">{nav}</nav></div>
     {orchestra_contributions.detail_section(record, include_summary=False, standalone=True, gallery=gallery)}</div>"""
@@ -574,6 +601,10 @@ def emit_contribution_detail(api, slug, record):
     group = {'@type': 'MusicGroup', '@id': group_id, 'url': canonical, 'name': name,
              'description': profile['summary'], 'genre': '中国民族音乐',
              'memberOf': {'@type': 'CollegeOrUniversity', 'name': university}}
+    if profile.get('founded'):
+        group['foundingDate'] = profile['founded']
+    page['citation'] = [{'@type': 'CreativeWork', 'name': source['label'], 'url': source['url']}
+                        for source in profile['sourceLinks']]
     if profile.get('aliases'):
         group['alternateName'] = profile['aliases']
     if hero_photo:
@@ -584,7 +615,7 @@ def emit_contribution_detail(api, slug, record):
             '@type': 'ImageObject', 'contentUrl': image_url, 'caption': hero_photo['caption'],
         }
     schema = {'@context': 'https://schema.org',
-              '@graph': [page, group, breadcrumb_schema(api.BASE, api.TITLE, [('高校乐团风采', DIRECTORY), (name, route)])]}
+              '@graph': [page, group, breadcrumb_schema(api.BASE, api.TITLE, [('高校乐团', DIRECTORY), (name, route)])]}
     emit(api, route, name, profile['summary'], body, schema, hero_photo)
 
 
@@ -609,11 +640,11 @@ def build_showcase(api, contributions=None):
     directory_schema = {
         '@context': 'https://schema.org',
         '@graph': [
-            {'@type': 'CollectionPage', '@id': base + DIRECTORY, 'url': base + DIRECTORY, 'name': '高校乐团风采｜国乐同台', 'description': directory_description, 'inLanguage': 'zh-CN', 'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(listed_groups), 'itemListElement': [{'@type': 'ListItem', 'position': n, 'url': base + DIRECTORY + slug + '/', 'name': name} for n,(slug,name) in enumerate(listed_groups.items(),1)]}},
-            breadcrumb_schema(base, api.TITLE, [('高校乐团风采', DIRECTORY)]),
+            {'@type': 'CollectionPage', '@id': base + DIRECTORY, 'url': base + DIRECTORY, 'name': '高校乐团｜国乐同台', 'description': directory_description, 'inLanguage': 'zh-CN', 'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(listed_groups), 'itemListElement': [{'@type': 'ListItem', 'position': n, 'url': base + DIRECTORY + slug + '/', 'name': name} for n,(slug,name) in enumerate(listed_groups.items(),1)]}},
+            breadcrumb_schema(base, api.TITLE, [('高校乐团', DIRECTORY)]),
         ],
     }
-    emit(api, DIRECTORY, '高校乐团风采 · 校园里的中国声音', directory_description, directory_body(api.TITLE, entries, additions, pilot=pilot), directory_schema, entries[0]['cover'])
+    emit(api, DIRECTORY, '高校乐团 · 乐团名录与演出档案', directory_description, directory_body(api.TITLE, entries, additions, pilot=pilot), directory_schema, entries[0]['cover'])
     for item in entries:
         route = DIRECTORY + item['slug'] + '/'
         group_id = base + route + '#orchestra'
@@ -633,7 +664,7 @@ def build_showcase(api, contributions=None):
             '@graph': [
                 {'@type': 'WebPage', '@id': base + route, 'url': base + route, 'name': item['name'] + ' ' + item['shortName'] + '｜' + api.TITLE, 'description': item['summary'], 'inLanguage': 'zh-CN', 'about': {'@id': group_id}, 'primaryImageOfPage': {'@type': 'ImageObject', 'contentUrl': base + item['hero']['src'], 'caption': item['hero']['caption']}, 'citation': citations},
                 group,
-                breadcrumb_schema(base, api.TITLE, [('高校乐团风采', DIRECTORY), (item['name'], route)]),
+                breadcrumb_schema(base, api.TITLE, [('高校乐团', DIRECTORY), (item['name'], route)]),
             ],
         }
         founding = f'{item["foundedLabel"]}成立，' if item.get('founded') else ''

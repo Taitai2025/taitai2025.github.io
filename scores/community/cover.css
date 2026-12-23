@@ -1,0 +1,317 @@
+/* Concert cover. The title lives in the timber above the orchestra. */
+.playbill .stage {
+  --stage-height: clamp(39rem, min(55vw, 84svh), 63rem);
+  --stage-edge: max(4.5vw, (100vw - 96rem)/2);
+  position: relative;
+  height: var(--stage-height);
+  background: #1c110a;
+  color: #fff9ee;
+  isolation: isolate;
+  overflow: hidden;
+}
+@media screen {
+  body:has(.playbill) .site-header {
+    --nav-fg: #fff8ec;
+    --nav-divider: #f4ddbd40;
+    --nav-active: #ffdfaf;
+    position: absolute; width: 100%; color: var(--nav-fg);
+    background: transparent; border-bottom: 0;
+  }
+  body:has(.playbill) .site-header .frame {
+    border-bottom: 1px solid var(--nav-divider);
+    min-height: clamp(4.5rem,5.7vw,6rem);
+  }
+  body:has(.playbill) .site-header :focus-visible { outline-color: #f6c596 }
+  body:has(.playbill) .site-header .campus-nav-menu :focus-visible { outline-color: var(--accent) }
+}
+.playbill .stage-title {
+  position: absolute; z-index: 4; inset: clamp(6.15rem, min(8vw,13svh), 8.6rem) 0 auto;
+  display: grid; justify-items: center; pointer-events: none;
+}
+.playbill .stage-title h1 {
+  margin: 0; width: clamp(21rem,min(32vw,48svh),37.5rem); line-height: 1;
+  filter: drop-shadow(0 2px 6px #180a0477);
+}
+.playbill .stage-title h1 img { width: 100%; height: auto; display: block }
+.playbill .stage-title .campus-platform {
+  margin: .9rem 0 0; padding-left: .48em; color: #f4dfbf;
+  font: 500 clamp(.85rem,1.12vw,1.14rem)/1.65 var(--serif);
+  letter-spacing: .48em; text-align: center; text-shadow: 0 1px 5px #120a04;
+}
+.playbill .campus-hero-photo {
+  position: absolute; inset: 0; width: 100%; max-width: none; margin: 0; padding: 0;
+  border: none; border-radius: 0; box-shadow: none; color: #fffaf0; background: transparent;
+}
+.playbill .campus-hero-photo .orchestra-photo-stack { height: 100%; grid-template: 100% / 100%; position: relative }
+.playbill .stage .orchestra-feature-frame { position: static; display: grid; grid-template: 100% / 100%; height: 100% }
+.playbill .stage .orchestra-photo-stack .orchestra-feature-frame > img {
+  width: 100%; max-width: none; height: 100%; object-fit: cover; aspect-ratio: auto;
+  object-position: var(--orch-photo-position,50% 52%); display: block; grid-area: 1/1;
+  border-radius: 0; background: #1c110a;
+}
+.playbill .stage .orchestra-photo-stack .orchestra-feature-frame[data-ensemble="tsinghua-folk-orchestra"] > img {
+  object-position: 50% 41%;
+}
+.playbill .stage .orchestra-feature-frame:not(.is-current)::before,
+.playbill .stage .orchestra-feature-frame:not(.is-current)::after { display: none }
+.playbill .orchestra-feature-frame::before {
+  content: ""; pointer-events: none; z-index: 1; grid-area: 1/1;
+  background: linear-gradient(180deg, #100907d9, #180f09af 36%, #160e080d 67%);
+}
+.playbill .stage .orchestra-feature-frame[data-ensemble="ustc-nmou"]::before {
+  background: radial-gradient(ellipse 42% 44% at 50% 31%, #120a05ba, transparent 90%),
+              linear-gradient(180deg,#120905b8,#160d0999 39%,#1b100a12 61%,transparent 80%);
+}
+.playbill .orchestra-feature-frame[data-ensemble="tsinghua-folk-orchestra"]::before {
+  background: linear-gradient(180deg, #10090466, #1a0f091f 33%, transparent 59%);
+}
+.playbill .stage .orchestra-feature-frame::after {
+  content: ""; pointer-events: none; position: absolute; inset: 62% 0 0; z-index: 3;
+  background: linear-gradient(transparent, #0f090456 47%, #100905f2 100%);
+}
+.playbill .stage .orchestra-photo-story .orchestra-feature-frame figcaption {
+  position: absolute; z-index: 5; bottom: 2rem; left: var(--stage-edge); right: 23rem;
+  padding: 0; min-height: auto; display: flex; align-items: center; justify-content: flex-start;
+  gap: 1.2rem; background: none; color: #fff8ea;
+}
+.playbill .stage .orchestra-feature-frame figcaption > div {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: .1rem 1.2rem;
+}
+.playbill .stage .orchestra-feature-frame figcaption a { color: inherit; font-weight: 500; text-decoration: none }
+.playbill .stage .orchestra-feature-frame figcaption a:hover { text-decoration: underline }
+.playbill .stage .orchestra-feature-owner {
+  font: 500 clamp(.96rem,1.2vw,1.18rem)/1.7 var(--serif);
+  letter-spacing: .08em; color: inherit;
+}
+.playbill .stage .orchestra-feature-owner a::after { content: " ↗"; font: 400 .88em var(--sans) }
+.playbill .stage .orchestra-feature-date, .playbill .stage figcaption .orchestra-feature-source {
+  font-size: .75rem; color: #faebd4; white-space: nowrap; opacity: .88; letter-spacing: .05em;
+}
+.playbill .stage .orchestra-feature-date:empty { display: none }
+.playbill .stage .orchestra-photo-controls {
+  position: absolute; bottom: 1.55rem; right: var(--stage-edge); z-index: 6;
+  display: flex; justify-content: flex-end; gap: .75rem; padding: 0; min-height: 2.75rem;
+}
+.playbill .stage .orchestra-photo-nav { display: flex; align-items: center; gap: .65rem }
+.playbill .stage .orchestra-photo-count { font: 400 1.17rem/1 var(--western); color: #ffecd0; min-width: 3.1rem; letter-spacing: .09em }
+.playbill .stage .orchestra-photo-controls button {
+  min-height: 2.75rem; min-width: 2.75rem; display: grid; place-items: center;
+  padding: 0; border: none; border-radius: 0; background: transparent;
+  font-size: 0; color: #fff6e8;
+}
+.playbill .stage .orchestra-photo-controls button:hover { color: #edbb7d }
+.playbill .stage .orchestra-photo-controls button:is([data-photo-prev],[data-photo-next])::before {
+  content: ""; width: 2rem; height: .85rem; background: currentColor;
+  clip-path: polygon(0 46%,90% 46%,72% 4%,77% 4%,100% 50%,77% 96%,72% 96%,90% 54%,0 54%);
+}
+.playbill .stage .orchestra-photo-controls button[data-photo-prev]::before { transform: rotate(180deg) }
+.playbill .stage [data-photo-toggle]::before {
+  content: ""; width: .42rem; height: .82rem; border-inline: 2px solid currentColor; box-sizing: content-box;
+}
+.playbill .stage [data-photo-playback=paused] [data-photo-toggle]::before {
+  border: 0; width: .75rem; height: .92rem; background: currentColor; clip-path: polygon(0 0,100% 50%,0 100%);
+}
+.playbill .stage .orchestra-photo-controls button[disabled] { display: none }
+.playbill .stage [data-photo-announcement]:not(.sr-only) {
+  position: absolute; inset: auto var(--stage-edge) 6.5rem; z-index: 5;
+  background: #2b1d14; color: white; border-color: #b89266;
+}
+.playbill .front-index {
+  display: grid; grid-template-columns: minmax(19rem,1fr) minmax(25rem,1.18fr);
+  align-items: start; gap: clamp(2rem,6vw,6rem); padding: 2.5rem 0 2rem;
+  border-bottom: 1px solid var(--line);
+}
+.playbill .front-search form { display: flex; align-items: center; border-bottom: 1px solid #756453; gap: 1.2rem }
+.playbill .front-search label { font: 600 1.3rem/1.5 var(--serif); flex: none; letter-spacing: .09em }
+.playbill .front-search form input[type=search] {
+  width: 100%; min-width: 0; padding: 0; background: transparent; border: none;
+  font-size: .94rem; min-height: 2.95rem; scroll-margin-top: 10rem;
+}
+.playbill .front-search form input:focus-visible { outline: 0 }
+.playbill .front-search form:focus-within { box-shadow: 0 2px var(--accent); border-color: var(--accent) }
+.playbill .front-search button { display: grid; place-items: center end; min-width: 2.75rem; min-height: 2.75rem; background: none; cursor: pointer; border: none; padding: 0; color: var(--ink) }
+.playbill .front-search svg { stroke: currentColor; stroke-width: 1.45; fill: none; stroke-linecap: round }
+.front-examples { display: flex; gap: .6rem 1.15rem; flex-wrap: wrap; color: var(--muted); margin-top: .85rem; font-size: .8rem }
+.front-examples a,.playbill .front-heading a,.playbill .campus-four a { text-decoration: none }
+.playbill .campus-four {
+  display: flex; flex-wrap: wrap; background: transparent; justify-content: space-between;
+  padding: .15rem 0 0; margin: 0; gap: .5rem 1rem; border: 0;
+}
+.playbill .campus-four a {
+  font: 600 clamp(.96rem,1.24vw,1.15rem)/1.5 var(--serif); white-space: nowrap; color: var(--ink);
+  padding: .55rem 0; letter-spacing: .025em;
+}
+.playbill .campus-four a::after { content: "↗"; font: 400 .82rem/1 var(--sans); padding-left: .36rem; color: var(--accent) }
+.playbill .campus-four a:hover,.playbill .campus-orchestra-card h3 a:hover { color: var(--accent) }
+.playbill .front-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: .8rem 1.5rem; justify-content: space-between; margin-bottom: 1.85rem }
+.playbill .front-heading h2 { letter-spacing: .1em; font: 600 clamp(1.75rem,2.75vw,2.65rem)/1.4 var(--serif); margin: 0 }
+.playbill .front-heading a { font-size: .9rem; letter-spacing: .035em; color: var(--pine); padding: .5rem 0 }
+.playbill .front-heading nav { display: flex; gap: 1.45rem }
+.playbill .front-heading a:hover,.front-examples a:hover { text-decoration: underline }
+.playbill .front-heading a span { padding-left: .4em }
+.playbill :is(section.front-programme,section.front-library,.front-ensembles) { padding-block: clamp(3rem,5vw,5.5rem) }
+.playbill [data-front-schedule] ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-strong) }
+.playbill [data-front-schedule] li a {
+  display: grid; gap: 1.5rem; align-items: center; grid-template-columns: 11.5rem 1.55fr .85fr 2rem;
+  padding: 1.5rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink);
+}
+.playbill [data-front-schedule] li a:hover strong { color: var(--accent) }
+.playbill [data-front-schedule] time { display: flex; align-items: baseline; gap: .8rem }
+.playbill [data-front-schedule] time b { font: 400 2.36rem/1.2 var(--western); font-variant-numeric: lining-nums tabular-nums; color: var(--accent) }
+.playbill [data-front-schedule] strong { font: 600 clamp(1.05rem,1.6vw,1.32rem)/1.6 var(--serif); text-wrap: pretty }
+.playbill [data-front-schedule] time span,.playbill .show-place span { font-size: .85rem; color: var(--muted) }
+.playbill .show-place { display: grid; gap: .22rem }
+.playbill .show-place b { font-size: .92rem; font-weight: 500 }
+.playbill .show-arrow { color: var(--accent); justify-self: end; font-size: 1.3rem }
+.playbill .front-ensembles { background: #eee9df }
+.playbill .campus-orchestra-grid {
+  display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 2.25rem 1.6rem;
+}
+.playbill .campus-orchestra-card {
+  display: block; grid-column: span 2; border: 0; padding: 0; border-radius: 0;
+  box-shadow: none; background: transparent; overflow: visible;
+}
+.playbill .campus-orchestra-card:nth-child(-n+2) { grid-column: span 3 }
+.playbill .campus-orchestra-card .campus-orchestra-photo {
+  display: block; aspect-ratio: 16 / 9; background: #25160e; overflow: hidden; border-radius: 0;
+}
+.playbill .campus-orchestra-card .campus-orchestra-photo img {
+  display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 65%;
+  transition: transform .65s ease;
+}
+.playbill .campus-orchestra-card:hover img { transform: scale(1.025) }
+.playbill .campus-orchestra-card > div { padding: 1rem 0 0 }
+.playbill .campus-orchestra-card p { color: var(--accent); font-size: .78rem; letter-spacing: .15em; margin: 0 0 .3rem }
+.playbill .campus-orchestra-card h3 { font: 600 clamp(1.05rem,1.6vw,1.32rem)/1.55 var(--serif); margin: 0 }
+.playbill .campus-orchestra-card h3 a { color: var(--ink); text-decoration: none }
+.library-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: start }
+.playbill .campus-editions { display: grid; gap: 0 }
+.playbill .front-stat { font-size: .92rem; color: var(--muted); margin: 0 0 1rem }
+.playbill .campus-editions .card {
+  border: 0; background: transparent; box-shadow: none; border-radius: 0; border-top: 1px solid var(--line);
+  display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: .5rem;
+  padding: 1.2rem 0;
+}
+.playbill .campus-editions .card > :is(p,h3) { margin: 0 }
+.playbill .campus-editions .card h3 { font-size: 1.32rem }
+.playbill .campus-editions .card p { font-size: .88rem }
+.playbill .campus-editions .card p span { margin-left: 1em }
+.playbill .campus-editions .card button { grid-column: 2; grid-row: 1/3; margin: 0; font-weight: 400; border-color: transparent; padding: .4rem 0 .4rem .5rem }
+.playbill .campus-editions .card button[aria-pressed=true] { background: none; color: var(--accent) }
+.library-index { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 3rem; border-top: 1px solid var(--line-strong) }
+.library-index a { padding: 1.2rem 0; border-bottom: 1px solid var(--line); text-decoration: none; display: flex; justify-content: space-between; align-items: center; font-size: .96rem; color: var(--ink) }
+.library-index a::after { content: "↗"; color: var(--accent) }
+.library-index a:hover { color: var(--accent) }
+.front-end { background: #352720; color: #fdf8ef }
+.front-end .shell { padding-block: 3.25rem; display: flex; flex-wrap: wrap; gap: 2rem; justify-content: space-between; align-items: center }
+.front-end h2 { margin: 0 0 .55rem; font-family: var(--serif) }
+.front-end p { color: #e6dbcd; margin: 0; max-width: 36rem; line-height: 1.95 }
+.playbill .front-end .button { background: #fbf7ec; border-color: #fbf7ec; color: var(--ink) }
+.playbill .front-end .button:hover { color: #fff }
+.playbill .front-end .actions { gap: 1.65rem }
+.playbill .front-end .text-link { color: #ffead2 }
+.playbill .front-end :focus-visible { outline-color: #f6ce90 }
+@media screen and (max-width: 67rem) {
+  .playbill .stage { --stage-height: clamp(33rem,72vw,43rem); --stage-edge: var(--edge) }
+  .playbill .stage-title h1 { width: clamp(19rem,43vw,24rem) }
+  .playbill .front-index { gap: 2.2rem; grid-template-columns: 1.15fr 1fr }
+  .playbill .campus-four { display: grid; grid-template-columns: 1fr 1fr; gap: .2rem .8rem }
+  .playbill .campus-four a { justify-self: start; padding: .4rem 0 }
+  .playbill [data-front-schedule] li a { grid-template-columns: 6.3rem 1.65fr .85fr 2rem }
+  .playbill [data-front-schedule] time { display: grid; gap: .35rem }
+  .playbill .stage .orchestra-photo-story .orchestra-feature-frame figcaption { right: 17rem; gap: .7rem }
+  .playbill .stage .orchestra-feature-frame figcaption > div { display: grid }
+  .playbill .campus-orchestra-grid { gap: 1.5rem 1.15rem }
+  .library-index { column-gap: 1.6rem }
+}
+@media screen and (max-width: 44rem) {
+  body:has(.playbill) .site-header .frame { min-height: 4rem }
+  body:has(.playbill) .site-header:has(.menu-toggle[hidden]) { position: relative; background: #2c1b12 }
+  .playbill .stage { --stage-height: clamp(30rem,70svh,42rem) }
+  .playbill .stage-title { top: clamp(5.5rem,12.6svh,7.5rem) }
+  .playbill .stage-title h1 { width: min(71vw,21rem) }
+  .playbill .stage-title .campus-platform { font-size: clamp(.71rem,3vw,.9rem); letter-spacing: .32em; margin-top: .8rem }
+  .playbill .stage .orchestra-photo-controls { inset: auto var(--edge) .45rem; padding: 0; justify-content: space-between }
+  .playbill .stage .orchestra-photo-nav { gap: .1rem; margin-left: auto }
+  .playbill .stage .orchestra-photo-nav button:is([data-photo-prev],[data-photo-next])::before { width: 1.52rem }
+  .playbill .stage .orchestra-photo-count { font-size: .9rem; min-width: 2.9rem }
+  .playbill .stage .orchestra-photo-story .orchestra-feature-frame figcaption {
+    right: var(--edge); bottom: 3.3rem; display: block;
+  }
+  .playbill .stage figcaption .orchestra-feature-source { position: absolute; left: 3rem; bottom: -2.25rem; padding: .5rem }
+  .playbill .stage .orchestra-feature-frame figcaption > div { display: flex; gap: .1rem .6rem }
+  .playbill .stage [data-photo-playback=paused]:has(button:disabled) .orchestra-feature-source,
+  .playbill .stage .campus-hero-photo:not(.is-enhanced) .orchestra-feature-source { left: -.5rem }
+  .playbill .stage .orchestra-feature-date { display:none }
+  .playbill .stage .orchestra-feature-owner { font-size: .94rem; letter-spacing: .03em }
+  .playbill .stage .orchestra-feature-frame > img { object-position: 50% 70% }
+  .playbill .stage .orchestra-feature-frame::after { inset: 58% 0 0; background: linear-gradient(transparent, #10090859 45%, #0f0905e8 85%) }
+  .playbill .stage .orchestra-feature-frame:not([data-ensemble="tsinghua-folk-orchestra"])::before {
+    background: linear-gradient(180deg,#150c09cf,#150c0999 38%,transparent 64%);
+  }
+  .playbill .front-index { grid-template-columns: 1fr; gap: 1rem; padding: 1.45rem 0 1.4rem }
+  .playbill .front-search form { gap: .85rem }
+  .playbill .front-search label { font-size: 1.04rem; letter-spacing: .05em }
+  .playbill .front-search form input[type=search] { font-size: 1rem }
+  .playbill .front-search input::placeholder { font-size: .8rem }
+  .front-examples { margin-top: .7rem }
+  .playbill .campus-four { gap: 0 1.4rem }
+  .playbill .campus-four a { min-height: 2.75rem; width: 100%; display: flex; align-items: center; justify-content: space-between }
+  .playbill .front-heading { gap: .8rem; margin-bottom: 1.3rem }
+  .playbill .front-heading h2 { font-size: 1.55rem }
+  .playbill .front-heading a { font-size: .83rem }
+  .playbill .front-heading nav { gap: .85rem }
+  .playbill [data-front-schedule] li a { grid-template-columns: 4.8rem 1fr; padding: 1.3rem 0; gap: .45rem 1.25rem; align-items: start }
+  .playbill [data-front-schedule] time { grid-row: span 2; gap: .28rem }
+  .playbill [data-front-schedule] time b { font-size: 1.65rem }
+  .playbill [data-front-schedule] strong { font-size: 1rem }
+  .playbill .show-place { display: flex; flex-wrap: wrap; gap: .25rem .45rem; align-items: baseline }
+  .playbill .show-place b, .playbill .show-place span,.playbill [data-front-schedule] time span { font-size: .78rem }
+  .playbill .show-arrow { display: none }
+  .playbill .campus-orchestra-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.6rem 1rem }
+  .playbill .campus-orchestra-card:nth-child(n) { grid-column: auto }
+  .playbill .campus-orchestra-card:first-child { grid-column: span 2 }
+  .playbill .campus-orchestra-card h3 { font-size: .98rem; text-wrap: balance }
+  .playbill .campus-orchestra-card:first-child h3 { font-size: 1.1rem }
+  .playbill .campus-orchestra-card .campus-orchestra-photo { aspect-ratio: 4/3 }
+  .playbill .campus-orchestra-card:first-child .campus-orchestra-photo { aspect-ratio: 16/9 }
+  .playbill .campus-orchestra-card > div { padding-top: .65rem }
+  .playbill .campus-orchestra-card p { margin-bottom: .12rem }
+  .library-columns { grid-template-columns: minmax(0,1fr); gap: 1rem }
+  .library-index a { font-size: .88rem; padding-block: .95rem }
+  .front-end .shell { padding-block: 2.35rem }
+  .playbill .front-end h2 { font-size: 1.4rem }
+  .playbill .front-end p { font-size: .92rem }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .playbill .stage-title { animation: stage-open 1.15s cubic-bezier(.19,.75,.22,1) both }
+  @keyframes stage-open { from { opacity: 0; transform: translateY(.75rem) } to { opacity: 1; transform: none } }
+}
+@media print {
+  .playbill .stage { height: auto; color: black; background: white }
+  .playbill .stage-title,.playbill .stage-title .sr-only,.playbill .campus-hero-photo { position: static; width: auto; height: auto; display: block }
+  .playbill .stage-title h1 img,.playbill .stage .orchestra-feature-frame::after,.playbill .stage .orchestra-feature-frame::before,.playbill .front-index { display:none }
+  .playbill .stage .orchestra-feature-frame figcaption { position: static; color: black }
+  .playbill .stage-title .campus-platform { color: black; text-shadow: none }
+}
+
+@media screen and (max-width: 44rem) and (max-height: 44rem) {
+  .playbill .stage-title h1 { width: min(68vw, 16.6rem) }
+}
+@media screen and (min-width: 67.01rem) and (min-aspect-ratio: 2/1) {
+  .playbill .stage { --stage-height: max(39rem, 45vw) }
+  .playbill .stage-title { inset-block-start: clamp(7rem,7.2vw,12rem) }
+  .playbill .stage-title h1 { width: min(29vw,40rem) }
+}
+
+/* Keep the orchestra and its conductor visible beneath the title. */
+@media screen and (min-width: 55rem) {
+  .playbill .stage .orchestra-photo-stack .orchestra-feature-frame[data-ensemble="ustc-nmou"] > img {
+    object-position:50% 48%;
+  }
+}
+/* The transparent space between the mobile carousel buttons sits over the
+   credit. Only the controls themselves should intercept a tap. */
+.playbill .stage .orchestra-photo-controls { pointer-events: none }
+.playbill .stage .orchestra-photo-controls button { pointer-events: auto }
+.playbill .front-end .button:hover { color: var(--ink); background: #f7dfb4; border-color: #f7dfb4 }

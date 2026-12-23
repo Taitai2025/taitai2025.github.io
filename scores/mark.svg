@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#123f38"/><g fill="none" stroke="#f4e4ba" stroke-width="3" stroke-linecap="round"><path d="M20 16v33M28 12v34M36 18v24M44 12v26"/><path d="M17 45c12 6 21-3 29-10"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>同</title>
+  <path fill="#ac3727" d="M3 1.8 27 1l32 .9Q63 2 62 8l.5 49q0 5-5.5 5l-49 .6Q2 63 2 57L1.4 5Z"/>
+  <g fill="none" stroke="#fff3dd" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="square">
+    <path d="m11.3 52 .3-41.5L52 10l.2 41.6-5.7-.1M20 19h24"/>
+    <path d="M20 49V27h24v22Zm8-21v20m8-20v20"/>
+  </g>
+</svg>

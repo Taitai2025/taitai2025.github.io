@@ -168,7 +168,7 @@
       "adapter": "hkco",
       "url": "https://www.hkco.org/tc/Concerts/Events.html",
       "detailPattern": "^https://www\\.hkco\\.org/tc/Concerts/(?!Events|Calendar|Past)[A-Za-z0-9-]+\\.html$",
-      "maxDetails": 12,
+      "maxDetails": 21,
       "performer": "香港中乐团",
       "kind": "民族管弦乐"
     },
@@ -413,7 +413,7 @@
       "sourceVenue": "沙田大会堂演奏厅",
       "performer": "香港青年中乐团",
       "kind": "民族管弦乐",
-      "approvedProgrammeSha256": "cfaaea62eaf0fddbb459835bb22c2739a94473c5d4b0a665aecb52e13087cc32"
+      "approvedProgrammeSha256": "3be2fc166c5869dd7d8d20945518b5c71dc59025e0f8ec20390e01ded3895dcf"
     },
     {
       "id": "kpcaf-shine5-2027",
@@ -668,6 +668,64 @@
       "id": "dec10-new-year-guofeng-shenzhen",
       "name": "秀动 · 深圳华夏艺术中心场次公告",
       "url": "https://www.showstart.com/event/316296",
+      "mode": "manual"
+    },
+    {
+      "id": "ncpa-weekend-jan-2027",
+      "name": "国家大剧院 · 周末音乐会",
+      "url": "https://www.chncpa.org/yshd/yshd_7376/zmyyh_7377/",
+      "mode": "manual",
+      "entries": [
+        "tongqu",
+        "jinyue"
+      ],
+      "entryEvidence": "official-page-manual"
+    },
+    {
+      "id": "ncpa-taihu-huashen-2027",
+      "name": "国家大剧院智慧管家 · 台湖剧场开票预告",
+      "url": "https://www.sina.cn/news/detail/5374977870403298.html",
+      "mode": "manual"
+    },
+    {
+      "id": "jiangyin-spring-2027",
+      "name": "江阴音乐厅新春演出季 · 华音网",
+      "url": "https://new.huain.com/news/zonghe/2026/1217/9491.html",
+      "mode": "manual",
+      "entries": [
+        "tianhua",
+        "qinfeng",
+        "huqin",
+        "qingnian",
+        "yuanyue"
+      ],
+      "entryEvidence": "official-page-manual"
+    },
+    {
+      "id": "ninghai-shco-2026",
+      "name": "猫眼演出 · 宁海大剧院场次",
+      "url": "https://www.douban.com/event/38140180/",
+      "mode": "manual"
+    },
+    {
+      "id": "kpcaf-mountains-2027",
+      "name": "高雄市爱乐文化艺术基金会",
+      "url": "https://www.kpcaf.org.tw/index.php?id=1291&index=5&lang=cht&option=module&task=pageinfo",
+      "mode": "verify",
+      "adapter": "kpcaf",
+      "sourceTitle": "KSAF《山河．長歌》柯容軒&高雄市國樂團",
+      "sourceVenue": "衛武營音樂廳",
+      "title": "《山河．長歌》柯容軒 & 高雄市國樂團",
+      "venue": "卫武营音乐厅",
+      "performer": "高雄市国乐团，邱誓舷指挥，大提琴柯容轩",
+      "kind": "民族管弦乐",
+      "approvedProgrammeSha256": "eba03df590286d4ac86af8b46b5e3e98cea6b3a4fd88e9115c78292cd09540a7",
+      "maxDetails": 1
+    },
+    {
+      "id": "tco-lin-winds-2027",
+      "name": "台北市立国乐团 · 传艺舞缤纷系列",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=23DB09E6301707EE&sms=778856C209BCE527",
       "mode": "manual"
     }
   ]

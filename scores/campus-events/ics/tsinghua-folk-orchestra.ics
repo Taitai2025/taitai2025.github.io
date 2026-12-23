@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Guoyue Together//Campus Concert Calendar//ZH
+X-WR-CALNAME:清华大学学生艺术团民乐队
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2013-three-schools@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20131222
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“三声缘”三校联合专场民族音乐会
+LOCATION:北京 · 新清华学堂音乐大厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：踏歌、古槐寻根、赛马\n乐团：清华大学学生艺术
+ 团民乐队\n公开来源：https://qhfz.edu.cn/info/1071/8168.htm\n乐
+ 团档案：https://taitai2025.github.io/scores/orchestras/tsinghua-folk-o
+ rchestra/#tsinghua-folk-orchestra-2013-three-schools
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2013-three-schools
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2017-anniversary@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20170429
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:清华大学建校 106 周年校友招待音乐会
+LOCATION:北京 · 新清华学堂
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：丝绸之路、瑶族舞曲、弦上秧歌\n乐团：清华大学
+ 学生艺术团民乐队\n公开来源：https://www.tsinghua.edu.cn/info/
+ 1750/71503.htm\n乐团档案：https://taitai2025.github.io/scores/orchest
+ ras/tsinghua-folk-orchestra/#tsinghua-folk-orchestra-2017-anniversary
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2017-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2022-anniversary@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20220424
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“校庆遇见民乐”露天音乐会
+LOCATION:北京 · 清华大学艺术博物馆前
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：金蛇狂舞、花好月圆\n乐团：清华大学学生艺术团
+ 民乐队\n公开来源：https://www.tsinghua.org.cn/info/1016/37029.htm\
+ n乐团档案：https://taitai2025.github.io/scores/orchestras/tsinghua-fo
+ lk-orchestra/#tsinghua-folk-orchestra-2022-anniversary
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2022-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2024-melodies@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20240111
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:Melodies in the Air 校园路演
+LOCATION:香港 · 香港中文大学
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：战马奔腾、百鸟朝凤\n乐团：清华大学学生艺术团
+ 民乐队\n公开来源：https://www.tsinghua.edu.cn/info/1180/109452.htm
+ \n乐团档案：https://taitai2025.github.io/scores/orchestras/tsinghua-f
+ olk-orchestra/#tsinghua-folk-orchestra-2024-melodies
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2024-melodies
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2024-cuhk@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20240112
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“国际妙韵贺中大”环球学生音乐会
+LOCATION:香港 · 香港中文大学利希慎音乐厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：山语·幻、敦煌、一生所爱、茉莉花\n乐团：清华
+ 大学学生艺术团民乐队\n公开来源：https://www.tsinghua.edu.cn
+ /info/1180/109452.htm\n乐团档案：https://taitai2025.github.io/scores/
+ orchestras/tsinghua-folk-orchestra/#tsinghua-folk-orchestra-2024-cuhk
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2024-cuhk
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2024-four-universities@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20240306
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“大学之声·民族之夜”四校联合音乐会
+LOCATION:北京 · 北京音乐厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：国风、良宵、澳门印象、水乡船歌、太阳颂\n乐团
+ ：清华大学学生艺术团民乐队\n公开来源：https://www.tsingh
+ ua.edu.cn/info/1180/110117.htm\n乐团档案：https://taitai2025.github.i
+ o/scores/orchestras/tsinghua-folk-orchestra/#tsinghua-folk-orchestra-2024-
+ four-universities
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2024-four-universities
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2024-un-gala@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20241217
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:联合国大会年度晚会（UN GALA）
+LOCATION:纽约 · 卡内基音乐厅
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：花好月圆、敦煌\n乐团：清华大学学生艺术团民乐
+ 队\n公开来源：https://www.tsinghua.edu.cn/info/1660/116297.htm\n乐
+ 团档案：https://taitai2025.github.io/scores/orchestras/tsinghua-folk-o
+ rchestra/#tsinghua-folk-orchestra-2024-un-gala
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2024-un-gala
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2025-malaysia@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20250215
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:“华夏炫音·南洋续情”闭幕音乐会
+LOCATION:马来西亚 · 首届马中青年华乐交流营
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：丝绸之路、春华秋实、印象国乐·大曲、瑶族舞曲
+ 、百鸟朝凤、太阳颂、花好月圆\n乐团：清华大学学生艺
+ 术团民乐队\n公开来源：https://www.tsinghua.edu.cn/info/1178/1170
+ 13.htm\n乐团档案：https://taitai2025.github.io/scores/orchestras/tsin
+ ghua-folk-orchestra/#tsinghua-folk-orchestra-2025-malaysia
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2025-malaysia
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2025-new-year@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20251231
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:清华大学新年联欢晚会《风起·江南》
+LOCATION:北京 · 清华大学综合体育馆
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：江风、水乡回音\n乐团：清华大学学生艺术团民乐
+ 队\n公开来源：https://www.tsinghua.edu.cn/info/1660/123684.htm\n乐
+ 团档案：https://taitai2025.github.io/scores/orchestras/tsinghua-folk-o
+ rchestra/#tsinghua-folk-orchestra-2025-new-year
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2025-new-year
+END:VEVENT
+BEGIN:VEVENT
+UID:tsinghua-folk-orchestra-2026-malaysia@taitai2025.github.io
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260822
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SUMMARY:马来西亚中国青年文化艺术节收官音乐会
+LOCATION:马来西亚 · 马来西亚中国青年文化艺术节
+DESCRIPTION:演出信息以原公告为准。\n开场时间待公布。\n
+ 节目：童年的回忆、无畏、婆罗洲民族素描、写意山水
+ 、神游浯洲醉金城\n乐团：清华大学学生艺术团民乐队\n
+ 公开来源：https://www.tsinghua.edu.cn/info/1660/127897.htm\n乐团档
+ 案：https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchest
+ ra/#tsinghua-folk-orchestra-2026-malaysia
+URL:https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/
+ #tsinghua-folk-orchestra-2026-malaysia
+END:VEVENT
+END:VCALENDAR

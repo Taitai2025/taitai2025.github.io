@@ -1,14 +1,14 @@
 .repertoire-page {
-  --repertoire-ink: #173c35;
-  --repertoire-muted: #52665d;
-  --repertoire-line: #d6dfd5;
-  --repertoire-paper: #f9faf6;
+  --repertoire-ink: var(--ink);
+  --repertoire-muted: var(--muted);
+  --repertoire-line: var(--line);
+  --repertoire-paper: var(--paper);
   color: var(--repertoire-ink);
 }
 
 .repertoire-hero {
   padding: clamp(2rem, 7vw, 5.5rem) 0 clamp(2rem, 5vw, 3.75rem);
-  background: linear-gradient(115deg, #e3ece3, #f2f4ed 74%);
+  background: var(--paper);
   border-bottom: 1px solid var(--repertoire-line);
 }
 
@@ -53,7 +53,7 @@
   padding: 1rem;
   border: 1px solid var(--repertoire-line);
   background: var(--repertoire-paper);
-  border-radius: .65rem;
+  border-radius: 0;
 }
 
 .repertoire-filter label { display: grid; gap: .35rem; min-width: 0; font-weight: 650; font-size: .88rem; }
@@ -64,8 +64,8 @@
   min-width: 0;
   min-height: 2.65rem;
   padding: .4rem .65rem;
-  border: 1px solid #adc0b2;
-  border-radius: .38rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
   background: #fff;
   color: var(--repertoire-ink);
   font: inherit;
@@ -88,7 +88,7 @@
   margin: 0;
   accent-color: var(--repertoire-ink);
 }
-.repertoire-filter :focus-visible, .repertoire-card summary:focus-visible { outline: 2px solid #32715e; outline-offset: 3px; }
+.repertoire-filter :focus-visible, .repertoire-card summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .repertoire-count { margin: .9rem 0 .6rem; color: var(--repertoire-muted); font-size: .9rem; }
 .repertoire-empty { padding: 1rem; background: #f5eee4; border-radius: .4rem; }
 .repertoire-list { margin-top: 1rem; border-top: 1px solid var(--repertoire-line); }
@@ -106,7 +106,7 @@
 }
 
 .repertoire-card summary::-webkit-details-marker { display: none; }
-.repertoire-card summary::after { content: '+'; color: #32715e; text-align: center; }
+.repertoire-card summary::after { content: '+'; color: var(--accent); text-align: center; }
 .repertoire-card[open] summary::after { content: '−'; }
 .repertoire-card summary:hover, .repertoire-card[open] summary { background: var(--repertoire-paper); }
 .repertoire-card summary strong { display: block; margin-top: .15rem; font-size: 1.06rem; overflow-wrap: anywhere; }
@@ -116,7 +116,7 @@
 .repertoire-tracks { margin: .5rem 0 1rem; padding: 0; list-style: none; }
 .repertoire-tracks li { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; padding: .6rem .5rem; border-bottom: 1px dotted var(--repertoire-line); }
 .repertoire-tracks li small { display: block; margin-top: .15rem; color: var(--repertoire-muted); }
-.repertoire-tracks li.repertoire-match { background: #e7efe2; }
+.repertoire-tracks li.repertoire-match { background: #f1e4d0; }
 .repertoire-track-links, .repertoire-card-footer { display: flex; flex-wrap: wrap; gap: .45rem .85rem; font-size: .85rem; }
 .repertoire-track-links { justify-content: end; flex-shrink: 0; }
 .repertoire-page [hidden] { display: none; }

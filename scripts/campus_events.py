@@ -3,6 +3,7 @@
 from datetime import date, datetime, timezone
 from hashlib import sha256
 from html import escape
+import re
 
 from performance_calendar import fold_ical, ical_escape
 
@@ -90,38 +91,73 @@ def asset_url(root):
     return name + '?v=' + sha256((root / name.lstrip('/')).read_bytes()).hexdigest()[:12]
 
 
-def announced(records, time_html):
+def announced(records, time_html, archive=()):
+    """Published calendar entries and programme-only records have separate feeds."""
     e = escape
-    scheduled = sorted(((slug, record['profile'], event)
-                        for slug, record in records.items() for event in record['events'] if event['status'] == 'scheduled'),
-                       key=lambda row: (event_date(row[2]) or '9999', row[2]['time'] or '', row[2]['id']))
     dated_slugs = {slug for slug, _, _ in dated_events(records)}
     options = ''.join(f'<option value="{slug}" data-feed="{ensemble_feed(slug) if slug in dated_slugs else ""}">{e(record["profile"]["name"])}</option>'
                       for slug, record in records.items())
-    form = f'''<form class="campus-event-filter" data-campus-filter hidden>
+    form = f'''<form class="calendar-filters" role="search" aria-label="查找校园演出" data-campus-filter hidden>
+    <label>搜索<input type="search" name="q" maxlength="120" placeholder="学校、场地、演出或曲目"></label>
     <label>学校乐团<select name="orchestra"><option value="" data-feed="{CALENDAR if dated_slugs else ""}">全部乐团</option>{options}</select></label>
-    <label class="campus-event-expand"><input type="checkbox" name="archive"> 显示往期公告</label>
+    <label class="campus-history"><input type="checkbox" name="archive" checked> 包含往期</label>
+    <button type="reset">清除筛选</button>
     </form>'''
     feed = ''
     if dated_slugs:
-        feed = (f'<div class="hero-actions" data-campus-feed><a class="button" data-campus-subscribe href="webcal://{HOST}{CALENDAR}">订阅各校日历</a>'
-                f'<a class="button" data-campus-download href="{CALENDAR}" download>下载 iCal 文件</a></div>'
-                '<p class="meta" data-campus-feed-note>日历含已公布日期的场次及往期记录。开场待定或时区待核的场次以全天条目显示。</p>')
-    cards = []
-    for slug, profile, event in scheduled:
-        detail = f'/scores/orchestras/{slug}/#{event["id"]}'
-        original = event['sourceLinks'][0]['url']
-        stamp = event_date(event)
-        if offset := event.get('utcOffset'):
-            stamp += 'T' + event['time'] + offset
-        titles = '、'.join(work['title'] for work in event['programme'][:4])
-        programme = f'<p>节目选摘 · {e(titles)}</p>' if titles else '<p class="meta">曲目待公布</p>'
-        cards.append(f'''<article class="campus-event-card" data-campus-event="{slug}" data-campus-date="{stamp}">
-        <p class="meta">{time_html(event)} · {e(event['city'])}</p><h3><a href="{detail}">{e(event['title'])}</a></h3>
-        <p>{e(profile['name'])} · {e(event['venue'])}</p>{programme}
-        <a href="{e(original)}">原公告</a></article>''')
-    empty = '<p>目前尚无已收录的演出公告。已有资料可在下方乐团档案查看。</p>' if not scheduled else ''
+        feed = (f'<div data-campus-feed><a data-campus-subscribe href="webcal://{HOST}{CALENDAR}">订阅各校日历</a>'
+                f'<a data-campus-download href="{CALENDAR}" download>下载 iCal 文件 ↓</a></div>')
+    rows = []
+    def append(slug, title, detail, printed, day, state, works, venue='', original='', anchor='', search_context=''):
+        profile = records[slug]['profile']
+        name = profile['name']
+        labels = [name, profile['university'], *profile.get('aliases', []), title, venue, *works, search_context]
+        terms = e(' '.join(labels))
+        excerpt = ''
+        if works:
+            excerpt = '<p class="campus-excerpt">曲目　' + e('、'.join(works[:5])) + (' 等' if len(works) > 5 else '') + '</p>'
+        if venue:
+            venue = f'<span>{e(venue)}</span>'
+        src = ''
+        if original and original != detail:
+            src = f'<a href="{e(original)}" class="campus-original" target="_blank" rel="noopener noreferrer">原公告 ↗</a>'
+        group = f'/scores/orchestras/{slug}/'
+        row_id = f' id="{e(anchor)}"' if anchor else ''
+        label = '演出公告' if state == 'scheduled' else ('节目存档' if state == 'programme' else '活动记录')
+        markup = (f'<article class="campus-bill"{row_id} data-campus-event="{slug}" data-campus-date="{e(day)}" '
+                  f'data-state="{state}" data-terms="{terms}">'
+                  f'<div class="campus-when">{printed}<small>{label}</small></div>'
+                  f'<div><h3><a href="{e(detail)}">{e(title)}</a></h3>'
+                  f'<p class="campus-stage"><a href="{group}">{e(name)}</a>{venue}</p>{excerpt}</div>'
+                  f'<div class="campus-links"><a href="{e(detail)}">查看记录 →</a>{src}</div></article>')
+        # Unknown month/day stay unknown in the visible label and are never added to iCal.
+        date_key = day or printed
+        digits = re.findall(r'\d+', date_key)[:3]
+        sort_key = tuple(int(part) for part in digits) if digits else (0,)
+        rows.append((sort_key, markup))
+    for slug, record in records.items():
+        for event in record['events']:
+            if event['status'] not in {'scheduled', 'completed'}:
+                continue
+            stamp = event_date(event)
+            if offset := event.get('utcOffset'):
+                stamp += 'T' + event['time'] + offset
+            detail = f'/scores/orchestras/{slug}/#{event["id"]}'
+            append(slug, event['title'], detail, time_html(event), stamp, event['status'],
+                   [work['title'] for work in event['programme']], ' · '.join(filter(None, [event['city'], event['venue']])),
+                   event['sourceLinks'][0]['url'] if event['sourceLinks'] else '', event['id'],
+                   ' '.join([event.get('description', ''), *(link['label'] for link in event['sourceLinks'])]))
+    for item in archive:
+        slug = item['orchestra']
+        if slug not in records:
+            continue
+        url = (f'/scores/orchestras/{slug}/#{item["detailAnchor"]}' if item.get('detailAnchor')
+               else item['source'])
+        append(slug, item['event'], url, e(item['date'] or item['dateLabel']), item['date'], 'programme',
+               [song['title'] for song in item['items']], original=item['source'] if url != item['source'] else '')
+    rows.sort(key=lambda row: row[0], reverse=True)
     return (f'<section class="shell campus-event-finder" aria-labelledby="announced-campus-events" data-campus-finder>'
-            f'<h2 id="announced-campus-events">各校演出公告</h2>{form}{feed}'
-            '<p class="meta" data-campus-status role="status" aria-live="polite"></p>'
-            f'<div class="campus-event-grid">{"".join(cards)}</div>{empty}</section>')
+            f'<h2 class="sr-only" id="announced-campus-events">各校演出公告与往期记录</h2>{form}'
+            f'<div class="campus-choices"><p class="meta" data-campus-status role="status" aria-live="polite">共 {len(rows)} 项记录</p>{feed}</div>'
+            '<p class="meta" data-campus-feed-note>日历收录已公布日期的场次和往期记录。开场时间或时区未定的场次按全天显示。</p>'
+            '<div class="campus-run">' + ''.join(markup for _, markup in rows) + '</div></section>')

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "orchestraSlug": "tsinghua-folk-orchestra",
+  "media": [
+    {
+      "id": "tsinghua-folk-orchestra-ensemble",
+      "kind": "photo",
+      "url": "media/ensemble.jpg",
+      "caption": "清华大学学生艺术团民乐队合奏现场",
+      "credit": "清华民乐队介绍来稿配图，摄影者未署名",
+      "sourceUrl": "https://taitai2025.github.io/scores/orchestras/tsinghua-folk-orchestra/#sources",
+      "rights": "站主提供并同意在国乐同台公开展示。照片未注明具体场次和拍摄日期。转载请另行取得摄影者许可。",
+      "publicDisplayApproved": true,
+      "eventIds": [],
+      "width": 3998,
+      "height": 2661
+    }
+  ]
+}

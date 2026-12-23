@@ -7,14 +7,15 @@ X-WR-CALNAME:国乐演出日历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:event-d752c4fc410c39-202701171430@taitai2025.github.io
-DTSTAMP:20261210T035614Z
+DTSTAMP:20261223T073927Z
 DTSTART:20270117T063000Z
 SUMMARY:《好年》新年音乐会
 LOCATION:高雄 · 大东文化艺术中心
-DESCRIPTION:售票方公告最后核验：2026-12-10。仅记录开场时
+DESCRIPTION:售票方公告最后核验：2026-12-23。仅记录开场时
  间，结束时间未填。以主办方最新通知为准。\nOPENTIX 两
  厅院文化生活：https://www.opentix.life/event/2100525514221658113\n
- 节目选摘：龙腾虎跃、春节序曲、苍歌引、百鸟朝凤
+ 节目选摘：龙腾虎跃、春节序曲、苍歌引、百鸟朝凤、
+ 追梦京华、富贵花开、闹花灯
 URL:https://www.opentix.life/event/2100525514221658113
 END:VEVENT
 END:VCALENDAR

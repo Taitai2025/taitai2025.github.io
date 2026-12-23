@@ -1,0 +1,27 @@
+国乐同台 · 网页用字
+
+各字体保留原作者版权。本目录中的四份 WOFF2 文件是用于本站的字符子集，
+按 SIL Open Font License 1.1 分发，完整许可见同目录所列文本文件。
+
+Guoyue Text    霞鹜文楷 GB Regular 1.530
+               LXGW and the Klee Project Authors
+               https://github.com/lxgw/LxgwWenkaiGB/releases/tag/v1.530
+               OFL-wenkai.txt
+
+Guoyue Book    Noto Serif SC, weight 575
+               Adobe
+               https://github.com/notofonts/noto-cjk
+               OFL.txt
+
+Guoyue Ink     Ma Shan Zheng Regular
+               The Ma Shan Zheng Project Authors
+               https://github.com/google/fonts/tree/main/ofl/mashanzheng
+               OFL-ma.txt
+
+Guoyue Roman   Cormorant Garamond, weight 563
+               Christian Thalmann and the Cormorant Project Authors
+               https://github.com/CatharsisFonts/Cormorant
+               OFL-cormorant.txt
+
+首页「国乐同台」四字以个人主页原有的鸿雷行书简体排印，单独调整字距和位置。
+此处不另行提供该书法字体的字库。

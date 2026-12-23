@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-7c5f43d6fdcb11-202704232000@taitai2025.github.io
+DTSTAMP:20261223T080659Z
+DTSTART:20270423T120000Z
+SUMMARY:弦動神州
+LOCATION:香港 · 香港文化中心劇場
+DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Strings-Resound-Acr
+ oss-China.html
+URL:https://www.hkco.org/tc/Concerts/Strings-Resound-Across-China.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-7c5f43d6fdcb11-202704241700@taitai2025.github.io
+DTSTAMP:20261223T080659Z
+DTSTART:20270424T090000Z
+SUMMARY:弦動神州
+LOCATION:香港 · 香港文化中心劇場
+DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n香港中乐团
+  · 音乐会一览：https://www.hkco.org/tc/Concerts/Strings-Resound-Acr
+ oss-China.html
+URL:https://www.hkco.org/tc/Concerts/Strings-Resound-Across-China.html
+END:VEVENT
+END:VCALENDAR
