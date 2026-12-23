@@ -1,312 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-10",
-  "lastRefreshAttemptAt": "2026-12-10T13:02:47+08:00",
+  "asOf": "2026-12-14",
+  "lastRefreshAttemptAt": "2026-12-14T23:39:50+08:00",
   "events": [
-    {
-      "id": "event-95512a2a1af2d8",
-      "title": "“关东汇澜”——院团撷英·非遗传韵室内乐音乐会",
-      "sourceTitle": "“关东汇澜”——院团撷英·非遗传韵室内乐音乐会",
-      "sourceId": "hrbcm-folk-festival-2026-guandong",
-      "sourceName": "哈尔滨音乐学院民乐系 · 演出公告",
-      "sourceUrl": "https://www.hrbcm.edu.cn/info/1052/11129.htm",
-      "starts": [
-        "2026-12-10T19:00+08:00"
-      ],
-      "city": "哈尔滨",
-      "venue": "哈尔滨音乐学院音乐厅",
-      "performer": "沈阳音乐学院、吉林艺术学院、哈尔滨师范大学、黑龙江省歌舞剧院等",
-      "kind": "民族室内乐",
-      "summary": "杨小班鼓吹乐棚与朝鲜族四物乐团队参与演出。",
-      "evidence": "民乐系的 2026-12-05 演出公告列明 2026-12-10T19:00+08:00，哈尔滨音乐学院音乐厅。",
-      "firstVerifiedAt": "2026-12-08T18:37:29+08:00",
-      "verifiedAt": "2026-12-10T11:38:05+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:05+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "a6ac1cb2fcfef3af6427abbb8eabe975b2d9cf6d145b2bd84974e58c2fe2b5f2",
-      "reviewState": "source-verified"
-    },
-    {
-      "id": "event-6dcd6105d74682",
-      "sourceId": "chengdu-orchestra-lesheng-2026",
-      "sourceName": "猫眼演出 · 成都民族乐团场次",
-      "sourceUrl": "https://www.douban.com/event/38197314/",
-      "sourceChannel": "ticketing",
-      "title": "成都民族乐团《乐舞盛世》民族管弦乐音乐会",
-      "sourceTitle": "《乐舞盛世》民族管弦乐音乐会",
-      "performer": "成都民族乐团",
-      "venue": "金沙国际音乐厅",
-      "city": "成都",
-      "starts": [
-        "2026-12-10T19:30+08:00"
-      ],
-      "kind": "民族管弦乐",
-      "evidence": "2026-12-10T19:30+08:00 · 金沙国际音乐厅",
-      "firstVerifiedAt": "2026-11-30T08:50:08+08:00",
-      "verifiedAt": "2026-12-10T11:38:05+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:05+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "492989dd1c596f71f44a7870cee314a1ec88e2d9359aec8eb0024e24812acb58",
-      "reviewState": "source-verified",
-      "programmeHighlights": [
-        "玫瑰狂想曲",
-        "大秧歌",
-        "山歌",
-        "永远的山丹丹",
-        "龙舞",
-        "丰年歌",
-        "火之舞",
-        "锦江春色来天地",
-        "盛世乐舞",
-        "初心"
-      ],
-      "summary": "成都市文化广电旅游局主办。成都民族乐团演出，张鸣、曹波分执上下半场。中阮和唢呐协奏曲分别由刘曼卓、马玮谦演奏。"
-    },
-    {
-      "id": "event-d722e2df9d2f64",
-      "title": "“华韵焕彩”——闭幕式 名家协奏曲专场音乐会",
-      "sourceTitle": "“华韵焕彩”——闭幕式 名家协奏曲专场音乐会",
-      "sourceId": "hrbcm-folk-festival-2026-concertos",
-      "sourceName": "哈尔滨音乐学院民乐系 · 演出公告",
-      "sourceUrl": "https://www.hrbcm.edu.cn/info/1052/11130.htm",
-      "starts": [
-        "2026-12-11T19:00+08:00"
-      ],
-      "city": "哈尔滨",
-      "venue": "哈尔滨音乐学院音乐厅",
-      "performer": "民乐演奏家、俄籍艺术家、哈尔滨音乐学院中俄交响乐团",
-      "kind": "国乐舞台与跨界",
-      "summary": "节庆闭幕专场，民族器乐与交响乐团合作演出协奏曲。",
-      "evidence": "民乐系的 2026-12-05 演出公告列明 2026-12-11T19:00+08:00，哈尔滨音乐学院音乐厅。",
-      "firstVerifiedAt": "2026-12-08T18:37:29+08:00",
-      "verifiedAt": "2026-12-10T11:38:05+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:05+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "cfb25d702cfeac1aa5f9c3630b8c78e7a5bd1d38ce6ec5bb83f6e665f022f1f8",
-      "reviewState": "source-verified"
-    },
-    {
-      "title": "《长乐未央》李心草与中央民族乐团新年音乐会",
-      "sourceTitle": "【开票】李心草X中央民族乐团｜12月11日《长乐未央》新年音乐会国家大剧院如约再起帷",
-      "venue": "国家大剧院·音乐厅",
-      "city": "北京",
-      "starts": [
-        "2026-12-11T19:30+08:00"
-      ],
-      "performer": "中央民族乐团",
-      "kind": "民族管弦乐",
-      "evidence": "2026-12-11T19:30+08:00 · 国家大剧院·音乐厅",
-      "id": "event-c9ef568d08deaf",
-      "sourceId": "cnto",
-      "sourceName": "中央民族乐团 · 演出预告",
-      "sourceUrl": "https://www.cnto.net.cn/ccno/ycyg/202611/be0b3882c55a4029883576b0b2d94793.shtml",
-      "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
-      "verificationMethod": "official-page-parser",
-      "sourceSha256": "6ad853ad3fdc226ef242d69eff31f6b580b40825283567642d750b5307c55df4",
-      "reviewState": "source-verified",
-      "programmeHighlights": [
-        "明月三章",
-        "津津有味",
-        "征程",
-        "我的祖国"
-      ],
-      "summary": "李心草指挥，唐峰担任二胡独奏。音乐会将首演二胡与乐队作品《征程》。"
-    },
-    {
-      "id": "event-badae2a7d59450",
-      "sourceId": "hubei-tourism-wuhan-jianghan-2026",
-      "sourceName": "湖北旅游 · 公开演出公告",
-      "sourceUrl": "https://weibo.com/ttarticle/p/show?id=2309405373453313638685",
-      "title": "《江汉潮声》交响组曲音乐会",
-      "sourceTitle": "江汉潮声",
-      "city": "武汉",
-      "venue": "武汉琴台音乐厅",
-      "starts": [
-        "2026-12-11T19:30+08:00"
-      ],
-      "kind": "民族器乐跨界",
-      "performer": "武汉爱乐乐团，指挥傅人长",
-      "summary": "九章交响组曲配有民族器乐独奏。马可演奏二胡、京胡，艾鹏飞演奏古琴，沈子钰演奏中提琴。",
-      "programmeHighlights": [
-        "序曲《长江汉江》",
-        "终曲《江汉潮声》"
-      ],
-      "evidence": "湖北旅游公开公告中的演出时间、场馆与演奏者。",
-      "firstVerifiedAt": "2026-12-08T21:02:24+08:00",
-      "verifiedAt": "2026-12-10T11:38:05+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:05+08:00",
-      "sourceSha256": "391b82709d0de6d46950e56eb8c05af574da9909e4ae792f8625982a4d93112e",
-      "verificationMethod": "official-page-manual",
-      "reviewState": "source-verified"
-    },
-    {
-      "id": "event-c0543f196bc239",
-      "sourceId": "xinjiang-silk-road-2026",
-      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
-      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
-      "title": "民族管弦乐《山西印象》",
-      "sourceTitle": "民族管弦乐《山西印象》",
-      "performer": "山西省歌舞剧院民族乐团",
-      "venue": "乌鲁木齐文化中心音乐厅",
-      "city": "乌鲁木齐",
-      "starts": [
-        "2026-12-11T21:00+08:00",
-        "2026-12-12T21:00+08:00"
-      ],
-      "kind": "民族管弦乐",
-      "evidence": "2026-12-11T21:00+08:00 / 2026-12-12T21:00+08:00 · 乌鲁木齐音乐厅。同一公告正文列出完整场馆名称。",
-      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
-      "verifiedAt": "2026-12-10T11:38:07+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:07+08:00",
-      "verificationMethod": "official-poster-manual",
-      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
-      "reviewState": "source-verified",
-      "sourceEntry": "shan-xi-yin-xiang"
-    },
-    {
-      "id": "event-dd287823246565",
-      "sourceId": "xinjiang-silk-road-2026",
-      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
-      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
-      "title": "《伊州乐》民族管弦音乐会",
-      "sourceTitle": "《伊州乐》民族管弦音乐会",
-      "performer": "新疆艺术剧院民族乐团",
-      "venue": "新疆艺术剧院剧场",
-      "city": "乌鲁木齐",
-      "starts": [
-        "2026-12-11T21:00+08:00",
-        "2026-12-12T21:00+08:00"
-      ],
-      "kind": "民族管弦乐",
-      "evidence": "2026-12-11T21:00+08:00 / 2026-12-12T21:00+08:00 · 新疆艺术剧院剧场",
-      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
-      "verifiedAt": "2026-12-10T11:38:07+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:07+08:00",
-      "verificationMethod": "official-poster-manual",
-      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
-      "reviewState": "source-verified",
-      "sourceEntry": "yi-zhou-yue"
-    },
-    {
-      "id": "event-ce340d61869938",
-      "sourceId": "xinjiang-silk-road-2026",
-      "sourceName": "中国新疆丝绸之路音乐季 · 主办方排期海报",
-      "sourceUrl": "https://www.btzx.com.cn/web/2026/11/23/ARTI1795401079115660.html",
-      "title": "《牧歌与诗》民族交响融合音乐会",
-      "sourceTitle": "《牧歌与诗》民族交响融合音乐会",
-      "performer": "伊犁州歌舞剧院民族乐团",
-      "venue": "伊犁大剧院",
-      "city": "伊宁",
-      "starts": [
-        "2026-12-11T21:00+08:00",
-        "2026-12-12T21:00+08:00"
-      ],
-      "kind": "国乐舞台与跨界",
-      "evidence": "2026-12-11T21:00+08:00 / 2026-12-12T21:00+08:00 · 伊犁大剧院",
-      "firstVerifiedAt": "2026-11-30T03:13:41+08:00",
-      "verifiedAt": "2026-12-10T11:38:07+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:07+08:00",
-      "verificationMethod": "official-poster-manual",
-      "sourceSha256": "4c8e1388687fe54dfe5dd653f09824dd278b4d01d28f7e0317a634e757d80658",
-      "reviewState": "source-verified",
-      "sourceEntry": "mu-ge-yu-shi"
-    },
-    {
-      "id": "event-8eb4d52e08795b",
-      "sourceId": "chengdu-yongling-tianzi-xuntang-2026",
-      "sourceName": "成都永陵博物馆 · 官方微博演出预告",
-      "sourceUrl": "https://m.weibo.cn/2/detail/5372440129573028",
-      "title": "《寻唐记》天姿国乐四季音乐会·冬之藏",
-      "sourceTitle": "《寻唐记》年末音乐会开票",
-      "starts": [
-        "2026-12-12T19:30+08:00"
-      ],
-      "city": "成都",
-      "venue": "四川交响音乐厅",
-      "performer": "四川交响乐团天姿国乐",
-      "kind": "民族室内乐",
-      "summary": "四季音乐会冬季专场，以成都永陵石刻中的唐代乐舞为创作线索。",
-      "evidence": "2026-12-12T19:30+08:00 · 四川交响音乐厅",
-      "firstVerifiedAt": "2026-12-08T16:11:33+08:00",
-      "verifiedAt": "2026-12-10T11:38:06+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:06+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "30cc66e2bc73f7817d1705acd57d31485ded80f0a459ba687196afa9fba7b5f5",
-      "reviewState": "source-verified"
-    },
-    {
-      "sourceName": "重庆市文化和旅游发展委员会 · 12月演出表",
-      "sourceUrl": "https://whlyw.cq.gov.cn/zjwl/yzq_486357/zyycyg/202612/t20261204_16531538.html",
-      "title": "《童年·记忆》动漫视听音乐会",
-      "sourceTitle": "《童年·记忆》动漫视听音乐会",
-      "performer": "",
-      "venue": "重庆国泰艺术中心·大剧场",
-      "city": "重庆",
-      "starts": [
-        "2026-12-12T19:30+08:00"
-      ],
-      "kind": "国乐舞台与跨界",
-      "summary": "以国乐演绎动画经典、唤起童年记忆的专题音乐会。",
-      "evidence": "重庆市文化旅游委 2026-12-04 发布的 12月演出表逐行列出标题、12月12日19:30、重庆国泰艺术中心大剧场；简介明确为国乐演绎。",
-      "firstVerifiedAt": "2026-12-08T21:33:06+08:00",
-      "verifiedAt": "2026-12-10T11:38:06+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:06+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "eccc4796b42186c8e6e95bbc6b4de9e63f266a922e551016ca63dbc75ea7d28c",
-      "reviewState": "source-verified",
-      "programmeHighlights": [],
-      "sourceEntry": "2026-12-12-tongnian-jiyi",
-      "id": "event-4f8003432d1ea7",
-      "sourceId": "cq-culture-december-2026"
-    },
-    {
-      "id": "event-dcfc23a75ecc34",
-      "sourceId": "ncpa-beijing-arts-weekend-2026-27",
-      "sourceName": "国家大剧院 · 北京艺术中心河畔时光",
-      "sourceUrl": "https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/",
-      "title": "国韵流芳——中央民族大学音乐学院民乐专场音乐会",
-      "sourceTitle": "国韵流芳——中央民族大学音乐学院民乐专场音乐会",
-      "performer": "中央民族大学音乐学院民族管弦乐团",
-      "venue": "北京艺术中心·音乐厅",
-      "city": "北京",
-      "starts": [
-        "2026-12-13T14:30+08:00"
-      ],
-      "kind": "民族管弦乐",
-      "evidence": "2026-12-13T14:30+08:00 · 北京艺术中心·音乐厅",
-      "firstVerifiedAt": "2026-11-30T07:41:58+08:00",
-      "verifiedAt": "2026-12-10T11:38:06+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:06+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "54da321c9b0173143287d60e30481776464312618828dbc4416fe4f287ed605b",
-      "reviewState": "source-verified",
-      "sourceEntry": "minzu-university"
-    },
-    {
-      "sourceId": "beijing-culture-list-2026-dec13-stage-giants",
-      "sourceName": "北京市文化和旅游局 · 当周演出信息",
-      "sourceUrl": "https://whlyj.beijing.gov.cn/spxx/content/202305/t20230519_3108207.html",
-      "title": "“舞台巨人”经典民族管弦乐作品音乐会",
-      "starts": [
-        "2026-12-13T19:30+08:00"
-      ],
-      "performer": "中国广播民族乐团",
-      "city": "北京",
-      "venue": "国家大剧院·音乐厅",
-      "kind": "民族管弦乐",
-      "summary": "列于北京市文化和旅游局 12 月 7 日至 13 日演出信息第 221 项。",
-      "id": "event-070b87cf67278e",
-      "sourceTitle": "“舞台巨人”经典民族管弦乐作品音乐会",
-      "evidence": "2026-12-13T19:30+08:00 · 国家大剧院·音乐厅",
-      "firstVerifiedAt": "2026-12-08T14:10:45+08:00",
-      "verifiedAt": "2026-12-10T11:38:06+08:00",
-      "lastAttemptAt": "2026-12-10T11:38:06+08:00",
-      "verificationMethod": "official-page-manual",
-      "sourceSha256": "4736fb973e39e313e850e1fc9bb342387ebe7515e5bb0e32b8bc4c70a97d7a5d",
-      "reviewState": "source-verified"
-    },
     {
       "id": "event-400f4f7725de65",
       "sourceId": "syopera-libo-works-dec-2026",
@@ -354,10 +50,10 @@
       "evidence": "2026-12-16T20:00+08:00 · 星海音乐厅·室内乐演奏厅；场馆正式场次及节目公告",
       "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
       "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "sourceSha256": "fa2dce9f73d62ecadd82857fb6b6ef2cc0bc0dbdb1eafcca8a674b1ca0274b4f",
       "verificationMethod": "official-page-manual",
-      "reviewState": "source-verified",
+      "reviewState": "needs-review",
       "sourceEntry": "22047"
     },
     {
@@ -491,10 +187,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Passing-The-Torch.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "a87d4dd005ac6126fff7bb280dcad3fa12fe7465a3f4a65b162f225b29b9247b",
+      "sourceSha256": "2b586f551bedb95df9a21ac4405650906d4f7b77c7b79e710f7861f11d2c6d0f",
       "reviewState": "source-verified"
     },
     {
@@ -547,8 +243,8 @@
       ],
       "evidence": "2026-12-19T15:00+08:00 · 深圳音乐厅二楼金树大厅；场馆正式场次及节目公告",
       "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "sourceSha256": "ed1edf0f517468b1ba0aac7c61f42816bc0dafb2be9fe400d83295b73358068d",
       "verificationMethod": "official-page-manual",
       "reviewState": "source-verified"
@@ -569,11 +265,12 @@
       "sourceName": "北京大学百周年纪念讲堂 · 音乐",
       "sourceUrl": "https://hall.pku.edu.cn/hdgp/zxyc/l/d33bcd704b4840eb99919e8f788aa5eb.htm",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "40b9c902d5769a589d742028be2764fc420984798e56e05284cb39341116bc25",
       "reviewState": "source-verified",
+      "summary": "公告列有校外票价。校外观众请按讲堂流程实名预约，由北大东南门凭有效身份证件核验入校。",
       "programmeHighlights": [
         "春节序曲",
         "逐梦",
@@ -582,8 +279,7 @@
         "炎黄风情·江南雨丝",
         "二泉映月",
         "丝竹交响"
-      ],
-      "summary": "公告列有校外票价。校外观众请按讲堂流程实名预约，由北大东南门凭有效身份证件核验入校。"
+      ]
     },
     {
       "sourceName": "重庆市文化和旅游发展委员会 · 12月演出表",
@@ -690,7 +386,7 @@
     },
     {
       "title": "青少好聲音Ⅺ－TCO青少年國樂團音樂會",
-      "sourceTitle": "20261220【溫馨飛魔力系列】青少好聲音Ⅺ－TCO青少年國樂團音樂會",
+      "sourceTitle": "青少好聲音Ⅺ－TCO青少年國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -704,10 +400,10 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=82B9A2F2F6175C82&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:15:39+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "b838025ae2f94396f77dfde7790dbde02cb7d2a793176750576127557f2d7b88",
+      "sourceSha256": "8c411ac3d4ae9fad7cadeb9b1d34c9437997c221344049486089d4f7b6bb9ab1",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "青銅樂舞",
@@ -761,10 +457,10 @@
       "sourceName": "郑州大学 · 校园演出通知",
       "sourceUrl": "https://www.zzu.edu.cn/info/1442/89603.htm",
       "firstVerifiedAt": "2026-12-08T14:26:50+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "d90318f63b51cf7ff3dc009e324f59cc643dcf07bd1673c1799e876d67d96137",
+      "sourceSha256": "70950136b22d4cae6b61a4f89637a6662962d8989857d3036ba32a4e99af3329",
       "reviewState": "source-verified",
       "summary": "郑州大学迎新年系列校园专场，入场安排以校方通知为准。"
     },
@@ -816,8 +512,8 @@
       "sourceName": "澳门伦敦人 · 官方演出公告",
       "sourceUrl": "https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "ca8324d3b01d4d969a4cfba885ed0662af6902b6c5758ba7f670639baea3b62e",
       "reviewState": "source-verified"
@@ -861,10 +557,10 @@
       "sourceName": "台北市立国乐团 · 官方演出信息",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E25D586D5E5D&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "3861ff9ae6f6132c7a77a4fe18b1a916d9054f41fbe3c4c0a1961449dc12c56c",
+      "sourceSha256": "20190033a7a18b21f3dc8252e608ec9791c4b474caadbdcbdc61843addb04a46",
       "reviewState": "source-verified"
     },
     {
@@ -959,7 +655,7 @@
     },
     {
       "title": "少年國樂魔法師XV－TCO少年國樂團音樂會",
-      "sourceTitle": "20261227【溫馨飛魔力系列】少年國樂魔法師XV－TCO 少年國樂團音樂會",
+      "sourceTitle": "少年國樂魔法師XV－TCO少年國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -973,10 +669,10 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=8B0854945AF4577E&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:15:42+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "3eae49561fdccda53da6bfc75ec49f9a2538380b6e574d2c05b44c2b126efdf1",
+      "sourceSha256": "c3dbfc2528702872d1e316f03f258e8f89d6953b878fb4ae0435ce48f0ef9d9d",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "慶典序曲",
@@ -1322,10 +1018,10 @@
       "evidence": "2026-12-31T20:00+08:00 · 星海音乐厅·交响乐演奏大厅；场馆正式场次及节目公告",
       "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
       "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "sourceSha256": "e4b2726f789fc8e05c20aaec26399f6f9aa315773162dc2a6187ee5e5716011b",
       "verificationMethod": "official-page-manual",
-      "reviewState": "source-verified",
+      "reviewState": "needs-review",
       "sourceEntry": "22095"
     },
     {
@@ -1344,11 +1040,12 @@
       "sourceName": "上海普陀文旅 · 海心剧院演出公告",
       "sourceUrl": "https://www.shpt.gov.cn/wlj-zfbm/xwdt-wlj/20261126/974767.html",
       "firstVerifiedAt": "2026-11-30T03:17:05+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "340f7d2710f364f1297e6887d5df0c4ea721d7ee10231783c6c83740638a978d",
       "reviewState": "source-verified",
+      "summary": "海心剧院开幕首演。节目以场馆演出为准。",
       "programmeHighlights": [
         "《命运》（选段）",
         "《月光》（选段）",
@@ -1356,8 +1053,7 @@
         "《太空流水》",
         "《九-酒-久》（合唱协奏曲）",
         "《欢乐颂》"
-      ],
-      "summary": "海心剧院开幕首演。节目以场馆演出为准。"
+      ]
     },
     {
       "title": "《国风雅韵·鼓乐齐鸣》2027新年民族交响音乐会",
@@ -1502,7 +1198,7 @@
     },
     {
       "title": "樂韻飛揚－郭勇德 & TCO",
-      "sourceTitle": "20270109【名家系列】樂韻飛揚－郭勇德 & TCO",
+      "sourceTitle": "樂韻飛揚－郭勇德 & TCO",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -1516,10 +1212,10 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=5364532BD49FD13E&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:42+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "dfecdf516597abb02429210fff77859762422185d8954d59458a718fabcddf02",
+      "sourceSha256": "793fe3f32b7587a2081bb3b41a39f64caca5fb3d33cc235c9cf19e5ac3a62a0c",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "山水頌",
@@ -1586,9 +1282,9 @@
       ],
       "evidence": "2027-01-13T20:00+08:00 · 星海音乐厅·室内乐演奏厅；场馆正式场次及节目公告",
       "firstVerifiedAt": "2026-12-08T19:26:09+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
-      "sourceSha256": "628d242a816212a60e13c6bf7234ea001bec32c3e75a25cba3c3d9bce46461e7",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
+      "sourceSha256": "8724d8c0dde9e802929c728a3ef0ba90a20c29faa6876141f0ee491e230c7bfe",
       "verificationMethod": "official-page-manual",
       "reviewState": "source-verified",
       "sourceEntry": "22048"
@@ -1610,10 +1306,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Commander-Hu.html",
       "firstVerifiedAt": "2026-11-30T00:50:43+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "a828881b7e7407412c58c45df8ea0357946ee490bff1a6945e5374936f55ce07",
+      "sourceSha256": "838911f8e24374df27c725c66d75458ade9f252213e474077be179e50ac5adfa",
       "reviewState": "source-verified"
     },
     {
@@ -1631,10 +1327,10 @@
       "summary": "五部作品的民族管弦乐专场，含打击协奏曲、琵琶与二胡双协奏曲，以及关廼忠第四交响乐台湾首演。",
       "evidence": "官方活动页列明2027/01/16 14:30、臺灣戲曲中心大表演廳，并逐项列出五部作品与演出团队。",
       "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "8ad085d332c523b27af6298c1c9566e26eb9987a98c39aa1749ec74fb2d3ff8a",
+      "sourceSha256": "d5886678d2dba8e1d96834ce46acc09ffd930df5adaa34ff80019a2519e361be",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "風馳",
@@ -1701,7 +1397,7 @@
     },
     {
       "title": "無界．旅人Ⅵ－莊東杰 & TCO",
-      "sourceTitle": "20270123【名家系列】無界．旅人Ⅵ－莊東杰 & TCO",
+      "sourceTitle": "無界．旅人Ⅵ－莊東杰 & TCO",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -1715,17 +1411,17 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=B7691AD5BF47006D&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:48+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "15e2fbdf9699d9ff8e24067f87a5c0bf0ca6e7715d14b85eecea0605f6b06bbb",
+      "sourceSha256": "50c1b520c1376876440f50aa939b2fe009adc89ff5b70281942ab00984a2477c",
       "reviewState": "source-verified",
+      "summary": "莊東杰指挥，莊子慧演奏琵琶，王于真演奏筝。节目包括《七彩之和》组曲。",
       "programmeHighlights": [
         "雲湧阿里山",
         "晚秋",
         "山河頌"
-      ],
-      "summary": "莊東杰指挥，莊子慧演奏琵琶，王于真演奏筝。节目包括《七彩之和》组曲。"
+      ]
     },
     {
       "title": "周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前⾳樂會",
@@ -1743,10 +1439,10 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Zhou--Qin--Han--Tang.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "019e67e1c5d402b96c78ba1e0d4924bd69d82901291918211436b2e9a708431b",
+      "sourceSha256": "120ab2b745ff75962314e231550046058bd44f5c01ae9a535aea297d42af90a3",
       "reviewState": "source-verified"
     },
     {
@@ -1776,7 +1472,7 @@
     },
     {
       "title": "國樂尋音－TCO市民國樂團音樂會",
-      "sourceTitle": "20270130【溫馨飛魔力系列】國樂尋音－TCO市民國樂團音樂會",
+      "sourceTitle": "國樂尋音－TCO市民國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -1790,18 +1486,18 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=330D14B519E533C8&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:50+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "14af64a9035b28a77d650d642706c92c75980ab2e06c7f891a9feeaf317108eb",
+      "sourceSha256": "8b3c49a92bc91457233cd8f217ba4757b26acdadf6ff158d6e3b8cc16e602626",
       "reviewState": "source-verified",
+      "summary": "許益誠担任二胡独奏，羅方妤演奏笛子协奏曲《白蛇传》第一乐章〈许白结缘〉。",
       "programmeHighlights": [
         "詠江南",
         "溟",
         "弦意嶺南",
         "澳門印象"
-      ],
-      "summary": "許益誠担任二胡独奏，羅方妤演奏笛子协奏曲《白蛇传》第一乐章〈许白结缘〉。"
+      ]
     },
     {
       "title": "2027香港青年中乐团周年音乐会「中乐珍选」",
@@ -1819,8 +1515,8 @@
       "sourceName": "香港康文署音乐事务处",
       "sourceUrl": "https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2027YCO.html",
       "firstVerifiedAt": "2026-12-08T14:58:46+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "647570a843a8bae22055c37a25b4ff3c258229ba04723b81b159094d4dc02048",
       "reviewState": "source-verified",
@@ -1964,10 +1660,10 @@
       "summary": "传统经典与新作交织的新春专场，包含太鼓与国乐合作以及大提琴、唢呐协奏。",
       "evidence": "乐团演出详情页主信息列明2027.02.20、19:30、中壢藝術館音樂廳；官方乐季公告亦一致。",
       "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "3b2df61932dd32e7b06b6358896519e7832bb67cacdbb283bc28d427bb462793",
+      "sourceSha256": "90f93cd59780aefc9405e961e81bc0edc191a49306a60c322b97b2667533cea4",
       "reviewState": "source-verified",
       "programmeHighlights": [],
       "sourceId": "taoyuan-orchestra-spring-2027",
@@ -1989,8 +1685,8 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/Musics-From-The-Heart---Budding-Composers.html",
       "firstVerifiedAt": "2026-11-30T00:54:47+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "f6c4bf3215b832329465e6c3e64a932b3fa14261db786da988df75dfeae08d93",
       "reviewState": "source-verified"
@@ -2011,15 +1707,15 @@
       "sourceName": "香港中乐团 · 音乐会一览",
       "sourceUrl": "https://www.hkco.org/tc/Concerts/The-Flower-Princess.html",
       "firstVerifiedAt": "2026-12-07T17:50:45+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "82845ecaed18da453283e426f0d13a10945689ec61eee111805471e1f51c6c85",
       "reviewState": "source-verified"
     },
     {
       "title": "墨染絲弦－2027臺北市傳統藝術季開幕音樂會",
-      "sourceTitle": "20270324【名家系列】墨染絲弦－2027臺北市傳統藝術季開幕音樂會",
+      "sourceTitle": "墨染絲弦－2027臺北市傳統藝術季開幕音樂會",
       "venue": "臺北國家音樂廳",
       "city": "台北",
       "starts": [
@@ -2033,17 +1729,17 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=AEE3FDE30031670B&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:52+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "55be715c1ef8a65f7c3487bd7682b7d4f1e1cc632e89b6a2cd749dba93c2073f",
+      "sourceSha256": "7e4ec595583a606c29daa8dbd8697278bf56fdd9fe66169525e9e8f5b72a2817",
       "reviewState": "source-verified",
+      "summary": "苏文庆指挥台北市立国乐团，与合唱团一同演出。导聆从 18:50 开始，音乐会 19:30 开场。",
       "programmeHighlights": [
         "香蕉熟了",
         "荔枝紅了",
         "美麗的藍海故鄉"
-      ],
-      "summary": "苏文庆指挥台北市立国乐团，与合唱团一同演出。导聆从 18:50 开始，音乐会 19:30 开场。"
+      ]
     },
     {
       "id": "event-302cc5c2e69388",
@@ -2099,7 +1795,7 @@
     },
     {
       "title": "史詩與交響－TCO學院國樂團音樂會",
-      "sourceTitle": "20270327【溫馨飛魔力系列】史詩與交響－TCO學院國樂團音樂會",
+      "sourceTitle": "史詩與交響－TCO學院國樂團音樂會",
       "venue": "臺北市中山堂中正廳",
       "city": "台北",
       "starts": [
@@ -2113,10 +1809,10 @@
       "sourceName": "臺北市立國樂團 · 官方演出公告",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=108CCC65A6763293&sms=778856C209BCE527",
       "firstVerifiedAt": "2026-12-10T10:14:55+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "d93613948ef305520d6376c4d4c951104c3c0dedfeedb03a27079d22d5eab5c8",
+      "sourceSha256": "9d5fd4b57867bd6c6ef21eadfc6eb645cbf377bbc236121e24845bb0f48c7ba1",
       "reviewState": "source-verified",
       "programmeHighlights": [
         "太行印象",
@@ -2140,10 +1836,10 @@
       "summary": "桃園之星系列青年演奏家专场，包含二胡、古筝演奏与双阮协奏。",
       "evidence": "官方独立详情列明2027.03.28、14:30、中壢藝術館音樂廳，官方乐季与主办方OPENTIX详情交叉一致。",
       "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
-      "verifiedAt": "2026-12-10T11:48:31+08:00",
-      "lastAttemptAt": "2026-12-10T11:48:31+08:00",
+      "verifiedAt": "2026-12-14T23:39:50+08:00",
+      "lastAttemptAt": "2026-12-14T23:39:50+08:00",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "9d7836b2fd2aa67979af2cb02469a1fe96a56b5d3a46f09e2821145ad5d870a7",
+      "sourceSha256": "39cbdb5d47cf98b6e7df0cb4652e7000b89834110e8f8d6cf1d5f446e0b8fc58",
       "reviewState": "source-verified",
       "programmeHighlights": [],
       "sourceId": "taoyuan-orchestra-young-stars-2027",
