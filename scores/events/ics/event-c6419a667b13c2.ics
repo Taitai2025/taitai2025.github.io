@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-c6419a667b13c2-202701051930@taitai2025.github.io
+DTSTAMP:20261226T092810Z
+DTSTART:20270105T113000Z
+SUMMARY:中央民族乐团民族管弦乐音乐会《和·万象》
+LOCATION:北京 · 国家大剧院·音乐厅
+DESCRIPTION:排期交叉核对：2026-12-26。仅记录开场时间，结
+ 束时间未填。以主办方最新通知为准。\n中央民族乐团 ·
+  《和·万象》首演公告：https://www.cnto.net.cn/ccno/ycyg/202612/
+ 9e90fc27ded54ec7b394f474daeb7f7c.shtml\\n国家大剧院 · 演出排期
+ ：https://www.chncpa.org/\n节目选摘：爨、万象、和
+URL:https://www.cnto.net.cn/ccno/ycyg/202612/9e90fc27ded54ec7b394f474daeb7f
+ 7c.shtml
+END:VEVENT
+END:VCALENDAR

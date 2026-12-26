@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-bd33a60b5ebb25-202706051930@taitai2025.github.io
+DTSTAMP:20261226T092840Z
+DTSTART:20270605T113000Z
+SUMMARY:今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ
+LOCATION:台北 · 臺北市中山堂中正廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ：
+ https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A89ABD3F
+ 317F632A&sms=778856C209BCE527\n节目选摘：流水、流水操、胡笳
+ 十八拍、文王操、酒狂、梅花三弄、瀟湘水雲
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A89AB
+ D3F317F632A&sms=778856C209BCE527
+END:VEVENT
+END:VCALENDAR

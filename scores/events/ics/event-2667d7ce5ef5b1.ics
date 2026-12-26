@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-2667d7ce5ef5b1-202705151930@taitai2025.github.io
+DTSTAMP:20261226T092832Z
+DTSTART:20270515T113000Z
+SUMMARY:決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ：https:
+ //www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F68EC91EBAF86A
+ B4&sms=778856C209BCE527\n节目选摘：Choice.exe、年少、Cyber city
+ 、Hidden Accord
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F68EC
+ 91EBAF86AB4&sms=778856C209BCE527
+END:VEVENT
+END:VCALENDAR

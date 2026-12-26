@@ -44,7 +44,7 @@ CITY_VENUES = {
     '杭州': '杭州', '武汉': '武汉', '西安': '西安', '宁波': '宁波', '长沙': '长沙',
     '乌鲁木齐': '乌鲁木齐', '新疆艺术剧院剧场': '乌鲁木齐', '伊犁大剧院': '伊宁',
     '大东文化艺术中心': '高雄', '卫武营音乐厅': '高雄', '沙田大会堂演奏厅': '香港',
-    '郑州大学': '郑州', '星海音乐厅': '广州',
+    '郑州大学': '郑州', '星海音乐厅': '广州', '屏東演藝廳': '屏东',
 }
 
 def read_json(path):
@@ -265,6 +265,25 @@ def parse_official(html, source):
             performer=re.sub(r'^演出[:：]\s*','',performers[0])
         if not KEYWORDS.search(title):
             return None
+    elif adapter == 'tco-programme':
+        # A reviewed detail page can contain multiple performances plus
+        # ticket-sale times or an earlier pre-concert talk. Reverify only
+        # an unchanged programme, using the schedule above the price list.
+        page = root.find(lambda n:n.has('page-content'))
+        essay = page.find(lambda n:n.has('essay')) if page else None
+        if not essay:
+            return None
+        source_title = text_of(page,'title')
+        body = essay.text()
+        schedule, marker, _ = body.partition('票價')
+        if (source_title != source['sourceTitle'] or not marker
+                or programme_digest([essay]) != source['approvedProgrammeSha256']
+                or re.search(r'取消|延期|改期|停演|暫停', source_title + body)):
+            return None
+        title, venue = source['title'], source['venue']
+        if not schedule.rstrip().endswith(venue):
+            return None
+        starts = parse_dates(schedule)
     elif adapter == 'tco':
         n = root.find(lambda n:n.has('page-content'))
         if not n:
@@ -615,6 +634,9 @@ def update_records(previous, sources, fetch, now, *, post=None):
     latest_new_day = (cutoff + timedelta(days=180)).date()
     old={event_source_key(row):row.copy() for row in previous.get('events',[])}
     records=dict(old); report=[]; checked_urls=set()
+    # A listing can rediscover an individually checked programme. Give the
+    # specific source priority, including cases checked against two notices.
+    assigned = {source_key(s['url']) for s in sources if s['mode'] != 'discover'}
     for source in sources:
         source_report={'id':source['id'],'url':source['url'],'mode':source['mode'],'checkedAt':now,'eventsVerified':0,'errors':[]}
         if source['mode'] == 'recheck':
@@ -646,7 +668,7 @@ def update_records(previous, sources, fetch, now, *, post=None):
             source_report['detailCount']=len(by_source)
             for url in list(by_source.values())[:source.get('maxDetails',8)+8]:
                 key=(source_key(url),'')
-                if key in checked_urls:
+                if key in checked_urls or (source['mode']=='discover' and key[0] in assigned):
                     continue
                 checked_urls.add(key)
                 try:
@@ -839,7 +861,7 @@ def build_programme_archive(api, events, cutoff):
         programme = event.get('programmeHighlights', [])
         years = '|'.join(sorted({start[:4] for start in event['starts']}))
         search = ' '.join(filter(None, [event['title'], event.get('sourceTitle'), event['city'], event['venue'],
-                                       event['performer'], event['kind'], *programme, *event['starts']]))
+                                       event['performer'], event['kind'], event.get('summary'), *programme, *event['starts']]))
         controls = f'data-entry data-city="{text(event["city"])}" data-year="{years}" data-search="{text(search)}"'
         highlights = f'<p>节目选摘 · {text("、".join(programme))}</p>' if programme else ''
         summary = f'<p>{text(event["summary"])}</p>' if event.get('summary') else ''

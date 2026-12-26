@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-60ee5a4fea02f5-202702081430@taitai2025.github.io
+DTSTAMP:20261226T091944Z
+DTSTART:20270208T063000Z
+SUMMARY:刘西站与北京民族乐团玖乐室内乐组合新春音乐会
+LOCATION:北京 · 台湖剧场（北京市通州区）
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n国家大剧院
+  · 台湖剧场新春音乐会排期：https://www.chncpa.org/yshd/\n节
+ 目选摘：欢沁、新赛马、牧民新歌、百鸟朝凤、花好月
+ 圆
+URL:https://www.chncpa.org/yshd/
+END:VEVENT
+END:VCALENDAR

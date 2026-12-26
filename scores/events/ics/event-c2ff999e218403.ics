@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-c2ff999e218403-202702071430@taitai2025.github.io
+DTSTAMP:20261226T091943Z
+DTSTART:20270207T063000Z
+SUMMARY:刘西站与北京民族乐团京玺乐队新春音乐会
+LOCATION:北京 · 台湖剧场（北京市通州区）
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n国家大剧院
+  · 台湖剧场新春音乐会排期：https://www.chncpa.org/yshd/\n节
+ 目选摘：秋水长天、小河淌水、新编夜深沉、山村来了
+ 售货员、又见国风、百鸟朝凤
+URL:https://www.chncpa.org/yshd/
+END:VEVENT
+END:VCALENDAR

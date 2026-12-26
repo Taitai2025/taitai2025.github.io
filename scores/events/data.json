@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRefreshAttemptAt": "2026-12-23T16:16:33+08:00",
+  "lastRefreshAttemptAt": "2026-12-26T19:56:33+08:00",
   "scope": "按主办单位、场馆公告和公开票务信息选录。仅收录有明确日期、开演时间及场地的演出。",
   "events": [
     {
@@ -1010,7 +1010,8 @@
         "七仙女",
         "胡笳十八拍",
         "梁山伯與祝英台"
-      ]
+      ],
+      "summary": "瞿春泉指挥，黄永明演奏古琴，水文君、罗晶演奏筝，黄安源、黄晨达演奏高胡。"
     },
     {
       "sourceId": "yuyao-folk-songs-2026",
@@ -1164,7 +1165,8 @@
         "流浪者之歌",
         "楚頌",
         "春"
-      ]
+      ],
+      "summary": "欧子绮演奏笛，董衣珊演奏琵琶，李若嘉演奏柳琴，陈湘颖演奏二胡。"
     },
     {
       "title": "乐脉光流",
@@ -1314,6 +1316,29 @@
       "summary": "节目依售票页公布，包括竹笛协奏《楚颂》、古筝协奏《如是》与《太阳颂》。"
     },
     {
+      "title": "彭修文大师专场音乐会",
+      "sourceTitle": "彭修文大师专场音乐会",
+      "venue": "东图影剧院",
+      "city": "北京",
+      "starts": [
+        "2026-12-28T19:30+08:00"
+      ],
+      "performer": "东方龙国乐团",
+      "kind": "民族音乐会",
+      "id": "event-ae3a74ae2d86d1",
+      "sourceId": "beijing-week-20261228",
+      "sourceName": "北京市文化和旅游局 · 12月28日至1月3日北京商业演出信息",
+      "sourceUrl": "https://whlyj.beijing.gov.cn/ggfw/wh/202009/t20200904_1997492.html",
+      "sourceEntry": "peng-xiuwen",
+      "evidence": "2026-12-28T19:30+08:00 · 东图影剧院 · 周表第39项",
+      "firstVerifiedAt": "2026-12-26T17:17:20+08:00",
+      "verifiedAt": "2026-12-26T17:17:20+08:00",
+      "lastAttemptAt": "2026-12-26T17:17:20+08:00",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "d58efd466746f308bce83d85f823958db215dd0ac819596f51ce0b0a43d7bbb6"
+    },
+    {
       "id": "event-4f3c51fe3e9bef",
       "sourceId": "dec10c-hangzhou-tangshi-songci-20261228",
       "sourceName": "大麦 · 浙江音乐厅具体场次公告",
@@ -1362,9 +1387,9 @@
       "sourceChannel": "ticketing",
       "sourceTitle": "【成都】重庆民族乐团2027新年音乐会",
       "verificationMethod": "official-page-manual",
-      "reviewState": "needs-review",
-      "verifiedAt": "2026-12-10T12:38:07+08:00",
-      "sourceSha256": "4a0d82caca9ebec3596d9faeb909cb484608834692dc83d13739a6d5693887b0",
+      "reviewState": "source-verified",
+      "verifiedAt": "2026-12-26T19:56:33+08:00",
+      "sourceSha256": "490c2ae0c5404debed0b39ee2d952dce0c946730345c7a12f42118a612f7553a",
       "programmeHighlights": [
         "龙跃东方",
         "云南音诗 IV·火把节",
@@ -1378,7 +1403,7 @@
       "id": "event-09a33889926c9b",
       "sourceId": "dec10-chongqing-national-chengdu",
       "firstVerifiedAt": "2026-12-10T12:38:07+08:00",
-      "lastAttemptAt": "2026-12-23T16:16:33+08:00",
+      "lastAttemptAt": "2026-12-26T19:56:33+08:00",
       "evidence": "2026-12-29T19:30+08:00 · 四川交响音乐厅"
     },
     {
@@ -1443,6 +1468,29 @@
         "previousVerification": "2026-12-10T10:53:29+08:00",
         "sha256": "212bffd087b19b0cebb130ed79d4a77d0ca8a0b276f2096cc3f75f283f8ac01c"
       }
+    },
+    {
+      "title": "2027古琴新年音乐会",
+      "sourceTitle": "2027古琴新年音乐会",
+      "venue": "北京湖广会馆",
+      "city": "北京",
+      "starts": [
+        "2026-12-31T19:30+08:00"
+      ],
+      "performer": "徐君跃、朱默涵、马维衡等",
+      "kind": "民族器乐专场",
+      "id": "event-9bab9b03530115",
+      "sourceId": "beijing-week-20261228",
+      "sourceName": "北京市文化和旅游局 · 12月28日至1月3日北京商业演出信息",
+      "sourceUrl": "https://whlyj.beijing.gov.cn/ggfw/wh/202009/t20200904_1997492.html",
+      "sourceEntry": "guqin-new-year",
+      "evidence": "2026-12-31T19:30+08:00 · 北京湖广会馆 · 周表第285项",
+      "firstVerifiedAt": "2026-12-26T17:17:20+08:00",
+      "verifiedAt": "2026-12-26T17:17:20+08:00",
+      "lastAttemptAt": "2026-12-26T17:17:20+08:00",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "d58efd466746f308bce83d85f823958db215dd0ac819596f51ce0b0a43d7bbb6"
     },
     {
       "sourceId": "langfang-guangbo-new-year-2027",
@@ -1557,6 +1605,29 @@
       "verificationMethod": "official-page-manual",
       "reviewState": "source-verified",
       "sourceEntry": "22095"
+    },
+    {
+      "id": "event-4671d7e7960d13",
+      "sourceId": "weiwuying-aroot-20270101",
+      "sourceName": "卫武营国家艺术文化中心 · 元旦户外剧场",
+      "sourceUrl": "https://www.npac-weiwuying.org/programs/69ddb412a8a5b20008a9c5fc?lang=zh",
+      "title": "A_Root同根生 · 元旦暖场音乐会",
+      "sourceTitle": "2027維也納愛樂新年音樂會—全球衛星直播",
+      "city": "高雄",
+      "venue": "卫武营国家艺术文化中心·户外剧场",
+      "starts": [
+        "2027-01-01T16:00+08:00"
+      ],
+      "performer": "A_Root同根生",
+      "kind": "国乐舞台与跨界",
+      "summary": "林琬婷演奏柳琴和中阮，杨智博演奏笙，陈渝平演奏打击乐。乐团现场演出约 60 分钟，18:00 另有维也纳爱乐新年音乐会卫星直播。",
+      "evidence": "2027/1/1（五）16:00 暖場音樂會 · 衛武營戶外劇場 · A_Root同根生。18:00 为单独的卫星直播，未计入场次。",
+      "firstVerifiedAt": "2026-12-26T17:35:26+08:00",
+      "verifiedAt": "2026-12-26T17:35:26+08:00",
+      "lastAttemptAt": "2026-12-26T17:35:26+08:00",
+      "sourceSha256": "8df38ea3760582716346036838d146249d10a08111cf3bf9671a6db447226277",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-manual"
     },
     {
       "title": "谭盾《太空·贝多芬》2027新年音乐会",
@@ -1693,8 +1764,12 @@
       ]
     },
     {
+      "id": "event-68d5f6f60b2ade",
       "sourceId": "yantai-jinzhong-2027",
+      "sourceName": "烟台市文化和旅游局 · 烟台大剧院演出信息",
+      "sourceUrl": "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_b82944701dc3434fb382322f41bba5ea.html",
       "title": "《金钟和鸣》陈甦超、薛淼琵琶与阮音乐会",
+      "sourceTitle": "金钟和鸣·陈甦超 薛淼——琵琶、阮音乐会",
       "city": "烟台",
       "venue": "烟台大剧院",
       "starts": [
@@ -1702,22 +1777,14 @@
       ],
       "performer": "陈甦超、薛淼",
       "kind": "民族音乐会",
-      "sourceName": "秀动 · 烟台大剧院场次",
-      "programmeHighlights": [
-        "瀛洲古调",
-        "金蛇狂舞",
-        "唱支山歌给党听"
-      ],
-      "id": "event-68d5f6f60b2ade",
-      "sourceTitle": "《金钟和鸣》陈甦超、薛淼琵琶与阮音乐会",
-      "sourceUrl": "https://www.showstart.com/event/316182",
-      "sourceChannel": "ticketing",
-      "verifiedAt": "2026-12-23T15:39:24+08:00",
+      "summary": "陈甦超演奏琵琶，薛淼演奏阮，杨靖担任导聆。全场约 90 分钟，无中场休息。",
+      "evidence": "2027-01-02T19:30+08:00 · 烟台大剧院",
       "firstVerifiedAt": "2026-12-01T00:36:43+08:00",
-      "lastAttemptAt": "2026-12-23T15:39:24+08:00",
-      "sourceSha256": "5471fdc7cdcf72dc3931c9d06251b71591f5280648ab841422c27355e30812a2",
-      "verificationMethod": "official-page-manual",
-      "reviewState": "source-verified"
+      "verifiedAt": "2026-12-26T17:35:28+08:00",
+      "lastAttemptAt": "2026-12-26T17:35:28+08:00",
+      "sourceSha256": "0f4238ff06b50c4601d9c52295c98f79b38c61391478b41f0b7ec4d830bd47fb",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-manual"
     },
     {
       "title": "2027新年国风音乐会",
@@ -1743,6 +1810,38 @@
       "lastAttemptAt": "2026-12-23T15:39:26+08:00",
       "evidence": "2027-01-02T20:00+08:00 · 深圳市华夏艺术中心大剧场",
       "programmeHighlights": []
+    },
+    {
+      "id": "event-c6419a667b13c2",
+      "sourceId": "cnto-wanxiang-20270105",
+      "sourceName": "中央民族乐团 · 《和·万象》首演公告",
+      "sourceUrl": "https://www.cnto.net.cn/ccno/ycyg/202612/9e90fc27ded54ec7b394f474daeb7f7c.shtml",
+      "title": "中央民族乐团民族管弦乐音乐会《和·万象》",
+      "sourceTitle": "【重磅开票】张朝x中央民族乐团｜年度新创民族管弦乐音乐会《和·万象》将在国家大剧院首演",
+      "city": "北京",
+      "venue": "国家大剧院·音乐厅",
+      "starts": [
+        "2027-01-05T19:30+08:00"
+      ],
+      "performer": "中央民族乐团",
+      "kind": "民族管弦乐",
+      "summary": "序曲《爨》之后，乐队协奏曲《万象》依次写金、木、水、火、土。下半场演出民族交响曲《和》。",
+      "programmeHighlights": [
+        "爨",
+        "万象",
+        "和"
+      ],
+      "evidence": "中央民族乐团公告列 1月5日 19:30、国家大剧院·音乐厅。剧院官网《和·万象》排期为 2027/01/05，双方节目链接同指项目 10003162。",
+      "firstVerifiedAt": "2026-12-26T17:28:10+08:00",
+      "verifiedAt": "2026-12-26T17:28:10+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:10+08:00",
+      "sourceSha256": "ba93f3f7c1b0eb5743b9ded30c008a2892522f6ea35c63df68315c74430033e7",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-manual",
+      "scheduleCheck": {
+        "name": "国家大剧院 · 演出排期",
+        "url": "https://www.chncpa.org/"
+      }
     },
     {
       "title": "“弦上秦风”陕派民乐作品音乐会",
@@ -1896,7 +1995,7 @@
         "河南小曲",
         "喜洋洋的幸福年"
       ],
-      "summary": "两日的独奏曲目各有不同，分场节目见乐团公告。"
+      "summary": "两场的独奏曲目不同。1 月 15 日李宝顺用二胡独奏《弓舞》，16 日马东岩演奏板胡、二胡协奏曲《翻身的日子》。"
     },
     {
       "sourceName": "臺灣國樂團／文化部藝文活動平台",
@@ -1949,7 +2048,16 @@
       "lastAttemptAt": "2026-12-23T16:16:33+08:00",
       "reviewState": "source-verified",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "42674073cde7f1be75d482b92219e97084f865b9cb1517ef08817e22555b988f"
+      "sourceSha256": "42674073cde7f1be75d482b92219e97084f865b9cb1517ef08817e22555b988f",
+      "summary": "张鸣指挥，于海音导聆。笛子、笙和唢呐依次与乐队合作，曲目包括《扬鞭催马运粮忙》《冬猎》和《百鸟朝凤》。",
+      "programmeHighlights": [
+        "扬鞭催马运粮忙",
+        "冬猎",
+        "百鸟朝凤",
+        "童声雅韵",
+        "牧阳",
+        "丝绸之路"
+      ]
     },
     {
       "id": "event-9fb33e86f5caa8",
@@ -1972,7 +2080,18 @@
       "verificationMethod": "official-page-manual",
       "sourceSha256": "2dd909c7481b0a1fae97c9f70b8f8549fb287f094978ae814c9486e13abcc2cb",
       "reviewState": "source-verified",
-      "sourceEntry": "broadcast-orchestra"
+      "sourceEntry": "broadcast-orchestra",
+      "summary": "葛亚南指挥中国广播民族乐团。节目从《春节序曲》开始，张朝的《火之歌》选自《七彩之和》。",
+      "programmeHighlights": [
+        "春节序曲",
+        "望春风",
+        "春华秋实",
+        "青青思念",
+        "茉莉花",
+        "火之歌",
+        "童年的回忆",
+        "我的祖国"
+      ]
     },
     {
       "title": "《好年》新年音乐会",
@@ -2031,27 +2150,36 @@
       "sourceSha256": "27c6e8d43f32823192c3a0c8f5451666f4afb15baf5541baf30b7736517ba8e9"
     },
     {
-      "title": "台湖星期音乐会·《花神·问》民乐音乐会",
-      "sourceTitle": "台湖星期音乐会·《花神·问》民乐音乐会",
+      "title": "台湖星期音乐会·《花神引·问》民乐音乐会",
+      "sourceTitle": "台湖星期音乐会·《花神引·问》民乐音乐会",
       "venue": "台湖舞美艺术中心·台湖剧场",
       "city": "北京",
       "starts": [
         "2027-01-23T14:30+08:00"
       ],
-      "performer": "",
+      "performer": "“茉莉花”扬琴重奏团、吴雪盟、吴钊、陈思米等",
       "kind": "民族音乐会",
       "id": "event-b1889bb784467a",
       "sourceId": "ncpa-taihu-huashen-2027",
-      "sourceName": "国家大剧院智慧管家 · 台湖剧场开票预告",
-      "sourceUrl": "https://www.sina.cn/news/detail/5374977870403298.html",
-      "sourceChannel": "ticketing",
-      "evidence": "2027-01-23T14:30+08:00 · 台湖舞美艺术中心·台湖剧场",
+      "sourceName": "国家大剧院 · 台湖星期音乐会",
+      "sourceUrl": "https://www.chncpa.org/yshd/yshd_7376/thxqylh_7398/",
+      "evidence": "2027-01-23 14:30 · 台湖剧场（北京市通州区） · 国家大剧院项目 10003155",
       "firstVerifiedAt": "2026-12-23T16:16:33+08:00",
-      "verifiedAt": "2026-12-23T16:16:33+08:00",
-      "lastAttemptAt": "2026-12-23T16:16:33+08:00",
+      "verifiedAt": "2026-12-26T17:19:41+08:00",
+      "lastAttemptAt": "2026-12-26T17:19:41+08:00",
       "reviewState": "source-verified",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "8c115f5bec9e9d73507ed1374c2f6826c107bce7041aa98303f04bdfab44ef2a"
+      "sourceSha256": "2d4b2df0082aae4dac4ceb1ae4612f9616db0c951987bcf232a609eab809098c",
+      "programmeHighlights": [
+        "酒狂",
+        "梅花三弄",
+        "空城引",
+        "春江花月夜",
+        "木兰",
+        "茉莉花",
+        "将军令"
+      ],
+      "summary": "吴雪盟与陈思米以古琴、琵琶合奏《空城引》。下半场有二胡与钢琴《木兰》及扬琴重奏。"
     },
     {
       "title": "無界．旅人Ⅵ－莊東杰 & TCO",
@@ -2080,7 +2208,7 @@
         "山河頌",
         "七彩之和"
       ],
-      "summary": "莊東杰指挥，莊子慧演奏琵琶，王于真演奏筝。节目包括《七彩之和》组曲。"
+      "summary": "庄东杰指挥。庄子慧演奏琵琶协奏曲《晚秋》，王于真演奏古筝协奏曲《山河颂》。"
     },
     {
       "title": "周、秦、漢、唐 中國春節⺠族⾳樂會 歐洲巡演前⾳樂會",
@@ -2154,7 +2282,16 @@
       "lastAttemptAt": "2026-12-23T16:16:33+08:00",
       "reviewState": "source-verified",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "42674073cde7f1be75d482b92219e97084f865b9cb1517ef08817e22555b988f"
+      "sourceSha256": "42674073cde7f1be75d482b92219e97084f865b9cb1517ef08817e22555b988f",
+      "summary": "温锋超指挥并导聆。林奇演奏琵琶，穆扎帕尔·帕尔哈提演奏弹拨尔，两人和乐队合作《楼兰意象》。",
+      "programmeHighlights": [
+        "欢天喜地过大年",
+        "风之歌",
+        "乐融茉莉",
+        "楼兰意象",
+        "小河淌水",
+        "长安社火"
+      ]
     },
     {
       "sourceName": "国家大剧院 · 北京艺术中心河畔时光",
@@ -2168,7 +2305,7 @@
         "2027-01-30T14:30+08:00"
       ],
       "kind": "民族室内乐",
-      "summary": "河畔时光周末音乐会系列，由北京民族乐团玖乐室内乐组合演出。",
+      "summary": "北京民族乐团玖乐室内乐组合演出竹笛与乐队《牧民新歌》、打击乐《滚核桃》（绛州鼓乐）和二胡与乐队《新赛马》。",
       "evidence": "国家大剧院官方系列页列明2027/01/30 14:30、北京艺术中心-小剧场及演出组合。",
       "firstVerifiedAt": "2026-12-08T21:56:32+08:00",
       "verifiedAt": "2026-12-23T15:39:26+08:00",
@@ -2176,10 +2313,50 @@
       "verificationMethod": "official-page-manual",
       "sourceSha256": "2dd909c7481b0a1fae97c9f70b8f8549fb287f094978ae814c9486e13abcc2cb",
       "reviewState": "source-verified",
-      "programmeHighlights": [],
+      "programmeHighlights": [
+        "腊鼓迎春",
+        "欢沁",
+        "牧民新歌",
+        "阿细欢歌",
+        "滚核桃",
+        "江南春",
+        "梅花三弄",
+        "新赛马"
+      ],
       "sourceEntry": "jiuyue-newyear-2027",
       "sourceId": "ncpa-beijing-arts-weekend-2026-27",
       "id": "event-14d7e8cadb4b5d"
+    },
+    {
+      "title": "台湖星期音乐会·《小年闻乐·岚起迎春》新春音乐会",
+      "sourceTitle": "台湖星期音乐会·《小年闻乐·岚起迎春》新春音乐会",
+      "venue": "台湖剧场（北京市通州区）",
+      "city": "北京",
+      "starts": [
+        "2027-01-30T14:30+08:00"
+      ],
+      "performer": "王华、梁景然、杨婷婷、熊俊杰、王宇茁、叶思彤、邓昌、郑瑞",
+      "kind": "民族室内乐",
+      "id": "event-981efc6c1e4edc",
+      "sourceId": "ncpa-art-taihu-2027",
+      "sourceName": "国家大剧院 · 台湖剧场新春音乐会排期",
+      "sourceUrl": "https://www.chncpa.org/yshd/",
+      "evidence": "2027-01-30 14:30 · 台湖剧场（北京市通州区） · 国家大剧院项目 10003203",
+      "firstVerifiedAt": "2026-12-26T17:19:42+08:00",
+      "verifiedAt": "2026-12-26T17:19:42+08:00",
+      "lastAttemptAt": "2026-12-26T17:19:42+08:00",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "2b4a54f6228199123f5e50dad1b91e5a6e1d416a09c08f8a89408c6fe1153f9a",
+      "programmeHighlights": [
+        "雨落花盈",
+        "彝族舞曲",
+        "霓裳风华",
+        "送我一支玫瑰花",
+        "轻尘在玉琴"
+      ],
+      "summary": "王华演奏笛箫，杨婷婷演奏琵琶，王宇茁演奏阮，叶思彤演奏古筝与箜篌，郑瑞演奏打击乐。",
+      "sourceEntry": "lanqi-yingchun"
     },
     {
       "title": "國樂尋音－TCO市民國樂團音樂會",
@@ -2213,6 +2390,36 @@
       "summary": "許益誠担任二胡独奏，羅方妤演奏笛子协奏曲《白蛇传》第一乐章〈许白结缘〉。"
     },
     {
+      "id": "event-9205b07d02362c",
+      "sourceId": "tco-pingtung-2027",
+      "sourceName": "臺北市立國樂團 · 少年國樂魔法師：屏東藝遊Ⅲ－TCO少年國樂團2027屏東巡迴音樂會",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=47592FAF69AB9A71&sms=778856C209BCE527",
+      "title": "少年國樂魔法師：屏東藝遊Ⅲ－TCO少年國樂團2027屏東巡迴音樂會",
+      "sourceTitle": "20270130【溫馨飛魔力系列】少年國樂魔法師：屏東藝遊Ⅲ－TCO少年國樂團2027屏東巡迴音樂會",
+      "city": "屏东",
+      "venue": "屏東演藝廳音樂廳",
+      "starts": [
+        "2027-01-30T19:30+08:00"
+      ],
+      "performer": "TCO少年國樂團，林恩緒指揮",
+      "kind": "民族管弦乐",
+      "summary": "欧子绮演奏笛，董衣珊演奏琵琶，王琳静演奏二胡。",
+      "programmeHighlights": [
+        "慶典序曲",
+        "喜",
+        "望春風",
+        "雲想．花想",
+        "春"
+      ],
+      "evidence": "2027-01-30T19:30+08:00 · 屏東演藝廳音樂廳",
+      "firstVerifiedAt": "2026-12-26T17:28:17+08:00",
+      "verifiedAt": "2026-12-26T17:28:17+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:17+08:00",
+      "sourceSha256": "2b5352c88e48f494dbacfc32db723551c71269345bb08d29161b62a306d868a0",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
       "title": "2027香港青年中乐团周年音乐会「中乐珍选」",
       "sourceTitle": "2027香港青年中乐团周年音乐会「中乐珍选」",
       "venue": "沙田大会堂演奏厅",
@@ -2243,6 +2450,68 @@
         "贝壳的故事",
         "陇上春潮"
       ]
+    },
+    {
+      "title": "刘西站与北京民族乐团京玺乐队新春音乐会",
+      "sourceTitle": "刘西站与北京民族乐团京玺乐队新春音乐会",
+      "venue": "台湖剧场（北京市通州区）",
+      "city": "北京",
+      "starts": [
+        "2027-02-07T14:30+08:00"
+      ],
+      "performer": "刘西站、北京民族乐团京玺乐队",
+      "kind": "民族音乐会",
+      "id": "event-c2ff999e218403",
+      "sourceId": "ncpa-art-taihu-2027",
+      "sourceName": "国家大剧院 · 台湖剧场新春音乐会排期",
+      "sourceUrl": "https://www.chncpa.org/yshd/",
+      "evidence": "2027-02-07 14:30 · 台湖剧场（北京市通州区） · 国家大剧院项目 10003208",
+      "firstVerifiedAt": "2026-12-26T17:19:43+08:00",
+      "verifiedAt": "2026-12-26T17:19:43+08:00",
+      "lastAttemptAt": "2026-12-26T17:19:43+08:00",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "2b4a54f6228199123f5e50dad1b91e5a6e1d416a09c08f8a89408c6fe1153f9a",
+      "programmeHighlights": [
+        "秋水长天",
+        "小河淌水",
+        "新编夜深沉",
+        "山村来了售货员",
+        "又见国风",
+        "百鸟朝凤"
+      ],
+      "summary": "唢呐独奏曲包括《山村来了售货员》和《百鸟朝凤》。",
+      "sourceEntry": "liuxizhan-jingxi"
+    },
+    {
+      "title": "刘西站与北京民族乐团玖乐室内乐组合新春音乐会",
+      "sourceTitle": "刘西站与北京民族乐团玖乐室内乐组合新春音乐会",
+      "venue": "台湖剧场（北京市通州区）",
+      "city": "北京",
+      "starts": [
+        "2027-02-08T14:30+08:00"
+      ],
+      "performer": "刘西站、北京民族乐团玖乐室内乐组合",
+      "kind": "民族室内乐",
+      "id": "event-60ee5a4fea02f5",
+      "sourceId": "ncpa-art-taihu-2027",
+      "sourceName": "国家大剧院 · 台湖剧场新春音乐会排期",
+      "sourceUrl": "https://www.chncpa.org/yshd/",
+      "evidence": "2027-02-08 14:30 · 台湖剧场（北京市通州区） · 国家大剧院项目 10003209",
+      "firstVerifiedAt": "2026-12-26T17:19:44+08:00",
+      "verifiedAt": "2026-12-26T17:19:44+08:00",
+      "lastAttemptAt": "2026-12-26T17:19:44+08:00",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-manual",
+      "sourceSha256": "2b4a54f6228199123f5e50dad1b91e5a6e1d416a09c08f8a89408c6fe1153f9a",
+      "programmeHighlights": [
+        "欢沁",
+        "新赛马",
+        "牧民新歌",
+        "百鸟朝凤",
+        "花好月圆"
+      ],
+      "sourceEntry": "liuxizhan-jiuyue"
     },
     {
       "sourceName": "YOUNG剧场官方微博／新浪公开正文",
@@ -2349,13 +2618,18 @@
       "sourceName": "上海东方艺术中心 · 2027年2月官方演出目录",
       "sourceUrl": "https://www.shoac.com.cn/",
       "sourceTitle": "2027东方市民音乐会 乐满良宵——南传独奏家乐团元宵音乐会",
-      "summary": "东方艺术中心官网公开售票。打开官网演出日历，切换到2027年2月后按节目名查询。",
+      "summary": "国风室内乐团与传奇四重奏乐团同台，编制包括中阮、琵琶、胡琴、古筝、扬琴和笙等。曲目从《江南春》《望月》到《雷电波尔卡》。",
       "sourceChannel": "organizer",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": "8e7abb4e053cf8d008cc44b0dcfeb72d2a7b9c18a703c7266b7fdc3b6c53eed7",
-      "reviewState": "needs-review",
-      "verifiedAt": "2026-12-08T17:40:48+08:00",
-      "lastAttemptAt": "2026-12-23T16:16:33+08:00"
+      "sourceSha256": "9efdca4b84108cda9ba428825e3719acad285de34284a114a39af464e457d390",
+      "reviewState": "source-verified",
+      "verifiedAt": "2026-12-26T19:56:33+08:00",
+      "lastAttemptAt": "2026-12-26T19:56:33+08:00",
+      "scheduleCheck": {
+        "url": "https://www.shoac.com.cn/#/detail?projectId=1333027707111153664",
+        "name": "上海东方艺术中心 · 元宵音乐会详情",
+        "previousVerification": "2026-12-08T17:40:48+08:00"
+      }
     },
     {
       "title": "“国乐闹元宵”——无锡民族乐团元宵节音乐会",
@@ -2591,7 +2865,8 @@
         "驪山吟",
         "阮協奏曲（第二、三樂章）",
         "嘎達梅林交響詩"
-      ]
+      ],
+      "summary": "卓司雅担任中阮独奏。节目选取赵俊毅《阮协奏曲》的第二、第三乐章。"
     },
     {
       "sourceName": "桃園市國樂團官方演出详情",
@@ -2646,6 +2921,37 @@
       "sourceSha256": "92565336719eed72555014e202826e2661ed1143ed67462e52a4186b9481ced4"
     },
     {
+      "id": "event-3f8207a56af8f2",
+      "sourceId": "tco-siao-erhu-2027",
+      "sourceName": "臺北市立國樂團 · 品・小品－蕭奕飛2027二胡獨奏會",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=CA6B6DA3D20FFAD3&sms=778856C209BCE527",
+      "title": "品・小品－蕭奕飛2027二胡獨奏會",
+      "sourceTitle": "20270402【市國之星系列】品・小品－蕭奕飛2027二胡獨奏會",
+      "city": "台北",
+      "venue": "臺北市中山堂光復廳",
+      "starts": [
+        "2027-04-02T19:30+08:00"
+      ],
+      "performer": "蕭奕飛，吳秉貞、刁鵬等",
+      "kind": "民族器乐专场",
+      "summary": "萧奕飞独奏，王子齐演奏打击乐。节目包括刘天华《独弦操》和姜均新作《花开、花落，彼岸花开》的世界首演。",
+      "programmeHighlights": [
+        "彈樂",
+        "行街",
+        "秦風",
+        "洪湖主題隨想曲",
+        "獨弦操",
+        "河南小曲"
+      ],
+      "evidence": "2027-04-02T19:30+08:00 · 臺北市中山堂光復廳",
+      "firstVerifiedAt": "2026-12-26T17:28:20+08:00",
+      "verifiedAt": "2026-12-26T17:28:20+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:20+08:00",
+      "sourceSha256": "e5e63360af38071a2d8fab48a9716f932fe54b8841b5336e33900f08095232f3",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
       "id": "event-38f82af5f6ec64",
       "sourceId": "hkco",
       "sourceName": "香港中乐团 · 音乐会一览",
@@ -2690,7 +2996,7 @@
       "sourceId": "tco",
       "sourceName": "台北市立国乐团 · 官方演出信息",
       "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=6F65945A09265E48&sms=778856C209BCE527",
-      "summary": "李英指挥，徐雅君、郑晓玫、侯广宇担任独奏。",
+      "summary": "李英指挥，徐雅君演奏低音提琴，郑晓玫演奏二胡，侯广宇演奏笛。曲目包括二胡协奏曲《阿曼尼莎》和杨青为竹笛与民族管弦乐队创作的《苍》。",
       "programmeHighlights": [
         "大海之歌",
         "阿曼尼莎",
@@ -2733,7 +3039,8 @@
       "lastAttemptAt": "2026-12-23T16:06:57+08:00",
       "reviewState": "source-verified",
       "verificationMethod": "official-page-parser",
-      "sourceSha256": "998033a9be3d1fd7ffd4807227de063389657de1fcf50f130742efae1a0d1b66"
+      "sourceSha256": "998033a9be3d1fd7ffd4807227de063389657de1fcf50f130742efae1a0d1b66",
+      "summary": "贾国平的《时空的涟漪》让古筝、琵琶、笙与乐队对话。另有唢呐协奏曲《唤凤》。"
     },
     {
       "title": "聲之形色－林姸彣東方管樂專場音樂會",
@@ -2763,7 +3070,8 @@
       "lastAttemptAt": "2026-12-23T16:16:33+08:00",
       "reviewState": "source-verified",
       "verificationMethod": "official-page-manual",
-      "sourceSha256": ""
+      "sourceSha256": "",
+      "summary": "林姸彣在笛、箫、尺八、埙和排箫之间转换。余檣演奏琵琶，王媛平演奏筝，康诚演奏打击乐。"
     },
     {
       "id": "event-7c5f43d6fdcb11",
@@ -2788,6 +3096,30 @@
       "reviewState": "source-verified",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "ef2558f191e62ffa6ac1db95f328dc4235590c908f5daef980ebe5b71e9e2fae"
+    },
+    {
+      "id": "event-7bbf2f026cab01",
+      "sourceId": "tco-sound-dragon-2027",
+      "sourceName": "臺北市立國樂團 · 跨域新聲－加拿大龍吟滄海樂團臺灣首演",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=80E4A8141F4AAC5B&sms=778856C209BCE527",
+      "title": "跨域新聲－加拿大龍吟滄海樂團臺灣首演",
+      "sourceTitle": "20270424-25【傳藝舞繽紛系列】跨域新聲－加拿大龍吟滄海樂團臺灣首演",
+      "city": "台北",
+      "venue": "臺北市中山堂光復廳",
+      "starts": [
+        "2027-04-24T14:30+08:00",
+        "2027-04-25T14:30+08:00"
+      ],
+      "performer": "龍吟滄海樂團、小巨人絲竹樂團",
+      "kind": "国乐舞台与跨界",
+      "summary": "两团合作，两场曲目不同。4 月 24 日有董篮的《八板变奏曲》，25 日有江南丝竹《欢乐歌》。",
+      "evidence": "2027-04-24T14:30+08:00 / 2027-04-25T14:30+08:00 · 臺北市中山堂光復廳",
+      "firstVerifiedAt": "2026-12-26T17:28:22+08:00",
+      "verifiedAt": "2026-12-26T17:28:22+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:22+08:00",
+      "sourceSha256": "1721fa6559d23cd0ea9908b11ce7666c81c6d14554434b36ecb4987e3f879967",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
     },
     {
       "title": "【名家系列】弦上風采－二胡名家之夜",
@@ -2854,6 +3186,65 @@
       "sourceSha256": "b6cd83a3210ddfd2021b16709bd45bfcbf25d0429997bd957b48deb461fb78b3"
     },
     {
+      "id": "event-e5f9f38bfddba9",
+      "sourceId": "tco-seven-chapters-2027",
+      "sourceName": "臺北市立國樂團 · 人生七章－張宇安 & TCO",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=DAD0324E9AE37008&sms=778856C209BCE527",
+      "title": "人生七章－張宇安 & TCO",
+      "sourceTitle": "20270507【市國之星系列】人生七章－張宇安 & TCO",
+      "city": "台北",
+      "venue": "臺北市中山堂中正廳",
+      "starts": [
+        "2027-05-07T19:30+08:00"
+      ],
+      "performer": "臺北市立國樂團、TCO合唱團，張宇安指揮",
+      "kind": "民族管弦乐",
+      "summary": "吴偲婕演奏柳琴，王薇演奏二胡。两部委约协奏曲在这场音乐会上首演。",
+      "programmeHighlights": [
+        "柳琴協奏曲",
+        "二胡協奏曲",
+        "難忘的潑水節",
+        "人生七章"
+      ],
+      "evidence": "2027-05-07T19:30+08:00 · 臺北市中山堂中正廳",
+      "firstVerifiedAt": "2026-12-26T17:28:24+08:00",
+      "verifiedAt": "2026-12-26T17:28:24+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:24+08:00",
+      "sourceSha256": "52bef34561801b711026e91462a0fbf3b100f7bdf97d441ead3d13a0dd774d6e",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
+      "id": "event-b154599fe3198a",
+      "sourceId": "tco-huqin-quartet-2027",
+      "sourceName": "臺北市立國樂團 · 臺灣胡琴四重奏",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=E3DCE5D4291DBADA&sms=778856C209BCE527",
+      "title": "臺灣胡琴四重奏",
+      "sourceTitle": "20270508【傳藝舞繽紛系列】臺灣胡琴四重奏",
+      "city": "台北",
+      "venue": "臺北市中山堂光復廳",
+      "starts": [
+        "2027-05-08T19:30+08:00"
+      ],
+      "performer": "臺灣胡琴四重奏，吳沛諭、鄧湘穎、李芃、林展毅",
+      "kind": "民族室内乐",
+      "summary": "高音二胡、二胡、中胡和大胡组成四重奏。卓绮柔改编的《二泉映月》《良宵》《赛马》让四件胡琴同台对答。",
+      "programmeHighlights": [
+        "二泉映月",
+        "良宵",
+        "賽馬",
+        "歌仔四重奏",
+        "Libertango"
+      ],
+      "evidence": "2027-05-08T19:30+08:00 · 臺北市中山堂光復廳",
+      "firstVerifiedAt": "2026-12-26T17:28:27+08:00",
+      "verifiedAt": "2026-12-26T17:28:27+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:27+08:00",
+      "sourceSha256": "7c7e16a5b8226d25bc46c82af4a65aacd68c4c807681b4ee88912c921ec0d507",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
       "id": "event-78f21ecf50575b",
       "sourceId": "hkco",
       "sourceName": "香港中乐团 · 音乐会一览",
@@ -2887,6 +3278,66 @@
       "reviewState": "source-verified",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "ca4e6b7d97f0fed2fb6e04dc149a6e4cfd6defd3ec7856ea06bbec4b1924b010"
+    },
+    {
+      "id": "event-2667d7ce5ef5b1",
+      "sourceId": "tco-choice-dj-2027",
+      "sourceName": "臺北市立國樂團 · 決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F68EC91EBAF86AB4&sms=778856C209BCE527",
+      "title": "決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ",
+      "sourceTitle": "20270515【傳藝舞繽紛系列】決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ",
+      "city": "台北",
+      "venue": "臺北市中山堂光復廳",
+      "starts": [
+        "2027-05-15T19:30+08:00"
+      ],
+      "performer": "DINPEI、黃瀠緹、張君豪、杜宛霖、梁家寧、劉思捷、陳思妤",
+      "kind": "国乐舞台与跨界",
+      "summary": "笙、笛、扬琴、琵琶、二胡和大提琴与 DJ 同台，观众的选择会改变演出结局。",
+      "programmeHighlights": [
+        "Choice.exe",
+        "年少",
+        "Cyber city",
+        "Hidden Accord"
+      ],
+      "evidence": "2027-05-15T19:30+08:00 · 臺北市中山堂光復廳",
+      "firstVerifiedAt": "2026-12-26T17:28:32+08:00",
+      "verifiedAt": "2026-12-26T17:28:32+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:32+08:00",
+      "sourceSha256": "1d88f4fc64e04c438430e7b372cc4a6d20abb3ef84802084f41110c778bc15ed",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
+      "id": "event-bb7cf934fb7bc9",
+      "sourceId": "tco-silk-road-2027",
+      "sourceName": "臺北市立國樂團 · 絲路梵歌－TCO青年國樂團音樂會",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=7BD875CA3FFEFBCE&sms=778856C209BCE527",
+      "title": "絲路梵歌－TCO青年國樂團音樂會",
+      "sourceTitle": "20270515【溫馨飛魔力系列】絲路梵歌－TCO青年國樂團音樂會",
+      "city": "台北",
+      "venue": "臺北市中山堂中正廳",
+      "starts": [
+        "2027-05-15T19:30+08:00"
+      ],
+      "performer": "TCO青年國樂團，林克威指揮",
+      "kind": "民族管弦乐",
+      "summary": "王苑丞演奏管，高堂恩演奏扬琴，赖柏邑演奏二胡。曲目包括《楼兰女》和《阿曼尼莎》两部协奏曲。",
+      "programmeHighlights": [
+        "絲綢之路",
+        "絲綢之路幻想組曲",
+        "樓蘭女",
+        "印象國樂．大曲",
+        "阿曼尼莎",
+        "秦．兵馬俑"
+      ],
+      "evidence": "2027-05-15T19:30+08:00 · 臺北市中山堂中正廳",
+      "firstVerifiedAt": "2026-12-26T17:28:30+08:00",
+      "verifiedAt": "2026-12-26T17:28:30+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:30+08:00",
+      "sourceSha256": "4bd2ef90bdf4af29cd5f1e68c929fa73d6692d86aa20234d59c57db1c003e434",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
     },
     {
       "id": "event-c7d9e9594fd6ce",
@@ -2974,6 +3425,160 @@
       "reviewState": "source-verified",
       "verificationMethod": "official-page-parser",
       "sourceSha256": "6c497ae4b9cd2fa404006c96beb52dadee1e95c6f7e6cd1c7249067f9b1b95f4"
+    },
+    {
+      "id": "event-edfb0f72c0d476",
+      "sourceId": "tco-chen-huqin-2027",
+      "sourceName": "臺北市立國樂團 · 樂旅人生．緣－陳婷怡2027胡琴獨奏會",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=88D5DE29698277F7&sms=778856C209BCE527",
+      "title": "樂旅人生．緣－陳婷怡2027胡琴獨奏會",
+      "sourceTitle": "20270529【市國之星系列】樂旅人生．緣－陳婷怡2027胡琴獨奏會",
+      "city": "台北",
+      "venue": "臺北市中山堂光復廳",
+      "starts": [
+        "2027-05-29T19:30+08:00"
+      ],
+      "performer": "陳婷怡、王銘裕、陳汶青、韓欣玲、黃瀠緹、邱士峰、蔡雨彤、張心維",
+      "kind": "民族器乐专场",
+      "summary": "陈婷怡与高胡演奏家王铭裕合演《梁山伯与祝英台》。独奏会另有王建民《第二二胡狂想曲》，笛、笙和阮也参与演出。",
+      "programmeHighlights": [
+        "一枝花",
+        "孤戀花",
+        "映月",
+        "第二二胡狂想曲",
+        "梁山伯與祝英台"
+      ],
+      "evidence": "2027-05-29T19:30+08:00 · 臺北市中山堂光復廳",
+      "firstVerifiedAt": "2026-12-26T17:28:35+08:00",
+      "verifiedAt": "2026-12-26T17:28:35+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:35+08:00",
+      "sourceSha256": "1940b0e32c2888286213550ab1622dda166348d48e7e8a5025f37c9cc80ba829",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
+      "id": "event-51145baf8a0d4a",
+      "sourceId": "tco-sheng-recital-2027",
+      "sourceName": "臺北市立國樂團 · 笙態樂園Ⅱ－朱樂寧2027笙獨奏會",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=2D6BD4F74343B29E&sms=778856C209BCE527",
+      "title": "笙態樂園Ⅱ－朱樂寧2027笙獨奏會",
+      "sourceTitle": "20270530【市國之星系列】笙態樂園Ⅱ－朱樂寧2027笙獨奏會",
+      "city": "台北",
+      "venue": "臺北市中山堂光復廳",
+      "starts": [
+        "2027-05-30T14:30+08:00"
+      ],
+      "performer": "朱樂寧、刁鵬、孫衍詳、林瑞斌、王子齊",
+      "kind": "民族器乐专场",
+      "summary": "朱乐宁担任笙独奏。节目中有朱乐宁编配的维瓦尔第《四季》选段和林心苹的新作《家》。",
+      "programmeHighlights": [
+        "火車向著韶山跑",
+        "巴龍舞",
+        "四季",
+        "神曲",
+        "丟丟銅仔笙",
+        "家"
+      ],
+      "evidence": "2027-05-30T14:30+08:00 · 臺北市中山堂光復廳",
+      "firstVerifiedAt": "2026-12-26T17:28:37+08:00",
+      "verifiedAt": "2026-12-26T17:28:37+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:37+08:00",
+      "sourceSha256": "860998ee65a2c474d7b40b515e9b892cf8e200b5fb52904c1e936c211efd4d13",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
+      "id": "event-bd33a60b5ebb25",
+      "sourceId": "tco-qin-closing-2027",
+      "sourceName": "臺北市立國樂團 · 今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A89ABD3F317F632A&sms=778856C209BCE527",
+      "title": "今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ",
+      "sourceTitle": "20270605【名家系列】今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ",
+      "city": "台北",
+      "venue": "臺北市中山堂中正廳",
+      "starts": [
+        "2027-06-05T19:30+08:00"
+      ],
+      "performer": "臺北市立國樂團，瞿春泉指揮，趙家珍、游麗玉、陳雯古琴，王心心琴歌",
+      "kind": "民族音乐会",
+      "summary": "《梅花三弄》和《潇湘水云》各有两种演法。听过古琴曲，再听彭修文改编的《梅花三弄》、瞿春泉改编的古琴与乐队《潇湘水云》。",
+      "programmeHighlights": [
+        "流水",
+        "流水操",
+        "胡笳十八拍",
+        "文王操",
+        "酒狂",
+        "梅花三弄",
+        "瀟湘水雲"
+      ],
+      "evidence": "2027-06-05T19:30+08:00 · 臺北市中山堂中正廳",
+      "firstVerifiedAt": "2026-12-26T17:28:40+08:00",
+      "verifiedAt": "2026-12-26T17:28:40+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:40+08:00",
+      "sourceSha256": "54e8dfcc38fb5f12ed9a2eaac8d5ec0acfb04ab03a6d07f441eb7f580045e6a7",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
+      "id": "event-9e9b68e7f1768f",
+      "sourceId": "tco-yangqin-lab-2027",
+      "sourceName": "臺北市立國樂團 · 融－科技揚琴與602揚琴實驗音樂會",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F03D19A9677AE53E&sms=778856C209BCE527",
+      "title": "融－科技揚琴與602揚琴實驗音樂會",
+      "sourceTitle": "20270606【傳藝舞繽紛系列】融－科技揚琴與602揚琴實驗音樂會",
+      "city": "台北",
+      "venue": "臺北市中山堂光復廳",
+      "starts": [
+        "2027-06-06T19:30+08:00"
+      ],
+      "performer": "台灣揚琴樂團，周聖文指揮",
+      "kind": "民族器乐专场",
+      "summary": "廖盈荞演奏 602 扬琴，张哲玮演奏科技扬琴。节目包括刘寒力的 602 扬琴协奏曲《骊山池影》。",
+      "programmeHighlights": [
+        "驪山池影",
+        "錚錚令",
+        "陽光．瞬間",
+        "春藤常在",
+        "向海風",
+        "炫動江南"
+      ],
+      "evidence": "2027-06-06T19:30+08:00 · 臺北市中山堂光復廳",
+      "firstVerifiedAt": "2026-12-26T17:28:42+08:00",
+      "verifiedAt": "2026-12-26T17:28:42+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:42+08:00",
+      "sourceSha256": "4108f730cc94d3f1b0dd4758dfd417457904ee74e30c5bf494685d7d883ac488",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
+    },
+    {
+      "id": "event-6fe41e7245f06d",
+      "sourceId": "tco-young-virtuosi-2027",
+      "sourceName": "臺北市立國樂團 · 風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ",
+      "sourceUrl": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=761576389769CBDF&sms=778856C209BCE527",
+      "title": "風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ",
+      "sourceTitle": "20270612【名家系列】風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ",
+      "city": "台北",
+      "venue": "臺北市中山堂中正廳",
+      "starts": [
+        "2027-06-12T19:30+08:00"
+      ],
+      "performer": "臺北市立國樂團，江振豪指揮",
+      "kind": "民族管弦乐",
+      "summary": "张乾皓演奏笛，方永华演奏琵琶。18:50 开始导聆，19:30 正式开演。",
+      "programmeHighlights": [
+        "記憶・走馬燈",
+        "陌上花開",
+        "甘榜與城市",
+        "第二琵琶協奏曲",
+        "樂響"
+      ],
+      "evidence": "2027-06-12T19:30+08:00 · 臺北市中山堂中正廳",
+      "firstVerifiedAt": "2026-12-26T17:28:45+08:00",
+      "verifiedAt": "2026-12-26T17:28:45+08:00",
+      "lastAttemptAt": "2026-12-26T17:28:45+08:00",
+      "sourceSha256": "3437b06c1f475b48d27748d93fe046c7dde9a96a35bb6cf4bc411394acb77fe0",
+      "reviewState": "source-verified",
+      "verificationMethod": "official-page-parser"
     },
     {
       "id": "event-d2471c39d5e0cc",
@@ -3290,13 +3895,13 @@
     },
     {
       "id": "yantai-jinzhong-2027",
-      "url": "https://www.showstart.com/event/316182",
+      "url": "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_b82944701dc3434fb382322f41bba5ea.html",
       "mode": "manual",
-      "checkedAt": "2026-12-23T15:39:24+08:00",
+      "checkedAt": "2026-12-26T17:35:28+08:00",
       "eventsVerified": 1,
       "errors": [],
-      "state": "manual-only",
-      "pastArchived": 0
+      "pastArchived": 0,
+      "state": "manual-only"
     },
     {
       "id": "beijing-culture-list-2026-dec13-stage-giants",
@@ -3444,7 +4049,7 @@
       "id": "shoac-2027-02-chinese-music",
       "url": "https://www.shoac.com.cn/",
       "mode": "manual",
-      "checkedAt": "2026-12-23T16:16:33+08:00",
+      "checkedAt": "2026-12-26T19:56:33+08:00",
       "eventsVerified": 1,
       "errors": [],
       "state": "manual-only",
@@ -3704,8 +4309,8 @@
       "id": "dec10-chongqing-national-chengdu",
       "url": "https://detail.damai.cn/item.htm?id=1104050504584",
       "mode": "manual",
-      "checkedAt": "2026-12-23T16:16:33+08:00",
-      "eventsVerified": 0,
+      "checkedAt": "2026-12-26T19:56:33+08:00",
+      "eventsVerified": 1,
       "errors": [],
       "state": "manual-only",
       "pastArchived": 0
@@ -3752,9 +4357,9 @@
     },
     {
       "id": "ncpa-taihu-huashen-2027",
-      "url": "https://www.sina.cn/news/detail/5374977870403298.html",
+      "url": "https://www.chncpa.org/yshd/yshd_7376/thxqylh_7398/",
       "mode": "manual",
-      "checkedAt": "2026-12-23T16:16:33+08:00",
+      "checkedAt": "2026-12-26T17:19:41+08:00",
       "eventsVerified": 1,
       "errors": [],
       "pastArchived": 0,
@@ -3795,6 +4400,178 @@
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=23DB09E6301707EE&sms=778856C209BCE527",
       "mode": "manual",
       "checkedAt": "2026-12-23T16:16:33+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "manual-only"
+    },
+    {
+      "id": "beijing-week-20261228",
+      "url": "https://whlyj.beijing.gov.cn/ggfw/wh/202009/t20200904_1997492.html",
+      "mode": "manual",
+      "checkedAt": "2026-12-26T17:17:20+08:00",
+      "eventsVerified": 2,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "manual-only"
+    },
+    {
+      "id": "ncpa-art-taihu-2027",
+      "url": "https://www.chncpa.org/yshd/",
+      "mode": "manual",
+      "checkedAt": "2026-12-26T17:19:44+08:00",
+      "eventsVerified": 3,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "manual-only"
+    },
+    {
+      "id": "cnto-wanxiang-20270105",
+      "url": "https://www.cnto.net.cn/ccno/ycyg/202612/9e90fc27ded54ec7b394f474daeb7f7c.shtml",
+      "mode": "manual",
+      "checkedAt": "2026-12-26T17:28:10+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "manual-only"
+    },
+    {
+      "id": "tco-pingtung-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=47592FAF69AB9A71&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:17+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-siao-erhu-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=CA6B6DA3D20FFAD3&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:20+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-sound-dragon-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=80E4A8141F4AAC5B&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:22+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-seven-chapters-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=DAD0324E9AE37008&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:24+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-huqin-quartet-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=E3DCE5D4291DBADA&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:27+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-silk-road-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=7BD875CA3FFEFBCE&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:30+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-choice-dj-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F68EC91EBAF86AB4&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:32+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-chen-huqin-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=88D5DE29698277F7&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:35+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-sheng-recital-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=2D6BD4F74343B29E&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:37+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-qin-closing-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A89ABD3F317F632A&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:40+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-yangqin-lab-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F03D19A9677AE53E&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:42+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "tco-young-virtuosi-2027",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=761576389769CBDF&sms=778856C209BCE527",
+      "mode": "verify",
+      "checkedAt": "2026-12-26T17:28:45+08:00",
+      "eventsVerified": 1,
+      "errors": [],
+      "pastArchived": 0,
+      "state": "ok",
+      "detailCount": 1
+    },
+    {
+      "id": "weiwuying-aroot-20270101",
+      "url": "https://www.npac-weiwuying.org/programs/69ddb412a8a5b20008a9c5fc?lang=zh",
+      "mode": "manual",
+      "checkedAt": "2026-12-26T17:35:26+08:00",
       "eventsVerified": 1,
       "errors": [],
       "pastArchived": 0,
