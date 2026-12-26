@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-6fe41e7245f06d-202706121930@taitai2025.github.io
+DTSTAMP:20261226T092845Z
+DTSTART:20270612T113000Z
+SUMMARY:風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ
+LOCATION:台北 · 臺北市中山堂中正廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ：
+ https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=76157638
+ 9769CBDF&sms=778856C209BCE527\n节目选摘：記憶・走馬燈、陌上
+ 花開、甘榜與城市、第二琵琶協奏曲、樂響
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=76157
+ 6389769CBDF&sms=778856C209BCE527
+END:VEVENT
+END:VCALENDAR

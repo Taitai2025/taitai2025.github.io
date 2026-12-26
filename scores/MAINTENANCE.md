@@ -151,3 +151,12 @@ python3 scripts/prepare-score-release.py --base <已核对的远端提交SHA> --
 在 GitHub Actions 运行分谱发布流程。它读取已发布的 ZIP，仅复制符合目录、页数和打开口令校验的 PDF，将原始加密字节写入 `score-pdf-files` 分支并生成索引。个人主页的「打开 PDF」会根据索引显示，合订本和原 ZIP 入口照常可用。浏览器的 PDF 阅读器会处理打开口令。
 
 新增或更换版本时，先发布受保护的附件并更新可核实的目录字段，再运行分谱发布。路径包含对应 ZIP 的 SHA-256 前缀。回滚网站目录时，可保留旧路径及 Release；必要时重新运行所恢复版本的分谱发布。
+
+## 声游七境
+
+首页的 `#listen` 与内页放大画卷共用 `community/soundscape.js` 和 `community/soundscape.css`。按需加载的画景、乐器、练习和试听文件在 `landscape/` 中。春山的旧音频和底图路径仍在 `sound/`。配乐与环境声由 Sound 生成，试奏音色来自剪辑与变调。赏听只链接到演奏或讲解的原始页面。
+
+- 场景链接形如 `/scores/?scene=rain#listen`。七景的标识依次是 `spring`、`rain`、`dragon`、`harvest`、`dunes`、`snow`、`lantern`。在锚点前加 `&study=free`、`&study=step`、`&study=quiz` 或 `&study=listen` 可直达对应练习页签。
+- 调整场景时同步检查主脚本里的章节表、`art/` 动画、`views/` 选景图、`studio/` 乐器图、`atelier.js` 中的课程以及 `scripts/campus_community.py` 的无脚本入口。变更按需加载的脚本或画稿时更新主脚本的资源版本参数。
+- 本地回放只保存演奏手势，不采集麦克风音频。更改音区或敲击位置的编号时要考虑旧存档的兼容性。保留减弱动效、静音、取消录制及首次交互前不请求音频的行为。
+- 用 `node --test scripts/test-campus-community.mjs` 检查资源引用。发布前用浏览器实测触屏横划、按住换音、示范与听辨、回放、画面暂停和七景连播。无脚本时可从首页逐首播放。

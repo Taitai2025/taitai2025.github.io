@@ -420,3 +420,52 @@ test('a late schedule keeps the music in view and respects search focus',async()
     }finally{ w.close(); }
   }
 });
+
+test('seven painted scores have playable instruments, mobile artwork and no autoplay',()=>{
+  const {window:w}=page('/scores/');
+  const d=w.document;
+  try{
+    const code=name=>fs.readFileSync(path.join(root,'scores',name),'utf8');
+    const exists=name=>assert(fs.statSync(path.join(root,'scores',name)).size>400,name);
+    const expected=['spring','rain','dragon','harvest','dunes','snow','lantern'];
+    w.requestAnimationFrame=()=>1;
+    w.IntersectionObserver=class {observe(){}};
+    w.matchMedia=()=>({matches:false});
+    w.HTMLDialogElement.prototype.showModal=function(){this.open=true};
+    w.HTMLDialogElement.prototype.close=function(){this.open=false;this.dispatchEvent(new w.Event('close'))};
+    const requested=[];
+    w.fetch=async url=>{requested.push(url);throw Error('unexpected fetch')};
+    w.HTMLMediaElement.prototype.play=function(){requested.push(this.src);return Promise.resolve()};
+    w.eval(code('community/soundscape.js'));
+    assert.equal(d.querySelectorAll('.ink-keyboard button').length,5);
+    assert(d.querySelector('.stage-listen [data-try]'));
+    d.querySelector('.stage-listen [data-show]').click();
+    d.querySelector('.ink-concert [data-gallery]').click();
+    assert.equal(d.querySelectorAll('dialog.scroll-picker [data-page]').length,7);
+    d.dispatchEvent(new w.KeyboardEvent('keydown',{key:'2',bubbles:true}));
+    assert.equal(d.querySelectorAll('[data-strike]').length,0);
+    d.querySelector('.scroll-picker [data-leave]').click();
+    for(const key of expected){
+      exists('landscape/views/'+key+'.webp');
+      exists('landscape/audio/'+key+'-air.mp3');
+      exists((key==='spring'?'sound/':'landscape/audio/')+key+'.mp3');
+      for(const [folder,registry] of [['art','GuoyueScenes'],['studio','GuoyueInstruments']]){
+        w.eval(code('landscape/'+folder+'/'+key+'.js'));
+        const factory=w[registry][key];
+        assert.equal(typeof factory,'function');
+        for(const ratio of [.45,.87,1,1.6,2.4,3.5]){
+          for(const file of factory.assets(ratio)){
+            assert.match(file,/^[a-z0-9-]+\.(webp|png|svg)$/);
+            exists((file.startsWith('river')?'sound/':'landscape/'+folder+'/')+file);
+          }
+        }
+      }
+    }
+    for(const clip of ['bow','heart','skin','rim','sticks','sticks-double','gong','flute','ruan','qin','harmonic','lute']){
+      exists('landscape/audio/'+clip+'.mp3');
+    }
+    w.eval(code('landscape/atelier.js'));
+    assert.equal(typeof w.GuoyueAtelier,'function');
+    assert.deepEqual(requested,[]);
+  }finally{w.close()}
+});

@@ -12,6 +12,39 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import performance_calendar as pc
 
 class CalendarTests(unittest.TestCase):
+    def test_reviewed_tco_programme_carries_both_sessions_and_excludes_the_talk(self):
+        html = ('<div class="page-content"><h2 class="title">春樂</h2>'
+                '<div class="essay">2027/04/24（六）14:30 2027/04/25（日）14:30 '
+                '臺北市中山堂光復廳 票價 400 演前導聆 2027/04/25（日）13:30 笛子演奏</div></div>')
+        section = pc.Document(html).root.find(lambda n:n.has('essay'))
+        source = {'adapter':'tco-programme', 'title':'春樂', 'sourceTitle':'春樂',
+                  'approvedProgrammeSha256':pc.programme_digest([section]),
+                  'venue':'臺北市中山堂光復廳', 'performer':'試演團'}
+        record = pc.parse_official(html, source)
+        self.assertEqual(record['starts'], ['2027-04-24T14:30+08:00','2027-04-25T14:30+08:00'])
+        self.assertIsNone(pc.parse_official(html.replace('14:30','15:30'),source))
+        self.assertIsNone(pc.parse_official(html.replace('笛子演奏','二胡演奏'),source))
+        self.assertIsNone(pc.parse_official(html.replace('春樂','春樂（取消）'),source))
+        self.assertIsNone(pc.parse_official(html.replace('class="essay"','class="other"'),source))
+
+    def test_listing_defers_to_a_separately_verified_concert_notice(self):
+        stamp='2026-12-26T15:45:00+08:00'
+        detail='https://example.org/concert/5'
+        listing={'id':'feed','mode':'discover','url':'https://example.org/shows',
+                 'name':'演出列表','adapter':'cnto','detailPattern':r'/concert/\d+$','maxDetails':2}
+        manual={'id':'editor','mode':'manual','url':detail,'name':'节目公告'}
+        record={'id':'concert','city':'北京','sourceId':'editor','sourceUrl':detail,'verifiedAt':stamp,
+                'starts':['2027-01-05T19:30+08:00'],'reviewState':'source-verified'}
+        calls=[]
+        def fetch(url):
+            calls.append(url)
+            return '<a href="/concert/5">联演</a>','a'*64
+        for order in ([listing,manual],[manual,listing]):
+            calls.clear()
+            result=pc.update_records({'events':[record]},order,fetch,stamp)
+            self.assertEqual(calls,[listing['url']])
+            self.assertEqual(result['events'],[record])
+
     def test_hk_midnight_and_multiple_sessions(self):
         self.assertEqual(pc.parse_dates('2026年12月18日(五) 晚上8:00pm 2026年12月19日(六) 下午5:00pm'),['2026-12-18T20:00+08:00','2026-12-19T17:00+08:00'])
         self.assertEqual(pc.parse_dates('2027/1/1 上午12:00am'),['2027-01-01T00:00+08:00'])

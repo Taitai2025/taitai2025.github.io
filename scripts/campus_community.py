@@ -109,8 +109,14 @@ def home(api, contributions):
       <div data-front-schedule><p class="meta"><a href="/scores/events/">按城市、日期和曲目查找近期演出</a></p></div>
     </section>
     <div id="listen"><noscript><section class="shell still-listen">
-      <h2>弦上春山</h2><p>网站配乐，由 Sound 生成。与各乐团的演出无关。</p>
-      <audio controls preload="none" src="/scores/sound/spring.mp3"></audio>
+      <h2>声游七境</h2><p>七首网站配乐由 Sound 生成。开启 JavaScript 后还能在画里试奏和跟练。</p>
+      <details><summary>弦上春山 · 古筝</summary><audio aria-label="弦上春山" controls preload="none" src="/scores/sound/spring.mp3"></audio></details>
+      <details><summary>江南听雨 · 二胡</summary><audio aria-label="江南听雨" controls preload="none" src="/scores/landscape/audio/rain.mp3"></audio></details>
+      <details><summary>端午竞渡 · 鼓乐</summary><audio aria-label="端午竞渡" controls preload="none" src="/scores/landscape/audio/dragon.mp3"></audio></details>
+      <details><summary>秋野牧笛 · 竹笛</summary><audio aria-label="秋野牧笛" controls preload="none" src="/scores/landscape/audio/harvest.mp3"></audio></details>
+      <details><summary>大漠驼铃 · 中阮</summary><audio aria-label="大漠驼铃" controls preload="none" src="/scores/landscape/audio/dunes.mp3"></audio></details>
+      <details><summary>雪庭听琴 · 古琴</summary><audio aria-label="雪庭听琴" controls preload="none" src="/scores/landscape/audio/snow.mp3"></audio></details>
+      <details><summary>上元灯市 · 琵琶</summary><audio aria-label="上元灯市" controls preload="none" src="/scores/landscape/audio/lantern.mp3"></audio></details>
     </section></noscript></div>'''
     tiles = []
     for slug, profile in profiles:

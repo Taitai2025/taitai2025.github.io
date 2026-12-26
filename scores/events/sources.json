@@ -342,8 +342,8 @@
     },
     {
       "id": "yantai-jinzhong-2027",
-      "name": "秀动 · 烟台大剧院场次",
-      "url": "https://www.showstart.com/event/316182",
+      "name": "烟台市文化和旅游局 · 烟台大剧院演出信息",
+      "url": "https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_b82944701dc3434fb382322f41bba5ea.html",
       "mode": "manual"
     },
     {
@@ -683,8 +683,8 @@
     },
     {
       "id": "ncpa-taihu-huashen-2027",
-      "name": "国家大剧院智慧管家 · 台湖剧场开票预告",
-      "url": "https://www.sina.cn/news/detail/5374977870403298.html",
+      "name": "国家大剧院 · 台湖星期音乐会",
+      "url": "https://www.chncpa.org/yshd/yshd_7376/thxqylh_7398/",
       "mode": "manual"
     },
     {
@@ -726,6 +726,209 @@
       "id": "tco-lin-winds-2027",
       "name": "台北市立国乐团 · 传艺舞缤纷系列",
       "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=23DB09E6301707EE&sms=778856C209BCE527",
+      "mode": "manual"
+    },
+    {
+      "id": "beijing-week-20261228",
+      "name": "北京市文化和旅游局 · 12月28日至1月3日北京商业演出信息",
+      "url": "https://whlyj.beijing.gov.cn/ggfw/wh/202009/t20200904_1997492.html",
+      "mode": "manual",
+      "entries": [
+        "peng-xiuwen",
+        "guqin-new-year"
+      ],
+      "entryEvidence": "official-page-manual"
+    },
+    {
+      "id": "ncpa-art-taihu-2027",
+      "name": "国家大剧院 · 台湖剧场新春音乐会排期",
+      "url": "https://www.chncpa.org/yshd/",
+      "mode": "manual",
+      "entries": [
+        "lanqi-yingchun",
+        "liuxizhan-jingxi",
+        "liuxizhan-jiuyue"
+      ],
+      "entryEvidence": "official-page-manual"
+    },
+    {
+      "id": "cnto-wanxiang-20270105",
+      "mode": "manual",
+      "name": "中央民族乐团 · 《和·万象》首演公告",
+      "url": "https://www.cnto.net.cn/ccno/ycyg/202612/9e90fc27ded54ec7b394f474daeb7f7c.shtml"
+    },
+    {
+      "id": "tco-pingtung-2027",
+      "name": "臺北市立國樂團 · 少年國樂魔法師：屏東藝遊Ⅲ－TCO少年國樂團2027屏東巡迴音樂會",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=47592FAF69AB9A71&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270130【溫馨飛魔力系列】少年國樂魔法師：屏東藝遊Ⅲ－TCO少年國樂團2027屏東巡迴音樂會",
+      "approvedProgrammeSha256": "a895428d5cf6fa2dadf10c4d38cb75d64da581496b0024abc20bca2a90416709",
+      "maxDetails": 1,
+      "performer": "TCO少年國樂團，林恩緒指揮",
+      "title": "少年國樂魔法師：屏東藝遊Ⅲ－TCO少年國樂團2027屏東巡迴音樂會",
+      "kind": "民族管弦乐",
+      "venue": "屏東演藝廳音樂廳"
+    },
+    {
+      "id": "tco-siao-erhu-2027",
+      "name": "臺北市立國樂團 · 品・小品－蕭奕飛2027二胡獨奏會",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=CA6B6DA3D20FFAD3&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270402【市國之星系列】品・小品－蕭奕飛2027二胡獨奏會",
+      "approvedProgrammeSha256": "331da9522cefd0cd7261f39bd4032968571f265b78990ad6356df63c1094a99b",
+      "maxDetails": 1,
+      "performer": "蕭奕飛，吳秉貞、刁鵬等",
+      "title": "品・小品－蕭奕飛2027二胡獨奏會",
+      "kind": "民族器乐专场",
+      "venue": "臺北市中山堂光復廳"
+    },
+    {
+      "id": "tco-sound-dragon-2027",
+      "name": "臺北市立國樂團 · 跨域新聲－加拿大龍吟滄海樂團臺灣首演",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=80E4A8141F4AAC5B&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270424-25【傳藝舞繽紛系列】跨域新聲－加拿大龍吟滄海樂團臺灣首演",
+      "approvedProgrammeSha256": "fa1e1a472b926aafb94846cfd6acbfcc01ceae5c11421054757140b70de188f0",
+      "maxDetails": 1,
+      "performer": "龍吟滄海樂團、小巨人絲竹樂團",
+      "title": "跨域新聲－加拿大龍吟滄海樂團臺灣首演",
+      "kind": "国乐舞台与跨界",
+      "venue": "臺北市中山堂光復廳"
+    },
+    {
+      "id": "tco-seven-chapters-2027",
+      "name": "臺北市立國樂團 · 人生七章－張宇安 & TCO",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=DAD0324E9AE37008&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270507【市國之星系列】人生七章－張宇安 & TCO",
+      "approvedProgrammeSha256": "64a026c096ad39aee4e29dbb41ef8d9d2debdaa7d03969f19e0f67f57eec4b41",
+      "maxDetails": 1,
+      "performer": "臺北市立國樂團、TCO合唱團，張宇安指揮",
+      "title": "人生七章－張宇安 & TCO",
+      "kind": "民族管弦乐",
+      "venue": "臺北市中山堂中正廳"
+    },
+    {
+      "id": "tco-huqin-quartet-2027",
+      "name": "臺北市立國樂團 · 臺灣胡琴四重奏",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=E3DCE5D4291DBADA&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270508【傳藝舞繽紛系列】臺灣胡琴四重奏",
+      "approvedProgrammeSha256": "b5607fa34f4512d4d6bb448bebcd0b6ab160223cc46a13e966b801b56c35e16e",
+      "maxDetails": 1,
+      "performer": "臺灣胡琴四重奏，吳沛諭、鄧湘穎、李芃、林展毅",
+      "title": "臺灣胡琴四重奏",
+      "kind": "民族室内乐",
+      "venue": "臺北市中山堂光復廳"
+    },
+    {
+      "id": "tco-silk-road-2027",
+      "name": "臺北市立國樂團 · 絲路梵歌－TCO青年國樂團音樂會",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=7BD875CA3FFEFBCE&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270515【溫馨飛魔力系列】絲路梵歌－TCO青年國樂團音樂會",
+      "approvedProgrammeSha256": "b0a27e89cb74bc7aa7a1845742d5762a20813c08ccba1b890c912f50ba0fc193",
+      "maxDetails": 1,
+      "performer": "TCO青年國樂團，林克威指揮",
+      "title": "絲路梵歌－TCO青年國樂團音樂會",
+      "kind": "民族管弦乐",
+      "venue": "臺北市中山堂中正廳"
+    },
+    {
+      "id": "tco-choice-dj-2027",
+      "name": "臺北市立國樂團 · 決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F68EC91EBAF86AB4&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270515【傳藝舞繽紛系列】決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ",
+      "approvedProgrammeSha256": "dd98d6eb3ef59a8d46a639182bb5309e93872674ed712425f077e7cde93642c5",
+      "maxDetails": 1,
+      "performer": "DINPEI、黃瀠緹、張君豪、杜宛霖、梁家寧、劉思捷、陳思妤",
+      "title": "決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ",
+      "kind": "国乐舞台与跨界",
+      "venue": "臺北市中山堂光復廳"
+    },
+    {
+      "id": "tco-chen-huqin-2027",
+      "name": "臺北市立國樂團 · 樂旅人生．緣－陳婷怡2027胡琴獨奏會",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=88D5DE29698277F7&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270529【市國之星系列】樂旅人生．緣－陳婷怡2027胡琴獨奏會",
+      "approvedProgrammeSha256": "2e4ed8910915551ad000b5d13144a65c538ca0b398ba4ddfc9df5d67a86f4ca9",
+      "maxDetails": 1,
+      "performer": "陳婷怡、王銘裕、陳汶青、韓欣玲、黃瀠緹、邱士峰、蔡雨彤、張心維",
+      "title": "樂旅人生．緣－陳婷怡2027胡琴獨奏會",
+      "kind": "民族器乐专场",
+      "venue": "臺北市中山堂光復廳"
+    },
+    {
+      "id": "tco-sheng-recital-2027",
+      "name": "臺北市立國樂團 · 笙態樂園Ⅱ－朱樂寧2027笙獨奏會",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=2D6BD4F74343B29E&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270530【市國之星系列】笙態樂園Ⅱ－朱樂寧2027笙獨奏會",
+      "approvedProgrammeSha256": "8799f04f1417c7725d219153f6c0aa35e9c8f19b9a93e0f23002961d695a1504",
+      "maxDetails": 1,
+      "performer": "朱樂寧、刁鵬、孫衍詳、林瑞斌、王子齊",
+      "title": "笙態樂園Ⅱ－朱樂寧2027笙獨奏會",
+      "kind": "民族器乐专场",
+      "venue": "臺北市中山堂光復廳"
+    },
+    {
+      "id": "tco-qin-closing-2027",
+      "name": "臺北市立國樂團 · 今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A89ABD3F317F632A&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270605【名家系列】今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ",
+      "approvedProgrammeSha256": "dc46988b17aed7d864384b3a4271aea7f61c163fe92b830bbaf4f7ec6b34bc0e",
+      "maxDetails": 1,
+      "performer": "臺北市立國樂團，瞿春泉指揮，趙家珍、游麗玉、陳雯古琴，王心心琴歌",
+      "title": "今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ",
+      "kind": "民族音乐会",
+      "venue": "臺北市中山堂中正廳"
+    },
+    {
+      "id": "tco-yangqin-lab-2027",
+      "name": "臺北市立國樂團 · 融－科技揚琴與602揚琴實驗音樂會",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F03D19A9677AE53E&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270606【傳藝舞繽紛系列】融－科技揚琴與602揚琴實驗音樂會",
+      "approvedProgrammeSha256": "f1069c82db6aa5e8640844b981137c22cb754c95c520799281e406324f7bc604",
+      "maxDetails": 1,
+      "performer": "台灣揚琴樂團，周聖文指揮",
+      "title": "融－科技揚琴與602揚琴實驗音樂會",
+      "kind": "民族器乐专场",
+      "venue": "臺北市中山堂光復廳"
+    },
+    {
+      "id": "tco-young-virtuosi-2027",
+      "name": "臺北市立國樂團 · 風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ",
+      "url": "https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=761576389769CBDF&sms=778856C209BCE527",
+      "mode": "verify",
+      "adapter": "tco-programme",
+      "sourceTitle": "20270612【名家系列】風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ",
+      "approvedProgrammeSha256": "b589b7c65f4f057140a3d6f413c875998cb9f96b4ac8673f5b7f3fae4d38d2b4",
+      "maxDetails": 1,
+      "performer": "臺北市立國樂團，江振豪指揮",
+      "title": "風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ",
+      "kind": "民族管弦乐",
+      "venue": "臺北市中山堂中正廳"
+    },
+    {
+      "id": "weiwuying-aroot-20270101",
+      "name": "卫武营国家艺术文化中心 · 元旦户外剧场",
+      "url": "https://www.npac-weiwuying.org/programs/69ddb412a8a5b20008a9c5fc?lang=zh",
       "mode": "manual"
     }
   ]

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-bb7cf934fb7bc9-202705151930@taitai2025.github.io
+DTSTAMP:20261226T092830Z
+DTSTART:20270515T113000Z
+SUMMARY:絲路梵歌－TCO青年國樂團音樂會
+LOCATION:台北 · 臺北市中山堂中正廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 絲路梵歌－TCO青年國樂團音樂會：https://www.tco.gov
+ .taipei/News_Content.aspx?n=0D9B6F778A90E631&s=7BD875CA3FFEFBCE&sms=778856
+ C209BCE527\n节目选摘：絲綢之路、絲綢之路幻想組曲、樓
+ 蘭女、印象國樂．大曲、阿曼尼莎、秦．兵馬俑
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=7BD87
+ 5CA3FFEFBCE&sms=778856C209BCE527
+END:VEVENT
+END:VCALENDAR

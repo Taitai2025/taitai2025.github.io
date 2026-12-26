@@ -6,44 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:国乐演出日历
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-UID:event-d4ff5c9ae7bca7-202612231930@taitai2025.github.io
-DTSTAMP:20261223T073917Z
-DTSTART:20261223T113000Z
-SUMMARY:“国韵悠长”2027民族管弦乐新年音乐会
-LOCATION:北京 · 国家大剧院·音乐厅
-DESCRIPTION:售票方公告最后核验：2026-12-23。仅记录开场时
- 间，结束时间未填。以主办方最新通知为准。\n国家大剧
- 院智慧管家 · 官方票务公告：https://www.sina.cn/news/detail/53
- 69916536128262.html
-URL:https://www.sina.cn/news/detail/5369916536128262.html
-END:VEVENT
-BEGIN:VEVENT
-UID:event-9a478699012cf6-202612242130@taitai2025.github.io
-DTSTAMP:20261223T073344Z
-DTSTART:20261224T133000Z
-SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
-LOCATION:澳门 · 澳门伦敦人综艺馆
-DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
- ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
-  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
- shows/hinscheung-2026.html
-URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
- html
-END:VEVENT
-BEGIN:VEVENT
-UID:event-9a478699012cf6-202612252000@taitai2025.github.io
-DTSTAMP:20261223T073344Z
-DTSTART:20261225T120000Z
-SUMMARY:张敬轩 × 澳门中乐团《Unplugged · 盛乐》演唱会
-LOCATION:澳门 · 澳门伦敦人综艺馆
-DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
- ，结束时间未填。以主办方最新通知为准。\n澳门伦敦人
-  · 官方演出公告：https://www.londonermacaoresort.com/macau-events-
- shows/hinscheung-2026.html
-URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
- html
-END:VEVENT
-BEGIN:VEVENT
 UID:event-9a478699012cf6-202612262000@taitai2025.github.io
 DTSTAMP:20261223T073344Z
 DTSTART:20261226T120000Z
@@ -148,75 +110,6 @@ URL:https://www.londonermacaoresort.com/macau-events-shows/hinscheung-2026.
  html
 END:VEVENT
 BEGIN:VEVENT
-UID:event-2495a37efb4629-202612261430@taitai2025.github.io
-DTSTAMP:20261223T073919Z
-DTSTART:20261226T063000Z
-SUMMARY:“国乐新章 万象迎春”中国音乐学院民族乐团新年
- 音乐会
-LOCATION:北京 · 北京艺术中心·音乐厅
-DESCRIPTION:售票方公告最后核验：2026-12-23。仅记录开场时
- 间，结束时间未填。以主办方最新通知为准。\n国家大剧
- 院智慧管家 · 北京艺术中心官方票务公告：https://www.sina
- .cn/news/detail/5369916517519763.html
-URL:https://www.sina.cn/news/detail/5369916517519763.html
-END:VEVENT
-BEGIN:VEVENT
-UID:event-8a543d07f239dd-202612261930@taitai2025.github.io
-DTSTAMP:20261223T081633Z
-DTSTART:20261226T113000Z
-SUMMARY:【名家系列】音緣－吳大江作品音樂會
-LOCATION:台北 · 臺北市中山堂中正廳
-DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
- ，结束时间未填。以主办方最新通知为准。\n台北市立国
- 乐团 · 官方演出信息：https://www.tco.gov.taipei/News_Content.asp
- x?n=0D9B6F778A90E631&s=A988E25D586D5E5D&sms=778856C209BCE527\n节目选摘
- ：舞劇《東海奇緣》序曲、緣、七仙女、胡笳十八拍、
- 梁山伯與祝英台
-URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A988E
- 25D586D5E5D&sms=778856C209BCE527
-END:VEVENT
-BEGIN:VEVENT
-UID:event-5116ba198b6bb5-202612261930@taitai2025.github.io
-DTSTAMP:20261223T081633Z
-DTSTART:20261226T113000Z
-SUMMARY:中央民族乐团《跟着民歌去旅行》民族器乐音乐会 
- · 余姚场
-LOCATION:宁波 · 余姚大剧院
-DESCRIPTION:排期交叉核对：2026-12-23。仅记录开场时间，结
- 束时间未填。以主办方最新通知为准。\n票牛 · 余姚大
- 剧院具体场次公告：https://www.piaoniu.com/activity/788429\\n票
- 牛 · 余姚大剧院排期：https://www.piaoniu.com/venue/65076\n节目
- 选摘：牧歌、玫瑰印象、姑苏行、洪湖主题随想曲、十
- 面埋伏、扬鞭催马运粮忙、美丽的摩洛哥、铁匠波尔卡
- 、永恒的胜利、乐上行、朱砂痣
-URL:https://www.piaoniu.com/activity/788429
-END:VEVENT
-BEGIN:VEVENT
-UID:event-d54b7c0dc62349-202612261930@taitai2025.github.io
-DTSTAMP:20261223T081633Z
-DTSTART:20261226T113000Z
-SUMMARY:《火红中国年》上海民族乐团新年音乐会
-LOCATION:宁波 · 宁海大剧院
-DESCRIPTION:售票方公告最后核验：2026-12-23。仅记录开场时
- 间，结束时间未填。以主办方最新通知为准。\n猫眼演出
-  · 宁海大剧院场次：https://www.douban.com/event/38140180/
-URL:https://www.douban.com/event/38140180/
-END:VEVENT
-BEGIN:VEVENT
-UID:event-99ac7af5ef2444-202612261930@taitai2025.github.io
-DTSTAMP:20261223T081633Z
-DTSTART:20261226T113000Z
-SUMMARY:《山海无界》HAYA乐团与中央民族乐团民族合唱队融
- 合音乐会
-LOCATION:宝鸡 · 宝鸡大剧院·大剧场
-DESCRIPTION:排期交叉核对：2026-12-23。仅记录开场时间，结
- 束时间未填。以主办方最新通知为准。\n大麦 · 宝鸡大
- 剧院·大剧场场次公告：https://detail.damai.cn/item.htm?id=110278
- 9095293\\nHAYA 乐团开票预告：https://www.sina.cn/news/detail/537209
- 4498215691.html
-URL:https://detail.damai.cn/item.htm?id=1102789095293
-END:VEVENT
-BEGIN:VEVENT
 UID:event-df1ffb77976df3-202612262000@taitai2025.github.io
 DTSTAMP:20261223T073917Z
 DTSTART:20261226T120000Z
@@ -311,6 +204,18 @@ DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
 URL:https://www.sina.cn/news/detail/5370888322550212.html
 END:VEVENT
 BEGIN:VEVENT
+UID:event-ae3a74ae2d86d1-202612281930@taitai2025.github.io
+DTSTAMP:20261226T091720Z
+DTSTART:20261228T113000Z
+SUMMARY:彭修文大师专场音乐会
+LOCATION:北京 · 东图影剧院
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n北京市文化
+ 和旅游局 · 12月28日至1月3日北京商业演出信息：https://wh
+ lyj.beijing.gov.cn/ggfw/wh/202009/t20200904_1997492.html
+URL:https://whlyj.beijing.gov.cn/ggfw/wh/202009/t20200904_1997492.html
+END:VEVENT
+BEGIN:VEVENT
 UID:event-4f3c51fe3e9bef-202612281930@taitai2025.github.io
 DTSTAMP:20261223T081633Z
 DTSTART:20261228T113000Z
@@ -323,6 +228,19 @@ DESCRIPTION:排期交叉核对：2026-12-23。仅记录开场时间，结
  1688\n节目选摘：雄狮、观潮.观钱塘江、海棠四品、永远
  的山丹丹
 URL:https://detail.damai.cn/item.htm?id=1107295920407
+END:VEVENT
+BEGIN:VEVENT
+UID:event-09a33889926c9b-202612291930@taitai2025.github.io
+DTSTAMP:20261226T115633Z
+DTSTART:20261229T113000Z
+SUMMARY:重庆民族乐团2027新年音乐会
+LOCATION:成都 · 四川交响音乐厅
+DESCRIPTION:售票方公告最后核验：2026-12-26。仅记录开场时
+ 间，结束时间未填。以主办方最新通知为准。\n大麦 · 
+ 四川交响音乐厅场次公告：https://detail.damai.cn/item.htm?id=11
+ 04050504584\n节目选摘：龙跃东方、云南音诗 IV·火把节、
+ 梦逐山城、楚颂、印象三峡、如是、太阳颂
+URL:https://detail.damai.cn/item.htm?id=1104050504584
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3534ce54f4e0f7-202612301930@taitai2025.github.io
@@ -350,6 +268,18 @@ DESCRIPTION:排期交叉核对：2026-12-23。仅记录开场时间，结
  眼 · 上海保利大剧院场次：https://show.maoyan.com/detail/508380
  \n节目选摘：破阵乐、春节序曲
 URL:https://shpgt.polyt.cn/#/detail?productId=9984200
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9bab9b03530115-202612311930@taitai2025.github.io
+DTSTAMP:20261226T091720Z
+DTSTART:20261231T113000Z
+SUMMARY:2027古琴新年音乐会
+LOCATION:北京 · 北京湖广会馆
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n北京市文化
+ 和旅游局 · 12月28日至1月3日北京商业演出信息：https://wh
+ lyj.beijing.gov.cn/ggfw/wh/202009/t20200904_1997492.html
+URL:https://whlyj.beijing.gov.cn/ggfw/wh/202009/t20200904_1997492.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-fa9bb52bb9891e-202612311930@taitai2025.github.io
@@ -403,6 +333,19 @@ DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  花儿为什么这么红、英雄、粤茶-娱乐升平
 URL:https://www.concerthall.com.cn/xinghaiconcert/index.html#/ticket/detail
  /22095
+END:VEVENT
+BEGIN:VEVENT
+UID:event-4671d7e7960d13-202701011600@taitai2025.github.io
+DTSTAMP:20261226T093526Z
+DTSTART:20270101T080000Z
+SUMMARY:A_Root同根生 · 元旦暖场音乐会
+LOCATION:高雄 · 卫武营国家艺术文化中心·户外剧场
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n卫武营国家
+ 艺术文化中心 · 元旦户外剧场：https://www.npac-weiwuying.org/
+ programs/69ddb412a8a5b20008a9c5fc?lang=zh
+URL:https://www.npac-weiwuying.org/programs/69ddb412a8a5b20008a9c5fc?lang=z
+ h
 END:VEVENT
 BEGIN:VEVENT
 UID:event-50643e61247482-202701011930@taitai2025.github.io
@@ -461,15 +404,16 @@ URL:https://www.thepaper.cn/newsDetail_forward_34452121
 END:VEVENT
 BEGIN:VEVENT
 UID:event-68d5f6f60b2ade-202701021930@taitai2025.github.io
-DTSTAMP:20261223T073924Z
+DTSTAMP:20261226T093528Z
 DTSTART:20270102T113000Z
 SUMMARY:《金钟和鸣》陈甦超、薛淼琵琶与阮音乐会
 LOCATION:烟台 · 烟台大剧院
-DESCRIPTION:售票方公告最后核验：2026-12-23。仅记录开场时
- 间，结束时间未填。以主办方最新通知为准。\n秀动 · 
- 烟台大剧院场次：https://www.showstart.com/event/316182\n节目选
- 摘：瀛洲古调、金蛇狂舞、唱支山歌给党听
-URL:https://www.showstart.com/event/316182
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n烟台市文化
+ 和旅游局 · 烟台大剧院演出信息：https://whlyj.yantai.gov.cn/
+ col/col42216/art/2026/art_b82944701dc3434fb382322f41bba5ea.html
+URL:https://whlyj.yantai.gov.cn/col/col42216/art/2026/art_b82944701dc3434fb
+ 382322f41bba5ea.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-1da1c825b332cb-202701022000@taitai2025.github.io
@@ -482,6 +426,20 @@ DESCRIPTION:售票方公告最后核验：2026-12-23。仅记录开场时
  深圳华夏艺术中心场次公告：https://www.showstart.com/event/316
  296
 URL:https://www.showstart.com/event/316296
+END:VEVENT
+BEGIN:VEVENT
+UID:event-c6419a667b13c2-202701051930@taitai2025.github.io
+DTSTAMP:20261226T092810Z
+DTSTART:20270105T113000Z
+SUMMARY:中央民族乐团民族管弦乐音乐会《和·万象》
+LOCATION:北京 · 国家大剧院·音乐厅
+DESCRIPTION:排期交叉核对：2026-12-26。仅记录开场时间，结
+ 束时间未填。以主办方最新通知为准。\n中央民族乐团 ·
+  《和·万象》首演公告：https://www.cnto.net.cn/ccno/ycyg/202612/
+ 9e90fc27ded54ec7b394f474daeb7f7c.shtml\\n国家大剧院 · 演出排期
+ ：https://www.chncpa.org/\n节目选摘：爨、万象、和
+URL:https://www.cnto.net.cn/ccno/ycyg/202612/9e90fc27ded54ec7b394f474daeb7f
+ 7c.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:event-5360bbdca3a88a-202701081930@taitai2025.github.io
@@ -586,7 +544,9 @@ SUMMARY:“国乐童趣”北京民族乐团音乐会
 LOCATION:北京 · 国家大剧院·音乐厅
 DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  ，结束时间未填。以主办方最新通知为准。\n国家大剧院
-  · 周末音乐会：https://www.chncpa.org/yshd/yshd_7376/zmyyh_7377/
+  · 周末音乐会：https://www.chncpa.org/yshd/yshd_7376/zmyyh_7377/\n
+ 节目选摘：扬鞭催马运粮忙、冬猎、百鸟朝凤、童声雅
+ 韵、牧阳、丝绸之路
 URL:https://www.chncpa.org/yshd/yshd_7376/zmyyh_7377/
 END:VEVENT
 BEGIN:VEVENT
@@ -598,7 +558,8 @@ LOCATION:北京 · 北京艺术中心·音乐厅
 DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  ，结束时间未填。以主办方最新通知为准。\n国家大剧院
   · 北京艺术中心河畔时光：https://www.chncpa.org/yshd/yshd_7376
- /hpsgzmyyh/
+ /hpsgzmyyh/\n节目选摘：春节序曲、望春风、春华秋实、青
+ 青思念、茉莉花、火之歌、童年的回忆、我的祖国
 URL:https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/
 END:VEVENT
 BEGIN:VEVENT
@@ -628,15 +589,16 @@ URL:https://new.huain.com/news/zonghe/2026/1217/9491.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-b1889bb784467a-202701231430@taitai2025.github.io
-DTSTAMP:20261223T081633Z
+DTSTAMP:20261226T091941Z
 DTSTART:20270123T063000Z
-SUMMARY:台湖星期音乐会·《花神·问》民乐音乐会
+SUMMARY:台湖星期音乐会·《花神引·问》民乐音乐会
 LOCATION:北京 · 台湖舞美艺术中心·台湖剧场
-DESCRIPTION:售票方公告最后核验：2026-12-23。仅记录开场时
- 间，结束时间未填。以主办方最新通知为准。\n国家大剧
- 院智慧管家 · 台湖剧场开票预告：https://www.sina.cn/news/det
- ail/5374977870403298.html
-URL:https://www.sina.cn/news/detail/5374977870403298.html
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n国家大剧院
+  · 台湖星期音乐会：https://www.chncpa.org/yshd/yshd_7376/thxqylh_
+ 7398/\n节目选摘：酒狂、梅花三弄、空城引、春江花月夜
+ 、木兰、茉莉花、将军令
+URL:https://www.chncpa.org/yshd/yshd_7376/thxqylh_7398/
 END:VEVENT
 BEGIN:VEVENT
 UID:event-c36292a33a5496-202701231930@taitai2025.github.io
@@ -687,7 +649,9 @@ SUMMARY:“人民的非遗·锦乐逢春”中央民族歌舞团民族音
 LOCATION:北京 · 国家大剧院·音乐厅
 DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  ，结束时间未填。以主办方最新通知为准。\n国家大剧院
-  · 周末音乐会：https://www.chncpa.org/yshd/yshd_7376/zmyyh_7377/
+  · 周末音乐会：https://www.chncpa.org/yshd/yshd_7376/zmyyh_7377/\n
+ 节目选摘：欢天喜地过大年、风之歌、乐融茉莉、楼兰
+ 意象、小河淌水、长安社火
 URL:https://www.chncpa.org/yshd/yshd_7376/zmyyh_7377/
 END:VEVENT
 BEGIN:VEVENT
@@ -699,8 +663,23 @@ LOCATION:北京 · 北京艺术中心·小剧场
 DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  ，结束时间未填。以主办方最新通知为准。\n国家大剧院
   · 北京艺术中心河畔时光：https://www.chncpa.org/yshd/yshd_7376
- /hpsgzmyyh/
+ /hpsgzmyyh/\n节目选摘：腊鼓迎春、欢沁、牧民新歌、阿细
+ 欢歌、滚核桃、江南春、梅花三弄、新赛马
 URL:https://www.chncpa.org/yshd/yshd_7376/hpsgzmyyh/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-981efc6c1e4edc-202701301430@taitai2025.github.io
+DTSTAMP:20261226T091942Z
+DTSTART:20270130T063000Z
+SUMMARY:台湖星期音乐会·《小年闻乐·岚起迎春》新春音乐
+ 会
+LOCATION:北京 · 台湖剧场（北京市通州区）
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n国家大剧院
+  · 台湖剧场新春音乐会排期：https://www.chncpa.org/yshd/\n节
+ 目选摘：雨落花盈、彝族舞曲、霓裳风华、送我一支玫
+ 瑰花、轻尘在玉琴
+URL:https://www.chncpa.org/yshd/
 END:VEVENT
 BEGIN:VEVENT
 UID:event-406b1442105d52-202701301930@taitai2025.github.io
@@ -718,6 +697,22 @@ URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=330D1
  4B519E533C8&sms=778856C209BCE527
 END:VEVENT
 BEGIN:VEVENT
+UID:event-9205b07d02362c-202701301930@taitai2025.github.io
+DTSTAMP:20261226T092817Z
+DTSTART:20270130T113000Z
+SUMMARY:少年國樂魔法師：屏東藝遊Ⅲ－TCO少年國樂團2027屏
+ 東巡迴音樂會
+LOCATION:屏东 · 屏東演藝廳音樂廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 少年國樂魔法師：屏東藝遊Ⅲ－TCO少年國樂團2027
+ 屏東巡迴音樂會：https://www.tco.gov.taipei/News_Content.aspx?n=0D9
+ B6F778A90E631&s=47592FAF69AB9A71&sms=778856C209BCE527\n节目选摘：慶
+ 典序曲、喜、望春風、雲想．花想、春
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=47592
+ FAF69AB9A71&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
 UID:event-72d14ab2864e7f-202701301930@taitai2025.github.io
 DTSTAMP:20261223T081434Z
 DTSTART:20270130T113000Z
@@ -730,6 +725,32 @@ DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  嬉游、江花红胜火、腾、贝壳的故事、陇上春潮
 URL:https://www.lcsd.gov.hk/sc/mo/activities/traineesevents/musicnconcert/2
  027YCO.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-c2ff999e218403-202702071430@taitai2025.github.io
+DTSTAMP:20261226T091943Z
+DTSTART:20270207T063000Z
+SUMMARY:刘西站与北京民族乐团京玺乐队新春音乐会
+LOCATION:北京 · 台湖剧场（北京市通州区）
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n国家大剧院
+  · 台湖剧场新春音乐会排期：https://www.chncpa.org/yshd/\n节
+ 目选摘：秋水长天、小河淌水、新编夜深沉、山村来了
+ 售货员、又见国风、百鸟朝凤
+URL:https://www.chncpa.org/yshd/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-60ee5a4fea02f5-202702081430@taitai2025.github.io
+DTSTAMP:20261226T091944Z
+DTSTART:20270208T063000Z
+SUMMARY:刘西站与北京民族乐团玖乐室内乐组合新春音乐会
+LOCATION:北京 · 台湖剧场（北京市通州区）
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n国家大剧院
+  · 台湖剧场新春音乐会排期：https://www.chncpa.org/yshd/\n节
+ 目选摘：欢沁、新赛马、牧民新歌、百鸟朝凤、花好月
+ 圆
+URL:https://www.chncpa.org/yshd/
 END:VEVENT
 BEGIN:VEVENT
 UID:event-d6aa7854971bc1-202702111400@taitai2025.github.io
@@ -768,6 +789,21 @@ DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  新春演出季 · 华音网：https://new.huain.com/news/zonghe/2026/1217
  /9491.html
 URL:https://new.huain.com/news/zonghe/2026/1217/9491.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-72a9c65c09360c-202702201000@taitai2025.github.io
+DTSTAMP:20261226T115633Z
+DTSTART:20270220T020000Z
+SUMMARY:2027东方市民音乐会 乐满良宵——南传独奏家乐团
+ 元宵音乐会
+LOCATION:上海 · 上海东方艺术中心·东方音乐厅
+DESCRIPTION:排期交叉核对：2026-12-26。仅记录开场时间，结
+ 束时间未填。以主办方最新通知为准。\n上海东方艺术中
+ 心 · 2027年2月官方演出目录：https://www.shoac.com.cn/\\n上海
+ 东方艺术中心 · 元宵音乐会详情：https://www.shoac.com.cn/#/d
+ etail?projectId=1333027707111153664\n节目选摘：江南春、梁祝、
+ 良宵、探个够、月下苏州
+URL:https://www.shoac.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:event-1b9ab001dd6b21-202702201930@taitai2025.github.io
@@ -911,6 +947,21 @@ URL:https://www.kpcaf.org.tw/index.php?id=1291&index=5&lang=cht&option=modu
  le&task=pageinfo
 END:VEVENT
 BEGIN:VEVENT
+UID:event-3f8207a56af8f2-202704021930@taitai2025.github.io
+DTSTAMP:20261226T092820Z
+DTSTART:20270402T113000Z
+SUMMARY:品・小品－蕭奕飛2027二胡獨奏會
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 品・小品－蕭奕飛2027二胡獨奏會：https://www.tco.go
+ v.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=CA6B6DA3D20FFAD3&sms=77885
+ 6C209BCE527\n节目选摘：彈樂、行街、秦風、洪湖主題隨想
+ 曲、獨弦操、河南小曲
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=CA6B6
+ DA3D20FFAD3&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
 UID:event-38f82af5f6ec64-202704092000@taitai2025.github.io
 DTSTAMP:20261223T080656Z
 DTSTART:20270409T120000Z
@@ -1016,6 +1067,34 @@ DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
 URL:https://www.hkco.org/tc/Concerts/Strings-Resound-Across-China.html
 END:VEVENT
 BEGIN:VEVENT
+UID:event-7bbf2f026cab01-202704241430@taitai2025.github.io
+DTSTAMP:20261226T092822Z
+DTSTART:20270424T063000Z
+SUMMARY:跨域新聲－加拿大龍吟滄海樂團臺灣首演
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 跨域新聲－加拿大龍吟滄海樂團臺灣首演：https:/
+ /www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=80E4A8141F4AAC5
+ B&sms=778856C209BCE527
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=80E4A
+ 8141F4AAC5B&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
+UID:event-7bbf2f026cab01-202704251430@taitai2025.github.io
+DTSTAMP:20261226T092822Z
+DTSTART:20270425T063000Z
+SUMMARY:跨域新聲－加拿大龍吟滄海樂團臺灣首演
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 跨域新聲－加拿大龍吟滄海樂團臺灣首演：https:/
+ /www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=80E4A8141F4AAC5
+ B&sms=778856C209BCE527
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=80E4A
+ 8141F4AAC5B&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
 UID:event-80af0ddfccbfb7-202704241930@taitai2025.github.io
 DTSTAMP:20261223T081633Z
 DTSTART:20270424T113000Z
@@ -1044,6 +1123,35 @@ DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  訴、四季留園（選段）
 URL:https://www.hkco.org/tc/Concerts/Phoenix-Calls-With-Pure-Tones-Strings-
  Weave-A-Splendid-Chapter.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-e5f9f38bfddba9-202705071930@taitai2025.github.io
+DTSTAMP:20261226T092824Z
+DTSTART:20270507T113000Z
+SUMMARY:人生七章－張宇安 & TCO
+LOCATION:台北 · 臺北市中山堂中正廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 人生七章－張宇安 & TCO：https://www.tco.gov.taipei/News
+ _Content.aspx?n=0D9B6F778A90E631&s=DAD0324E9AE37008&sms=778856C209BCE527\n
+ 节目选摘：柳琴協奏曲、二胡協奏曲、難忘的潑水節、
+ 人生七章
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=DAD03
+ 24E9AE37008&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
+UID:event-b154599fe3198a-202705081930@taitai2025.github.io
+DTSTAMP:20261226T092827Z
+DTSTART:20270508T113000Z
+SUMMARY:臺灣胡琴四重奏
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 臺灣胡琴四重奏：https://www.tco.gov.taipei/News_Content.
+ aspx?n=0D9B6F778A90E631&s=E3DCE5D4291DBADA&sms=778856C209BCE527\n节目选
+ 摘：二泉映月、良宵、賽馬、歌仔四重奏、Libertango
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=E3DCE
+ 5D4291DBADA&sms=778856C209BCE527
 END:VEVENT
 BEGIN:VEVENT
 UID:event-78f21ecf50575b-202705082000@taitai2025.github.io
@@ -1083,6 +1191,36 @@ DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  1.html\n节目选摘：氹氹轉、這一曲送給你、父母恩、世事
  如棋、浪子心聲、學生哥、沉默是金、打雀英雄傳
 URL:https://www.hkco.org/tc/Concerts/Tribute-To-Sam-Hui-1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-2667d7ce5ef5b1-202705151930@taitai2025.github.io
+DTSTAMP:20261226T092832Z
+DTSTART:20270515T113000Z
+SUMMARY:決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 決定之後？－傳統器樂與 DJ 的創作衝撞Ⅱ：https:
+ //www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F68EC91EBAF86A
+ B4&sms=778856C209BCE527\n节目选摘：Choice.exe、年少、Cyber city
+ 、Hidden Accord
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F68EC
+ 91EBAF86AB4&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
+UID:event-bb7cf934fb7bc9-202705151930@taitai2025.github.io
+DTSTAMP:20261226T092830Z
+DTSTART:20270515T113000Z
+SUMMARY:絲路梵歌－TCO青年國樂團音樂會
+LOCATION:台北 · 臺北市中山堂中正廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 絲路梵歌－TCO青年國樂團音樂會：https://www.tco.gov
+ .taipei/News_Content.aspx?n=0D9B6F778A90E631&s=7BD875CA3FFEFBCE&sms=778856
+ C209BCE527\n节目选摘：絲綢之路、絲綢之路幻想組曲、樓
+ 蘭女、印象國樂．大曲、阿曼尼莎、秦．兵馬俑
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=7BD87
+ 5CA3FFEFBCE&sms=778856C209BCE527
 END:VEVENT
 BEGIN:VEVENT
 UID:event-c7d9e9594fd6ce-202705152000@taitai2025.github.io
@@ -1175,6 +1313,81 @@ DESCRIPTION:官方信息最后核验：2026-12-23。仅记录开场时间
  ty-Of-Mind.html\n节目选摘：不了情、舊情綿綿（選段）、小
  桃紅、平湖秋月、良宵
 URL:https://www.hkco.org/tc/Concerts/Music-For-Tranquility-Of-Mind.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-edfb0f72c0d476-202705291930@taitai2025.github.io
+DTSTAMP:20261226T092835Z
+DTSTART:20270529T113000Z
+SUMMARY:樂旅人生．緣－陳婷怡2027胡琴獨奏會
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 樂旅人生．緣－陳婷怡2027胡琴獨奏會：https://www.
+ tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=88D5DE29698277F7&sms
+ =778856C209BCE527\n节目选摘：一枝花、孤戀花、映月、第二
+ 二胡狂想曲、梁山伯與祝英台
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=88D5D
+ E29698277F7&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
+UID:event-51145baf8a0d4a-202705301430@taitai2025.github.io
+DTSTAMP:20261226T092837Z
+DTSTART:20270530T063000Z
+SUMMARY:笙態樂園Ⅱ－朱樂寧2027笙獨奏會
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 笙態樂園Ⅱ－朱樂寧2027笙獨奏會：https://www.tco.go
+ v.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=2D6BD4F74343B29E&sms=77885
+ 6C209BCE527\n节目选摘：火車向著韶山跑、巴龍舞、四季、
+ 神曲、丟丟銅仔笙、家
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=2D6BD
+ 4F74343B29E&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
+UID:event-bd33a60b5ebb25-202706051930@taitai2025.github.io
+DTSTAMP:20261226T092840Z
+DTSTART:20270605T113000Z
+SUMMARY:今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ
+LOCATION:台北 · 臺北市中山堂中正廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 今古琴心－2027臺北市傳統藝術季閉幕音樂會Ⅰ：
+ https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A89ABD3F
+ 317F632A&sms=778856C209BCE527\n节目选摘：流水、流水操、胡笳
+ 十八拍、文王操、酒狂、梅花三弄、瀟湘水雲
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=A89AB
+ D3F317F632A&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
+UID:event-9e9b68e7f1768f-202706061930@taitai2025.github.io
+DTSTAMP:20261226T092842Z
+DTSTART:20270606T113000Z
+SUMMARY:融－科技揚琴與602揚琴實驗音樂會
+LOCATION:台北 · 臺北市中山堂光復廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 融－科技揚琴與602揚琴實驗音樂會：https://www.tco.
+ gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F03D19A9677AE53E&sms=778
+ 856C209BCE527\n节目选摘：驪山池影、錚錚令、陽光．瞬間
+ 、春藤常在、向海風、炫動江南
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=F03D1
+ 9A9677AE53E&sms=778856C209BCE527
+END:VEVENT
+BEGIN:VEVENT
+UID:event-6fe41e7245f06d-202706121930@taitai2025.github.io
+DTSTAMP:20261226T092845Z
+DTSTART:20270612T113000Z
+SUMMARY:風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ
+LOCATION:台北 · 臺北市中山堂中正廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 風華初綻－2027臺北市傳統藝術季閉幕音樂會Ⅱ：
+ https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=76157638
+ 9769CBDF&sms=778856C209BCE527\n节目选摘：記憶・走馬燈、陌上
+ 花開、甘榜與城市、第二琵琶協奏曲、樂響
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=76157
+ 6389769CBDF&sms=778856C209BCE527
 END:VEVENT
 BEGIN:VEVENT
 UID:event-d2471c39d5e0cc-202706192000@taitai2025.github.io

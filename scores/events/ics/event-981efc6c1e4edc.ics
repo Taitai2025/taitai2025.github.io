@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-981efc6c1e4edc-202701301430@taitai2025.github.io
+DTSTAMP:20261226T091942Z
+DTSTART:20270130T063000Z
+SUMMARY:台湖星期音乐会·《小年闻乐·岚起迎春》新春音乐
+ 会
+LOCATION:北京 · 台湖剧场（北京市通州区）
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n国家大剧院
+  · 台湖剧场新春音乐会排期：https://www.chncpa.org/yshd/\n节
+ 目选摘：雨落花盈、彝族舞曲、霓裳风华、送我一支玫
+ 瑰花、轻尘在玉琴
+URL:https://www.chncpa.org/yshd/
+END:VEVENT
+END:VCALENDAR

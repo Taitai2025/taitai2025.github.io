@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Guoyue//Official Performance Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:国乐演出日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:event-e5f9f38bfddba9-202705071930@taitai2025.github.io
+DTSTAMP:20261226T092824Z
+DTSTART:20270507T113000Z
+SUMMARY:人生七章－張宇安 & TCO
+LOCATION:台北 · 臺北市中山堂中正廳
+DESCRIPTION:官方信息最后核验：2026-12-26。仅记录开场时间
+ ，结束时间未填。以主办方最新通知为准。\n臺北市立國
+ 樂團 · 人生七章－張宇安 & TCO：https://www.tco.gov.taipei/News
+ _Content.aspx?n=0D9B6F778A90E631&s=DAD0324E9AE37008&sms=778856C209BCE527\n
+ 节目选摘：柳琴協奏曲、二胡協奏曲、難忘的潑水節、
+ 人生七章
+URL:https://www.tco.gov.taipei/News_Content.aspx?n=0D9B6F778A90E631&s=DAD03
+ 24E9AE37008&sms=778856C209BCE527
+END:VEVENT
+END:VCALENDAR
